@@ -1,0 +1,184 @@
+# GTA6 VIET HOA | phan final_p0707 | 180 dong | id 420584-420763
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 180 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0707_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+420584	Pallet 328 - Ocean Beach
+420585	Been busy handyman? Thank you for finding the time to fix this place. Already feels so nice in here.
+420586	Heat cleared
+420587	We can trust this. I know we can. We're gonna be fine. That should count.
+420588	Standard Issue Weapons
+420589	Mount Hailes Golf Course
+420590	Pink Maibatsu Caddy with custom wheels and a tinted windshield. Parked at a suburban home in Waning Sands.
+420591	Niko
+420592	Tactical Outlet Guns
+420593	Times Weight Lost
+420594	These vehicles belong to ~b~Whisler Motorsport ~BLIP_STYLE_STORE_MOD_CAR_RACE~~b~ and can't be stolen.
+420595	[bullet hits]
+420596	The Wash Haus
+420597	@Tuckers
+420598	Chain ~b~both jumps~b~ on Key Lento Bridge
+420599	It's looking like we're all gonna live in mansions on Caribbean islands if we keep this up! The engineers are gonna set you up with some more DacityCoin. People are talking about AudaCity, but now we need some key investors to keep the hype growing. I've got a few more stunts planned, I'll text you when they are good to go.
+420600	Got you thinking about me? Thanks ~BLIP_EMOJI_FACE_KISS~
+420601	Saputka River Railroad North
+420602	Masquerade Kitsune Mask
+420603	Hunt this famous animal. Bret mentioned it might be found near the coast northeast of Grayson.
+420604	Exercising while hungry or tired will make workouts harder and reduce potential gains.
+420605	@sahara
+420606	Heading on to the penthouse.
+420607	AMERICA'S NEXT TOP HOOKER~n~~n~WINNER '16~n~~n~BODY COUNT: 5,360~n~STD'S CONTRACTED: 3,033~n~ARRESTS: 0~n~CONVICTIONS: 0~n~~n~SEASON 24 | DECK HEDZ
+420608	I can't talk. Leaving town. Need to hurry. WiIl call when I can and explain later.
+420609	JOH~n~20 YEARS SERVICE~n~~n~MAKE IT RAIN~n~Mondays~n~~n~ZARIA LUCKETT
+420610	Cash Registers Robbed
+420611	Hold ~INPUT_SHOW_SWITCH_CHARACTER~ to ask Jason to join you for activities like mini golf.
+420612	Dock Coal Co.
+420613	Stop messing around. She's gonna think we took off on her.
+420614	Open your Settings ~BLIP_APP_SETTING~
+420615	Don't worry we got time.
+420616	A silver card featuring Leon Correo, a soccer player for Vice City Club de Fútbol.
+420617	GAINED VEHICLE HEAT
+420618	Another group chat. Thanks, Randy.
+420619	Bret will need to pick up large animals. Approach the carcass ~BLIP_AMBIENT_PHOTO~ and take a photo of it.
+420620	~b~Tip:~b~ Money added to the BuckMe Family Savings is secure, but it can't be withdrawn or used.
+420621	Hip-hop king Dante Fresh throws hella orgies
+420622	Running Nicole back to where she's staying.
+420623	Felipe was added to the group chat
+420624	Gran Calidad En Boat Detailing
+420625	Crop Circles Donuts & Coffee
+420626	Lost Vista Trailer Park
+420627	Steal Vehicles for Moses
+420628	@elizabitch
+420629	An illustrated card featuring Victor Maravilla, a baseball player for the Los Santos Corkers.
+420630	Hold ~INPUT_OPEN_WHEEL_MENU~ and press ~INPUT_GAME_MENU_OPTION|UrgentPulse~ to heal
+420631	A sunken Spanish galleon off the Leonida Keys.
+420632	Look for the orange building across from the Brazzaville fish market, and the apartment with Cuban flags in the window.
+420633	Did you have a stroke? Wth is that text?
+420634	Sigma
+420635	Yo I'm headed to the Rusty
+420636	Milk King - Ocean Beach
+420637	~BLIP_AMBIENT_CAR_RENTAL~~1~ impounded
+420638	Call Randy from the Dalton Island Club and he'll share more info about the Truffade Thrax he's after.
+420639	Spent on Garages
+420640	BAD BITCH EDITION~n~The Glass Ceiling: Have You Tried Shooting It?~n~~n~BULLSEYE BABE~n~The Cop In Hot Pursuit (Pg. 9)~n~~n~GIRARDI EXEC'S HEARTFELT PLEA:~n~"Ladies, we're targeting YOU — wait no in a good way!"~n~~n~INSIDE: THE GUN INDUSTRY'S 10 MOST EMPOWERING COMMERCIALS
+420641	Behind this garage door in Ocean Beach is a well-equipped ecstasy lab.
+420642	Kettlebell Swings (16kg)
+420643	Press ~ACTION_INTERACT|UrgentPulse~ while looking at a trail to track an animal
+420644	WHERE'S THE CASH?
+420645	Emergency Stop
+420646	This is why you don't go around smoking strange cannons. We had some deep conversations though.
+420647	The slender American eel can be recognized by the dorsal and ventral fins that run down its length, connecting at the tip of its tail. It can be found in nearly all bodies of fresh water.
+420648	 ~BLIP_PAYMENT_APP_OFFSHORE_TIER_4_ANIMATED~~1$~
+420649	Found some good stuff man
+420650	Oleta's Liquor
+420651	@SashaProudd435
+420652	Burnt Wetland Homes
+420653	Please Wait
+420654	[both gagging, heaving]
+420655	Fred's Pictures unveils slate of AI slop
+420656	@LEEandBRENDA
+420657	Coming
+420658	What the hell's going on? You need me?
+420659	Want Anything?
+420660	You are immune to fall damage.~n~~n~~b~To unlock:~b~ Survive a freefall from 12 meters 20 times.
+420661	Hey. Should give you a heads up about my girl Lucia. We work together, so you might see her around.
+420662	Central West. Check it out.
+420663	Kiosk along the Beacon Lane Market stalls, selling teas and baked goods.
+420664	Wait up I'm nearby, let's go together
+420665	Rat
+420666	LOS SANTOS PANIC~n~~n~LOB DUNKS~n~~n~OLUWA MOHAMMED
+420667	Here's my new address!! I'm next to the show home on Grace Avenue. See you soon!
+420668	By Monica Perez~n~~n~The miracle weight loss drug Faminol has taken the body conscious beach-erati of Vice City by storm. But not everyone is celebrating this huge weight being lifted off the shoulders of hefty Americans and flushed through their tail pipes – and now a consortium of fast-food restaurants has launched legal proceedings against the makers of Faminol.~n~~n~Peewees Chicken, Burger Shot, Chacey's, Cluckin' Bell, Marbles, Pollo Diablo, Pizza This and several other fast-food chains have engaged the legal services of Slaughter, Slaughter & Slaughter to bring a class action suit against the makers of Faminol, Bilkinton Pharmaceuticals.~n~~n~The cause of the complaint was outlined by Lead Counsel Nadine Wienerkopf:~n~"Our clients have long fed the American people a diet of differently nutritional, intensely processed meals, as is their God-given right. What they do with their bodies and our super-sized toppings is their choice. But now this drug has taken away their right to obesity. So we are suing Bilkinton Pharmaceuticals as the suppression of diners' appetites represents an assault on America's freedoms – and its waistline."
+420669	Cops & Robbers - Advanced
+420670	Dye packs are often hidden in stacks of marked bills and will ruin your take when they detonate.
+420671	Setting a new main vehicle ~1b~ will replace your current one.
+420672	Capri Lake
+420673	Killdeer
+420674	Vice Rowing Club Bar
+420675	Redshaws sucks anyway lol
+420676	Eyyy wuz good bredda? Still on the hunt eh? Good man, lemme see what u found. I'll take care of it ~BLIP_EMOJI_FLEX~
+420677	Fishing spot mentioned by Cal, who caught a 20 lbs 2 oz permit here.
+420678	Stick Up Spree
+420679	Sounds fancy
+420680	~BLIP_PICKER_MULTI~ Clerk
+420681	@Bimbulon
+420682	been racin like crazy and I'm SPANKIN homies out there
+420683	@Bluumiee3
+420684	~BLIP_STYLE_ACTIVITY_GYM~ Gyms
+420685	Very Low
+420686	Salton St
+420687	'85 Schyster Woodland covered in hippy designs and bumper stickers. Parked by a psychic's parlor in Key Lento.
+420688	Found a safe code on a map in an office.
+420689	Top Fun Drones - Balsero
+420690	Atlantic Ave - B
+420691	Illuminates dark environments, but it's no substitute for a weapon.
+420692	Ha! Knew it. Get your hot ass here! I need a wingman.
+420693	SW 4th Ave - B
+420694	Duval, got an SMS-01 for you. Come grab it when you can. Use it on the animals that usually just get annoyed when you shoot them.
+420695	'72 Western Cliffhanger
+420696	Focus Overpowered
+420697	Shoreline Dr
+420698	By Matías Alfonso~n~~n~Watch out Leonida, it's raining drug planes. A series of light aircraft crashes across Kelly and Lummox counties has been linked to narcotics trafficking by local police. But for some county residents, investigating the crash sites isn't nearly enough.~n~~n~"What the hell is wrong with these pen-pushing a-holes down at the Sheriff's Department?" asked irate farmer Joe Hooten. "There are literally airplanes packed with drugs and they are crashing and burning in my fields. My dogs are getting high off the fumes of the burning drugs, heck, one of them bit my old lady and now she's leaving me. Is the Sheriff going to get me a new wife? Is he, my ass!"~n~~n~A spokesperson for the Kelly County Sheriff's Department responded by saying: "We are conducting investigations into these crashes in a timely and appropriate manner. To our knowledge Joe Hooten's wife, Laurie, is leaving him because he hasn't bathed in months."
+420699	@choppeddickliver
+420700	Griffin - Villa Range - Advanced Challenge
+420701	And his wrinkly ass.
+420702	Stamina Overpowered
+420703	[pills rattle]
+420704	My Car
+420705	Found in Vice City's more suburban areas, the spot-breasted oriole is a small songbird, distinguished by the black spots that decorate its orange plumage.
+420706	Fills all ammo to maximum.~n~~n~~b~To unlock:~b~ Win 25 bronze medals or higher at shooting ranges.
+420707	Popular fast-food chain serving no-frills burgers and fries. This location offers counter service only.
+420708	Devil's Rope Gauntlet
+420709	Uhhh, I'm right behind you.
+420710	[scissors snipping]
+420711	Andrés needs help soon
+420712	VNN
+420713	Search the ~o~area~s~ for the ~1~
+420714	Search the Sheriff's Office for the shipment of drugs.
+420715	[gunshot, thud]
+420716	US-70
+420717	Search the house for all the unique valuables.
+420718	Got rid of a lab at a trailer park in Balsero.
+420719	Once the task is completed, you'll be returned to your most recent save. You'll only keep times, medals, and challenges from the replay.
+420720	~BLIP_STYLE_STORE_CONVENIENCE~ Stick Ups
+420721	Nightclub Upper
+420722	Kingfishers Trailer
+420723	Saltrock Bridge East
+420724	Lombank - Bayside
+420725	Coming Home
+420726	@liviticusharoldsby
+420727	That shit was a movie! thnx again for taking us out.
+420728	Cal left some merch for you to pick up.
+420729	Unique Piccia Furia with a striking design, owned by a guest at the Y Hotel.
+420730	Gymwear
+420731	Sooo you just gonna ignore me ... lol
+420732	Make some money, together or alone, while you wait for Dre'Quan to sort out a place for you in Vice City.
+420733	Khadija
+420734	Key Lento Antenna Mast
+420735	Beefslap, Jason
+420736	@JazzHandz
+420737	It is rent day and I see you are still with us. Please note the entirely justifiable increase. I expect cash in hand. Have a nice day. L.
+420738	Damn, no goodbye? ~BLIP_EMOJI_GRINNING~ Catch you later then!
+420739	Outdoor market stall selling wine by the glass.
+420740	By Rowena Blackmore~n~~n~Investors said they were intrigued, if slightly puzzled, by the lack of detail regarding the newly announced collaboration between drinks giant Sprunk and biotech behemoth Mutandis. The title of the project doesn't seem to be helping matters: 'The Essence of Life'.~n~~n~"It's a title that seems to ask more questions than it answers. Whose 'essence'? Whose 'life'?" asked Jared Paletti, a financial analyst from Hobbs Milford. Paletti said that prevailing opinion seems to be that it has to be a new type of soda, but with ingredients that have been genetically altered to give all the Sprunk flavor without the calories. But if that were the case, why all the secrecy?~n~~n~One insider at Sprunk said that their research department has not been involved, but that the team assigned to the project had spent a lot of time off site, including a field trip to a nature reserve. With Mutandis heavily involved with trans-human experimentation, according to recent patent filings, the joint venture may therefore involve engineering enhanced athletes.~n~~n~"And why might that be? Well, let's just say that Sprunk sponsors the Liberty City Swingers and they desperately need a couple more heavy hitters and stoppers," speculated Paletti.
+420741	People Mugged
+420742	@PauleHeads439
+420743	Got the buggy! Thanks Wyman!
+420744	Lapwing 300-H discovered at an airport in Bobcat Key. Modified to somewhat resemble a military vehicle.
+420745	@ArkLarry0
+420746	@pocketjackstarrr
+420747	Happy face with horns and hearts
+420748	Top Fun Drones - Watson Bay
+420749	Races Lost
+420750	Complete a workout on each type of gym equipment in a day.
+420751	By Talia Arya~n~~n~An ingenious theft in Downtown is being hailed as proof that Vice City is attracting the nation's brightest and best... criminals.~n~~n~A group of assailants managed to steal cash and valuables from the vaults of Leonida National Bank without being detected. Vice City Police Department said the robbers were well prepared, efficiently overcoming the bank's advanced security measures, including the recently installed fingerprint access controls. With VCPD revealing that this level of precision and expertise has all the hallmarks of criminal mastermind cops are calling La Phantasma, the suspects made their escape in a Vapid Minivan that was abandoned in Peacock Bay.~n~~n~While condemning the crime, Vice City Mayor Donny Profanaldi drew attention to the level of sophistication in the robberies now being committed across the city. "Maybe it's our banks, maybe it's our beaches or maybe it's our babes, but something is definitely attracting the smartest criminals to our beautiful metropolis."~n~~n~With little in the way of leads or suspects in the Leonida National Bank robbery, Profanaldi said that the public should be on the lookout for anyone who seems ingenious, motivated and shows initiative. "Hell, I might even let one of them date my daughter, if we ever catch them," said the Mayor. "At least he can pay for all her designer crap, which'll mean she can finally stop leeching off her old man."
+420752	Displays a prompt on vehicles that can be entered.~n~~n~~b~Off:~b~  Prompt will never appear.
+420753	Vespucci Island
+420754	It's crazy how you want me now that I don't want you. I know what you are, Jason. You think you're a nice guy because you do the bare minimum but you're actually an insecure evil weirdo. If you weren't so hot I'd chop all your fingers off so you'd go crazy and no girl would ever want you again. But I wouldn't do that to you bc I'm a GOOD PERSON unlike you. Just let it go. You already lost me ~BLIP_EMOJI_BLACK_HEART_BROKEN~
+420755	Colossus
+420756	"IF WE'D HAD MORE GUNS AROUND THE HOUSE, I WOULD HAVE BEEN ABLE TO PUT THAT CHEATING SON OF A BITCH DOWN FOR GOOD!"
+420757	@Tootsiethecowofficial
+420758	Meet Jason before he leaves
+420759	I'm headed back to the place, we can crash together.
+420760	@Shuh_von_me_baby
+420761	Steal the Vangelico Ring
+420762	Rob the apartment
+420763	Illegal Campsite

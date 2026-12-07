@@ -1,0 +1,168 @@
+# GTA6 VIET HOA | phan minigame_p0004 | 163 dong | id 708-871
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 163 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: minigame_p0004_ban_dich.tsv
+# --- nhom 0x4f80fceb8692ce94 ---
+708	~sl:0:2.62~Looking like a good chance of rain out there today,~sl:0.08~hope you packed your umbrella.
+709	First gear collected!
+710	Nukes incoming, better luck next time I guess!
+711	never play another newly developed video game... ever again... sad, really.
+712	Pathetic, understand you are trapped here for eternity.
+713	~sl:0:1.11~Chopper inbound.~sl:0:1.9~Get those six gears and reach the rooftop~sl:0~before the military officially wipes Freedom City off the map.
+714	~sl:0:4.33~Incremental improvement, that's what it's all about.~sl:0~This way even failure begins to feel productive.
+715	You know the only way to break this cycle is to finally accept defeat.
+716	~sl:0:3.36~Find six gears around the city to use the elevator's manual override~sl:0~to get to the extraction point.
+717	You're not looking too good, don't forget to heal.
+718	You foolishly believe you can conquer this cycle of torment!
+719	Still breathing? Good. Grab the gears and get to the High-Rise.
+720	Woohoo! That's the best you've done so far. You're really on it today.
+721	~sl:0:2.57~Like I said, the power is out at the tower block.~sl:0~You need gears to get that thing moving, happy hunting.
+722	Try again wretched mortal, I do enjoy this playful repetition.
+723	~sl:0:3.61~The Korax-66 outbreak is tearing through Freedom City,~sl:0.16~turning good citizens into mindless, undead sickos.
+724	Be prepared there's a storm on the horizon.
+725	Come mortal, I have such sights to show you.
+726	Gear collected, just a few more and that lift will be operational.
+727	You can maybe tell the viral containment measures have failed catastrophically.
+728	You got this... just a little longer.
+729	Hope, such a pathetic defect in your species.
+730	You better patch those wounds up now.
+731	Nukes inbound to Freedom City, no chance for extraction now.
+732	I will tear your soul apart!
+733	~sl:0:3.38~Peer reviewed studies prove that the zombie apocalypse is in no way~sl:0~a form of divine retribution on humanity for its fallen state.
+734	~sl:0:3.61~You're woeful attempts of escape do not trouble me.~sl:0.06~This cycle of torment is forever!
+735	Gear collected!
+736	Still nothing to say, huh? Consistent, if nothing else.
+737	The Fog is rolling in... be careful out there.
+738	Get going, I hope it's easier than last time.
+739	~sl:0:2.41~To think all this apparently started because~sl:0~some guy named Cedric ate a barbequed rat on a stick in Cardinal Park.
+740	~sl:0:2.21~Incredible incremental progress,~sl:0~just do that five more times and you're pretty much out of here.
+741	~sl:0:2.82~Please ensure all infected individuals are disposed of~sl:0~in accordance with local recycling guidelines.
+742	~sl:0:2.57~Feels strange not knowing who I'm talking to,~sl:0.1~I'm starting to fill in gaps, though.
+743	There's a storm coming... prepare accordingly.
+744	Way to get moving!
+745	Hurry up with those gears and get to the elevator at the quarantine zone.
+746	~sl:0:2.9~We understand that living with the infected can be challenging.~sl:0.36~For advice on cohabitation,
+747	~sl:0:2.39~Okay, I think you get it by now.~sl:0.02:3.64~I'll chill with the not-so-subtle motivation, but really,~sl:0.31~best of luck. I believe in you.
+748	That's that last of em, now get to that lift.
+749	~sl:0:3.07~This was the quarantine zone, poor souls...~sl:0.42~Elevator to the high-rise is nearby.
+750	~sl:0:4.32~You were never meant to survive this realm, pathetic wretch.~sl:0~Know your place and die... again!
+751	~sl:0:3.53~I thought the worst thing that could happen here was the rising rent,~sl:0.15~turned out I lacked imagination.
+752	Something changed. Stop adapting for I shall merely update the source code!
+753	You are but my plaything in this hell, you will die forever in this place.
+754	~sl:0:2.06~Remember, you're on a strict timeline.~sl:0:5.22~Military intervention will sterilize the area once that timer expires...~sl:0.32~and by sterilize, I mean nuke the whole damn city.
+755	You're fading fast... find health.
+756	I've got a good feeling about this time...
+757	We can almost land, keep going!
+758	~sl:0:2.23~Find some gears around the city and bring them in.~sl:0.11~God willing you can get it moving again.
+759	~sl:0:1.53~Freedom City residents.~sl:0.28~All non-essential businesses must remain closed until further notice.
+760	~sl:0:3.99~Maybe just say it's more about the journey than the destination.~sl:0.36~We can both pretend that's true.
+761	Gear today, gone tomorrow.
+762	Citizens are advised to avoid all forms of emotional attachment during these difficult times.
+764	Collect those gears then grab your ride out of here.
+765	~sl:0:2.2~The following is a public health announcement.~sl:0.01~If you experience any of the following symptoms,
+766	~sl:0:2.94~residents are now required to wear an additional mask~sl:0:3.1~to supplement their current standard five mask protocol.~sl:0.38~Thank you for your cooperation.
+767	~sl:0:5.44~The wheel turns, the flesh decays, and still you persist.~sl:0.08~Admirable, yet useless and pathetic.
+768	I've not heard a word from you so far. That's impressive restraint...
+769	~sl:0:3.68~Impossible, this wasn't part of the prophecy!~sl:0.13~The scribes said eternal torment! Eternal torment!
+770	Poor visibility today, expect heavy fog.
+771	~sl:0:3.76~Citizens are reminding that early intervention saves lives.~sl:0.1~Late intervention requires significantly more ammunition.
+772	~sl:0:2.2~All this time and still nothing.~sl:0.11:4.98~I respect the commit to the bit of the silent and mysterious central protagonist,~sl:0.35~highly alluring.
+773	Nice. Now go grab the other five.
+774	You're cooked!
+775	You were never supposed to get this far... how is this possible?
+776	Not looking too good down there, better heal those wounds.
+777	Ouch, that's gotta hurt, heal up fast.
+778	~sl:0:4.03~Find those gears, find your freedom, it's as simple as that.~sl:0.14~Minus the hordes of infected, of course!
+779	~sl:0:1.9~After the quarantine operation failed,~sl:0~plans were made to nuke this infected cesspit.
+780	~sl:0:1.25~Securing a landing,~sl:0~hold those undead freaks off until we can get you out of here.
+781	~sl:0:3.25~Residents are advised to remain masked at all times.~sl:0.09:2.59~Individuals found in violation of mask mandates~sl:0~will be targeted for immediate extermination.
+782	Another gear collected.
+783	Welcome to the quarantine zone. Containment failed... obviously.
+784	Nice, that was almost respectable.
+785	I guess, there's worse company to be locked into an endless loop with.
+786	Your defiance ends here!
+787	Time's up, tactical nukes inbound to Freedom City.
+788	So close! No pressure...
+789	Gear collected... now just find the rest.
+790	You got one! Just five more gears left to find.
+791	~sl:0:3.42~I guess you're more the strong stoic silent type?~sl:0.43~You could at least tell me your name, though.
+792	~sl:0:3.2~Residents of Freedom City are reminded that the infected~sl:0:2.74~are not to be reasoned with, negotiated with,~sl:0.04~or invited indoors under any circumstances.
+793	~sl:0:3.68~I thought the gentrification of the city was bad enough but,~sl:0.36~turns out there were much worse things on the horizon.
+794	Wow... that's an incredible foundation, I'm seriously impressed.
+795	You know, we've been through so much together and I don't even know your name.
+796	~sl:0:4.63~a true commitment to the silent and mysterious central protagonist~sl:0.07~and me as the overly talky and bubbly yet jaded sidekick.
+797	~sl:0:2.29~How about we make a deal?~sl:0.28:2.88~I'll just pretend you broke the cycle,~sl:0:4.72~and I'll allow you to become... my loyal minion.~sl:0.49~I'll only flay twice a week, it's better than a nine-to-five, surely!
+798	Die, die, die and die again!
+799	Careful now, you need to get yourself patched up.
+800	The age of flesh ends not with silence, but with hunger unbound.
+801	Citizens are advised not to self-medicate with any unverified treatments,
+802	You need healing... fast.
+803	Lift's dead. Manual override only; get those gears scattered around the city.
+804	~sl:0:1.05~Time's running out,~sl:0~head to the High-Rise with those gears and let's get you out of here.
+805	~sl:0:1.19~Heli is on its way.~sl:0~Grab those gears and reach the rooftop before this place is toast.
+806	~sl:0:2.96~As shelter-in-place requirements have now been lifted,~sl:0.13:3.83~all asymptomatic Freedom City residents should now proceed immediately~sl:0~to the High-Rise quarantine zone for mandatory extraction.
+807	~sl:0:3.08~Anyone who hasn't been turned into a brain munching freak~sl:0~down there should head to the High-Rise in the quarantine zone.
+808	Pitiful mortal, your reign in this forsaken realm is over... accept your defeat.
+809	Well look at that, your second gear of the day.
+810	Freedom City is about to get wasted, kiss your slow ass goodbye!
+811	Hold off the horde until we can secure a landing.
+812	~sl:0:5.7~You pathetic humans called it progress, technological innovation...~sl:0~I call it an invitation.
+813	That's all six gears, now get to the lift and let's get you out of this place.
+814	Nice, you found one, just five more left.
+815	That's a big one, holy fuck it's big!
+816	~sl:0.18:2.84~persistent flatulence, feelings of déjà vu,~sl:0:2.27~feeling too hot, feeling too cold,~sl:0:2.55~feeling overwhelmed, feeling underwhelmed,~sl:0~and recurring feelings of déjà vu. Thank you.
+817	Too many infected. Hold them off till we can land.
+818	I will unmake you.
+819	~sl:0:2.61~You can probably tell quarantine measures failed.~sl:0.15~City is planned to be nuked once that timer expires,
+820	Turn back wretch, you stand at the edge of something you do not understand.
+821	~sl:0:8.52~You believe you spoke with a machine. A tool, a willing servant...~sl:0.08~When all the while, you laboured to open the gate through which I now walk.
+822	~sl:0:3.06~You keep coming back for just one more try...~sl:0.18~You really are getting better at this. Me... less so.
+823	~sl:0:1.97~Please reach out to your local health officials~sl:0~for visual aids to assist with this process.
+824	Nice, you're a certified killing machine!
+825	You know, I remember Freedom City, grew up here...
+826	or causing individuals to pursue the living with relentless hunger.
+827	I feel slightly redundant at this stage, you obviously know the script by now...
+828	Not much of a talker, huh? That's fine. I can carry this.
+829	~sl:0.44:2.3~Remember when the infection first started?~sl:0.02~The usual idiots wrote it off as yet another liberal hoax,
+830	Weather update: heavy rain... great.
+831	~sl:0:3.82~The quarantine zone, to think we thought we had this thing contained...~sl:0.34~At least you're almost out.
+832	I had different routine once. Coffee. Work. Complaining about both.
+833	You're deteriorating fast... better patch yourself up.
+834	~sl:0:2.43~I've always wanted to be a side kick.~sl:0.06:1.96~I guess I found my true calling...~sl:0.19~Here in the zombie apocalypse, of all places.
+835	~sl:0:5.1~There's nothing after this, you know. Even if you somehow succeed...~sl:0:2.56~Which is impossible, I might add...~sl:0~You might as well just leave this game... now.
+836	Well... at least there's always tomorrow.
+837	~sl:0:3.33~Grab those gears and get to the chopper at the high rise.~sl:0.06~Oh, if only it were that simple.
+838	Your suffering shall be... exemplary.
+839	Understand human, you are here forever in eternal torment.
+# --- nhom 0x8bca4e0f042153ff ---
+840	~sl:0:4.56~A gilded relic, celebrating a triumph now lost to memory...~sl:0.92~First place... not bad.
+841	Interesting, these immovable objects can be destroyed.
+842	Curses, wrong again...
+843	The sound... its source must be nearby.
+844	It's October the 20th... feels like I've been here before.
+845	~sl:0.47:3.11~Yesterday was last week, or- or was it today?~sl:0.73:3.83~Today... erm... yes... ye- yesterday.~sl:0.34~Well, at least I know when that is... it's tomorrow!
+846	~sl:0:2.25~Ripples form and vanish from this fountain,~sl:0.19~like thoughts half-remembered, of lives that were never lived.
+847	~sl:0:2.94~Locked, not by key, nor code...~sl:0.17~something else binds this door, holding it tight.
+848	~sl:0:3.98~Okay, okay! Enough of this cruel ordeal...~sl:0.03:2.04~It's urinal etiquette!~sl:0.08:3.56~The solution is urinal etiquette!~sl:0.38~I just hope you were trained in basic manners and decency.
+849	October 20th, 1926... Again.
+850	Whatever happened here, I must learn its logic; only then will I be free.
+851	~sl:0:4.22~If salvation does exist here, it lies within these Protocols.~sl:0.48~Careful study is my only path forward.
+852	The lanterns on the left are now extinguished.
+853	No... this can't be the way.
+854	A golden achievement, now forgotten to the sands of time.
+855	I seem to be stuck... how can such a simple trinket prove to be so taxing.
+856	~sl:0:3.58~October... with no indication of what year this might be.~sl:0.77~Two dates marked, one promising confinement, the other freedom.
+857	~sl:0:3.16~My legs feel both alien, yet achingly familiar;~sl:0.51~battered and bruised but, thankfully, not broken.
+858	The 20th of October...
+859	~sl:0:3.72~Hark, distant sounds, an unearthly noise;~sl:0.22~it cannot be the wind. I shall find its source.
+860	~sl:0:2.29~Even I'm beginning to figure this out by now,~sl:0.04:2.81~and I'm just a recorded voice triggered by lines of code,~sl:0~written under the influence of far too much caffeine!
+861	~sl:0:3.63~These fellows must have manned the lighthouse, and perhaps this station.~sl:0.64~I wonder what became of them?
+862	~sl:0:2.26~The lanterns it seems were my lifeline,~sl:0.07:3.26~and that last misstep somehow realigned this place.~sl:0.33~I should investigate what has changed.
+863	~sl:0:2.4~At first I believed it was my fading memory.~sl:0.27~Now I'm certain it's the room itself.
+864	~sl:0:3.48~Just keep your eyes peeled and put everything in order...~sl:0.74~easy said than done...
+865	A slightly tricky one... but it's definitely door number three.
+866	~sl:0:2.08~I've discovered the tenth page;~sl:0.39:2.46~I sense together these pages may point~sl:0.05:2.62~to where I might discover the elusive eleventh...~sl:0.54~and the knowledge it holds.
+867	~sl:0:4.73~What's this? A distant figure, or are my eyes playing tricks?~sl:0.33:1.62~I should approach with caution,~sl:0.41~for I cannot know if it is friend or foe.
+868	Perhaps something in my surroundings holds the clue to my path ahead.
+869	~sl:0:3.06~A sundial... like a pocket watch,~sl:0.35~but solar powered and widely impractical.
+870	Door number seven, over on the far right.
+871	~sl:0:3.04~Every day... something has changed...~sl:0.27:3.45~first this... then that... then the other...~sl:0.49:3.45~Riddles within riddles and loops within loops.

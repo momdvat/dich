@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0628 | 350 dong | id 403975-404324
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0628_ban_dich.tsv
+# --- nhom 0x76cf4a7d918eee7e ---
+403975	Lady, that's enough.
+403976	I don't know what you're followin' us for!
+403977	Hey, I didn't even see anything. That's all you.
+403978	Do I have to square up on you? Huh?
+403979	Move! I got chicken I gotta eat!
+403980	Thanks. That's... nice of you.
+403981	Seriously, come on. Get down.
+403982	Hey, uh... hey, we're good!
+403983	Just, go!
+403984	Oof. Looks like somebody shut them up, huh?
+403985	C'mon! Are you blind? Are you outta your mind?
+403986	Okay, that was like, only the third worst thing someone's said to me in the last hour, so yeah, try harder!
+403987	That... really hurt!
+403988	I'm surrounded by idiots...
+403989	Yeah! I did that!
+403990	There's no way!
+403991	I'll... I'll do it! Right between the eyes! That's what people do!
+403992	You know what, we're wasting our time here.
+403993	This is insane! Ah!
+403994	This isn't cute lady, you know that?
+403995	Maybe I should give you two some alone time...
+403996	No! I'm not playing your little game!
+403997	Not a good look, man.
+403998	Let's all be smart about this!
+403999	I don't get it lady! What's up with you?
+404000	I can't get through, come on!
+404001	Look, I don't think either of us wants me to square up on you!
+404002	Uh was that...on purpose?
+404003	Still breathing? You could probably sue.
+404004	Not okay, dude. Not okay.
+404005	Oh, I'm gonna pee... oh, I'm gonna pee...
+404006	Yeah, this asshole's got problems.
+404007	Okay, wait, stop! I was just kidding!
+404008	Don't push it! Cause I'll call the cops!
+404009	Can you just leave us alone? Is that too hard?
+404010	No, no! You can't!
+404011	Uh, are you having some kinda episode?
+404012	Yeah, I have one too, so don't try anything!
+404013	I was never here, okay? I know how to keep my mouth shut.
+404014	Big guy!
+404015	I'm tired... just, stop...
+404016	Are you, for real?
+404017	Mister I will lose my shit!
+404018	Oh God... they're gonna take me back to jail...
+404019	I am about to start flailing! I swear to God!
+404020	What's goin' on, man.
+404021	Really nice seeing you, but I gotta hit the road.
+404022	Is this like, an actual shootout, are we doing this?
+404023	Look, just go, you're pissing us off.
+404024	Why are you even up there? Get down!
+404025	Ow? Why? Am I that annoying?
+404026	It's been a pleasure, babe.
+404027	Uh, you're kinda in my way.
+404028	Hey, we can talk this out like grownups, okay?
+404029	Uh, yeah? And?
+404030	I'm getting the hell away from you!
+404031	Am I seeing things? Tell me I'm not seeing things.
+404032	You... that was a cheap shot!
+404033	Why don't you go be a dick somewhere else?
+404034	Well, I guess I can give you a pass this time.
+404035	I can't do that. You gotta be reasonable here!
+404036	Nobody? Then get the hell outta here!
+404037	Yeah, we're busy. Super busy.
+404038	Look, if anyone has to die, please can it not be me.
+404039	You... jerk!
+# --- nhom 0xd9e67cc9d2296fa8 ---
+404040	Place the package in the ~o~trunk~s~
+404041	YES! Thank you so much, you have no idea how much you just helped me out!
+404042	Oh wow, that's quite the picture lol. Thanks.
+404043	I said drop it
+404044	~o~Mansion Package~s~
+404045	You're fucked
+404046	Retrieve the ~o~package~s~
+404047	Drop it
+404048	Accident?
+404049	Leave a review
+404050	Deliver the duplex package to the ~o~doorstep~s~
+404051	What do I do?
+404052	Leave the ~o~mansion grounds~s~
+404053	Southside Duplex
+404054	Don't eat me...
+404055	Shouldn't have run
+404056	Ok, first place is a mansion in Peacock Bay near the Hunter Powell Complex. Big place, can't miss it.
+404057	Crashed?
+404058	Transfer the ~o~packages~s~ to the new vehicle or return to the original vehicle
+404059	Where did you go? You left the packages...
+404060	Try it
+404061	Part of the service
+404062	Peewees...
+404063	Retrieve the ~o~mansion package~s~ from the vehicle
+404064	Are you there yet? Getting close to my penalty time...
+404065	Thanks again for the help, send me a pic when you dropped off each package.
+404066	Retrieve the ~o~packages~s~
+404067	Catch the ~e~porch pirate~s~
+404068	You know, you could have just not offered to help in the first place asshole.
+404069	Come at me
+404070	Mansion Package
+404071	Sahara Policy
+404072	Go to any of the ~o~delivery locations~s~
+404073	Paterson Fruit Farm
+404074	Find a new vehicle with a trunk
+404075	Go to either of the ~o~delivery locations~s~
+404076	My bad
+404077	Transfer the ~o~packages~s~ to the new vehicle
+404078	Pick up a ~o~package (~1~/~2~)~s~
+404079	Uniform...?
+404080	Deliver the mansion package to the ~o~doorstep~s~
+404081	Delivery Location
+404082	And the third is a duplex in Southside, across from Joel's Plaza.
+404083	Not fucking around...
+404084	My time is almost up, what is taking so long???
+404085	Retrieve the ~o~farmhouse package~s~ from the vehicle
+404086	I mean it...
+404087	Fucking drop it
+404088	Retrieve the ~o~duplex package~s~ from the vehicle
+404089	~o~Duplex Package~s~
+404090	Doorbell Camera
+404091	~o~Farmhouse Package~s~
+404092	Leonida Man
+404093	Deliver the package to the ~o~doorstep~s~
+404094	Farmhouse Package
+404095	~o~Sahara Package~s~
+404096	Take a photo of the ~o~package~s~
+404097	Go to the ~o~delivery location~s~
+404098	Chacey's...?
+404099	Deliver the farmhouse package to the ~o~doorstep~s~
+404100	Duplex Package
+404101	Go to a ~o~delivery location~s~
+404102	Perfect, thanks!
+# --- nhom 0x13a62d69e620925d ---
+404103	Damn it all to hell!
+404104	Chauvinist pig.
+404105	You think I won't do this? I won't give a shit!
+404106	What, you think you're tough? I drop you into a dyke bar in Broker they'd eat you alive...
+404107	Ah! I don't girl fight!
+404108	You got something to say? Spew, chump!
+404109	Good, finally. Now get the hell outta here!
+404110	Hey, I think this idiot needs outside counsel! Wanna give me a hand here?
+404111	Hey, you know, work hard, play hard.
+404112	Okay we're gonna head on out...
+404113	Nuh-uh! Keep on walking, thief!
+404114	Think I'm scared of you?
+404115	Uh oh, yeah, I'm the last bitch you wanna mess with...
+404116	Cease and desist, pal.
+404117	Holy hell... unreal.
+404118	Mm-hm, yeah.
+404119	Hey! Could use a tag-in here!
+404120	We're not just gonna sit here and get bullied by these assholes!
+404121	Back it up, chief.
+404122	Oh come on. Men ain't shit! I've been saying this for years!
+404123	Can't handle a little butch swagger, is that it?
+404124	You've overstayed your welcome, pal
+404125	Uhm, you talking to me?
+404126	Is this a suicide attempt?
+404127	Whoa, what? How bout now?
+404128	Oh c'mon, give my friends a show!
+404129	Oh okay! A double-header!
+404130	Ugh, quit busting my balls.
+404131	You goddamn piece of shit punk, I'll kill you!
+404132	Peace out! I'll send you the bill in the mail.
+404133	Ah, screw it. You can't nut up, I'm not gonna teach you...
+404134	Whoa hold up, let's call it a draw.
+404135	Baby, tell me there's not a man making you behave this way.
+404136	What are you looking at? Huh?
+404137	Ow, fuck... there goes the vacation...
+404138	Is... everything okay here?
+404139	What, you just gonna stand there? Let's work this thing out.
+404140	Happy trails, asshole.
+404141	Okay smartass, put 'em up! Let's go!
+404142	Oh! Off the car!
+404143	Now this I won't stand for.
+404144	Back down. Now.
+404145	Give 'em what for!
+404146	Okay, enough BS, let's you and me chat...
+404147	No c'mon, be reasonable
+404148	Need me to break this up?
+404149	Pfff... if this is who you are then good luck living with yourself.
+404150	Aww, your little legs tired from sitting on your ass all day?
+404151	Haven't you wasted enough of our time?
+404152	Look, I know we're all a little in love with her, but let's use our heads here.
+404153	He doesn't deserve that.
+404154	Whatever... miserable piece of shit.
+404155	Ohhh boy, you wanna start something with us?
+404156	C'mon, schmuck!
+404157	Ooh, you really stepped in it!
+404158	You little shit! No fair!
+404159	Whoa! Say that again, louder.
+404160	You're mocking me now? Ugh! Fuck off!
+404161	Whoa, whoa, what's the big idea?
+404162	Ah hell! You re-deviated my septum! Ow!
+404163	Hey! Try bullying me!
+404164	You so much as breathe on me, I'll make sure they throw away the fucking key...
+404165	We're done. Case closed.
+404166	Oh! Big mistake!
+404167	Don't bitch out on me now!
+404168	I got strong hands.
+404169	Give me your best shot! Do it!
+404170	Yeah, we're through with you.
+404171	I'm not gonna fight with you anymore because it's absurd! I'm not gonna do it!
+404172	Think I won't? They'll give me a fucking medal!
+404173	Okay, suck it!
+404174	Uh, for real, dude?
+404175	Pfft, I'll fight anyone, no matter how pathetic. I don't judge.
+404176	You dense?
+404177	Nah, munchkin, you go through me.
+404178	Man... my wife is gonna freak.
+404179	Let's go! Show some hustle!
+404180	Hey! You looking to start a war? Pick it up!
+404181	Share the road.
+404182	What? What? Do it!
+404183	Hell, you good?
+404184	You think a gun's gonna do your talking for you? Pshh, please...
+404185	It's my vacation and I wanna fight!
+404186	Okay, that's a wrap on you. Better luck next time.
+404187	Check out this schmuck.
+404188	For the record, those tattoos don't make you counter cultural. Go punch a cop in the dick and get back to me.
+404189	Oh! Below the belt, dude!
+404190	That's right, walk away, you homophobic little bitch!
+404191	Atrocious! Atrocious music!
+404192	You got balls? Or are you smooth as a lizard down there?
+404193	Get the F down!
+404194	It's like a bad joke...
+404195	No no, c'mon dude!
+404196	So you're horny! Bully for you!
+404197	Let's go, benchwarmer! Play ball!
+404198	Just... go bore someone else!
+404199	Oh brother! In my day seduction was an art form.
+404200	Don't make me wrench you through the window!
+404201	Hey whoa, not fair!
+404202	Hey, pal, I'm talking to you!
+404203	Uh-huh, I'm bigger up close.
+404204	Such a shame; you're so cute when you're an asshole...
+404205	Turn that down! We live in a society!
+404206	I've seen enough here...
+404207	Okay, you got Zaddy's attention.
+404208	You're just incriminating yourself!
+404209	Ughh, let the record reflect, you're a little bitch.
+404210	I said move, chump.
+404211	Did we request your expert opinion? No? Buzz off!
+404212	Do yourself a favor and turn around.
+404213	Give me a break.
+404214	It's alright, beautiful, I'll take it from here.
+404215	Cops incoming. Happy?
+404216	Want me to involve the authorities?
+404217	Ooh yikes, none of my business....
+404218	When I speak, you listen! Got it?
+404219	You don't want to involve me...
+404220	Oh god, you babyqueers are so fucking smug, it makes me wanna puke...
+404221	Looks like the door hit ya on your way out...
+404222	Get your mitts off me!
+404223	Think carefully about what you do next
+404224	Ohh, look who has something to say? What else you got?
+404225	Would ya stop?
+404226	Have they emptied the asylums?
+404227	Ugh! Go away!
+404228	Yeah, whatever you say, cowboy.
+404229	Fine! You exercise your right to remain silent and I'll go get a lap dance!
+404230	Yeah, yeah, I'm not playing!
+404231	Get the fuck outta there. I won't bite. Probably.
+404232	Oh you know I'm strapped.
+404233	Sure, when hell freezes over.
+404234	No, come on! This is double jeopardy!
+404235	Whoa whoa, get off me!
+404236	You wanna try me? Do it, chump! Try me!
+404237	You gotta learn to take “no” for an answer.
+404238	That's it! Outta the car!
+404239	Anytime, pal.
+404240	No! My contacts! Absolutely not!
+404241	Come on! Let's be adults.
+404242	And who the hell are you supposed to be?
+404243	Schmuck...
+404244	Whoa, you for real right now?
+404245	Okay, let the record reflect you're a real piece of shit!
+404246	Yeah 911? Better get down here.
+404247	On the double! Get outta here!
+404248	Low blow. Cheater.
+404249	Oh! Pipe down before I make ya!
+404250	Hey, what's the over-under on this bitch running home crying?
+404251	And yet my kids want to take away my keys...
+404252	You got something to say to me? Fucking trailing me around!
+404253	Ugh, get outta here...
+404254	Just leave us be!
+404255	Don't push us one more inch
+404256	You got a problem with the elderly? Do ya?
+404257	Yeesh, I'll take it from here. Game on!
+404258	Oh! Out!
+404259	Someone sure got one over on you!
+404260	Fuck you, go to hell!
+404261	Yeah, uh, my wife is probably looking for me...
+404262	Fuck, marry, kill? I don't even know...
+404263	Hey, baby.... call me daddy.
+404264	Get our ass outta here!
+404265	Yeah, Let's go!
+404266	Hey! That's larceny!
+404267	Go away! Now!
+404268	Let a real man handle this.
+404269	No! You have a screw loose or something?
+404270	Stick it up your damned ass, I don't give a crap.
+404271	Nope, you're not weaseling your way out of this!
+404272	Ugh... Royal waste of time.
+404273	Welp, you chuckleheads have fun...
+404274	Yeah, we're done here. Got it?
+404275	Ugh, don't make me call the cops!
+404276	Joke of a person.
+404277	Oh nuh-uh, I'm a “no-touch top!”
+404278	You trying to ruffle feathers here? Huh?
+404279	Oh, you're just a glutton for punishment.
+404280	Come back and I'll be waiting!
+404281	Yeah no, we gotta bounce.
+404282	Back off, pal.
+404283	C'mon, free shot! On the house!
+404284	C'mon guys, let's uh, take a brief recess...
+404285	Oh! Fucking miscreant!
+404286	Guys, can we please just go?
+404287	DUI! DUI!
+404288	So we're playing stupid?
+404289	If I was truly honest about your outfit, the fucking third-wave feminists will call me a “SWERF.”
+404290	Hey! This conversation is privileged!
+404291	You want a pat on the back or something?
+404292	You want me to take you to court? Huh?
+404293	Nuh-uh, not on my watch, baby!
+404294	C'mon, let's get a move on.
+404295	Okay... hi again...
+404296	No! First you gotta go through me!
+404297	C'mon, no more street fighting!
+404298	Be careful where you point that thing.
+404299	Ughh, we're relitigating? Really?
+404300	Want something from us?
+404301	I am rich and successful and better than this!
+404302	You're not slick! We see you!
+404303	Woohoo! Who's your daddy?
+404304	Come back after you've grown some balls!
+404305	How about I stick my foot up your ass?
+404306	Whoop-de-doo, you got caught me...
+404307	Till next time! I'll see you in hell!
+404308	This is getting old! Leave me alone!
+404309	Uhh... what are you on?
+404310	Hey, whoa! The woman is a queen!
+404311	Surprise! I got you dead to rights!
+404312	Uh-oh... uh-oh.
+404313	Be smart, walk away.
+404314	Rookie mistake!
+404315	Are you trying to rile me up? Big mistake!
+404316	Yeah, you're gonna need to peel off.
+404317	Nuh-uh, don't ignore me, jerkwad!
+404318	Know what? I just couldn't live with myself if I messed up a face as pretty as yours...
+404319	Ugh! What cesspool did you crawl out of?
+404320	C'mon, lap dances on me.
+404321	Hey, that litter will wind up in the ocean! You're gonna choke a sea turtle!
+404322	Get outta my face pal.
+404323	Oh come on! Really? You not see me here?
+404324	Where's your damn sense of propriety?

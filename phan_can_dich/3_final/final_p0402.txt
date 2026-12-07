@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan final_p0402 | 350 dong | id 335805-336154
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0402_ban_dich.tsv
+# --- nhom 0x78e15e94a3da6455 ---
+335805	Davis Spoked Eight-sided Nut
+335806	Surfer
+335807	Güffy Graff Racer 3
+335808	Te-Ast Decal Frenzy 2
+335809	Bison Deluxe 1
+335810	Roof Rails
+335811	Velocitec Two Tone
+335812	Tessellation
+335813	Flame Fill Top
+335814	Drag Splitter
+335815	Dual Exit Angled Pipes
+335816	Astron Sports Edition 3
+335817	Stamped Classic Rims
+335818	Redi Racer 1
+335819	Rugged Handguards
+335820	Raptorskin
+335821	Muscle Fives
+335822	Holed Off-Road Exhausts
+335823	Cutout 3 Spoke Donk Rims
+335824	Classic 3 Spoke With Black Horn Pad
+335825	Two Tone Bottom Fill 1
+335826	Aero 10~case_lower~s~case_end~ Rims
+335827	Racing Line 2
+335828	Sakiyama Speed Feelers
+335829	NEDS Ultra 1
+335830	Classic Pull Pin Catches
+335831	Split 7 Spoke Donk Rims
+335832	Covered Handguards
+335833	Kyanite
+335834	Armory
+335835	Acid
+335836	Baldur Standard Tires
+335837	Asymmetric Fill Inverted
+335838	Body Color Fork, Chrome Bars
+335839	Serpent Crawler
+335840	Twisted Beefy Five Spoke Donk Rims
+335841	Rugged Handlebars
+335842	Twin Trumpet Chopper Exhausts
+335843	Street Deco 2
+335844	Shards 'N' Strokes
+335845	Flame Fill Bottom 1
+335846	Mercury
+335847	Weight-Saving Sump Guard
+335848	Vampiric 3
+335849	Specialist Roof Scoop
+335850	Front Winged Skirts
+335851	Rack Type B w/ Vinyl Roof
+335852	White Baldur
+335853	Dual Winged Skirts
+335854	Bed Wall Mounted Cage w/ Luggage Mounts
+335855	Terada Tires Rider
+335856	Güffy Pro Racer
+335857	Viper Fangs 3
+335858	Sizing: 27
+335859	Davis Wire Wheels
+335860	Mock Crocodile Leather
+335861	Race Bucket Seats
+335862	Terada Sports Edition 2
+335863	Two Part Front Mudguard
+335864	Retro Stripes Beige
+335865	Vapid Oblivion 1
+335866	Boxed Snorkel
+335867	Dual Tone
+335868	Acid Youga
+335869	Bold Bravado
+335870	Team Terada Drift Racer 1
+335871	Reinforced Tank Cap
+335872	Pro-Racer 1
+335873	American Flamer 2
+335874	Cross-Dyed Cheetah
+335875	Chepalle Spray
+335876	Bergkante Mountaineer
+335877	Continental 2
+335878	Hellrider 2
+335879	Retro Street Snowflakes
+335880	Lightweight Seat
+335881	Multispoke Rims
+335882	Sporty Ducktail
+335883	Stock Bed Cage
+335884	A/C Stripe Black Inverted
+335885	Toad Licker 2
+335886	Serpent Sponsorship 2
+335887	Includes mounts for up to four fog lights and an extra small lightbar.
+335888	Inset Classic Five Rims
+335889	Burning Flag
+335890	Zebra Print
+335891	Güffy Takeover
+335892	Racer Lines 5
+335893	Lower Fill
+335894	Two Tone Snake Line Fill 1
+335895	Get Your Rod Out
+335896	High Rider
+335897	Whiteline V
+335898	Anodized Pink
+335899	Star Spangled
+335900	White NVSpeed
+335901	Flame Lick Inverted
+335902	Police Issue Rims
+335903	Rollin' Up Right
+335904	Stripey 4
+335905	Slittari Motorbike Off-Road Tires
+335906	Rebel Rims
+335907	Dual Finned Skirts
+335908	Chicano Snakeskin
+335909	Metropolis 1
+335910	Claw-Marked Rimmers Sponsor 3
+335911	This will restore any worn vehicle parts in the engine bay to their base condition.
+335912	Bullet Shifter Head
+335913	Performance Wing
+335914	Flat Splitter
+335915	Star Shower
+335916	Gellhorn Raceway Fupo Sponsor
+335917	Litebeam Lowrider Tires
+335918	Death Bringer 1
+335919	Half Fill Variant
+335920	Camo Swamp
+335921	Sizing: 7
+335922	Anodized
+335923	500 Vintage Style 3
+335924	Cybernetik
+335925	Simple Retro Diffuser
+335926	Grease Nation Special 1
+335927	Blackout
+335928	Gellhorn Raceway Edition 2
+335929	Chubster
+335930	Factory Black
+335931	Medium Thin Lightbar
+335932	Concave Steelies
+335933	Extreme Off-Road Lift Kit
+335934	Retro Street Splitter
+335935	Artist Ahol Sniffs Glue
+335936	Fog
+335937	Classic Stripe 3
+335938	Bolt-on Canards
+335939	Dirt Track Racer 2
+335940	Twin Tall Aerials
+335941	Includes mounts for up to five spotlights and extra small and large lightbars.
+335942	Ghost Cruiser
+335943	Blood Moon Bandito
+335944	Sportsman
+335945	Rebel Rims Multispoke Rims
+335946	Western Flagship 1
+335947	Yellow Chepalle
+335948	Gellhorn Raceway Pro 3
+335949	Artist D*Face 'Shark Bait'
+335950	Camouflage
+335951	Edgeline Five Star Off-Road Rims
+335952	Ferus Pro Mudder
+335953	Drag Spoiler
+335954	Flame Lick 2
+335955	Classic Hot Rod Rims
+335956	Chopper Handlebars
+335957	Speed Flames
+335958	Segmented 1
+335959	Litebeam Sport Tires
+335960	Mojito Tempesta
+335961	Sixties Lines 2
+335962	Retro Top Fill Brown
+335963	Modern Rounded Mirrors
+335964	Stubby Rear Mudguard
+335965	Double the Spokes' Donk Rims
+335966	Coquette Striker
+335967	Cutout Splitter
+335968	Shimmer
+335969	Lowrider Split Spoke
+335970	Trimlines 1
+335971	Cifer Long
+335972	Twin Stripe Outline
+335973	Rugged Forks
+335974	Big Bomber
+335975	Team Terada Drift Racer
+335976	Dash Lines 1
+335977	Royal Sanchez
+335978	Twisted Classic Fives
+335979	Covered Forks
+335980	Donk Fill Highlights 2
+335981	Paragon Dual 3
+335982	Booty Bang Nimbus
+335983	K.G Speed Turbofan Rims
+335984	Rimbalzo Paddle Tires
+335985	Annis
+335986	Piped Sissy Bar
+335987	Road Killer 3
+335988	Modern Roof Rack
+335989	Oval Exhaust
+335990	Double Pipe Bed Cage w/ Long Supports
+335991	Armory Blue
+335992	White Chepalle
+335993	Spooner Muscle Rims
+335994	Classic Mesh Snowflakes
+335995	Serpent Sponsored 3
+335996	Maibatsu
+335997	Murdered Out
+335998	Custom Tank Cap
+335999	Includes mounts for up to four spotlights and extra small and medium lightbars.
+336000	Flat-capped Snorkel
+336001	Wired Classics
+336002	Licorice
+336003	Declasse High Voltage
+336004	Side Stripe 2
+336005	Red Flames
+336006	Short Side Steps
+336007	Twin Stripe Filled
+336008	Sixties Classic Stripes 2
+336009	Blue Sky Fade
+336010	Hawx Tires Long
+336011	Nu-Metal 3
+336012	Partytime Caddy
+336013	Alternate Patriotic Flag
+336014	Driftline 1
+336015	Fantasy Mistress
+336016	Restore Skirts
+336017	Comic Skulls
+336018	Funky Chicano 1
+336019	Two Tone Lines 4
+336020	Street Race Seats
+336021	Off-Road Front Mudguard
+336022	Two Tone Lick 1
+336023	Street Racer Stripes 5
+336024	Ziggy Lines Orange 2
+336025	Classic Street 3 Spoke
+336026	Davis Multi Crossed Wires Tri-Wing
+336027	Buckingham
+336028	Restore Front Bumper
+336029	Sizing: 18
+336030	Torero
+336031	Two-Faced 3
+336032	Hawx Off-Road Sand Tires
+336033	Imponte Sport Classic Snowflake Rims
+336034	Coquette Striker 2
+336035	Round Filter
+336036	Raked Drag Stance
+336037	Serpent Sponsorship 3
+336038	Padded Seat
+336039	Sakiyama Racing
+336040	Laced Up Full Wire Bi-Wing
+336041	Sakiyama Mesh Meister Rims
+336042	Mesa Mountaineer
+336043	Downward Facing Exhaust
+336044	Trunk Lip Spoiler
+336045	Ducktail w/ Attached Aero
+336046	Raptorade Rage 3
+336047	Classic Handguards
+336048	Aggressive Wing
+336049	Small Bore Exhaust
+336050	Överflöd
+336051	Cruiser Rear Mudguard
+336052	Tribal Takeover
+336053	Whiteline VI
+336054	Rocket Slamvan
+336055	Flat Muscle Fives
+336056	Sandking Off-Road
+336057	Klutz Off-Road Tires
+336058	Rugged Long Skid Plate
+336059	Bullion Gauntlet
+336060	Enus
+336061	Grand Heifer 3
+336062	2-Piece Classic Fives
+336063	Street Spoiler
+336064	Retro Build - Standard
+336065	Sport Hood Lights
+336066	Retro Golden Hour
+336067	Forgbilt Hidden Eight Rims
+336068	Lower Fill 5
+336069	Tri-Stripes Wide 1
+336070	Black with color lip
+336071	Snowflake Rims
+336072	Square Roof Scoop
+336073	Flamer
+336074	Imoff Racer
+336075	White Terada
+336076	Dirty Peach
+336077	Two Tone Bottom Fill 2
+336078	Continental
+336079	Rugged Rims
+336080	Forgbilt Flat Classic Sixes
+336081	Crazy Trumpets
+336082	Custom Classics
+336083	Hot Rod Build - Standard
+336084	Two Tone Splice 3
+336085	Street Deco 1
+336086	Barbed Wire Plate Frame
+336087	Race Track Flag
+336088	Cyberlines 10
+336089	Lava Flames Blue
+336090	Ink Dash 2
+336091	Custom Silencer
+336092	Vampiric
+336093	Classic Oval Mirrors
+336094	Leonida Classic Red
+336095	Vintage Outline Black
+336096	Custom Nerf Bars
+336097	Cheval Classic Rims
+336098	Imponte 80~case_lower~s~case_end~ Sport Rims
+336099	Scythe Flames
+336100	Tribal Takeover 3
+336101	22K Turned Gold
+336102	Beaded Off-Road Rims
+336103	Capped Classics
+336104	Artist Ron English
+336105	Classic Build - Standard
+336106	Simple Handguards
+336107	Engine Panels
+336108	Drag conversion with a custom paint job and dropped front suspension.
+336109	Stripey
+336110	DIY Chavos
+336111	Serpent Sponsored
+336112	Dual Exhausts
+336113	Dragonfly Volatus
+336114	Modern Bravado
+336115	Minimal Panel
+336116	Classic Canards
+336117	Experimental 1
+336118	Upwards Facing Retro Exhaust
+336119	Canis
+336120	Donk Fill 1
+336121	Cutout Muscle T Spoke
+336122	Vampiric 2
+336123	Groovy Racer
+336124	Matte Solid
+336125	Mudslinger Off-Road Rims
+336126	Stockyard Edit 2
+336127	Street Racer 2
+336128	Millionaire BMX
+336129	Lagoon
+336130	Lectro Race Track
+336131	White Hawx
+336132	10~case_lower~s~case_end~ Race Sport Rims
+336133	Panel Tone 1
+336134	Zeitgeist Racer 1
+336135	Styled Piped Retro Roof Rack
+336136	Anodized Orange
+336137	Cyberlines 2
+336138	Razor Lines 1
+336139	Split Multispoke Donk Rims
+336140	Stock Roof
+336141	Pointed Handguards
+336142	Curved Wing
+336143	Custom Front Fairing
+336144	Americana 3
+336145	Davis Multi Crossed Wires Bi-Wing
+336146	Davis Full Coverage Wires Bi-Wing
+336147	Live Fast, Drive Faster!
+336148	Cheetah R Rims
+336149	Dual Short Silencers
+336150	Retro Stripes Caramel
+336151	Pfister
+336152	Pharaoh Sanchez
+336153	Classic Spotlights X2
+336154	Race Sprocket

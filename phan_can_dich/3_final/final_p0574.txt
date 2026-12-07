@@ -1,0 +1,281 @@
+# GTA6 VIET HOA | phan final_p0574 | 274 dong | id 385839-386112
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 274 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0574_ban_dich.tsv
+# --- nhom 0x5e3cd39491d4cc8b ---
+385839	Oh fuck! What the fuck?
+385840	Yo, what the fuck? You gonna get shot doin' that shit!
+385841	Ah fuck. Yo, we got a body!
+385842	Heh, you're lucky I don't feel like fuckin' you up... Now get outta here.
+385843	Shut that fuckin' mouth!
+385844	Psh, you think this dumbass don't even know...
+385845	Yo! I think you're lost...
+385846	Shit, I dunno...
+385847	You get it now, motherfucker?
+385848	Tell that chick to keep her fuckin' mouth shut...
+385849	Ay! Don't act like you don't hear me!
+385850	Bro thinks he's hot shit...
+385851	Where they at, fuck...
+385852	Goddamn it! How'd we lose that asshole?
+385853	This about to be the biggest mistake of your life, get your ass outta here...
+385854	Yo, uh... I ain't hangin' here for this shit... I'm out...
+385855	We're done playin' around!
+385856	You confused or somethin'? I said get fuckin' lost, asshole!
+385857	Ay, that chick's back!
+# --- nhom 0x321358415737e75a ---
+385858	D-pad Left
+385859	Left Stick Left and Right
+385860	Right Stick Up and Down
+385861	Menu Button
+385862	Left Stick Down
+385863	Left Trigger
+385864	Right Stick Counterclockwise
+385865	Right Stick Up
+385866	Left Stick Up
+385867	D-pad Up / Down
+385868	Right Stick Down
+385869	B
+385870	Left Stick Clockwise
+385871	Right Stick Right
+385872	D-pad
+385873	Right Stick Clockwise
+385874	Left Stick
+385875	LS
+385876	D-pad Right
+385877	Left Stick Up and Down
+385878	D-pad Down
+385879	D-pad Up
+385880	A
+385881	Right Stick Left and Right
+385882	Right Trigger
+385883	Left Stick Left
+385884	RS
+385885	Left Stick Counterclockwise
+385886	Right Stick
+385887	Right Bumper
+385888	Left Stick Right
+385889	D-pad Left / Right
+385890	Left Bumper
+385891	Right Stick Left
+385892	Y
+# --- nhom 0x11b1ea4532837f99 ---
+385893	Find and rob the safe
+# --- nhom 0x8325c8527e022efc ---
+385894	Why don't you just fuckin' die? I'm sick a' lookin' at yo' ugly ass fa... hell, I don't even know if I can call that concoction a face!
+385895	Uh, we can see yo' dumb ass following us...
+385896	Got yo' ass, uh-huh...
+385897	You wanna be a fuckin' numbskull out here, so be it. I'm 'bout to lay my Black ass out on the beach!
+385898	Oh, my goodness... call an ambulance for that motherfucker!
+385899	Yeah, tag that ass! Uh-huh!
+385900	Hey, how 'bout I send you the Yellow Pages so you can find you some business...
+385901	Will you stop? Just leave me alone!
+385902	Well, fuck you too. Hell...
+385903	Motherfucker, this assault! I ain't did shit to you! You out here wailing on motherfuckers like a Goddamn banshee! What the hell you on?
+385904	I just passed by a casting office. They was looking for grotesque motherfuckers for a scary movie they 'bout to shoot. Go on audition. It's ya time to shine.
+385905	It's motherfuckers like you that make this world so damn ugly! Ya face, ya soul, ya hairline... it's giving ugly bitch, as the youth say. Leave people the hell alone!
+385906	Move, Goddammit!
+385907	I mean this shit, you understand?
+385908	You better back that ass up! Uh-uh!
+385909	Oh, no... I'm seeing things. I know we not 'bout to do this dumb shit again! Man, come on now...
+385910	Man, fuck this shit. I'm too old to be getting locked up behind some mess. I'm gone.
+385911	Oh, shit! Take it easy!
+385912	Welp, I'ma leave y'all to it...
+385913	My wife gon' beat the brakes off yo' ugly ass! Just you wait!
+385914	You hear me talking to you motherfucker! Answer!
+385915	I need a fly swatter for yo' ass... just buzzing around, doing stupid shit. Get the fuck out my face wit' all that!
+385916	Excuse me! I'm talking to you, fool!
+385917	Whoa, hold up now... he packing some heat...
+385918	Please, man... can't you see I'm... I'm sick a' this shit!
+385919	Ol' busted ass trick...
+385920	Mmm, how you doing, Ms. Darling?
+385921	Um, if you try hard enough, I bet you could start your own conversation with motherfuckers that actually wanna talk to yo' ass...
+385922	So, you out here gettin' it crackin', or what?
+385923	Naw, I ain't tryin' to hear all that. I'm gettin' in ya ass!
+385924	Oh, my damn goodness... Goddamn...
+385925	You need a pep talk? Why the hell you froze?
+385926	Honey, have a seat. We tired.
+385927	Alright, motherfucker, you gon' have to step to me, 'cause this don't make no damn sense...
+385928	Alright, back to it...
+385929	I've had just about enough of this shit!
+385930	Leave me the fuck alone, Goddammit!
+385931	My blood pressure rose... I can't take no more of this stupid shit! Go to hell!
+385932	Wait a Goddamn minute, now!
+385933	Now what the hell done got into yo' ass?
+385934	Ay man, wait, wait... Goddamn!
+385935	I don't know how the hell I done got stuck with the most annoying ass, buttfuck ugly mosquito in this whole damn state, but Goddammit, I'm 'bout to get in yo' ass!
+385936	Yeah, you need to find somethin' to do. Too much shit going on out here for you to be fuckin' wit us!
+385937	Why don't you knock it off?
+385938	I'll pull this damn trigger right now! What's it gon' be?
+385939	I got on my good shoes, now. If you get blood on 'em, I'ma have to get wit' you. Gon' find you some stitches.
+385940	I ain't finished wit' yo' ass yet!
+385941	Don't make me put a hurtin' on yo' ass. Move!
+385942	Fuck you, lil' bitch!
+385943	Motherfucker, you almost re-relocated my damn hip! Who the hell taught you how to walk?
+385944	I ain't fuckin' playing, now! Move!
+385945	Motherfucker, who the hell you think you are? Why you ain't got no business to tend to other than ours? You trifling, man! You just sorry!
+385946	My goodness...
+385947	You just a plumb fool, ain't you? I don't know why I even bothered...
+385948	Start some shit with us again and we gon' finish it!
+385949	What, you like my tan? I'm hot chocolate out here.
+385950	You motherfucker! Leave me the hell alone, damn!
+385951	Get yo' hands off me! You crazy?
+385952	What the... get yo' ass outta here!
+385953	What the fuck you out here doing?
+385954	Numbskull...
+385955	All these witnesses I got... you better watch yourself out here acting up, before you get caught the fuck up...
+385956	Look here, I'm not 'bout to keep arguing wit yo' dumb ass. Fuck it!
+385957	Motherfucker asking for it...
+385958	Whoa, alright now... I'm just saying my piece...
+385959	Hey, hey, what's good wit' ya?
+385960	I got too much shit on my to-do list to be out here fooling with yo' ass!
+385961	This some damn bullshit!
+385962	Oh, it must be Bump-A-Nigga Day, huh? That's what we doin' out here? Don't you ever fuckin' touch me!
+385963	Oh, hell naw. The police 'bout to come scoop yo' ass!
+385964	The Narcos game 'bout to come on, man. Fuck this shit!
+385965	You too damn old to be playing these games and losing! Tighten up!
+385966	You keep acting like you got a fuckin' problem, you not gon' like our solution. Get the hell on away from us!
+385967	A hard head make a soft ass. I done already dealt wit' you motherfucker, and I promise you don't want me to follow up!
+385968	Mm-hmm, you just can't help but to look dumb. It's in ya nature! Shouldn't a' even wasted my breath...
+385969	You can kiss my Black ass right after I eat me a bean and cheese burrito, motherfucker.
+385970	I got a motherfuckin' size 16 shoe, bitch. What that mean for yo' asshole?
+385971	Mmm, well it's 'bout that time, ain't it? Cleave's is calling my name...
+385972	Ah! Motherfucker, you tryin' to fight?
+385973	Not too sure 'bout that...
+385974	You done thinking you bad? You tired?
+385975	That's the problem with the world today. Y'all take everything too damn serious...
+385976	I don't even know how to work that thing anyway...
+385977	Yes, sirree!
+385978	Yo, yo, what's goin' on!
+385979	Get on away from us!
+385980	You need to find you somebody to connect the damn dots for yo' ass, 'cause you struggling!
+385981	Okay, places to go and people to see, I get it...
+385982	This don't make no damn sense. I'm done!
+385983	Get yo' stupid ass down from there!
+385984	Lord have mercy, you real dumb...
+385985	Ooh, that wasn't bad at all. What else you got?
+385986	Just get yo' sea creature looking ass outta my face!
+385987	You must think you real bad, out here talking all that shit, but you ain't never met a motherfucker like me. I'ma get wit' you! You ain't nothing but a dry ass pussy!
+385988	That young lady got a gun.... Y'all better watch out...
+385989	Now, what in the hell was that?
+385990	Get to moving, motherfucker! Out!
+385991	Why don't you go on and take yo' ass back to Mama Goat and Daddy Goat on the Goddamn farm you was raised on...
+385992	I said get the fuck down, Goddammit!
+385993	Step yo' sniveling ass out the car!
+385994	Get off that damn car. You crazy?
+385995	Hey, you mind helping me knock some sense into this numbskull over here?
+385996	Save it, motherfucker!
+385997	Don't even waste your time. They hopeless and it's Mai Tai o'clock...
+385998	You looking a little lost there. You know where you at?
+385999	Shit... I woke up from a diabetic coma looking better than that. Y'all don't put no effort into nothing nowadays!
+386000	Goddammit, you see I'm old as hell! Just let me be, please, not again...
+386001	And if I catch yo' ass running around doin' tomfoolery again, it's gon' be a real fuckin' problem!
+386002	Come let me spin that big ass globe you call a head so I can pick my next vacation destination, bitch ass bitch!
+386003	Motherfucker, do you have any sense at all?
+386004	Damn! I hope you got a couple licks in...
+386005	I don't keep nothing on me but my Goddamn Basix rewards card, motherfucker. Stop following me!
+386006	You lucky you a lil' bit cute, else I woulda cussed yo' ass a lil' bit more!
+386007	Motherfucker, you outside yo' mind?
+386008	How you doing? Good to see ya.
+386009	Who the hell... Get yo' ass outta here!
+386010	Okay, baby. Now you take care of yourself, you hear?
+386011	Grow some balls! You walkin' round with them two lil' peas in a funky ass pod... Just grow up!
+386012	We don't want no more damn trouble with yo' ass. Just leave us be!
+386013	Get yo' ass on! Drive!
+386014	Whatever, man. Hell...
+386015	Motherfucker, I'll call the cops and it's a wrap on all this shit! Keep on!
+386016	Man, I'm not fuckin' playing now. Get outta here! The hell?
+386017	Wh... Mm-hmm, ain't too fun when the rabbit got the gun now, is it?
+386018	We just gon' get out ya hair real quick...
+386019	Check that out over there...
+386020	No, I'm done with you, you hear? Take yo' ass back to whatever gutter you slithered out from!
+386021	Oh, hell... Godammit... I told you, didn't I?
+386022	Mm-hmm, all these folks out here can see yo' ass ain't a damn bit of nothing. You just embarrassing yourself!
+386023	What the hell you want? Damn! I ain't even got my dick pill on me so I know I ain't fuck ya bitch! What?
+386024	Ow, shit! The hell is yo' problem?
+386025	Uh-uh, you not 'bout to be out here doing all a' that!
+386026	Man, get yo' hands off me...
+386027	Quit messing with that man!
+386028	You talking to me? Speak up, hell.
+386029	Ooh, you think you bad, huh? Keep it up, get stomped...
+386030	Next time, just tell me the Goddamn hourly rate! Skip all this extra shit...
+386031	Wait a minute, now...
+386032	I'm so sick of yo' shit! I'm out!
+386033	Are you outta your damn mind?
+386034	Go find you a lil' sneaky link like the young people say. Occupy ya time, damn...
+386035	Alright now, you stay safe out here...
+386036	Just go on back up to Witch Mountain where you belong...
+386037	Alright, now. Damn! That's enough! Go on...
+386038	Motherfucker, yo' knees bad? Hurry up and get the hell on!
+386039	Go on and try me if you want to. Get dropped...
+386040	We see yo' ass again, we taking it to the floor, motherfucker!
+386041	You one dumb ass motherfucker, you know that? Somebody gon kick yo' ass one of these days...
+386042	Oh, I know you not walking away without motherfuckin' apologizing Goddammit!
+386043	Quit touching on me!
+386044	I already done told you to get on somewhere. So why don't you just get the hell on...
+386045	Don't be out here puttin' ya hands on women, now...
+386046	Now, you know you need to gone and find some damn business for yourself. Idle hands be the devil's playground, mm-hmm...
+386047	Well, I guess we just 'bout to have a standoff then, bitch. 'Cause I ain't scared of you, motherfucker...
+386048	I ain't playin' wit' you, stop!
+386049	I'm just 'bout to ignore yo' ass. That's what the hell I'm 'bout to do...
+386050	Argh, shit! You on some other shit!
+386051	Now, why y'all wanna be out here scrappin' when you could gettin' some real action?
+386052	Right on, thank you.
+386053	We got shit to do, alright? Thank you kindly.
+386054	Yeah, we outta here, okay?
+386055	Now I already got hypertension. You wanna follow me to the grave, that's on you, dumb ass motherfucker.
+386056	You making me regret my decision, motherfucker...
+386057	Learn how to have a good time! Quit all that frowning!
+386058	We don't know you, motherfucker, and we don't want to. Go find your own damn friends, lonely bitch!
+386059	Whoa! Hey, now... go on and put that up. We tryin' to have a good day today...
+386060	Whoa... watch out there...
+386061	Don't! Please, please, I'm begging you, okay?
+386062	Lord have mercy. Let me get to my damn massage...
+386063	Would you just go the hell away?
+386064	What the hell is yo' Goddamn malfunction, motherfucker?
+386065	Fuck you, too, and ya fat ass mama!
+386066	Move the hell out my way, Goddammit!
+386067	What kinda bonehead motherfucker we got here?
+386068	Goddammit, are you fucking crazy? Why would you... I'ma fuck you up!
+386069	Yeah, we a lil' behind schedule, so...
+386070	Mmm, you might need to drink you some water...
+386071	You need to learn you some damn manners, woman. I'll give you some lessons for free. Call me...
+386072	That's the problem with motherfuckers today? Ain't got no sense of Goddamn direction. Well, you can't have mine! Fuck off!
+386073	I'ma just get my Black ass up outta here. How's that?
+386074	You need to back yo' ass up...
+386075	I'm just enjoying myself, you know? Taking it easy!
+386076	Don't fuck with me today. I'm warning you...
+386077	That's a Goddamn rental! What the fuck are you doing?
+386078	Mmm, 'kay...
+386079	Don't kill me, please! I just got out here, man... I ain't been on a vacation ever! How you gon' kill me on my first one? Don't do it! My wife gon' be mad as hell!
+386080	Ooh-wee, that's a clean ride!
+386081	911? It's some things going down over here y'all might wanna come take a look at, just saying...
+386082	Motherfucker, if you done made me lose this ho's number...
+386083	Motherfucker, you got some damn nerve givin me attitude while you out here looking tore up. I mean, look at yourself! You Goddamn pitiful!
+386084	Okay... I might got some years on me, but I'm still here for a reason. Don't test me.
+386085	You not about to be out here fuckin' with my damn companions, now. Let's get serious.
+386086	You Goddamn right...
+386087	Uh, the fuck you just say to me?
+386088	The hell? Bitch, I do the slapping 'round here!
+386089	Motherfucker, wait a minute... that's my car!
+386090	Cops gon' handle yo' ass, and I'm gon' go try me one of them espresso martinis. Sayonara!
+386091	Thinking you hot shit in them clothes... You can't dress, motherfucker! Not like me!
+386092	Watch where the hell you going!
+386093	Damn jackass...
+386094	Agh! Why you do that?
+386095	Why the hell you out here dripping on everybody's feet? Dry off, motherfucker!
+386096	Why everybody always in such a damn rush?
+386097	Mmm, alright...
+386098	Sit down, bitch!
+386099	You ain't got no damn sense at all. Fuck it!
+386100	You ain't 'bout a damn bit of nothing! Let me get the hell on...
+386101	Naw, I talk, you listen, motherfucker! That's how this thing gon' go, you hear me?
+386102	Motherfucker, what you tryin' to do? 'Cause I'm damn sick of yo' shit!
+386103	Motherfucker, you need to go on back to Mars. Earth is now closed for business...
+386104	You bet not be back there following me...
+386105	Alright, move yo' ass on off the road. Now...
+386106	Absolutely, yeah, yeah...
+386107	Lost they damn mind...
+386108	I don't know if I can do that...
+386109	Oh, uh... you need something?
+386110	Lil' too close there. Back up off me, thank you kindly.
+386111	Look, I took a mixology class today... I can whip you up a Mai Tai with the lil' foam on top, and we can talk about whatever the hell you got going on...
+386112	And I don't wanna see yo' nutty ass 'round here again!

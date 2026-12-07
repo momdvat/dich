@@ -1,0 +1,361 @@
+# GTA6 VIET HOA | phan story_p0616 | 350 dong | id 194779-195129
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0616_ban_dich.tsv
+# --- nhom 0x5c5e4067ea3e38c6 ---
+194779	And he'll hook us up?
+194780	Damn right. I scored a 5.2 on the physical.
+194781	The car! The car!
+194782	Nah, his time's up. Got a sweet deal. Man's a celebrity now.
+194783	You wanna get arrested today?
+194784	Well, someone's having a bad day...
+194785	Hey, someone's having a worse day than us for once...
+194786	All units! Possible suspect has been spotted!
+194787	Do not move until my command, do not engage until my command.
+194788	Okay, we gotta go check in. Captain's pissed. We'll come back and take the bags down to evidence in a minute.
+194789	I'm not at liberty to comment on an ongoing investigation...
+194790	Sir, I need you to maintain your distance.
+194791	Whoa, the Joe Laurino?
+194792	SWAT moving in.
+194793	Hey, no. Excuse me. No public access.
+194794	Alright, ma'am, I'm gonna need you to maintain your distance.
+194795	Nope. Now move along.
+194796	You two, stay here.
+194797	You guys sure you can handle all this standing around?
+194798	Okay, eyes on the second floor! Eyes on the perimeter!
+194799	What are you thinking... Inspect one of those new Lampadatis? I think we might need to check the, er, weight distribution on one of those...
+194800	Okay, I'll be on my way.
+194801	Perimeter secure. SWAT's in position.
+194802	Cute. You wanna walk that attitude someplace else?
+194803	Nobody gets in. Nobody comes out. If the suspect comes back, I want this asshole in cuffs or a body bag, got it?
+194804	Think we could?
+194805	Joe. Joe Laurino.
+194806	Huh, lot of cops.
+194807	Hey, man, you stand around doing nothing real good...
+194808	Okay, I'm gonna need you to keep back, keep your distance, no phones please.
+194809	Hm. Alright. Get everything else in the cars. I'll write it up.
+194810	You reckon SWAT took the money?
+194811	Hold your positions!
+# --- nhom 0xa1e9ab5ac052d037 ---
+194812	Let us see you again!
+194813	In Spanish: 'Ey! Man down!
+194814	In Spanish: Shit... shit... shit!
+194815	In Spanish: Fuck, man. They better not touch my shit I left in there.
+194816	I told you get off!
+194817	In Spanish: Who the fuck are you, bitch?
+194818	You not getting outta this one!
+194819	In Spanish: I need backup now!
+194820	In Spanish: This is the one! This is the one!
+194821	Eat shit.
+194822	In Spanish: Why the fuck would you do that?
+194823	In Spanish: Kill them, damn it!
+194824	In Spanish: Cover me!
+194825	In Spanish: They're gone. Fuck!
+194826	In Spanish: You got those crazy eyes, huh lady?
+194827	In Spanish: Think of your family, my friend...
+194828	In Spanish: Where's Isaac? Get him out here!
+194829	In Spanish: Why the fuck this gotta happen on my shift, man?
+194830	In Spanish: 'Ey! Doors and windows!
+194831	In Spanish: Who the fuck were they?
+194832	Let's dance, mami.
+194833	In Spanish: Wait for her to reload!
+194834	He gonna be a nugget after this!
+194835	In Spanish: No... No... I will kill you!
+194836	In Spanish: Yo! I need cover!
+194837	In Spanish: Do we know her?
+194838	In Spanish: You can't escape, puta...
+194839	In Spanish: Help! Where the fuck are you bastards?
+194840	In Spanish: You fuck with us?
+194841	Shit... What were we saying?
+194842	Count your bullets, idiot!
+194843	In Spanish: Dead! You're dead!
+194844	In Spanish: Here! Here!
+194845	Come out! Let's talk!
+194846	I want to see blood!
+194847	In Spanish: You can't handle this yourself?
+194848	Hey! Get off!
+194849	In Spanish: What's that shit?
+194850	In Spanish: The fuck is happening?
+194851	We go, we go right now, huh?
+194852	In Spanish: What the fuck is going on?
+194853	What you doing now?
+194854	Get his eyes! The eyes!
+194855	In Spanish: I can't get them!
+194856	~sl:0:3.35~In Spanish: I can't believe you guys can eat those shitty burgers...~sl:0.05~Right after I bite one I have to run for the toilet...
+194857	In Spanish: Keep looking! Damn it!
+194858	In Spanish: There! Take up your positions! Now!
+194859	In Spanish: He's getting away! Let's go!
+194860	In Spanish: 'Ey get outta there!
+194861	In Spanish: You check over there yet?
+194862	In Spanish: 'Ey! Close in on them!
+194863	You made a big mistake, perra!
+194864	In Spanish: My head... shit...
+194865	In Spanish: Where the fuck did these guys come from?
+194866	In Spanish: Who your money on?
+194867	In Spanish: They're here somewhere...
+194868	In Spanish: They got the stuff!
+# --- nhom 0xc4a4e4319cd89872 ---
+194869	Oh, he looks just like you! Totally!
+194870	You know what, I will take a drag.
+194871	You can keep that if you want to, do you want it?
+194872	Hey, don't put it all on you. Shit's hard.
+194873	No, I'm-I'm good.
+194874	Okay. Take care.
+194875	Can I see him before I go?
+# --- nhom 0x34a3628b339032dc ---
+194876	No, sorry, I can't... not right now.
+194877	Oh uh, hi, hi there.
+194878	This area is clearly off-limits...
+194879	No! Who do you think I am?
+194880	Mm-hmm. This is exactly why I only work at places with bulletproof glass.
+194881	Sorry, if you want to murder me you're going to have to try a little bit harder.
+194882	Sure, it's fine.
+194883	Would you just listen?
+194884	Ah! No! I'm outta here!
+194885	Sure, sure, okay, I'm cooperating.
+194886	Ah I mean it! Let go! Stop!
+194887	Uh, do we know each other?
+194888	Hey, hey, I will, okay! I will!
+194889	~sl:0:1.08~Help!~sl:0.8:1.1~Please!~sl:0.57:2.03~I need medical help!~sl:1.45:2.75~None of that holistic bullshit either!~sl:0.43~I need real doctors and real drugs!
+194890	Appreciate your business!
+194891	Excuse me! You can't be there.
+194892	I'm too old and sexy for a job like this.
+194893	Why? Why, why, why?
+194894	Hm... okay?
+194895	Um... yeah, yeah.
+194896	I'm a mature woman and I won't take this treatment... I'm leaving.
+194897	I'm not an animal in a zoo... back up.
+194898	How about I call the cops, huh?
+194899	I'm perimenopausal you... you jerk! I'm going as fast as I can!
+194900	Oh my God, oh my God! Stop! Stop it! Let go!
+194901	Vermin.
+194902	Oh no, oh my gosh... okay! Go ahead! Let's not do anything violent!
+194903	Would you just... just piss off!
+194904	Go to hell you... you demon!
+194905	Ack! Did that just happen?
+194906	Ah take that!
+# --- nhom 0xe60ab5c2bdc5154c ---
+194907	Ah... Fuck... Fuck, fuck, fuck... Argh...
+194908	Hurry! We ain't got all day!
+194909	Agh! What the hell?
+194910	~sl:6.71~Got it.
+194911	You're mine!
+194912	Sock 'em!
+194913	Wait! Let's wait here... Make 'em come to us.
+194914	This is bull. I'm over it.
+194915	I'll make you put that down!
+194916	Okay, that's fun.
+194917	Aw hell no!
+194918	Oh, aw, what the fuck?
+194919	~sl:0:1.11~What do you want, huh?~sl:2.01~What the hell do you want?
+194920	Is this some sort of suicide pact?
+194921	You see him?
+194922	What now... What happened?
+194923	I can't breathe!
+194924	Turn the fuck around!
+194925	Closer!
+194926	Come on. Time's up...
+194927	Oh fuck! We've been hit!
+194928	Go after them!
+194929	No, no, no! Shoot the tires!
+194930	We got somebody in here!
+194931	We ain't out of the woods yet...
+194932	The hell are we shooting?
+194933	Get it?
+194934	Oh don't run!
+194935	Oh shit! Get off!
+194936	Goddamn it... If you're gonna kill me, kill me!
+194937	Shit, anyways...
+194938	Mouth shut!
+194939	Good! Get her done!
+194940	Gah! No! Nuh-uh!
+194941	Dumb fuck...
+194942	Y'all, on me!
+194943	Aw no! Fuck off!
+194944	You got a gun, use it!
+194945	Hey! Private property!
+194946	Get off your ass and look!
+194947	What? Guh... Huh?
+194948	Die already!
+194949	There they is!
+194950	How many of these assholes are there?
+194951	Are we doin' this?
+194952	Keep 'em away from it all!
+194953	We got you, dumbass!
+194954	We ain't done, pussy!
+194955	Comfy?
+194956	We gonna fuck someone up?
+194957	Back! Move back!
+194958	Shit. Never mind.
+194959	Go! Don't let him get away!
+194960	Go on, big guy!
+194961	Damn, getting serious...
+194962	Slow down. Slow!
+194963	I can't fucking move!
+194964	Ugh! Goddamn it! Ugh! It nicked me!
+194965	How long you gonna hide for?
+194966	Well shit... Grgh...
+194967	The fuck are we doin'?
+194968	That's our stuff! They got our stuff!
+194969	There! Get your ass in there!
+194970	Get in there! We got 'em!
+194971	Try me! Fuckin' try me!
+194972	Oh! You hear that?
+194973	Gah! Bullets flying!
+194974	What the fuck? Asshole...
+194975	Shut up, you fucking weasel!
+194976	You can't do it yourself?
+194977	Go for the throat!
+194978	They're close...
+194979	Here! Got somebody!
+194980	I won't ask again.
+194981	Yo, we got 'em right here!
+194982	Is he gone?
+194983	Found 'em!
+194984	Ah! The hell is wrong with you?
+194985	Hey! We ain't talking to you!
+194986	Find the sonofabitch!
+194987	Up there! The tree!
+194988	Take your time... we got the numbers, not him!
+194989	Either help me, or put me out of my fucking misery!
+194990	Get your manicured fucking hands off me!
+194991	He's mine!
+194992	You see something, you shoot.
+194993	I'm calling it. It's done.
+194994	Shit! We can't be letting people get away!
+194995	It's alright, you had a good run...
+194996	Stupid bastard!
+194997	Oh come on.
+194998	Time's up!
+194999	No one's coming for you out here, boy!
+# --- nhom 0xdb312c358e7279f1 ---
+195000	Eh, it was nothin'.
+195001	Ay, that was some good shit.
+195002	You serious? You couldn't even finish?
+195003	Well, well, well, looks like I finally got some competition.
+195004	I can't believe you won in that ride! What the hell?
+195005	I didn't know I let a quitter into the race.
+195006	Try not to make a habit out of it. It's lame.
+195007	I'm gonna get you next time!
+195008	Tsk, shut up.
+195009	Hey, yeah you didn't do too bad yourself.
+195010	Can't believe you actually beat me.
+195011	Well, shit. Guess I underestimated you.
+195012	Okay. You just keep talking.
+195013	Keep it up, you'll get that W sooner or later!
+195014	Hey, next one I'm there.
+195015	Wow, bitch! You really couldn't hang, could you?
+195016	Hey, I'm so psyched. You don't completely suck.
+195017	You did your damn thing.
+195018	Try to finish it next time. Puss.
+195019	'Cause that's what she said, bruh, later.
+195020	I can't even be mad about that! You need to teach me your ways!
+195021	Damn! You can race! That was awesome!
+195022	Bitch, please. Wait until next time.
+195023	Aw, man! C'mon! At least finish the race.
+195024	Let's see how I do on the next one.
+195025	Whew, I'm gonna have to watch out for you.
+195026	Let's see if you do better at the next one.
+195027	Thanks. Next time then.
+195028	Ay, not too bad.
+195029	You guys are alright. That was fun.
+195030	Next time you guys are racin', I'm there.
+195031	Damn... last place...
+195032	Aww, you're just sayin' that.
+195033	Next time I know what to expect.
+195034	Yeah, I liked that.
+195035	I'm sure you'll get better the more you race. That's what happened to me.
+195036	Hell yeah, that was legit.
+195037	Count me in on the next one.
+195038	When you showed up in that piece of shit, I for sure thought you'd come in last.
+195039	You know, I try.
+195040	Damn, baby. What the fuck was that?
+195041	Better luck next time, huh.
+195042	Hey, the course suited me.
+195043	Mm-mm-mm. That last place hurt don't it?
+195044	Wow. I'm low key pissed you still won in that heap of shit.
+195045	Yeah, don't worry. I'll get you next time.
+195046	Man, what you got under that hood?
+195047	Get used to it.
+195048	Okay. Next time, baby.
+195049	Aw, man! Hey, don't let last place discourage you!
+195050	You're not gonna beat me in that tin can again.
+195051	We'll see what happens next time.
+195052	Must be having a good day.
+195053	You're mine, next race, babe.
+195054	Oh, don't worry. I'll get the next one.
+195055	Ay, c'mon. That was just a warm up.
+195056	Hey! You remind me of me when I first started!
+195057	My kinda course.
+195058	You must like kissin' all our asses.
+# --- nhom 0x5b4312352b4abf4e ---
+195059	Very well...
+195060	Oh God! Oh God please don't! I'm just a sommelier!
+195061	Ah! How dare you?
+195062	Please! I... I didn't even want to come to this shithole!
+195063	Yes. What's your point, darling?
+195064	Please! I'm... I'm not a fighter!
+195065	Piss off, you twat!
+195066	If that ruined my palate...
+195067	Stop that at once!
+195068	Oh God! Oh God...
+195070	Right. Um...
+195071	Bloody... hell...
+195072	Goodness... I'm glad that's over...
+195073	Oh, good God...
+195074	Oh, bloody hell!
+195075	Get your bloody hands off me!
+195076	Breathe, Janice... just breathe...
+195077	You twit!
+195078	It's okay... you're okay...
+195079	Bollocks!
+195080	Bloody hell.
+195081	Can we speed this along? I have more important wines to taste.
+195082	You Americans are so... free spirited.
+195083	You've completely lost it, haven't you?
+195084	Please. Please just... leave me alone...
+195085	Fucking America... fucking... Ameri... cans...
+195086	It was horrid!
+195087	Wanker...
+195088	This is why... I didn't want to... come here...
+195089	Ah... Excuse me! Excuse me!
+195090	You know what? You... have the day you deserve.
+195091	So poncy...
+195092	Right... Right.
+195093	Ugh. I don't have time for this.
+195094	Would you buzz off?
+195095	I will never!
+195096	This is why I hate coming here...
+195097	Oh God! Oh, please no!
+195098	I dunno, love. Have you tried the internet?
+195099	Ew... don't touch me!
+195100	I'm sorry. Can I help you with something?
+195101	A little close, aren't we? How about a full step back?
+195102	Shit! Oh God!
+195103	Mm, 1986... interesting...
+195104	Okay... okay, please! Please!
+195105	Okay, where were we?
+195106	Ah! Oh God!
+195107	Not on your life.
+195108	Don't kill me! Please! I don't want to die in America!
+195109	Okay, I really don't have time for this.
+195110	I've seemed to have lost my train of thought...
+195111	Careful, love.
+195112	Hm, yes? Something else?
+195113	Ugh. Never again.
+195114	Chardonnay.
+195115	Uh, I'm on a schedule. We really must get going.
+195116	Stop it, please!
+195117	Where was I...
+195118	Disgusting.
+195119	Oh, I'd have a go on that...
+195120	Arsehole!
+195121	Waste of my time.
+# --- nhom 0x779360ba5baf787b ---
+195122	Okay, Lu, you having a fuckin' episode or somethin'?
+195123	Shit, did you smoke inside? I forgot that...
+195124	The fuck you doing, Lu? I just got out!
+195125	It look like I'm fuckin' around?
+195126	Dumbass motherfucker...
+195127	Man, turn the music off... I can't think straight...
+195128	Suck a fat dick, ho!
+195129	Naw, fuck this shit. I ain't goin' back to jail for nothin'...

@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0234 | 350 dong | id 76962-77311
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0234_ban_dich.tsv
+# --- nhom 0xdbdf354de87bde10 ---
+76962	Okay, you're on your own, kid! Don't get zapped!
+76963	You're clear. Go, go!
+76964	You aiming for these?
+76965	Where you going? Stop shammin'! Catch up!
+76966	What, you leaving this all for me?
+76967	A little more! A little more.
+76968	~sl:0:2.5~You okay? You... seem a little edgy.
+76969	Yeah, I'll try and remember that.
+76970	Don't be playing around out there. That's where the plane comes down.
+76971	Yeah, no, Raul's upstairs. He told me to handle it.
+76972	~sl:0:1.04~Push 'em back!
+76973	Boy, those were some times, brother.
+76974	~sl:0:0.74~Shit.
+76975	Keep this thing moving.
+76976	Till next time, brother!
+76977	Who are you again?
+76978	Hold 'em the fuck back!
+76979	~sl:0.8~Get up on this roof here! We got the high ground!
+76980	Exactly, where are the planes? Where are the choppers, man?
+76981	You wanna drive, right?
+76982	Where you going at? Now ain't the time to jump ship, kid!
+76983	C'mon! We're almost there and these dipshits are in our way!
+76984	Hey! Exfil's this way kid!
+76985	~sl:1.01~Raul, man. Raul. He-
+76986	Now what are you doing? Load the damn crates.
+76987	we got what we could.
+76988	Watch the rear!
+76989	~tone~ [grumbling] ~tone~
+76990	Nah, nah, wrong way!
+76991	Now where you going? Stay on my ass, hombre!
+76992	Let's go, Lu...
+76993	Aw shit. More coming in!
+76994	Oh shit! More coming from the tree line!
+76995	DT's inbound! Look out!
+76996	Stop here.
+76997	Almost there! Let's didi!
+76998	What is this? You trying to be a dick?
+76999	C'mon! This a straight shot up this hill. Mind your feet!
+77000	Yeah, we'll try.
+77001	Up there! Up there!
+77002	Eyes up, eyes up! They're up there!
+77003	Oh, yeah. Of course. Fine woman.
+77004	Karim's gonna do somethin' with these charges,
+77005	He's gonna want to know this stuff's here.
+77006	Just... let me concentrate.
+77007	I'm not counting!
+77008	Oh shit, kid. You okay?
+77009	Thought I lost ya, c'mon!
+77010	Hello, we're on the clock here.
+77011	They're way too close!
+77012	C'mon baby, drive.
+77013	Yeah, let me tell him it's on.
+77014	C'mon! We gotta cut through!
+77015	Get over here.
+77016	~sl:0:0.7~I am!
+77017	No, no, back this way, follow me! Stop diddy-boppin'!
+77018	Hey! Where you going? This way!
+77019	Well, tell Brian we're gonna torch his shit for DNA.
+77020	Move up! Move up!
+77021	Listen, if Raul asked for it, it's important, he knows it's here.
+77022	~sl:0:1.63~C'mon! Up here!
+77023	Come on out here, boy, come and see me.
+77024	They're too close, Lucia!
+77025	Yeah, you keep saying that!
+77026	Damn, we gotta shake these fuckers!
+77027	Uh, Jimmy who?
+77028	Okay, great. Let's move. Hup, two, three! C'mon!
+77029	Yo, stick close Jay.
+77030	Come on, get back in here.
+77031	Turn left towards the airfield.
+77032	Yeah, she had a... hell of a stroke.~tone~ [laughs] ~tone~
+77033	Hey! Are we gonna do this, or what?
+77034	~sl:1.02~Come on, Petey. You can do this.
+77035	Inside the hangar, let's go!
+77036	~tone~ [exhales, groans] ~tone~
+77037	~sl:0:1.62~There's more on our six!
+77038	~sl:0:1.61~You know where he got this stuff?~sl:0.02~I mean... you don't wanna know, but... do you know?
+77039	Course I can. Just don't feel like it.
+77040	~sl:0:1.94~Pete! Pete! You fl-~sl:0.36:3.32~You flew him in under the radar with Donnie. Pilot Pete.~sl:0:3.36~Yeah, he's skittish at the best of times. I mean...
+77041	Yeah, hold 'em back!
+77042	Pour it on 'em!
+77043	past what you can do for him.
+77044	We're turning!
+77045	Contact! More assholes incoming!
+77046	God I love it, but it makes you hear things.
+77047	Ah, shit. More rolling in!
+77048	And he should report it stolen,
+77049	Alright, on me!
+77050	I got you! Go on!
+77051	~t~In Spanish: Slowly, slowly... okay, okay. Stop. Let's go.
+77052	Look sharp, they're inside.
+77053	Yeah, yeah, you don't have to tell me.
+77054	Thought you pussied out on me! Come on!
+77055	Back up, piss tubes!
+77056	Attagirl! Nice shot.
+77057	you understand?
+77058	I'm guessing he was a few pounds lighter back then.
+77059	~sl:0:0.8~Waste 'em!~sl:0.02~Or they'll be siccing every swinging dick in the damn IAA on us.
+77060	I said hang on!
+77061	Well, well, well, look who decided to show up. C'mon!
+77062	What you want a head pat or somethin'?
+77063	~sl:0:2.07~No, no, they'll run us down in that shitheap.~sl:0.24~Follow me, I got us an exit strategy.
+77064	How you doing, Bri?
+77065	Someone tried to bust the deal and,
+77066	We're moving up! Keep the pace!
+77067	Don't let up on 'em!
+77068	I see that!
+77069	They tooled their shit way the fuck up!
+77070	They're following!
+77071	I said not the airport!
+77072	Yeah, we could have definitely used one of those.
+77073	Where is he at?
+77074	~sl:0:4.73~Oh, don't be like that, she's beautiful, ain't she?~sl:0:1.49~~tone~ [laughs] ~tone~
+77075	Damn, they're fast!
+77076	Where you going? C'mon! Back exit! Don't get flaky on me!
+77077	We gotta lose this heat!
+77078	~sl:0:0.7~Pete?
+77079	You're gonna make some nice money with that hardware.
+77080	I got a nice little dance teacher with a condo in Capri.
+77081	Stop playing, we ain't got all day.
+77082	I mean, if Lori hears about this, God...~n~~m~Shit...
+77083	Twice!~n~~m~Twice!
+77084	Hey, Lu? Let's go!
+77085	I told ya! C'mon! Let's move!
+77086	Banking right!
+77087	~t~In Spanish: Okay, keep going...
+77088	Targets in the woods, close in on 'em!
+77089	Did I just see another one fall out?
+77090	Targets on the roof, take 'em out!
+77091	Just past this shack up here! We're close!
+77092	~sl:0:0.76~You alright?
+77093	Drop the piece! Give it up, old man!
+77094	Okay! You got eyes, boy!
+77095	You come on with me right now, let's go.
+77096	Big turn!
+77097	Raul don't give a fuck about you,
+77098	There you go! No sweat!
+77099	Behind! Watch behind!
+77100	Maybe, I'm too paranoid about this stuff. It's cocaine, Bri.
+77101	Ha! Look at that!
+77102	~sl:0:4.93~Yeah, yeah I'm on edge, my... chill has been severely disrupted,~sl:0.07:1.32~thank you for noticing.~tone~ [laughs] ~tone~
+77103	that were standing where you are.
+77104	Don't run right into 'em! On me! On me!
+77105	If you do not surrender, we will take you with force!
+77106	Up there! The roof! The roof!
+77107	Tree-line over here! This way!
+77108	"Brian"...
+77109	C'mon, kid, good shooting up here!
+77110	Don't let 'em get too close!
+77111	Raul gave you a job as a favor to me, so now I gotta pay the piper.
+77112	Hey! Where you running to?
+77113	They're headed to the back!
+77114	They ain't getting the message! Keep hitting 'em!
+77115	A bit...
+77116	I remember when the VCPD had like, ten squad cars...
+77117	Yeah, no, Raul's upstairs. He told me to handle it. Here, hold this.
+77118	I mean, she drove me crazy, but boy, was it worth the memories.
+77119	Less talk, girlie! More shooting!
+77120	~sl:0:0.7~We got this.~sl:0.56:2.49~Just tell us where to be. Me and Lu will take care of everything.
+77121	Point taken.
+77122	Sorry, boys! But we gotta get moving! We got places to be!~tone~ [laughs] ~tone~
+77123	You crazy? That's VCIA!
+77124	Easy. Easy!
+77125	You alright? You seem a little... edgy.
+77126	Yeah, I'll be fine.
+77127	Woohoo, there she is! Sayonara, assholes!
+77128	Nah, look.
+77129	Oh yeah, now we're cookin'.
+77130	What? You okay?
+77131	He's fuckin' serious. C'mon, let's go!
+77132	You got another plane! Fuck yeah, Pete!
+77133	C'mon, you're not curious?
+77134	Hey! C'mon, back up from them doors. We're going this way.
+77135	Above us! They're on the roof!
+77136	I miss that old pot head. Shit.
+77137	Got two more pulling in!
+77138	No! I'm not alright, I'm not fuckin' alright! This is bullshit!
+77139	Nah, just wanna make sure it was worth it.
+77140	Hold is open.
+77141	Night night!
+77142	Left, down that dirt path there.
+77143	Roof! Eyes up! Lay 'em down!
+77144	Sharp turn up ahead!
+77145	Little bit of advice, alright?
+77146	Yeah, so what? What do you want?
+77147	Aw, shit... you dead?
+77148	Where you going, kid? We're almost there!
+77149	~sl:0:2.28~Oh, this? This is kid stuff, man.~sl:0.14~Got it in Nicaragua. She pretty, huh?
+77150	Well, I was busy.
+77151	~sl:1.34~Yeah. I think I got it.
+77152	We'll try.
+77153	Keep 'em off our ass!
+77154	Yo. Is Raul around? We got the explosives.
+77155	What you doing? They got her pinned down!
+77156	Moving with you!
+77157	Watch your ass, kid. More coming in!
+77158	There's so fuckin' many!
+77159	Thanks, coach.
+77160	~sl:0:3.6~Well, let's just say there's only one organization~sl:0.02~putting this kind of hardware on a plane to Latin America,
+77161	Dolores was a firecracker, though.
+77162	Watch it! More assholes at the side door, you see?
+77163	Targets in sight!
+77164	The bush! C'mon! We're cutting through!
+77165	See that hanger, straight ahead? That's where we're going!
+77166	Couldn't help myself.
+77167	~sl:0:3.69~He's up there somewhere, he's been circling till we give him the go ahead.~sl:0.33~I'm gonna get him on the horn.
+77168	I wouldn't give him any more than what you're being paid for,
+77169	C'mon, through here! Through here!
+77170	They're taking cover in the rear!
+77171	~sl:0:2.78~The man's been on the run since before you were born.~sl:0:3.01~And if he don't see me waiting on that runway...
+77172	~sl:0:1.77~I dunno, they all look the same!
+77173	Goddamn. Boy can shoot!
+77174	~sl:0:0.79~Hang on.
+77175	Shit, they're cutting us off. We gotta bust through!
+77176	Goddammit! They must have had an army waiting in the wings.
+77177	~sl:0:4.37~No, ma'am, not a bit... Eh, a few years ago, maybe, but...~sl:0.39:2.09~you can't keep going on forever.~sl:0.29:1.68~You gotta know when to get out.~sl:1.02~I ever tell you about my friend Jimmy Canto?
+77178	Whatcha got there, Pete?
+77179	Get this bird on the ground.
+77180	Yeah, not happening.
+77181	we were lucky to get out with all of it...
+77182	~sl:0:4.17~Now, come on, you gotta get this back to Raul.~sl:0.44~You can drop me on the way, I gotta meet Lori.
+77183	Yeah, of course. 'Course I will.
+77184	~sl:0:2.01~Brian tell you about getting shot in the behind?~sl:0.23~And who had to haul his ass two clicks, so the Charlie didn't get him?
+77185	Park up ahead.
+77186	Trying!
+77187	~sl:0:2.16~Oh! Jesus Christ.~sl:0.71~How am I doing? Uh, this is a virgin mojito, is how I'm doing.
+77188	Turning!
+77189	Just keep shooting, they ain't running me off the road.
+77190	Get up, kid. C'mon, walk it off!
+77191	~sl:0:3.49~Don't you worry. I've been outrunning these boys, on these roads,~sl:0.08~since your pappy was in diapers.
+77192	Hell hath no fury like the IAA scorned.
+77193	Up there, on the roof! Shoot 'em!
+77194	Hey, hey, watch the front!
+77195	Drop your weapons!
+77196	Watch it! They're on our flanks!
+77197	and the Swedish women's swimming team came in?
+77198	They're in the trees! Don't let up!
+77199	Where'd he get it?
+77200	~sl:0:1.84~Woohoo! Let's go!
+77201	Hey! This ain't a day care, kid. Get back to work.
+77202	Lot of numbers here, Pete.
+77203	Get stuck in, I got you covered!
+77204	They caught up! They're on our ass, Brian!
+77205	Workin' on it!
+77206	~sl:0:1.76~Let's go, this is the finish line!~sl:0.24~You tryin' to get out of here or not?
+77207	Hey! What I tell you? Stay on me!
+77208	~sl:0:1.84~You come on with me right now, let's go.
+77209	He do this a lot?
+77210	~sl:0:0.7~Oh.
+77211	Nothin' a hot bath and a handjob won't fix.~tone~ [inhales] ~tone~
+77212	Got an exit strategy, man?
+77213	But I tell you right now,
+77214	The roof! Eyes up people, targets on the roof!
+77215	Gotta take these guys out!
+77216	Hey-hey, hey. Tell Kenny hi for me, will ya?
+77217	Woo, I saw that!
+77218	Got a rifle there. Get your body count up.
+77219	This way. Yeah, that's right. You drive.
+77220	C'mon! It's right here! What you waitin' on?
+77221	~sl:0:1.81~Serves me right. I shoulda known.~sl:0.08:3.75~A man like him won't never do nothin'... for free.
+77222	Government organization. Very secretive. Three letters in the name?
+77223	You used to work for these guys?
+77224	Head down, Pete! Head down!
+77225	Wozniak! Put down your weapon and surrender!
+77226	Stay with me!
+77227	Yeah, I can fly. Let's do it.
+77228	Hell of a team! Hell of a team.
+77229	We got multiple targets!
+77230	~sl:0:2.4~and what you're seeing here, what you're witnessing~sl:0.8:3.61~right now, is a, is a good deed coming back to~sl:0.2~sink its teeth into my pink ass.
+77231	Don't get pinned down!
+77232	I'm flankin' 'em! Fuck 'em up! Move in!
+77233	~sl:0:2.54~Damn it! Don't let 'em get in range.~sl:0.18:2.91~We got some real volatile shit back there!
+77234	~sl:0:5.21~Some fried frog legs? Or, do you just wanna get this thing done, huh?~sl:0:2.39~I-I stuck my neck out for both of you.~sl:0.09:3.28~What you're witnessin' right now is a good deed~sl:0~coming to sink its teeth into my pink ass.
+77235	There! They're taking cover in the trees!
+77236	I know how to land a plane, man!
+77237	Easy does it. Easy.
+77238	Olga, uh, Ebba, and Anya.~tone~ [laughs] ~tone~
+77239	Visual on targets!
+77240	Are you-
+77241	he don't give a shit how you got it
+77242	I know!
+77243	Bye-bye, boys!
+77244	~sl:0:2.12~Oh,~tone~ [laughing] ~tone~Jesus Christ.~sl:0.72~How am I doing? Uhh... well, this is a virgin mojito is how I'm doing.
+77245	Nope. I do not.
+77246	~sl:0.7~We got any left?
+77247	~sl:0:1.94~We're trying to hit the cars!
+77248	~sl:0:3.15~You think I wanna be sittin' out here waiting for an arms shipment?~sl:0:2.42~No siree. No siree bob.
+77249	Let's flank 'em, kid!
+77250	Lemme guess. Marauders?
+77251	You bet your ass I do, chief. Just follow me.
+77252	~sl:0.21~You doing warning shots back there? Would you hit somethin'?
+77253	Find some cover! These some mean hombres.
+77254	It's getting a little too cozy in here, man!
+77255	Focus up, got multiple targets!
+77256	Covered!
+77257	That's a lot of water up ahead.
+77258	I got a visual on 'em!
+77259	~sl:0:2.26~Damn, they got the drop on me fast this time.~sl:0.39~Modern fuckin' surveillance is spoiling all the fun!
+77260	Oof, it's heavy.
+77261	You got that?
+77262	~sl:0:1.09~Goddamn!~sl:0.16~You ain't gonna make it twenty meters in that thing. Stay on me!
+77263	Call off the fuckin' dogs, man!
+77264	They're back there, they're back there!
+77265	Don't get got. These piss tubes have ways of keeping you alive!
+77266	or what happened along the way.
+77267	Well, keep 'em out of range!
+77268	Hold up. We're getting some weird shaking over here.
+77269	She do this a lot?
+77270	~sl:0:2.26~and maybe they shoulda checked~sl:0.07~to see if he was a conscientious objector first. You get me?
+77271	~sl:1.59~Oh, fuck!
+77272	Easy. Easy...
+77273	Hey, what you doing? Get this done.
+77274	Yeah... c'mon, let's get goin'.
+77275	Damn, how many units have they got waiting on us?
+77276	~sl:0:0.76~How you doing, Bri?
+77277	Fuck these guys up!
+77278	Jesus, not that fast!
+77279	We got to go, kid!
+77280	~sl:0:2.52~Oh! I see there's... there's Jason.~sl:0~Hey, Jason. You want a cocktail? Uh...
+77281	Hold 'em off us!
+77282	You need an ice pack for that hard-on you got for me? Goddamn!
+77283	Up here! Take the high ground. Come on!
+77284	You're gonna make some nice money with that hardware.~n~~m~Yeah...
+77285	Yeah okay, man! Let's go!
+77286	Twelve o'clock! They're cutting us off.
+77287	They're taking cover in the back!
+77288	Got you now, motherfuckers!
+77289	There she goes!
+77290	Okay, good. Now, look.
+77291	Go ahead! I got you covered up here!
+77292	C'mon! Suppressing fire!
+77293	Cover me, I'm moving up!
+77294	Aw, shit! Get us out of here quick!
+77295	Wanna come see what we're using all this for?
+77296	Raul got the full order.
+77297	Wheels on ground, boy. This girl won't last much longer.
+77298	Let's go, Jay.
+77299	In the truck!
+77300	~sl:0:0.7~What's up?
+77301	Oh, shit. Might not clear it.
+77302	Pull that stick like you mean it, boy! Come on!
+77303	Let's go, Pete!
+77304	~sl:0:3.32~Oh, damn! Looks like the engine took a hit, we got smoke.~sl:0.46~You gonna have to fight it!
+77305	Back door, back door! This way!
+77306	Nah. Just wanna make sure it was worth it.
+77307	I got eyes on 'em!
+77308	~sl:1.9~~tone~ [panting] ~tone~
+77309	I'm pressing ahead!
+77310	~sl:0:0.7~C'mon...~sl:0.69~No time to wait, let's go!
+77311	Jay, c'mon!

@@ -1,0 +1,289 @@
+# GTA6 VIET HOA | phan final_p0376 | 283 dong | id 327038-327320
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 283 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0376_ban_dich.tsv
+# --- nhom 0x80224d75ae8d5331 ---
+327038	Dios mio, bro! All good? You got fucked up!
+327039	You wish I had energy for you.
+327040	We uh, have a date with some appletinis, don't we?
+327041	Si, chef!
+327042	Go away already.
+327043	Nothing? Fucking fine by me.
+327044	All my exes are cops and I will call them on your ass.
+327045	Well... catch you at the bar
+327046	Seriously! Get off the road!
+327047	Um, hello? I see you following me.
+327048	You ever read about VC cops? Good luck with that.
+327049	Yo, is this some creepy fucking game?
+327050	Yo! That's my fucking car!
+327051	Why you got to act like that though?
+327052	86 your shit, okay? Before I do it for you!
+327053	Just quit it already!
+327054	Sorry, I uh... got a family meal...
+327055	Pure jealousy, can't stand to see a VC girlie winning.
+327056	Okay. Done. From now on. Done.
+327057	Calm your tits and leave me alone!
+327058	Unbelievable! Literal scum.
+327059	We are so out of here.
+327060	You know what, I don't care. Just get the fuck out of here.
+327061	Wow, you're a real piece of shit.
+327062	Yeah! Fight! Just don't include me!
+327063	So we're in agreement? I'm in the right. And this is over.
+327064	Fuck! Is this actually happening right now?
+327065	Ooh my god...
+327066	Don't! Okay? Just... don't!
+327067	What's your damage? Seriously?
+327068	Are you high? Who the hell are you?
+327069	I really don't need this energy, okay?
+327070	In Spanish: Again? Why though?
+327071	Underfoot much?
+327072	Hi... I have pepper spray...
+327073	Let the dude live.
+327074	Okay enjoy the police sniper. In Spanish: See you later, sweetie.
+327075	Let's hit it... We're late for pupusas anyway.
+327076	Wait, do you hear that?
+327077	Can we please have a mature, face-to-face conversation?
+327078	What... you think this is cute?
+327079	You are so fucking beneath me!
+327080	Street smarts. I'm bouncing.
+327081	Pretend you never saw me, okay?
+327082	Oye! Off the car.
+327083	Another stalker... must be a day that ends in Y.
+327084	I mean, yes. Obviously. Your turn!
+327085	Ugh, losers like you literally make me sick.
+327086	Please, stay back!
+327087	We aren't friends with you!
+327088	You are literally dead to us.
+327089	Hello? I know you can hear me!
+327090	Aye, aye, aye, get your fat ass in gear already!
+327091	Hey! You ready to deal with me too?
+327092	Yo, hey, what?
+# --- nhom 0x3983bd44ce65b489 ---
+327093	Try Another Car
+327094	Picked The Wrong Car
+327095	You Suck At This
+327096	Give Me The Bag
+327097	Confront
+# --- nhom 0xcb9e1a4d499c9383 ---
+327098	Oh don't you fuckin' start that shit with me. I know you're just try'na butter me up so you can take advantage of me when my guard is down. So, what d'you want? Huh? Huh?
+327099	Okay! Nice try.
+327100	Oh, uh, do I know you?
+327101	Okay fine, fine. You don't want me? I'm fuckin' gone.
+327102	We're out. Okay? Okay. Okay.
+327103	Pff, freak.
+327104	Ugh! Leave me alone!
+327105	Hey... think hard 'bout whatcha do next.
+327106	Ugh, you're back?
+327107	Talk to you? Please.
+327108	Hey... Come back! Come the fuck back here! I'm not done with you yet! Ya piece of shit... pay attention to me!
+327109	Oh, 'kay, see ya.
+327110	Mmkay, you wanna play? Play with me.
+327111	I'm out. I'm out!
+327112	Oh, you cannot be fuckin' serious. Are you serious? You're gonna just walk away like a little bitch? Chicken shit! Bok bok! Bok bok!
+327113	Quit touchin'! Quit touchin'!
+327114	Wait, what? Fuck you, I wanted to be mad...
+327115	No. No. Just no. I'm out!
+327116	I see right fuckin' through you. You come down here looking like shit, think you can pass for a redneck? Please. You look like a used maxi-pad.
+327117	Yeah, up to my knees in bullshit, y'know?
+327118	Ugh, fuckin' finally! Y'know, I was sick of fighting my own fights like I was some ugly bitch.
+327119	Fine. You want me, you got me! You ain't shit. You ain't shit!
+327120	I'm callin' it. We gotta get the fuck out.
+327121	Yeah, we're just gonna pretend you died, so...
+327122	Wait... uh, can you see I'm busy. What do you want?
+327123	Oh that's funny. See, I'm laughin'. Ha ha.
+327124	Hey... If something happens to me, people'll know...
+327125	Fuck, you look ugly on video. I know the camera adds ten pounds but... woof!
+327126	Oh! What is this? You gonna blue-ball me, bitch?
+327127	Ugh, whatever. Whatever.
+327128	Uh, yeah, we ain't done here. You got that? So, I dunno where you think you're going, but I'm coming with. We ain't done till I say we're done.
+327129	Wow. Wow. Y'know, when I first saw you, I thought maybe you could hang. But I was fuckin' wrong.  What am I even fuckin' doing here?
+327130	You just keep comin' back, huh?
+327131	Say it again. Say that again.
+327132	I'm... I'm done here.
+327133	Fuck, please. No more.
+327134	Oh you think you look tough? Pfft. Ain't that bad.
+327135	Hey, bro. That's your business.
+327136	Hey! You gonna get that?
+327137	Y'all 'bout ready? I'm sick of being here.
+327138	Hey! Pay attention to me!
+327139	You're gettin' off easy! Hope you know that, asshole!
+327140	We're good right? We're good?
+327141	F-fuck! Fuck!
+327142	Nah, I'm done with this shit. I'm gone!
+327143	C'mon, what're you even doing?
+327144	Uh, how 'bout mindin' your own shit?
+327145	Not gonna happen, got it?
+327146	Fuck this. I didn't wanna kill you anyway. I got better shit going on.
+327147	I see you back there. Fuckin' smell you too...
+327148	God my eyes are shit. Is that... what is that?
+327149	Why don't you be a good dog and get down!
+327150	Oh, you wanna try touching me again? Huh? You wanna see if I'm fucking contagious?
+327151	You gonna leave the girl alone or do I gotta make you?
+327152	Ugh fuck off.
+327153	You think you're upsetting me? Look at all these people, I fuckin' love this shit!
+327154	What? What? What? Say something, ya dumb bitch!
+327155	Pff, Okay, nice try.
+327156	Girl, what the fuck you been huffin'?
+327157	Yeah... Alright, freak.
+327158	Okay, y'all I'm callin' it. I'm callin' it.
+327159	Aww, sit on a dick!
+327160	Y'know what? I think I'm handling it good.
+327161	Y'know, round here ain't safe for stuck up fucks like you. I'm just sayin'...
+327162	Hey c'mon... I'm too hot for this.
+327163	Oh I will call the cops on your ass.
+327164	Go back to where you fuckin' came from.
+327165	Well, shit, how ya doing?
+327166	That's right. I eat your shit for breakfast.
+327167	Yeah? Yeah? How 'bout you choke on my big fat dick?
+327168	Ow, ow, hey, sexy!
+327169	Pretty sure we ain't talkin' to you.
+327170	My ride! I just stole that shit!
+327171	Ugh! You do not touch a bitch's phone!
+327172	Get your hands off your junk and drive.
+327173	Hey! Y'all wanna show? Gather the fuck 'round. I'm here to entertain!
+327174	Bruh, I ain't saying this shit again. Beat it.
+327175	I know what you're trying, and it ain't gonna work. I'm done. I'm workin' on my fuckin' anger, so consider yourself lucky! Ugh!
+327176	Who, me? Right...
+327177	What, are you tryna kiss me or something? Get your chapped ass outta here.
+327178	Whatever. Do what you want. I don't even care.
+327179	The fuck are you looking at?
+327180	Wanna leave her alone asshole?
+327181	Oh yeah, smile! Smile! You're on camera! Wave to your friends back home. Do it, do it! Say “I deserve this!” C'mon!
+327182	Say hi to the camera, asshole.
+327183	Whatever you do... just don't... do... that.
+327184	Suck my fat dick!
+327185	Dude, what the fuck you been huffin'?
+327186	Uh? What is wrong with you?
+327187	Oh. Real cute. Real cute.
+327188	Yeah! Better run! Tell 'em I sent ya!
+327189	Yeah that's right. You really wanna take on the real America? Your stuck-up ass? Pfft, the internet's gonna eat this shit up.
+327190	Oh, you just love the attention don't you? Well too fucking  bad. There's one center of attention round here, and right now you're pissing her off.
+327191	Whoa, shit. Whoa, shit. I didn't... I've never... help?
+327192	Fuck the fuck off, okay?
+327193	And now you're not even gonna say shit? After all that? Fuck, you really are a pussy.
+327194	You fuckin' joking? What did you say?
+327195	What the fuck is this? Get off my car.
+327196	You're really bad at stalking. We see you, bitch!
+327197	Yeah, you can't handle me. I'm too fuckin' much! Can't handle shit!
+327198	Heh. Okay.
+327199	I'm sick and fuckin' tired of you stuck-up shits coming into my town! Treatin' us like we're in a goddamn zoo! I swear to God, I'mma throw my shit at you any fuckin' second now!
+327200	Hey! Hey! Don't ignore me.
+327201	C'mon! C'mon! Ugh, you ain't no fun at all.
+327202	Welp. I'mma call it. See ya 'round?
+327203	Fuck! What was that?
+327204	Y-yeah! That's right! I'm fuckin' loaded!
+327205	That's right! That's right! Don't come back!
+327206	Don't try me! Don't!
+327207	Yeah, still fuckin' drives, bitch!
+327208	Move... your fucking... ass!
+327209	Thought you were so tough, huh? Dumbass.
+327210	Hey! Hey! Stop scratchin' your ass and help me!
+327211	What? What? You want something?
+327212	Are you fuckin' serious? This is my only ride right now!
+327213	~sl:0:2.61~You see this? People like you...~sl:0.05:4.23~I bet you think the problem's gun violence, don't ya? You pussy.~sl:0.11:5.19~Well guess what? I'd rather get shot in the fuckin' cooch~sl:0.05~than put up with assholes like you!
+327214	You asshole! You wait till I tell the fuckin' cops.
+327215	Hey! Quit fuckin' around!
+327216	Hey, gimme back my shit!
+327217	The fuck is wrong with you? Comin' to my town, fuckin' with my friends?
+327218	The hell are you up to? I see you. I fuckin' see you! Following me around like some sad fucking puppy. Well, I'm fuckin' allergic to dogs, and I'm allergic to bullshit. Fuck off!
+327219	You're one of those liberal creepy crawlies, aren't you? Aren't you?
+327220	Mm! Love watchin' you walk away!
+327221	I'm sick of this shit. You think you can push me around? Yeah right. Guess what, bitch? I push right back. Just don't fuckin' push me again. My arms are real tired.
+327222	Jesus, what do you want from me?
+327223	I look like someone you know? She better be hot.
+327224	~sl:0:1.84~Oh I've heard about this shit.~sl:0.22:2.79~Liberals following perfectly good American women,~sl:0.08:1.8~then the second we let our guard down,~sl:0:5.14~pick a wedgy out of our ass, you swoop in and traffic us to shit.~sl:0.12~Well, I'm on to you!
+327225	Why are you doing this? Leave me be!
+327226	No, what the fuck is wrong with you?
+327227	What do you want from us, huh? You selling something? You want us to buy your stupid little cookies or some shit?
+327228	Back the fuck away from us.
+327229	Whoa! Shit, shit, shit, shit!
+327230	Show 'em what I taught ya! Yeah!
+327231	C'mon y'all. I wanted to show you that thing... over there...
+327232	I know your kind. You think you're better than me? Huh? You think you're fuckin' better than me?
+327233	I am done with your shit. I'm done! Go sit on a rusty nail and get ass tetanus. Fuckin' tetanus ass-asshole.
+327234	Use your fuckin' skull!
+327235	I don't get you.
+327236	You are askin' for trouble, you know that?
+327237	Hey sexy! I'm kiddin', you look like real shit.
+327238	And look at that, I'm sick of your shit!
+327239	What the fuck? What the fuck? Get off!
+327240	Oh my God. My fucking God...
+327241	Stuck-up piece of shit.
+327242	You're real fuckin' creepy. Got nothin' behind the eyes, I'm onto you. Bet you're drinkin' the fluoride water, just like the government wants. Well, fuck you. I get my water from the ground.
+327243	You're fuckin' weird, you know that?
+327244	Hey, hey. Don't make this shit weird.
+327245	I'm sick of you stuck up fucks tryna turn my home into San Andreas. We don't got your fuckin' sushi. We don't got your fuckin' needle exchanges. This is real America, bitch! It's dirty needles all the way down.
+327246	C'mon! You're gonna be one ugly piece of roadkill!
+327247	Oh shit! They ain't walkin that off...
+327248	No, uh-uh! No one fucks with one of mine!
+327249	Oh just get the fuck out of here. I don't give a shit...
+327250	You try'na slow me down?
+327251	You look like shit! And I should know, 'cause I always look like shit!
+327252	And how 'bout you just get the fuck away from me?
+327253	Whatever. Whatever. You ain't worth the titty sweat.
+327254	Uh, you tryna start something?
+327255	That the best you got? Yeah well you know what that wasn't shit. That was a fuckin' love-tap.
+327256	Nice. Real nice. Get your sorry ass down.
+327257	Nah, you don't get to do that. I say when this ends.
+327258	Fuck. Why can't you... give it a... rest... I need to sit down.
+327259	Yeah, and what about you? Asshole...
+327260	You shittin' me right now?
+327261	Oh fuck no. We ain't doin' this again.
+327262	Oh man, take a look at this fuckstick. Wow.
+327263	Hey! I know that shit was deliberate! You want my attention? Well you fuckin' got it!
+327264	Oh. Did it sound like I was joking? Get your filthy fuckin' hands off me!
+327265	C'mon. C'mon. You don't wanna do this. You don't!
+327266	Blah, blah, blah, blah. Don't talk while I'm talkin' if you don't got shit to say.
+327267	Whatever. Fuck you. Fuck this.
+327268	Whoa... fuck, bro! That ain't fair!
+327269	This is fucking dumb as shit!
+327270	Fuck! Fuckin', ow! Why would you do that?
+327271	You good, bro? You fuckin' good?
+327272	That's it. I don't gotta deal with your shit! I ain't dealing with your shit!
+327273	Ugh, who let the hooker in?
+327274	What the hell crawled up your ass and died?
+327275	Who the fuck taught you to go 'round acting like this? Huh? 'Cause if I was your mama, I'd fuckin' kill myself.
+327276	Alright. Alright. I don't let pussies like you walk on me. You try it! You try it and see what happens!
+327277	Pfft... I'm sorry, I'm sorry. I shouldn't laugh but... look at that sorry fuck.
+327278	Yeah not now.
+327279	Yeah. Fuck you.
+327280	Bro! You want something?
+327281	Hey, c'mon. We don't got a problem here.
+327282	Uh huh, later...
+327283	Hey, some fucker's here harassing us. Are you gonna let that shit slide?
+327284	Swing left! My left! No, no uh... Your left!
+327285	You stuck-up fucks are all the same, you know that? You all got that stupid smug look on your face. God, I want to punch it.
+327286	Okay, enough. I don't gotta take this shit.
+327287	I don't need this shit. I don't! I don't!
+327288	Okay. Okay. Was getting too many fuckin' calls anyway...
+327289	Okay, you got somethin' to say, stop actin' the fool and just say it. But you won't. You're too much of a pussy. Pussy on the rag piece of shit.
+327290	Hey, hey, hey, hey. What?
+327291	Hey! If you're gonna start shit, start it right!
+327292	Fine. I don't hang around with pussy-ass kids. You're getting what you want. Congratu-fucking-lations.
+327293	They're comin' for you. They're comin'.
+327294	Quit takin' so long!
+327295	Leave us fuckin' alone. C'mon. Please!
+327296	You gone mute now? Huh? Ugh, you're even worse when you're quiet.
+327297	Hey... Didn't I tell you to leave my shit alone? Fuck! You really wanna do this again?
+327298	Yeah. You look scared. Don't try that shit again.
+327299	You ain't my problem. I'mma let the cops finish you off.
+327300	Okay, freak. You learn your lesson?
+327301	Do that one more time, bitch. Do that one more time.
+327302	You get in a fight with a possum or something?
+327303	Nine-one-one? I'm being attacked. I'm an American and I'm being attached.
+327304	I sure as hell know you ain't s'posed to be here. What you try'na traffic me?
+327305	You think you're better than me, don't you? 'Cause you come from a “city” and you got “all your injections. Well, that don't mean shit! I'll bite you, bitch! Ain't no vaccination from me!
+327306	Bro, you don't come into our town and pull that shit. Walk away now, 'kay?
+327307	Cut that shit out, bro.
+327308	Okay whatever.
+327309	Count your ass fuckin' lucky. I was this close.
+327310	That fuckin' hurt! Like, ow! Not cool! You wait till my boyfriend hears about this!
+327311	Hey... You hear that?
+327312	Just go away! Just... just... Just go.
+327313	You fuckin' touching me? You fuckin' touching me?
+327314	Are you fuckin' serious? You wanna get hit?
+327315	Fuck! Why are you doing this?
+327316	Fine! Fine! You win!
+327317	Okay, I don't fuck with brain cases, and you are one creepy piece of work.
+327318	Can't talk, huh? You stuck-up fucks are all the same. All talk until you come face to face with a real woman. I knew you couldn't handle me, from the second I saw you.
+327319	Can you just stop? Jesus Christ.
+327320	Are you try'na die?

@@ -1,0 +1,360 @@
+# GTA6 VIET HOA | phan final_p0619 | 350 dong | id 401000-401349
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0619_ban_dich.tsv
+# --- nhom 0xcff5231eb05b8d65 ---
+401000	I won't be castrated!
+401001	Step aside, babygirl, grandpa's got this.
+401002	Damn, you hurt?
+401003	Noo! You'll pay, I'll kill you!
+401004	Screw this mess...
+401005	Run, ya morons! I got this!
+401006	I'll field dress ya nose to taint, try me!
+401007	Mm-hmm, yup.
+401008	I'm retired, all I do is work on my swing!
+401009	Ugh, quit tailing me!
+401010	Turn around if you know what's good for ya.
+401011	Hey, I'm just a bystander...
+401012	Go away, scumbag.
+401013	Deadbeat...
+401014	What's your game, pal?
+401015	Hey! Don't fuck around in Watson Bay.
+401016	Hey, hey, what's with the fucking guff?
+401017	What's mine is mine!
+401018	Fuck is your problem, kid?0301_AI_Main
+401019	What gives him the right? Huh?
+401020	Hey! The shit was that?
+401021	Well thanks, pal.
+401022	Bug off, kid.
+401023	Think again, ya little punk!
+401024	Piss the fuck off.
+401025	Fuck it. Your stupidity is bad for my blood pressure.
+401026	Scram! Go on, git!
+401027	Keep blowing that smoke up my butt and see what happens! Wait and see, wise ass!
+401028	You deep state? Whatever happened to civil fucking liberties?
+401029	Move, fuck face!
+401030	Back down, kid. I ain't gentle.
+401031	C'mere, what's the worst that happens?
+401032	C'mon, let's clear out.
+401033	Move your butt!
+401034	Nice piece!
+401035	Do me a favor, when I shoot you, try not to soil my floor.
+401036	Leave us alone, kid.
+401037	What-n-hell do you want?
+401038	Truer words, pal.
+401039	I'm gonna fucking skedaddle....
+401040	Fuckin kids! Just... listen, goddammit, or I'm about to lose it!
+401041	Whoa, hell you think you are? Big mistake, punk!
+401042	Quit wasting our time!
+401043	You better watch your butt! I'll be back!
+401044	No, no screw you, asshole.
+401045	Ugly mug.
+401046	Screw it, not gonna let this son-bitch walk all over me.
+401047	This is over, goddammit.
+401048	Drive already!
+401049	Alright, let's have it out.
+401050	Run... run away, punk.
+401051	Get your butt off my property!
+401052	Congrats, you caught me you son of a bitch.
+401053	Die in a ditch.
+401054	We gonna let these punks... these amateurs, mess with us?
+401055	Back down, ya hear?
+401056	You better not be deep state, following me!
+401057	You want to spend the rest of your days shitting into a bag?
+401058	Bye, kid.
+401059	Suck my fucking...penis!
+401060	You learnt your lesson?
+401061	What rock did you crawl out from under?
+401062	Calling my shot! Your fucking skull!
+401063	Hey yeah, need a hand here... some punk-ass-bitch broke in...
+401064	Hey! Scram!
+401065	Fucking lame brain!
+401066	Tell God I say “fuck you too”!
+401067	I fight my own battles, pal.
+401068	Cut, it out you son of a bitch!
+401069	How bout this?
+401070	Fucking Christ!
+401071	You buy that at Guns Aplenty, buddy?
+401072	Jerk-off!
+401073	Run, greenhorn!
+401074	I'll put you to sleep!
+401075	Hey, do you know this ingrate?
+401076	You'll regret that.
+401077	Turn tail. Go on.
+401078	Fucking dunce.
+401079	Whoa, woah, wait your turn.
+401080	Oh, go drink bleach.
+401081	Ohh boy, they ain't never gonna find your body, I swear...
+401082	Screw you too!
+401083	Crazy pussy right there.
+401084	You wanna start something?
+401085	Take it easy now...
+401086	Private conversation, pal.
+401087	Make your move! Let's tango!
+401088	Think you're hot shit, don't ya?
+401089	Limp dick ingrate...
+401090	You Fucking tree hugger!
+401091	Have at it.
+401092	Argh! My nose!
+# --- nhom 0xc20cf164d95c4af0 ---
+401093	Leave now! You're done here!
+401094	I need that put away, right now...
+401095	Drop the target!
+401096	Hey! Stop! Turn this thing around right now!
+401097	You got nowhere to go! Stand down, now!
+401098	Hey, you! You're trespassing on military property, you need to leave!
+401099	Move up! Let's get them!
+401100	Military personnel only. You gotta leave...
+401101	I have eyes on our targets!
+401102	That's government property! Do not let them leave!
+401103	You need to leave now! Go!
+401104	Don't you move, civilian!
+401105	Oh shit, target's here, target's here!
+401106	This is your final warning, stop the vehicle!
+401107	Ay! Ay! Over here!
+401108	What the... grenade!
+401109	Hey! That is a restricted area! Leave now!
+401110	Not gonna say something? Braindead civvies.
+401111	Keep moving! Authorized military personnel only!
+401112	Okay, we're done. Leave now and I won't detain you.
+401113	Uh-uh, can't be doin' that!
+401114	Don't move! I will not hesitate to engage!
+401115	Can't talk, gotta focus...
+401116	Gun! Threat is armed!
+401117	When I speak, you listen. Understood, civilian?
+401118	We got a fire here!
+401119	No one cares what you think, civilian.
+401120	Whoa, you just crossed a line...
+401121	Lock it down! No one gets out until we secure the area!
+401122	Do as you're told, civilian!
+401123	Think they were testing us? Maybe should've detained them just to be safe...
+401124	You want something from us? You're not supposed to be here.
+401125	Don't give them an angle...
+401126	Target's in sight!
+401127	Move the vehicle! Move the vehicle now!
+401128	May have visual on target, stand by...
+# --- nhom 0x6d5a043fb3752c38 ---
+401129	Yes, sure!
+401130	I'm good, I like it here.
+401131	Hello, my friend!
+401132	Okay, I'll see you.
+401133	Okay, hi.
+# --- nhom 0x39189eb5ac14fb58 ---
+401134	Speak to the ~o~racer~s~
+401135	You are about to abandon the challenge. Return to the challenge area.
+401136	Beat the lap time of 1 minute
+401137	Go to ~o~Beau~s~
+401138	Follow the ~o~Track Marshal~s~
+401139	Choose a ~o~vehicle~s~ and get in
+401140	Drive onto the ~o~race track~s~
+401141	Time Trial
+401142	Head to the paddock area to join a race ~1b~
+401143	Wait for ~o~Beau~s~
+401144	Return to the ~o~pit lane~s~
+401145	Beau
+401146	Go to the ~o~start line~s~
+# --- nhom 0x3b6210a41dd0c64e ---
+401147	Nola Clothing Store
+401148	Meet the ~o~Crowex dealer~s~
+401149	Follow ~o~KD~s~
+401150	Fight the dealer and his backup
+401151	Park by the ~o~valet~s~
+401152	Crowex Dealer
+401153	Go to ~o~Doigt d'Or~s~
+401154	Door Buzzer
+401155	Cruda Parking Lot
+401156	Go to ~o~Nola~s~
+401157	The dealer's car was destroyed.
+401158	Reconvene with ~o~Dre'Quan~s~
+401159	Accompany ~o~Dre'Quan~s~
+401160	Buy one of the ~o~outfits~s~
+401161	Doigt d'Or
+401162	Go to the Cruda ~o~parking lot~s~
+# --- nhom 0x401c8aeaad6432c9 ---
+401163	Take Lucia to the ~o~community center~s~
+401164	Community Center
+# --- nhom 0xfc9766283f49b998 ---
+401165	In Spanish: Sup girl?
+401166	You're lucky I'm in a good mood.
+401167	You wanna follow a bitch, you gotta be less obvious.
+401168	I'm done with your mosquito vampire shit. I'm outta here.
+401169	No, you back off, my girl!
+401170	No. Don't start.
+401171	You tryna scare us, papi? Try harder...
+401172	You're gonna get down from that car right now.
+401173	Okay! Still think you're fucking tough?
+401174	Hey! He's had enough!
+401175	And now you don't hear me? Good fucking try.
+401176	Hey! Hey! We can figure this out.
+401177	You want the fucking cops involved? I'll call them, no problem.
+401178	Leave that girl alone. You wanna fight a woman, I'm right here.
+401179	You think we're joking?
+401180	Come on. Don't be stupid!
+401181	In Spanish: Hey! Can you help me out here?
+401182	In Spanish: Pff. Cunt.
+401183	'Ey, we all gotta survive, I didn't see nothing...
+401184	Who raised you? Get down, right fucking now.
+401185	Is that? Fuck, get over here! I found 'em!
+401186	No, no, no, fuck you.
+401187	You're fucking stupid, huh?
+401188	Argh! Fuck! You just broke my fucking nose!
+401189	In Spanish: The fuck you say to me?
+401190	You don't scare me. I'm gone.
+401191	Last chance. Not joking.
+401192	Do you need it in English? Move, asshole!
+401193	I hope the cops shoot you!
+401194	Hey, you don't fuck with one of mine.
+401195	Hand it over. I want it all. C'mon.
+401196	In Spanish: The fuck are you doing here?
+401197	You sure? You wanna do this?
+401198	Mami, you gotta chill out.
+401199	'Ey, 'ey, 'ey. I don't wanna kill no one. Chill!
+401200	Pick it up. Now.
+401201	Try saying that again.
+401202	Ey, you sick? You stupid? Why you actin' like this?
+401203	I'm not going down for this shit. Good fucking luck with the cops.
+401204	Oh you think you're tough, huh?
+401205	See, this is why I don't talk to men.
+401206	Mira, we're done here. You can thank me tomorrow when you wake up not dead.
+401207	This fucking anormal.
+401208	You lookin' to get fucked up or something?
+401209	You really gonna pretend you don't owe me three grand? Get your ass back here!
+401210	Oy'!
+401211	Hey, I won't be a problem. Just don't try anything.
+401212	Hmph. It's kinda cute when you try this hard.
+401213	'Ey, my ear's been super waxy lately. You hear that too?
+401214	Not fucking cool!
+401215	Keep touching me, you end up in the fucking ground.
+401216	You seriously not learned your lesson yet?
+401217	Do it or beat it. Your call.
+401218	In Spanish: I am this fucking close, asshole.
+401219	In Spanish: Nuh-uh. You're coming with me.
+401220	Mami, looking nice! Looking clean!
+401221	In Spanish: Asshole! Move!
+401222	What the fuck? Aren't you tired?
+401223	In Spanish: Naive son of a bitch.
+401224	Leave us be! In Spanish: Fuck this shit!
+401225	Hey. You wanna join the conversation, you better have something real fuckin' good to say.
+401226	Again with this shit.
+401227	Yeah hello. I need a cop down here. Now.
+401228	You got a fuckin' brain tumor? Move!
+401229	I'll rip your fucking dick off!
+401230	Beautiful car, beautiful woman. You're the whole package, mami.
+401231	Oh you think you're tough, huh? I think you look like a pussy.
+401232	Give me one more fucking reason...
+401233	Fine... You want me? You got me.
+401234	Mm-hmm, bye.
+401235	Are you out of your fucking mind, my phone!
+401236	You're done with us. In Spanish: Understand?
+401237	This is my fucking grandma's, asshole!
+401238	Papi, you have to be stupid or something, huh?
+401239	Yeah! How's that?
+401240	Hey! I'll break every fucking finger!
+401241	Hey, idiota! Get down.
+401242	You want a real fight? Right here!
+401243	I dunno who you think we are... just leave us alone!
+401244	Why don't you calm down before you make a big mistake...
+401245	In Spanish: 'Ey... Cut that shit out.
+401246	I almost feel bad for you. Almost.
+401247	In Spanish: Whatever, that asshole can't understand us. Can you, asshole?
+401248	Fuck! What the hell is wrong with you? Kill me or don't!
+401249	Uh? We don't know each other.
+401250	In Spanish: 'Ey, shut up.
+401251	Oh... you look like shit.
+401252	If you don't get the fuck out, you're dead. Go!
+401253	Trying so hard. For what?
+401254	If you're gonna hang around like that, you better pay us...
+401255	Dios mio... What the fuck was that about?
+401256	In Spanish: Hey asshole, you like what you see?
+401257	In Spanish: You know. Just busy as shit.
+401258	Hey, I said no dogs.
+401259	Hello? You gonna fuckin' talk to me, or am I gonna have to make you listen?
+401260	In Spanish: How's that taste?
+401261	What now, uh?
+401262	So sorry... Fuck off.
+401263	Oh my God, your face. I could eat that shit for every meal.
+401264	Yeah, you learn your lesson?
+401265	In Spanish: No English. No.
+401266	'Ey, don't be stupid with that thing.
+401267	Pff, right...
+401268	Dios mio... I gotta, like, make better choices.
+401269	Hey, don't go that way.
+401270	Are you trying to get killed?
+401271	Kinda in the middle of something here!
+401272	You want a fucking hole in your head?
+401273	No, I'm not doing this. I got a thing about fighting weak guys.
+401274	Mami, you could be a model, or something. Like, for new cars, not even used!
+401275	Do I look like I need help?
+401276	Come on bitch, I'm waiting!
+401277	Oh, that's real funny. Ever heard this one? “I'm gonna fucking kill you”.
+401278	You're fucking easy.
+401279	In Spanish: Out! Get out!
+401280	Where'd you get that gun? She's gorgeous.
+401281	Oh okay, you're ugly and stupid.
+401282	Again? Are you lost? You need someone to call your fucking parents?
+401283	'Ey, I got a thing. I'll see ya.
+401284	'Ey! You think I don't have a gun?
+401285	Whoa, you fucking serious?
+401286	Hey, I don't wanna be involved, got it?
+401287	Hey, you wanna talk, you gotta speak up.
+401288	In Spanish: Hey listen. Listen!
+401289	Yeah, I'm sure some people think you're real scary.
+401290	Do I look interested?
+401291	You're a pussy!
+401292	Say that shit again?
+401293	Swear to God, if you're still following me next time I turn around...
+401294	In Spanish: Look at this asshole.
+401295	Bah, I'm not going back to jail for you, fuck this
+401296	Hey, hey, we're good, we're good.
+401297	What? Whatever, just get out of my face...
+401298	What the hell, are you crazy?
+401299	Do you know what you're doing? You have any fucking idea?
+401300	The fuck was that? The fuck you do?
+401301	Jesus! Not fair!
+401302	Bitch has no idea...
+401303	In Spanish: Surprised? Dumbass.
+401304	Eh, bye.
+401305	You done yet? Why don't you fuck off home.
+401306	Damn, okay, I won't talk to you again.
+401307	Get your head out of your ass!
+401308	Tch, like I care.
+401309	What are you, a little girl?
+401310	Oh you're stupid stupid.
+401311	No! You serious? No!
+401312	Bitch, you wanna go?
+401313	That's right. Stay shut up.
+401314	In Spanish: This day will not end.
+401315	No. No. For your sake, I'm leaving.
+401316	Hey, hey! You don't ignore me.
+401317	Hey! Look at me. I'm done being nice.
+401318	'Ey! What'd I do?
+401319	Eat my fat ass.
+401320	Suddenly you can't say shit, huh? Whatever.
+401321	Pfft, Enough of your shit!
+401322	Back off now, I won't kill you.
+401323	Hey, fuck you. I'm not doing this.
+401324	If you can't be a man, I fucking will.
+401325	No, no, no, you go fuck with someone else
+401326	You think you're untouchable, huh?
+401327	Y'know what? Fine, I'm not even looking at you. In Spanish: Piece of shit...
+401328	Careful where you drive that thing. It's so nice, I kinda wanna steal it myself.
+401329	Step. Back.
+401330	C'mon. I'm havin' a good day, you're havin' a good day. You don't wanna be stupid.
+401331	Turn around. Before we lose our shit.
+401332	Yeah, yeah... me too asshole, so what now?
+401333	Don't try with me.
+401334	Okay, papi, I see you.
+401335	Fuck you. You'd be lucky if I kicked your ass.
+401336	Yeah you're fucking scared of me. In Spanish: Coward!
+401337	Fuck you. Get your ass down from the car so I can fuck you up!
+401338	Whatever this creepy shit is, you better cut it out
+401339	I'm done with this shit. Vámonos.
+401340	Whatever. Waste of space, waste of time.
+401341	Don't even start.
+401342	Okay how are you not dead?
+401343	How about I rip your dick off and feed it to a fucking bird.
+401344	In Spanish: Now pick that up, pussy.
+401345	Hey, this shit's anonymous, right? Cool. Send cops. Thanks.
+401346	Yeah, you fucked up today.
+401347	Oh, sorry, was that for me?
+401348	Ay, can we not do this again?
+401349	Okay. Okay. I see. You're just a little bitch.

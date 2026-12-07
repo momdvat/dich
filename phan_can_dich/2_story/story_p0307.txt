@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan story_p0307 | 350 dong | id 99794-100143
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0307_ban_dich.tsv
+# --- nhom 0xf28faff0e033e25a ---
+99794	You've been in here way too long
+99795	~sl:0:0.78~It's a...~sl:0.41~it's not a bad idea.
+99796	Babe, we're done. Let's move!
+99797	You're right, breakfast is on me.
+99798	Clock's running, babe.
+99799	My God, how long are these fuckers gonna chase us? Shit!
+99800	Come to me, let's go!
+99801	Okay, got it.
+99802	No, yeah, a-absolutely.
+99803	Come on, you drive.
+99804	C'mon, let's just get out.
+99805	Yeah, I got this.
+99806	Cops are on us, Jay! We just gotta go!
+99807	I mean, one time is hard enough.
+99808	A lot of motherfuckers have tried to kill us for this shit,
+99809	I was just getting started.
+99810	~sl:0:1.4~Babe, we gotta go, come on!
+99811	You got tacos?
+99812	No, of course.
+99813	First, we have to stay alive.
+99814	You call the cops, tough guy?
+99815	We need to get out of here!
+99816	Let's go, man!
+99817	Yeah, and I hope I didn't wake y'all.
+99818	~sl:0:0.8~Keep it moving!~sl:0.2:0.96~Shit...
+99819	I need you in this, Lu, you got it?~n~~m~Sure...
+99820	Don't you fuckin' move!~n~~m~Yo, yo, whatever you say, lady!
+99821	~sl:0.28~Times running out, let's go!
+99822	Stay calm!
+99823	Now come on, get up.
+99824	Done, I'll take it.
+99825	Want to hit a bunch, huh?
+99826	Uh, maybe let's not stick around?
+99827	Yeah, what we were expecting.
+99828	And I know that I can trust you.
+99829	Come on, show it to me. How much we get?
+99830	~sl:0:2.88~and stick up every shitty little place with a cash register~sl:0.02~in this shitty little town.
+99831	Hey, we leave when we're done! C'mon.
+99832	What, done already?
+99833	Right, hold on. You okay?
+99834	Hey, come back, we're not done!
+99835	off of our back.
+99836	No, I don't know, it wasn't me.
+99837	Don't leave, we're not done!
+99838	Well, they sound like dicks.
+99839	No foolin', no hesitating.
+99840	Oh, it was just a liquor store, assholes!
+99841	Where does she work again?
+99842	~sl:0:1.46~Jay, I think...~sl:0.94~I think that's it.
+99843	~sl:0:0.92~Do you want to get shot?~sl:0.64~Back down.
+99844	We gotta get out. Stay low. I'll cover.
+99845	~sl:0:1.92~You got to take control of the situation.~sl:0.58~Not give anyone in that room a choice about how it's gonna go down.
+99846	on my Libra energy and all.
+99847	You-
+99848	I still can't get over this being the best car you could find.
+99849	Can we go now?
+99850	Fuck me. Fuck me.
+99851	~sl:0:1.38~It's Leonida, baby.~sl:0.24:2.13~Everybody thinks they're Jack fuckin' Howitzer.
+99852	We gotta go, c'mon.
+99853	You hear those sirens? We should go.
+99854	Don't hurt me!
+99855	I don't know. You count it.
+99856	~sl:0:1.25~Or, or...~sl:0.24:3.11~I've been thinking, forget all that for the time being.~sl:0.13~You and me take what we got,
+99857	Hey, what are you doing?~n~~m~Go for it.
+99858	I'll cover, watch your head!
+99859	we deserve to get paid.~n~~m~Uh-huh.
+99860	Trust?
+99861	You got any fucking sense, stay down!
+99862	Whatever is on this thing is worth a lot of fucking money.
+99863	We were in a hurry, weren't we?
+99864	The only way we're gonna get through this
+99865	C'mon. Don't get distracted.
+99866	Yeah, uh... It ain't my fault she dug
+99867	You heard the lady, nobody move!
+99868	Hey, uh, you still using the laptop?
+99869	We're wasting time here. Let's go!
+99870	Now, where you wanna hit next?
+99871	Hey, let's do what we came to do.
+99872	Even with all your new friends?
+99873	Sure?
+99874	~tone~ [sarcastic laugh] ~tone~
+99875	Come out and drive!
+99876	You are lucky I didn't shoot you.
+99877	So... is that a yes, or a no?
+99878	I'm not scared of you, I'll blast a hole in your fucking head.
+99879	Get down! Show me your hands!
+99880	~sl:0:1.31~They got a gunstore around here?~sl:0.38:2.15~One where we could, you know, put stuff on layaway.
+99881	Baby, this has been a long time comin'.
+99882	Yeah, thanks. I guess.
+99883	Look, you can have all the best intentions in the world, but at the end of the day it's dirty work, unpredictable.
+99884	Gonna stay low! Cover me!
+99885	We know it's encrypted.
+99886	You know, if Cal were here, he- he'd know exactly what to do.
+99887	And after what we went through,
+99888	Shit. What'd they do?
+99889	~sl:0:1.64~Get over there. Come on! Go!~sl:1.35:0.82~Go!
+99890	~sl:0:1~Gotta say...~sl:0.53~I'm kinda getting used to this ride.
+99891	You mean someone like you?
+99892	Look what the law chased in...
+99893	might involve some running.
+99894	is by sticking together, being a team.
+99895	I think we're okay.
+99896	Hands! Or you'll be spitting teeth in those waffles, bitch.
+99897	Time! We should get out!
+99898	Can't go around being nice about it.
+99899	Don't you even fuckin' think about it.
+99900	~sl:0:1.55~Acquaintances!~sl:0.34~But yeah, I made some contacts.
+99901	I don't think we should stick around here anymore, Jay.
+99902	then we gotta get our boy back.
+99903	Get out here, you're driving!
+99904	Just take the money, it's yours.
+99905	It's how I know we got opportunities here, Jay.
+99906	Tell me they deserved it.
+99907	What? You got that psychic's name
+99908	Yeah, we need to leave!
+99909	a soda.
+99910	I got you covered, stay low!
+99911	Yeah, you know, a hot tattooed chick with a grudge to bear.
+99912	~sl:0:1.64~Babe, look in the register.
+99913	Give me some cover. I'm making a run.
+99914	Don't think we're cut out for this, Lu.
+99915	~sl:0:2.69~Look, if it's between you and some asshole I've never met,~sl:0.16~I'm choosing you every time.
+99916	You still in this?
+99917	Do what he said!~n~~m~Alright!
+99918	What-what's going on? I didn't-
+99919	Come on, man, you know the drill.
+99920	Fuck you, I ain't givin' you shit.
+99921	Next, we gotta get these motherfuckers
+99922	This is a robbery, do everything we say and nobody'll get hurt!
+99923	That's it, we're out. C'mon.
+99924	~sl:0:1.84~It's lucky we didn't run into any bikers.~sl:0.37~They'd be after us, too.
+99925	Jay, come on, it's just us. Let's move.
+99926	Let's get out of here! C'mon!
+99927	Keep coming to me!
+99928	and then pop!
+99929	Unless?
+99930	but I know we have to try.
+99931	Waffles.
+99932	There's still time, c'mon.
+99933	So... what you think, baby?
+99934	Yes, I am.
+99935	~sl:0:2.34~Wow, okay!~sl:0.21~Perks of having you up on your feet again, I guess?
+99936	It's a tattoo gun.
+99937	Those sirens? Fuck!
+99938	Put down some cover. I'm coming out.
+99939	We getting it on, bro?
+99940	Hey, c'mon! Get back. We're doing this.
+99941	at least now we might know why.
+99942	Opportunities? Okay, I'll bite.
+99943	~sl:2.78~I've done it for less.
+99944	tattooed on you?
+99945	We're done. We're leaving.
+99946	Honestly?
+99947	Dirty, dope fiendin' bums!
+99948	Got kinda heavy, back there.
+99949	Get down!~n~~m~Watch out!
+99950	Unless...
+99951	Hey! Empty the fucking registers!~n~~m~Okay, okay!
+99952	Sirens. We should move.
+99953	But that's just all hypothetical, isn't it?
+99954	~tone~[grunts] ~tone~
+99955	~sl:0:1.42~This is your hometown, isn't it?~sl:0.03~Got somewhere we can hide out?
+99956	You, in there. Open up.
+99957	Don't take off the mask, they got cameras!
+99958	who would know how to get me real paid.
+99959	Hey, c'mon, we still in this?
+99960	All that... for a Hank's Waffles.
+99961	~sl:0:0.98~Yep.~sl:0~We'll save the sports cars for your midlife crisis. Dick.
+99962	Oh, really. Is that how it'd go down?
+99963	So, we still don't know shit?
+99964	~sl:0:0.83~That a problem?
+99965	~sl:1.17~Ah, shit.
+99966	Honestly, it was getting a little lonely out here.
+99967	Alright, we're out!
+99968	When you thinkin' of startin'?
+99969	Yeah, yeah we're not gonna attract any attention in this thing.
+99970	So?~n~~m~So, it's, uh...
+99971	Uh huh. Come on.
+99972	I'm not ready to go yet!
+99973	Okay. Time to leave!
+99974	I mean, God knows why they haven't already.
+99975	Sometimes you gotta be the one to hurt 'em.
+99976	There's cameras. Keep your mask on.
+99977	C'mon, back to bed, tough guy.
+99978	You. Stay. Don't move.
+99979	Stay the fuck over there!~n~~m~Alright, we're out!
+99980	Anybody looks like they wanna fuck around, we put 'em down hard and fast.
+99981	Gonna make it home in one piece.
+99982	What'd I say? In and out. We gotta move.
+99983	Babe! Hurry up!
+99984	And then...
+99985	Ambrosia's like that. Real, uh, law and order town.
+99986	You heard him!
+99987	It doesn't even matter, right?
+99988	Remember what I said. We get in, we get out.
+99989	Hey! Open the fuckin' door.
+99990	We've been in here too long! Don't get sloppy. C'mon.
+99991	Unless I can get paid what I'm owed for takin' all that shit from that man.
+99992	Waffles?
+99993	What's got into these cops?
+99994	Put the gun down!
+99995	I'm not scared of you, buddy!
+99996	We're running over!
+99997	That was...~tone~ [exhales] ~tone~
+99998	Feels good, right?
+99999	Hey, mask on! They got cameras.
+100000	We've taken too much time. Get out here!
+100001	You gonna shank me, young lady?
+100002	Worst case people panic, overreact, get hurt.
+100003	Hey! Put the fucking down!
+100004	We're almost running over.
+100005	And you owed me for some things,
+100006	Good, 'cause, you know, being on the run
+100007	The other one empties the registers.
+100008	Let me see.
+100009	Oh, it's getting better.~n~~m~Yeah.
+100010	~sl:0.29:1.4~The locals are feisty!
+100011	I'm gonna get you some breakfast.
+100012	Get back in, Jay!
+100013	That was a clean job.
+100014	Yeah. Fuck yeah! See what we got.
+100015	Oh, it's just Vicki.
+100016	We can't still be here, c'mon!
+100017	Yeah, I dunno what happened.
+100018	It'll feel better when we're home.
+100019	I would go hit up Delights.
+100020	One of us controls the crowds.
+100021	Okay! I am! I am! Just, oh... fuck!
+100022	There must be like,
+100023	There's few of them!
+100024	C'mon, we should go...
+100025	Ah, shit. Maybe next time.
+100026	Look, we just need to lose them and get back to the motel.
+100027	Then we get our boy back?
+100028	You'd go down clutching your side...
+100029	We wanna be in and out.
+100030	~sl:0:1.46~Hey, hey!~sl:0.52~~tone~ [grunting] ~tone~
+100031	Rarely is there ever such a thing as a clean stick up.
+100032	Yeah. Drugs work.
+100033	We're gonna be out of time if we don't move.
+100034	Okay, lemme see.
+100035	I don't care, I was gone a long time.
+100036	Over here, let's get out!
+100037	There's no time, we should hit the next spot.
+# --- nhom 0xe8bde0010d8024c1 ---
+100038	~t~In Spanish: he says you have snake eyes.
+100039	~t~In Spanish: Fine. We'll do it your way... for now.
+100040	~t~In Spanish: Now put on this dress for Don Antonio, he will love you in it.
+100041	~t~In Spanish: These folks aren't going to be
+100042	~t~In Spanish: Then at least let me kill Marisol.
+100043	~t~In Spanish: That man has never liked you...
+100044	~t~In Spanish: cursed even in the way they breathe!
+100045	~t~In Spanish: who went mysteriously missing.
+100046	~t~In Spanish: Never! I cannot, this land is our livelihood...
+100047	~t~In Spanish: and awakens impure desires within me.
+100048	~t~In Spanish: The twins are carbon copies anyway,
+100049	~t~In Spanish: Why is everyone so lazy today?
+100050	~t~In Spanish: I will, for if that is my destiny, then I will spread my wings.
+100051	~t~In Spanish: This photograph of the railroad...
+100052	~t~In Spanish: But, as I told my friends, I was nowhere near.
+100053	~t~In Spanish: Hello.
+100054	~t~In Spanish: Railroad... Railroad...
+100055	~t~In Spanish: What did you say?~n~~m~In Spanish: Nothing.
+100056	~t~In Spanish: You must sell us your land to make way for the railroad!
+100057	~t~In Spanish: I already tried once, but the arrow missed its mark.
+100058	~t~In Spanish: getting in the way of the new railroad...
+100059	~t~In Spanish: and this little girl's dress.
+100060	~t~In Spanish: reminds me of something I can't quite remember...
+100061	~t~In Spanish: that I'm trying to get rid of my father?
+100062	~t~In Spanish: You heard your father.
+100063	~t~In Spanish: Speaking of changing,
+100064	~t~In Spanish: Señora Doña Lucrecia...
+100065	~t~In Spanish: That way I'll be the only heir.
+100066	~t~In Spanish: Isn't it obvious, Mother,
+100067	~t~In Spanish: A plan that involves this mysterious powder...
+100068	~t~In Spanish: It's just that I've been so very unfortunate in the past,
+100069	~t~In Spanish: Or me!
+100070	~t~In Spanish: And may Auntie Pancha guide Misu Misu and Nacho, as well.
+100071	~t~In Spanish: I'm out of here.
+100072	~t~In Spanish: What the hell do you think you're doing?
+100073	~t~In Spanish: Have you forgotten he and the Chief of Police are close friends?
+100074	~t~In Spanish: Not my cousin, either!
+100075	~t~In Spanish: with the power of suggestion... and manipulation.
+100076	~t~In Spanish: Maybe from the hayloft?
+100077	~t~In Spanish: but my luck is changing!
+100078	~t~In Spanish: Listen to me carefully...
+100079	~t~In Spanish: No! Please, not my brother!
+100080	~t~In Spanish: I see you are quick at building nests, little bird...
+100081	~t~In Spanish: Where's that noise coming from?
+100082	~t~In Spanish: the Queen of Spiders,
+100083	~t~In Spanish: Yes, it belonged to Don Antonio's daughter,
+100084	~t~In Spanish: Huh... Must have been the wind.
+100085	~t~In Spanish: Donkeys, Mother! He said donkeys!
+100086	~t~In Spanish: Leave it to me...
+100087	~t~In Spanish: Don't get so worked up. I have a plan.
+100088	~t~In Spanish: You'll never inherit a thing if it looks
+100089	~t~In Spanish: No! Please, not my wife!
+100090	~t~In Spanish: I'll never forget you, Pipiriquillo, or your beautiful song.
+100091	~t~In Spanish: I never thought I'd have a roof,
+100092	~t~In Spanish: there will be no murders today.
+100093	~t~In Spanish: Isn't it a little small?
+100094	~t~In Spanish: If Marisol dies, he'll donate everything to the cow orphanage.
+100095	~t~In Spanish: She makes my blood boil,
+100096	~t~In Spanish: Perhaps I should make sure no one else tries to stop the railroad.
+100097	~t~In Spanish: Be quiet, Pipiriquillo. Be quiet.
+100098	~t~In Spanish: And why does it matter?
+100099	~t~In Spanish: or a dress that didn't smell of stables.
+100100	~t~In Spanish: But I'm beginning to hate Marisol.
+100101	~t~In Spanish: He's not my real father.
+100102	~t~In Spanish: Nonsense.
+100103	~t~In Spanish: like you murdered your father.
+100104	~t~In Spanish: Thank you for being so kind, Doña Lucrecia.
+100105	~t~In Spanish: Stop being such an impetuous brat!
+100106	~t~In Spanish: thank you for letting me stay in this house.
+100107	~t~In Spanish: here's a dress you could wear to tonight's welcoming banquet.
+# --- nhom 0x5f97fe5090231fb2 ---
+100108	At Status Auto, we make your car dreams come true
+100109	with zero down and no credit needed.
+100110	So you don't have to be rich...
+100111	to feel rich.
+100112	And feeling... is what it's all about.
+100113	Status Auto. Live life beyond.
+# --- nhom 0x93978f2dade1ef9b ---
+100114	Where you going? Come back here, Lucia!
+100115	~sl:0:0.7~Oh, yeah?
+100116	~sl:0.3:2.88~This is not- No...
+100117	Lucia, this way!
+100118	Yo, how's it going with your mom?
+100119	Do people use those anymore?
+100120	'Ey! 'Ey! Roll over the front wall.
+100121	In here, Lucia!
+100122	~sl:0~~tone~ [coughs] ~tone~Ugh! That's a smell...
+100123	I can still whoop you Lucia! Don't play with me!
+100124	Good, good Lucia!
+100125	What you doing? Stop being weird!
+100126	What a touching moment.
+100127	don't mean you can't put in some effort.
+100128	You know, Ma, it really ain't that bad.
+100129	Wow, they must feed you real well in prison, huh?~tone~ [laughs] ~tone~
+100130	I hear you, okay?
+100131	~sl:0:2.32~Gary! Um... look...~sl:0.39:2.64~I-I think you might have given me the wrong address because...
+100132	~t~~sl:1.25:1.11~In Spanish: Shit!
+100133	Winners do.
+100134	What you doing? Come on!
+100135	Come on, just step inside. Yep, over here.
+100136	Hey! Don't fuck with them! They didn't do nothing!
+100137	What you watching now, bitch?
+100138	~sl:0:1.46~Stand your ground.~sl:0~In competitive markets it is imperative, Lucita, to establish clear boundaries.
+100139	Imagination.
+100140	Thank you, Pedro! Thank you.~n~~m~You got it.
+100141	Whatever. You know, if it's good, it's good.
+100142	Y- you look good!
+100143	We- we're sorry for the noise,

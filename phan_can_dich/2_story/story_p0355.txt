@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan story_p0355 | 350 dong | id 114921-115270
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0355_ban_dich.tsv
+# --- nhom 0x96d3197688939eea ---
+114921	Toss it to Jumbo!
+114922	Oh fuck, we're gonna die...
+114923	That's it. I'm calling the cops!
+114924	Hey, buddy...
+114925	Okay, big guy, here you go...
+114926	Hey, if you don't leave, I gotta call the cops. Them's the rules, yknow.
+114927	He's got them hungry eyes today...
+114928	Aw goddammit son of a- Fine. Go take whatever you want.
+114929	Hey! Get back! You're gonna make it mad!
+114930	Holy shit! Fucking gator!
+114931	Ohh, ohh, no, no, no! Don't do that! Don't you fucking do that!
+114932	Honestly, I was kinda rooting for the gator...
+114933	Yeah, he was the best of them. The very best... Alright, thank you...
+114934	You go on and get outta here with that talk... I got shit to do.
+114935	Jumbo don't mess around, throw him a hotdog or he gonna get pissed off...
+114936	Gimme the money! Gator got his, now I get mine!
+114937	You know, he'd look great as a Perseus clutch...
+114938	Uh huh. Shit...
+114939	There you go, Jumbo!
+114940	I shoulda shot him...
+114941	Don't point that thing at me!
+114942	I accept tips, y'know.
+114943	You don't gets it! When Jumbo walks in and gives me that big ol' smile... Well, he's as friendly as folks is. Better than folks, even.
+114944	I'm not the fucking problem! Shoot the gator!
+114945	Who's a... a big boy...
+114946	Yeah, I accept tips...
+114947	Oh, I am never coming back here...
+114948	Same time tomorrow?
+114949	Is they breathing? Erm... you know, it's ehh... hard to tell...
+114950	Why the fuck are you shopping?
+114951	Hey, it's Jumbo, he's got a name.
+114952	There, you see? I told ya.
+# --- nhom 0xbb4aad25eba39f1a ---
+114953	Lousy Tenant
+114954	Shitty Tenant
+114955	Won't Tell Boobie
+# --- nhom 0x9be06b5be7154c2d ---
+114956	¡Jalabolas! Go fuck yourself and your mother!
+114957	~sl:0:3.85~Being up here in the clouds, feels like a dream come true.~sl:0~I have no one to thank but myself...
+114958	All that money spent on security, and this happens? What a waste!
+114959	In Spanish: My God.
+114960	Of all days? Of all days? Just my luck...
+114961	Enough! That is enough!
+114962	Not me! Please!
+114963	You. Drink. Now.
+114964	In Spanish: No, don't do it!
+114965	In Spanish: Cheers, people!
+114966	'Ey! Are you crazy?
+114967	Of all days, why today?
+114968	~sl:0:3.62~Ah, my head is killing me. I think the elevation is getting to me,~sl:0~or maybe it's the heat, or fucking Andrés.
+114969	In Spanish: And that's that...
+114970	Oh no! What're you doing?
+114971	I will sue you!
+114972	In Spanish: I'll spit on your mother's grave... fuck off.
+114973	I can't die here...
+114974	Despite your actions, I have an image to keep up...
+114975	In Spanish: Leave me, damn it!
+114976	Watch it, you idiot!
+# --- nhom 0x2760fa5679e8e86b ---
+114977	Look at him...
+114978	Hey, man's got his priorities...
+114979	Someone's tired...
+114980	~sl:0:1.52~~tone~ [snoring] ~tone~
+114981	Mr. Ye? Please wake up.
+114982	If you wake him, just be careful. He's... bitten staff before...
+114983	Not pathetic... Honorable...
+114984	~sl:0:2.04~~tone~ [snoring] ~tone~
+114985	Fuck off! This is what a king looks like.
+114986	Not the first time?
+114987	~sl:1.8:3.12~No, no. Hungover. No talking.~sl:0.17~~tone~ [shushes] ~tone~
+114988	Always a great night on the fourteen.
+114989	You sound kinda like that when you snore...
+114990	Ye...
+114991	~sl:0:2.77~We've spoken about this.
+114992	Nuh-uh. Hungover. No talking.
+114993	Ay, wake up.
+114994	I find him here a lot...
+114995	Err, not true. I do not snore.
+114996	I would, but Mr. Ye, he's a very special resident here and... well, he sleeps very heavily when he's... tired.
+114997	~sl:0:2.46~~tone~ [snoring] ~tone~~sl:0:3.84~Thank you, that's lovely... thank you...
+114998	~sl:1.26~~tone~ [gasps] ~tone~Apologies for the disruption.
+114999	~sl:0.66:1.39~~tone~ [snoring] ~tone~~sl:0.08:0.96~Huh, hm...
+115000	Big night, huh?
+115001	Call security on him, fuck it.
+115002	~sl:0:2.14~Mr. Ye, you can't sleep here.
+115003	He really is out...
+115004	Rather you than me.
+115005	~sl:0:2.18~Excuse me, Mr. Ye?~sl:0.71:1.17~~tone~ [clears throat] ~tone~
+115006	~sl:0:2.1~~tone~ [snoring] ~tone~
+115007	Keep it classy, bro.
+115008	~sl:0:1.02~~tone~ [snoring] ~tone~
+115009	Maybe one day we can just, y'know, pass out by the pool...
+115010	You should just kick his ass out.
+115011	Hey, yo. Wake up.
+115012	~sl:1.73:1.17~~tone~ [snoring] ~tone~
+115013	Please, just... do your best to ignore him.
+115014	Look who it is. Sleeping beauty.
+115015	~sl:0:1.75~~tone~ [snoring] ~tone~~sl:0.02:1.77~Huh? Mommy?
+115016	Not the first time, huh?
+115017	Ooh, yeah... step all over me, mommy...
+115018	~sl:0:2.25~~tone~ [snoring] ~tone~
+115019	Man...it's a pathetic sight
+115020	~sl:0:1.43~~tone~ [snoring] ~tone~~sl:2.56~Huh, hm...
+115021	Get the fuck up, man!
+115022	Aah... oof...
+115023	Too much fun, huh?
+115024	~sl:0:1.7~~tone~ [snoring] ~tone~
+115025	Little worse for wear there.
+115026	~sl:0:1.17~~tone~ [snoring] ~tone~
+115027	Mr. Ye, please!
+115028	~sl:0:2.73~~tone~ [snoring] ~tone~~sl:0.47:1.78~What-uh... tuh...
+115029	Yeah he's out...
+115030	~sl:0:1.52~~tone~ [laughs] ~tone~~sl:0.19:1.68~Yeah, yeah...
+115031	Sí, I find him here a lot...
+115032	~sl:0:1.16~~tone~ [clears throat] ~tone~~sl:0.14:1.44~Mr. Ye?
+115033	Ay! Get up!
+115034	Uh-uh... Thank you, that's lovely...
+115035	~sl:0:3.03~~tone~ [snoring] ~tone~
+115036	~sl:0:2.02~Goddammit!
+115037	~sl:0:1.73~~tone~ [snoring] ~tone~
+115038	Oh, let's not cause a scene.
+115039	It's just Mr. Ye, he's a very special resident here and... well, he sleeps very heavily when he's... tired.
+115040	~sl:0:1.81~~tone~ [snoring] ~tone~
+115041	Hey, it's a rare gift...
+115042	Rather me than you... real talkin'...
+115043	Someone's tired.
+115044	Hey, he's a light sleeper compared to you...
+115045	You had a big night?
+# --- nhom 0xbdf22d041dbb74aa ---
+115046	Welp... let's see what else we can fuck up today.
+115047	You ain't gotta do nothing crazy...
+115048	Can I put in a request? For you to change this shit?
+115049	You hit?!
+115050	Hey man, what are you fuckin' up to?
+115051	Yeah, okay asshole, whatever you say.
+115052	Aw, man... might be down for the count...
+115053	Shit! Need some cover!
+115054	Oh boy. Here comes the cavalry...
+115055	Still got a little ground to cover.
+115056	Oh, this is nice right here.
+115057	Let's catch our breath while we can.
+115058	Ah, fuck off...
+115059	There we fuckin' go!
+115060	Well here we fuckin' go!
+115061	Bring her up some. Might need the space.
+115062	Good people, cheap booze... don't get much better than that.
+115063	But uh... oh, yeah...
+115064	Bye-bye...
+115065	Let's just be cool, man, alright? Real chill, right?
+115066	Sure, right on.
+115067	Hey. Let's get movin'.
+115068	And that's how it's done!
+115069	Ah! This is it!
+115070	Damn, Jimmy Jay, goin' for the jugular!
+115071	We're on the clock, man, c'mon.
+115072	Need me some of that...
+115073	Reloadin'!
+115074	Flyin' high, baby! Flyin' high.
+115075	Is what it is.
+115076	They still got eyes on us!
+115077	Do it motherfucker!
+115078	You showin' off or tryin' to get us killed?
+115079	Whoa. Got a little mean streak in ya, huh?
+115080	What was I sayin'? Oh, right...
+115081	What the fuck are we waitin' on?
+115082	Now what were you sayin'?
+115083	Ah shit, gone and lost it.
+115084	Calm before the storm...
+115085	Well damn, baby... save me some...
+115086	Ah, you know. Got my head up in the clouds, just the way I like it.
+115087	Got cops buttin' in! Forget 'em!
+115088	Well fuck me!
+115089	Goin' down, get ready!
+115090	It's all A-okay.
+115091	Oh, hey, we're pretty low.
+115092	They gonna remember that one!
+115093	Donnie won't forget it!
+115094	We're fallin' apart, man!
+115095	Uh oh.
+115096	Mayday! Need a little help!
+115097	But uh, yeah, like I was sayin...
+115098	This gettin' outta hand...
+115099	You wanna take it there?
+115100	You mind? Tryin' to get past.
+115101	Pardon me, but what the fuck?
+115102	You gonna have to take her down a little.
+115103	Hoo-wee!
+115104	Yeah, go tie a fuckin' rope.
+115105	Hold on, what the hell?
+115106	Oh, you're never gonna live this one down.
+115107	Oh, that ain't gonna go well...
+115108	Hey, can we save the catchup for another time?
+115109	I'm kinda hurt, you got anything?
+115110	Man... we're in deep...
+115111	Think we shook 'em off.
+115112	I don't see shit, you see anything?
+115113	What the hell are we doin'?
+115114	Shit, hey, happens to the best of us.
+115115	Want some more? I got plenty!
+115116	Uh, okay... I could probably use the exercise.
+115117	Whoa, oh, 'ey! Easy there, 'ey! Let's not get too outta hand.
+115118	Push that throttle. We gotta get in line for that interception like Maleek Rivers.
+115119	Whoa, what you doin'?
+115120	~sl:0:3.32~Wish ol' Uncle Sam would let me borrow a tank.~sl:0.05:3.05~Take a lady friend for the ride of her life.~sl:0.08~Know what I mean?
+115121	So what you got goin' on?
+115122	That it? You done now?
+115123	See ya, manito.
+115124	Alright, c'mon. Joke's over. You can stop now.
+115125	Woo! Made it out the storm, baby!
+115126	Uh, later man, I'm a little occupado.
+115127	Here! Take it!
+115128	So uh, back to what I was sayin'...
+115129	My knight in shinin' armor.
+115130	Whoopsie.
+115131	Shit, tank's empty!
+115132	Whoa, hold on...
+115133	Chase that motherfucker down!
+115134	Hey, you gotta stay focused, or we're fucked!
+115135	Go, go, just run!
+115136	Can I get a little breathin' room?
+115137	Whoa, this bird's delicate!
+115138	Woah... Hey, the hell?
+115139	Gimme a sec, loadin' up!
+115140	Well fuck me, went and learned yourself a thing or two, did ya?
+115141	Hey, you two. Where y'all been? Makin' the beast with two backs?
+115142	Fuck it, I got better shit to do.
+115143	The fuck is this, a layover?
+115144	But anyway...
+115145	Ohh, man...
+115146	We're kickin' it up!
+115147	Look like you need this.
+115148	The fuck is goin' on with you, man?
+115149	I'm runnin' low!
+115150	~sl:0:3.1~Wonder when it's gonna be my time to knock somebody up,~sl:0.06:2.18~have a little Donnie runnin' around...~sl:0.55:2.38~Uh-uh, pull-out game's too strong, bitch!~sl:0.09~It's a curse and a blessing.
+115151	Why ya callin' me?
+115152	But, uh... anyway...
+115153	Fuck, I'm all out!
+115154	Lo siento, friendo, kinda busy.
+115155	Ain't no breaks around here baby, it's all overtime.
+115156	You gotta pull it together.
+115157	Let's see what's goin' on...
+115158	What you stop for?
+115159	Hang in there, hold on!
+115160	Here. You ain't lookin too good.
+115161	Lucia. The hell you doin'?
+115162	You fuckin' blind?
+115163	Don't say I didn't warn you, motherfucker!
+115164	You just don't know when to quit.
+115165	Ain't done yet!
+115166	Is this what we really gonna do?
+115167	Oh, sorry friend, can't talk right now.
+115168	You're a grade A piece a shit!
+115169	Lookie, look at that smoke show... Jason's been holdin' out on us!
+115170	Take her up a little bit, give her some breathin' room.
+115171	'Ey, as much as I'd love to shoot the shit, gotta handle a lil' somethin' somethin'.
+115172	Burn a little fuel, baby!
+115173	I can't keep this up...
+115174	What the fuck has got into you?
+115175	I beg your finest fuckin' pardon?
+115176	Hold on, now...
+115177	Hmm, I can kill some time...
+115178	We're up a little too high.
+115179	You all good? Somethin' you need?
+115180	Oop, sorry, my bad.
+115181	We gotta move it out!
+115182	Uh, what are we doin'?
+115183	Fire it up. We ain't done yet.
+115184	How's things on your end?
+115185	I take back what I said, cause what the fuck was that.
+115186	Now we're cruisin'.
+115187	Can't stay here!
+115188	Don't you go dyin' on me, motherfucker!
+115189	Motherfucker's runnin'!
+115190	What you got, bitch?
+115191	Hey! You can't be fallin' apart now, man!
+115192	Let's speed this up, we got things to do!
+115193	Uh, maybe some other time, man.
+115194	Why you tryin' to come around here and make a mess?
+115195	~sl:0:4.06~If you ask me, flyin' a plane ain't too different from pleasin' a woman.~sl:0.1~You just gotta aim for that centerline and ease on down.
+115196	We're draggin' this motherfucler out too long!
+115197	C'mon, you kiddin' me?
+115198	The hell you callin' me for?
+115199	So what's goin' on, manito, you been good?
+115200	You know what the hell you're doin'?
+115201	Goin' up a little high, don't ya think?
+115202	More incomin'.
+115203	You good, man? Drunk already?
+115204	Help! Help! Don't let me die here!
+115205	Oh, fuck! We gotta go!
+115206	Aw, this ain't good...
+115207	What ya playin' for? C'mon.
+115208	Little traffic jam.
+115209	Hold on, you recordin' me?
+115210	Ugh... Good Lord...
+115211	Don't, no, no, no...
+115212	Listen to this baby purr. She was built for this shit.
+115213	Whoa, whoa, watch out!
+115214	Just sit still!
+115215	Hey, hey, it don't have to be this way... just... hold on...
+115216	Hey... this ain't a good time to start losin' it.
+115217	Fuck y'all!
+115218	Hey, what the fuck you doin'?
+115219	Any weather's flyin' weather when you got the skills. That's what I say.
+115220	Oh... you all good then? Okay.
+115221	You gotta watch out!
+115222	Hope y'all are up to no good.
+115223	But uh, back to what I was sayin'...
+115224	Aw, man. Cut that one kinda close.
+115225	Oh shit, how's it goin'?
+115226	Alright then. You take care.
+115227	Here. Lock and load.
+115228	Grateful.
+115229	Where the hell you tryin' to go?
+115230	Alright, man...
+115231	Real up close and personal.
+115232	This is fucked...
+115233	Let's do it then!
+115234	~sl:0:3.44~You know what kinda tail I could nab in that uniform? Woo!~sl:0.06~Them Army wives wouldn't stand a chance.
+115235	That is a dangerous game you're playin'...
+115236	You got some kinda problem?
+115237	How 'bout we listen to somethin', so I can just mellow out?
+115238	Whoa-oh! Let's get it done!
+115239	Ow! Fucker got me!
+115240	This ain't no time to sit around.
+115241	~sl:0:4.92~Only thing that can make this better is a little señorita...~sl:0.09~or an abuela, I ain't picky.
+115242	Don't fuck this up!
+115243	Easy, now.
+115244	Agh... might be in a little trouble...
+115245	You're up early or up late. Either way, I'm almost impressed.
+115246	Later, 'tater.
+115247	Alright, well, back to what you were sayin'.
+115248	That'll do it!
+115249	Ain't no goin' back!
+115250	What kinda shit you tryin' to pull?
+115251	What's cooking?
+115252	You mind turnin' that off? Think I had enough.
+115253	Oh shit! Almost had me there for a second...
+115254	Throw somethin' on, DJ. Surprise me. I'm in no mood for talkin'.
+115255	Uhh... what?
+115256	We can't afford to fuck this up, man.
+115257	Try it, motherfucker!
+115258	Let's clean this up!
+115259	Uh, this ain't the right way.
+115260	The fuck d'you do that for?
+115261	They couldn't've picked a better time to fuck us raw?
+115262	Night's just gettin' started, baby!
+115263	Any day now, c'mon. I need to get the fuck out.
+115264	What's up, J-dog.
+115265	Oh hell we're gettin' shot at! Serpentine baby, let's go!
+115266	Stop for a sec, hold up.
+115267	We got cops on the way!
+115268	I owe ya one!
+115269	Things been alright so far?
+115270	We need to get outta here man, V1 rotate.

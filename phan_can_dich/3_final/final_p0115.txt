@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan final_p0115 | 350 dong | id 242434-242783
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0115_ban_dich.tsv
+# --- nhom 0x1a405a73e00372a4 ---
+242434	Okay, good... you stay right there.
+242435	'Ey! You can't be there!
+242436	Don't make us come get you!
+242437	I need you to take a step back.
+242438	I told you go to, so go! Come on!
+242439	'Ey, c'mon, now... we got better shit goin' on, right? Uh-huh, you do your thing, I'ma go do mine...
+242440	Put up those hands! Paws? Paws!
+242441	Dispatch... I'm over it...
+242442	Goddamn it! Dispatch, this motherfucker running!
+242443	You gonna move for me?
+242444	This ticket's for you, ok? You earned it.
+242445	Come out with your hands in the air, now!
+242446	What did I just say? Shut up!
+242447	Dispatch, I'm out. Ain't shit popping no mo'.
+242448	I got eyes on suspect! Need backup!
+242449	Just leave then, I don't got time for this..
+242450	Hey, stop. Stop, yo!
+242451	Hey, can I get some police to back me up here?
+242452	Hey! You got a problem?
+242453	Damn it! Officer down!
+242454	Hands behind your back. Be cool.
+242455	Good enough. You can put your leg down.
+242456	Hey, stop! Stop there!
+242457	Nah, get out!
+242458	Ain't nowhere to run! Give it up!
+242459	Dispatch, I can't see where they shooting from!
+242460	Put it down, now!
+242461	Alright! Now do not move!
+242462	713, on scene now!
+242463	Oh you think you're cute, huh?
+242464	There's still time to do the smart thing! Give up and come out!
+242465	Hands behind your back! Don't move!
+242466	No visuals on suspect.
+242467	Stun gun will shut that mouth up.
+242468	'Scuse me, sir. What's been going on 'round here?
+242469	713, I got eyes on! I need additional units!
+242470	You need to move this vehicle.
+242471	Drop that gun!
+242472	Alright, you're good.
+242473	Move this vehicle, now!
+242474	It is what it is... you don't like it, not my problem.
+242475	Okay. Too bad no one cares what you think.
+242476	Okay. Look at you, you passed. I'm surprised.
+242477	Enough! I'm sick of it! Hands up!
+242478	Suspect in a vehicle!
+242479	713, we need SWAT here now!
+242480	Don't make me repeat myself!
+242481	In position.
+242482	Be still! G-gimme your hands!
+242483	Mmm, never mind, Dispatch. Not our perp.
+242484	Step back, thank you.
+242485	Fuck this shit. They not paying me enough for all of this...
+242486	Suspects are coming out!
+242487	Dispatch, we're being followed here.
+242488	Looks like she's armed, watch her!
+242489	Lost sight of them!
+242490	Hey, I'm gonna need some backup here.
+242491	Furry confirmed, dispatch! Moving in!
+242492	Hey, stop doing that. It's weird.
+# --- nhom 0x05ea9f8efd22a961 ---
+242493	Drive that ho!
+242494	Ain't nowhere for you to go!
+242495	Go then! Slide!
+242496	Get out the whip!
+242497	Nah, I know they ain't just disappear!
+242498	Where my brother go?
+242499	You from around the way?
+242500	I'll scoop you tomorrow.
+242501	I don't recognize you...
+242502	Ay! Get the fuck off me!
+242503	What if I upped this bitch?
+242504	Don't let 'em run off with the work!
+242505	Shit, if it was up to me, you could pick any car you want. I'll smash some windows for you.
+242506	I know you ain't getting pressed.
+242507	You green, buddy. Loose string bean!
+242508	Nah, I sized 'em.
+242509	I said slide!
+242510	Now you getting scary.
+242511	Y'all wanted the smoke.
+242512	Lock in with me!
+242513	We gridding up or what?
+242514	Nah I got 'em!
+242515	Ay, it's another opp here!
+242516	Ah, never mind. We can't link if you scary.
+242517	Don't post that shit online.
+242518	Why you pushing up on shawty?
+242519	Ay, y'all from the crib?
+242520	You think you got some motion, huh?
+242521	Move ya bitch ass out the way!
+242522	You doing all that flawgin' for what?
+242523	You ain't gonna press him though.
+242524	Ay, I'll hotwire that bitch for you but you ain't getting it back.
+242525	Get yo' hands off me!
+242526	Ya ho ass ain't wanna listen.
+242527	I can't even see ya ass, 'cause I can only see the real.
+242528	You ain't gonna move me, lil mama. Get to steppin'.
+242529	Y'all be here often?
+242530	Nah, I still want that smoke!
+242531	I'mma air you out!
+242532	What you got, lil buddy?
+242533	Oh, you a real one?
+242534	Ay, it's somebody here on fuck shit.
+242535	You got me confused!
+242536	You peep game?
+242537	What the fuck is you on?
+242538	My partner them!
+242539	Nah, I was tweakin'.
+242540	Hol' up! The fuck your green ass want?
+242541	Ay, we got a man down!
+242542	Shit, I'm making plays.
+242543	You ain't even on shit!
+242544	It's up and it's motherfucking stuck!
+242545	You wanna make a movie?
+242546	You was this close to getting slimed out.
+242547	Nah, they fucked around and killed the dog!
+242548	Take yo' green ass somewhere!
+242549	She going out sad.
+242550	Sus.
+242551	Shit, you know how that go.
+242552	It's a'ight, I be scary too sometimes.
+242553	Auntie in too deep.
+242554	I ain't gonna shoot you no more bail.
+242555	Nah, you can't sit with us.
+242556	She spun the block!
+242557	Nah, you cooked!
+242558	Where the fuck my partner them?
+242559	Where fine-shit go?
+242560	That could be facts.
+242561	Shut up with all that barking up!
+242562	Nah, you a whole ho for that!
+242563	Buddy think he slick.
+242564	I got that grabba.
+242565	Nah, where the fuck they go?
+242566	Ay, the opps here!
+242567	Run down on bruh!
+242568	Nah, they gone!
+242569	I swear I'm crashing.
+242570	Take ya scary ass home!
+242571	Shut the fuck up talking to me!
+242572	I ain't ask for ya opinion, auntie.
+242573	They ain't know how to act around a nigga. It's too much masculine energy.
+242574	You from the crib, shawty?
+242575	Ay, come here. I think I seen you driving the other day. Lil two-door coupe.
+242576	A'ight, don't be so scary.
+242577	A'ight, not too much.
+242578	You think you my daddy now 'cause you got a piece?
+242579	PTT shit.
+242580	Put that on God.
+242581	Don't act slow.
+242582	Ay! I know y'all ain't rolling up the grabba without me?
+242583	Shit, let's see what the next bullet do.
+242584	I throw my life away, you throw your life away! C'mon!
+242585	They on a clout chase.
+242586	It's about to get dark for you.
+242587	They scary, bruh.
+242588	You weak as fuck!
+242589	I know you ain't jugging shit!
+242590	You ain't gotta worry, bruh. I got this shit.
+242591	Mm. You know I sized you, right?
+242592	Move around before up this bitch on you.
+242593	You finna get aired out!
+242594	I'll empty the whole drum!
+242595	Ay, don't let me interrupt ya crash out...
+242596	I guess it's up.
+242597	You be here often, shawty?
+242598	Oh, he think he one of them.
+242599	'Ey! Watch that shit.
+242600	They sliding, huh?
+242601	Not too much, shawty.
+242602	Ay, come here. I'mma help you out.
+242603	Find you something nice to play. I ain't the one.
+242604	You think I won't air this bitch out?
+242605	Don't no one here fuck with you. Move around.
+242606	Shut up talking to me!
+242607	Ay, you hoeing, but you hoeing in a funny way.
+242608	Nah, get out the whip. I gotta see something.
+242609	Nah, nah, I saw some shit!
+242610	It's on sight for ya ho ass. I don't care if I run into you at the goddamn museum of art. It's up!
+242611	Don't hurt your pockets over these hoes, bruh. It don't look like you got much bread to spare.
+242612	We all know you ain't from the crib, shawty.
+242613	That burner don't make you my daddy.
+242614	You ain't finna beg and plead your way outta this ho.
+242615	Oh, you doing the dash, huh?
+242616	Oh, you didn't think I would pop out?
+242617	You ain't getting a response outta me. You ain't my daddy!
+242618	Shawty green.
+242619	I don't care 'bout ya fuck-ass rhetoric.
+242620	He ain't on shit.
+242621	'Ey, you ain't stepping on shit over here.
+242622	Nah, how the fuck you get up there? This shit frying me.
+242623	We getting in that grid or what?
+242624	Nah, we gotta get at least one of 'em!
+242625	You know I'mma count this shit.
+242626	Hurry ya bitch ass up!
+242627	My dog a crash out, I swear.
+242628	Yeah? We vibin'.
+242629	You not get aired out?
+242630	You can't be out here on bullshit.
+242631	Nah, I just stole that ho!
+242632	You just gonna let me violate your shit?
+242633	Nah, you should've killed me.
+242634	These motherfuckers swear they got some motion.
+242635	Ay, what you claiming?
+242636	Ay, back up off me.
+242637	I think he was zooted.
+242638	Don't let 'em skirt off!
+242639	Get in that grid.
+242640	Shut the fuck up talking to me.
+242641	He look confused.
+242642	You better keep yo' ass inside!
+242643	I'mma keep it tall, you got about three seconds before I crash the fuck out!
+242644	Ooh, make me up this bitch!
+242645	She a nat nat.
+242646	Keep it tall, I know you heard me!
+242647	You doin' a lil too much now.
+242648	They gonna make me catch a charge.
+242649	We locked the fuck in.
+242650	Do something, fuck nigga.
+242651	Nah, where they go?
+242652	You ain't scaring shit with the pole.
+242653	A'ight, don't turn bitch.
+242654	They ain't on shit.
+242655	Nah, ain't that like our top opp?
+242656	You wanna wake up in a trunk tomorrow?
+242657	None of one of y'all got enough stripes to be here.
+242658	You think you my daddy or something? I can talk to shawty if I want to.
+242659	Uh oh. He upped the pole! I don't think he stable!
+242660	What ya'll got going on?
+242661	You thought you was cut from that cloth, huh?
+242662	Nah, nah. Go!
+242663	'Ey, they pulled a B and E!
+242664	We even for play.
+242665	You gonna let this motherfucker press you?
+242666	I ain't with all the bullshit!
+242667	Take ya ass on.
+242668	Step on shit. What you waiting on?
+242669	You ain't never been on shit and never gonna be on shit.
+242670	Don't even ask.
+242671	Ay, y'all hear that shit?
+242672	Ay! You hoeing!
+242673	'Ey, put the pole down!
+242674	If you don't shut yo' bitch ass up.
+242675	They spraying shit!
+242676	Been looking for a reason to up this bitch.
+242677	This feel like home to you?
+242678	You out here with some steppers now, bruh.
+242679	Nah, you wanna die over this shit?
+242680	Who them people?
+242681	I swear to God! Move!
+242682	Where lil buddy go?
+242683	Nah, you ain't finna to ho me like that.
+242684	You don't wanna listen, but I'm tryin' to save yo' bitch ass.
+242685	You ain't my daddy.
+242686	Nah, hold the fuck up!
+242687	Nah, bitch, try harder.
+242688	Don't act scary now! Stand on ten toes.
+242689	Why you sizing me, gang?
+242690	Go back to the broke boy you got waiting at home.
+242691	Fuck you. You ain't scaring shit!
+242692	You hitting this bitch?
+242693	It's up then!
+242694	She got the work!
+242695	He not much of talker now, is he?
+242696	Ay, stop playing! Ay!
+242697	Press up on 'em!
+242698	I ain't even gonna slime you out, unc. Just go.
+242699	Don't be scary.
+242700	A'ight then, watch out for the savages.
+242701	I ain't got time for ya hoe-ass inquiries!
+242702	Lil bit faster.
+242703	Ay, ugh... I'm sizing up an opp down here.
+242704	Ay, who let you in the function?
+242705	We even fucking with you.
+242706	I know I saw something, I ain't no cap.
+242707	Make me up this bitch.
+242708	They ain't been outside before.
+242709	Went out bad.
+242710	I'mma need you to go from Point A to Point B, know what I'm sayin'?
+242711	Mm, mm, mm. Scary.
+242712	Why you ducking smoke?
+242713	If you don't get ya square ass out the video.
+242714	You better do the dash!
+242715	Ooh, you getting let off easy.
+242716	I see you ready to crash out over my handsome ass.
+242717	Let them people know how we coming!
+242718	And you got a bad attitude? Perfect.
+242719	Nah, you got me bent. I'm really one of them.
+242720	Ay! You don't know how to say “Hi?”
+242721	Take yo' scary ass on.
+242722	Nah, you must be zooted.
+242723	I ain't telling you again!
+242724	Why time you on, shawty?
+242725	Ay, you creating a new identity in there? We all gonna recognize ya ho ass!
+242726	Ay, you skrait?
+242727	Lock in with me! We gonna find 'em.
+242728	Green-ass ho.
+242729	You ain't even supposed to be on the turf, bruh. Move.
+242730	Goddamn you scary! Run under the covers!
+242731	You can play dumb all you want, I already know what you drive. You ain't hard to find.
+242732	I only got but so much patience.
+242733	Don't be scary, lil mama!
+242734	I ain't even gonna press you, shawty. I'mma be a gentleman and let you go.
+242735	Ay, why'd this shit go left?
+242736	You weak as a bitch, I put on that my sister daughter.
+242737	If you goin' up that bitch, just up it now.
+242738	This bitch been closed since I was a jit.
+242739	Pass that over here!
+242740	Nah, stop all that soft-ass talking.
+242741	This some PTT shit right here!
+242742	You still wanna play stupid games?
+242743	'Ey, you can be my lil' mami in the passenger seat. You ain't drivin' though.
+242744	Y'all ain't on shit!
+242745	You not gone violate. Get the fuck on.
+242746	Ay, you from the crib?
+242747	It's over, bruh! We good.
+242748	Nah, you must talk crazy to yo' barber the way he got you looking.
+242749	I found they ass!
+242750	You tryin' to get in that grid? What we doin'?
+242751	You don't know what the trenches like, bruh.
+242752	Turn ya location sharing off before we do the deal.
+242753	You see them people?
+242754	Fuck you thought it was?
+242755	So, what we doin'?
+242756	You tryin' to get into it?
+242757	Nah, you in the trenches now.
+242758	Crash shit!
+242759	Don't push me, nigga!
+242760	She a little quiet, huh?
+242761	Nah, turn ya ho ass around!
+242762	Oh, you spun the block?
+242763	Shit, you must be from the crib, the way you moving.
+242764	That's an undefeated fighter on ya ass right there!
+242765	Nah, they laced yo' shit. Don't cop from that plug again.
+242766	Speak up, lil bitch.
+242767	Not too much on my partner.
+242768	Nah, we tied even.
+242769	I ain't tell you to pop out.
+242770	Ay! Ay! Where y'all at?
+242771	Shawty was zooted.
+242772	Why they always wanna go out sad?
+242773	Find they ass before they get up on us!
+242774	Slide with me, I got this stolo I'm plotting on.
+242775	You don't got no business on the turf.
+242776	You know what time it is! Gimme all that!
+242777	I ain't ask for ya hoe-ass sympathies. Take that shit to ya social worker.
+242778	I ain't playing with ya stupid ass!
+242779	They all got ghost? Goddamn.
+242780	Ay! Tell 'em where they can follow you!
+242781	Take a guess.
+242782	A'ight, I'm back on my shit.
+242783	I'm tryin' to shoot you some bail and let you walk out this bitch alive.

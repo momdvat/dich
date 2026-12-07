@@ -1,0 +1,315 @@
+# GTA6 VIET HOA | phan story_p0414 | 310 dong | id 133115-133424
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 310 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0414_ban_dich.tsv
+# --- nhom 0xf1f9bbf9aab60015 ---
+133115	Damn, you weren't lying!
+133116	Huh, shit...
+133117	No, no! Don't get my face!
+133118	No-no! I'm sober, I swear. Just let me explain.
+133119	Relax. I mean, it's not like you got a... a bead on you right now...
+133120	They came after me and, if you don't do anything, they'll come after you too...
+133121	~sl:0:2.41~Why do you think there's contactless payments everywhere?~sl:0.5~To catch me...
+133122	Well, look at that, you're not crazy!
+133123	Dude, is that a fucking sniper dot on your face?
+133124	No, no, no! You- no! Turn your phone off! Turn it off!
+133125	Hold up! I-I'm not a crazy person. I'm not crazy, I just... I need a second of your time.
+133126	Alright, what's the problem exactly?
+133127	Just-just hear me out. Okay? Just... please?
+133128	~sl:0:2.59~Good to see you're not buying all that “tap” shit.~sl:0.07~'Cause people who don't carry cash anymore? It's too late for them...
+133129	Hey, sure... You okay though?
+133130	~sl:0:1~Hey...~sl:0.86:0.9~Hey, buddy!
+133131	Hey, you changed your mind? Thank god, just, please, just a few bucks.
+133132	You have a nice day, man... in fucking fairyland...
+133133	Hey, hey, what are- what are you doing?
+133134	Only a matter of time, buddy!
+133135	~sl:0:2.31~Sure... whatever you say.~sl:0.28~'Cause you're totally not cracked out at all.
+133136	Huh... no fuckin' way.
+133137	What are- what are you doing? Oh God, are they paying you to kill me?
+133138	There's a fucking laser sight on your head...
+133139	Look. Look. Honestly the fact I'm even talking to you is putting us both in danger... They could be listening...
+133140	~sl:0:5.33~My phone, my cards, where I am, who I'm with, what I think...~sl:0.03~That's why I need bills only. Cash. Untraceable.
+133141	Relax, buddy, they're not gonna shoot you right here...
+133142	I need to get a cab or a bus or something and... I can't use my cards.
+133143	No, no I don't have time for this. I do not have time...
+133144	Not buying it, bro. Whatever you're huffing, stop.
+133145	I don't have time. They could be watching us right now. They're in my head. Cross my heart, this is life and death.
+133146	~sl:0:1.28~Wait-wait, where are you-~sl:0.29~Why does no one believe me? This shit is real!
+133147	~sl:0:2.36~I-I gotta get outta here, but they're...~sl:0.3~they're tracking me, you know? An elite agency.
+133148	Fuck... they're turning everyone against me...
+133149	~sl:0:1.06~I need to get a cab.~sl:0.22~And, well, y'know, I can't use my cards or... they'd find me.
+133150	You don't-! You don't get it...
+133151	Hey, hey, you're drunk, you get it, I get it. Anti mind control.
+133152	Erm. Hi?
+# --- nhom 0x41e6163ab50b0998 ---
+133153	~sl:0:1.53~Learned on a date, once.~sl:0.15~I'm not too bad at it!
+133154	Get everybody on that fuckin' plane!
+133155	~sl:0:2.71~It means unbalanced. You know, too much alcohol.~sl:0.18:4.53~The grapes are overripe, producing more sugar, which becomes higher in alcohol.~sl:0.1~Thus, heavy in the mouth. And thus, "hot".
+133156	Ah shit, you gotta be kidding me.
+133157	~sl:2.07:1.07~Bitch...~sl:0.76:1.62~You jump!
+133158	We gonna be here all day if we don't get it together.
+133159	~sl:0:2.45~Oh, I'm focused. I'm like a fuckin' laser.
+133160	Ready? Catch.
+133161	Ah shit, Karim...
+133162	Juice, wrong time to choke. Come on.
+133163	~t~In Spanish: Look, look, look, look, look.
+133164	You get the bags, I'll get the cops.
+133165	~sl:1.22:3.66~It's cool. Probably just... out of date or a system needs updating.~sl:0.21:1.43~Look, I don't wanna hold anybody up.
+133166	Make sure you keep an eye on those goods.
+133167	Oh yeah, h-h-hold on, I- I'm gonna...
+133168	Karim, you sure about that?
+133169	~sl:0:2.11~I hope this isn't a problem.~sl:0.73:2.02~I'd like to verify somethi-
+133170	Just gotta get some ducks in a row,
+133171	~sl:0:6.24~Janice. What would you say is the purest expression of Syrah?~sl:0.06~It's just, you know... me and my friends were having this argument about it.
+133172	Ah, shit. Lu, watch your back with these guys.
+133173	No, you're not.~n~~m~No, you're not.
+133174	Hey, do not waste too much time up there.
+133175	Hey, snap out of it, c'mon!
+133176	I mean how can anyone be so fucking stupid?
+133177	Oh, fuck.~n~~m~Yeah.
+133178	How much can I give this chick, legally,
+133179	~sl:0:3.27~What? For a quick fingerblast because I'm so hot?~sl:0.04~You know, in the uniform and everything...
+133180	~sl:0:0.7~You got it.
+133181	What, there a problem?
+133182	~t~In Spanish: Here, here!
+133183	Engaging suspect, shots fired! Shots fired!
+133184	Here we are!
+133185	~sl:0:1.47~Oh, okay, you're a temp...
+133186	Oh, Juice! Are we on right now?
+133187	We're too far, Jay. C'mon.
+133188	I shouldn't have to guide you this much.
+133189	Well, we gotta tell Raul we're running out of menu options.
+133190	I'm on the rooftop, headed for the control tower.
+133191	And we can still do this right?
+133192	~sl:0:2.41~We deal with this kind of stuff all the time, ma'am.~sl:0.49~I wouldn't waste my time with it.
+133193	What you gonna do, huh? What you gonna do?
+133194	~sl:0:1.51~You have to leave, sir.~sl:0.13:2.46~I'm sorry this has just been a waste of your time.~sl:0.37~There's nothing I can do.
+133195	Everything out of your pockets,
+133196	Oh, c'mon, fuck this!
+133197	If Karim says you gotta move, then move, Jason.
+133198	No missteps, no problems.
+133199	Hey, they're taking off?
+133200	~sl:0:2.53~Oh! Fuck this!~sl:0.47:0.7~J-
+133201	Lu! What happened?
+133202	The fuck you just said?
+133203	These guys just happen to be in the wrong place at the wrong time.
+133204	Potential suspect sighted, preparing to engage!
+133205	Are we prepared or not?
+133206	~sl:0:2.76~C'mon. You're not thinking! Next time you get an order, just do it!~sl:0.39~Trying to get our asses fucking locked up?
+133207	Fuck!~n~~m~What are you doing here?
+133208	As ready as they can be.
+133209	In here, Janice.
+133210	They got to the money yet?
+133211	~sl:0:1~Gimme that shit!
+133212	We'll "just have to wait."
+133213	What about me? Fresh, right?~n~~m~Sure.
+133214	~sl:0:3.61~Okay, here we go. Come on, Juice. Let's get it.
+133215	~sl:2.21~Now you rest in peace, bitch.
+133216	You will feel pain before you die!
+133217	I wouldn't be apprehensive at all, ma'am.
+133218	Keep it nice and simple.
+133219	Let me pull up another angle.
+133220	Over here, man.
+133221	This might be it...
+133222	There, good job!
+133223	You know, I really love what they've done with the shiny bit up top...
+133224	~t~~sl:0.62:2.01~In Spanish: Please, Lord, give me strength.
+133225	My face is gonna be the last thing you see before you die.
+133226	Kordell's got Raul, I think they're hijacking the fuckin' plane.
+133227	We gotta find this gate before she lands.
+133228	Well, that is good to know.
+133229	Hey, man. Call your fucking guy, Omar.
+133230	You knew what I was tryin' to say,
+133231	You say something to me?
+133232	The baggage is on the way.
+133233	So, you got the thing?
+133234	Any mold, ugh...
+133235	Hey, hey! Where's Omar?
+133236	C'mon, harder!
+133237	Are you listening to me, motherfucker?
+133238	What happened to KG?
+133239	You fly?
+133240	Seriously. What does it take to just not drown me in hot liquid?
+133241	Your coconuts.
+133242	I'm right behind 'em! Just follow me.
+133243	There's the plane, right there.
+133244	~t~In Spanish: Come, motherfucker, come!
+133245	Where's your head right now?
+133246	Snap out of it!
+133247	Depends, is today the day?
+133248	Dig in, go ahead.
+133249	~sl:0:1.19~No, let me tell you something, okay?~sl:0~My manager says I collect, I collecting.
+133250	I got it all covered back here. You really should go ahead.
+133251	~sl:0:1.82~Now it looks like we're causing a scene.~sl:0.43~If only we could all just do our jobs.
+133252	We're too far away!
+133253	Run.
+133254	Get to the airport. Check in.
+133255	I'm with the temp agency.
+133256	then we find out which party wants to pay us
+133257	Get the cash out of here.
+133258	and get the bags into the baggage system, ready for the flight.
+133259	No problem, lady.
+133260	~sl:0:1.94~Hey, was just trying to lighten the mood around here,~sl:0.09~and I don't even fucking know you.
+133261	~sl:0:1.64~I gotta check the bags, bro.
+133262	I never trusted you!
+133263	Here.~n~~m~Nice and easy.
+133264	Oh, God, shit. Fuck!
+133265	That one's in.
+133266	I'll be counting down the days.
+133267	I call the shots, puta!
+133268	Cover me! C'mon.
+133269	Tell me, what've we got?
+133270	Let's go, Juice!
+133271	~sl:0:1.27~Yes, ma'am, you got it!
+133272	~sl:0:2.29~Yeah. Nate and Francisco, they're heading your way.~sl:0.41~They got Lucia with them, too. You should probably get out now.
+133273	Plus an emergency response time of like, nothing, if shit kicks off.
+133274	~sl:1.22:2.24~Please... don't do this to me.~sl:0.48:2.09~They made me do it.
+133275	She's gonna be here any minute.
+133276	You don't know how to throw, or what?
+133277	Wait, oh, I got something. Come here, come here, come here.
+133278	Yeah. I'm gonna try get in from under there. Keep close to it.
+133279	Hell of a night, ain't it?
+133280	Steady...
+133281	These guys didn't think of that?
+133282	We're still working on some things.
+133283	~sl:0:1.19~Go clean yourself up.~sl:0.27~Again, I am so sorry for this.
+133284	Lucia's trying to do something, but-~n~~m~Oh, fuck.
+133285	There isn't a problem, is there?
+133286	So, you think you can try and land this thing?
+133287	We're gonna lose 'em!
+133288	Nothing should be in there.
+133289	Are you ready to come in?
+133290	Seems like any other night to me.
+133291	You gonna slow us down! C'mon.
+133292	~sl:0:1.68~Okay, listen...~sl:1.33:2.24~You don't wanna check again, then fine,~sl:0.26:2.23~I'll go back to my people, no problem...
+133293	We have everything ready?
+133294	We can't just let them go!
+133295	Pick a fucking side!
+133296	You should have a clear path through to that tower.
+133297	~t~In Russian: Yes, c'mon... die in my hands.
+133298	I said, get off me!
+133299	~sl:0:3.96~From here on, everyone knows what they gotta do and where they gotta be.~sl:0.52~From here on, no excuses.
+133300	~sl:0:1.33~As ready as we need to be.~sl:0.36~Just waiting on them to make their first move.
+133301	C'mon, what do you got? Nothing.
+133302	Raul... Raul!
+133303	Jason. What's happening? Are you coming?
+133304	Testing, testing. How's my voice, pitch?
+133305	Well? Well?~n~~m~Yo.
+133306	Ugh, this shit's a fucking nightmare!
+133307	Ah, fuck. Negative.
+133308	Alrighty, well how are you gonna get her in there?
+133309	~sl:0:4~Yeah, hi. Uh, give me a very large latte,~sl:0.06~like the biggest you've got, with extra cream, and extra, extra sugar.
+133310	Yup. Was just about to.
+133311	I'm getting on!
+133312	What's your problem, you don't get out much?
+133313	I need back here, now.
+133314	Okay. Only thing we still got to do is the camera system.
+133315	~sl:0:1.62~What, you been up here jerking it for an hour?~sl:0.26~Is that what they pay you for?
+133316	Hang in there, Bozo.
+133317	It's about time you get going, bro.
+133318	Okay, all present and accounted for.
+133319	They're at the gate, let's do this.
+133320	Cisco, I see the bags... they're coming through.
+133321	And you're gonna be right there with me.
+133322	So, uh... you know, your wine's very secure here...
+133323	I need to be on that plane!
+133324	The gates, c'mon!
+133325	Yo, Raina? What the fuck?
+133326	~sl:0:1.82~I'm doing it! You're not listening,~sl:0~so why don't you go back and tell your people...
+133327	~sl:0:1.41~Hey, shout if you need anything.
+133328	~sl:0:1.8~Um, since we're in a hurry,~sl:0.03~I figured it'd be quick to go this way, right?
+133329	That's all you got for me?
+133330	Mind if we see inside first? Just wanna make sure they're ours.
+133331	Bet you sorry now, ho!
+133332	~sl:0:2.22~and then maybe, on another day...~sl:0.89:1.06~they come back to you...
+133333	Juice, we need those gates open ASAP. They're here.
+133334	~sl:0:1.38~Okay, heads up guys,~sl:0~I got visual on Kordell, Cisco and Raina near Lucia's location.
+133335	I got you, motherfucker.
+133336	Holy shit... fuck. You good?
+133337	These meatheads really thought they were gonna get away with it.
+133338	check the bag.~n~~m~Oh, shit. Okay.
+133339	Done. Here.
+133340	Guys, we don't have much time left.
+133341	Jason, you see the truck yet?
+133342	~sl:0:3.33~Heh, yeah. I'm really enjoying it so far.~sl:0.53~You're not who I'm supposed to be meeting here, are you?
+133343	Is that a, yes?
+133344	Access their network.
+133345	And this one!
+133346	You got it, man?
+133347	I'm really starting to lose my patience.
+133348	Jason, we gotta do something about these guards.
+133349	Jay, we can't leave Raul on that plane!
+133350	You're not looking so good.
+133351	I don't want that piggie squealing.
+133352	~sl:0:1.63~I need you two to cover.
+133353	Yeah, yeah, yeah! I got it, I got it!
+133354	Nigga, you out your goddamn mind?
+133355	~sl:0:2.96~If we're not in there deleting shit when Lucia walks in that vault,~sl:0:1.82~there's going to be high-def pictures of her~sl:0~all over your news apps tomorrow morning.
+133356	Have a nice day.~n~~m~Thank you.
+133357	Oh, shit. Guys? They're heading your way.
+133358	You're not moving fast enough.
+133359	If you're wearing a bulletproof vest, take it off.
+133360	~sl:0:1.33~I can see the control tower.~sl:0.35~Trying to stay outta of these guys' way. I'll be quick.
+133361	~sl:0.74:1.2~Miss...~sl:0.65:2.6~Miss, you don't have to do-
+133362	Not since yesterday.
+133363	into the bins.
+133364	~sl:0:1.06~Sorry for the rush.~sl:0.11~It's just... I have to catch another flight, soon as I'm done.
+133365	Hey, get back to it.
+133366	Step forward, madam.
+133367	Hey, man, c'mon. Work with me.
+133368	Hey, hey, c'mon.
+133369	Karim! He's- he's gone. Fuck...
+133370	~sl:0:0.9~Try?~sl:0.72~It's either do or die at this point...
+133371	Pull it up!
+133372	This isn't what I expected, man.
+133373	Hello? Madam?
+133374	Get off me, man!
+133375	You don't have to do this.
+133376	~sl:0:1.98~Listen, do me a favor.~sl:0.58~Go fuck yourself.
+133377	~sl:0:3.4~I gotta know where everyone's at, at all times.~sl:0:1.88~KG and the others, too.~sl:0~We're in this together, yeah? We make it happen.
+133378	Just want to make sure they're ours.
+133379	He's crazy, right?
+133380	~sl:0:2.28~Alright, let's see here. Ah.~sl:0.25:1.54~I love this vintage.~sl:0.25~Might be my favorite.~tone~ [laughs] ~tone~
+133381	Should just take a second...
+133382	Any mistakes they make, sweep it up.
+133383	What the fuck is the hold up?
+133384	You gonna make me go fucking crazy, man!
+133385	Not yet. Soon.
+133386	Cops are everywhere.
+133387	Cisco!
+133388	~sl:0:0.7~Huh...
+133389	~sl:0:2.82~Thank you. Should just take a second...
+133390	~sl:6.84:3.03~~tone~ [heavy breathing] ~tone~
+133391	C'mon, here.
+133392	Smooth, just like that.
+133393	C'mon, I gotta get on that plane, Jay.
+133394	That's what I like.
+133395	~sl:0:2.37~I don't wanna wait to call KG's bluff on this, Jay.~sl:0.27~We gotta get Raul before something happens.
+133396	Hang in-
+133397	~sl:0:0.97~You know, I'd love to know,~sl:0:2.26~what does it mean when they say a wine is "hot?"~sl:0.11~What's that about?
+133398	Let's get the crate open, shall we?
+133399	C'mon, catch.
+133400	You're our eyes in the skies.
+133401	~sl:0:2.65~I'm so sorry. My sincerest apologies.
+133402	Cisco, I see the bags, they're coming through.
+133403	Yeah, I like this shit right here, c'mon.
+133404	It's just up ahead, here.
+133405	Jay, I need you over here right now! It's not looking good.
+133406	Somewhere nearby, I dunno.
+133407	Things could always get much worse.
+133408	Looks like we got no pilot.
+133409	That's her, coming through arrivals.
+133410	Where the fuck he goin'?
+133411	You gonna take care of that?
+133412	We don't want her approaching random staff. We gotta meet her first.
+133413	Can you chase Darwin on that, uh, magnum of gros poulet
+133414	~sl:0:2.06~Aw, I wish I saw that motherfucker's face.~sl:0.33~Put his ass in the cage and just forget about him.
+133415	I look like the guy you're supposed to be meeting?
+133416	Oh, you mean the tag?
+133417	~sl:0.47:1.32~You are so...~sl:1.37:1.39~You're so naive, man.~sl:0.12:2.54~Anybody can just tell you something and you'll just, uh...~sl:0.23~you'll just believe it?
+133418	Got it. In.
+133419	You're not steering? I thought you could fly?
+133420	~sl:0.35~Raul? Hey, Raul?
+133421	They got the fucking truck.
+133422	You two, you're off here! Go to the unloading bay.
+133423	Okay, I see the tracker.  Bags should be with you any second.
+133424	~sl:0.43:1.09~Yeah, sure, will do.

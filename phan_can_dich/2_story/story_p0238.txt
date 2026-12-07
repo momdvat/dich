@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan story_p0238 | 350 dong | id 78272-78624
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0238_ban_dich.tsv
+# --- nhom 0xfe397bfa56686832 ---
+78272	You should just ask to speak to the manager from the get-go.
+78273	Work Call...?
+78274	Night Vision Goggles?
+78275	Kinda felt sorry for the robot on other end of that call...
+78276	~sl:0.37:0.7~Goodbye.
+78277	Isn't she just a delight?
+78278	Cops For You?
+78279	Listen, I gotta go. Yeah, yeah. Bye.
+78280	No, I do not want to submit a review!
+78281	You talking to Sahara? Good luck.
+78282	Can you just hold on one minute?
+78283	Can't a woman get a moment's peace?
+78284	~sl:0:2.19~No... They just came to stop by.~sl:0.27~Left their card. Said if there was anything that didn't seem right to me,
+78285	No, I would not recommend this service, I– Oh, what am I doing... Forget it!
+78286	Now if you're done being hilarious, kindly get lost.
+78287	Goddamn robot...
+78288	Sahara, huh? Good luck with that.
+78289	~sl:0:3.63~And this voucher entitles me to one chicken parmesan,~sl:0:1.79~one French onion soup,~sl:0.08~one chicken Caesar salad, and one diet Ecola.
+78290	What ya talking about?
+78291	~sl:0:2.22~Well, that's what I'm saying.
+78292	Making a complaint, huh?
+78293	Lil' ray of sunshine...
+78294	~sl:0:3.72~Who's gonna check into a motel with a cop car outside?~sl:0.69~No one staying here right now.
+78295	And I'm telling you, you owe me.
+78296	Oh trust me, you'll be hearing from me very soon...
+78297	No would you- Can you– Just listen to me. Listen to my words.
+78298	It's none of your business what I'm talking about. Now, you have my attention. What do you want?
+78299	No. Uh-uh. Guests are not allowed back here.
+78300	Ugh, I gotta go, but I expect a callback okay? Today.
+78301	Oh, nothing...
+78302	Twenty fuckin' pounds of mayonnaise?
+78303	A human.
+78304	Night vision goggles?
+78305	You should just start by asking to speak to the manager...
+78306	Kinky...
+78307	Yeah, look, I gotta go. Somebody's here.
+78308	~sl:0:1.6~So?
+78309	What? Oh stop distracting me!
+78310	I'm gonna pretend I didn't hear that, honey. For your sake.
+78311	Just once, I would like a guest who was halfway respectable...
+78312	Cops?
+78313	Yes, I'll hold while you get your manager...
+78314	Night vision goggles... Kinky.
+78315	Yes, I know I'm talking to Sahara customer service, I called you!
+78316	Probably on something...
+78317	Alright I better go. Got someone here, wants something else no doubt...
+78318	Oh, hah-hah.
+78319	Hey, it's none of my business, right?
+78320	Goddammit, put me through to your manager! Manager!
+78321	Marsha, goddammit. Why the hell would I pay for that service?
+78322	Excuse me, am I talking to Sahara customer service?
+78323	~sl:0:1.97~Mm-hmm...
+78324	Not my business
+78325	~sl:0:5.91~Oh, I'm "not allowed" back? I'm not allowed back? Well, shit!~sl:0.34~I guess my nine other toenails can live a long and happy life.
+78326	Refund! I want a refund!
+78327	~sl:0:1.36~Well exactly!~sl:0.45~It's one thing to back the blue, and it's another thing to have 'em parked out front.
+78328	Yes, well, I think I definitely have the right place, don't you?
+78329	~sl:0:3.45~No, no, no, no, let me stop you right there, you see,~sl:0.17:1.91~I don't like to make a scene.~sl:0.4:4.96~You're actually distressing me now because I don't like to make a scene.
+78330	Nothing...
+78331	~sl:0:1.5~Ugh...
+78332	Just gimme a second.
+78333	Oh for god's sake, can I speak to a human?
+78334	Do you have any idea how long it's gonna take for it to regrow?
+78335	~sl:0:3.23~The items? Ugh, fine.~sl:0.28:4.34~Uh, one twenty-pound bucket of long-life mayonnaise.~sl:0.06:4.97~One luxury boxed wine dispenser. One bullhorn speaker.~sl:0.07:2.11~One pair night vision goggles.
+78336	Sahara?
+78337	I have the voucher right here.
+78338	~sl:0:1.6~And?
+78339	~sl:0:2.5~Yeah, well, it is your fault.~sl:0.47~“Happy Nails...” What genius came up with that?
+78340	No, I'm surprised they're not stolen all the time, cops sure were making a fuss.
+78341	~sl:0:3.37~Sterile? Sterile!~sl:0.64~The nail went black. Black and soft.
+78342	Work stuff?
+78343	~sl:0:0.75~Mm-hmm...~sl:0.93:0.9~Mm-hmm...~sl:0.72:3.51~Well, if you hear anything let me know...~sl:0.38~Bye...
+78344	Interrupt
+78345	Order number 395221789...
+78346	Only 20 pounds?
+78347	Well, this voucher doesn't have an expiration date printed on it, miss...
+78348	~sl:0:1.36~Yeah. That's what I said!~sl:0:4.13~Junkies, joyriders, delinquents, take your pick.~sl:0.17~Got a few of those in here, let me tell you.
+78349	~sl:0:4.18~Yeah, well, maybe you should consider a rebrand,~sl:0.05~let your customers know you offer free fungal infections as a service!
+78350	Wait. Did I hear you say the cops were here?
+78352	~sl:0:4.31~Look, Ange, you know I support the police.~sl:0.07:3.22~You know I do. Thin blue line.~sl:0~They're heroes. I'm on first name terms with the Sheriff. But-
+78353	~sl:0:3.2~No- you listen to me. Listen! Marsha, you hussy.~sl:0.4:2.79~We go back a long way, but I will take my thirty-five dollars~sl:0.03~right on down to Pearl House from now on.
+78354	I'd say Linda and Sahara customer service are made for each other.
+78355	You tried talking louder?
+78356	Unbelievable...
+78357	Relax. Go get your nails done or something.
+78358	Hey, not my business.
+78359	You complain a lot
+78360	Oh no, no, no. You can pay me for the pedi.
+78361	~sl:0:1.41~I don't know,~sl:0.22:1.91~all sorts of things.~sl:0.03~Something about a missing ambulance? Said they found it nearby.
+78362	Mm-hmm, and your slogan is “Tastes Like Family”, isn't it?
+78363	Nothing
+78364	So, the cops finally came for you, huh?
+78365	~sl:0:2.24~Hi. Yes, I'm here.
+78366	What exactly do you want?
+78367	Yeah... yeah, well I'm afraid that's not going to cut it, miss...
+78368	Okay, good...
+78369	What does it look like?
+78370	If it makes you feel any better, I didn't even notice your gross infected nails.
+78371	~sl:0:6.93~Sykes. Linda Sykes. S–Y–K–E–S.
+78372	Did you say the cops were here?
+78373	I am trying to have a private conversation here...
+78374	Oh, I'm sorry, I'm sorry you're listening to my private conversation.
+78375	Greet
+78376	Oh, nothing. Right... eavesdropping more like. Pff.
+78377	Yeah I know they're the police, Ange. I'm not deficient.
+78378	~sl:0:2.89~Oh! How dare you? How dare you?~sl:0.47:3.82~I have been eating in your establishment for thirty years,~sl:0:1.89~but I assure you I-
+78379	~sl:0:5.12~Really? You interrupted my phone call just to make smartass remarks?~sl:0.44~That tracks I guess...
+78380	Yes, I'd like- argh! I meant a human manager, goddammit.
+78381	Business call, huh?
+78382	No, I'm not finished.
+78383	~sl:0:0.42~Huh.~sl:0.32~What do you need night vision goggles for?
+78384	What do you want? I'm not in the mood for nonsense.
+78385	I will be calling you back, Marsha. This isn't the end of it.
+78386	I mean... This is Jollies Family Bar and Grill, isn't it?
+78387	I know. I know. That's what I thought.
+78388	Nosey fucker...
+78389	Making a complaint?
+78390	Night vision goggles!
+78391	Ugh, just give me a sec, alright?
+78392	Oh well, maybe when you're done listening to my conversations, you can go through my mail too?
+78393	Just... can you wait a moment, please?
+78394	Oh screw you, Marsha! Screw you!
+# --- nhom 0x3111a1c0c66a4bb8 ---
+78395	You got your eyes closed or something?
+78396	Full throttle!
+78397	I ain't losing to that!
+78398	Deuces!
+78399	How y'all doin' back there?
+78400	That's right, bitches!
+78401	Man, I'll smoke these pigs too.
+78402	This ain't over yet!
+78403	LFG, baby!
+78404	It's all about the driver, baby!
+78405	You're only ahead cause you're drivin' that!
+78406	The hell you come from?
+78407	Peace!
+78408	Phew. That could've been bad.
+78409	Where'd you learn to drive?
+78410	Congrats! You can drive a piece of shit!
+78411	Colby's gonna bust that ass!
+78412	Ay! What's under that shitty hood?
+78413	Comeback time!
+78414	Dangit. Here comes the cops...
+78415	They ain't catchin' me!
+78416	Man, you suck!
+78417	Shit! Snuck up on me!
+78418	Agh! I'm whiplashed!
+78419	That's gonna hurt in the mornin'.
+78420	This shit's gonna be wild!
+78421	My ride!
+78422	Damn it!!
+78423	What the fuck? Your ride is garbage!
+78424	I'll see y'all in the rearview!
+78425	Eat me, loser!
+78426	First place, here I come!
+78427	I'm losin' to that?
+78428	I'm comin for that dub!
+78429	Time to take out the trash.
+78430	I'm rubber, you're glue!
+78431	Shit! Okay, okay!
+78432	I thought you could drive!
+78433	Ah hell nah!
+78434	Man, choke on these nuts!
+78435	See what happens when you drive a shitbox?
+78436	Shit... That's it.
+78437	Cops can eat my shit, too!
+78438	Don't leave me back here!
+78439	Ah shit! I think I got a contusion!
+78440	Ay! That's the cops!
+78441	Alright, y'all!
+78443	Got that boost!
+78444	Oh, gosh darn it!
+78445	Might as well drive a garbage truck!
+78446	Aw, come on!
+78447	I'm on that ass!
+78448	Quit yo' yappin'!
+78449	How do ya like me now?
+78450	Here we fuckin' go, y'all!
+78451	It ain't about the car! Watch!
+78452	If I had that ride I'd smoke you too!
+78453	You're only winnin' 'cause of your ride!
+78454	Damn it, I'm comin' for you!
+78455	I thought you could race!
+78456	Argh, goddamn!
+78457	Use those lips to kiss my ass!
+78458	Ah! My neck!
+78459	My favorite part. Other than winnin'.
+78460	Of course you're ahead! Look what you're drivin'!
+78461	Yo! Your ride's straight booty!
+78462	Shit, I'm out! Bunch of bullshit...
+78463	Woo! That's how it's done!
+78464	Bitch please!
+78465	Shit! Shit! Go faster, c'mon!
+78466	Coming for that chicken dinner!
+78467	How's my ass, lookin'?
+78468	Yo! We got some heat!
+78469	Go protect and serve!
+78470	Man, you lost as soon as you bought that shit!
+78471	You snooze, you lose!
+78472	Cops. Cool.
+78473	This is mine!
+78474	This shit ain't fair!
+78475	Hope y'all ready.
+78476	Still think that fancy ride was worth it?
+78477	How I look from behind, huh?
+78478	First time?
+78479	Hey! Your ride sucks ass!
+78480	No! Get back!
+78481	Who called the cops?
+78482	Pussy ass cops!
+78483	See ya, officer!
+78484	Goddamn pigs.
+78485	Okay, lost 'em.
+78486	Oh hey, it's the cops.
+78487	Argh, cmon...
+78488	Sorry, your ride sucks!
+78489	Man, I suck!
+78490	Here I come, baby!
+78491	Not this time, officer!
+78492	Pfft, anyone could win in a ride like that!
+78493	My ride better not be fucked!
+78494	You never even stood a chance in that tin can!
+78495	Fuck nah, don't doubt me!
+78496	What? The cops?
+78497	Got some tricks up my sleeve!
+78498	Yeah, I could beat you in my sleep!
+78499	Shit. Cops.
+78500	I'll get it next time! On God!
+78501	It's cute y'all tried, but I knew I was winnin' that shit!
+78502	Go, baby, go!
+78503	I'll pray for ya!
+78504	Oh, you dirty bastard!
+78506	A crap box driven by a crap driver!
+78507	Move, bitch!
+78508	'Bout to rock y'all's shit!
+78509	We out this bitch!
+78510	Too bad!
+78511	Let's get after it, y'all.
+78512	When y'all kiss my ass, you better be gentle!
+78513	Hey, how's my shit taste?
+78514	Shoulda stayed at the station!
+78515	Yo! You in the way!
+78516	Dang! Those wheels must drive better than they look!
+78517	The anticipation's givin' me a hard-on!
+78518	Light speed incoming!
+78519	Motherfu-
+78520	Aww! Are the cops mad?
+78521	I didn't like that!
+78522	Oh, I didn't realize you drive like a bitch!
+78523	Where do you think you're goin'?
+78524	Y'all suck!
+78525	Oh shit! We in this bitch now!
+78526	Here we go! Here we go!
+78527	How the hell are you ahead of me in that?
+78528	Catch me in the future, y'all!
+78529	I'm gone!
+78530	Last place?
+78531	Aw fuck me to hell! I'm out!
+78532	Dub city!
+78533	Gosh dangit! Get back here!
+78534	Ay! We're tryin' to race, not run from the cops!
+78535	Ay! Cops bitched out, we good!
+78536	Look at me go!
+78537	Second place? Nah!
+78538	You little shit!
+78539	You slow as hell!
+78540	Shut up, I'm tryin' to focus!
+78541	I got a good feeling about this one!
+78542	That looked bad!
+78543	Goddamn son of a bitch!
+78544	Knew they wouldn't catch me.
+78545	Help me out, God!
+78546	Why'd you gotta go and do all that? Man, I hate you!
+78547	Colby comin' through!
+78548	Damn, son!
+78549	Nope. I'm not a second place girl!
+78550	Less talkin', more drivin', shithead!
+78551	Wait, this shit's not fair, y'all!
+78552	Don't act surprised!
+78553	Cops couldn't keep up!
+78554	Oh, heck no!
+78555	Ah, my titties!
+78556	Hope you ain't dead!
+78557	That's it! Fucking annoying.
+78558	Crap! Crap, crap, crap!
+78559	Good lookin' out!
+78560	We'll see who's laughing at the finish line!
+78561	Y'all better bring it!
+78562	You're losing in that? You suck!
+78563	Y'all lookin real sad right now!
+78564	Yeah, buddy!
+78565	You suck harder than yo' mama!
+78566	Won't be talkin' shit when I win!
+78567	Oh! This is it!
+78568	I'm too hyped!
+78569	Kiss my bumper!
+78570	Go fast or go home!
+78571	Nice car, shitty driver. Shame!
+78572	Piece of crap!
+78573	You kidding me right now?
+78574	Pay attention!
+78575	Send it!
+78576	Gimme that speed!
+78577	Oh, come on! Now I gotta buff that out!
+78578	Damn, guess your ride ain't helpin' you any!
+78579	Yeah, I'd win in that too!
+78580	That's it! Shit...
+78581	Cops? Really?
+78582	I'm still alive!
+78583	Winner, winner! Chicken dinner!
+78584	Aw, c'mon!
+78585	Got that sweet ride for nothin'!
+78586	Fuckin' dumbass cops!
+78587	Aw, man!
+78588	Big talk!
+78589	You drive like my grandma, and she's in a wheelchair!
+78590	You barely handlin' that shit!
+78591	I'm just getting' started!
+78592	Goddamn it... That's it.
+78593	Nah, you gonna take this L!
+78594	Damn! I look good in first!
+78595	Get in line, y'all!
+78596	Y'all ready to hold this L?
+78597	You need me to drive that for you?
+78598	Woohoo! I got that top spot!
+78599	C'mon, piggies!
+78600	Might as well gimme that whip since you can't drive it!
+# --- nhom 0x427edb8bf251f951 ---
+78601	Gonna try to move!
+78602	Ow! Aim the fuckin' gun, man!
+78603	Ha. Bro, that was close.
+78604	Aw, poor little guy...
+78605	Don't let up, bro! Stay on 'em!
+78606	We gotta keep movin', come on!
+78607	'Ey, Jay, maybe think about some meditation, huh?
+78608	Hello? Move!
+78609	Don't worry about the cops, just focus!
+78610	Bro... I think I'm bleedin' out!
+78611	Bro, you're off the road!
+78612	Nah, fuck it...
+78613	Bro, you're bleeding!
+78614	Great fuckin' shot!
+78615	A'ight, gimme a sec?
+78616	Ay, why's it so quiet?
+78617	C'mon, bro! You tryin' to get arrested?
+78618	Just a little more!
+78619	Nah what?
+78620	How the fuck did we get away with that?
+78621	Here it fuckin' comes!
+78622	Uh listen, I-I don't like bars...
+78623	Nice car...
+78624	Get off, bro, fuck!

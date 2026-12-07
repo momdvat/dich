@@ -1,0 +1,301 @@
+# GTA6 VIET HOA | phan final_p0473 | 296 dong | id 358111-358406
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 296 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0473_ban_dich.tsv
+# --- nhom 0x9be56992974295bc ---
+358111	221 requesting immediate backup!
+358112	Throwing a flash!
+358113	Watch for that gun!
+358114	Hey! Can't be blocking the road!
+358115	Hey, need some officers here pronto.
+358116	Perp hopped on the train, c'mon!
+358117	Move along, this is your final warning!
+358118	Robbery in progress, y'all!
+358119	Hey, you need to get down!
+358120	Gonna try to get around!
+358121	Alright, set a perimeter and get this place locked down.
+358122	No sign of her yet!
+358123	221, this crime scene just keeps growing. More at my location.
+358124	Watch that knife!
+358125	I get that.
+358126	Ahh shit. Lost visual on suspect, I'll do a sweep.
+358127	Up there! There's our perp!
+358128	Suspect swapped vehicles! Be on the lookout!
+358129	No eyes, no eyes!
+358130	Give up now! Get out here!
+358131	Suspect has a shocker, watch out!
+358132	Watch each other's backs!
+358133	Hey, what are you doing there?
+358134	I know she's still around here somewhere...
+358135	Yup, anytime.
+358136	Need this area clear, get back!
+358137	Don't move! Stay put right there.
+358138	Now you're really screwed!
+358139	All you had to do was be normal, but now you're gonna get your teeth kicked in...
+358140	He's got a weapon, watch it!
+358141	Police! Give up and come out where we can see!
+# --- nhom 0x0495720b4284f84d ---
+358142	Hey, hey, hey! You got something against rednecks?
+358143	This is pointless. I'm officially divesting from this situation.
+358144	Hey! Hands off, asshole!
+358145	911? Yeah I'm witnessing a real trash fire here.
+358146	La, la, la, I can't hear you.
+358147	Seriously! I'm gonna miss happy hour! It's two-for-one Cinco-de-Blotto shots and you're gonna make me miss it!
+358148	You got nothing to say for yourself? Why am I even surprised?
+358149	Who died and made you king shit?
+358150	Do you aspire to be roadkill?
+358151	Whatever. I need another drink.
+358152	God dang it! What in the hell did I do to deserve that?
+358153	I hope they send you straight to the goddamn supermax! Right where you belong!
+358154	I have had it.
+358155	I'm tapping out, brother. Go find someone who cares.
+358156	Oh man, that might've just been the end of the road for me.
+358157	Oh why don't you go eat a swamp skunk dick.
+358158	I swear, if you lay one more finger on that man...
+358159	You take care now...
+358160	Mmm, wish my man dressed like you.
+358161	Uh, wait what?
+358162	Are you high? I swear to God, I will sue you to Sunday!
+358163	Well, that's the last compliment I ever give.
+358164	I didn't catch that, what's goin on?
+358165	I don't know what disease is eating your brain but we ain't sticking around to find out.
+358166	I won't stand for this!
+358167	Now leave us be, ya hear?
+358168	I must be having an aneurism because I know you didn't just touch me.
+358169	You're one of them persistent stalkers, ain't you?
+358170	Hoo! That bender is kicking your ass!
+358171	You need to get your tail right down the sidewalk.
+358172	Look who turned up!
+358173	Whatever you say, boss.
+358174	Okay, let's cut to it what in the shit do you want?
+358175	Show 'em what's what!
+358176	Easy, easy... use logic here... do you have any sense how expensive a defense attorney is? Save your money.
+358177	Seriously? I ought to wash your mouth with motor oil.
+358178	We see you, creepazoid.
+358179	Oooh oooh girlie's got a gun!
+358180	Look good, feel good.
+358181	Personal Hygiene. What a concept!
+358182	Shut up! I swear. You keep on flapping those gums when I'm talking and I swear that gingivitis will be the least of your issues.
+358183	Why are you even here? You wake up and decide you needed some rednecks up your ass?
+358184	Enough is enough! Get outta the car.
+358185	Ugh, get a life!
+358186	Oh Lord, what the hell is happening?
+358187	You know what, I can't fix crazy, bitch. You're on your own, sweetie.
+358188	If you can fix crazy, then by all means have at it.
+358189	Trash is as trash does.
+358190	How will I ever recover?
+358191	Wow, you steal that car or what?
+358192	Fine then. Fine! That... is... fine!
+358193	Damn, your sugar daddy buy you that ride?
+358194	You think we're trash don't ya? You think we're trash and you can do whatever you want!
+358195	Let me go in peace! You're better than this!
+358196	Treat me like a dog again and this bitch will bite your whole ass clean off.
+358197	Hell no! Don't test me I swear to God!
+358198	Easy there, tiger...
+358199	What, no clever retort? Fine by me.
+358200	Oh, for fucks sake!
+358201	Hey, his face needed some rearrangement... I'm good though...
+358202	Ugh. I can't keep wasting my time on low-class people. Can't keep getting pulled down to their level.
+358203	Hello! I got places to be, people to see, money to spend.
+358204	Trust me, that tree ain't worth barkin' up.
+358205	Enough already! Go bother an unemployed bitch. Someone who got the time.
+358206	Oooh Mama like that car!
+358207	Huh...spooky.
+358208	I gotta get upwardly mobile and leave you kinda people in the past...
+358209	So, our driver is actually waiting...the four-by-four in the hot pink cost extra and that's one deposit I ain't losing...
+358210	Get a load of that mug! Talk about a face only a mother could love.
+358211	I swear to God, keep talking to me like this and I'm gonna forget how to be classy...
+358212	I've had it. Up to here. You have officially exceeded my limit!
+358213	I told you I was gonna fucking snap!
+358214	Merci beaucoup, bitch.
+358215	Is it just me, or are people getting crazier?
+358216	Did you just seriously lay hands on me?
+358217	How the hell you make this place less classy?
+358218	You're about to get the bad kind of famous.
+358219	Slack-jawed fuck! Can't even converse right! Fuck this...
+358220	You do you, soldier.
+358221	Okay, so... what?
+358222	Hello? You got anything going on between those ears? I swear your momma must've thought Kitty Litter was a prenatal vitamin.
+358223	Aw, poor baby leavin' for your suckle and nap. Didn't your momma teach you actions have consequences?
+358224	Oh my God! Look at yourself. Look how pathetic you look.
+358225	Hey, girl, wanna be my bodyguard?
+358226	You got your affairs in order? Think real hard on it!
+358227	Seriously? You're not going to respond? You think this conversation is beneath you? Well, I got news for ya, not even the turd you just dropped is beneath you!
+358228	Happy? Now everyone knows you're as useless as a quarter-inch dick.
+358229	I'm done repeating myself... Back. Off.
+358230	You hurt over there? I got a flask of Satan's Spit right here.
+358231	Yes, daddy!
+358232	Ooh girl, you classy!
+358233	Hiya, baby girl.
+358234	Quit rastling and get a job.
+358235	Hmm, one sec, sorry, we know each other?
+358236	You think you own the road?
+358237	Yeah sure...just as soon as the swamp freezes over.
+358238	Why you acting homeless?
+358239	Please don't do this...Liste.n to whatever reason you got left
+358240	What is this critter shit, climb on down before you get yourself shot!
+358241	Eat my whole ass!
+358242	Now, can we stop this nonsense?
+358243	Lucky you I'm a “forgive and forget” kind of girl. For now anyway.
+358244	I ain't playing. Killing me is a terrible investment.
+358245	You're back? Next thing you're gonna tell me you're a debt collector. I got nothing for you!
+358246	Go! Away!
+358247	Just leave him be!
+358248	I'm gonna let the cops handle you. I got enough on my plate as it is.
+358249	Um, excuse you! You watch your tone!
+358250	Fuck it. See you never.
+358251	Stand back, y'all. I'm collecting the evidence.
+358252	Are you trying to get chewed out?
+358253	'Till next time, girlie.
+358254	What happened here? Looks like you wrote a check your bony butt couldn't cash.
+358255	It's a thing called class. Get some!
+358256	Excuse-me...
+358257	Hello? Earth to jackass! Are you having a stroke? If you smell burnt toast, you tell 'em who sent you.
+358258	You still haven't got the memo, huh? Imma dictate... Leave. Us. The fuck. Alone. Period.
+358259	You brain-damaged?
+358260	Aww, you think you're tough. Keep practicing.
+358261	Sorry, y'all ain't worth dying for!
+358262	Oh honey, the vibes are off.
+358263	That smarts like a bitch!
+358264	Go on, git. 'Cause I'mma about to stand my ground real quick in this bitch.
+358265	Watch it, wino!
+358266	I'm bored. Let's go find a table to dance on.
+358267	I will run you down and you know what? When I do, they're gonna throw a parade in my honor!
+358268	Oh looky here, a rich prick! Leave us be. Fuck back to whatever private pervert island you came from.
+358269	Running away, is that it? Fine! I'll get my steps in.
+358270	Not my department.
+358271	Dead silent and still an obnoxious SOB. You're a marvel!
+358272	You've really worn me down! Time to trade this situation for a bar. Don't even think about following me.
+358273	You need to go eat some pussy or some dick or a sandwich, hell I don't much care so long as it's away from us.
+358274	Bonjour, cutie!
+358275	Don't you have anywhere else to be?
+358276	Lick a dick!
+358277	Ooh, that car looks opulent!
+358278	I have half a mind to call the cops. I'll frickin do it. I'd love to see my tax dollars put a beatin on you.
+358279	That's it! One more thing and I'mma call my redneck cousins and they're gonna mess you up!
+358280	Oh, la-de-da. You got one of them government bailouts and now you think the rules don't apply, is that it?
+358281	You think you're better than us, that it?
+358282	Screw this! I got a whole big life to live that ain't here.
+358283	So, umm... I'm... gonna go...
+358284	Fuck me! Again? Please, just get out of my life.
+358285	Okay, okay, fine, you caught me. Now what?
+358286	Know what, this is good. I'm glad. You ain't worth the sweat stains.
+358287	I ain't judging. I'm just leaving, okay?
+358288	I ain't playing! Frickin' stop!
+358289	Clickety, clack, clack ... that's the sound of you being deleted from my brain.
+358290	You're officially on my last nerve... don't push it.
+358291	Yeah you better slink away. Nothing new for trash like you!
+358292	Yeah! From your cold dead hands, am I right?
+358293	I just... time out. You smell like raw sewage, okay? I'm telling you this as a favor.
+358294	You're freaking me out now. This is serial killer behavior.
+358295	Let me be!
+358296	The hell? Where did that even come from?
+358297	No, no, no, no! Don't take my car! I can't go back to taking the bus.
+358298	Let me tell you, asshole, we are a hot mess you do not want.
+358299	I'm gone, happy? I will die with a smile if I ain't never gotta see you again.
+358300	Oh hell... you sure you got time for more of this?
+358301	Don't go barking up this tree, honey-bear...
+358302	Hallelujah. Cooler heads prevailed.
+358303	Pay us no mind. We're just gonna tiptoe up outta here...
+358304	Hey you! Don't leave me alone with this psycho, ya hear?
+358305	I don't have time to spell it out for you.
+358306	Time to high-tail it out of this bitch.
+358307	Hey! I just finished paying that off!
+358308	Whoa, don't get testy!
+358309	Ugh, will the harassment ever end? Just get away from me.
+358310	That's the smartest thing your stupid ass has said all day.
+358311	I wouldn't be caught dead driving a shit bucket like that.
+358312	Just scram, okay! I swear, I do not need another stalker.
+358313	Can't you just let us alone? Please?
+358314	Calm yourself down, take your crazy pills or whatever you need to do before we all gotta make a citizen's arrest.
+358315	You better believe I got me a gun, too.
+358316	Jesus, God! Get your dirty hands off of me!
+358317	Lord give me the strength to keep minding my own damn business.
+358318	Did you absorb a word I said before? Now, I know for a fact your momma fed you cigarettes and paint chips.
+358319	Would you get out of our orbit already?
+358320	You're gonna need to take three big old steps back before I start hollering.
+358321	If I never see your bargain-basement mug again, it'll be too soon.
+358322	Y'all. Y'all. Can we please use our words?
+358323	Never try to out-bitch a bitch, bitch!
+358324	My man! Defend the second!
+358325	Maybe I'll start modeling. My whole life strangers have been telling me I could. I just been too humble until now.
+358326	Are you tweakin'? Let go of me!
+358327	Something's happening here?
+358328	Nuh-uh, uh, I ain't done with you yet!
+358329	Quit treating my ride like a jungle gym. The nerve on you.
+358330	Junkie.
+358331	Do I smell a little bitch? I said, exit your vehicle.
+358332	Moving right along!
+358333	You can't bullshit a bullshitter!
+358334	Ohh, I get it! You think you're better than me! You think you shit caviar, is that it? Stuck up prick!
+358335	And yet I'm the who has to live in a double-wide!
+358336	Hold up! You mess with one of us you mess with all of us.
+358337	Yum... two tickets to the gun show, please!
+358338	Ahh... Watch me rise above your bullshit.
+358339	Whatever happened to polite society?
+358340	Look at you, walking away bow-legged because I just fucked your ass.
+358341	You'll pick that up, if you know what's good for you!
+358342	Live and let live, a-hole.
+358343	Your momma never spanked you, did she? It's high time that got rectified.
+358344	Hey! Drunk bitches coming through.
+358345	Look who's back for seconds...
+358346	Hey creep, my own shadow works just fine. Scram.
+358347	Yeah that's right, this housecat scratches.
+358348	Back off her, ya freak!
+358349	Oh you're like pube lice the way you keep coming back!
+358350	Hello? Listen I'm getting harassed to within an inch of my life come help me!
+358351	Hey. What happened to the badass I was just talkin' to? They on lunch break?
+358352	Let's be honest; incarceration suits you.
+358353	Any last words before the cops come and beat your ass?
+358354	Well this was fun! Let's do it again sometime!
+358355	This is embarrassing... did we meet when I was blacked out?
+358356	What the hell's your deal?
+358357	Yes boss, whatever you say boss, you're the boss, boss.
+358358	What, you never seen a Trailer Park Princess before?
+358359	Hey, jerk. You're gonna listen when I speak to you.
+358360	Sugar, you're way outta your tax bracket. Get yourself gone.
+358361	Hold up, put a pin in that, now what does your dollar-store ass want?
+358362	Ooh, honey child.
+358363	You know I grew up with plenty of folk like you. No class. No courtesy. No so-phistication. But unlike you, I made something classy of myself!
+358364	Ouch! Holy hell are you insane?
+358365	I was being sisterly!
+358366	Okay, WOW...it's not like I'm some kind of sunburn you can ignore till I go away!
+358367	Hey! Ten and two! Ignorant hillbilly.
+358368	The cops are just a button away, a-hole.
+358369	Look at this little piggy! Crying “whee, whee, whee” all the way home.
+358370	Au revoir, psycho.
+358371	Girl, you know it
+358372	Ohh, you are trash. Let me tell you, I know trash, and you are trash.
+358373	Trash like you belong in the penitentiary! It's your natural habitat.
+358374	I'm not the bitch you're looking for!
+358375	Oh you stepped in it now. You mess with one bitch, you mess with us all!
+358376	Quit acting a fool.
+358377	Oh, we are moving on from this sitch. You're about to be a speck in our rearview mirror.
+358378	Your flat ass better keep on walking away
+358379	Catch y'all at the club.
+358380	Time to walk our fine asses outta here.
+358381	Jesus Christ! Move your ass!
+358382	Truer words...
+358383	This here is a need-to-know conversation.
+358384	I could sue you silly for that.
+358385	Scum, that's what you are.Total scum.
+358386	I ain't feeling charitable. Move!
+358387	You sure got that inbred look.
+358388	You musta got nine lives, I swear!
+358389	Hey, look friend, do we have a problem?
+358390	Sweet wheels, dude!
+358391	Uh, is this raggedy ho doggin' me?
+358392	Look at you shrinking up like a dick in a cold bath. Weenies like you can run, but you can't hide.
+358393	Damn! I didn't even know my own strength.
+358394	Who even raised you, eavesdropping like this.
+358395	You lease that junker from the dump?
+358396	If I can smell your knock off Malodourous, then you're standing too close.
+358397	Get off my ass already!
+358398	You touched in the head? I thought I done told you, get off my ride.
+358399	Quit skulking already and tell us what's on your mind.
+358400	Double dog fuck you, in the ass, face first, bitch!
+358401	You've made your point... just run along now...
+358402	See what you're making me do!
+358403	You gonna be a punk about it? Git!
+358404	Um okay, tell me I didn't just hear what I think I did.
+358405	Oh God... why... I'm just an innocent bystander!
+358406	Oh sugar, you weren't raised right, tellin' you that right now.

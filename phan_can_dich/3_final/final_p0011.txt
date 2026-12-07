@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0011 | 350 dong | id 207765-208114
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0011_ban_dich.tsv
+# --- nhom 0x5f1a778c9084bcf7 ---
+207765	Leave the ~o~store~s~
+207766	Race Organizer
+207767	Buy a new outfit at the ~o~merch stall~s~
+207768	Park up at the entrance
+207769	The Mud Club has shut down.
+207770	Billy died.
+207771	Go to the ~o~race organizer~s~
+207772	Rooster's Rentals
+207773	Cashier
+207774	Beat a member of Billy's ~f~crew~s~
+207775	Wyman died.
+207776	The rented vehicle was destroyed.
+207777	Rent a ~o~vehicle~s~ at Rooster's Rentals
+# --- nhom 0xd6526e595a2cd968 ---
+207778	The plane was destroyed.
+207779	Collect the ~o~package~s~
+207780	Catch up to the ~o~plane~s~
+207781	View any optional objectives on the ~b~map ~INPUT_MAP~~b~
+207782	Hold ~INPUT_VEH_PLANE_YAW_LEFT~ or ~INPUT_VEH_PLANE_YAW_RIGHT~ to use the plane rudder while flying or on the water.
+207783	~INPUT_VEH_ACCELERATE~ Accelerate~n~~INPUT_VEH_BRAKE~ Brake and reverse
+207784	Get in your ~COLOR_PERSONAL~car~s~
+207785	Collect the ~o~packages~s~
+207786	Drive to your ~o~house~s~
+207787	You can also safely stash money away in your bedroom, which can be taken and used anytime.
+207788	Use ~INPUTGROUP_SNIPER_ZOOM_SECONDARY~ to zoom in and out and get a better view.
+207789	Save ~o~Donnie~s~
+207790	Drive the ~o~boat~s~
+207791	You didn't retrieve the narcotics.
+207792	The boat couldn't be driven.
+207793	Explore your house to discover additional activities.
+207794	The boat was destroyed.
+207795	Remain in the boat
+207796	Vehicles can be parked and stored safely around your house.
+207797	~INPUT_VEH_PLANE_THROTTLE_UP~ Accelerate~n~~INPUT_VEH_PLANE_PITCH_UP_ONLY~ Take Off
+207798	Wait for ~o~Cal~s~
+207799	Take the plane to Brian's ~o~marina~s~
+207800	Donnie died.
+207801	Head for the ~o~plane~s~
+207802	Cal fell off the boat.
+207803	Wait for ~o~Donnie~s~
+207804	Press ~INPUT_MELEE_ATTACK~ to fight
+207805	You abandoned Cal.
+207806	Search the ~o~camp~s~ for Donnie
+207807	The bed can be used to relax and sleep. Time advances and health is replenished when sleeping.
+207808	Find a way into the ~o~shack~s~
+207809	In the bedroom, you can sleep to rest up and advance time ~BLIP_AMBIENT_BED~ You can also access your hidden stash of cash ~BLIP_STYLE_CASH_TYPE_STASH~
+207810	View any optional objectives on the ~b~map~b~ via the Pause menu ~INPUT_FRONTEND_PAUSE~
+207811	Turbine
+207812	Follow the ~o~plane~s~
+207813	Get in the ~o~sea plane~s~
+207814	Enter your ~COLOR_PERSONAL~house~s~
+207815	You can repair and improve your house in various ways.
+207816	Your vehicle was destroyed.
+207817	You abandoned Donnie.
+207818	Hold ~INPUT_VEH_HANDBRAKE~ while steering to perform a sharper turn.
+207819	This is your house ~BLIP_STYLE_SAFEHOUSE~ Brian lets you stay here but any maintenance is your problem.
+207820	Land near the ~o~docks~s~
+207821	You abandoned the marina.
+207822	Continue to explore your house and the area outside to find a variety of other things to do.
+207823	The plane was abandoned.
+207824	The deal was ruined.
+207825	Package
+207826	Drinks are in the kitchen and there are clothes in the wardrobe ~BLIP_STYLE_PERSONAL_WARDROBE~
+207827	Donnie's Plane
+207828	Press ~INPUT_FOCUS_CAM~ to look at the turbine.
+207829	Hold ~INPUT_SELECT_RADAR_MODE~ to view the different camera options.
+207830	Search near the ~o~turbine~s~
+207831	Brian's Cash
+207832	Hold ~INPUT_MELEE_BLOCK~ to block.~n~Press ~INPUT_MELEE_BLOCK~ to dodge.
+207833	Untie
+207834	Around the house you can find various vehicles to use.
+207835	Fly back to Brian's ~o~marina~s~
+207836	You abandoned your house.
+207837	Hold ~INPUT_MELEE_ATTACK~ behind an enemy to perform a stealth takedown.
+207838	Untie ~o~Donnie~s~
+207839	Escape the ~o~camp~s~
+# --- nhom 0x9ab599d75296e446 ---
+207840	Lick Toad
+# --- nhom 0x1472fb5e40dbc642 ---
+207841	Show your courage, boss. Say what you said.
+207842	I am done with your bullshit!
+207843	This is terrible way to dress for water.
+207844	You cannot talk to us this way. I will make you respect!
+207845	I must go. American girls very impatient.
+207846	You are not worth our time!
+207847	Leave me right now!
+207848	I will cut out your eyes if you keep staring!
+207849	You are back for me?
+207850	Oh! You are a motherfucker!
+207851	You are coward!
+207852	I will run you off the road!
+207853	Tell them they made big mistake!
+207854	Think nothing of her. She is jealous.
+207855	Oh God, let's go!
+207856	Get away from me, you fucking donkey!
+207857	Okay, boss.
+207858	Heh, okay.
+207859	Why do you come back?
+207860	This is good choice.
+207861	Americans are most rude people.
+207862	We will shoot you and pay for your funeral.
+207863	Police? I am very wealthy, send your best officers.
+207864	Why are Americans this way?
+207865	Let me show them, habibi.
+207866	You are a dog!
+207867	You are scum!
+207868	Move or I will move you!
+207869	Leave me.
+207870	Okay, that's good...
+207871	You are an insect to me! An insect!
+207872	I do not want this bullshit story!
+207873	This is rude for you to watch my body without showering me in compliments.
+207874	This is nothing, habibi.
+207875	I should choke you out!
+207876	Hey! Who do you think you are?
+207877	You are trying to kill me!
+207878	Why are you running from me?
+207879	You will not be allowed where I am going!
+207880	Brother, we live forever!
+207881	Say this to me again.
+207882	They are so horrible.
+207883	Leave her be!
+207884	I will help you, my friend.
+207885	I cannot talk.
+207886	I am finished with you!
+207887	I knew you were coward. I will not waste time with you.
+207888	Now you have problem with me.
+207889	Get out of the car now, so I can smack your face!
+207890	I will call secret police for the wealthy. They only shoot!
+207891	You made horrible mistake.
+207892	Let me go! I will smack their ugly and poor face!
+207893	Why are you still here? Go home!
+207894	C'mon, what do you want?
+207895	Uhm, did we meet at night club?
+207896	Do not ruin my time on beach.
+207897	I am too rich for this! It's over!
+207898	This is not good. I will go.
+207899	You are in my way.
+207900	You are imbecile! Talking to you makes me a fool!
+207901	What is wrong with you, lady?
+207902	I hope you will fall!
+207903	My friend, can you talk sense to them? They are so stupid.
+207904	I do not care for this.
+207905	Good day!
+207906	I should buy this beach, my friend.
+207907	Why you insult me this way?
+207908	You must get out now!
+207909	Do not bother my friend.
+207910	It's okay, I already have American wife.
+207911	This is terrible mistake! I said you were beautiful.
+207912	You must stop this!
+207913	Let's go! This is not good!
+207914	I will go!
+207915	God tests me every day with even more wealth and women, but every day I succeed.
+207916	Leave him be!
+207917	It is luxury swimwear.
+207918	Swim away from me.
+207919	He is an idiot.
+207920	Let's talk, my friend.
+207921	Do not fuck with us!
+207922	This is not possible!
+207923	You know, the way you are dressed is haram... You should be in my penthouse, not in public!
+207924	Speak louder, my friend. What did you say?
+207925	Why are you driving this way!
+207926	Leave me, my friend.
+207927	If you keep talking like this, I will slap your mouth.
+207928	Show respect!
+207929	Alhamdulillah.
+207930	Fine! You should go back to where you're from!
+207931	Oh! You are dirt!
+207932	Look away from me.
+207933	You will pick this up!
+207934	Do not put your hands on me!
+207935	You are talking crap.
+207936	Move yourself!
+207937	Crazy American!
+207938	We are not joking!
+207939	Western nonsense does not bother me.
+207940	You don't speak to her; say it to me!
+207941	I am so sick of you!
+207942	You are not allowed to speak to her!
+207943	Are you okay, boss?
+207944	I have perfect aim!
+207945	I will slap you and take photo.
+207946	I will kick sand your eye, you dog.
+207947	I do not know these things.
+207948	Leave from here!
+207949	You are lucky, I am held back.
+207950	This is true...
+207951	Back away!
+207952	It's not good here. Let's go.
+207953	You are like little girl, bro.
+207954	I will call my security if you keep doing this.
+207955	You are not even worth it.
+207956	Okay, my friend.
+207957	This is great pain!
+207958	Ignore them, my love. We are building an empire.
+207959	You are hurt, yes?
+207960	I will handle this, my love.
+207961	You must stop!
+207962	You are piece of garbage!
+207963	We are done this bullshit!
+207964	Stop, I have too much money!
+207965	Get out of my face!
+207966	Americans are so crazy!
+207967	You! Leave from here right now!
+207968	Towel yourself, my friend. Your wetness is grotesque.
+207969	Come. Let's go.
+207970	You are not worthy of my time.
+207971	How are you, my friend?
+207972	Good day.
+207973	Take it easy, habibi.
+207974	I will fight for you, habibti.
+207975	Just leave. I will not even dream about your body.
+207976	You like my body, my love?
+207977	Let's go! We do not need this bullshit.
+207978	I am going, boss.
+207979	Spare my life. I have so many girlfriends that depend on me!
+207980	You know this.
+207981	Do you have passport, my love?
+207982	It's okay, chief.
+207983	Get your hands off!
+207984	You break my nose!
+207985	Don't talk with us.
+207986	Oh! America is strange. Why carry people?
+207987	We are walking, boss.
+207988	This is my car!
+207989	You are bullshit.
+207990	Leave us alone, you fucking cockroach!
+207991	Eh! Why are you doing this? I was nice to you!
+207992	You are finished!
+207993	I will have lifeguard come and drown you!
+207994	You want me to hit you?
+207995	Do not touch.
+207996	You are coward! Fuck this!
+207997	I do not care!
+207998	Not while I am taking photo.
+207999	You see mistake you made?
+208000	I drown you in ocean! Let's go!
+208001	You want problem with me?
+208002	Move or we will move you! Unkindly!
+208003	Ignoring me is very bad for you. I will smack your ears, so you can hear!
+208004	You are American donkey!
+208005	You lucky this is rental!
+208006	You do not hit hard enough for me!
+208007	What is your problem, brother?
+208008	You do not bother my friend in my presence.
+208009	My love, I am talking to you.
+208010	I will not die alone!
+208011	All of you need to shut up!
+208012	Why are you acting like ass, big man?
+208013	Look at them! The scum of Earth.
+208014	You are giving me headache, lady.
+208015	Fuck what you are saying!
+208016	They will hunt you down like dog!
+208017	I am done! I cannot go to nightclub with blood on my clothes.
+208018	Yeah, okay, we don't do this in my country.
+208019	Fight with me!
+208020	You are scared to speak now? Good! Unworthy of my time...
+208021	This is strange.
+208022	This is expensive! Stop your bullshit!
+208023	You want to follow me all the way into the ass kicking?
+208024	You need to leave from me!
+208025	Do not bother me. I train martial arts.
+208026	Alhamdulillah,
+208027	I am in pain!
+208028	Hey! No more!
+208029	What it is you're saying to my man?
+208030	I train martial arts for ten years. We can fight.
+208031	Hey, you are not allowed in this discussion!
+208032	You are making mistake, my brother.
+208033	You are worse than animal!
+208034	Why are staying here?
+208035	Looking handsome, big man.
+208036	Do not speak.
+208037	You will die for this!
+208038	You are crazy lady. Not worth my time.
+208039	You have one more time to touch me before I choke your neck.
+208040	I do not care about this bullshit!
+208041	You are not allowed to speak to him!
+208042	Okay, chief.
+208043	Out of the car right now!
+208044	Finally you calm down? You are like my dog.
+208045	You are messing with wrong man!
+208046	'Ey, get away from me with your gun!
+208047	You two must marry!
+208048	You made worst mistake!
+208049	We are leaving this place!
+208050	Talk to me now!
+208051	I do not care.
+208052	Move away from my car!
+208053	I'm leaving, motherfucker!
+208054	Following us will be last thing you do.
+208055	American women are no good.
+208056	Eh! You want to die?
+208057	Idiot! Get away from me!
+208058	You are horse's ass!
+208059	I will have you killed for this!
+208060	You know nothing about swimwear. I own the swim brand.
+208061	We are going. Enough of this fool.
+208062	Stop your car!
+208063	Enough of your bullshit!
+208064	You are nothing. I will not waste my time.
+208065	Eh! You made the worst mistake!
+208066	I will cut off your toes! Keep following, you will see.
+208067	Do not interrupt me, you dog!
+208068	Get away from us right this moment!
+208069	This is not for me.
+208070	I am walking.
+208071	Do something! Let's go!
+208072	You can't hear me?
+208073	Oh! Do not shoot! I have money!
+208074	Get off of them!
+208075	Leave at once!
+208076	Move your fucking self!
+208077	Find somewhere else on beach. You are not wealthy enough to be near me.
+208078	Be well.
+208079	He is an idiot, my love.
+208080	You have a problem?
+208081	Whatever, we are done.
+208082	No, no, no, fuck you!
+208083	I will kill you! And get an award!
+208084	I am talking to you!
+208085	Okay good.
+208086	Piece of garbage.
+208087	You American girls are all crazy.
+208088	I am speaking with you!
+208089	Get away from us, you fuck!
+208090	Thank you, my friend.
+208091	I will shoot no problem!
+208092	I should smack your mouth!
+208093	Get out of my life!
+208094	Listen to me!
+208095	You are ruining my relax time.
+208096	You are last person I want to see!
+208097	Do not touch him!
+208098	Ay! Worst mistake!
+208099	I am talking to you, my brother.
+208100	Pick this up!
+208101	You are horse's ass.
+208102	This is good. Keep going!
+208103	You are doing nothing! I am done with this!
+208104	I will use this!
+208105	You are acting like donkey.
+208106	Idiot! You crash me! This is new purchase!
+208107	Put the gun away, my friend.
+208108	What do you want from us?
+208109	Fuck you, my friend!
+208110	Leave us alone right now!
+208111	I will handle it, bro.
+208112	Big man, why are you looking at my muscles?
+208113	You are back?
+208114	What is the problem here?

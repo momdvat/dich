@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0109 | 350 dong | id 36776-37129
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0109_ban_dich.tsv
+# --- nhom 0x99bdfc7339dbed5e ---
+36776	Uhh, Lu?
+36777	Yeah that's my fuck up...
+36778	My guy!
+36779	What's the fucking hurry, asshole?
+36780	Let's go, let's do something.
+36781	Look, you too good to talk to me?
+36782	You guys taking it easy, huh?
+36783	Uh, yeah... so...
+36784	Think you're a real big dog, don't you?
+36785	Ahh, that's a good girl.
+36786	Just a joke, bro.
+36787	Alright! Now pay attention, or you're next.
+36788	We could climb that, easy.
+36789	Yep, in here!
+36790	Hey, gotta treat my girl.
+36791	Nah, I don't have time.
+36792	Wow lady, your man looks bored.
+36793	~sl:0.93:0.8~You know it.
+36794	Sure, I'm in.
+36795	Damn... You really know what you're doing.
+36796	Asshole alert.
+36797	Gimme the Seashark!
+36798	Look at that jacket.
+36799	'Ey, careful! What if I was a psycho?
+36800	Sorry, I'll go!
+36801	Just trying something out.
+36802	Got some more in my trunk as well.
+36803	All good, I'll just hang out here.
+36804	Mister...
+36805	Know what? Fuck this.
+36806	Seriously, get a new ride.
+36807	Yeah, no, I like it here.
+36808	Yeah... Just need to stop seeing stars...
+36809	Oh you're not gonna finish this?
+36810	Who're those losers?
+36811	Damn... You should probably clean that up.
+36812	I think it likes you.
+36813	Ehh, knew it'd be fine.
+36814	Bummer...
+36815	Really hope you didn't pay too much for that shit... And I got a feeling you did.
+36816	Mind your own business, lady.
+36817	Both of you on the fuckin the ground now!
+36818	Place gives me the creeps.
+36819	Can't see.
+36820	Over there everybody, let's go!
+36821	I said put it away.
+36822	You always a buzzkill?
+36823	Get a little sun lately?
+36824	You were really out. I almost checked your pulse.
+36825	Guys... seriously... go home.
+36827	How you doin' today, miss?
+36828	Hey you caught us on a good day!
+36829	Heard. Be there soon.
+36830	Well, I'm romantic so...
+36831	Well that looks like an opportunity.
+36832	Go over there!
+36833	Was dying on your list today?
+36834	Cute shorts.
+36835	You wanna talk, come over here, asshole!
+36836	You ask her for some moves?
+36837	~sl:1.04~Hey!
+36838	Well fine, be a pussy.
+36839	Shitshow aside, I think that went pretty well.
+36840	The code! Right fuckin' now!  
+36841	We gotta get away from these guys!
+36842	Yeah I'm gonna crash.
+36843	Try it. See what happens.
+36844	But we're having so much fun.
+36845	Sounds pretty shady to me.
+36846	Yeah, not happening!
+36847	Move it. You know what to do.
+36849	It's like a whole new set of wheels.
+36850	Hey. Dickhead.
+36851	They're gonna be in here soon!
+36852	Honestly? Wondering what it would be like to be a tiger.
+36853	Nah, still really full.
+36854	Okay. Not pissing you off today.
+36855	Yeah, more of that!
+36856	Yeah sorry, had to handle some stuff.
+36857	Hey, I'm just messing around, it's fine.
+36858	You can trust me.
+36859	You wanna die in here too?
+36860	Hey, you live around here? You heard anything about someone making Kitty Litter?
+36861	Okay. Relax.
+36862	Oh. Yeah you kinda got a little stache goin' on there, Lu.
+36863	Good for you, dude.
+36864	Hey! Only I get to drive like that.
+36865	Let's just assume you're right.
+36866	Might wanna sit this one out, bud.
+36867	Can you touch the bottom?
+36868	Nice, man...
+36869	Just shut up and play with your register.
+36870	Don't ask stupid fu- ugh, jeez.
+36871	Alright, here we go.
+36872	Let's hit up this electronics place.
+36873	Safe code. Hurry up.
+36874	Okay, okay, okay.
+36875	He wanted you to do something.
+36876	Hey, there's always tomorrow.
+36877	Relax, I just thought you should know.
+36878	What kind of service is that?
+36879	Hey, a job's a job, right?
+36880	Hey. Relax.
+36881	Wasn't talking to you. I was talking to your girlfriend.
+36882	Might be a good score here...
+36883	How you doin', lil' lady?
+36884	Stop, pullover!
+36885	I dunno, lady, you were just talkin' so much shit.
+36886	Oh, whatever you pressed, stop pressing it.
+36887	Sorry, GPS must've shit the bed.
+36888	I'm playing! Should've seen your face though.
+36889	How's things, man?
+36890	I wonder how much we'll get for this stuff.
+36891	Yep. Don't do anything I wouldn't do.
+36892	Yeah I think we should wrap this up.
+36893	Somebody's pissed.
+36894	This is not something you wanna get into, asshole...
+36895	You gotta be the ugliest fucking statue in Vice City.
+36896	Let's call it here, alright?
+36897	Hey, look who it is...
+36898	They're not us. Better just head for the club.
+36899	Looking built, bro.
+36900	Just chill, I'm going.
+36902	Nice bike!
+36903	Think she's checkin' me out, bro.
+36904	Just shut up.
+36905	Yeah, I'm not much for quitting.
+36906	Down there. Let's check it out.
+36907	Belville...
+36908	I'll take it from here.
+36909	Yeah, I know some place we can go.
+36910	Hey nice glasses, dweeb.
+36911	That's why you gotta chug.
+36912	What, were you texting?
+36913	Whoa! Yeah!
+36914	She knew you were right...
+36915	Come on, you can't even shoot.
+36916	Yeah, he took it.
+36917	Sounds like they got a good look at our ride...
+36918	Just one of the boys now, huh?
+36919	Yeah, go into the light, dickhead.
+36920	Hey. Money. Give it to me.
+36921	Let's pick it up!
+36922	Not a thought in those big, fat heads, huh?
+36923	Stop talkin'... making it worse...
+36924	You know what I'm thinking...
+36925	~sl:0:1.79~If you were shootin' for “bad bitch”...~sl:0.25~you missed.
+36926	Yeah don't worry, I'll be fine!
+36927	He was... something else.
+36928	You're just makin' me angry!
+36929	OK if you wanna keep these customers, show me some fuckin money!
+36930	Don't put throw your shoulder out.
+36931	Okay... let's take it down a few notches.
+36932	Hey, better us back there than the cops.
+36933	You wanna be next?
+36934	I mean it went, right?
+36935	Let's get this done...
+36936	Well since you asked like that, fuck you.
+36937	Yeah, just get out of here!
+36938	Whoa, shit...
+36939	Cool... Think this looks good.
+36940	You got him!
+36941	Place is too cool for you, bro.
+36942	I need a weapon!
+36943	Think we got it, thanks.
+36944	Oh shit! Lookin' good, Lu.
+36945	On the floor!
+36946	Well, we got it done eventually.
+36947	What's up, sourpuss?
+36948	Would you shut up already?
+36949	Alright, alright, I'll just pay the fine.
+36950	Yeah split up! We gotta go!
+36951	We almost done back there?
+36952	You are not gonna get lucky tonight. Just sayin'.
+36953	I think you gotta turn around. Mud Club's the other way.
+36954	We didn't do too bad.
+36955	How do you not lose that little guy?
+36956	Hoo! Alright...
+36957	Okay, that sucked.
+36958	C'mon, Lu! Fuck it up!
+36959	Hand it over. Move!
+36960	Just mixing it up...
+36961	You're scarin' people, babe.
+36962	You have no idea what you're doing...
+36963	What an asshole...
+36964	You kiddin' me?
+36965	Shut up, car's ugly anyway.
+36966	Just calm down!
+36967	Hey. Just move on.
+36968	~sl:0.96~Okay... now I'm awake.
+36969	That a trick question?
+36970	C'mon. You're good!
+36971	Yeah sure. I'm a big boy.
+36972	Fuck it. Stay still.
+36973	The hell we doin here, Lu?
+36974	You say the word, we're gone!
+36975	I mean it, ma'am. I'm sorry.
+36976	Just can't picture you milking anything.
+36977	Not good.
+36978	Hey babe...
+36979	Lady, whatever you say.
+36980	Yeah, that should be good.
+36981	I like your car.
+36982	Hey thanks, y'know that was fun.
+36983	Didn't think anybody cared.
+36984	How 'bout we just move on?
+36985	Officer, can we get a fuckin' move on here?
+36986	Let's go guys get after it!
+36987	Coffee. Yeah, you're the fuckin' best.
+36988	Hey, it was going so well.
+36989	Uh... hi.
+36990	Whatever, they're not gonna give a shit.
+36991	Yeah, not trying to start something.
+36992	Y'know I think they liked you...
+36993	Thanks, lady. I've been having trouble sleeping.
+36994	They know what we're wearing.
+36995	We gotta go, Lu! Now!
+36996	Nah, I think I'm good.
+36997	Let's make this easy, OK?
+36998	Wow. So angry.
+36999	Hey, I think I smell smoke. Any idea where it's coming from?
+37000	~sl:0:1.95~Okay, now I have your attention...~sl:0.36~fuck off.
+37001	~sl:0.52:0.71~Hm...
+37002	~sl:0:0.94~Looking good...~sl:1.16~That's a joke.
+37003	Cool if we stop by this Pay 'n' Spray?
+37004	Okay fuck this, I'm out.
+37005	Well Lu, if you're doin' this, you mind if we catch up later? I got a bunch of shit to take care of.
+37006	More comin' in!
+37007	Don't fucking talk over me!
+37008	Ah never mind, I got it.
+37009	That was fun...
+37010	What are you guys training for, a fucking heart attack?
+37011	~sl:0.51~How bad is it?
+37012	Let's hit the other buildings!
+37013	Every cop's gonna come running.
+37014	Wipe these fuckers out!
+37015	Sorry. Sore throat. You're losers.
+37016	Hey. We doin' this?
+37017	Yeah, that was a mood killer...
+37018	Hey, assholes!
+37019	That get your attention? Money, now.
+37020	Dude, my day hasn't even started yet and you've ruined it.
+37021	Park there!
+37022	I'll find another one.
+37023	Wake the fuck up and move, people!
+37024	Aw. She left.
+37025	Let's get the fuck out of here.
+37026	Ah, you know. Minding my business.
+37027	Careful. I'm gonna do your friends a favor and shut you up.
+37028	You're damn right.
+37029	One more time, you're an asshole.
+37030	Should you be running so soon after surgery though?
+37031	Next one's going through a window.
+37032	Can we do what we came to do?
+37033	Well, that was predictable.
+37034	You think we should wait it out?
+37035	You should, though.
+37036	See ya... squids.
+37037	If I were you, I'd start apologizing.
+37038	Ah! Fuck! You!
+37039	We got this! It's not over yet!
+37040	Ah, shit. Don't want them catching us with this drive.
+37041	Whoa, someone's got an attitude.
+37042	Let's go! I'll cover the doors.
+37043	Just minding my business. You should try it.
+37044	Even from here you're a hot mess!
+37045	That way.
+37046	Get over it, okay?
+37047	Window! Window!
+37048	C'mon, move. You don't wanna piss her off.
+37049	Hurry up. Stop wasting our fucking time.
+37050	Wow. That vintage?
+37051	Mm. Gotta love watching you fight.
+37052	C'mon, hurry!
+37053	That's just weak.
+37054	No time to chill, huh?
+37055	Well you're a fucking joke, you know that?
+37056	Yeah, I've been dealing with some shit.
+37057	Well, this was fun. Bye.
+37058	Oh, a chopper. Okay.
+37059	How 'bout a burger?
+37060	Good times, right?
+37061	It just happened, I dunno. Relax.
+37062	Man, it's dead in here...
+37063	Did you just give up or what?
+37064	Whoa, alright. That's all it's gotta be.
+37065	Dickshit bitch, fuck you.
+37066	Not your stupid ass again.
+37067	I said you suck.
+37068	Yup. Right behind you.
+37069	Hey! I look like I'm fucking around?
+37070	They got vests!
+37071	~sl:0.63~I knew that'd make you mad.
+37072	Hey, even if you get me. You won't get her.
+37073	Hey, folks.
+37074	Just gonna drag your buddy into this?
+37075	You really hear the ocean at night, don't ya?
+37076	You good if I leave for a bit?
+37077	Nice place!
+37078	There you go, see? We're cool.
+37079	Yeah, pretty smooth...
+37080	You dropped your drink.
+37081	Grow the fuck up.
+37082	Wanna get the fuck outta my face?
+37083	You won't get no shit from me.
+37084	Hey, you still comin?
+37085	Oop, okay...
+37086	I'll catch one of you!
+37087	C'mon guys. It's a party.
+37088	Money. Now.
+37089	You'll live!
+37090	~sl:0:0.78~Stop that bike!
+37091	Real nice!
+37092	Really? You? Another burger?
+37093	Gotta stay strapped.
+37094	What about you? You got something to say too?
+37095	Hey, too close for comfort, I get it.
+37096	Don't be fuckin' stupid.
+37097	I don't think you got enough back up, asshole!
+37098	I like your hat.
+37099	Don't you walk away from me.
+37100	Hey, it's mine, why do you care?
+37101	Hope they paying you right.
+37102	Alright, alright, you guys win.
+37103	You earned it.
+37104	Shit, that is freaky.
+37105	Yo, you could've fuckin' killed me.
+37106	They won't have anything, Lu. We just hit 'em.
+37107	You know we still gotta sell this thing, right?
+37108	Oh, forget it.
+37109	Hey! Are you tryin' to die here?
+37110	Sweet dreams, sleeping beauty.
+37111	And you?
+37112	I heard this spot's worthwhile...
+37113	Shouldn't have pissed her off.
+37114	Best stay out of it, huh?
+37115	By the way, I'm gonna need some cash, bro.
+37116	You got this clown.
+37117	Should we check it out?
+37118	Gimme the code for this thing.
+37119	Not too much.
+37120	So shoot me then.
+37121	Open the fucking register!
+37122	You might wanna soften the approach.
+37124	That was close...
+37125	Hello? Go!
+37126	Shut your fucking mouth.
+37127	Sorry. Must've slipped.
+37128	Happy to help.
+37129	Hey, ma'am? I don't give a fuck.

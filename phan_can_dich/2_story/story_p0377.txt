@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan story_p0377 | 350 dong | id 121893-122242
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0377_ban_dich.tsv
+# --- nhom 0xb9b1c19aa735f36c ---
+121893	You're a brainwashed moron!
+121894	Oh no, no, no!
+121895	~sl:0:2.55~A lot of robberies have been happening in this area.~sl:0:2.45~I-I know there's a larger conspiracy attached to it,~sl:0~I-I'm just not exactly sure which one yet.
+121896	No, I'm not okay! An assassin just tried to end my life because I know too much!
+121897	Just... Please let me go!
+121898	Ugh, what do you want?
+121899	Don't ignore me! Let's have a real conversation!
+121900	The more the merrier!
+121901	No, I'm done, I have to go dig a hole!
+121902	Oh no! Oh God! I never got... to see... the inside...
+121903	Unlike most things, that's very true.
+121904	Get off! What are you doing?
+121905	Who are you? Who sent you?
+121906	You wanna get rough? You really wanna get in the ring with me? I watch Muay Thai!
+121907	Jeez... Am I the only one not part of the singularity?
+121908	That's all the cash, I swear!
+121909	Oh, hey! What was that for?
+121910	I don't like this... I really don't like this...
+121911	Don't kill me! I'll stop spreading the truth! I'll burn all my Hollow Earth research!
+121912	Stop it! Right now!
+121913	Oh that's really exciting!
+121914	Hey! Why would you do that?
+121915	I'm afraid I don't allow weapons in here in case you were sent to kill me.
+121916	Eat dirt!
+121917	Put away your weapon! I won't ask again!
+121918	No! Mngh!
+121919	Oh shit... That's really really bad...
+121920	Screw it! You'll always be an ignorant asshole!
+121921	I- I need police! I need secret service! Send all the troops here right now!
+121922	Oh not you again! Go away!
+121923	As long as you didn't plant a tracking device on me, we're good.
+121924	Ugh, yeah, so?
+121925	Society already is a prison, so your new life on the inside really shouldn't be that different.
+121926	Alright, you made your point, now please leave.
+121927	No, oh no!
+121928	Hey, what, stop it!
+121929	I asked you a simple question!
+121930	Damn it! Why?
+121931	Okay thanks...
+121932	Hey, hey, get off me! Who sent you?
+121933	Hmm, no I can't risk the authorities coming here. You'll have to leave.
+121934	No! Leave me alone! I've had enough!
+121935	Snap out of it, you brainwashed idiot! Break out of the hivemind! The Real You doesn't want to do this!
+121936	No! No fighting allowed in here!
+121937	I don't have time!
+121938	Ow, hello?
+121939	I gotta get back to digging my hole.
+121940	Take your time. Let the truth sink in.
+121941	Hey, a little help over here, I'm being harassed!
+121942	Oh, oh shit! No!
+121943	Yeah, yes. My brain is fine and that's all that matters.
+121944	Excuse me? Do you know who you're talking to?
+121945	Hey, wait, did I say something?
+121946	Maximum security for this nutjob!
+121947	No one treats me with the respect I deserve!
+121948	Reptile...
+121949	Hmm, strange...
+121950	Why are you back? Who sent you here?
+121951	Here, take it!
+121952	Shit, I knew I was getting too close, I knew they would come for me...
+121953	What? Who are you? Don't kill me!
+121954	Brainwashed...
+121955	Why are you doing this? Are you trying to send me a message?
+121956	Hey! Are you trying to intimidate me? It's not working!
+121957	Take them, I'm done.
+121958	Are you undercover or something? Are you trying to send me a message?
+121959	I'm about to call the cops! Is that what you want?
+121960	Give that back! My excavator money!
+121961	I'm not listening to your propaganda anymore!
+121962	Well, I'll be here.
+121963	Ignorant, small-brained, asshole...
+121964	Go to hell! Oh wait, you're already here!
+121965	Please! Stop!
+121966	Why are you still here? Please leave!
+121967	No! My phone! All my theorems are in there!
+121968	Yeah, you know it!
+121969	Agh! Ow!
+121970	Can you stop?
+121971	Are you just trolling me?
+121972	What? Why did you do that?
+121973	Ugh, hello?
+121974	Lie, lie, lie, all lies.
+121975	Hello? Are you trying to access my thoughts?
+121976	Um, have we met online or something?
+121977	Now get out of here, you sheep!
+121978	What's wrong with you? I don't want to clean that up!
+121979	Agh, that sucks...
+121980	No! What? Why!
+# --- nhom 0xf43e8fb333d203d3 ---
+121981	He's fuckin' dead when he gets out here.
+121982	~sl:0:3.43~~tone~ [sigh] ~tone~Yeah... that goes too, but don't overcomplicate things.~sl:0:2.68~Just get rid of it, along with his stuff.~sl:0.32~I don't care how, just be discreet and far away as possible.
+121983	Yeah. They don't make 'em like Donnie. Not anymore.
+121984	Make it look like he skipped town.
+121985	That's the crew.
+121986	Less questions, and, ah, fuck it. Take it all over to the lock up. I'll deal with it.
+121987	~sl:0:4.86~You have dialed Donnie. Leave a message and you just might get lucky.
+121988	~sl:0:1.18~Good, good.~sl:0.94:4.7~Y'know, I knew that man over twenty years, he was an outlaw, a free bird.~sl:0.21:2.31~This is exactly how he would've wanted it.~sl:0.82~Gonna toast him at sunset.
+121989	We don't have all day!
+121990	Wait, am I crazy? That marauder asshole from the bar's in there.
+121991	Why won't you answer your fuckin' phone?
+121992	There's for sure someone in there!
+121993	Can't help me now, can you, snow man?
+121994	That's everything cleaned up. Donnie's in the wind.
+121995	~sl:0:3.86~Yeah, the United States of Donnie's. The Donch Republic, that flag.~sl:0.76~Yeah, it was always up when he was home. You might want to lower it.
+121996	~sl:0:0.7~Wow...~sl:0.58:1.54~These are definitely not clean.
+121997	Don't worry, Captain. He's not gonna beat your ass this time.
+121998	Well, look who it is! The boyfriend!
+121999	~sl:0:3.74~Well, look who it is, the boyfriend! Gonna sucker punch me again?~sl:1.12:0.53~Yeah.
+122000	Hey! What the fuck! Get back out here!
+122001	Fuck this! Return to base!
+122002	That's that, then. They'll know he's gone. Sun's come down on the United States of Donnie...
+122003	Knock, knock, knock, buddy!
+122004	~sl:0:0.7~Hey.~sl:0.67:1.21~Got rid of Donnie's car.~sl:0.54:2.02~If anyone's paying attention, they'll think he left, but...~sl:0.79:3.52~this guy's got a lot of shit. Still got that bag with me.
+122005	On me, it's fucking on when he comes out.
+122006	Brian, I'm at Donnie's.
+122007	~sl:0:0.68~Okay.~sl:0.43~Let's see who's getting the ass beating.
+122008	Off the island and trash it.
+122009	Fucking guy's on our six!
+122010	Better run you fuckin' squabs!
+122011	You need a gun, pussy boy?
+122012	Sure, don't worry about it.
+122013	Come on out and get this over with!
+122014	Hmm. Something to remember you by.
+122015	Donnie in there? Tell him to get his ass out here!
+122016	Leave us alone! You yokel-fucking shit.
+122017	It's the fuckin' airforce.
+122018	Nice try, but we're not comin' in after you!
+122019	I already got rid of his car, too.
+122020	Fucking run!
+122021	There's only one way in and one way out!
+122022	It's that batboy from the bar!
+122023	He's runnin'!
+122024	Donnie!
+122025	Is the flag up?
+122026	Jason, I said use your head, son. You were supposed to get rid of his stuff along with his car,
+122027	Good. I hope you left it somewhere discreet. Drop Donnie's stuff in my lockup, I'll take care of it.
+122028	We need air support!
+122029	He fucking shot him!
+122030	Wanna do anything about the Blista?
+122031	Fuck, let's get outta here!
+122032	Oof, Donnie. Where's that bag?
+122033	Shit! Gun!
+122034	You think he and Donnie are, like, a thing?
+122035	~tone~ [sniffs]~tone~
+122036	We need more of that product, bro. I fuckin'- I need it now. Call me.
+122037	It's really not cool to make us drive all the way out here.
+122038	That's... incriminating.
+122039	Sucker punch? Why don't you and your little mermen fuck off, before I beat your ass again.
+122040	Listen! We are the Airforce! You have to listen to us! Come out! That's an order!
+122041	What's in the bag? You got something for us?
+122042	~sl:0:2.18~Yeah, okay, just grab his bag,~sl:0:3.36~take anything and everything that links him to our thing, to me.~sl:0.34~And use your head, we don't want anyone gettin' clever, you know.
+122043	Guess I found the coke.
+122044	Goddamn it, he's not here. Fuck! Fucking Donnie. Alright, let's RTB.
+122045	SBW stash? Where's this at?
+122046	Round two, dickhead!
+122047	Hey! You scared of the rematch?! I'm ready when you are!
+122048	Weapons free! Get him!
+122049	Accident waiting to happen.
+122050	Sucker punch? Why don't you and your little air raid fuck off, before I beat your ass again.
+122051	Always liked these.
+122052	Let's settle this like men!
+122053	Shit, don't let him get away!
+122054	You're not gonna sucker punch me again!
+122055	Tourist map? Really?
+122056	Evidence removed.
+122057	Hey, Donnie!
+122058	Is this how you thank us for our service?
+122059	Let's fuck him up!
+122060	Get your ass out here. Do it for your country.
+122061	Cheers, Donnie.
+122062	Donnie! We see you moving around, you shifty fuck! Get out here!
+122063	Alright, one last ride in the Blista.
+122064	Now well, that's it, then. Then they'll know he's gone. Sun's come down on the United States of Donnie...
+122065	I lowered the flag.
+122066	Leave us alone, you fuckin' drug dealer!
+122067	The flag?
+122068	That's for you, big guy.
+122069	Is Donnie in there or what? Stop blowing each other and come out!
+122070	We're not just gonna bring the war into your territory! We're naval academy graduates! We're smarter than you!
+122071	~sl:0:2.2~And, yo, if it's about that thing at the Rusty,~sl:0~stop being such a little pussy-bitch, okay?
+122072	Yeah, I lowered the flag.
+122073	~sl:0:4.04~Yeah, The United States of Donnie's. The Donch Republic... that flag.~sl:0.19~Yeah, It was always up when he was home. You might want to lower it.
+122074	I disagree. Now's the perfect time!
+122075	Rest in peace, Donnie.
+122076	You can't just go back inside! We already saw you!
+122077	Now's not the time, guys. Fuck off.
+122078	Eyes up! It's that asshole from the bar!
+122079	That's nice, Donnie.
+122080	We're not leaving until you come out here!
+122081	~sl:0:2.92~Aww, fuckin' hell, Donnie, what you need that for?
+122082	Let's just wait right here. He's got nowhere to go.
+122083	Donnie! We can see you, bro!
+122084	Hey, it is that fucking batboy!
+122085	Marauder running from a fight. Pussy.
+122086	Donald.
+122087	Hey, buddy! Come out here! Let's talk!
+122088	Yo, Donnie. I left, like, six messages. Where the fuck are you?
+122089	'Ey, get back here!
+122090	Get him, fuckin' get him!
+122091	So much fucking junk, bro.
+122092	Mm-hmm. No more.
+122093	How's that for a sucker punch?
+122094	Come on, douchebag! You got nowhere to go!
+122095	Right. Evidence, evidence.
+122096	Yeah, get out here and serve your country, Donnie!
+# --- nhom 0x2b1dc9ffd3c0ba25 ---
+122097	It's under “Gringo Puto Estúpido”.
+122098	~t~In Spanish: Come, bitch!
+122099	You too.
+122100	~sl:0:1.15~~tone~ [screams] ~tone~No, you fuck!
+122101	They're here, let's get this done. Go help 'em out.
+122102	Say something. C'mon.
+122103	I gotta look tough!
+122104	~t~In Spanish: Go with your friend, baby. The boss will discipline you.
+122105	~sl:2.4~Aah!
+122106	Whatever, let's go Monty!
+122107	Know anybody?
+122108	~t~In Spanish: Hey, you.
+122109	Sexy mami, looking fine.
+122110	Hey, can I have some of that chicken?
+122111	~t~In Spanish: Hey, dolls. Let's talk.
+122112	C'mon, Izzy.
+122113	Wake up, man.
+122114	~sl:0:2.23~I don't know what the fuck that was back there.~sl:0.87:0.9~Yeah...
+122115	Hey, Monty...
+122116	I've been praying, and you're the answer.
+122117	It's good! It's good!
+122118	~sl:0:1.19~¡Gracias, baby!
+122119	You ain't cracked shit, pendejo.
+122120	~t~In Spanish: Fuck, what was that?
+122121	We gotta get daylight between us.
+122122	C'mon, girl! We gotta date!
+122123	C'mon, let's get this done.
+122124	You know how that works, right?
+122125	No one wins a chicken fight, especially not a chicken.
+122126	~t~In Spanish: Where she going?
+122127	Izzy, come back!
+122128	You want us to... do some pics with you?
+122129	No, bitch. You first, alright?
+122130	Uh, okay..
+122131	~t~In Spanish: Nah, bitch, wrong move.
+122132	~t~~sl:0:1.8~In Spanish: This my cousin, Izzy.~sl:0.34~Can't take her anywhere.
+122133	You helping us or not?
+122134	Let's go, Izzy.
+122135	Oh my God, move it left!
+122136	Let's do a shot with the tequila.
+122137	You nice with that, yeah!
+122138	~t~In Spanish: They for Monty.
+122139	Yo, I think he's cracked.
+122140	Hate that.
+122141	Great, welcome back. Let's go!
+122142	Wild party.
+122143	What you doing? Go help 'em out.
+122144	Hey! Careful, Jay.
+122145	Yeah, promises, promises.
+122146	Izzy, c'mon.
+122147	Okay, I'll grab the legs, you...~n~~m~Yeah. Yeah, yeah, yeah.
+122148	More to the left, babe.
+122149	Nah. This is a different sort of crowd. I'll text him.
+122150	Raul's on Vespucci Island!
+122151	~t~In Spanish: You're not going anywhere! Come on, lay 'em down!
+122152	Very sexy, ladies. Very sexy.
+122153	And inside is our target.
+122154	Yo, these loaded?
+122155	The digger, man. Get in it.
+122156	Finally, c'mon.
+122157	Yeah, well, let's see what we can squeeze, right? Hey, you ready to go?
+122158	Yo, what's up? This place is... dope!
+122159	Hey, how do you get them to fight like that? That shit's crazy.
+122160	~t~In Spanish: Oh, they can walk! Easy, easy...
+122161	Watch it! Boy's looking hungry.
+122162	~t~In Spanish: Where you going?
+122163	You got a big mouth, chica. I like it.
+122164	Oyé Monty, you want a little drink to loosen up?~n~~m~Nah, nah-nah-nah-nah... I'm good, here,
+122165	This the one!
+122166	What are you doing? Keep your gun on him.
+122167	~sl:0:4.75~Luis, bienvenido. Good to meet you in person.~sl:0.5:2.63~You've been a tough nut to crack.
+122168	~t~In Spanish: They're cornered, back me up!
+122169	~sl:0:5.13~I don't know, it's looking real bad for you, Monty, real bad.~sl:0.08~Sure you don't want to talk to us?
+122170	This way, Iz!
+122171	He drowns, job's off.
+122172	Yeah, Monty!
+122173	Drop him closer, babe!
+122174	Come give a hand with this.
+122175	How this, Monty?
+122176	~sl:0:0.7~Karim?
+122177	Nice and close. C'mon!
+122178	Lucia and Andrea are pulling in. Go help 'em out with the cargo, yeah?
+122179	We're not gonna end up with our heads in beer coolers, are we?
+122180	¿Mor? I'm talking to you.
+122181	Little to the left.
+122182	Okay. You too, papi. Bye.
+122183	Smile bitch. You gonna swallow those teeth!
+122184	~t~In Spanish: Over there, over there!
+122185	Mm. A little dry.
+122186	Hey, anyone want some of this chicken?~tone~ [laughs] ~tone~
+122187	Okay. Get him out of the water, man. Pull him up.
+122188	~t~In Spanish: Don't fucking move, bitch, you stay with me. And shut up.
+122189	Aah! ¡Mierda, mierda, mierda!
+122190	Little more left, Jay.
+122191	Yeah, no shit. Speaking of, how'd you two end up working together?
+122192	Dress to impress, and bring a sexy friend.
+122193	It's cool, Iz. Let's go.
+122194	Hell no, give me that.
+122195	Okay, c'mon. Focus.
+122196	~t~~sl:3.1:3.59~In Spanish: Come on, don't let up!~sl:0.65:3.51~In Spanish: Did you see, baby? That's my rooster.
+122197	~sl:0:3.65~Sorry, baby, but we going to Monty.~sl:0.56~Chill out, Izzy.
+122198	Oh shit... Izzy, what the fuck?
+122199	Let him see it.
+122200	Jason, where the fuck are you? Get back to the construction site!
+122201	Let me see if I can get this fucker awake.
+122202	Vespucci Island!
+122203	Tranquilo, he can't talk with his neck snapped.
+122204	~sl:0.45~It's 198, you fuck, 198!
+122205	~sl:1.14~Ahh! You psycho bitch!
+122206	Hola, bebé.
+122207	~sl:0:2.91~I ain't ever seen a chicken fight before. I like it!
+122208	~sl:1.42:1.14~You fuck with me?~sl:0.52:4.01~I... I fuck wi- I fuck with you! ¡Pendeja!
+122209	Across the street, there is a La Polilla Negra hold up.
+122210	Get your ass in here, baby!
+122211	What was that? C'mon.
+122212	Don't pull that shit again, you stay with us. Entiende?
+122213	~t~In Spanish: Whore.
+122214	Girl, c'mon.
+122215	What you want me to do with him?
+122216	~sl:1.53:1.6~Shit!
+122217	~sl:0:2.64~She said, "how we get 'em to fight?"~sl:0.55~Instinct, baby! They're killers, they love it.
+122218	~t~In Spanish: What's this?
+122219	Yeah, I'm good, papi. Fuck off.
+122220	~t~In Spanish: Woo! Dope!
+122221	~t~In Spanish: Hey, mami. Where you going? Come here, baby!
+122222	Yo, pull him out!
+122223	Try to be... sexy.
+122224	Yeah. A-okay.
+122225	You think you could handle this?
+122226	Fuck, Izzy! C'mon!
+122227	Hey, Monty!
+122228	~t~~sl:1.47:1.26~In Spanish: He's waiting.~sl:1.37:0.72~Come.
+122229	~t~~sl:0:2.99~In Spanish: Honey, where you going without saying hello?~sl:0.74~Stay with me, I'll keep you safe.
+122230	Niña, over here.
+122231	Yeah, come here, puta!
+122232	Can you tell Raul we got the package? We're on our way.
+122233	He's gonna get bit.
+122234	~t~In Spanish: Careful, Jason.
+122235	¡Mierda!
+122236	Hey, what you want, huh?
+122237	Pull him up. Let's go. Up, up!
+122238	~t~In Spanish: She's lucky I'm old.
+122239	Way down.
+122240	Move it left!
+122241	Oh. Yeah, yeah, yeah...
+122242	C'mon, baby! Let's go!

@@ -1,0 +1,345 @@
+# GTA6 VIET HOA | phan story_p0251 | 339 dong | id 82147-82486
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 339 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0251_ban_dich.tsv
+# --- nhom 0xf408376c5ebb70db ---
+82147	Enough of this! I'm detaining you!
+82148	Why are you back?
+82149	I've got an armed individual approaching the base, stand by...
+82150	I need you to leave right now!
+82151	Hey, you can't do that around here!
+82152	Target's now in a vehicle!
+82153	You can still surrender!
+82155	Holy... shit!
+82156	What the hell you tryin' to do?
+82157	You heard him, drop it!
+82158	Covering! Covering!
+82159	You get a visual, you drop them!
+82160	I don't even care...
+82161	No, hey, stop, get back!
+82162	Roger that!
+82163	Target's pinned!
+82164	Stop talking right now!
+82165	No eyes on target!
+82166	They're hit!
+82167	Hands! Hands! Hands!
+82168	Gonna put you down!
+82169	Stop it! Now!
+82170	We've got wounded here!
+82171	Hang in there, I got you!
+82172	How hard is it to find a civilian?
+82173	Hey! Leave! Right now!
+82174	I can't reach the target!
+82175	Hey! I said stop! You trying to get detained?
+82176	Comply, now!
+82177	Lock it down! Lock it down now!
+82178	Hey! Down, right now!
+82179	Do your job, let's go!
+82180	I will not warn you again! Leave the area now!
+82181	Push up! Go!
+82182	Drop that weapon!
+82183	Taking heavy fire!
+82184	Hey, what the?
+82185	Hey! Yeah, you over there! This area is secured, you have to leave now!
+82186	No sudden movements, understood?
+82187	You need to listen when I speak, you got that?
+82188	Hey, we got a weapon!
+82189	Hey, you! Get away from there!
+82190	If you move again, I will use lethal force!
+82191	They're making a run for it!
+82192	Focus up! We're close!
+82193	You're in for a bad time. We're not gentle on suspected terrorists...
+82194	Area's off-limits to civilians...
+82195	Military personnel only, keep moving...
+82196	The hell do you think you're doing? Stop!
+82197	Shit... right here!
+82198	Targets are running, targets are running!
+82199	I thought I'd get a medal after deployment. Instead I spend all day dealing with assholes. Just send me back, bro...
+82200	Last chance... drop the weapon!
+82201	Exit the vehicle! Exit the vehicle!
+82202	Are you gonna be a problem I gotta deal with?
+82203	Hey! Get me some backup over here!
+82204	Oh shit, man down!
+82205	Stop right now! We're authorized to use force!
+82206	Fall back, fall back, fall back!
+82207	I need cover!
+82208	Watch where you're going.
+82209	Hey, you! How the hell'd you get in here?
+82210	Yeah, real nice. Time to go...
+82211	Target's hurting, they're wounded!
+82212	Last chance to leave the area before I treat you as a threat!
+82213	That's enough. Leave the area now...
+82214	I need a medic! Ah... shit!
+82215	Alright... just watch yourself...
+82216	Try anything and I will drop you in a second.
+82217	Wouldn't last a day in basic...
+82218	Target swapped vehicles!
+82219	Stay down, stay down!
+82220	Authorized military personnel only! Leave now!
+82221	You need to follow orders!
+82222	Stay on your toes! We gotta secure the area!
+82223	I might have something here...
+82224	Man down, man down, man down!
+82225	Not here to chat...
+82226	Hold on, hold on!
+# --- nhom 0xd8f52594162c6392 ---
+82227	This is some bullshit, it's too much, dog.
+82228	No here, take it. I'm just trying my best.
+82229	What the fuck is wrong with you? Are you nuts?
+82230	Nah, nah, you do not pass the vibe check, try somewhere else.
+82231	Yo! What's your problem, huh?
+82232	Shit, as I was saying...
+82233	Like, yeah...
+82234	Can I get you somethin'?
+82235	Whoa, what's up? What's up?
+82236	You bitch-ass virgin.
+82237	W-what? No, bro, I can't do that shit!
+82238	~sl:0.27:2.72~Oh God... Oh shit, oh no...~sl:0.71:3.42~I can see the light, I can hear the horns...~sl:1:3.29~Lowkey a fire anthem... I don't hate these vibes...~sl:0.45~Needs a couple 808s... Maybe some synths...
+82239	Pause, bro, stop this weird shit!
+82240	Ow! What, what? Shit!
+82241	Yo, get off.
+82242	I-I'll open it, I'll open it...
+82243	Cash only, baby. We old school. ATM's over there.
+82244	Man, fuck it...
+82245	Yo, yo, I'm serious, you're freakin' me out.
+82246	What's your frickin' problem?
+82247	Oh thank you, God... Or the simulation... Or the aliens that control people's brains...
+82248	Agh, wait, what the shit... I'm being terrorism'd!
+82249	That's it, I'm quitting again.
+82250	Asshole. If the cops find my stash I'mma be so mad, bro.
+82251	Ah, shit, sorry, dog.
+82252	Uh whoa, whoa, whoa, whoa! What the fuck?
+82253	That's facts.
+82254	What the fuck? Why the fuck would you do that?
+82255	I don't frickin' know.
+82256	Nah, nah, nah, nah, nah, nah. Nah, man, not again.
+82257	Dude, I'm leaving, alright?
+82258	Dude, cut that shit out.
+82259	Yo, you gotta get out of here, bruh.
+82260	Ah, shit... Oh, fuck!
+82261	Boring-ass fuckhead.
+82262	Oh fuck... Oh, oh fuck! Fuck! Okay, oh shit!
+82263	Yo, you good? Need any help?
+82264	Hello? Police? I'm being robbed... yeah right now!
+82265	Yo, please chill, man.
+82266	Please don't make me do this.
+82267	Nothing? Damn, okay.
+82268	Yeah, I got ya.
+82269	Hey, hey, chill or I'm gonna have to call the cops.
+82270	Agh! Shit. I'm-I'm sorry!
+82271	You... you know what... I'm deadass not even scared of your bitch ass. I'm outta here!
+82272	Oh hell nah, fuck that noise completely.
+82273	Nice try, dingus. Go ahead, give it your best shot.
+82274	Here you go, boss.
+82275	Shit, I sorta loaned myself everything in the register yesterday.
+82276	Ah y-y-you can go in the back! There's a lot of good shit in there you can just take!
+82277	You know what? Whatever.
+82278	Yo, again?
+82279	Yes, yeah, yup, anything you say!
+82280	Get your slimy hands off me.
+82281	W-what the freakin' fuck?
+82282	Awesome. Thanks for that, so cool, now get the fuck outta here!
+82283	I'm... I'm warning you, dude, I will go crazy mode on you!
+82284	Ugh... mommy... mommy?
+82285	Yo, yo, hold the fuck up, bruh!
+82286	Go fuck a blender!
+82287	Hello? Is, um... someone in here?
+82288	Look, I don't really care. Just come get me when you ready.
+82289	That's everything!
+82290	Ah fuck! It's too loud, man...
+82291	Last chance, dude! You really want opps up in here?
+82292	Please do not ever come back.
+82293	Yo, can you move, some of us are trying to party.
+82294	~sl:0.89~Leave me be, you're doing too much!
+82295	~sl:0:1.97~Look... You need money.~sl:0.36~Usually I'd give it away, but they'll fire me if I do it again.
+82296	Ugh, please, please, please! I-I'll do anything you want! I'll do anything...
+82297	Ay, ay, yo! Come out of there! I do not have the energy to beat your ass today!
+82298	Agh! Get wrecked!
+82299	Sorry, dog, not interested.
+82300	Uh, yo... You shouldn't be back there.
+82301	For sure, you good.
+82302	Suck my ass, idiot. Suck my ass, idiot!
+82303	~sl:0:1.76~Uh, hello? Police?~sl:0.34:1.2~Yeah, I got a code...~sl:0.61:1.58~Uh, yellow. Yellow?~sl:0.35:1.55~A guy broke in and won't leave...~sl:0.81~Did no one teach you code yellow?
+82304	Oh shit! The hell?
+82305	Oh fuck! No, no, no, no, please, please!
+82306	I'm... You kno- You know what? I-I can't with this shit anymore, man.
+82307	Fuck... Fuck, fuck, fuck, it's okay. It's okay, just need to lock in.
+82308	Oh, um... A-appreciate it...
+82309	Chill, I'm going as fast as I can!
+82310	One sec, bro, little swamped right now.
+82311	Whoa, whoa. This is VIP. Employees only.
+82312	Uh, thanks. Enjoy yourself.
+82313	I will call the freakin' cops.
+82314	I'm not even listening anymore.
+82315	You're welcome, officers.
+82316	Fuck, I hate cardio. The fuck do you even want?
+82317	N-no, t-take anything, take my phone, my wallet, just don't shoot, alright?
+82318	Fuck you, you fucking pyscho!
+82319	Hey, get your head out your ass.
+82320	Security! Intruder!
+82321	Ow! What the- W-what the fucking shit?
+82322	Uh, okay?
+82323	Yo! Hey, can I get some backup?
+82324	Please, please, no more! You win, I surrender!
+82325	Whoa, whoa, whoa! Too close, bro. Your breath smells like balls... Wait... No that's me.
+82326	Uh, what? You took everything, even the piss right out my dick. Y-you want my wet pants too?
+82327	Nah, nah, nah, nah, nah, nah, nah, nah...
+82328	Like, I don't even give a piss.
+82329	Yo, maximum security for this maniac.
+82330	I'm like 99 percent sure you cannot be here.
+82331	Please, I'm begging you!
+82332	The fuck is happening?
+82333	Ah... okay.
+82334	There! The one that kinda looks like a bitch!
+82335	Nah, nah, nah, nah, this is not fucking cool.
+82336	Gah oh my God what!
+82337	Fuck it, I'm outtie.
+82338	Hey! Hey! For real! I'm gonna... I'm 'bout to buzz the fuzz.
+82339	Yo, take a step back.
+82340	Yo, can I help you?
+82341	Bitch-ass punk.
+82342	911, ever heard of it? Don't make me get the frickin' pigs involved.
+82343	T-take it all... Self-checkout, I'm-I'm-I'm on break.
+82344	Oh hell no, please not again.
+82345	Oh fuck! You're so strong, dog!
+82346	What the what?
+82347	Nah fuck that, fuck those vibes.
+82348	Wait, I swear I know you from somewhere?
+82349	~sl:1.57:1.54~S... Someone help!~sl:0.12:3.03~I need mouth to mouth! Preferably from an 8+.~sl:0.09~If you can't find a 10, a 9 will work completely fine!
+82350	Okay... I got nothing else to offer...
+82351	Watch it, alright?
+82352	Woah! Put that thing away before you hurt someone.
+82353	If my mom asks, I was not here, I was at work.
+82354	For real, what's wrong with your crazy ass?
+82355	Yo, the f- Y-yo, the fuck? What are you doing?
+82356	Yo, I see you! I see you, I knew I wasn't crazy.
+82357	Fuck, fucky, fucky, fuck, fuck, fuck, fuck, fuck! Fucky...
+82358	Jesus... Christ, please don't kill me, I have so much potential!
+82359	Yeah. Yeah, you heard my bro. Respect the vibe.
+82360	Um, real shit.
+82361	I-I-I-I surrender! I surrender! I'll do whatever you want!
+82362	You... I don't know you... you gotta go!
+82363	'Ey... no, get outta there, weirdo!
+82364	Yo? H-hello, hello? Police? Can you come here, please? I'm-I'm scared, for real. Like, really bad.
+82365	It's bulletproof, moron.
+82366	Bro, get down... do a backflip!
+82367	What, you want me to join your gang or something?
+82368	Bruh, I can't, I'm done, fuck this.
+82369	Fuckin' frickin' shit balls.
+82370	Ow, ah, I'm hit, I'm hit, player down! Player down!
+82371	Move it or lose it, bozo.
+82372	Nah, if you guys are trying to fuck around, you better take it somewhere else.
+82373	Shit, well, thanks, I guess.
+82374	Oh, o-okay... You know what? Whatever.
+82375	Yeah, no. Yes, duh, you got it!
+# --- nhom 0x58ee1292d4126f56 ---
+82376	You authenticate art?
+82377	This bronze of yours may prove to be worth something,
+82378	Here's the statue. Let's go see one of those antique dealers.
+82379	~sl:0.51:3.17~From Capri? What are we picturing here?~sl:0.55:3.12~A big chandelier by the stripper pole? A persian rug?~sl:0.25~Actually, Boobie might like that.
+82380	Think we're doing the right thing here?
+82381	So, Capri?
+82382	Are they closed?~n~~m~Think we gotta go upstairs.
+82383	That is, if it's... real.
+82384	~sl:0:3.14~Yeah, but if we get paid for it, then the money's cursed.~sl:0.37~That's how this stuff works.
+82385	Stuff?
+82386	or it may also be a wonderfully forged hunk of junk.
+82387	the old stuff's so rickety and drab.
+82388	Ready to see what our statue's worth?
+82389	Uh, where are you going?
+82390	Lu, we can't sell the statue without the statue.
+82391	I don't know who told you that,
+82392	Why is it always sex trafficking with these people?
+82393	Buckle up.
+82394	We goin' the right way?
+82395	~sl:0:2.83~The store should be on the corner of South Cunningham Drive~sl:0~and East Buckley Drive, in the middle of town.
+82396	~sl:0:2.3~Yeah, I was there the other day.~sl:0.09:1.79~Those fucking cops are out of control.~sl:0.11:3~It's like they want us to know it's not meant for people like us,~sl:0.27~out of our budget.
+82397	You wanna pick up some stuff for the apartment?
+82398	and absolutely beautifully executed. Extremely valuable.
+82399	Up to you.
+82400	Wanna take the elevator?
+82401	Not to mention the smell.~tone~ [laughs] ~tone~
+82402	Good place?
+82403	handing over to you.
+82404	Okay and what is this missing, Jay?
+82405	C'mon. Let's take the elevator.
+82406	And please, let's keep this all entre nous, shall we?
+82407	~sl:0:3.9~I looked it up, these bronze statues can go for like, ten Gs or more.~sl:0.06:3.18~And the really rare ones? Hundreds of Gs.~sl:0.05~And the really, real rare ones? Dude, we could be set.
+82408	We're getting there.
+82409	Hey, d'you guys buy old, uh, rare statues?
+82410	I'll be in touch, farewell.
+82411	Really? 'Cause I was thinking, waterfront property, nice yacht docked outside.
+82412	~sl:0:1.37~Yeah, really.~sl:1.01:2.94~I mean, we could just throw it in the sea.
+82413	Uh, what are we waiting for?
+82414	It's something I inherited from my rich uncle.
+82415	We could own a yacht. I like that for us.
+82416	Ready to sell this thing?
+82417	Hey, what if they ask where we, like, got the statue?
+82418	The choice is yours.
+82419	Way up there.~n~~m~Nice language, Miss. Now, please leave.
+82420	Meh. The Ranter reviews use a lot of big words so...
+82421	This item could prove to be... very significant for...
+82422	Yeah, I know.~tone~ [laughs] ~tone~Kinda out of our budget.
+82423	Oh really? 'Cause I was thinking, waterfront property, nice yacht docked outside.
+82424	Oh, shit! That's where you got fucking kidnapped, right?
+82425	Bye, little lady.
+82426	As long as they can tell their friends
+82427	We gotta get the statue.
+82428	Your rich uncle's attic, yes indeed,
+82429	Yeah, shit. Soon, okay? We'll get to it.
+82430	It is real, okay. I got it from-
+82431	~sl:0:1.44~All this old shit is stolen.~sl:0.14:1.61~They took it out a tomb or something.~sl:0.46:2.74~This is just... stolen a little more recently.~sl:0.8~As long as we tell them something, they'll chill out.
+82432	people such as yourselves.
+82433	Yeah, it's not meant for people like us. Way out of our budget.
+82434	I intend to find out what's what for you and let you know.
+82435	Yeah, I don't know. What about her?
+82436	They're gonna know it's stolen.
+82437	And half this shit is tacky as fuck, anyway.
+82438	So, Capri? I was there the other day, those fucking cops...
+82439	You know, we still gotta take our lady to Capri. Get her valued.
+82440	Ha, yeah, they got fancy guns.
+82441	Oh, baby. At least the police department's undergone some reforms, huh?
+82442	Okay. Stairs it is...
+82443	Yeah, okay, maybe not...
+82444	Regency style.
+82445	I dunno. Um, say you bought it at a swap meet.
+82446	Ahh, let's just keep this between us, shall we?
+82447	Okay, it's time to find out what we've been holding onto all this time.
+82448	We want to know what it's worth, and
+82449	We're leaving, lady.
+82450	We gonna go, or?
+82451	Hm. Okay, add it to the Maybe list.
+82452	Alright, there's the statue. Next stop, Capri.
+82453	Yeah, I still think they'll treat us like scum. Wouldn't have it any other way.
+82454	She has her own professional standards,
+82455	We could grab the statue, head to Capri, see what she's worth?
+82456	Up to you, let me know if you change your mind.
+82457	Pull off. This our exit right here.
+82458	Let's go to Capri.
+82459	You wanna grab our statue? We could go to Capri, see what it's worth.
+82460	Yeah, I dunno. Cal's got some theories.
+82461	This is either a very good fake, or it is stolen.
+82462	You seriously gonna leave me here?
+82463	Bronze Venus. If I may?
+82464	Ah, that's what I meant, of course.
+82465	Don't worry. I won't let 'em near you.
+82466	Wow this really a drive, huh?
+82467	Do not fuck with us.
+82468	So, the place we're hitting up's called Evelyn Andrews Antiques and Collectibles.
+82469	They got fancy guns, huh?
+82470	but it's very unlikely you have anything
+82471	and I have mine. We understand each other?
+82472	Sooo, Capri, huh?
+82473	~sl:0.97:3.49~I dunno if some antique store's gonna fork over that kinda cash, but~sl:0.2~I mean, how much is anyone gonna pay under the table for something like this?
+82474	Why? You wanna grab something in Capri?
+82475	I say!
+82476	And, hey.
+82477	Most of our clientele prefer "new" antiques,
+82478	Nice stool.
+82479	the same exact model as worn by
+82480	And sell it. If you'd to like to leave it with me,
+82481	If you wanna stock up on anything while we're out, there's the gun shop on South Cunningham Drive. Woodhatch.
+82482	Let me know if you change your mind.
+82483	Okay... going to Capri. It's time to find out what this statue's worth.
+82484	Oh, and you can hang on to this
+82485	~sl:0:2.39~If they can make money on this, they won't care where it came from.~sl:0.93~Just need to put them at ease, you know?
+82486	Lovely to have met you both.

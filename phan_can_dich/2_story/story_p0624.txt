@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan story_p0624 | 350 dong | id 197122-197471
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0624_ban_dich.tsv
+# --- nhom 0xcb0af7408360c3c3 ---
+197122	Ohh, I just want to make sure you experience all your stay has to offer...
+197123	Sure, I'll try and forget how lame this place is...
+197124	Get some me time in.
+197125	I am glad that I found you.
+197126	Have you fired up Time Jackers on the console yet?
+197127	Everything okay, Mrs. Walker?
+197128	I was wondering if you had a chance yet to stop by my favorite bar here?
+197129	I might not see you for a while if you haven't!
+197130	Guess this is time out for me, huh?
+197131	Yeah... I'll let you know.
+197132	Hey, we're the life of the party, Lu.
+197133	Mr. Walker?
+197134	If you don't mind, can I show you to a bar that we have near here?
+197135	Let me show you to our best bar, and fix that right up.
+197136	Perhaps a little tequila? Huh?
+197137	If I play Time Jackers, you'll leave me alone right?
+197138	They need a cocktail... not me...
+197139	Hey, who doesn't like champagne...
+197140	If you're feeling under the weather,
+197141	Feeling a little restless, eh?
+197142	Apparently.
+197143	Okay... Thanks, man.
+197144	I promise.
+197145	Whatever you need to have a more relaxing time.
+197146	Have a great time.
+197147	Just like old times.
+197148	Everything alright, Mr. Walker?
+197149	It's pretty close.
+197150	I'll take you.
+197151	Guess we're in the cool kids club now, huh?
+197152	plenty of games, and champagne.
+197153	Ha. Please enjoy.
+197154	Run a bubble bath, catch up on your shows!
+197155	You look like you could use a drink.
+197156	Take a beat, relax.
+197157	Yeah, okay. See ya, Santino.
+197158	you can always rest up in your suite?
+197159	You can cool down here, have some fun.
+197160	Psh. Not after that comment.
+197161	You can have a whole mini-vacation in your suite!
+197162	This is the best bar?
+197163	You're not gonna stay and babysit?
+197164	Feel free to explore the entertainment options we have set up for you.
+197165	Thought we were on vacation...
+197166	How about I just forget about you...
+197167	I'll sure you'll find something on the menu that you'll love.
+197168	Hey, that's a big promise...
+197169	Who said I need to forget about anything?
+197170	It might be time for a drink, hmm?
+197171	Guess there's rules on vacation.
+197172	I dunno, I feel like we're spicing it up around here...
+197173	Cheers, my friend.
+197174	~t~In Spanish: A little tequila? Hmm?
+197175	Whatever. They started it.
+197176	anything you need to forget about,
+197177	I'm sure you're right.
+197178	Perhaps you'd be more comfortable in your room?
+197179	Talk soon.
+197180	Maybe in your suite?
+197181	Yeah, they should thank us.
+197182	Let me know later which drink is your favorite.
+197183	You know, there's a bar not far from here.
+197184	Ah, yes, yes. Here we are.
+197185	Play a game, crack open a Pindayho, have fun.
+197186	Just take a beat, relax.
+197187	Some rest might do you good.
+197188	Minibar sounds good...
+197189	There's a bar right around the corner.
+197190	Señorita Walker.
+197191	I thought this was a party hotel, didn't know everyone was so uptight round here...
+197192	So, I'm on the naughty list now?
+197193	I just might do that, man... thanks.
+197194	I might get in trouble again if I hit the minibar...
+197195	How's it going, my friend?
+197196	Are you feeling well?
+197197	Why don't I show you to your suite?
+197198	Aww, we got in trouble.
+197199	Our cocktails will make you forget about
+197200	Nope, I'm on my best behavior.
+197201	Ah, we all have bad days. See you later.
+197202	Welp, now we do.
+197203	Why don't we go check it out?
+197204	Nothing a little bar stop can't fix, huh?
+197205	Okay, you get us kicked out next.
+197206	Your mom was right. Only a matter of time...
+197207	Well... Don't mind if I do.
+# --- nhom 0x14a32b11135c8f13 ---
+197208	I need you to leave. Now.
+197209	Hey! You shouldn't be up there!
+197210	Oh c'mon...
+197211	You need money to buy stuff.
+197212	C'mon... no, don't.
+197213	Register is empty! See for yourself!
+197214	I'm out of here, okay?
+197215	Yeah 911? I need help! Hurry!
+197216	We got another robbery going on! I need some cops!
+197217	Nuh-uh... no.
+197218	Why bother?
+197219	Almost got it, I promise!
+197220	I'm talking to you!
+197221	No... no, this sucks. I'm out!
+197222	Hey! I'm not in the mood!
+197223	C'mon, don't be an asshole... just do it.
+197224	I'm serious, stop, or I'll call the cops!
+197225	Hey, can you move?
+197226	Take it outside!
+197227	Help me! Somebody help me!
+197228	Please, c'mon, just stop this.
+197229	No. No. No! No!
+197230	Come on out, I just wanna talk.
+197231	D-don't make me do this!
+197232	There's more in the back! Just take it!
+197233	Glad that's all settled. Now get out!
+197234	I'll have security deal with you if you don't leave.
+197235	No way you're allowed over here.
+197236	Uh. Cash only. ATM in the corner.
+197237	Have it your way, asshole.
+197238	Calm down! I'm going!
+197239	You got it all! That's it!
+197240	Shit, what's going on?
+197241	Go, okay. We're done.
+197242	I'm getting it open, hold on
+197243	No. No, no, no. Not again!
+197244	The cops are coming. Happy?
+197245	You can't be over there.
+197246	Yeah... sure...
+197247	Don't! Don't, c'mon.
+197248	C'mon, please don't! We can work something out!
+197249	Hold on, what're you doing?
+197250	Fuck you! Fuck! No!
+197251	Cash is in the thing, just take it.
+197252	Why do you suck?
+197253	Seriously, get out of there!
+197254	You won't get away with this... I'll call the cops.
+197255	Why are you back? I already gave you everything!
+197256	I'm through with you.
+197257	You're just giving me more reason to call the cops.
+197258	Fine, I am just gonna walk away. How about that?
+197259	That's it! I'm not gonna let you walk all over me here!
+197260	You're the boss now!
+197261	This is your last chance, you need to put that away.
+197262	We got all the time in the world.
+197263	You want the cops here?
+197264	No, not again!
+197265	Fine! What? What'd you want?
+197266	Ughh... what?
+197267	Argh! The fuck?
+197268	Get you something?
+197269	Nah, turn around.
+197270	Just go away. Please.
+197271	No, oh shit!
+197272	Oh, ah! We don't have any cash right now...
+197273	You can't be in there.
+197274	Yes, yes, whatever you want.
+197275	Oh! Oh c'mon!
+197276	So uh, you need help, or what?
+197277	Sure, sure, whatever you want!
+197278	This isn't happening, this isn't real...
+197279	Have fun with this one.
+197280	Fine! Whatever...
+197281	Oh fuck! No! Holy fucking shit!
+197282	Hey... again.
+197283	Whoa, shit... okay.
+197284	I could use a hand over here!
+197285	Don't ignore me!
+197286	Argh! Leave me alone!
+197287	Right there, officer!
+197288	I'm not kidding! Get off.
+197289	Whoa, get off, what are you doing?
+197290	I don't like you hanging around me!
+197291	No... no... no... no.
+197292	Hey! I need security!
+197293	Stop chasing me!
+197294	You're back, hey.
+197295	Can I get the cops here?
+197296	What're you trying to do?
+# --- nhom 0x48df43e1d9d67d0b ---
+197297	Oh God... God help me...
+197298	I said stop the car! I want out!
+197299	Please! I'm, I'm begging you!
+197300	Ugh, please. Can we please get this over with?
+197301	Ah! There is something very wrong with you!
+197302	This is so fucked...
+197303	Come on are you trying to kill us?!
+197304	Can we get going, please? I just want to get this over with.
+197305	You're, you're crazy, you know that? I'm outta here!
+197306	For god's sake, Peaches is in here!
+197307	Where are you going!? It's the other way.
+197308	Can you, can you stay on the road?
+197309	I know you're my captors and all but, can you drive a little faster? I'd like to get this over with.
+197310	Don't! Please don't kill me!
+197311	What are you? Oh my God, for the... wh-wh-wh-wh-what is the matter with you?
+197312	Like, um, like I was saying...
+197313	That's it! I'm done! Stop the car!
+197314	I'm gonna die out here...
+197315	Hey, what? Where the hell are we?
+197316	This just keep getting worse...
+197317	This is just my luck...
+197318	Can we please just speed this up? Please?
+197319	Please, I, Just please stop!
+197320	Okay! Will you please stop?
+197321	Whoa, whoa, slow down! Please! I don't wanna die!
+197322	No, this is wrong! Just follow my directions!
+197323	Thank God. I don't want the cops thinking I have anything to do with you people!
+197324	Come on. Pay attention to the road...
+197325	Ah... my fucking head...
+197326	Uhh, this is the wrong direction.
+197327	Hey, please, please can you just keep your eyes on the road?
+197328	Okay, if we're done here can you, can you at least let us go?
+197329	Hey! Hey, stop!
+197330	Wait wait, this isn't right!
+197331	Ah, What, what was that for?
+197332	Why? Why me?
+197333	Uh... right, so...
+197334	Oh... oh thank God...
+197335	Uh, excuse me, screw you!
+197336	Just, please, listen to me. This is the wrong way.
+197337	No, I'm done! I, I'm a doctor! I won't stand for this!
+197338	Does this mean I can go home?
+197339	Whoa, whoa, okay, please, please don't hurt me!
+197340	Thank you! Oh God, thank you!
+197341	Fuck you! You're crazy!
+197342	Oh God, go! Get out!
+197343	Whoa, sorry! I'm sorry!
+197344	Shoot 'em! Don't let them kill me!
+197345	What'd I do?! What'd I do to deserve this?!
+197346	You coulda killed me!
+197347	Oh fuck! Oh fuck! I'm part of a drive by! Oh God!
+197348	Christ, didn't you see that?
+197349	Oh good! You're leaving!
+197350	Bullshit, fucking junkies...
+197351	Help! Someone! Please!
+197352	What, what is it? Why are we stopping?
+197353	Oh my God! You just hit someone! Oh my God!
+197354	~sl:0.25~Argh! Oh! My back...
+197355	No! No fuckin' way!
+197356	Ah, ah goddamn it...
+197357	Whoa, okay, okay, just, just take it easy, okay?
+197358	Oh... oh God, I can't take much more of this!
+197359	Hey, hey! Get off me!
+197360	Okay! Okay, I'm done!
+197361	Whoa, whoa. God!
+197362	Leave me alone! Leave me alone!
+197363	Oh god! They're shooting at us!
+197364	Ah! Ah, fucking hell!
+197365	Oh fuck! You, you're crazy! You're a psycho!
+197366	Hey, Hey! Where are you going?
+197367	What the fuck? Don't-don't touch me!
+197368	Just, please don't! I'm, I'm a doctor for Christ's sake!
+197369	Uh, if you could... please, take it easy, okay? I have a bad back.
+197370	Hey, wait, this... this is the wrong way.
+197371	No! I'm not telling you where to go until you lose the police!
+197372	Are you trying to kill us all? Slow down!
+197373	You're a real piece of work, ya know.
+197374	Just, just leave me alone!
+197375	Jesus Christ! You could've killed me!
+197376	Can you find another time for target practice?
+197377	Oh God... oh my fucking God...
+197378	Ahh, I can't, I... can't...
+# --- nhom 0xfdbb2ee55c168de3 ---
+197379	Fine, fuck you, night-night.
+197380	I don't have the cash...
+197381	~sl:0:4.23~Well... saw that comin'.
+197382	Rita?
+197383	You got cash, don't you?
+197384	You don't pay, I'm going back to fuckin' forty winks...
+197385	So... are we done?
+197386	Playing for keeps now... This working out how you wanted it? Don't bother answering, I'm not a fuckin' shrink...
+197387	Well... That was a shitshow wasn't it... See, this is why I never go to the hospital... never know when someone like you is gonna check in...
+197388	~sl:2.69~Ugh... oh God, my head! Okay... alright...
+197389	I hate the voices of the drowned... Can never make out what the hell they're saying...
+197390	~sl:3.86:1.1~Sit down.
+197391	Look at you... Coming up in the world... Bright lights... You think you can be in charge...
+197392	~sl:1.76~Agh, fuck...
+197393	~sl:1.94:2.13~Done! See you soon.
+197394	~sl:2.91:2.5~Yup. That's it.~sl:0.4~Now pay up.
+197395	Does the new car make you happy? Does it take you where you wanna be?
+197396	Look, I don't have cash...
+197397	Well, well... New town... New friends... Isn't he slick... Not much point wondering whether you trust him, is there?
+197398	Actually, I'm good.
+197399	Mmm... You came into some money... Good for you...
+197400	It's up to you...
+197401	New set of wheels... Hm.... Not my taste...
+197402	And who's this girl? She likes you. D... D for... Doris? She's sweet...
+197403	I ain't waiting forever...
+197404	Agh... You must be Lucia... Taller than you look in Jason's head.
+197405	So are we... done?
+197406	Come on. Pay the piper...
+197407	Welp... your loss.
+197408	Hey... Rita? I think you met a friend of mine. I'm Jason.
+197409	No good. Go. Fuck off.
+197410	Shh, shh... I hear it... Ding!
+197411	'Kay, is that... it?
+197412	You know, I'm good.
+197413	~sl:0:1.55~~tone~ [snoring] ~tone~
+197414	Sit down. This one's on me.
+197415	Actually, I'm okay.
+197416	Come on... Sit down...
+197417	Hmm... Your new friend is fancy... That accent must open a lot of doors... Prick...
+197418	Hm... What's a life, huh? Fuck 'em. That's what I say...
+197419	Came a long way for jack shit, didn't ya?
+197420	Nice place you got... Few months now, hm? You sleep well, for a soldier...
+197421	Hmm... Smells like used notes...
+197422	Well, well... Your farmer friend ended up so pretty... Best of luck to him, I say...
+197423	'Til next time.
+197424	I actually don't have much cash on me...
+197425	Yeah, gonna have to pass this time.
+197426	I said... Now pay up...
+197427	~sl:3.52~Gimme your hand. Palm up.
+197428	~sl:0:5.17~Yeah... 'til next time.
+197429	~sl:1.63:3.63~Well, you like to get your hands dirty...~sl:0.19:3.86~It's good! All roads lead to Hell.~sl:0.05~Or Grayson... which is the same thing.
+197430	~sl:0:1.4~'Til next time.
+197431	Shh, shh... Quiet... I hear... Mmm, no they died long ago.
+197432	~sl:0:3.59~Ha! That's more like it.~tone~ [laughs] ~tone~
+197433	Well... I think you've grown as a person... And by “person” I mean “bank account”...
+197434	Nice, aren't they? Weird thing with the cows, I never could understand it...
+197435	Quite a party... Here's to new beginnings... Or you better hope they are...
+197436	Err, I'll pass...
+197437	Those old fuckers at the lighthouse... Maybe now they'll shut up at last... Pain in the ass...
+197438	I won't bite...
+197439	So are you like a medium?
+197440	Hey... Rita? It's me again.
+197441	Let's see the money.
+197442	And you brought someone back?
+197443	Bah! Coming in here like your shit don't stink... Ain't you tempted?
+197444	Mmm, I'm good, actually.
+197445	Hmm... “AudaCity...?” No... “Order... City?” Well whatever it is, it's bullshit...
+197446	No, fuck that. Get your money too.
+197447	Careful though... “crackhead!”...
+197448	You know what? I changed my mind.
+197449	~sl:1.61:5.4~These ain't idle hands. These are busy with the devil's work!~sl:0.07~Hard at work. Far and wide! I'm so proud of you... Good job.
+197450	~sl:2.5:1.9~Yeah we're done!~sl:3.49:1.44~See you soon...
+197451	Hm... You be careful in Capri... There's more monsters there than there are in this town.... Of that you can be sure...
+197452	You good with BuckMe?
+197453	Huh... No, no... something's wrong...running water... I'm seeing double... you got a twin, or something? Or... Lots of twins... Hmm...
+197454	Get that fucking money, that's right...
+197455	That's what they say...
+197456	Knew you'd come.
+197457	Yeah, I'm not paying for that.
+197458	Hm. I see a deck of cards... hearts... Love the new décor, hun... Playing for keeps now...
+197459	Yeah, I'm not paying you shit.
+197460	Where did you disappear to... Another time altogether... Nice dance moves, that was when people could fuckin' dance ...
+197461	~sl:1.91:2.16~Done! See you soon.
+197462	Hey... Rita? I think you met a friend of mine.
+197463	Fucking bird... Ya should've cooked it... I wonder what it tastes like, you coulda known!
+197464	I taste... Is that... milk? Milk and... fire and... death... Well, well... You made contact...
+197465	~sl:0:6.05~Now you're getting your hands dirty... It's good.~sl:0.2~All roads lead to Hell. Or Grayson. Which is the same thing...
+197466	Look at them all... Manifesting... I Manifest too, honey... Tuesday nights, in the graveyard...
+197467	Actually, I can't, I don't have cash.
+197468	Mold... cigarettes... that green carpet. Hey, this is my kinda place... I think you should stay here... But you won't...
+197469	Bah! Still walking round like your shit don't stink... Ain't you tempted?
+197470	Do I see... Mother daughter time? That's sweet... I like the buyers... My kind of people...
+197471	Knew you'd be back.

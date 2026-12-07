@@ -1,0 +1,154 @@
+# GTA6 VIET HOA | phan story_p0345 | 150 dong | id 111885-112034
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 150 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0345_ban_dich.tsv
+# --- nhom 0x7ebd8d5564e1d63d ---
+111885	~sl:0:2.35~In Spanish: Bautista off to an excellent start!~sl:0.25:2.5~In Spanish: His new engine modification looking fast,~sl:0.21:2.55~In Spanish: and also like it might explode at any time!~sl:0.04~In Spanish: Let's see what happens!
+111886	In Spanish: Last lap!
+111887	In Spanish: Remember, the last ones of each lap will be automatically eliminated and booed.
+111888	In Spanish: Agustina is taking no prisoners today! That guy's eye is gone for good!
+111889	In Spanish: Wow, you don't see that every day!
+111890	In Spanish: Eliminated! Bye, bye-bye, they were loved.
+111891	In Spanish: And they go at full speed!
+111892	In Spanish: No way! One of the favorites is out.
+111893	In Spanish: Down to the last few racers! What a race we've had today! Very few casualties!
+111894	~sl:0:3.03~In Spanish: Ooh, and it's a close contest between Ricardo,~sl:0:1.47~In Spanish: the waiter from Te Invito,~sl:0.09:2.06~In Spanish: and Esmerelda, the waitress from Mariana's!~sl:0.37~In Spanish: Whoever wins, that's where I'm eating tonight.
+111895	~sl:0:3.04~In Spanish: Today's race is sponsored by Bantam Boxing Gym.~sl:0.23:2.58~In Spanish: If at the end you still need more violence,~sl:0.51~In Spanish: go see them, and use the code “Boone” for a discount!
+111896	In Spanish: Drivers in position.
+111897	~sl:0:1.36~In Spanish: Come on, everyone!~sl:0.22:3.21~In Spanish: Run for everyone who died on the track last week!~sl:0.15~In Spanish: They wouldn't want to see pussies in the race!
+111898	In Spanish: Yes, Dante, you can do it! Rehab is behind you, now!
+111899	~sl:0:1.93~In Spanish: Today's race is sponsored by~sl:0:3.12~In Spanish: Tranquil Eyes Rehab Center in Hamlet.~sl:0.31~In Spanish: Sooner or later, we are going to end up there.
+111900	In Spanish: Definitely the lack of experience, and speed, took its toll on some people today.
+111901	~sl:0:1.88~In Spanish: Okay, if you're betting today,~sl:0.22:2.28~In Spanish: I hope you put your money on Luis.~sl:0.09:3.49~In Spanish: He's threatened to kill anyone who bets against him.~sl:0.61~In Spanish: Rooting for you, Luis!
+111902	In Spanish: Máximo from Ramon's groceries showing us why he's still the best! He's still in it!
+111903	In Spanish: In Hamlet, a race without violence, is not a race.
+111904	In Spanish: That kind of crash could take them out of the race.
+111905	In Spanish: Here they go again, it's not over until it's over!
+111906	In Spanish: Hamlet Boone Speedway is not for rookies.
+111907	~sl:0:1.58~In Spanish: You already know the rules.~sl:0.2:2.34~In Spanish: There are eliminations at the closing of each lap.~sl:0.35:3.87~In Spanish: Only the fastest machine makes it to the end and takes the money.~sl:0.09~In Spanish: Everyone else... has to clean the bathrooms.
+111908	In Spanish: Yeah! Starting strong.
+111909	In Spanish: Racers are leaving everything on the track!
+111910	In Spanish: Damn, that one goes with the knife between their teeth!
+111911	In Spanish: Congratulations to the new queen of Hamlet Boone Speedway!
+111912	~sl:0:1~In Spanish: Yes!~sl:0.44:3.29~In Spanish: Ramon's engine really showing those horsepower, today!~sl:0.17:1.51~In Spanish: Finally, the old man~sl:0~In Spanish: is investing his social security checks in something useful!
+111913	In Spanish: Don't tell the police, but... we broke another speed record here at Hamlet Boone Speedway.
+111914	In Spanish: No gators on the track, today! Anybody can run like this!
+111915	In Spanish: Andrew just puked in his helmet to shed some weight and gain advantage! That's a jockey with strategy!
+111916	In Spanish: Ximena! You nearly won! Call me!
+111917	In Spanish: And, boom! Explosion!
+111918	In Spanish: Chaos on the track.
+111919	In Spanish: Advice for the eliminated drivers, leave the track fast. This race won't stop for nobody.
+111920	In Spanish: Well done Benjamín, you're facing the right way this time.
+111921	In Spanish: Getting near the end, now! Give it everything! If you have a line of coke, now's the time to use it!
+111922	In Spanish: Oof. Dangerous crash.
+111923	In Spanish: The moment of truth.
+111924	In Spanish: Before I forget... Congrats to the white dude, nobody knows where he came from, but he put on a good show.
+111925	In Spanish: Alright! Time to give it everything!
+111926	In Spanish: Engines on!
+111927	In Spanish: A reminder to contestants, automatic weapons may only be used after the race has finished.
+111928	In Spanish: It flipped over at the worst moment.
+111929	~sl:0:3.45~In Spanish: Today's race is sponsored by LPW Wrestling,~sl:0.18:3.49~In Spanish: proud owners of our very own Backyard American Mania!~sl:0~In Spanish: See the Gentrifier defend his title this weekend!
+111930	In Spanish: An applause for the third place, they lack experience but got talent.
+111931	In Spanish: So touching. Several tributes to deceased racers. Ruben is wearing the memorial T-shirt for Javier.
+111932	In Spanish: Honor when it's due. Congratulations to the gringo.
+111933	In Spanish: A crazy final lap, impossible to forget.
+111934	In Spanish: All I know is that fixing that is gonna be very expensive.
+111935	In Spanish: Wow! They're falling like flies.
+111936	In Spanish: Go, Ximena! You're looking hot! I hope you win! Call me!
+111937	In Spanish: A massive crash on the track.
+111938	In Spanish: If you sleep, they go over you!
+111939	~sl:0:4.68~In Spanish: And the white boy gave us speed, charisma, technique!~sl:0.25:1.23~In Spanish: Good job, my friend.~sl:0.49~In Spanish: Are you single? My cousin is asking.
+111940	In Spanish: Final lap, this one decides everything!
+111941	~sl:0:1.77~In Spanish: And Hugo from the Bantam Boxing gym~sl:0:1.77~In Spanish: looking like he's going to kill someone.~sl:0.38~In Spanish: That's what we like to see!
+111942	In Spanish: Who wins, who loses, who stabs? We will know soon.
+111943	In Spanish: The decisive moment is coming!
+111944	~sl:0:1.19~In Spanish: Ouch!~sl:0.65:3.35~In Spanish: Whoever that was who almost crashed into Mrs Quintana,~sl:0.39~In Spanish: that was a mistake. You won't live to see the end of today.
+111945	~sl:0:3.3~In Spanish: Today's race is sponsored by Hector's Bait and Tackle.~sl:0.36~In Spanish: Take advantage of their poacher's group discount today!
+111946	In Spanish: Ooh! There's nothing left!
+111947	~sl:0:2.87~In Spanish: Another group of competitors is about to take the track.~sl:0.1:2.99~In Spanish: We are about to crown the new king, or queen,~sl:0.11~In Spanish: of Hamlet Boone Raceway. We don't discriminate.
+111948	~sl:0:2.19~In Spanish: Unfinished business on the track.~sl:0.03:2.64~In Spanish: The rivalry between The Big Dick Team~sl:0~In Spanish: and the Your Momma's Titties Crew continues.
+111949	~sl:0:4.14~In Spanish: Get ready, because the most anticipated event is about to begin.~sl:0.65:2.84~In Spanish: We have already called the ambulance and the paramedics,~sl:0:0.9~In Spanish: they're on their way.
+111950	In Spanish: What a mess, gentlemen.
+111951	In Spanish: Wow! The technique!
+111952	~sl:0:2.53~In Spanish: Mrs Núñez putting in an incredible performance!~sl:0.15:4.35~In Spanish: I guess killing her third husband was what she needed!~sl:0.07~In Spanish: She's flying!
+111953	In Spanish: They waited for that chance, then took it!
+111954	~sl:0:1.83~In Spanish: It's not like I'm an expert, but,~sl:0.28:3.17~In Spanish: you can't win if you confuse left with right,~sl:0.19~In Spanish: and the brake with the accelerator.
+111955	~sl:0:4.38~In Spanish: Wow! Mr. Ibarra making a rare guest appearance today!~sl:0.92:3.5~In Spanish: His connections with La Pollila Negra paying off!~sl:0.38~In Spanish: Everyone is terrified to go anywhere near him!
+111956	In Spanish: Valentin making a strong statement from the beginning. You tell him, Valentin!
+111957	In Spanish: Wow, who we least expected slipped into third place.
+111958	~sl:0:3.8~In Spanish: Bravo, Mr. López! For a man who is so badly pussywhipped,~sl:0.14~In Spanish: you can sure take the corners like the man of the house!
+111959	In Spanish: And that one turned to shit!
+111960	In Spanish: The action doesn't stop even for a second!
+111961	In Spanish: Jerónimo hit the nitrous!! Ooh! That didn't do much. If you're going to cheat, invest in good things!
+111962	In Spanish: It's a brutal race today, Mr Gonzalez is already bleeding from the chest. Stay strong, Mr Gonzalez!
+111963	In Spanish: As always, inscriptions for the race are at the green.
+111964	In Spanish: The girls from Mariana's Cafeteria making a strong start, I think that guy might already be dead.
+111965	In Spanish: Looks like those two have unfinished business.
+111966	In Spanish: Oof. It even hurt me.
+111967	In Spanish: Okay, everyone's on the track, apart from Miguelito's cousin, she's puking up in the back. Let's go!
+111968	In Spanish: Incredible but true, the gringo takes the gold.
+111969	In Spanish: That girl didn't come to be seen, she came to give it everything. Applause for that racer.
+111970	In Spanish: The timer shows no mercy, another driver says goodbye to the race.
+111971	In Spanish: Another lap begins in this intense elimination race.
+111972	~sl:0:3.17~In Spanish: Al's Food Store is the sponsor of this race.~sl:0.19:2~In Spanish: If by any chance you make it to the end,~sl:0.2~In Spanish: you're clearly lucky!
+111973	In Spanish: Who wants to compete? Just gotta come by the inscriptions table, and rent a machine if you need it.
+111974	In Spanish: That's how we do it, with a pair of balls!
+111975	and he will give a free box to a random contestant from today's race! Such generosity!
+111976	In Spanish: What a precise overtake!
+111977	In Spanish: That's how my cousin Elver died. Elver Galarga.
+111978	In Spanish: Remember everyone! Nerves are your enemy! Take advantage of the pit stops! Sink a cold beer!
+111979	In Spanish: Oof! Unbeatable!
+111980	In Spanish: Good jump.
+111981	In Spanish: A round of applause for the competitors, even those who didn't make it to the top three.
+111982	In Spanish: She barely speaks Spanish, but it doesn't matter. Today, she became the queen of Hamlet Boone Speedway.
+111983	In Spanish: Incredible, first place! And then people say women can't drive!
+111984	~sl:0:3.22~In Spanish: Today's race is sponsored by Te Invito,~sl:0:3.59~traditional Mexican food in the heart of Hamlet.~sl:0.15~Gang members are always welcome.
+111985	In Spanish: They went all in!
+111986	In Spanish: Ladies and gentlemen, take my word, that girl is going far if she keeps driving like that.
+111987	~sl:0:1.82~In Spanish: Those who want to try their luck at the races,~sl:0:1.33~In Spanish: come find me at the tent,~sl:0~In Spanish: sign in, and I'll see you at the track.
+111988	In Spanish: Another one out. In this race you either speed up, or leave.
+111989	In Spanish: That's a spin, gentlemen, learn.
+111990	In Spanish: Great corner, Ximena! Call me!
+111991	In Spanish: You saw that?
+111992	In Spanish: The guys from El Siete continue to show off. Hopefully no one gets tortured today!
+111993	In Spanish: That's what happens when you use Venezuelan gasoline.
+111994	In Spanish: Call the firefighters!
+111995	~sl:0:2~In Spanish: Next race is going to start soon.~sl:0.09:2.17~In Spanish: If you need beer cans to throw,~sl:0~In Spanish: we have some around the back of the tents.
+111996	In Spanish: Everybody focused...
+111997	~sl:0:2.8~In Spanish: Hey! Mr Torres! Don't even think about it!~sl:0.02:3.19~In Spanish: You know the rules on automatic weapons during the race!~sl:0.5~In Spanish: And you're sixty years old, you should know better!
+111998	In Spanish: Nothing new, fam. The rookie drivers never make it to the top three.
+111999	In Spanish: There are few vehicles left on the track!
+112000	In Spanish: It's not over until it's over.
+112001	~sl:0:2.96~In Spanish: Today, experience prevailed.~sl:0.31:2.49~In Spanish: Thank you for coming to those who didn't make it to the top three,~sl:0.19~In Spanish: and lived to tell the tale.
+112002	In Spanish: They took off flying!
+112003	In Spanish: Ladies and gentlemen, the next event will begin in a few moments. Prepare your insults.
+112004	~sl:0:3.27~In Spanish: And Juan Pablo Flores rounds the corner while smoking a blunt,~sl:0:1.12~In Spanish: it looks like.~sl:0.85~In Spanish: What steering skills, that's a professional!
+112005	In Spanish: This is what we like to see! Pure speed, no blood for now! Bautista, you're behaving so good.
+112006	In Spanish: What are they doing? Wrong way!
+112007	In Spanish: Uh, that's how you put seasoning in the race!
+112008	In Spanish: Fixing that's gonna be expensive...
+112009	In Spanish: A round of applause for that second place. They fought 'till the end.
+112010	In Spanish: That smoke is dangerous.
+112011	In Spanish: The blood is running today.
+112012	In Spanish: Thousands of dollars! See, that one that looks like its about to catch fire? That's worth ninety K!
+112013	In Spanish: Santino crashing again! Hamlet's friendliest pimp is finding it hard to make friends at the track!
+112014	In Spanish: Somebody buy a beer to the second place!
+112015	In Spanish: Today's race is sponsored by Ramon's Groceries. He didn't even pay me, I'm just too scared to say no.
+112016	~sl:0:3.07~In Spanish: Ángel and Tadeo working together as always!~sl:0.34:1.87~In Spanish: All those nights moving cocaine,~sl:0:2.21~In Spanish: and dancing with alligators in the Grassrivers,~sl:0.08~In Spanish: have made them a great team!
+112017	In Spanish: What a jump!
+112018	In Spanish: Watch out for the second place, that driver is gonna go far.
+112019	In Spanish: Oh mama, look at that!
+112020	In Spanish: Rest in Peace, legends! Gone but not forgotten!
+112021	In Spanish: Someone is burning.
+112022	In Spanish: Some of the vehicles on the track today have been in the shop for months!
+112023	In Spanish: Watch out for the height.
+112024	~sl:0:3.88~In Spanish: Thiago taking advantage of his light bodyweight.~sl:0.09:1.1~In Spanish: Very agile!~sl:0.42~In Spanish: Finally, something good comes out of his meth addiction!
+112025	In Spanish: And they're out, they can't continue.
+112026	In Spanish: Today's race is sponsored by Hamlet Market. The cheapest painkillers and liquor in town.
+112027	~sl:0:2.17~In Spanish: Everything you need to compete is here!~sl:0.42:1.43~In Spanish: Inscriptions at the tent,~sl:0:2.53~In Spanish: and a few steps away you can rent your vehicle.~sl:0.34~In Spanish: We also draw up your will, but that is optional.
+112028	In Spanish: After this race even I want to compete again.
+112029	In Spanish: Smells like danger, I mean, like, burnt!
+112030	In Spanish: Sergio is regretting lowering that ATV, now! It almost threw him off!
+112031	In Spanish: A great race so far! And I have just got a DM from Mr Diaz, our local Benzos supplier,
+112032	~sl:0.2:3.26~In Spanish: Sexy Catalina starting strong today!~sl:0.52:2.91~In Spanish: That loose top is a lethal weapon!~sl:0.94~In Spanish: The men are looking kinda scatterbrained!
+112033	In Spanish: It's an elimination race, every second counts!
+112034	In Spanish: That four-by-four can't keep going.

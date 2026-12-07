@@ -1,0 +1,334 @@
+# GTA6 VIET HOA | phan story_p0308 | 330 dong | id 100144-100473
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 330 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0308_ban_dich.tsv
+# --- nhom 0x93978f2dade1ef9b ---
+100144	That's my house! Don't fuck with it.
+100145	Okay, you got a lipstick?~n~~m~Not on me.
+100146	Come on, let's go.
+100147	Fine wine, Lucia. Fine wine.
+100148	We're driving there, not walking.
+100149	~sl:2.01:1.33~I got it, ma.
+100150	Ooh, let's get you inside before you sweat through that shirt anymore.
+100151	Yeah, yeah, yeah, M7. Who the heck is M7?
+100152	Oh, you know, cleaning up a junkyard, I think there's a house in here somewhere.
+100153	Ooh, the satellite dish on the roof.
+100154	Okay, how does it look?
+100155	Guess what? They're never gonna tell you that, you gotta take it.
+100156	Wait, I got some.
+100157	What you doing? C'mon!
+100158	~sl:0:8.19~And winners sign up for my two week online course, ten low installments of two hundred dollars,~sl:0~winners invest in their future.
+100159	Fresh coat of paint, or something...
+100160	Wow, this does not want to come up. Maybe it's stuck on something.
+100161	~sl:0:0.7~Hey, Ma.
+100162	Lucita! You want me to break my back?
+100163	~t~In Spanish: Very good!
+100164	Fuck. Yeah, we can never go back there.
+100165	~sl:0:1.24~It's the door on the end.~sl:0.79~Ch- check it out.
+100166	Uhh, it's a little, like, smaller...
+100167	What's that metal there? Make it go away.
+100168	No, no, no. Don't try me! I can still whoop your ass, Lucia!
+100169	Oh, and before you do,
+100170	You know, we did them a favor on that one.
+100171	Not that one! You crazy!
+100172	Ma! Tell me that you hear the words that I am saying, please?
+100173	You pulling? C'mon Lucia!
+100174	Ma, forget Gary. That house is officially a no-go for you now, got it?
+100175	~t~This is my daughter, Lucia. She's pretty, huh?~n~~m~In Spanish: Nice to meet you.
+100176	Lift with your legs, Lucita.
+100177	What you doing, Lucia?
+100178	Don't worry, I'm on that.
+100179	Move, Lucia!
+100180	This is my beautiful daughter, Lucia. Sorry, honey, I'm with some clients right now. What you need?
+100181	Fucking beautiful.
+100182	Fuck up their house, just a little.
+100183	Ooh, Lucia! You see their cars! Smash!
+100184	Hey, what the hell happened to the car I got you?
+100185	make sure you put all this shit back in place.
+100186	Ma... you said you had buyers coming, right?
+100187	Winners don't wait. Winners do.
+100188	~sl:0:2.49~Lucia! Hi, mi amor.~sl:1.03~Wow! They must feed you real well in prison, huh?~tone~ [laughs] ~tone~
+100189	~sl:0.28:1.76~Shoot it, Lucia!~sl:0.41~Shoot it!
+100190	Hey, looks like you just caught me just stepping out for coffee!
+100191	No more lies.
+100192	Doesn't that cost money?
+100193	You got this. Go. Winners do, right?
+100194	Pull!
+100195	Oh shit, we gotta go. Drive me to my office, I got a new client coming in.
+100196	Hey, stay away! That's not funny, Lucia!
+100197	Urgh! So much hair...
+100198	That M7? No, no, no, no, no.
+100199	~sl:0:3.02~The way he came in smelling so good, with those teeth.~sl:0.18~He had such good teeth Lucia, such good teeth.
+100200	Fuck it, I got places to be.
+100201	We'll take a look at this one here.
+100202	Thank you, Pedro.
+100203	That could... work.
+100204	~t~~sl:0:5.86~In Spanish: ~tone~ [crying] ~tone~It's always the same bullshit! No! No, no, no!
+100205	~sl:1.15~Were you lifting with your legs?
+100206	Now, why you doing that?
+100207	But, hey, call me if you need help.
+100208	Oh, put it on the roof!
+100209	~tone~ [softly] ~tone~Bye, honey.
+100210	So, you wanted to meet up just to gloat?
+100211	~t~In Spanish: Oh, jeez, God.
+100212	'Kay... okay.
+100213	~t~~sl:0:2.83~In Spanish: Oh, shit! Oh shit, shit!
+100214	A great place to shoot up!
+100215	Drive right past here, don't even look at it.
+100216	I don't have time to dig fucking holes in here.
+100217	Use those tree trunks your papa gave you.
+100218	Nothing. She's back in real estate now. You know, you don't even wanna know.
+100219	I don't understand why you wanna look at this place.
+100220	and is not returning our calls.
+100221	Okay, stay still!
+100222	The gang? Come on, you watch TV.
+100223	C'mon, Lucia, pull!
+100224	It's okay, Ma.
+100225	~sl:0:3.73~You see, you see? I know you, I know what you want.~sl:0.04~You just gotta use your imagination.
+100226	~tone~ [under breath] ~tone~Had to sell it...
+100227	Yeah, you gotta get an office, business cards, logos.
+100228	you know, ahead of a showing.
+100229	Yeah, Mami. I know this.
+100230	Come on, Lucia.
+100231	Such entertainment right here in our backyard.
+100232	Here you go, ma'am.
+100233	Oh... No, no, no-no-no, no!
+100234	I really wanted you to see me doing good.
+100235	Mama?
+100236	~t~In Spanish: Lucia Maria Rivera Caminos, get in that claw thingy right now.
+100237	Enough about me, what's goin' on with you?
+100238	Lucia, I got clients coming. Get me to my office!
+100239	~tone~ [yelps] ~tone~
+100240	This is... the address Gary gave me...
+100241	I got time, okay?
+100242	Yeah, winners do.
+100243	What? We're just being good neighbors. They say this shit's so important to them.
+100244	Ma! M7.
+100245	Nothing, just you know, some people with age...
+100246	~sl:0:2.57~Lucia! Oh shit!~sl:0.66~Lucia! Ah!
+100247	Oh! Nice job, Lucia. Come back around, I have a surprise.
+100248	Pull baby!
+100249	Hey! Hey! ¡Mira! ¡Perra! ¡Perra!
+100250	Your daughter has missed her work detail
+100251	~t~In spanish: Lucia! Fast, fast. They gonna be back, we gotta be gone.
+100252	Ooh, do that thing over the door!
+100253	~sl:0:2.54~Yeah, baby! We did it girl!~sl:0.23:0.93~We fuckin' did it.
+100254	But you know, look over those options there, 'cause we are in no rush.
+100255	You gotta look real professional in this business, or nobody takes you serious.
+100256	Ok- okay, Pedro. A little room here, please?~n~~m~Oh, I'm sorry, I'm so- my bad.
+100257	How's probation?
+100258	You know you shouldn't listen to that crap, right?
+100259	You lucky fucking bitches.
+100260	Besides, you gotta stay on top of everything for Tommy.
+100261	Oh, uh, I had to sell it, but this one's good, it drives real nice.
+100262	Oh, Lucia. This is so bad. Oh my God...
+100263	~sl:0.03~Shit...
+100264	We're getting close. It's just up here on the right.
+100265	We just gotta...
+100266	Lucia! Why didn't you tell me?
+100267	Real estate?
+100268	I will. Of course.
+100269	Urgh, ew.
+100270	Oh, now you getting creative!
+100271	robbing a cash and carry.~n~~m~Sorry...
+100272	I wanna set you up.
+100273	~sl:1.94:2.03~Lucita, I can't get this...~sl:0.07:1.36~on my own!
+100274	Oh no-no-no-no-no-no, oh my God...
+100275	There's a dumpster on the driveway Lucia!
+100276	~sl:0:1.94~I know how to lift, ma!~sl:0.88~Let's just do it again.
+100277	Wait, Lucia, don't.
+100278	Okay, no more bullshit.
+100279	Let's move. The address is in the GPS.
+100280	~sl:0:3.17~This gonna be it. The wow factor.~sl:0.09~“Lagoon-like inground pool, in spacious, sunlit yard.”
+100281	That's it, yep.
+100282	and we were just making a few small improvements,
+100283	You know, never mind...
+100284	Good. Yeah, it's good.
+100285	Don't leave! I need you right now!
+100286	C'mon, get in it. We gotta do it quick, before they get back.
+100287	~sl:0:3.91~Anyway, as I was saying, it's a great little property for you.~sl:0.2~Keep thinking, let me look at some financing options for you.
+100288	~sl:0:1.02~Oh, shit.~sl:1.17:4.4~I mean... most of this is just mess. You clean this shit up, and...~sl:0.3:1.4~it's gonna look way better.
+100289	He's gonna save lives, you know, like
+100290	Age?
+100291	Have fun!
+100292	This... is not happening...
+100293	Let's go, baby.
+100294	Get on it.
+100295	Original art...
+100296	After three houses?~n~~m~Yeah.
+100297	You know, real estate in Vice City...
+100298	and the freakin' Holy Ghost, too.
+100299	~sl:0:1.13~Lucia, come on!~sl:2.55:0.92~Come on, girl.
+100300	Where are you, Lucia? Hello?
+100301	~sl:0:2.5~I'm gonna be sick... that smell is so strong!
+100302	The garage canopy thing. Do it! It's so ugly.
+100303	Uh-huh. Thanks, mami!
+100304	What that mean?
+100305	~sl:0.42:0.86~That's it!~sl:0.36:0.88~Shit.
+100306	Ay, Ma... no!
+100307	This it?
+100308	You done with the front already? That was too fast to be done right.
+100309	I'm gonna stick my arm down his throat and rip out his fucking balls.
+100310	That was my office back there.
+100311	No, Ma, listen. That was M7. Like, seriously, you can never go back there.
+100312	Ooh... woo! Okay, now smash the window canopy thing, baby!
+100313	That sound. It's so creepy.
+100314	If you have any idea of her whereabouts-
+100315	Yeah? If you wanna get Tommy back,
+100316	~sl:0:3.58~No, it's not. I was counting on this fucking sale.~sl:0:1.98~I already put a deposit down on an office.~sl:0.33:1.57~This is a disaster, Lucia.
+100317	Ugh. This place is in Hamlet?
+100318	of little dogs, and snakes, and shit.~n~~m~~tone~ [laughs] ~tone~
+100319	~sl:0:0.8~Lucita!~sl:0.65~You want me to break my back?
+100320	And now I'm gonna open my own business.
+100321	Tha- that's you right there, right?
+100322	~sl:0:3.96~You know, building a business in this market, it's hard work.~sl:0.38~Lots of sweats and tears.
+100323	~sl:0:1.16~~tone~ [screams] ~tone~
+100324	~t~In Spanish: You deaf Lucia? The dig thing! Go!
+100325	You gonna be okay with rent for the office?
+100326	A pool!
+100327	Thank you, Santa Maria,
+100328	Okay, fuck up their house a little.
+100329	Wow, it comes furnished.
+100330	Is everything okay for real, Lucita?
+100331	You done already? No, no, first impressions are everything, Lucia! I want it perfect.
+100332	This the place?
+100333	it's gotta be real good, right?
+100334	See, look at it. This was my biggest sale.
+100335	Fucking Gary!
+100336	This house is not for sale.
+100337	No, no. That was too fast to be done right. Don't half-ass your work, Lucia!
+100338	You rented an office already?
+100339	Hamlet is where it's at, baby girl, very up and coming.
+100340	Hello, I'm calling from the Board of Prisons.
+100341	What, you wanna say hi?
+100342	Lucia! Why you trash their house?
+100343	~sl:0:3.52~Oh, oh, oh, like, like you have all the answers, Lucia?~sl:0.46~Mira, I sold three houses after listening to this, okay?
+100344	Shit, look what this bitch did to my lip, fuck.
+100345	Okay, baby, we better book it before they get back.
+100346	Thanks, ma. Thanks.
+100347	~sl:0:1.34~I tried to be nice!~sl:0.64~She brought this on herself, fucking... bitch.
+100348	Lucia! Where you going?
+100349	You need to get a move on!~n~~m~Yeah...
+100350	Before you say anything, yes. I got tattoos and no, I did not ruin my future.
+100351	Language, Lucia!
+100352	~tone~ [quietly] ~tone~We're not curious.
+100353	~sl:0:2.49~Oh no, no. Listen, you break through that wall,~sl:0:1.9~and you got a lovely kitchen diner.~sl:0~And it's very easy to extend on the back.
+100354	How this big claw thing work?
+100355	Yeah. Okay, Ma.
+100356	Oh my, why are they here so early?
+100357	You okay, Ma?
+100358	Yep, real estate.
+100359	~sl:0:1.3~See that, bitch?~sl:0.17:3.39~That's what happens when you fuck with me! You can't find your keys?~sl:0.95~You're fucked!
+100360	Oh, thank you, God, thank you, God.
+100361	What you getting distracted by? Let's go!
+100362	Pedro is going to be a veterinarian.
+100363	You done? No, no, no. that was too fast. Get back out there girl.
+100364	Yeah, sounds like Mia. What's this got to do with dog grooming?
+100365	This guy, Gary, gave it to me, and he is so cute!
+100366	Lucita, we on the clock here baby!
+100367	Grab the other side.
+100368	This is why I really called.
+100369	I'm not appreciating your jokes, Lucia.
+100370	No one fucks with the Caminos girls!
+100371	Lucia! Get in the big claw!
+100372	~t~In Spanish: Ah, shit! What a shithole!
+100373	Lucia, give me some concealer.
+100374	Or maybe I wanna get my shit together,
+100375	Yeah? You think so?
+100376	Now put it right in front of the door.
+100377	~sl:0:0.7~Right.
+100378	~sl:0.89~No. Get out of here.
+100379	~sl:0:2.44~I tell all my clients: buy today,~sl:0~tomorrow it'll be all skyscrapers and Sipsters.
+100380	Quiet, Lucia!
+100381	~t~In Spanish: Shit, stop that nonsense.
+100382	Am I not allowed to want to see my daughter?
+100383	Oh, yes! Good Lucia! Good! Let's get to work.
+100384	Wow, this thing is waterlogged as fuck.
+100385	My God, I saw the last picture tía Lorena sent of him.
+100386	And- and, you know, whatever you're up to...
+100387	Hmm... Yo, Lucia, you like this top?
+100388	Just an eCola, thanks.~n~~m~You got it.
+100389	Get in the car, we gotta go!
+100390	for a girl who's career path started by getting caught
+100391	because you are waiting.
+100392	Ay, fine, okay. I'll go.~n~~m~Yes!
+100393	~sl:0.41~Well... I'm in front of a house in Hamlet, throwing old tires in a dumpster.
+100394	You gonna help me?
+100395	Yeah, everything's good...
+100396	~sl:0.93~Okay, sorry.
+100397	But, I've got an open house tomorrow,
+100398	No... you only call me when you need...
+100399	so I can give him a stable life?
+100400	Urgh, that's nasty. Yep, that's not cleaning anything.
+100401	~sl:0:1.31~Yeah, mm-hmm.~sl:3.87~Oh...
+100402	mother of Lucia Caminos.
+100403	Hey, ma, why don't we just go get some food, c'mon.
+100404	Fuck, ma, time has not changed you.
+100405	Now put it in their yard, Lucia.
+100406	Really? Hamlet?
+100407	I'm Mia, I'm the listing agent of this property,
+100408	You know... I'll text him.
+100409	He's so big now!
+100410	Why are you failing?
+100411	What? Don't put this on me!
+100412	What? What's that got to do with dog grooming?
+100413	The f...
+100414	What you mean, I need something?
+100415	~t~In Spanish: Stop that. I'll whoop you!
+100416	They not gonna like that.
+100417	And everything's... good?
+100418	Alright, ma. Come on.
+100419	Lucia! Just 'cause you cute with that fat ass,
+100420	Listen, Lucia, this guy? He real smart.
+100421	I'll say that again, if you are failing, it is because you are waiting.
+100422	and I just wanna go by, and make sure everything's just right.
+100423	~sl:0.28:3.8~I didn't... that Gary asshole, he did this on purpose.~sl:0.14~He knew those M-bitches were there.
+100424	~t~In Spanish: They're all lives, right?
+100425	No, I'm not okay.
+100426	~sl:0.06:0.99~Look at this.~sl:2.86:1.35~What the fuck...
+100427	Perfect. Perfect. Now how they getting in, huh?
+100428	Yeah, Hamlet. Why, Lucia? What d'you know about it?
+100429	Have this number as "Mia Caminos",
+100430	You got a lotta lip,
+100431	You think I can do this on my own?
+100432	And that's my office right there.
+100433	I might just throw out my TV away, I don't fucking know!
+100434	Please, please, Lucia...
+100435	Thank you, Jesus.
+100436	Shh, it's good.
+100437	Look at me, look at this place.
+100438	Hey, Ma! The front's done.
+100439	Oof, this is a lot.
+100440	~sl:0:2.94~Oh, you want us to put things back, we can put it back.~sl:0.05~Yeah, yeah, let's put it back, yeah! Put it in your yard ¡Pendeja!
+100441	we did not mean to disturb you.
+100442	I mean it, mom, look, the kitchen's not so bad!
+100443	than we were looking for.
+100444	Or I'll skin you, and I'll feed you to the fuckin' dogs!
+100445	~sl:0:3.2~Nothing. Absolutely nothing. She's back in real estate now.~sl:0.01~Actually, you don't even wanna know.
+100446	Now what you are doing?
+100447	What are you doing with me? Go take care of the house!
+100448	~sl:0:0.77~You're right.~sl:0:2.81~Hey, if you come home after, I'll give you a backrub or something.~sl:0~Just, uh, don't get sucked into Hurricane Mia.
+100449	You know me,
+100450	He came in smelling so good, you know, with those teeth. He had such good teeth Lucia, such freakin' good teeth.
+100451	~sl:0:4.23~Waiting for permission, waiting for approval...~sl:0~waiting for someone to tell you it's okay to want more.
+100452	~sl:3.78~Yeah... yeah, yeah, I'll think about it.
+100453	Why don't I handle the front yard. And you... you do this.
+100454	~sl:0:3.37~I'm here now, and it looks very different from~sl:0:2.69~the pictures that you showed me, and I...
+100455	Come with me, Lucia.
+100456	I sold three houses already.~n~~m~For real?
+100457	Well, I don't know... I just spent some time living there... looking out of a barred window.
+100458	Where is it coming from? You hear it?
+100459	What, you wanna wait for them to come back? Why you never do what I tell you?
+100460	Listen, baby.
+100461	~sl:0:1.83~Okay, let's keep going.
+100462	~sl:0:1.86~We clean it up as much as we can,~sl:0.12~and then they can use their imagination, fuck it, you know?
+100463	If you're failing, it's not 'cause you don't have the talent. You're failing
+100464	Check it out before, you know?
+100465	Lucia, mi amor.
+100466	Yeah... yeah.
+100467	You want me to?
+100468	So go and fuck off.
+100469	You just leaving me, Lucia?
+100470	Lucia! Get in here!
+100471	No, no. I'm good. Take care of business.
+100472	What, you got something to say, Lucia?
+100473	Stop Lucia! Stop!

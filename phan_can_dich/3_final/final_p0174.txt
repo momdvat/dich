@@ -1,0 +1,359 @@
+# GTA6 VIET HOA | phan final_p0174 | 350 dong | id 261307-261656
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0174_ban_dich.tsv
+# --- nhom 0x373cb3c8fec8900c ---
+261307	Pfft. Don't be surprised when you don't make something of yourself.
+261308	Move your ugly ass!
+261309	The hell was that?...
+261310	These fucking people, man.
+261311	I'm the wrong person! Trust me, bro!
+261312	You piece of shit failure!
+261313	Let's go. We can use one of my cars.
+261314	'Ey... Fuck with me. My T levels are through the roof!
+261315	'Ey... the fuck did he do to you?
+261316	'Ey... you looking for some good shit?
+261317	Hey, my friends and I want you to fuck off.
+261318	Yo... chill, bro! We ain't got any issues okay?
+261319	I'll only tell you this one time. Get outta here before I fucking make you.
+261320	Let's go! C'mon! I'm bored here! I'll pay you to do something!
+261321	Whoa! Ay... c'mon I was just fucking around.
+261322	Nah fuck you!
+261323	Hey, deal with them for me and I'll make it worth your while.
+261324	Know what? I'm gone, that's my decision. Every decision you make, is on you!
+261325	Okay, what's going on? If you want a handout I got a couple I can give you!
+261326	Shit... oh shit, bro... what now? Fuck what now?
+261327	Leave, bro. For real...
+261328	Alright... 'ey... I gotta go.
+261329	Look, back the fuck off before I hurt you, huh?
+261330	Fucking told you!
+261331	Argh... c'mon, bro!
+261332	You clearly got nothing for me. I'm out!
+261333	Okay. Say something else.
+261334	C'mon then. Do some shit.
+261335	That's what I thought! Fucking loser!
+261336	Wait... are you a debt collector? I'll pay my credit cards, okay?
+261337	'Ey... the fuck is up with you, huh?
+261338	Yo... only I'm allowed to fuck with my friends like that!
+261339	Gimme everything you got! Hurry up!
+261340	Peasants, bro...
+261341	'Ey... hang on... the fuck do you want?
+261342	The fuck you doing? Get down!
+261343	Woo... I told you, bro!
+261344	'Ey... shut your fucking mouth, you hear me?
+261345	I'm gonna... motherfucker!
+261346	You wanna be a hero? See what happens to a hero!
+261347	Fuck this. I'd rather be networking.
+261348	You gotta be the dumbest piece of shit ever! Ever!
+261349	Fucking hit me!
+261350	Owning this shit. You know.
+261351	This city's full of idiots...
+261352	'Ey... don't do this... you're gonna disappoint a lot of people, you know?
+261353	'Ey... I know you! You owe me money!
+261354	Nah, you already cost me my time. Now I'm taking yours.
+261355	Come back when you're ready to learn something!
+261356	Don't get quiet now!
+261357	Get down from there you stupid bitch!
+261358	One minute of sleep. Massive fucking yields. The usual.
+261359	That had exclusive seat detailing, bro!
+261360	'Ey... this...this is all you.
+261361	Come back when you've made your first million.
+261362	'Ey... shut the fuck up over there!
+261363	Argh... the cops are gonna beat the shit outta you for me!
+261364	Okay, look, I don't have any money.
+261365	What's up, mami? You ovulating or something?
+261366	Just don't get any blood on my fit, okay? Fuck.
+261367	Sorry. Busy.
+261368	Be a man. You wanna make this into some shit?
+261369	Nah... fuck that. What's up?
+261370	Fuck off! Shit.
+261371	Yeah... for sure... you got it!
+261372	Get out the car so I can put your head through the fucking window!
+261373	Don't fucking go that way...
+261374	Please! I don't have cash! I only carry cards, bro!
+261375	Jesus... I fucking can't with this...
+261376	Get lost! We're talking business!
+261377	Nah! We're leaving! Let's go!
+261378	You gonna do something about that poor mindset, mami?
+261379	Broke ass!
+261380	Oh, God, fuck off!
+# --- nhom 0xa4f3c82d30050f4f ---
+261381	Body Oil
+261382	Apply the body oil on ~o~Ashely~s~
+261383	Payment?
+261384	Good Call
+261385	Edit Later?
+261386	Peekhole?
+261387	Pick up the ~o~body oil~s~
+261388	You Stink
+261389	Rub it in...?
+261390	You're the Problem
+261391	Take a photo of ~o~Ashely~s~
+261392	What Kinda Pic?
+261393	Use Body Oil
+261394	Move Hands
+# --- nhom 0xd11c4585e8703379 ---
+261395	Reach the ~o~planning room~s~
+261396	Steal a vehicle
+261397	Block the ~o~road~s~
+261398	Return to ~o~Water and Sewage~s~
+261399	Photograph ~o~heist plans~s~ and ~o~equipment~s~
+261400	Pick up a ~o~weapon~s~
+261401	Cover ~o~Nate~s~
+261402	Photograph ~o~heist plans~s~
+261403	Francisco died.
+261404	Drop
+261405	Return to the ~o~gang~s~
+261406	Find a way inside the ~o~building~s~
+261407	Ask the ~o~receptionist~s~ about Kordell
+261408	Photograph ~o~heist equipment~s~
+261409	The plans were destroyed.
+261410	Find the heist plans
+261411	You abandoned the area.
+261412	Wait for ~o~Kordell~s~
+261413	Drive back to the ~o~planning room~s~
+261414	Follow ~o~Kordell~s~
+261415	You left the gang.
+261416	Place cones on the ~o~road~s~
+261417	Cover the gang
+261418	Kordell died.
+261419	Find the heist plans at the ~o~planning room~s~
+261420	Go to ~o~Kordell~s~
+261421	~o~Find~s~ Kordell
+261422	Get back to the ~o~planning room~s~
+261423	Equip Mask
+# --- nhom 0xc35a84a2f9d272c2 ---
+261424	The Police Impaler was abandoned.
+261425	Get in the ~o~Police Impaler~s~
+261426	Tunnel
+261427	Go to the ~o~drop-off~s~ location
+261428	Police Impaler
+261429	Steal the ~o~Police Impaler~s~
+261430	Search the ~o~impound~s~ for the Police Impaler
+261431	Leave the Police Impaler in the ~o~tunnel~s~
+261432	The Police Impaler was destroyed.
+# --- nhom 0x20a0d1a3cb31d51c ---
+261433	Go to ~o~Sandy~s~
+261434	Remorseful
+261435	You missed your appointment with Abe.
+261436	Go to ~o~Abe~s~
+261437	The receptionist was spooked.
+261438	Self-Justifying
+# --- nhom 0x253a5232b518630f ---
+261439	Calm yourself. This ain't a pissing contest.
+261440	Something troubling you?
+261441	Fuck all the way off.
+261442	Whatever it is, we ain't interested.
+261443	Oh, what the hell is wrong with you dude?
+261444	Go harass someone else, why don't ya.
+261445	Oh damn! Where did you come from?
+261446	Whoo! Give 'em what for!
+261447	Keep poking! See how you look field-dressed and roped to the hood of my truck!
+261448	That's my car! Thieving bastard!
+261449	See I'm talkin' but I don't think you're listening...
+261450	Forget it. You ain't worth a plugged nickel.
+261451	Heh. No matter how hard you wish, I ain't gonna disappear...
+261452	Oh, you better stop real quick!
+261453	Peace to you, brother.
+261454	Look around. You are out of your depth here, pal.
+261455	I ain't got no more words for you, I'm done!
+261456	You don't know shit about shit!
+261457	You bet your ass.
+261458	You're in over your head. I suggest you run along.
+261459	C'mon, it's past time!
+261460	Move along. Now.
+261461	Man, you hardly qualify as a warm body...
+261462	Next time don't make there a next time!
+261463	Fuck you and go to hell!
+261464	Say again?
+261465	That's how we do it! C'mon!
+261466	Yeah, how about you leave us to ourselves?
+261467	Congrats, you found the right fellas...
+261468	You fixin' to get dragged down by your hair?
+261469	Move it along! Quick!
+261470	See now, I can't help but notice you're still talkin' to me...
+261471	Damn! You can move alright? Small viper bite'll deal with the rest.
+261472	Nah, you can earn your Bitching Out badge from someone else...
+261473	Oof! Nah, to hell with this!
+261474	I'm seeing myself out... okay?
+261475	Yeah, we're done here. So long.
+261476	Are you gonna make me call the fucking cops?
+261477	You must think the sun rises and sets on your pimpled buttocks.
+261478	You fight like a goddam fairy!
+261479	Hey friend, you better quit skulking and start explaining yourself real quick.
+261480	Well, there was me thinkin' we were gettin' on...
+261481	You can suck a fat one!
+261482	See I don't wanna have to smell you...
+261483	Ah, hell, we don't want no part in this.
+261484	Hooee! A fair fight wouldn't know your ass from Adam! God damn...
+261485	Don't I know it!
+261486	You injured? Get yourself some salamander entrails. Yes sir. Field-tested panacea.
+261487	Oh, you wandered a little too far today, didn'tcha?
+261488	Come on fellas... want to make camp anyhow.
+261489	For the love of...! Get the hell off me!
+261490	Pfft... whatever. You don't know shit about shit, do ya?
+261491	Speak up!
+261492	See I can't help but notice that you're still here...
+261493	Lay hands again and you'll be eating out a tube.
+261494	Chatty, aint ya?
+261495	Hey, hey! The hell you think you're doing?
+261496	Whoa, lady! Calm yourself.
+261497	Heads up, bad juju back there.
+261498	Eh. Too many folk around here, you know what I mean?
+261499	You think you'll get away with this?
+261500	Forget how to drive?
+261501	'Ppreciate that, but I'm fine.
+261502	I uh... got to go see about the Burmese in my truck.
+261503	Still think I'm dickin' around?
+261504	Off the vehicle!
+261505	So! What's it to be?
+261506	I'm ready! You?
+261507	You have 'bout two seconds to reel that shit back in.
+261508	Hey! Hey! Take it easy...
+261509	Ah hell! You asleep at the wheel, bozo?
+261510	Alright, you had your fun, climb on down now.
+261511	Quit buzzing around!
+261512	Go home, drink some milk.
+261513	Move it or lose it, carpet bagger!
+261514	Oh! Let him be!
+261515	How's that for ya?
+261516	Simmer down.
+261517	Yeah that's it! Tell the big city I said fuck you!
+261518	I gotta make tracks.
+261519	Red fucking meat!
+261520	Chicken shit.
+261521	Argh! Oh, you just fucked up!
+261522	The hell off me.
+261523	Oh, shootin' you'd be real simple!
+261524	Alright, whippersnapper. I got this.
+261525	Look, would you please just fuck off?
+261526	Now I don't think you just said that... did ya?
+261527	Hmph. You were this close, lady. This close...
+261528	Hey! What the hell, that ain't fair...
+261529	Whew! Fuckin' city folk...
+261530	What the hell you even getting out of this??
+261531	Tread careful now. An unpredictable man can get unpredictable.
+261532	No more chances...
+261533	Not taking the bait.
+261534	Scurry on home, now!
+261535	Ah, hell, man. What?
+261536	Howdy-do?
+261537	You wanna get put you out of your misery?
+261538	Love you, brother.
+261539	Hmph. Tell you what. Come back when you're all grown up, boy.
+261540	We're heading on out... don't you dare follow!
+261541	Yeah, I got my eyes on you, friend.
+261542	I said “fuck off” would you understand or is that too  complicated?
+261543	Sorry, got a panther in the rat truck needs transporting.
+261544	Hoo, big mistake!
+261545	If I got something to say that needs said I'll damn sure make sure you hear it.
+261546	I'm warning you right now... don't make me come over there.
+261547	Hey, you can go to hell!
+261548	Better get comfy down there!
+261549	Hey, city slicker! I got eyes on you!
+261550	You been eatin' tacos, boy? Or are you always this full of shit?
+261551	Alright, let's see if you can ignore this...
+261552	Ooh, boy, followin' me, I just hope you try it.
+261553	Goddamnit, show some humanity!
+261554	You lucky your guts are still in your belly.
+261555	You better pick that up and kiss my ass while you're down there.
+261556	Tread lightly.
+261557	C'mon, I'll give you one for free!
+261558	C'mon... we're leaving.
+261559	Any of y'all want in here?
+261560	Yes-siree.
+261561	You don't belong here, stranger.
+261562	The cops are coming and that ain't never good news.
+261563	Man... my liberty ain't worth this horseshit.
+261564	Watch it! I got half a dozen reticulated salamanders in here somewhere!
+261565	We ain't folks to fuck around with, quit trailin' us...
+261566	Hoo, hoo, hoo! We got ourselves an intellectual here!
+261567	Mm-mm. No eavesdroppers.
+261568	Eh, repeat that for me.
+261569	Alright, my turn!
+261570	Hpmh... Fine...
+261571	Rat fucker!
+261572	Ain't you a big sassy gal...
+261573	Tell you what. I won't use nothing but my bear hands, how's that for fair?
+261574	Anyone else hear that or am I going crazy?
+261575	See where I'm from, that ain't nothin' but passive aggressive bitch talk. Say your piece.
+261576	You had better be dead sure you want to poke this bear.
+261577	Look at this slick of shit...
+261578	Beyond my purview, friend.
+261579	C'mon! What're we waitin' on?
+261580	Hear ya loud and clear, chief.
+261581	If I was younger I'd of popped out your spleen and ate it with a side of gooseberries.
+261582	Look at me. You think you got this?
+261583	I look like I guy won't shoot?
+261584	Who the hell is this...
+261585	You on the road, drive!
+261586	Dim-wit.
+261587	Lady, I got a word for a bitch like you! What's your deal?
+261588	Pay it no mind.
+261589	See, I think you're out here trying to start something!
+261590	I ain't playin'! Get off!
+261591	Big mistake, pal. That was my phone.
+261592	Let's hit it, y'all.
+261593	Friend, if we never see you again it will be too soon.
+261594	Aww hell! Some jackass out here causing trouble again?
+261595	Not worth the fuss.
+261596	Come on! Live a little! Fucking hit me!
+261597	You hidin' in here? Bitch....
+261598	If you end up roadkill, fair warning, that means I prolly eat ya!
+261599	Fuck it, here!
+261600	Shut up, gator food.
+261601	Now what do you think?
+261602	Hmm. Alright...
+261603	Nah, c'mon y'all, we're done here...
+261604	Nah, you ain't the kinda person I know.
+261605	There! How's that?
+261606	I'm about calling animal control on your sorry ass.
+261607	Huh... H'lo.
+261608	Speak up! My ears've gone!
+261609	Catch you down the trail, dumb shit.
+261610	Yeah... I'm done here. Suggest you leave it at that.
+261611	Come on out of there!
+261612	Fuck people, man.
+261613	I can't wait to see some cops drag your face over some concrete.
+261614	See, this'd be when you fucking nut up.
+261615	Wrong fella.
+261616	What's that yonder? I got eagle eyes I swear...
+261617	What about this makes you think you can follow me?
+261618	Same old shit, right?
+261619	C'mon! We'd rather be fishin tarpon, ain't that right?
+261620	See? Now if you'd just shut up from the get go, we wouldn't've had no problem...
+261621	Much obliged.
+261622	Alright. I'm callin' time on this.
+261623	Back for round two! You sure?
+261624	Do you know this jerk?
+261625	Man alive, you're under my skin. Beat it!
+261626	Watch your six, buddy.
+261627	I said, get your ass in gear!
+261628	Think very carefully as to what happens next here.
+261629	To the shoulder.
+261630	Ah screw it! Gotta get to the Serpentarium before the critters dry up.
+261631	Come on now...You really wanna go where I'm goin'?
+261632	Come on. Let's do it. It'll be fun.
+261633	Yeah, as a matter of fact... you wanna do something about it?
+261634	Hey, hey, hey, let the lady go!
+261635	Hey! Coming through!
+261636	Yeah. I thought so.
+261637	Look around, you ain't in the right company for this shit...
+261638	Hold up... what you want, skeeter?
+261639	Welp... let's mosey...
+261640	I don't remember sayin' you could touch me.
+261641	Alright, y'all got your licks in plenty.
+261642	I'm out of here... the police and me don't see eye to eye...
+261643	You're a persistent lil' critter ain'tcha?
+261644	Goddammit, my fuckin nose!
+261645	Okay, stranger, we're out. Okay?
+261646	I don't smell that bad...
+261647	C'mon! Why me?
+261648	You're out of your depth, ain't ya?
+261649	Hmph... Alright...
+261650	Get out! Before I feed you to something!
+261651	Eggs of the snapping turtle. Eat 'em down raw. Panacea, dude, you'll be fine.
+261652	Hoo, hoo, hoo, that's what I'm all about!
+261653	I'm out... You're playin' a hell of a stupid game, you know that?
+261654	Doe-eyed deer in the headlights over here.
+261655	You are a sorry-ass specimen, ain't ya. So long.
+261656	Aggravating to all get out...

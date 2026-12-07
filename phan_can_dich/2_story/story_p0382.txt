@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0382 | 350 dong | id 123642-123991
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0382_ban_dich.tsv
+# --- nhom 0xf3f639fc52efd241 ---
+123642	A professional adapts.
+123643	Oh, no, no, no, no. I don't like this.
+123644	I do kinda wanna drive this car again.
+123645	Well, fuck.
+123646	Why you stopping? Let's go!
+123647	Hey, this car can't take this shit.
+123648	You got something to light this motherfucker up?
+123649	He did time with Brian, we gotta trust him.
+123650	Need to switch our ride before they pick us up again.
+123651	Incoming, you see 'em?
+123652	Alright, well, I dropped off Raul. He'll hit us up when he's ready.
+123653	Raul's waiting, let's go.
+123654	Good hits, good hits!
+123655	There's more on our ass, Jay!
+123656	Watch the fuckin' collateral! Just get us out of here!
+123657	We need something with a little more space, uh?
+123658	Car! Shoot the car!
+123659	This car's done.
+123660	Reverse, back up, reverse!
+123661	Lose 'em, Lu!
+123662	Magnifico, loco. Look at that!
+123663	It's probably why he's survived so long.
+123664	Tató. Look alive. Eyes left.
+123665	We ditch it here.
+123666	They nice when they work, you know what I mean?
+123667	Drive me to Bayside. There's an alley next to Dynamix Gym.
+123668	Alright, easy.
+123669	Put that the fuck away.
+123670	Lose these motherfuckers!
+123671	Think he's gonna be pissed.
+123672	Go ahead, you drive.
+123673	~sl:0:2.8~Ain't nothin' but a weekday, baby!
+123674	More coming in, Jay!
+123675	Move. Rapido.
+123676	~sl:0:0.98~Damn it.
+123677	Yeah, you know, some spots got more protection. It's a win-win.
+123678	For the moment.
+123679	Hey, make a turn down that alleyway.
+123680	There will always be some kind of bullshit.
+123681	Just shoot up the fuel tank, that'll do it.
+123682	What are you doing? Take 'em out!
+123683	The fuck you waiting for! Move!
+123684	No, no, no. This is good. Keep cutting through.
+123685	Oh yes ma'am.
+123686	Yo, come at us, motherfuckers!
+123687	You got the door?
+123688	What are we doin'?
+123689	~sl:0.79~We uh... we got a chopper.
+123690	Since I stole it, I get to drive it, okay?
+123691	Pull in up here.
+123692	Shit, let's go!
+123693	We're getting too popular!
+123694	I see it!
+123695	Motherfuckers, fuck you!
+123696	Shit, that was... Raul, you happy?
+123697	Friday morning, bank robbery? Come on.
+123698	Hey, mamita, you kinda left me in the shit here.
+123699	Get clear of this shit.
+123700	Yeah, fuck 'em.
+123701	Yep, swapping this ride for a clean one.
+123702	Hey, put that the fuck away.
+123703	He's not a cop, alright? He's just cautious.
+123704	What you doing? They still know this car. Move.
+123705	Move! Move it!
+123706	Hey! We gotta go now!
+123707	Ha. So funny.
+123708	The fuck you doing? You gonna get us heat.
+123709	Back up into this alley here.
+123710	Quick, quick. Get it done.
+123711	Eh. Different color same car. We should still swap to the van.
+123712	Yo, this car is getting cooked!
+123713	Uh, maybe we should get something that fits all of us?
+123714	So, we're all out of outs?
+123715	Hey, ready to go?
+123716	Carajo, too many on us!
+123717	Come on. You stole it, you get to drive it, Lu.
+123718	Lose the cops.
+123719	Turn around, they're cutting us off in front!
+123720	~sl:0:1.32~Taking out the trash.~sl:0.72~Alright!
+123721	I'll handle 'em.
+123722	You... you got that?
+123723	Hey! Back in the car.
+123724	~sl:0:1.06~I got this side.
+123725	~t~In Spanish: Back up assholes!
+123726	Yeah, c'mon.
+123727	Baby steps, mano, baby steps.
+123728	Hear that? We gotta hustle.
+123729	That van, that's us.
+123730	Lucia, come on. Where you going? Go to the spot.
+123731	We know where we're going?
+123732	Go! Go! Go! Punch it!
+123733	Fuel pump, baby, fuel pump.
+123734	Vamos, get to the bridge, mija!
+123735	We're almost through.
+123736	Watch the roadblock up ahead.
+123737	What you doing? We're not clear.
+123738	Okay! Good!
+123739	What you doing? Keep moving!
+123740	Why we stopping?
+123741	Yeah! Shit...
+123742	Yo, are you gonna shoot?
+123743	So, you wanna do this?
+123744	What should I tell you, to put in your calendar?
+123745	Go?~n~~m~Yeah, go. Like,
+123746	Come on. I'm not sitting on anyone's lap. Find something else.
+123747	Whoa, easy.
+123748	Karim, send Andrea to the spot. I'm almost there.
+123749	Clear out of here.
+123750	You left your man.
+123751	Hey, watch the fuckin' driving, huh?
+123752	Make your own out.
+123753	 Hi Raul, nice to meet you, we bring the heat.
+123754	Alright, sounds good. I'll talk to you later.
+123755	I got what you need in the trunk.
+123756	We got the location?
+123757	Lose 'em. This is fuckin' messy.
+123758	Aim for the car! Take out the car!
+123759	~t~In Spanish: You see me fuck face! Come on!
+123760	Thank fuck. Let's go.
+123761	We going to the spot?
+123762	Hey, on your own time. Hold off the cops.
+123763	She drives and shoots.
+123764	Good. Keep me in the loop.
+123765	Garbage truck. Beautiful.
+123766	~t~In Spanish: Oh, mamita! So nice to see you!
+123767	Ay-ay-ay-ay, you know how to drive? Chill.
+123768	Shitbags.
+123769	~sl:0:2.05~What? What? Ahh!
+123770	Hey, come on, hold 'em off us!
+123771	~sl:2.15~Oh shit.
+123772	~sl:0:0.9~Eh, maybe.~sl:0.88~Let's just meet him, okay?
+123773	Mamita?
+123774	~sl:0:2.63~Alright, Jason, we're cargo.
+123775	Now you shoot?
+123776	Well, we gotta put some fuckin' boundaries up with this guy. I can feel it.
+123777	More coming in! More coming in!
+123778	We're gonna rip off some coke dealers. Like the sound of that?
+123779	This ride's done, we need something new!
+123780	Cops don't show up like that for a retail bank.
+123781	Keep trying. Jason, hold 'em off. Hold them back!
+123782	Okay. On it.
+123783	Move, move! The causeway.
+123784	There's too many around here. They'll box us in.
+123785	Five minutes, no good. You got two.
+123786	Fuck 'em up, girl.
+123787	Nice. On my way.
+123788	Okay. We gotta go.
+123789	You did fine. We're still alive.
+123790	The dude could be a cop for all we know.
+123791	Okay, right here, we go through the park.
+123792	Any tire. Do you know what tires are?
+123793	Right here! Over here!
+123794	This the car?
+123795	Now I shoot.
+123796	Okay. Out.
+123797	Just take out the cars, okay?
+123798	~sl:0:2.87~Alright, cool, cool.~sl:0.51~What?
+123799	Don't get us trapped in here, Lu!
+123800	Came all the way here, but okay.
+123801	~t~In Spanish: They are crazy.
+123802	That's about it.
+123803	Lose this bullshit. Coñazo. We had enough of this.
+123804	I've been busy.
+123805	Break free of 'em.
+123806	Jay, in front!
+123807	The parking garage is one over from the causeway.
+123808	Coño, this car won't last too much longer!
+123809	~sl:0:2.27~Lu, come on, we gotta figure this shit out.
+123810	This ride is fucked.
+123811	Does this mean we're in his crew?
+123812	~sl:0:1.02~Sure, it's just...~sl:0:2.7~look, we gotta put some fuckin' boundaries up with this guy,~sl:0.09~I can feel it.
+123813	Whoa, what the fuck you doing?
+123814	Can't wait to meet this guy, you know? Finally get shit rolling.
+123815	What's happening back there?
+123816	Hey, got this Raul guy's car and heading to the address he gave.
+123817	Alright, I'm on my way.
+123818	Local!
+123819	Good, Jason, good.
+123820	~sl:0:1.12~Alright, you good now?~sl:0.41~I got a van we can use. Sending you the location now.
+123821	I thought you could shoot, man, come on!
+123822	We pass the test?
+123823	More! Wow, they coming on strong today!
+123824	Watch it, watch it, watch it! More coming in!
+123825	Straight up ahead! Take 'em out!
+123826	You got this, Lu.
+123827	Just hang on.
+123828	Nah, just figured I'd get it with you.
+123829	Okay, guess we'll come back.
+123830	~sl:0:2.6~¡Coño! Watch it, watch it, watch it!
+123831	Here, I got you.
+123832	Don't leave anything in here.
+123833	Let's just fuckin' go.
+123834	Where aren't they?
+123835	Okay. Think I'm good.
+123836	Come on, keep 'em off us!
+123837	Come on, what I look like?
+123838	Uh... it's a fuckin' shitshow.
+123839	Hey... uh, thanks for taking the meeting.
+123840	Lu, what's going on? Drop him off.
+123841	What? You don't wanna do this?
+123842	Stay right here. Got to pull off into this little road.
+123843	~sl:0:1.64~Negative, stay local!~sl:0.26~Keep driving straight, then the next left.
+123844	Coming up from behind!
+123845	They're too many! Cut 'em down!
+123846	What's the fuckin' hold up?
+123847	But no robbing banks without telling me first.
+123848	Asi no mamita. Lose the fuckin' heat!
+123849	Can you lose 'em, Lu?
+123850	What the fuck you doing? Aim and shoot!
+123851	'Ey, don't be freezing up on me now.
+123852	Just hold 'em off! We working on an out.
+123853	They're cutting me off! Right in front!
+123854	Nice shot!
+123855	You miss me?
+123856	~sl:0:3.02~Okay! Get to Redwood Suites resident parking.~sl:0~Gonna take a minute for them to mobilize over here.
+123857	Do you hear me? Take out the tires!
+123858	Good, good. Get in.
+123859	Take me to the loot, baby. I need to see it!
+123860	This barrel's about to fuckin' melt, man.
+123861	Jay, what's up? Is he hit or something?
+123862	Yeah, just about!
+123863	C'mon, you gotta hold these fuckers off.~n~~m~What?
+123864	Drive, Lucia!
+123865	Good, mija, good.
+123866	I see him.~n~~m~I think he saw us too.
+123867	Oh, great. With all those cops? Yeah, I thought you were fucking crazy.
+123868	~sl:0:1.04~And wait.~sl:1.06~Wait.
+123869	Diablo, speedy, chill out. I don't need to see more cops today.
+123870	Squad cars on our ass!
+123871	Think I'm clear.
+123872	You want me to take the wheel?
+123873	Head to Rialto Island.
+123874	You sleeping? Shoot the fuckin' gun!
+123875	It's getting crowded here. I'm gonna punch through to the freeway!
+123876	Okay. Shit.
+123877	Perfecto. Now we head to the drop off.
+123878	Eyes up! Straight ahead!
+123879	Got a little somethin' for you to play with.
+123880	~sl:0:0.51~Yes.~sl:0.26:0.82~Uh-huh...~sl:0.85~Okay.
+123881	The code is 2404.
+123882	That is a great idea.
+123883	What is it? Spill.
+123884	~sl:0:1.41~Okay, back on track.~sl:0.45~Now get us there!
+123885	Hey, bro. Get your ass back here, man.~n~~m~Huh?
+123886	~t~In Spanish: Shit...
+123887	I'll tell you when it's real, okay?
+123888	~sl:0.35~Damn it.
+123889	So, I heard you guys got a bit of a... situation.
+123890	~sl:0:0.63~Too many!~sl:0.43~We gotta clear these fuckers out!
+123891	Prowlers coming in hot!
+123892	~tone~[laughs] ~tone~I like you.
+123893	~sl:1.62~Okay.
+123894	~t~In Spanish: Damn dude! Hit something!
+123895	~sl:0:2.08~Aye, dye pack.~sl:0.6:1.12~Che cute.~sl:1.18~Buh-bye!
+123896	Now take me to my drop off.
+123897	Yeah, I get that a lot.
+123898	Cops! Shoot the fuckin' cops!
+123899	~sl:0:0.74~What?
+123900	Hey, what's the hold up? Let's go.
+123901	The fuck you steal?
+123902	Code's 2404.
+123903	What are you doing? Hit something!
+123904	There's always a way out. Right, Lucia?
+123905	What are you waitin' on?
+123906	Aim for their hoods!
+123907	I'll lose 'em.
+123908	Mierda. More in the road!
+123909	~sl:0:1.35~Kick it.
+123910	There he goes!
+123911	Okay. It's gonna be a real short meeting.
+123912	Here, you take this.~n~~m~Oh.
+123913	Sure, we'll do it later then.
+123914	You gonna text this guy?
+123915	What's the out, bro?
+123916	Lucia, light her up. We don't want no prints, no DNA.
+123917	Relax, I'll lose 'em.
+123918	I owe Brian for something he did for me a long time ago, and it turns out,
+123919	~t~In Spanish: Goddamn psycho, show me what kinda driver you are!
+123920	Hey, I'm at Raul's garage.
+123921	~sl:0:0.6~Yeah.~sl:1.04~Why, what's up?
+123922	Not out of the woods yet. You good?
+123923	Just tell us where to be.
+123924	Tires and engines. Ground the fuckers!
+123925	Yeah, here's good.
+123926	Yeah, you know. You got a plan, then you get another plan.
+123927	~sl:0:1.18~Boom.
+123928	Getting too crowded! Clean house, baby!
+123929	~t~In Spanish: Raul. Nice to meet you.
+123930	Al fin. Now we head to the drop off.
+123931	Lose the cops first.
+123932	~sl:0:1.33~Come on, come on, come on.~sl:1.16~It won't start!
+123933	They keep coming!
+123934	Uh, sorry, on my way.
+123935	Just get there, mamita.
+123936	~t~In Spanish: Go, go!
+123937	Move! We gotta move!
+123938	Where are we?~n~~m~Back in Bayside.
+123939	No, mami, no.
+123940	You won't get through that glass! Hit the body!
+123941	Shoot their engines!
+123942	~sl:0:2.87~My guys got away from the big score, easy,~sl:0~and I got to see you under some pressure.
+123943	Damn, they're all showing up for this!
+123944	Trouble, mami!
+123945	Yeah, yeah. Heading there now.
+123946	Oh, so there is a plan?
+123947	Yep. He's on his way.
+123948	~sl:0:0.49~Oh?~sl:0.63~Yeah?
+123949	Okay, we're moving.
+123950	Shit, we're too late. That bridge is a no-go.
+123951	~t~In Spanish: Go!
+123952	~sl:0:2.22~Uhh... ugh!
+123953	Ooh. I like that rule.
+123954	Coño. Lose 'em!
+123955	Good, now head to the spot.
+123956	The tires!
+123957	Don't run off on me again, okay?
+123958	Damn! No, no, no, no, no!
+123959	Okay, we're out of the search area. Got a change of vehicle waiting for us.
+123960	Rialto Causeway, head there!
+123961	I texted him to meet us there.
+123962	~sl:0:3.34~Fuck yeah! Also, I don't think he has to know everything about us~sl:0~before we know, like, anything about him.
+123963	Pushing up behind us!
+123964	Driver, you see that?
+123965	Get your ass in the van.
+123966	First, lose the heat.
+123967	So... you gonna text this guy?
+123968	What you doing, muchachita? Move!
+123969	Finally. Dale. Let's go.
+123970	Yeah, he's cautious alright. Real fuckin' cautious.
+123971	Come on, what up? Just drop him off.
+123972	You gotta hit something, they all over us!
+123973	Okay. See you there.
+123974	Not looking good here.
+123975	Wanna take a look around?
+123976	Watch the car, Lu!
+123977	Keep it down, I need to take this.
+123978	~sl:0:2.6~No, no, no, it's bulletproof glass!~sl:0.4~Tires or engines!
+123979	More coming!
+123980	Aim for their engine block.
+123981	Hey, what the hell, where'd you go?
+123982	Shh. Yo, shut the fuck up for a second. Talk to me.
+123983	What about Jason?
+123984	~t~In Spanish: Well, look.
+123985	First, lose the cops.
+123986	Dye pack!
+123987	Jason? Lucia?
+123988	Coño mija, back in the fuckin car!
+123989	Shoot the tires.
+123990	Turn into this alleyway.
+123991	Tell your guy, "thanks for the out."

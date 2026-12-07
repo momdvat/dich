@@ -1,0 +1,220 @@
+# GTA6 VIET HOA | phan final_p0654 | 216 dong | id 410159-410374
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 216 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0654_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+410159	Check in on your partner by messaging them on WhatUp ~BLIP_APP_TEXT_MESSENGER~ Staying in touch regularly can help with your relationship.~n~~n~When Jason and Lucia are together, you can often use ~INPUT_INTERACT_LOCKON~ to also check in and have a conversation.~n~~n~~b~Tip:~b~ You can sometimes hold hands with ~INPUT_TOGGLE_HAND_HOLD~ to show affection.
+410160	Flash FM
+410161	The Chow Mart
+410162	OK well. As long as you had fun.
+410163	By Andrew Matoya~n~~n~With the number of crimes involving firearms steadily climbing across Leonida, gun control advocates are saying enough is enough, pointing to a recent study that reveals there are more guns in circulation in Leonida than people and their pets. However, Carson Perez, who leads the Leonida Senate Committee on Criminal Justice, believes the problem is not too many guns, but too few.~n~~n~Perez took questions on a new initiative he is spearheading, called 'Guns 4 Gangsters', at a press conference held outside Ammu-Nation in Stockyard. "It's a bold move," admitted Perez, "but we're quietly confident that by enabling more criminals to have more access to firearms, we can significantly lower the number of gun-related crimes across the State."~n~~n~Trialing in Vice City, the Guns 4 Gangsters initiative will see galvanized steel boxes containing assorted firearms airdropped into crime hotspots and other sketchy neighborhoods. Perez explained: "Did you know the best way to stop a kid smoking is to make him smoke and smoke until he's sick? That's what we're doing here. We give every punk a firearm. They start off laughing, pointing the guns, even firing them. But the novelty wears off, they get sick of it, and they move on – just like kids with cigarettes."~n~~n~Perez previously sat on the Leonida Senate Committee on Substance Abuse, presiding over a 250% increase in teenage drug addiction for the three years he headed the committee.
+410164	Go to Wyman's scrapyard to pick up the Transgressor.
+410165	LVL ~1~/~2~ ~BLIP_STYLE_PSI_STAMINA~
+410166	Specialty garages ~BLIP_STYLE_MOD_SPECIALIST~ will be marked while in a compatible vehicle, to access exclusive cosmetic and bodywork mods.
+410167	Pill runner dumping ground turns fish into addicts
+410168	Locate and explore any 25 unusual sights on the ocean floor.
+410169	Win Cash at Boone Speedway
+410170	Otaria
+410171	Stash House
+410172	@Craziitech
+410173	Jack of Hearts Bar
+410174	Athlete's
+410175	Grayson Gas Station
+410176	[water sloshes]
+410177	Hotel Sapphire Lounge Bar
+410178	[snapping]
+410179	Round Specs
+410180	YES!! Fuckin nice! I'll send Sparky out to grab it.
+410181	ANON left the chat
+410182	Vice City Arts Center
+410183	¿eres subnormal?
+410184	Yeah. Super weird. Keep an eye out I guess...
+410185	~1~ What about you?
+410186	Hey, I need supplies for Jay but I'm short on cash. Do you think you can BuckMe like $100?
+410187	Sienna
+410188	Profile
+410189	Will you come to visit soon?
+410190	@chulapo_fiestero
+410191	Nuestra Señora de las Ética Laxa
+410192	Meteorites x~1~
+410193	MID
+410194	Electronics Value
+410195	Nancy's Crawler
+410196	Hole 11 - Two Post Pass
+410197	Search the area for the synthetics lab Tyrone is looking for.
+410198	Profanaldi wants air support on drug trade
+410199	@x0Gio401
+410200	Superbike
+410201	Unconscious Body
+410202	Admiral Dr - A
+410203	why tf would you waste our time like that PUSSY???
+410204	247 Supermarket
+410205	Custom Autos
+410206	Hole 18 - The Gambler
+410207	By Matías Alfonso~n~~n~Terror struck in Kelly County when a gang of violent drug addicts attacked an armored car that had just picked up from a payday loan store, not only opening fire on the vehicle but deploying an improvised explosive device.~n~~n~While addicts typically have lower intelligence thanks to their drugs habits, Kelly County Police said that they are now seeing junkies in Port Gellhorn coming together to form "hive minds" - or should that be "high-ve minds" – enabling them to carry out increasingly sophisticated crimes.~n~~n~Owner of the Money Shift, Frank Dickerson, said it was hard enough to make a profit in the once-scenic town of Port Gellhorn without highly disciplined junkie gangs running loose: "My store is here every day, supporting the community with loans at a modest 750% annual interest rate, and these dopeheads come along and ruin everything."
+410208	Suspicious Activity in Store
+410209	K9 Cops
+410210	Withdraw
+410211	STAKS~n~~n~VICE CITY CLUB DE FÚTBOL~n~~n~RENATA VASQUEZ~n~FORWARD
+410212	They specialize in cosmetic mods for a range of vehicles.
+410213	~BLIP_EMOJI_JOY~ chill bro.
+410214	On Demand
+410215	HVY
+410216	@Hollo_Zirq
+410217	Atlantic Ave - K
+410218	~BLIP_PICKER_JASON~ Jason
+410219	Driving Range Record
+410220	Heavily customized Benefactor Dubsta with a rich gold finish. Found at a wealthy residence on Starfish Island.
+410221	DJs
+410222	There's a stash of pills somewhere in the Lost Vista trailer park.
+410223	Execute
+410224	handle
+410225	That's it!!! Take a look around Gellhorn. Maybe check the farms north of the prison.
+410226	Coconut Cove Ct
+410227	@StreakGrip99
+410228	@BarrageGunSupply
+410229	Hide ~1~ (~2~/~3~)
+410230	Cash Earned
+410231	Different Streets
+410232	Settings in this group will be restored to their original values.
+410233	~1~/~2~ outfits created
+410234	Skill
+410235	THE SEARCH FOR SHERRICK~n~What happened to crypto's biggest bro?
+410236	While in water, repeatedly tap or hold ~INPUT_SPRINT~ to swim faster. Hold ~INPUT_DIVE~ to dive or ~INPUT_DIVE_ASCEND~ to surface.~n~~n~~b~Tip:~b~ While underwater, press ~INPUT_AIM~ to strafe in the water or swim backwards.
+410237	Overpower
+410238	Where you gone? U not gonna help...?
+410239	@SharonTooStoned
+410240	11th Floor
+410241	Hey, have you spoken to Halifax? He isn't answering my calls.
+410242	SB
+410243	PTT Youngin$
+410244	Advanced - ~1~
+410245	Heyyyy
+410246	~BLIP_EMOJI_RELATIONSHIP_LOCKED_04_ANIMATED~ Hot Together (4/4)
+410247	@YLAMassari
+410248	Raul's cutting ties. We fucked it. He's out.
+410249	Obsidian Sovereign
+410250	Pool - The White Clam
+410251	DISTURBANCE
+410252	Mattresses
+410253	@CMDandCTRL
+410254	Wyman's Transgressor
+410255	Don't worry we will.
+410256	@ONYX_official
+410257	Here u go
+410258	Great Egret
+410259	Moonbeam
+410260	Tucker's Citrus Farms Water Tower
+410261	(Optional) Sell to a Pay 'n' Spray instead
+410262	Steal a Benefactor Dubsta and sell it to Randy at Leonida Auto World.
+410263	Windsor Drop ~BLIP_EMOJI_MONEY~
+410264	Buckingham Valkyrie
+410265	Hey! This is the Brand Partnerships team over at BERSERKER energy drinks. We've been talking to some people in the MX space and you're someone basically everyone is talking about as CRAZY prospect right now. We don't think you're sponsored at the moment? Think about reaching out if you're interested. We've sent you a unique Sanchez and a lump sum advance, no strings attached. Let us know!
+410266	An orange base card featuring General Surgeon, a hero from the ED Comics Universe.
+410267	Public Transport
+410268	@OfficialPOACH
+410269	[♪ dramatic music ♪]
+410270	Unique full-auto pistol taken from some confused junkies in an Ambrosia motel room.
+410271	Save Game?
+410272	NW 4th Ave - B
+410273	Cal challenged you to catch a stoplight parrotfish larger than 0.9 kg.
+410274	Weed Grow
+410275	Beginner - ~1~
+410276	@HyperBear
+410277	Time Played as Lucia
+410278	Visit Andy's New House
+410279	Rise and Roast
+410280	Randy asks Jason and Lucia to steal a high-end car parked at an apartment building in Ocean Beach. He gives them a key cloner to break into high-end cars and shows the list of specialty cars he wants most.
+410281	@SpiritualZaddy
+410282	Checking out a few things. I'll be back soon.
+410283	Just taking it real slow until we figure out our next move.
+410284	The ~b~Kingfishers~b~ traffic cocaine from the privacy of this remote fishing shack in Wetman Bay.
+410285	North Leonard County Overpass
+410286	Enterprise
+410287	@1Infinity
+410288	Vehicles near the planning room can't be stolen.
+410289	@RajiNesh
+410290	Signed baseball bat used by adult star Candy Suxxx. Found at the home of porn mogul Gil Reynolds in Peacock Estates.
+410291	Use WAiNK ~BLIP_APP_AI_ASSISTANT~ to check a vehicle's security
+410292	Although rare, this piebald variant of the more common whitetail buck can occasionally be seen grazing in forested areas and wetlands. Skittish, and best hunted at long range.
+410293	Luxurious Buckingham Jubilee, lifted and modified with thicker tires. Found at a wealthy home in Rialto Islands.
+410294	Steal the custom shotgun
+410295	Safe code: 0502
+410296	@MegaTrey17
+410297	Fly out to Pilot Pete's buyers and drop off their packages.
+410298	@basedcamp_xox
+410299	Storage unit code: 92665
+410300	Named for its habit of digging deep burrows, the gopher tortoise can be found in sandy hills and coastal areas. Timid, and quick to withdraw into its shell if threatened.
+410301	@LeAnne_Franklin_love
+410302	Billie's Gift Shop
+410303	Bulb
+410304	Can I get another Cloud stick if I do?
+410305	Shiners Leonida - Waxman Island
+410306	I'll be back! My bad!
+410307	Platform
+410308	Electronics shop and a good place to stick up for some quick cash.
+410309	@Steve_holbak
+410310	~b~Tip:~b~ While in a boat, open the vehicle menu ~INPUT_VEH_OPEN_VEHICLE_MENU~ to drop an anchor and stay stationary.
+410311	[music continues on radio]
+410312	Just on the way back to the apartment.
+410313	Viewing Tasks & Locations
+410314	@downthebarrelsharol
+410315	Break into the fracking site with the help of Dodos Steve and Tyler and shut it down.
+410316	Chest Fly
+410317	LATIN MAFIA & OMAR APOLLO
+410318	D - DISSOCIATE~n~All ORCAs learn the ability to dissociate at will. After that, experiencing pain become a choice. During Operation Thunderclap, I was caught with my pants down and found myself being choked out by a Cambodian stripper. But mentally, I wasn't even in that whore house. With the power of dissociation, I was sipping whiskey on a tropical beach, watching a boat parade thrown in my honor. By the time I re-entered the physical realm, that stripper was dead and I was covered in blood. I know ORCAs who are so good at dissociating they don't even remember being an ORCA. They're in the nuthouse now, but it proves one thing: There's no limit to what you can accomplish by dissociation. That's why schizophrenics make such great ORCAs. There's already a show going on behind their eyeballs and they love shooting people.~n~~n~I - IMPROVISE~n~To survive torture week, a warrior needs to improvise their mindset. Improvisation is the key to improvement, and the key to improv is "yes, and." You're drowning? Yes, and you're no longer thirsty. You're hallucinating from sleep deprivation? Yes, and you've made a new friend. The guy next to you just died: Yes, and now you look better by comparison.~n~~n~E - ENDURE~n~When you're swimming three miles through heavy currents with two massive tires chained to you, you start to question everything: In what possible scenario could this training apply? Why am I letting grown men berate me
+410319	Bottles on me
+410320	Beauty Salon
+410321	Pigeon
+410322	@SaddleBaggz
+410323	Sparkling diamond
+410324	Followers
+410325	[alarm pulses]
+410326	4-Star Wanted Levels Evaded
+410327	Spanish LATAM (Mexico)
+410328	@BootySniffer9000
+410329	FANS FAVORITE~n~~n~BORIS~n~TITLE CHAMPION & VOTED SEXIEST MALE OF THE YEAR~n~~n~AMERICA'S NEXT TOP HOOKER~n~DECK HEDZ
+410330	Kirk wants help in his next search for Mr. Mangrove. Meet him near Cottonmouth Lake.
+410331	Attention-grabbing Dinka Verus, lifted with XL wheels. Discovered in a shipping container in Rockridge.
+410332	Riquezas Keys Radome
+410333	Ok, you call him next time some gang bangers wanna feed you to their dogs.
+410334	Cecilia's Mansion
+410335	Guys I got bad news... Yago got in a fucked up crash and he didn't pull thru.
+410336	@QweenQuin
+410337	A gold legacy card featuring Julian Cruz, a baseball player for the Vice City Flamingos.
+410338	Focus never runs out.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~
+410339	Collect your '55 Vapid Stanier
+410340	I'm never smoking cannon again.
+410341	Printed in Ambrosia on behalf of Lummox County Emergency Services
+410342	THE LEGENDS OF RATFACE~n~~n~STAKS~n~~n~CAPTAIN KREUKS
+410343	Your payment's in the mail.
+410344	@carissadong
+410345	@LyshLysh
+410346	XXVII~n~A Long Way to Liberty
+410347	Far
+410348	Knife Flight complete ~BLIP_AMBIENT_ACTIVITY_KNIFE_FLIGHT~
+410349	now I know why u sent us to do that shit. u two rats set us up
+410350	[children playing over phone]
+410351	Back at the crib. kinda beat. Prob gonna pass out soon. Just saying goodnight.
+410352	Impounded Stash Bags Recovered
+410353	Tailgate
+410354	Increase Throw Speed
+410355	Nehrling River East
+410356	One-off custom cars with lowered suspension and a unique livery.
+410357	Named for its wide, gaping jaws, the largemouth bass is an olive-colored fish often found in Leonida's northern rivers, lakes, and wetlands.
+410358	A pink base card featuring Funny Bones, a hero from the ED Comics Universe.
+410359	Mission Blip: Chester
+410360	I'll let you know.
+410361	@whosurdaddy
+410362	Go make that $$$ Will meet you later!!
+410363	june
+410364	Edits the lighting preset.
+410365	CLAIMED
+410366	Fishing spot for littlehead porgy, where unusually large specimens can be found.
+410367	Mr. and Mrs Walker! I trust the vehicles are to your satisfaction? If there's anything else, please don't hesitate to call guest services or pop down to the front desk. I'm always around if you need me.
+410368	Final Chapter Avarus
+410369	Land the jump over a ~b~train~b~ using a ~b~law enforcement vehicle~b~
+410370	Go have some fun. I'm gonna sell this shit. Text you later.
+410371	Vehicles at Pegassi Towers can't be stolen.
+410372	Open the map from the Pause menu ~INPUT_FRONTEND_PAUSE~ or hold and release ~INPUT_REVEAL_HUD~ to check what's nearby.
+410373	Maneuver through the building, shooting targets throughout. Pick up weapons during the challenge as indicated. Hit every target, or risk incurring penalties.
+410374	The tiger grouper is named for the white stripes that decorate its scales, and can be found throughout Leonida's southern and western waters.

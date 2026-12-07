@@ -1,0 +1,200 @@
+# GTA6 VIET HOA | phan final_p0656 | 196 dong | id 410593-410788
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 196 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0656_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+410593	The ~b~default controls~b~ for GTAVI now use ~INPUT_16~ to run and sprint, but can be changed at any time.~n~~n~The UI and gameplay are also ~b~highly customizable~b~ to suit your preferences.~n~~n~Explore settings ~INPUT_FRONTEND_PAUSE~ before you begin, or press ~INPUT_FRONTEND_ACCEPT~ to continue.
+410594	Gotta do what I gotta do. I'll send ur $
+410595	Self-serve bar with complimentary champagne for residents and visitors.
+410596	Banshee ~BLIP_EMOJI_MONEY~~BLIP_EMOJI_MONEY~~BLIP_EMOJI_MONEY~
+410597	Secure self-storage facility with units in various sizes.
+410598	BUCKLE UP
+410599	ROCK ON
+410600	Hahah nah I appreciate you, bro.
+410601	Applies neon highlights to the world.~n~~n~~b~To unlock:~b~ Discover all 16 Girlypop Vehicles.
+410602	SCARED OF OCEAN?
+410603	@bosserup200
+410604	Average Athletic
+410605	Subtle. 10 min out.
+410606	Yasmani wants a necklace stolen. It's in a store in Rockridge, but he's not sure which one.
+410607	By Rebecca Nollis~n~~n~The heat is on for county fire rescue services, who have been accused of starting a wildfire that ravaged forests near the small town of Grayson in North Leonida. While not an immediate threat to residents, the smoke has proven a driving hazard.~n~~n~Wildfires are not uncommon in Grayson, with discarded cigarettes or campfires usually the culprit. However, it has emerged that firefighters were not only in the vicinity when the fire started but could have been responsible. Posted videos on social media show a wildfire safety demonstration by fire rescue services getting out of control, with a fireman accidentally setting himself on fire before panicking and running into the woodland.~n~~n~Residents in Grayson shrugged off the incident, saying that this is what happens when the authorities get involved in local affairs. "We look after ourselves in Grayson. Don't need outsiders coming in, telling us how to put out fires. What's next, someone from sewage telling me how to wipe my ass?" said one local.
+410608	Ok, so I see you have less than 100k in your Savings. You've got a long way to go. If you are serious about getting together a nest egg for your family's future, you will need to hit every maximum you can before you come in to sign. I suggest you start saving.
+410609	Wyman, I'm at the impound in Ambrosia.
+410610	Camps
+410611	[euphoric moaning]
+410612	20% off garage purchases
+410613	Hole 18 - King Gator
+410614	Brian wants to meet at the marina. Go see what he needs.
+410615	Aight bruh
+410616	The Cherry Popper
+410617	Vice Dale Lab
+410618	One-Eyed Willie's Auto Shop
+410619	Tequesta Lab
+410620	Fully-automatic shotgun customized with a Final Chapter livery. Taken from a warehouse in Ambrosia.
+410621	A special yellow card featuring Jakob Markic, a basketball player for the Los Santos Panic.
+410622	By Jared Parker~n~~n~The lines that connect cartels, corporations and politics in Vice City may be hard to see, but they're strong and they're sticky.~n~~n~Vice City Mayor Donny Profanaldi has often spoken of his physical repulsion to Counselor Alaia Gomez, who ran against him at the last mayoral election. This animosity escalated to the point that Profanaldi once said just looking at Gomez gave him a migraine.~n~~n~However, these opponents have been curiously united in their support for RydeMe, the taxi-hailing company that has its headquarters in Downtown Vice City. In a joint statement, Profanaldi and Gomez said that RydeMe was "good for Vice City and should never be penalized for supporting its drivers' ambitions" – whether that's balancing busy family lives or working 20-hour shifts for days on end.~n~~n~So, was this really a meeting of minds? Or was it a meeting of bank balances? Both Profanaldi and Gomez received substantial donations from RydeMe in their mayoral campaigns, with rumors that Profanaldi will sit on the board if he's ever dethroned as mayor.~n~~n~But the rot doesn't stop there. Take a look at the owners of RydeMe and you'll find companies with names like Exentee and Farn Industries. Nothing strange there, until you find out they're all businesses reportedly owned by drugs cartel Perros Malos. Does all of this mean our politicians are in the back pocket of corporate-fronted drug cartels? Of course not. But maybe they're in the thong pouch.~n~~n~People say there are two certainties in life, death and taxes. Well, if you live in Vice City, you can definitely scrub out "taxes". But do replace it with "sleaze", because sweeteners, shady deals and sleight of hand are the lifeblood that keeps this city's heart beating.
+410623	Facility 3~n~~n~F1 seem erratic. I heard they brought an extraction inside?? Do we not bother with contamination protocol anymore?????~n~~n~Direct order from Burg...~n~~n~ffs~n~This is fucked. Career suicide. No one is working again after this.~n~~n~FIB too busy with Burg, keep quiet and comply. You'll be okay.~n~~n~Idk
+410624	A blue base card featuring the Diddler, a villain from The Legends of Ratface.
+410625	@makinote_pepinon
+410626	Call Brian
+410627	kg
+410628	Noooo ANON!
+410629	Popular dessert chain serving ice cream, shakes, and donuts to go.
+410630	Cane Grocery
+410631	Weapon Left
+410632	Hold ~INPUT_ATTACK|PromptId=CTX_BACK,Gutter~ to pull the rod back
+410633	Shoot targets as they appear from different positions on the range. Clear all targets before the timer runs out for the best chance at a high score.
+410634	I had to leave. You still hitting up Randy's?
+410635	Phil Jr.
+410636	Freddie's Bunker
+410637	Known for its luxurious, woolly coat, the poodle has long been a popular choice for those seeking a fancier pet. They originated as working dogs, and are friendly, alert, and smart.
+410638	Marked Bills ~BLIP_FENCE_ITEM_CASH~
+410639	Rob the closet safe
+410640	Night
+410641	SOUTH VICE CITY~n~STATE OF LEONIDA
+410642	Outdoor gym in Ocean Beach, famous among bodybuilders.
+410643	Dammmmnnn bri got u stayn in the old fuk spot?! Lol dnt bring a black lite in there!
+410644	Tattoo Parlor
+410645	"The single most inspiring and motivational piece of literature I've ever read. I wish I could read this book again for the first time a hundred more times."~n~PAMELA, PILLAR AT CELLERICA~n~~n~"I gave up everything for Cecilia Richardson, and now as CEO of my own company, I owe her so much more."~n~HARMONY, CLOUD AT CELLERICA
+410646	Ciao, how are you guys? Living very well I hope. When is your appointment with Abe?
+410647	Welcome ~o~~1~~s~
+410648	Need pics! Need pics!
+410649	Officer Cummings
+410650	We KNEW there were more of them out there...
+410651	Throttled
+410652	Fleeca - Tequesta
+410653	@trailerblazerz
+410654	Girl. Stop. Rent is coming.
+410655	I left the hard drive under a seat in the middle section. Delete these texts when you find it.
+410656	@TragedyGete272
+410657	Currently closed
+410658	Artist Village
+410659	YES. Thanku Jason. Let em no who sent u.
+410660	cop_scanner_v3.1.9
+410661	Are you ok??
+410662	Yasmani Security Van Tip
+410663	Cool cool cool ~BLIP_EMOJI_ANNOYED_LOW~
+410664	Mod shop offering a range of custom bike parts and all-terrain cosmetics.
+410665	@ShhItsMaxwell
+410666	@BettyBie
+410667	Eternity Apartments
+410668	WORKING BOYS~n~Our monthly column featuring the men you love
+410669	Catch fish in Leonida's oceans, rivers, and lakes.
+410670	Spawns a Vapid Stanier G2 Taxi.~n~~n~~b~To unlock:~b~ Complete 5 sports challenges.
+410671	For sure, we're there.
+410672	Search the chop shop for all the unique valuables.
+410673	@CatLover123
+410674	TR5000
+410675	Nyla
+410676	Bubblegum
+410677	No rush, the wrecks not going nowhere
+410678	A circuit race around the speedway's edge.
+410679	Seek out and shoot all the targets in the range racing against a ticking clock. Shooting targets will add extra time. Select any three weapons to use as you see fit.
+410680	A gold legacy card featuring Jada Watts, one of the dancers at the Jack of Hearts.
+410681	stfu and get that bump on your balls checked bro
+410682	@Listen.Linda448
+410683	@L0uBac0n
+410684	Would be pretty stupid of you guys to run off with that money. Not like I don't know who you are.
+410685	COME BACK. HE'S IN THE STORE.
+410686	Remove Destination
+410687	Bakery Stall
+410688	Sleep good ~BLIP_EMOJI_THUMBS_UP~
+410689	@thiccboyhec
+410690	NUMPAD 3
+410691	Wyman is finishing building the Transgressor. He'll be in touch when it's ready.
+410692	You still in the store? I'm upstairs at the exit
+410693	Chemtrail.
+410694	Not a lot.
+410695	The largest bird in the tern family, the Caspian tern is found all around the Leonida coast. Recognizable by its black cap and bright orange beak.
+410696	Glands, meat, and skins
+410697	[elevator stops]
+410698	A gold legacy card featuring Beverly, winner of America's Next Top Hooker 2014.
+410699	Vice City Shopping Plaza Parking
+410700	Track 100% completion in the Stats section of ~b~Progress~b~. Cheats can also be unlocked.
+410701	Tired af, literally just had trash thrown on me and I'm trying so hard not to lose my shit. What the fuck is my life rn? How I look?
+410702	'65 Vapid Dominator
+410703	NW 4th St
+410704	[baby crying]
+410705	Versatile vehicles suited to both city driving and off-roading.
+410706	The former tenant of the Bayside apartment left her laptop behind. Look for any clues that could hint at the password and gain access to it.
+410707	@BenjaminGroteski
+410708	'19 Bravado Buffalo
+410709	Compound - Master
+410710	Xero Gas - Rockridge
+410711	Steal the unique weapon variant
+410712	Waxman Island
+410713	CHAPTER 3~n~TAKE CHARGE OF YOUR OWN DESTINY
+410714	Stolen goods can now be left at your garage ~BLIP_STYLE_GARAGE~ for pick-up, but the buyer will take a larger cut.
+410715	Lmk!
+410716	The ~b~Guardia Brothers~b~ use this old Little Cuba landmark as a staging point for robberies.
+410717	Destroyed Warehouse
+410718	Home. Just saying goodnight. So beat. Ready for some zzzzzzzzz action. Missin ya handsome.
+410719	Privatized Pains Socialized Gains
+410720	Wubi
+410721	Fitness Challenges
+410722	@ItsChickenWednesday
+410723	Las Palomas Restaurant
+410724	Oldby Island
+410725	@BradleyBixx356
+410726	Gear Up
+410727	A special silver card featuring Kyle Lewicki, a basketball player for the Vice City Narcos.
+410728	Retry Checkpoint
+410729	Nova Auto Repair
+410730	Old Goliath
+410731	Wait for Valentina to negotiate the hard drive deal, or call her to speed things up.
+410732	Eastern Brown Pelican
+410733	Bareback Bronc BBQ
+410734	Hungry
+410735	Building the Transgressor
+410736	Valentín's Cuban Cuisine
+410737	Pink Route
+410738	To create a distraction for the Sinfrontera heist and knock out emergency bank communications, Karim sends Jason and Lucia to plant explosives on critical cell towers in Vice City. They also explain their situation with Tomás and the hard drive to Raul, who says he'll help them after the bank job.
+410739	@FlowUndone
+410740	West Vice-Dale County South
+410741	Chain
+410742	~BLIP_STYLE_VEH_STAT_ENG_HI~ Engine Damage
+410743	Bluestriped Grunt
+410744	Information
+410745	Typhoon Squalo
+410746	no more adding randos bro, gonna burn us out
+410747	Stanky
+410748	Harrows Ct
+410749	@LeonidaGal71
+410750	Meadowlark Rd
+410751	29th Floor
+410752	[bullet impacts]
+410753	New listings added
+410754	Orcus Lodge
+410755	barrel
+410756	By Francis Dallal~n~~n~It's only 10am but the heat and humidity are overwhelming. I'm in a jungle base, sitting on a folding chair that my guide Juan kindly erected, as helicopters constantly buzz overhead like mechanical mosquitoes. The base is somewhere in southern Colombia. I'd love to give you a more precise location, but I was blindfolded for the journey here.~n~~n~"We will fight until our corrupt government starts respecting its people and stops taking dollars from American puppet masters," says Juan, wiping a bead of sweat away from his brow with the butt of a rifle. Beatriz joins Juan to sit on the rotting trunk of a fallen Kapok tree. She starts to laugh. "He's right. We will fight until all those American dollars are in our bank account!" Her words make Juan angry. "And then we will give those dollars back to the peasants, of course," he spits, shooting Beatriz a look.~n~~n~Juan and Beatriz fight for FAP (Fuerzas Armadas Populares), a Colombian peasant self-defense group formed in the 1960s that hid itself in the vines and fronds of the Amazon jungle. Critics claim that FAP discarded its Communist beliefs many years ago, transforming into an international paramilitary enterprise that funds itself through kidnapping, ransom, extortion, and drugs.~n~~n~Juan admits that FAP has changed but explains that in a digitally interconnected world, FAP cannot just operate from the trees. "We still fight for improved living conditions and rights for Colombia's workers, from the lowly fruit picker to the toiling farmer. But if the only way we can afford to fight in the modern world is by turning plant leaves into cocaine before laundering the revenue through a series of international banks, then so be it."~n~~n~Our conversation is disturbed by the sound of distant gun fire. Beatriz says it is government soldiers who have likely been alerted to the location of the jungle base by the pickup truck I was smuggled in.~n~~n~I apologize as we hastily gather our possessions. Juan flashes a rare smile and says that it happens all the time. "Besides," he adds, "I am looking forward to returning to my new apartment in the city. Very exclusive development. Beautiful fittings. I'd show you pictures but then I'd have to kidnap you." At this, Beatriz and Juan roar with laughter as I climb into the back of the pickup. I am blindfolded once again, and we speed away.
+410757	@OOMPH
+410758	Flips the world upside down and turns it black.~n~~n~~b~To unlock:~b~ Make $500,000 selling vehicles.
+410759	Scuba gear can sometimes be found at docks
+410760	YO! NEW ROUTE ALERT!! This shit is ~BLIP_EMOJI_FIRE~~BLIP_EMOJI_FIRE~
+410761	Landfill
+410762	hey I just tried putting my paycheck in the family savings account. did it go through?
+410763	Kalaga Lookout
+410764	@CrafterCarter
+410765	I Hate Dalton
+410766	Eyyyy got a present for u. Sold the whole collection from belpoint strait!
+410767	Cones
+410768	Leonida early prisoner release causes celebration and terror
+410769	Dudddeeeee meet meeeeee ~BLIP_EMOJI_CHEERS~
+410770	Retest Freddie's Defenses
+410771	Lucretia Law Group. NE 3rd Street and NE 1st Ave in Downtown. Ask for Abe. xx
+410772	When we get paid from Mattia we could use something a little nicer to get around in. NEW CAR?
+410773	Andrea was added to the group chat
+410774	Follow the signal to the waterways of Pelican Valley and search the area for two packages.
+410775	Join AudaCity?
+410776	BuckMe Family Savings Account Deposits
+410777	Land the jump with your ~b~partner~b~ using a ~b~personal vehicle~b~
+410778	@ChleosSupper
+410779	Indian Peacock
+410780	Fills the world with murky smoke.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_RIGHT~
+410781	@LeiaSalva22
+410782	Acquire the ~o~vehicle~s~
+410783	~b~Vice Auto Customs~b~ offers exclusive builds to style and tune vehicles for street racing ~BLIP_STYLE_STORE_MOD_CAR_STREET~
+410784	[gun rattles]
+410785	1010, Jason, Lucia
+410786	You've unlocked new front and rear underglow lights for selected vehicles at Euroform Automotive ~BLIP_STYLE_STORE_CAR_HIGHEND~ and Vice Auto Customs ~BLIP_STYLE_STORE_MOD_CAR_STREET~
+410787	[waves crashing]
+410788	@GymJudge

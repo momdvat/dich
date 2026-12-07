@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan final_p0231 | 350 dong | id 280202-280551
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0231_ban_dich.tsv
+# --- nhom 0xafc6c2d1dc907fec ---
+280202	Platinum Twin Line Faux Hawk
+280203	X Design Buzz Cut
+280204	Brown Tortoiseshell
+280205	Orca
+280206	Papacito Patchwork
+280207	Pale Brown
+280208	Silver Chrome
+280209	Say Sorry, Be Nice
+280210	Vice
+280211	Smart Stubble
+280212	Straight Bob
+280213	Griffin Range Adept
+280214	Celestial Gold
+280215	Hibiscus
+280216	Wavy Side Part & Gold Pin
+280217	Mermaid
+280218	Quartet Mandala
+280219	Crane
+280220	Patchy Chevron & Goatee
+280221	Shackled Rose
+280222	Metallic Multi-Tone
+280223	High Bun & MyMy Clip
+280224	Liberty City
+280225	Strawberry Latte
+280226	Graffiti Buzz Cut
+280227	High Twin Buns
+280228	Voluminous Curls
+280229	Geometric Mandala
+280230	Circle Beard & Goatee
+280231	Gold & Diamond
+280232	Make It Rain
+280233	Pirate's Voyage
+280234	Red Heart French Tips
+280235	Quad Line Faux Hawk
+280236	Manhunt
+280237	Two-Faced Heart
+280238	Blackberry Crimson
+280239	Demoness
+280240	Single Heart Buzz Cut
+280241	Icy Blue
+280242	Fluoro Web Buzz Cut
+280243	Sin Miedo
+280244	True Until Death
+280245	Bun & Asymmetrical Side Fringe
+280246	Long Wavy & Loose Bun
+280247	Hey, Man
+280248	Princess Robot Bubblegum
+280249	Boxer
+280250	Silver French Tips
+280251	Pink & Gold Paisley
+280252	Dewy Neutral
+280253	Imperfect Match
+280254	Dutch Braid Cornrows
+280255	Red Angular Design Faux Hawk
+280256	Wings of Freedom
+280257	Vice Butterfly
+280258	Tiger Print
+280259	Right Tragus Stud
+280260	Black & Silver Snakeskin
+280261	Pastel Lilac
+280262	Wavy Pixie Cut
+280263	Feather
+280264	Brothers
+280265	Bed of Roses
+280266	Dark Blonde Ombré
+280267	Floral Bun & Wavy Framing
+280268	Sparkles
+280269	Cobra Buzz Cut
+280270	Thick Cornrows & Low Bun
+280271	Iridescent Shimmer
+# --- nhom 0xc618293f7c048a8d ---
+280272	Go to Dynamix Gym?
+# --- nhom 0xf2df2927af9ded45 ---
+280273	Move your damn ass, I'm late!
+280274	You! Yeah, I know you hear me!
+280275	Wha- The hell was that for?
+280276	I'm leaving, don't bother.
+280277	We're leavin', alright?
+280278	Well lookie here, I got one too, shithead!
+280279	I'm leavin', see?
+280280	You're way too close. I ain't into that.
+280281	~sl:0.75~Alright.
+280282	How 'bout you piss off and leave us alone?
+280283	Just trash!
+280284	Yeah, shut the fuck up, ya fuckin' piss stain.
+280285	Oh, screw it, I was gonna junk this one anyway!
+280286	Wait, what? You a schizo or something?
+280287	I'm outta here, girl.
+280288	Wouldn't even go that way, if I were you! Steer, clear.
+280289	~sl:0:1.48~Argh! Fuck you.~sl:0.56~Lucky shot!
+280290	Not in the fuckin' mood.
+280291	These types, man...
+280292	I don't think you wanna go where I'm goin'.
+280293	Keep starin', you ain't gon' like what you see next.
+280294	I'll get the cops on your ass, keep it up!
+280295	Oh, we can do that if you want!
+280296	I ain't tellin' you again! Get down!
+280297	That's easy. That ain't nothin'.
+280298	Oh, Goddammit, you again?
+280299	You're lucky I called the cops, that's the easy way out.
+280300	I will put you to sleep, boy.
+280301	Nah, this is done. Let's go.
+280302	You don't leave, we're gonna have to set you straight.
+280303	Nah, I'm gettin' outta here.
+280304	You got a death wish, that's fine by me!
+280305	Uh... What was that?
+280306	What's good, girl?
+280307	Man, you ain't right in the head, are you?
+280308	Uh, sure, yeah.
+280309	You're fuckin' crazy!
+280310	You got no reason to be staring at me.
+280311	Uh, appreciate it...
+280312	This chick right here...
+280313	I'll run you over! I done it before!
+280314	Go get high at home, asshole!
+280315	Hey, watch it dumbass!
+280316	What? What you just say?
+280317	How 'bout you get a round in with me?
+280318	~sl:0.62~Please.
+280319	Hey, hold on.. The hell you just say to me?
+280320	Would you just leave us alone! What the hell even is this?
+280321	Ya fuckin'... hey... hey!
+280322	I'll lay you out!
+280323	Get the hell off my car!
+280324	Nah, you're talking to me now!
+280325	Oh, you wanna talk shit? Let's talk shit!
+280326	We got time, but not for you, so go.
+280327	Hey, go suck a fat dick!
+280328	I said don't fuckin' touch me, are you dumb?
+280329	Let's just get outta here.
+280330	Jeez, man.
+280331	I'm callin' the fuckin' cops!
+280332	There somethin' we can help you with?
+280333	Oh, man. Y'all good?
+280334	'Sup, boss.
+280335	I don't know you, get lost.
+280336	Piece of shit! Get the fuck on!
+280337	Get down, dummy.
+280338	You ain't nothin', man.
+280339	Uh, say what now?
+280340	I'll shoot you in the fuckin head, I swear to God!
+280341	Y'all let's go. Now.
+280342	What, you want somethin'?
+280343	Yeah, well, tough shit!
+280344	Alright, yeah, that wasn't bad.
+280345	You think this is some kinda joke?
+280346	I will fuck you up good, I swear to God!
+280347	Woo, yeah! That's how we do it round here!
+280348	Hey, you're gonna have to send some cops over here.
+280349	I'll shoot you in a heartbeat.
+280350	Think it's 'bout time for me to head out.
+280351	Hey, I ain't do shit!
+280352	Just a waste of time, you ain't worth it.
+280353	Go on, pussy! Leave!
+280354	You talk a lot. Guess I gotta shut you up.
+280355	Damn clown.
+280356	Ow, man! My fucking nose!
+280357	Go on! Leave!
+280358	Hold up, you don't see me talkin' here?
+280359	I'mma leave now.
+280360	I got this. I won't even break a sweat.
+280361	Get the hell off her!
+280362	We can have a problem, if you want one.
+280363	That's what happens when you fuck with a redneck boy!
+280364	Yeah. Good choice.
+280365	Oh, thought we was havin' fun!
+280366	Hey! Get your fuckin' hands off of me!
+280367	You followin' us? That's a bad move.
+280368	'Ey don't act like you can't hear me!
+280369	I wasn't done putting my foot in your ass!
+280370	I'm fucking talking to you, the fuck?
+280371	This ain't nothin'.
+280372	Gotta hit the road.
+280373	Get out, so I can kick your ass!
+280374	Yeah, now stay just like that!
+280375	You better pray I don't make it outta this.
+280376	Whoa, whoa, ain't no need for all that.
+280377	Pig fucker!
+280378	For fuck's sake! Why?
+280379	Holy shit, are you blind?
+280380	Oh, you won't ignore me for long, I assure you of that.
+280381	Not today, man.
+280382	Okay, how about I shit down your neck, how about that?
+280383	You got the wrong ones.
+280384	Hey, man, do I have to handle this?
+280385	Man, you need to get it together.
+280386	Hey, really? Fuck you!
+280387	You wanna go? I ain't got shit else to do!
+280388	Now! that means now!
+280389	I see you again, you're gettin' fucked up!
+280390	Lady, you got some sorta issue?
+280391	Nah, leave it alone.
+280392	I'm ready to go, you ready to go?
+280393	Hey! Come help me handle this nutcase.
+280394	Hey! You think you're tough?
+280395	Dude, what are you doin' here?
+280396	Hey. Ease up.
+280397	Back again, huh?
+280398	Back up, you're too damn close.
+280399	Yeah, on you go! Get the fuck outta here!
+280400	Oh, you piece a shit!
+280401	Little fuck!
+280402	I'll put you on your ass for a good long while.
+280403	Ooh, you're havin' a bad day, I see.
+280404	I had enough of this shit.
+280405	Hey, hey, hey, take it easy.
+280406	We ain't playin' no games!
+280407	Settle down, before you pull somethin'.
+280408	You just can't get enough, huh?
+280409	What did you do to my ride?
+280410	'Ey! What's up?
+280411	I'm bored. Let's go.
+280412	I hope you fuckin' rot!
+280413	Get the fuck over here, pussy!
+280414	Oh, we gonna have a good time!
+280415	Fuckin' nutcase.
+280416	That's my car! You're fuckin' dead!
+280417	What's up, we doin' somethin' here? What's the problem?
+280418	Am I seein' things?
+280419	'Ey, whoa, you outta your mind?
+280420	Alright, I did my job. I'll let the cops do theirs, good luck.
+280421	Whoa... I don't see whatever's goin' on here.
+280422	Keep followin' us, we're gonna have us an altercation!
+280423	Goddammit. You're lucky I got two strikes already.
+280424	Come on! Show me what comes next!
+280425	You're pissin' me off. Get outta here.
+280426	You see us, so move.
+280427	What the- get off me!
+280428	Okay, what the fuck you gonna do now?
+280429	Just go somewhere, lady.
+280430	I can see you being stupid, you know.
+280431	Hey! Can't follow me if you're out cold!
+280432	Were you born this stupid?
+280433	~sl:0:2.93~Look, another one. Just poppin' up like flies.
+280434	Lady, you got a few screws loose, don't ya?
+280435	Get outta the way, come on!
+280436	Yeah, suck it.
+280437	Skid mark.
+280438	Yeah, tell em' before I do!
+280439	God, I don't even got time for this shit.
+280440	Shoulda never!
+280441	You're, uh...
+280442	Oh, to hell with this. Fuck you.
+280443	Sorry-ass!
+280444	What the- what the hell do you want?
+280445	Get off him, that ain't a fair fight!
+280446	Eh, I'm bored with you already. Waste of time.
+280447	You wanna move yourself, or get moved?
+280448	Be my guest! See what the fuck happens around here!
+280449	Uh, do I know you or somethin'?
+280450	Hey! 'Sup, bitch?
+280451	Hey, c'mon. We can find a way outta this. Like it-like it never even happened.
+280452	Oh, shit. You kiddin' me?
+280453	Don't be dumb.
+280454	Let's go. Lemme see what you got.
+280455	Hands off, 'less you wanna lose 'em!
+280456	Whoa. They don't look too good.
+280457	That don't mean sit there and look stupid, get the fuck out!
+280458	Serious question, asshole. How crazy are you?
+280459	Hey, go be stupid somewhere else!
+280460	I mean, alright. Stand there all you want. Fuckin' idiot.
+280461	'Sup now, bitch?
+280462	That's how it is?
+280463	You do what you want. I'm out.
+280464	Hey! Come and try that with me!
+280465	Why the fuck are you followin' me?
+280466	What the fuck? Who the fuck are you?
+280467	I knew it. You ain't even worth it.
+280468	What are you hangin' around like that for?
+280469	I oughta kill you!
+280470	You think you're hot shit, huh?
+280471	You won't get lucky twice!
+280472	Fuck you, too!
+280473	Hey. We're talkin' here.
+280474	Oh, you're back? You ain't have enough yet?
+280475	Let's get to it!
+280476	Nah. Not happenin'.
+280477	Ol' sack of shit!
+280478	I ain't the one you wanna do this with.
+280479	Nah, I can't keep doin' this shit. I'm gettin' the fuck outta here.
+280480	Hey, fuck you, skid mark!
+280481	You stupid in the head? Go!
+280482	Hey. We ain't sayin' nothin' you need to hear. Go.
+280483	What the hell did you do to my car?
+280484	I didn't do nothin'.
+280485	'Ey, that's my buddy, what the fuck are you doin'?
+280486	Pick that up right now!
+280487	Whatever shit you got goin' on, I ain't dealin' with!
+280488	~sl:1.13~Okay, motherfucker!
+280489	Hey, hey, I'm callin' it, alright?
+280490	You ain't nothin'.
+280491	One sec... The fuck you want?
+280492	Solid. Thanks.
+280493	Yeah, yeah, suck a dick.
+280494	Don't touch me again, 'less you wanna get into something.
+280495	Yeah, we don't got time for no BS.
+280496	All this song and dance for what?
+280497	Relax, lady, I'll take care of this.
+280498	'Ey, if you wanna tag in, feel free!
+280499	Lady, you ain't all there.
+# --- nhom 0xad62e73dccefc0a8 ---
+280500	Explosives Bag
+280501	Backpack
+280502	Wallet
+280503	Tote Bag
+280504	Cooler
+280505	Stash Bag
+280506	Crate
+280507	Briefcase
+# --- nhom 0x34cf7af5d67def7f ---
+280508	Uhh, yeah?
+280509	Ah, shit man...
+280510	I'm busy, bruh.
+280511	'Ey, don't touch me, what you think this is?
+280512	You got a problem with me? What you gotta say?
+280513	What you standin' around for? What you tryna do?
+280514	What you standin' around like that for?
+280515	Yeah, walk that ass home!
+280516	Girl, you don't gotta act like that.
+280517	Yeah you know who I am! Don't play with me!
+280518	Bum-ass!
+280519	'Ey, we talkin' business over here. Step out.
+280520	The police gonna fuck you up!
+280521	'Ey, hol' up, yo, yo, yo, yo! Yo! Yo!
+280522	Wassup wit it?
+280523	Look you want a problem, you can have one.
+280524	Bitch, I know you hear me!
+280525	Pshh. Makin' me waste my time with this.
+280526	Oh, this motherfucker got somethin' to say!
+280527	'Ey, if you gonna do something, do it.
+280528	'Ey, chill with all that!
+280529	Yeah that's what I thought!
+280530	Hold on, wassup? What you need?
+280531	Look at this sorry-lookin' ass...
+280532	These folks out here a trip, huh?
+280533	Wassup, baby?
+280534	'Ey, get off my car!
+280535	Is you stupid? Get the fuck outta here!
+280536	You look like the shit I scrape outta my ass every day. Man, shut the fuck up.
+280537	Oh, I know you ain't talkin'!
+280538	'Ey, I'm out a'ight? I'm leavin', I'm gone.
+280539	What you lookin' at, motherfucker?
+280540	Nah! Tired of this shit!
+280541	I knew you was a lil' punk.
+280542	You still a bitch!
+280543	'Ey, what you gotta do all that for?
+280544	Had enough of this shit, let's go.
+280545	What? Man, get outta here.
+280546	Psh. Yeah aight.
+280547	What you think you tough? Nigga, I ain't scared, you know where I'm from?
+280548	You tryna get into somethin' wit us?
+280549	'Ey, look, I don't want no trouble.
+280550	Nigga, fuck you!
+280551	Oh, nah, what the hell?

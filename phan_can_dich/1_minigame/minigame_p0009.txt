@@ -1,0 +1,31 @@
+# GTA6 VIET HOA | phan minigame_p0009 | 27 dong | id 1652-1678
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 27 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: minigame_p0009_ban_dich.tsv
+# --- nhom 0xe2153454eee5cc25 ---
+1652	Those drug-peddling freaks are going to have a serious supply problem. That should slow DominiCorp down.
+1653	First blood.
+1654	Keep coming. I've got time to burn.
+1655	Door's open, Jack. Get moving.
+1656	Fully loaded.
+1657	You are going to need to make a run for it, await my signal.
+1658	Pumped and ready for action.
+1659	They die, I live. Simple math.
+1660	Who needs diplomacy when you have bullets?
+1661	Central processing core has sustained damaged.
+1662	They say time heals all wounds... guess they were right.
+1663	Don't bring a pipe to a gunfight.
+1664	See you at the next Uplink Chamber, Hoffman.
+1665	You died doing what you loved; obeying.
+1666	Damn, you're one tough bastard.
+1667	So, I blow up the Data Vault, wreck their plans, and we're good? Sounds easy enough.
+1668	Tricky son of a bitch.
+1669	Sorry, looks like I'm off the menu.
+1670	Tick-tock, motherfuckers.
+1671	With history rewritten, I've re-calculated your contigent probability of victory at more than thirty-three percent.
+1672	Peekaboo, punk!
+1673	Premature detonation. Embarrassing.
+1674	Damage levels have exceeding acceptable threshold.
+1675	Live. Die. Do it all again.
+1676	Well, that was time consuming.
+1677	One down. Who's next?
+1678	~sl:0:2.5~Welcome to the Temporal Uplink Chamber, Captain.~sl:0.37~This facility is beyond the reach of DominiCorp.

@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan final_p0167 | 350 dong | id 259142-259491
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0167_ban_dich.tsv
+# --- nhom 0xa9fa8a79ed418d32 ---
+259142	Hack the ~o~computer~s~
+259143	Hack
+259144	Remove the ~o~flash drive~s~
+259145	Find a ~o~computer~s~ with database access
+259146	Talk to the ~o~receptionist~s~
+259147	Wait for the ~o~receptionist~s~ to leave
+# --- nhom 0x726afa7678a4295e ---
+259148	Help Yago with additional ~o~modifications~s~
+259149	Drive to the ~o~meetup~s~
+259150	Apply the ~o~pro build~s~
+259151	Drive to the ~o~race crew~s~
+259152	Benicio "BB" Banda
+259153	Get in Yago's ~o~car~s~
+259154	Guardia Brothers Affiliate
+259155	Yago will not hang out with you again if you abandon him.
+259156	Emilio Rayos
+259157	Santiago Lamora
+259158	Press ~INPUT_VEH_QUICK_ABILITY_TAP~ to activate nitrous ~BLIP_STYLE_VEHICLE_STAT_BST_ON~
+259159	Your nitrous ~BLIP_STYLE_VEHICLE_STAT_BST_IDL~ needs to recharge. Press ~INPUT_REVEAL_HUD~ to see the nitrous level.
+259160	Apply the ~o~nitrous boost~s~ mod
+259161	Can't change before race
+259162	Carter Abbott
+259163	Marta "Bebé" Ruiz
+259164	Apply a base ~o~paint coat~s~
+259165	Exit the mod shop
+259166	The racers were spooked.
+259167	Drive to the ~o~mod shop~s~
+259168	Hold ~INPUT_VEH_QUICK_ABILITY_TAP~ to activate nitrous ~BLIP_STYLE_VEHICLE_STAT_BST_ON~
+# --- nhom 0x3833adf14ceef952 ---
+259169	Go To Rehab
+259170	Sober Up
+# --- nhom 0x3103196adc1bb6a4 ---
+259171	No! Why?
+259172	Whoa, not cool, pick it up!
+259173	Don't fucking follow us, you won't like the outcome...
+259174	I ain't do nothing!
+259175	Cops are on their way dickhead...
+259176	You better step the fuck off!
+259177	Ah, my fucking nose, you lunatic!
+259178	Motherfucker, you can't hear? Get off me!
+259179	Umm, hey.
+259180	Oh fuck, not again.
+259181	I'm out, I'm too rich for this.
+259182	No cap..
+259183	I'mma get the fucking cops here ASAP!
+259184	Please, let's just talk about this...
+259185	Y'all better get this shit on camera. Viral!
+259186	Y'all let's go!
+259187	'Ey, don't talk to him like that!
+259188	It's about that time...
+259189	Ah, please, fuck!
+259190	Pfft... what?
+259191	Look, you got it, just leave me out of whatever this is...
+259192	Happens to me all the time...
+259193	You're gonna get dealt with!
+259194	Yeah, it's up motherfucker!
+259195	Yo, cut it out!
+259196	We right here, ain't no time like the present!
+259197	Look at me, pussy, I look like I'm someone to fuck with? Jump out there.
+259198	I said stop! Get your hands off!
+259199	Step out here so I can mop the floor wit' yo ass!
+259200	You do that on purpose or something?
+259201	You better learn some manners, stop fucking staring!
+259202	Oh, you scared now, pussy?
+259203	Whoa, no need for all that!
+259204	Better bitch up!
+259205	You know what, this ain't even a good look for me. I'm out...
+259206	Get out the car! Let's talk!
+259207	What's good...
+259208	I gotta shake.
+259209	'Ey! What're you doing?
+259210	There smoke homie?
+259211	Oh, would you look at that, I didn't see nothing...
+259212	Just fucking rude...
+259213	Girl, that's unbecoming...
+259214	You must got nine lives, pussy!
+259215	Yo, why are we putting up with this, let's go!
+259216	Better fix your tone, woman!
+259217	Okay then, babes.
+259218	Life is good, life is good.
+259219	Man, just get the fuck away from me, dog...
+259220	If you don't leave us alone something bad gonna happen to you!
+259221	I'm done...do what the fuck you gotta do...
+259222	Whatever, I can't risk no injury, I'm a free agent...
+259223	Nah, fuck you and everything you stand for!
+259224	Ah, get out!
+259225	Nah, fight me instead!
+259226	Take your best shot!
+259227	Watch it, bitch!
+259228	Get off him, he's mine!
+259229	Told you, fool!
+259230	Can't say nothing now?
+259231	You wish, fuck your mom!
+259232	Hey, sweetheart...
+259233	Yo, take your goofy ass away from me, I'm done...
+259234	'Ey, get out our fucking business...
+259235	What's up.
+259236	Comedian, huh? Hope you can fight as good as you joke!
+259237	Oh, you back, huh?
+259238	Nah, try that shit wit' me!
+259239	What's your beef?
+259240	I will beat the shit out your pathetic ass, don't tempt me...
+259241	Let's see what you got! Pussy!
+259242	Are you seriously trying this again?
+259243	Yo chill, chill, we too up for this!
+259244	Better watch it or get shot!
+259245	Y'all deal with this, I'm out!
+259246	Get the fuck outta here, you're a bum...
+259247	You got some screws loose? Move!
+259248	Get at 'em!
+259249	Don't get shot being stupid...
+259250	Ah, that shit hurt!
+259251	Thought so...
+259252	On God, I'mma do something right here!
+259253	'Ey, 'ey, you got something to say?
+259254	Whatever, you ain't worth my breath...
+259255	Let's go badass, think you tough?
+259256	Watch your fucking step!
+259257	Wha, why?
+259258	Yeah, you better come to your fucking senses...
+259259	'Ey, bitch, you better not talk to my woman that way...
+259260	What are you doing here? Get out now!
+259261	Watch out, yo!
+259262	Man, fuck this, I'm way too poppin' to be scrapping with your bum ass...
+259263	What the fuck you lingering around for?
+259264	What's the word...
+259265	You think I ain't never seen a gun before?
+259266	Just go, why you trolling me?
+259267	Fuck you say to my girl, pussy?
+259268	You better apologize, asshole!
+259269	Get the fuck out now! You shouldn't even be here!
+259270	We ain't stunting about you no more...
+259271	Better go! Run home!
+259272	You gonna follow me right into a ass whooping, watch...
+259273	Hell yeah, help me beat the shit outta them!
+259274	You need some dick or something bitch?
+259275	I'm doing my best not to ruin this day but it's hard!
+259276	'Ey c'mon now...
+259277	Oh, you pump faking, you not bout that life. I'm like that ho, you not like that!
+259278	'Ey, 'ey, chill!
+259279	Hey! Put your eyes back in your head!
+259280	IDK.
+259281	Fucking loser, no heart...
+259282	You recognize me or something? Why you staring?
+259283	911, yes, I need you here ASAP.
+259284	Fuck this, I ain't ruining my future for you...
+259285	What's poppin?
+259286	You ain't the only one agitated, chill out!
+259287	You know what, I'm me, fuck you!
+259288	Why you just standing there? You got something to say?
+259289	You wanna suck my dick or something? Why you so close?
+259290	Better back down!
+259291	Want me to get you arrested?
+259292	I'm not doing autographs right now...
+259293	I ain't wit' their energy, leave 'em alone...
+259294	Ow, my face!
+259295	Now you know you know better, get down!
+259296	Excuse yourself...
+259297	Oh, it's up!
+259298	Hol' up, what you need?
+259299	No, you don't have to do this, I'll give you whatever you want!
+259300	Oh, can't hear now?
+259301	You got something to say bitch?
+259302	We're leaving here alive, so you might wanna back off...
+259303	That your best, bitch? 'Cause you better step this up!
+259304	Let's go so we can all get a piece of that ass...
+259305	You better step the fuck back!
+259306	You a sorry excuse for a man hoe...
+259307	Please, don't do this, my future's bright! I got a yacht party tomorrow!
+259308	Freeze... hey! How fucking rude can you be?
+259309	Fuck her, babe, she jealous. Look at me...
+259310	Nah, nah, you got my attention now, and I got time today, what's up
+259311	I'm too rich for this shit..
+259312	Your momma! Fuck you!
+259313	I guess we're done here, no surprise...
+259314	Whoa... it ain't that serious...
+259315	You can't hear? That shit cost more than your life!
+259316	Hmph, thanks...
+259317	Shut the fuck up, bitch!
+259318	That don't look good, champ...
+259319	You don't know how to drive or something?
+259320	Yo, get the fuck off him!
+259321	Aww, it's all over now!
+259322	Bruh, you better stop, that's a bad look!
+259323	Had enough yet, bitch?
+259324	I'm not sticking around to watch you get fucked up by the feds...
+259325	We gotta get outta here!
+259326	Nah, I don't think so, that shit is dead...
+259327	Touch me again, I'm begging you...
+259328	Move your ass or get off the road!
+259329	Go on, keep it moving dumb ass!
+259330	Man, I ain't bout to fight with you, I gotta get to the gym...
+259331	Nah, get off my dick.
+259332	Hold up babe, let me get 'em...
+259333	I'm a pro fucking athlete, come try me!
+259334	Fat ass...
+259335	Man, I got tryouts tomorrow, this ain't worth it...
+259336	You 'bout to make me mad, better stop!
+259337	You kidding me, I'm fine!
+259338	Yo, I ain't the problem, walk away...
+259339	Okay, it's your world!
+259340	Get your ass outta my way!
+259341	I'm not in the mood, fuck off!
+259342	Just back the fuck off...
+259343	You want me to get rude with you? 'Cause you won't like it!
+259344	You tryin' to fuck up the paint? Get down!
+259345	Come on and keep following me, I know exactly where I'mma lead you...
+259346	Watch out, let me handle this pussy...
+259347	I'm telling you, don't do this...
+259348	Oh okay, come on class clown, tell me more!
+259349	Come on, dog, I got a whole career ahead of me. You don't know who I am? I played for the Panic once!
+259350	Fuck, you're crazy!
+259351	Hey. Fuck wrong with you?
+259352	Are you seriously following me again! I'm not signing shit for you!
+259353	Run home, bitch!
+259354	Better you than me, you a'ight?
+259355	I'm not signing autographs so stop following me...
+259356	My guy...
+259357	'Ey! That was special edition!
+259358	Jump out there!
+259359	'Ey, whoa, stop!
+259360	Sheesh, you okay?
+259361	You better chill before you get dealt wit'!
+259362	You ain't nothin!
+259363	Let us live, please!
+259364	Come on, what is this? You scaring me, yo...
+259365	I know them big-ass ears work!
+259366	Nah, we're good...
+259367	Come on then, you wanna fuck with us, fuck with us!
+259368	Real original...
+259369	Clown ass...
+259370	Move you piece of shit!
+259371	Get out, I'm not kidding around!
+259372	Get off my fucking friend!
+259373	Come on! I thought we solved this...
+259374	Give me a reason to fuck you up, please!
+259375	Yeah! Better keep that dirty fucking mouth quiet...
+259376	This wasn't even worth it!
+259377	I know I'm not crazy, something was there...
+259378	Bitch, you thought I was sweet?
+259379	You fucked up, my baby!
+259380	Jeez, almost ended my career...
+259381	Oh nah... not you again!
+259382	What's good!
+259383	We're leaving y'all, let's go!
+259384	That's cheating!
+259385	Well, bye.
+259386	You think I ain't holding?
+259387	Babe, babe, babe, I got this.
+259388	You really think you can take me? Let's be serious...
+259389	Jump bad, then!
+259390	How sweet, you want my time. Not getting it though!
+259391	This is your last chance, then I'm squeezing!
+259392	'Ey, I said no thanks, beat it.
+259393	Look at this lame!
+259394	Let's go! I'm ready!
+259395	What happened over here?
+259396	If you don't get your lanky, stanky ass away from me...
+259397	Be careful over there, yo...
+259398	Try again when you get your weight up!
+259399	'Ey, you might wanna go fuck with somebody else...
+259400	Step out before I rip you out!
+259401	Please, enough is enough...
+259402	Yo, I hope you get smashed!
+259403	I promise I will let this bitch go!
+259404	Get your greasy ass fingers off me!
+259405	Let's go, y'all.
+259406	You're pathetic yo, ain't worth my fucking time...
+259407	I'm calling the cops, bitch!
+259408	Don't fucking touch my girl!
+259409	Oh, you hate seeing love or something? We too good looking for you to deal with?
+259410	Chill, bro, I got your back...
+259411	Fucking pathetic-ass pussy...
+259412	Goes without saying...
+259413	Yep, bitch up like I thought...
+259414	Somebody help me with this fool!
+259415	Motherfucker! You hit my ride!
+259416	Babe, this motherfucker gonna make me snap...
+259417	First one free, come on, let's go!
+259418	My fault...
+259419	Too close, homie...
+259420	'Ey! Back down!
+259421	Okay just calm down babe, he ain't nothin'...
+259422	What now, what you going to do about it?
+259423	Nah, come to me with that energy!
+259424	Think you got what it takes? Show me!
+259425	Ugh, fuck this, I'm gone...
+259426	Next time I won't let you off so easy!
+259427	You agitating me now, move around...
+259428	'Ey, some of us got important shit to do!
+259429	Hmm, I'mma leave before this gets more awkward...
+259430	Fuck it, I'mma upgrade this bitch anyway.
+259431	Fuck, thank God!
+259432	I'mma just let myself outta here, okay?
+259433	Did she give you permission to touch her?
+# --- nhom 0xeda939658a117c49 ---
+259434	Lay off.
+259435	Uh? You must be lost.
+259436	This'll be quick...
+259437	Hey, I see someone!
+259438	Let him try something.
+259439	Let's be civil.
+259440	My dog smells something on ya.
+259441	Shh. Quiet girl.
+259442	What a fucking idiot.
+259443	Let's handle it!
+259444	You think they're survivalists?
+259445	Swing.
+259446	Wanna see where the next one goes?
+259447	Did y'all hear that?
+259448	Get the fuck down from there!
+259449	They scaring you?
+259450	Hitch you a ride home, girl.
+259451	You been hitting the range, girl?
+259452	Scalp 'em.
+259453	Are they stupid?
+259454	You know English?
+259455	He's back.
+259456	The hell is everybody?
+259457	Great, now you're making me do grunt work.
+259458	That fucker stole our shit.
+259459	You shadowing me?
+259460	Did the tour guide mention what happens out here?
+259461	That's what I need!
+259462	I'm taking off.
+259463	You in the mood for a boat ride, little lady? Think about it.
+259464	He ain't much of a talker, huh?
+259465	Get her in line.
+259466	These fuckers.
+259467	You got some meat on your bones, miss.
+259468	Good on ya!
+259469	Run back to your tour...
+259470	You building up the courage to do something or is it just your hormones?
+259471	Tell your lil' pallbearer over there to keep quiet.
+259472	Just apologize to your old lady and go home. There's nothing for you out here.
+259473	Hey! You don't see me?
+259474	They're gonna piss me off.
+259475	Ugh... yeah.
+259476	This a surprise party?
+259477	Not much time left for him.
+259478	Let's get the hell out of here. We could be on the fan boat right now.
+259479	Let's get y'all checked into a motel.
+259480	It's got some miles on it, but it still works.
+259481	You need help fixing a flat, girl?
+259482	Dear Lord... Look at you doing your little impression of bushcraft out here...
+259483	Hell, if I know.
+259484	Don't take shit.
+259485	Brother. How are ya...
+259486	You can't reason with these fuckers. They don't have that function turned on.
+259487	Late night ride? Keep going into the night, bud.
+259488	Don't get us going.
+259489	I didn't ask you, brother.
+259490	Keep that shit tight.
+259491	Get the hell off him.

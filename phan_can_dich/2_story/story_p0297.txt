@@ -1,0 +1,360 @@
+# GTA6 VIET HOA | phan story_p0297 | 350 dong | id 96544-96893
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0297_ban_dich.tsv
+# --- nhom 0x0d7c2d79ac62f8d4 ---
+96544	Hey! Get down from there.
+96545	They're gonna call the cowboys!
+96546	Aren't you supposed to be upstairs?
+96547	Ah, c'mon...
+96548	~sl:0:4.35~We wake up, we go to work, we proceed to continuously, fuckin', send it!
+96549	Larger ship. Contact.
+96550	Get 'em out of the sky now!
+96551	He's still up!
+96552	Movin to the next one, Kev.
+96553	It's me, hold your fire!
+96554	As soon as it's hooked up to the Cargobob, I'll extract.
+96555	Glass up! Drop that cargo!
+96556	More in the hull!
+96557	Second charge goes higher up.
+96558	Set the charge!
+96559	Just maintain position! Get some cover!
+96560	Go hot, they saw you!
+96561	Top of the stairs!
+96562	Hit.
+# --- nhom 0x309273bd3e63f2a9 ---
+96563	Wonder if that counts?
+96564	Finished.
+96565	Oh. You gotta teach me that one.
+96566	How could you not...
+96567	Oh, you suck, Jay.
+96568	Ooh. That's rough.
+96569	This one looks fun.
+96570	Hey, Lu, mind if I take a run at this?
+96571	Alright. That's good.
+96572	Well... you got it.
+96573	That was ass.
+96574	I'm gonna brush up here for a sec.
+96575	Go for it. I'm chillin'.
+96576	Alright, I'm done.
+96577	Cool if I do this one?
+96578	You were aiming for that, right?
+96579	I'm gonna brush up for a minute.
+96580	Gonna take a shot at this one.
+96581	Okay. Not your best.
+96582	I'm gonna get some practice in.
+96583	All done.
+96584	Yeah, go 'head. I'm chillin'.
+96585	Let me try this one real, real quick.
+96586	Okay. I think I'm good.
+96587	My turn...
+96588	Alright. Finished.
+96589	I'm gonna give this a try.
+96590	My God... look like you're trying at least.
+96591	Alright, I'm good.
+96592	Showoff.
+96593	I'm just gonna see how I do.
+96594	I'm gonna do this one.
+96595	You trying to impress me or something?
+96596	You cool if I try this one for a minute?
+96597	Cool. I'll just hang out.
+96598	I'm gonna see how I do with this one.
+96599	Alright. Done.
+96600	We got some time, right?
+96601	You wanna hang out? I'm gonna shoot for a bit.
+96602	Got him...
+96603	There's always next time...
+96604	Boom, baby!
+96605	Course.
+96606	I'm gonna try this one.
+96607	Nah, go 'head.
+96608	Alright, this one.
+96609	Actually... can I try it?
+96610	Go ahead. I'll chill.
+96611	You mind if I do this one?
+96612	Yeah, go 'head.
+96613	Mhm, yup.
+96614	You cool if I try this one?
+96615	Cool. I'm gonna chill.
+96616	Sorry... Maybe next time.
+96617	Have fun. I'm gonna relax.
+96618	I think you do, too.
+96619	Sure, no rush.
+96620	I'm gonna see how I get on with this one.
+96621	I think I got this one.
+96622	Alright! Wow.
+96623	Okay. I'm done.
+96624	You good for a minute if I try this one?
+96625	Seriously. I'm impressed.
+96626	Sure, I'll be right over here.
+96627	You cool if I mess around for a bit?
+96628	That'll do.
+96629	You cool chillin' while I try this one?
+# --- nhom 0xe6e7b661bf478b1f ---
+96630	~sl:0:4.27~Please... Look if you kill me, your vibration will be forever tarnished.~sl:0.49~And it would be really bad for me too!
+96631	Draped in unethical consumerist waste...
+96632	Think of the damage this will do to your spiritual wellbeing!
+96633	I think I saw you in my dream... Can I help you?
+96634	It is my pleasure.
+96635	Oh my fucking God, no!
+96636	Do you want to commune with us?
+96637	Blind to the world.
+96638	We must move forward as a people. Like now.
+96639	Oh no, no, no, no, no, no.
+96640	Please! Do not hurt those who love!
+96641	My purpose demands you move...
+96642	Oh, you're one of those...
+96643	They are blocked.
+96644	Their aura is unclear.
+96645	Oh please no...
+96646	Uh... excuse me.
+96647	Uncompassionate capitalist...
+96648	Stop! Stop! I-I don't like violence!
+96649	I'm sensing you want something from us?
+96650	Respect my bodily space please...
+96651	Um... touch only in love?
+96652	I... I... I w- I w- I won't be scared by an unenlightened techno-capitalist!
+96653	Help! I need healing! The physical kind!
+96654	Continue sharing your journey with me...
+96655	You were teaching me so much...
+96656	Whatever. You're lucky I center forgiveness.
+96657	I forgive you...
+96658	I need space...
+96659	I will not be drawn to violence...
+96660	Oh fuck that hurts! Shit!
+96661	This reminds me of a past life...
+96662	Hey! That's my stuff! Where's your human decency?
+96663	Our closeness is too much...
+96664	Just let transgressions pass.
+96665	This society... is sick...
+96666	Please! Why?
+96667	Such truth...
+96668	They're so detached from nature their mind has cracked...
+96669	A privilege!
+96670	Whoa, my focus is broken like a crystal tower.
+96671	Ugh. My vibrational frequency was perfect!
+96672	I like this realm... It's where the good drugs are...
+96673	Transient spirit.
+96674	~sl:0:3.91~This... ah... this is it...~sl:0.63:1.97~Rejoining nature...~sl:0:4.48~Ah... why's it have to hurt so fucking bad?~sl:1.1~What the fuck, nature?
+96675	No mindfulness...
+96676	Ah... my chakras...
+96677	Ow... Come on... Seek serenity... No, no serenity, this fucking hurts...
+96678	Just passing through...
+96679	You're sick, you're sick! I am leaving!
+96680	Mother nature gives her hardest battles to her strongest soldiers...
+96681	Hey! Hands off! That belongs to the Dodos!
+96682	Fleeting connection... sorry...
+96683	Are you seeking connection?
+96684	Woah stop, stop, stop!
+96685	Damn it, no... stay centered.
+96686	Back once again, seeker?
+96687	Er, um.
+96688	One of life's mysteries.
+96689	Welcome, friend.
+96690	Please! I don't want to return to nature! It kinda sounds like it sucks!
+96691	The microplastics are already in their brain...
+96692	Leave us alone! Doo-doo!
+# --- nhom 0xbbaeabdb161eedc2 ---
+96693	Do you know how painful it is to run with a fucking gunshot wound?
+96694	Ow, fuck, fuck... I think I just ruptured something important...
+96695	Ow, my head's killing me... Can you turn that off?
+96696	Ach, fuck it!
+96697	You're worse than Paul!
+96698	Can you make some room for me? I can't get in!
+96699	Fuck this! Fuck you! I'll get myself there!
+96700	Stop. Stop the car!
+96701	Stop! Stop shooting!
+96702	I'm never going hunting again...
+96703	Oh... oh goddamn, this is such a stupid way to die...
+96704	Hit the fucking break!
+96705	Okay, stop, stop... I... argh... I can't do this...
+96706	Please, can you save that for later?
+96707	Oh, I felt that...
+96708	It's an emergency... I'm sure they'll understand...
+96709	Ow, can you get back on the road?
+96710	Fuck... fuck, fuck...
+96711	Shit, now I'm fucked...
+96712	Okay, not to judge, but it feels like you're not concentrating...
+96713	Urgh, God, not again...
+96714	Ow... shit... argh... fuck...
+96715	Why are we stopping?
+96716	Okay good... we don't need that...
+96717	Uh... I guess it'll have to do?
+96718	C'mon, we can't fit in there!
+96719	Are we stuck? Oh my God...
+96720	Oh, I see it! Holy shit, we're gonna make it!
+96721	Who you honking at?
+96722	Urgh... ow...  this isn't funny!
+96723	Wow, this is nice... I-I'm sorry if I get blood on it...
+96724	Please I-I can't wait much longer...
+96725	Fuck, this hurts...
+96726	Okay! Okay, whatever you want!
+96727	Just shoot 'em!
+96728	Ho! Shit...
+96729	Ow... Fuck, this hurts!
+96730	Stop it... argh... stop!
+96731	First Paul, now this...
+96732	Why're you being like this?
+96733	Whoa, what are you doing?
+96734	What's the hold up? I'm literally dying!
+96735	Urgh, God, I'm gonna die in here...
+96736	Can everyone stop try'na kill me!
+96737	Okay, today officially fucking sucks...
+96738	Oh man, FYI, this music's making the pain a lot worse...
+96739	Jesus, slow down!
+96740	Fuck it, I can walk from here... I think...
+96741	Ow, shit, shit!
+96742	Oh no, no no. I'm not getting in someone else's ride.
+96743	Now is not the time for messing around!
+96744	Fuck it. It's an emergency.
+96745	Ah! Oh, I don't wanna get shot a second time!
+96746	Dude... You can't take me to hospital in that!
+96747	I can't do this... I can't die because of you!
+96748	What've stopped for?
+96749	I don't think this way's faster...
+96750	Oh goddamn it, stop leaving me behind!
+96751	Slow down! Are you try'na kill us both?
+96752	Hey, just get me to the hospital and then you can get as fucked up as you want, okay?
+96753	Ow... hey!
+96754	Wh-what the hell's that for?
+96755	Ow... don't!
+96756	No, no, no, stop... ow... get off!
+96757	You gotta pick up the pace... ugh... I'm not feeling great back here...
+96758	Fuck, shit, shit!
+96759	What were we sayin...?
+96760	Ah! Jesus Christ, what are you thinking?
+96761	W-where you going?
+96762	Okay, just lemme get in!
+96763	I don't need more trouble...
+96764	Eyes on the road, c'mon!
+96765	Agh, don't touch me!
+96766	Ow, fuck... stop!
+96767	Give me a break, for God's sake!
+96768	Phew... shit... oh God, I'm-I'm woozy now...
+96769	No, no, please, I-I need you to drive!
+96770	It's okay, just keep going!
+96771	Whoa, Jesus!
+96772	Agh, fuck! Why?
+96773	C'mon... please... we need a car now!
+96774	Agh.... fuck... leave me alone!
+96775	I've had enough of this crap...
+96776	Y'know, if I had to die to one song... I'm glad it's gonna be this...
+96777	What? Get offa me!
+96778	Urgh, fuck... stay on the road, dude...
+96779	What-what are you doing?
+96780	Can't you understand?
+96781	Argh, Jesus... can we stick to... you know... roads?
+96782	Ow! Can you just drive normally, please?
+96783	Ow... shit.. ow... shit...
+96784	We have to hurry!
+96785	Huh? Wait, what?
+96786	Ow, ow, ow, ow...
+96787	Whoa, shit, shit!
+96788	Oh, fuck you then!
+96789	I-I'm gonna get soaked back here!
+96790	Just... Keep driving!
+96791	Hey, c'mon, now, don't do this!
+96792	Can we put on some music or something? I could use a distraction back here...
+96793	Don't leave me!
+96794	Can we go faster?
+96795	Really? You need to check your phone right now?
+# --- nhom 0xcde5bec48f220ca3 ---
+96796	Clint, maybe you can come over for dinner,
+96797	Whoops, yep... it's under my foot.
+96798	Oops, dropped my popcorn.~n~~m~Oh no, it's everywhere. Here, I'll hold my feet.
+96799	You're welcome, sweetheart.
+96800	Okay, we're going to the movies, be back later. Bye!
+96801	I'm really sorry, guys. I don't know what came over me.
+96802	Whoops, dropped my phone.
+96803	I can take her room! That'd be sick.
+96804	Again? Where did she learn this stuff?
+96805	but at the end of the day, when it comes to the ones we love...
+96806	Oh no, Clint, you're bleeding. Is that from the fight?
+96807	It would be an honor, sir, but I must warn you...
+96808	I must be the worst father in the world!
+96809	and now she won't even look at me unless I'm giving her money.
+96810	Oh, Hugh. You know how teens can be.
+96811	Such a gentleman. Let's get popcorn, too.
+96812	Watch out, he's gonna blow!
+96813	He doesn't get me at all.
+96814	Nah, it's a monthly occurrence.
+96815	Hey, dick, down in front.
+96816	Maybe we should, like, kill her or something, and then...
+96817	Oh my God, it is. That's so embarrassing.
+96818	He loves you more than anything.
+96819	All her life, Camilla's dream was dancing on a big stage,
+96820	Huh? Oh no... hold on, Dad, I'm coming!
+96821	What happened to my little girl?
+96822	We live in a world of prejudice and disagreement,
+96823	Listen, Mia. Your father isn't perfect, but he's still your father.
+96824	Aww...
+96825	Why? Is there something wrong with me?
+96826	We used to be so close,
+96827	Anything for my beloved.
+96828	What the hell did you say about a boyfriend?
+96829	I don't get it, Wanda. Do I need to force her to spend time with me?
+96830	Ooh, that must be him!
+96831	but people just saw her as a big joke...
+96832	I just don't think he'd approve of you because we're so... different.
+96833	See? this is what I'm talkin' about! She doesn't tell me anything!
+96834	I'm assisting you, sir.
+96835	Funny business? They have to clean the whole theatre because of you.
+96836	Ugly!
+96837	Sorry, I know you were excited to meet my parents, but I'm just not ready.
+96838	Boyfriend, my ass. More like dead friend.
+96839	Oh yeah, they're gonna bang for sure.
+96840	Hey, isn't that your dad?
+96841	Damn it, Hugh. Don't embarrass her!
+96842	I'll just blame it on her new boyfriend.
+96843	I'm gonna stop this, once and for all.
+96844	Can someone get that? I'm still getting ready!
+96845	Oh, I'd like to see you try!
+96846	Mia's getting plowed by some guy at school.
+96847	Stay here, sweetheart. I'll save him.
+96848	and we can get to know each other?
+96849	You're right. I'll text him and apologize.
+96850	Besides, they're just going to the movies, how bad could it be?
+96851	He's actually picking her up soon for a movie date.
+96852	But, Wanda! She's datin' a poon-face!
+96853	Wait, Clint... what are you doing?
+96854	Sorry, honey. I just wanted to make sure he didn't try any funny business.
+96855	Let him in, Mia, and trust that he accepts you as you are.
+96856	Hugh, you can't say that word anymore!
+96857	Our baby girl has a little crush...
+96858	Guys, violence isn't the answer!
+96859	Until one day, she got over the hump and found her groove!~n~~m~Yeah!
+96860	I can't believe you. What were you thinking?
+96861	Mia, help!
+96862	For the record, I would never soil the purity of your daughter.
+96863	Mia, wait! Oh, honey...
+96864	It's worse than I thought.
+96865	This summer, she's ready to show the world her Camel Toes!
+96866	Willy, you can't kill your sister.
+96867	and one chocolate dipped hot dog, for the lady.
+96868	Oh, chill out, Hugh. Y'all wear your seat belts!
+96869	I just love heroic tales of female empowerment.
+96870	I have a nut allergy.
+96871	'Sup, Mr. Johnson, I'm Clint. Pleased to meet you.
+96872	Why not? I could totally get away with it.
+96873	I could jerk you outta that seat easy.
+96874	we just wanna see them happy.
+96875	Hmm, one cotton candy turkey leg,
+96876	Thanks, Dad.
+96877	Oh Clint, you're so sensitive.
+96878	Hey buddy, want me to move? You're gonna have to do it yourself.
+# --- nhom 0x17843a4486d2f37b ---
+96879	Yeah, yeah. Bye, Cal.
+96880	and then when I actually see you, all I'm thinking is, “I'm about to get killed”.
+96881	'Cause when I'm not with you, all I'm thinking is “what are those guys doing? Are they okay?”.
+96882	It was good to see you, bro.
+96883	~sl:0:3.63~It's not the same without you, bro. Donnie's... you know, and,~sl:0~Brian just wants to talk all day, I kinda wish I was on the run, too.
+96884	Don't follow me, man.
+96885	Well. The hotel is really nice though.
+96886	I said don't follow me, man! Seriously.
+96887	Like, could get me a robe, I bet they're really snuggly.
+96888	See ya around, man.
+96889	Shit, you're right. I got cam girls who depend on me. I gotta go. Don't follow me.
+96890	I stayed too long. I know I stayed too long, but I just can't quit you, dude. Now leave me alone!
+# --- nhom 0x7409e782c51b0fd1 ---
+96891	Goodness.
+96892	Oh no, I'm dealing with a master criminal.
+96893	So uh, you should probably make yourself scarce, but what do I know?

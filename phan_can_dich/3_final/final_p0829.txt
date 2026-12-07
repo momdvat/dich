@@ -1,0 +1,310 @@
+# GTA6 VIET HOA | phan final_p0829 | 304 dong | id 451064-451367
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 304 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0829_ban_dich.tsv
+# --- nhom 0x0822d4586ca2e8e7 ---
+451064	Hey! Look at his face, look at his sad face. Do you think that was wise of you? Huh?
+451065	Come on, I didn't retire down here to see what poor people wear to swim.
+451066	Give the guy a break!
+451067	That's it. That's it! No more. I'm done.
+451068	~sl:0:2.57~Hey, no one ever told you not to stare at people?~sl:0.23:3.03~Well now I'm telling you. It's fuggin' rude.~sl:0.36:2.29~I have to explain everything to everyone down here.~sl:0.46:2.22~You need to know how to wipe your ass next?~sl:0.17~Three squares. Wipe. Fold. Wipe. Inspect. Repeat.
+451069	Where could you possibly be going so fast? Huh? Bum like you, get a damn job!
+451070	Move, you fuggin' putz.
+451071	What, you can't listen? Scram!
+451072	Hey, hey, I don't like these chuckle fucks either, but you don't see me kvetchin' about it. Not in front of them anyway. I wait till I'm at home. Like a civilized fuckin' adult.
+451073	You can't do that.
+451074	Whoa! Whoa! I just got that fuggin' thing, you dick!
+451075	What is wrong with you? Leave us alone!
+451076	No, no. I got enough on my plate, talk to me when I give a shit.
+451077	~sl:0:3.8~We didn't leave the cold in Liberty to get mugged by a schmuck like you!~sl:0.31:3.85~The hell are you doing? Who raised you? What would your mother say?~sl:0:1.46~Do you even have one?~sl:0.17~Well pretend I'm your mother, okay, I'm disappointed.
+451078	After all that, nothing? My blood pressure skyrockets, and my heart rate climbs and for what, nothing? The nerve of you. If I have a stroke, it's your fault!
+451079	Hey... hey... You got no problems with me, pal...
+451080	Give us a damn break!
+451081	Whoa 'kay! Hey! Hey!
+451082	You... you... Oh my fucking God... you!
+451083	Okay, okay, you try being married, kid. Go make someone else miserable. We already got each other!
+451084	Will you stop already? Yeesh.
+451085	Heh, sure.
+451086	What? What? You know, when I was a young man, we listened to real music.
+451087	You're allowed to stare. My wife tells me I'm a really hot piece.
+451088	Aww, look at all those empty seats, you lonely prick!
+451089	~sl:0:2.56~You think I want any of this attention? Me?~sl:0.73:3.43~I'm quiet like a fuckin' mouse. I'm fuckin' reserved!~sl:0.17:2.1~I speak at a respectable volume!~sl:0.08:2.9~And now everyone's looking at you, because you're a dick.~sl:0.03:2.4~Not at me. They all like me!
+451090	That's what happens when your head lives in your ass, kid!
+451091	What, you want me so bad, I'm here. Not so fun now... is it? Is it?
+451092	Don't be coy, beautiful. You know better!
+451093	Yeah, yeah, try someone else.
+451094	Just go home. I'm tired, you're tired. Just go home.
+451095	Alright. Who am I to tell you how to live your life. You want to be a miserable schmuck all day? Be my guest. I'm sick of lookin' at you.
+451096	What do I care?
+451097	Give me a fucking break, will you?
+451098	The hell is going on today?
+451099	This old thing? Okay. You like what you like.
+451100	You kids just think the world is yours, don't you? Well, it isn't! That isn't!
+451101	Why not just go ahead and start screwin' right here? I won't complain!
+451102	We're getting out of here. Yeah huh. That's right.
+451103	I got the police saved in my fucking phone you know!
+# --- nhom 0xa37378fefc793820 ---
+451104	Hold and release ~INPUT_REVEAL_HUD~ when looking at the pawn shop to ask ~1~ to help you out.
+451105	Hold ~INPUT_SHOW_SWITCH_CHARACTER~ and ask Lucia to wait as your getaway driver instead of coming with you as backup.
+451106	Hold and release ~INPUT_SHOW_SWITCH_CHARACTER~ to ask ~1~ to pick you up.
+451107	Hold ~INPUT_SHOW_SWITCH_CHARACTER~ and ask Jason to wait as your getaway driver or let him come with you as backup.
+451108	Hold ~INPUT_SHOW_SWITCH_CHARACTER~ to ask ~1~ to pick you up.
+451109	Rob the ~o~pawn shop~s~
+451110	Hold and release ~INPUT_SHOW_SWITCH_CHARACTER~ and ask Jason to wait as your getaway driver or let them come with you as backup.
+451111	Hold ~INPUT_REVEAL_HUD~ when looking at the pawn shop to ask ~1~ to help you out.
+451112	Hold and release ~INPUT_SHOW_SWITCH_CHARACTER~ and ask Lucia to wait as your getaway driver instead of coming with you as backup.
+# --- nhom 0xcf012b6c1e367257 ---
+451113	Do you know how bad this will look? You can still walk away...
+451114	Did I miss something?
+451115	You think I care what you think?
+451116	Are you trying to prove something here?
+451117	What are you trying?
+451118	They don't look that tough! We can take 'em!
+451119	Hey! You didn't think about this, did you?
+451120	You want her to cry? Because everything makes her cry!
+451121	Do that again and I'll deglove your fucking hands.
+451122	Is this what you wanted? An audience? Well, hm, I'm hearing something... sounds like no one cares!
+451123	Who did your cheekbones? I need them.
+451124	What's she going to do, huh? We can take her.
+451125	You think you're scary? Get closer, you'll see how scary I am.
+451126	That's it, get out. Now.
+451127	What, you think just because I'm a woman I'm incapable? Is that it?
+451128	Well, there's a chunk of my life I'll never get back.
+451129	You better turn the fuck around!
+451130	I know. Why do you think I'm wearing it?
+451131	Oh, you did not just steal my car!
+451132	Do you know how this looks?
+451133	Some of us are very busy, okay? Let us go!
+451134	Oh, you want to take on a power couple? Okay. Try!
+451135	Well? Is that it?
+451136	What do you expect me to do with that?
+451137	Hey! You're dealing with me now!
+451138	You can... you can ignore me.
+451139	Well, my day is packed. I should go.
+451140	Just sit down. There's only room for one woman at the top.
+451141	Executive decision, this is over. We're going.
+451142	Thank you for wasting my time.
+451143	Okay, I think we're done here.
+451144	What are you doing? This isn't funny!
+451145	Update me.
+451146	Don't even look at her. I don't trust you around women who act like your mother.
+451147	You can't do this! Do you know who I am?
+451148	Just... repress the memory... squeeze it out... There you go...
+451149	Okay! Ha! Ha ha! Funny joke! Are you done?
+451150	Oh, you think you can do better? Be my guest.
+451151	You are so predictable!
+451152	Okay. If you speak to us ever again, you WILL be hearing from my attorneys.
+451153	Hey, hey... Think about it. What will killing me do for you?
+451154	No, you're done talking.
+451155	See this? I'm taking initiative. You can't get rid of me that easily.
+451156	I almost died, you ass!
+451157	See this? Do you see this?
+451158	Oh okay, okay. You really want to go there?
+451159	Look at him! You really think he can defend himself?
+451160	I'm not asking you. Get. Out.
+451161	Would you stop riding our coattails?
+451162	No! Just... no!
+451163	Let go of me! Let go!
+451164	Hey! Don't touch my stuff!
+451165	Go swim a lap or something.
+451166	You're not worth the negative publicity. You're not even worth my time.
+451167	You really love to hear yourself talk, don't you? Fine. The floor is yours. Talk.
+451168	Very original.
+451169	I can hit you! I have great lawyers!
+451170	Just hit me already!
+451171	This does not concern you.
+451172	Reminds me of you when you don't get enough sleep...
+451173	Clean yourself up, I'm tired of looking at you.
+451174	People say that, yeah.
+451175	Oh you are begging me to call the police!
+451176	Hello, police? Send a car. And some journalists. There's a story here.
+451177	Hmm. Do you know how rude you're being?
+451178	I am fully capable. I am fully in control!
+451179	You just look sad. Sad, weak, pathetic.
+451180	Yeah... yeah! Now who's gonna clean this shit up?
+451181	Look lady, if you're jealous, just say so.
+451182	You want to keep that up, you better have a good lawyer.
+451183	If you want something from us, say it.
+451184	That's it. Come on!
+451185	Will. You. Move?
+451186	Stop waiting to die, you idiots. Go! Go!
+451187	How the fuck am I supposed to explain this to the rental place? Well?
+451188	You think I don't see you?
+451189	Nothing we can do. Let's go. Go!
+451190	You want to rethink that?
+451191	I don't even get a response?
+451192	What, was that hard for you?
+451193	We're not repeating this. No.
+451194	Ooh you must be stupid.
+451195	What, I have to do this for you too? Ugh, Dr. Jan was right.
+451196	This isn't possible for you.
+451197	Lawyer up, bitch! I'm building a case!
+451198	Come out asshole, I want to show you something.
+451199	Too easy! Way too easy!
+451200	What? Excuse you, what?
+451201	I know when I'm not needed.
+451202	I'm great, I'm great. I'm stressed as all hell, but I'm good, I'm great.
+451203	Oh you fucked up. Do you know what you just did?
+451204	Ugh, spare me the dramatics.
+451205	You are going to rot in jail!
+451206	Can you do something about this? I'm way too busy.
+451207	Let's go. There's nothing for us here.
+451208	No. I'm not letting you get a rise out of me. Fuck you!
+451209	I know how good I look.
+451210	Oh, you're a mess. What are you gunna do?
+451211	I'm not afraid to ruin your life!
+451212	No... No! I'm not too good to run away!
+451213	Don't try, I'm not interested.
+451214	Go get hit by a bus.
+451215	You expect me to be impressed? Pack it back in your pants.
+451216	Ohh! Do you know what you just did?
+451217	Seriously. In what world would I want to talk to you?
+451218	What, you think I can't whoop your ass in this? I keep things tight, bitch, watch!
+451219	Fine. Fine. Here.
+451220	Sir, respectfully, calm the fuck down.
+451221	I'm not afraid, you know. I'll do what I have to do!
+451222	You better thank your god today. This is luck. Pure luck.
+451223	I'm letting you walk. Take it while you can.
+451224	That's it! That's it! Don't try to stop me! I'm gone.
+451225	What are you going to do, huh?
+451226	I don't do enough yoga for this...
+451227	If you think I'm putting up with your shit, you're a damn fool. Kiss my ass.
+451228	Hmph. Lovers quarrel?
+451229	I wasn't joking. Stop following me or I'll personally ensure your life becomes hell.
+451230	No way, lady. The only one who can treat him like that is me.
+451231	Thank... you?
+451232	Did you think this through at all? I will destroy you.
+451233	Hello? I'm speaking to you!
+451234	Was I not clear? Get the hell out!
+451235	Give her space!
+451236	You want to follow me around? Tell me, what do you think will happen?
+451237	Do you have to be so fucking stupid?
+451238	Hmph, yes.
+451239	So are you going to apologize? Hm? Come on, I want to hear it.
+451240	Is everyone here like this?
+451241	Please, I pay good money to be ageless.
+451242	Go piss your pants and die, you coward.
+451243	Fine, I'll help you. This time.
+451244	Oh, so you have a problem with strong women, is that it?
+451245	We don't joke!
+451246	I have you now!
+451247	You fucking bum!
+451248	That's right. Not so tough, are you?
+451249	Expensive mistake, asshole.
+451250	See this? This is good PR!
+451251	Ooh no. No, no, no. Not again!
+451252	Did that make you feel better? Do you feel big and strong? Because I'm looking right at you and all I see is a sad, small, forgettable child.
+451253	Okay, I know I said I hate jokes, but look at that one...
+451254	Bet that little accessory does wonders for your image.
+451255	Leonida on parade...
+451256	Absolutely not. Never.
+451257	You need to go. Right now.
+451258	Stop! Stop! If you drown me, I'll sue you!
+451259	Costs a lot of money to look like this.
+451260	Do you talk to your own woman that way?
+451261	I won't say it again! Move!
+451262	Ugh, I don't have time for you!
+451263	Who the fuck even are you? You're no one! No one!
+451264	I'm... not doing this.
+451265	Nothing a little makeup won't fix.
+451266	You were the one who wanted to come to Vice City. Remember that.
+451267	Hey! This is over. Okay?
+451268	I... I... Don't you ever speak to me again. Argh!
+451269	That won't work on me.
+451270	I know you hear me. I command a fucking room.
+451271	You? Give me a fucking break.
+451272	Get your hands off my woman!
+451273	I don't have to put up with this.
+451274	It's a woman's world, okay? We can take him!
+451275	My emails!
+451276	You trying to show off? Fine. Show off.
+451277	You know this is only going to make things worse, right?
+451278	How much did you hear? You might have to sign an NDA.
+451279	Mhmm... Still want to try that?
+451280	Don't bother, I handle my own shit.
+451281	You think I care? This is a fucking tax write off.
+451282	I'm going to miss my fucking meeting!
+451283	Will you shut up? You're ruining my vacation!
+451284	Hello, shoulders.
+451285	Mm. My time's too valuable.
+451286	You know what? This is bad optics. I'm too busy to clean this up.
+451287	Save some face! Know when to walk away.
+451288	Okay, I'm not fucking putting up with this.
+451289	No, you're done ignoring me!
+451290	You piece of absolute shit!
+451291	This is a walking PR crisis...
+451292	That's right. Walk away. Walk.
+451293	Talk to me. Talk to me.
+451294	Alright, little man, I'll let you off easy. I won't even make you say thank you.
+451295	Excuse me... uhm, excuse you?
+451296	Want to try saying that again? Hm?
+451297	Just go! Go! Go!
+451298	I'm above this! I'm above all of this!
+451299	Are you listening to me? Stop that!
+451300	You going to hit me? Huh?
+451301	Ugh, I thought I left the rats back in Liberty City...
+451302	Okay, okay! I see your point!
+451303	Oh God! Oh... Buddha? Someone? Please!
+451304	Yeah, you're welcome.
+451305	A lot of theatrics there. Are you as tough as you're trying to look?
+451306	Tell me what that means. Go on, spell it out. I really want to understand.
+451307	Alright, I'm taking over. This is my fight now.
+451308	I don't have time for this, okay?
+451309	Oh, honey, just go home. You're making me feel bad.
+451310	Actually? This is a waste of my time.
+451311	Do you know how ridiculous you look? Get down!
+451312	We're in the middle of something.
+451313	Say it louder!
+451314	Smart. Don't say anything you'll regret. Keep it off the record.
+451315	Hey! What's the story here? What's the spin?
+451316	You're shitting me!
+451317	Intimidated? I would be too.
+451318	Say “when.” Say “when.”
+451319	And you as well.
+451320	I'm not... I'm not laughing... I can't do this.
+451321	Look, I'll let this all go! Water, bridge, done! Just don't...
+451322	Can you stop looking so... awful?
+451323	Fuck me then.
+451324	You attacked me! I am under attack! I'm suing! I'm suing!
+451325	You're not worth risking my reputation.
+451326	You have something to say to us? Alright. Better be important. We're hard to impress and your looks aren't giving you any help.
+451327	Ugh learn to behave. And dress. And groom yourself.
+451328	My assistant will reach out if I ever decide to give a shit.
+451329	Just go! Okay? Go!
+451330	You trying a power move? That's a new one, almost cute. Why don't you show me again?
+451331	You're not the only one on the road, asshole!
+451332	I'm letting you go home, little girl. Remember that.
+451333	You can't act like that.
+451334	Alright, enough of this.
+451335	Touch me and I'll sue!
+451336	I'm giving you a win! Just take it!
+451337	Lost cause.
+451338	No! ! That nose cost more than a fucking house!
+451339	Leave, or I call the cops! I'll call my lawyers! I'll call every fucking TV station on this coast. That is a threat.
+451340	You thought you were so smart!
+451341	What are you waiting for? Come on!
+451342	Enough of this. I have places to be.
+451343	I don't know everything.
+451344	Oh... you're back.
+451345	Enough. We are leaving. Now!
+451346	You act like I should care.
+451347	No, you have my attention. Come on.
+451348	Ugh... Okay. Don't get rattled. Focus. Deep breaths.
+451349	Honey, don't. You couldn't take him if you tried.
+451350	I'm done. You're done. We're fucking done here.
+451351	Tell me what's so interesting. Come on. I really want to know.
+451352	I don't have all day, you know. My calendar's been booked for months.
+451353	Hey... hey... we can talk about this...
+451354	Oh really? Really? Well fuck you too!
+451355	Fine, I'm too busy to deal with you.
+451356	Jesus Christ... now you're just fucking with me!
+451357	Do I have to do everything?
+451358	You know you're in public, right?
+451359	You better call a fucking lawyer! I'm taking everything you have!
+451360	Can't back out now. Let's go!
+451361	This spot was reserved, thank you.
+451362	If you have a problem with me, spit it out. Come on. Unlike you I have things to do.
+451363	Go on, take a shot. I want to see what you can do.
+451364	You're going to hurt yourself. I'm more than capable, come on.
+451365	Don't you walk away from me! Are you listening? Come back here so I can yell at you!
+451366	Let us go. Now.
+451367	You have to have somewhere better to be.

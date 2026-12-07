@@ -1,0 +1,348 @@
+# GTA6 VIET HOA | phan story_p0156 | 340 dong | id 52688-53030
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 340 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0156_ban_dich.tsv
+# --- nhom 0x211eb21aff76bfa3 ---
+52688	~sl:0:4.16~'Ey, look. Any problems with the rats around here, you bring 'em to me.~sl:0.22:1.91~Don't let this get around, but~sl:0:3.65~I'm about ninety percent positive they're sharin' info with each other.~sl:0.13:2.23~That's the only way they could keep stickin' around~sl:0~after everything I've done to get rid of 'em.
+52689	Look, we ain't stickin' around.
+52690	Ooh, that's rough...
+52691	How ya feelin', man?
+52692	Pathetic!
+52693	Hold on... what was that?
+52694	Some people... wow...
+52695	And I guess it goes without sayin' that he ran out on his tab.
+52696	Yup. Went about as well as you could expect.
+52697	You tryin to kill me?
+52698	Uh, hold on, y-you see that?
+52699	Anyway. You were sayin'?
+52700	Oh, uh... hey...
+52701	Hey, Shanese.
+52702	~sl:0:2.14~Last time I went in there to unclog the shower,~sl:0.11:3.51~he told me his TV is turning itself on in the night~sl:0:1.84~and switching to the porn channel.~sl:0.12:2.54~Demons, he said. Went and buried it out back.~sl:0.05:1.85~Shot it a few times for good measure.~sl:0.05~Now according to Linda, that's my problem.
+52703	I don't know why I bother...
+# --- nhom 0x767a44e4edec9992 ---
+52704	to bring those responsible to justice.
+52705	who was one of the first to arrive at the scene.
+52706	Police are looking for two suspects, a man and a woman,
+52707	and our reporter, Hannah Garcia, with more.
+52708	We will not forget this. We will do everything in our power
+52709	maybe bits of brain?
+52710	We can go now to the location of the shooting
+52711	these Grassrivers will forever run with blood, more blood, and, who knows...
+52712	Joining me is first responder, Taylor Knutson,
+52713	Time for an update on our top story.
+52714	but for many victims and their families,
+52715	It...
+52716	the gun-toting couple can be seen making their deadly escape.
+52717	Well, you never know what's gonna meet you when you answer a call out,
+52718	In this CCTV footage, released by the police,
+52719	We don't know if the incident was related to
+52720	They are believed to be armed and dangerous.
+52721	Take your time, I understand this must be hard for you.
+52722	and a little disgusting.
+52723	what happened in the hospital,
+52724	Thanks Hannah. That was deeply moving,
+52725	Now leading the manhunt for these suspects is Captain Aldo Méndez
+52726	including Sergeant Pete Galecki,
+52727	When even hardened professionals are getting choked up,~n~~m~It's in my throat...
+52728	and to contact the authorities.
+52729	It was right here in one of Leonida's most popular natural beauty spots,
+52730	He released this statement earlier today.
+52731	but nothing could have prepared me for-
+52732	Members of the public are urged not to approach these individuals if spotted,
+52733	sometimes it's best to leave them to their grief.~n~~m~Are you okay? Oh, are you choking?
+52734	that things really got wild.
+52735	but it's a possibility, we're looking into it.
+52736	The female firing her gun with extreme prejudice.
+52737	a proud and dedicated family man.
+52738	Oh no, someone call an ambulance!
+52739	the world-famous wilderness called the Grassrivers,
+52740	And life will slowly return to normal as the visitors eventually come back,
+52741	We are pursuing all lines of enquiry. Thank you.
+52742	Weazel News has been scouting out at the scene
+52743	What we do know right now, is we lost a number of brave officers,
+52744	Tributes have been laid to the officers who were slain in this dramatic turn of events.
+52745	of Vice City Police Department Special Investigations Division.
+52746	seen fleeing the area.
+52747	of the brutal shoot out in the Grassrivers.
+# --- nhom 0x9d0ad2e7658506ec ---
+52748	Standing my ground.
+52750	I got backup that'll finish the job. You don't wanna deal with them.
+52751	Control yourself.
+52752	Maneuver around! Get a good angle!
+52753	Fuckwad!
+52754	Where the hell are they?
+52755	This one's for real.
+52756	Pinko!
+52757	You stupid motherfucker.
+52758	Draw him out.
+52759	I had enough of your shit...
+52760	Engage.
+52761	Get put in your place.
+52762	Flank him.
+52763	Stop wasting shots!
+52764	Leave them alone.
+52765	Punk.
+52766	Y'all threatening me?
+52767	They're lulling us to sleep.
+52768	I'm putting you down.
+52769	Hey! I guard this with my fucking life.
+52770	I should hang your ass!
+52771	Comply, fucker!
+52772	Don't lose focus, I don't care how long it takes.
+52773	Goodness me...
+52774	Clear out.
+52775	That's a highly trained individual.
+52776	Pull your head outta your ass.
+52777	Meet force with force.
+52778	Get me to a fucking hospital!
+52779	Fuck! I fucking bought it...
+52780	Sissy!
+52781	Finish what you started.
+52782	~sl:1.48~Learn your lesson?
+52783	Got what was coming to you.
+52784	C'mon boy!
+52785	What? You're fucking high.
+52786	I'm pinned down.
+52787	Leave us be.
+52788	Fuck it then.
+52789	Tryin' to get the drop on me...
+52790	Just clear out.
+52791	You're fucked.
+52792	Fall in line.
+52793	Outta control.
+52794	I can't make it over there.
+52795	What do you got? C'mon!
+52796	Open carry state.
+52797	I got extra mags.
+52799	For fuck's sake.
+52800	I'm licensed to carry this shit.
+52801	Got... fucking lucky.
+52802	You can't flee, huh?
+52803	We're on track.
+52804	Enough already.
+52805	I'm hit.
+52806	Sweep the area. Get 'em one by one.
+52807	I had you sized up.
+52808	Goddamned bullshit!
+52809	~sl:1.55~You fleeing the scene?
+52810	Fucking thug!
+52811	Fan out.
+52812	You pillow-fisted coward.
+52813	You can get killed for that...
+52814	I got one in my sight.
+52815	Shit... I'm not making it back on the hog...
+# --- nhom 0x1332e6a612d59101 ---
+52816	Hey, you wanna pass out somewhere else, asshole?
+52817	Fuck, that's so good.
+52818	No! No! Glizzy! Glizzy! Glizzy!
+52819	Listen, bro, y'know, you coulda got me some food by now. Fastest way outta this situation, bro, fastest way...
+52820	Was that supposed to be “thank you”?
+52821	Ah shit it's tomorrow?
+52822	Did you get food?
+52823	Here, take this.
+52824	Fine. I'll get you some food.
+52825	Mngh... Okay... I can do this... oh God...
+52826	Get the fuck out of my car!
+52827	Whoa, double fisting? One for me, one for you, bro. Fuck yeah.
+52828	Ohh my God, literally anything.
+52829	Whoa... Am I... still high?
+52830	Seriously. You don't gotta follow me. You can stop...
+52831	Seriously, bro, this hangover, I'd eat anything...
+52832	Hey, I got you this.
+52833	Bro, there's a pizza place nearby. Ungh, dude, if you got me pizza, I would shit my pants... Like, in a good way.
+52834	Dude, you're pathetic...
+52835	Ohh, I can't...
+52836	Yes, yes, chicken! That's what I need...
+52837	What do you want again?
+52838	Dude, get your own fuckin' hotdog...
+52839	Yeah, yeah, hurry it up, bro.
+52840	Oh, yes!
+52841	Urgh, bro, I'm... I'm gonna...
+52842	No! No! I won't go! Hotdog!
+52843	Okay, bro. Shoot me or get me food. Seriously.
+52844	Oh fuck yeah, bro. You had me for a second there...
+52845	Damn, bro, you had a big night too, huh?
+52846	Ow! Okay, okay. Ugh...
+52847	I'm so hungry...
+52848	Wait, wait, wait, wait, no, no, no, no, no, no! You can't take it away! I need my carbs, bro, I need my carbs!
+52849	Shiiiit bro you must have good insurance...
+52850	Bro, it's getting wet, c'mon!
+52851	Bro, where... where's the food, bro?
+52852	Trust me. You're gonna wanna get out of the car all by yourself...
+52853	Get the fuck out before I'll make you...
+52854	You sure you can't get me just... just something! A crumb, y'know?
+52855	What you get?
+52856	Oh, oh! You're my fucking savior, bro, y'know that? My legit savior!
+52857	Next time, pass out in a Peewees, go be with your people!
+52858	Dude! Get the fuck outta the car!
+52859	Seriously! Not happening!
+52860	A burger? Mmm, yes! Bro!
+52861	Maybe you could go to that deli? You know, the... deli... It's near here.
+52863	This can't be happening...
+52864	What's the magic word?
+52865	I'm not getting you shit. Get out. Now.
+52866	Alright, I'll get you some food.
+52867	Oh, is it good? Fuck, I bet it's so good. C'mon, gimme the other one!
+52868	Seriously need my hotdog, bro!
+52869	Yo, whoa... my stomach...
+52870	~sl:0:2.42~Ohh man, thank you! Mm...~sl:0.13:3.46~A hotdog or honestly anything, like, I'd eat anything.~sl:0:2.95~Like, you straight up saved a bro's life today, bro,~sl:0~y-you don't get it, like, for real though...
+52871	Urgh, pizza... yes...
+52872	Whoa, fuck!
+52873	Please? I'd get on my knees and, like, beg but like... Bro, moving's no bueno right now...
+52874	I can't, bro. My body, PH, microbiome... I'm so weak...
+52875	Hey, listen. Go home.
+52876	Ugh... worst hangover ever...
+52877	Wait is that?
+52878	No! Just-just let me talk! It's serious!
+52879	The fuck are you doing in our car?
+52880	Motherfucker... Fuck it. I'm getting a Hotbox...
+52881	Bro! Get the fuck outta my car!
+52882	It's important, bro... I gotta get back to NINE1NINE!
+52883	Aww, c'mon! Really?
+52884	Five second rule!
+52885	Hey, go sleep it off someplace else, asshole.
+52886	Bro, if you shoot me right now, it would literally be a mercy killing...
+52887	Gimme!
+52888	Yo, whichever, bro. They both look amazing.
+52889	Is this... vegan? Dude...
+52890	Whoa, bro... I-I lost all my cash last night! In the asscrack of this super hot stripper, I got nothing, I-I swear! If you'd seen her, you'd understand!
+52891	Wait! Oh... bleugh... too... much... movement...
+52892	Get the fuck out of here...
+52893	Oh my God, did you get it?
+52894	Yo, what the fuck, bro? That's like the opposite of fast food! No bueno!
+52895	Bro, what you waiting for?
+52896	Okay, whatever, bro. I'm gonna take a nap. Come back tomorrow or something, I dunno...
+52897	No! Hotdog! Need hotdog!
+52898	Yeah, not happening, dude.
+52899	Oh, you think I'm fuckin' jokin'?
+52900	And this is for you.
+52901	Mmm. So good...
+52902	There's a burger place nearby. I know there is. I can smell it...
+52903	Oh God! I... God, this is insane...
+52904	Bro, hand it over, mmm, the smell's killing me.
+52905	I don't have time for this.
+52906	So... that one's mine, right? I can have that?
+52907	For serious, bro. Like, I can't get out till I get it. I'd die...
+52908	Mmm... it's good, bro. So good...
+52909	Bro... Not cool... It's a life-threatening condition, bro.... Super insensitive...
+52910	Oh fuck, an empanada? Yes...
+52911	Huh? Oh fuck cops... What did I do last night?
+52912	What the fuck, bro? Are you a fucking cannibal serial killer or something?
+52913	Get out. Now.
+52914	The fuck are you doing in my car?
+52915	Try it, seriously, it'll change your life!
+52916	Okay, that'll do...
+52917	Okay, asshole, you want me to fucking feed it to you too?
+52918	Oh, bro, thank God, phew! Thought you were just gonna like, leave me to die or whatever...
+52919	No, bro, stop you're ruining this for me!
+52920	There's gotta be a chicken place... aw fuck yeah, fried chicken bro, c'mon...
+52921	Oh, ohh, is that for me?
+52922	There's a convenience store nearby... I think...
+52923	Hey, did you... holy shit, is that dead fucking body?
+52924	Oh no, no can do, bro. Urgh, that's not gonna stay down...
+52925	Big glizzy! Fuck yeah!
+52926	Yeah or maybe fuck you. Get out the fucking car. Now.
+52927	Just go to the market or something. There's a market near here, right?
+52928	Whoa, nope! The hell? What is wrong with the people in this town?
+52929	What? Why?
+52930	No wait, wait...
+52931	Here ya go, asshole, you can eat it all by yourself, right?
+52932	Hmm... nom, nom, nom...
+52933	Aw no, bro, c'mon. I don't need you sharing this shit...
+52934	Get your own fuckin' hotdog...
+52935	Bro! Get the fuck outta the car!
+52936	Yo, stop following me, bro.
+52937	You know, you should really go home.
+52938	I-I'm out! Please don't kill me or eat me!
+52939	Have fun with the hangover, douchebag!
+52940	I just need a glizzy, y'know? A big sloppy hotdog...
+52941	Mngh... mm...
+52942	Urgh, stop, stop, my head...
+52943	Okay, I'll bring you something.
+52944	Whoa hey, hey, hey where you goin'?
+52945	W-what you got there?
+52946	No! Hotdog! I want a hotdog!
+52947	Y-you gonna eat that? 'Cause, y'know, I could eat that...
+52948	Oh, ha-ha. Fuck you...
+52949	Can I have it, or what?
+52950	Hey, you slept in our car, you pay us some fuckin' rent.
+52951	I'm sorry, bro... major hangover... big night in NINE1NINE...
+52952	What did you want?
+52953	Go drink some fuckin' water, man.
+52954	Listen, you use our car as your fuckin' hotel, you better settle up...
+52955	Dude! Not cool! I need it, bro, Ugh! Fuck this, this is torture...
+52956	Nah, bro, hair of the dog! I'm on the rebound now! Back in the game! Off the bench! Carbed up and ready to fuck!
+52957	Nah, bro... Gotta get... back in the game... One glizzy... Then it's back to NINE1NINE... Gotta... stay on... the fuck train... ugh...
+52958	A sandwich? Come to daddy!
+52959	Bro, not cool, man... bleugh, not cool...
+52960	The word you're looking for is thank you.
+52961	Give it to me! Gimme it, bro!
+52962	Pretty pathetic, bro.
+52963	What the fuck? I'm going, I'm going...
+52964	I'm like, literally begging you.
+52965	Yours, huh?
+52966	What? What, bro? What do you want?
+52967	Okay, shut up, and I'll get you something.
+52968	Uh... are you good?
+52969	Come on, what the fuck? Hey. Hey, bro! Open, up come on!
+52970	For real, don't worry about me, I can feel it working its magic. Bro, I'm like, reborn...
+52971	N-no... you... my... dude...
+52972	Wait, wait, wait... hungover! Badly Hungover! Need... food!
+52973	This is our car, dude. What the fuck?
+52974	Urgh! Why?
+52975	I'm okay now. For serious. Don't worry about me...
+52976	Ooh, ooh... my head... so loud...
+52977	You getting on Hotbox? They got some good deals on or something?
+52978	Fine, I'll get you something.
+52979	Okay, dude, look If I die from... from no carbs, it's your fault, asshole.
+52980	Uh, did you take a bite outta this? Gross.
+52981	Wait, I thought this was your car... Are you for real right now?
+52982	Next time get your own Chacey's, asshole.
+52983	Wait, whose car is this?
+52984	I'm dying, bro...
+52985	Listen, you use my car as your fuckin' hotel, you better settle up...
+52986	Go hydrate, dumbass!
+52987	that's the only way... you gotta get it for me, man... I-I gotta get back in the game...
+52988	Ah shit! Okay, okay! Psycho! Chill! I'm leaving!
+52989	The sooner you get me food, sooner you get outta that rain.
+52990	Bro, c'mon, the hangover. It doesn't even have to be a hotdog. Just... just hot carbs. I don't care if it fucks my macros, I need it...
+52991	Bro... Uncalled for, bro...
+52992	Whoa, bro, whoa I'm not dying in here!
+52993	Ugh whatever, I literally don't care...
+52994	Bro... whose fuckin' food truck is that?
+52995	Bro! Would you chill? And get me some carbs! Or honestly, any food group, bro, just food!
+52996	Ugh, fine whatever. Wake me up tomorrow...
+52997	C'mon, wake up, let's go, get out...
+52998	Fucking saved me, bro, you saved me...
+52999	Dude! Get the fuck outta my car!
+53000	There's probably a bunch of gas stations around here or something...
+53001	You know the taco place here? Yeah... a taco, urgh, a taco would fucking cure me...
+53002	Seriously I think my gut bacteria are wasted, bro. My microorganisms need a glizzy. Or whatever. Just, ugh...
+53003	Fine, I'll order a Hotbox...
+53004	Enjoy the hangover, asshole!
+53005	Urgh... If my stomach doesn't get some food, honestly it's all I can do not to puke in your car...
+53006	I-I just wanted one hotdog, man, are you insane?
+53007	No food, no car, bro... Sorry, but that's how it's gotta be... Urgh...
+53008	Whoa chill, bro, chill.
+53009	Nah, I'm good, I'm good, dude, what'd you get me?
+53010	This is my car, bro. What the fuck?
+53011	There's a food place near here... do you know the one I mean? Like, a place... that has... food...
+53012	Okay, alright. If it'll shut you up...
+53013	Wakey wakey, c'mon, get out.
+53014	Nah, bro. Not happening.
+53015	Urgh, so hungover... It was the tequila, bro. I didn't do lime. Fucked my PH. My PH is fucked. My microbiome got dicked on.
+53016	Hey. Got you something.
+53017	Urgh, fuck it...
+53018	Please...
+53019	Hey. Hey bro!
+53020	I bet there's a fast-food place nearby. Just something greasy... mmm...
+53021	Try it, seriously... it'll change your life!
+53022	Oh, bro, come on, please? P-please?
+53023	I gotta go order some Hotbox or something...
+53024	Ugh, you're making it worse, bro...
+53025	Ugh, yes! You're my actual hero.
+53026	Hey, you slept in my car, you pay me some fuckin' rent.
+53027	No! No! I'm not leaving!
+53028	Hey... is there food back there?
+53029	You're not helping me feel better...
+# --- nhom 0x6650ef1f994f6cb1 ---
+53030	You need to do as you're told!

@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan story_p0084 | 350 dong | id 28707-29058
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0084_ban_dich.tsv
+# --- nhom 0xe8f7f526a5cad858 ---
+28707	Try and find a clear path.
+28708	What are you doing? Get off the wire.
+28709	Okay, full pressure-
+28710	Whoa that was fast. Nice.
+28711	~sl:0:4.19~Okay, basics. Behind this steel panel is a giant sheet of glass,~sl:0.07:3.62~and behind that is where we're trying to get to: combination dials.~sl:0.09~I get a look at those, we're in.
+28712	Clean run, yeah, I'll get it.
+28713	~tone~ [half laugh] ~tone~Now, that sounds like my ex.
+28714	Now watch that light, don't hit the red.
+28715	If we can get it down fast, we can be prepared for anything they throw at us.
+28716	I feel like I could get it a little faster.
+28717	Ten seconds, gotta finish up.
+28718	Alright, timer, and go...
+28719	Why you hitting the wall?
+28720	Perfect again.
+28721	What's going on with you right now?
+28722	Can't be lagging.
+28723	Okay, now hook that cable.
+28724	Start off going hard, then pull back-
+28725	Overheated.
+28726	Hook her up.
+28727	Okay, let's go again, I wanna get it.
+28728	Thanks it's feeling real good.
+28729	Are we ready now?
+28730	Stop hitting things, this not a pinball machine.
+28731	Get off of that, you're gonna set off the alarm.
+28732	Cable, got it.
+28733	Okay, but come back. We need that perfect run.
+28734	You'll get it.
+28735	Pretty good, that's a pass. I'm giving you a B minus. I gotta reset. You want to run it again, I'm right here.
+28736	Don't do that in here, please.
+28737	Sorry, I need a breather.
+28738	Alright, but get back on it soon. We gotta get it down.
+28739	No problem. Come back, you've got it down, but it doesn't hurt to get it tight.
+28740	Back off, you're still making contact with it.
+28741	Let's go. Faster we can do it, more time to fill the bags.
+28742	Okay, break that glass.
+28743	Now keep an eye on that light, don't overheat.
+28744	Hang on, I just gotta use the borescope to see the combination.
+28745	There. We're in.
+28746	Just ten seconds left.
+28747	Faster we get it done the more time we have to fill the bags.
+28748	I think we could get it a little tighter.
+28749	Find the end of the cable and hook it.
+28750	Yeah, we gotta do that now? 'Cause we're kinda...
+28751	Pull, pull, pull.
+28752	Careful, the walls got sensors all over.
+28753	Alright, let's show him how it's done.
+28754	No notes. You've got this down.
+28755	Fuck, the drills overheated, we gotta wait a sec.
+28756	Stop running into shit.
+28757	No, no, wrong side, follow it back the other way.
+28758	Grab it.
+28759	It's in, it's in, look.
+28760	Yep. One sec.
+28761	You're pushing too hard for too long.
+28762	Aw sorry, Lu. Keep on it though. You gotta get that shit down.
+28763	Yeah, that's it.
+28764	Less pressure.
+28765	Okay, I think we gotta try that again, what you say?
+28766	I keep fucking up.
+28767	Eh, eh, you're still touching it.
+28768	That's as far left as it goes.
+28769	Ten seconds on the clock.
+28770	Don't do that again.
+28771	You gotta ease up more. This is why we practice.
+28772	Okay, we're good to go.
+28773	How 'bout you both cool off?
+28774	Off the cable!
+28775	Don't lose that tension.
+28776	Okay, go in hard.
+28777	Might as well watch and learn.
+28778	Once you find it, follow it to where it's tied off, then hook it.
+28779	Let's try again.
+28780	Don't let the drill overheat.
+28781	How many sensors you put in this thing?
+28782	Yeah, I'm ready to do it.
+28783	Ugh... this cable burns my fuckin' hands.
+28784	A little more practice, you'll get it.
+28785	Okay, stop!
+28786	Okay coach, let's run this shit again.
+28787	Oh hi, stranger.
+28788	First, you've got to drill through the plate without overheating.
+28789	Ease up a little.
+28790	Hold on, I'll reset it.
+28791	No, you need the other end, follow it the other direction.
+28792	Remember sensors everywhere, don't be bumping into shit.
+28793	Aw shit, this is heavy.
+28794	Don't push it so hard.
+28795	Now I “break the glass.”
+28796	I wanna make sure she can do it.
+28797	Okay, what next?
+28798	Won't go anymore left.
+28799	No, that I can't do.
+28800	That's as far right as it goes.
+28801	That's it, now keep an eye on the light, don't let it get to red.
+28802	You watching, Jason?
+28803	Okay, well, you're doing real good, but come back if you wanna get it faster.
+28804	Okay, okay, nice and slow, we're about to break through.
+28805	You can give it a little more.
+28806	Ugh, seriously? Do you want to get this right, or not?
+28807	That was a perfect run.
+28808	That was great, on time, didn't hit anything.
+28809	Hey, Nicole, you wanna give the safe a go?
+28810	Keep pulling, don't loosen up.
+28811	No alarm. You got lucky.
+28812	Nice, get ready.
+28813	Come find me when you're ready, then.
+28814	Cool, Check you later Lucia.
+28815	Follow it, don't hit it.
+28816	Alright, timer set, and go...
+28817	Uhh, hurry your ass up!
+28818	Watch the light. Green's good, yellow slow up, and red you're overheating.
+28819	Okay, next up borescope. Let's find and secure that cable...
+28820	You're close you'll get it.
+28821	Faster I do it, more bags we fill.
+28822	Looking good.
+28823	Hook that cable.
+28824	Nice go hook the cable.
+28825	Just let me know when you got a second, okay? Ugh, these people...
+28826	And time's up.
+28827	~sl:0:1.99~Yeah, it was the weight of the glass that was holding back~sl:0:1.9~that spring locking mechanism from activating,~sl:0~but now that's you. Now you're holding it back.
+28828	Nice, now keep an eye on the light, stay in the green.
+28829	What ya working on?
+28830	Nicole! You wanna practice on the safe?
+28831	Keep the line taut, this spring lock's sensitive.
+28832	Okay, I'm here if you need more practice, don't get cozy.
+28833	Overheat. I remember.
+28834	Hold that taut.
+28835	Can't be doing this on the day.
+28836	You went a little too far, wanna try again?
+28837	Good, go get it.
+28838	Push it harder.
+28839	Shit, no, we need the side that has the loop, follow it the other way.
+28840	You're getting it, let's go.
+28841	Come on push it.
+28842	I'm just here on the sidelines. You got this, Lu.
+28843	Timer's set and go!
+28844	So I just come back later then?
+28845	Hmm?
+28846	Good, now hold onto that cable.
+28847	Okay, but you almost had it there, you know. Clear your head, and come back. I'll be here.
+28848	Okay, without resetting, right?
+28849	Alright, I'm breaking the glass.
+28850	Good speed, good speed.
+28851	Stop! Pull back!
+28852	Okay, full power.
+28853	Eh! You're on the cable!
+28854	Nah, won't bend anymore left.
+28855	Hooked up.
+28856	Alright, snag that cable.
+28857	Yeah, great, whatever, just fuckin' hurry up.
+28858	Okay, we got it pretty good. Now it's just about picking up the speed.
+28859	Hey, Nicole, you wanna give this safe another go?
+28860	Okay, we're good, let's go.
+28861	Okay let's go again, this is it I can feel it.
+28862	Full pressure.
+28863	~sl:0:2.96~Go in hard for the first couple inches, then move to a lighter touch.~sl:0~Don't wanna punch through and break the glass.
+28864	It's okay. This isn't easy. This is. not. easy.
+28865	Sure, if being locked inside this place is good, then yeah. I'm good.
+28866	Oh this is nothing, the vault in Sinfrontera is swimming in 'em.
+28867	Timer's set, let's go!
+28868	That's the bolt.
+28869	Right there, that's it.
+28870	Nicole, wanna practice?
+28871	Good. Timer set, and go.
+28872	Yeah, whatever helps you remember. Let's do this.
+28873	Yeah, yeah, go and hook it.
+28874	What's that like some furry fucktoy thing?
+# --- nhom 0xf3ae17dd2d4b5c2c ---
+28875	For sure, most def.
+28876	Damn, can't hold yo' liquor, huh?
+28877	Ay, Jason, you not finna fuck up my day up over some bullshit, c'mon, man!
+28879	'Ey, a lot of motherfuckers round here, man? Ain't got no fuckin' idea, dog.
+28880	'Ey, I ain't gonna lie... I know I'm handsome, but don't film me.
+28881	Yo, I need you about ten more feet away from me.
+28882	Man, you done went and started some shit, huh? Yeah, now look at you...
+28883	Ay, baby mama.
+28884	Ay, ay, slow yo' ass down!
+28885	Alright, it happens. Let's go.
+28886	Yo, tell me where the fuck we is and where the fuck we going, dog. This ain't it by far, man.
+28887	Man, fuck 'em.
+28888	I ain't even mad I should've known any friend of Dre'Quan gotta be on some bullshit.
+28889	These drivers!
+28890	Hey, lil mama, c'mon now. You too pretty and yo' ass too fat for all that now.
+28891	Man, irritating as fuck...
+28892	Shit, I can tell you just itching, huh?
+28893	Every day a blessing.
+28894	Get yo' shit together, you stupid motherfucker! I said get yo' fuckin' shit together!
+28895	No guns in the club
+28896	~sl:0:1.34~Shit, I ain't gonna lie, dog,~sl:0.08:2.49~I'm ready to get started. We need to get this bitch jumpin'.~sl:0.08:0.76~What you need?~sl:0.23~You need me to bring you a bottle or somethin'?
+28897	A'ight, what's happenin'?
+28898	Yo! Jason!
+28899	Put that shit away.
+28900	What I say, man? You soft between the ears?
+28901	Man wants to get to the river.
+28902	My white driver getting me arrested. Shit.
+28903	Now he poppin' off.
+28904	Wh-what you finna do? Well do somethin'!
+28905	Man wants to get there.
+28906	Man, you don't wanna do all that now.
+28907	Money on my mind, cash in my pocket, skrilla in my wallet, y'already know what time it is., boy!
+28908	Fuck you! Fuck you and yo' momma!
+28909	You know Rockridge, right?
+28910	You still ain't gone? Huh?
+28911	I got hemorrhoids over here. The fuck?
+28912	Fuck twelve, nigga! Hell yeah!
+28913	Oh yeah you tweakin' right now, boy.
+28914	Yo, hop to it.
+28915	Don't be puttin' no stank in my ride, driver.
+28916	Yo, you really fuckin' with my whole style now.
+28917	I ain't finna tell you again.
+28918	I thought you was about to let 'em come get us, boy.
+28919	A'ight, slim. Keep ya nose clean.
+28920	Oh, so we supposed just be cool now.
+28921	Ay, what's up, what's going on?
+28922	A'ight sure enough bet.
+28923	You forget or something?
+28924	Dog, is you drunk or somethin'?
+28925	Bitch motherfucker!
+28926	Take yo' ass on somewhere, man.
+28927	Ay, yo!
+28928	You still here?
+28929	Ay, remember this face... if you ever need a place to chill, baby.
+28930	Can we just finish this?
+28931	Man, if I was broke, I'd sue that motherfucker.
+28932	Yeah, this the spot.
+28933	I don't wanna be no sitting target, dog. Come on.
+28934	Folks crazy.
+28935	I can't see. What the fuck was that, a little dog?
+28936	Yeah, you can turn that shit off.
+28937	Aw yeah.
+28938	Okay, almost there.
+28939	Y'all know this my club!
+28940	Man, that ain't right.
+28941	A'ight, you may leave now, shit.
+28942	Ay, fuck wrong with you?
+28943	You out already? A'ight, see you around.
+28944	If Big Mike saw that, there woulda been words.
+28945	You too thirsty, my nigga, you gonna see what happens.
+28946	You left some paint on that.
+28947	Y'all stop by the club more often. Everybody like family. Everybody'll take care of y'all, ya feel me?
+28948	Now ain't that some shit.
+28949	Man, fuck. Can we go about our business, please?
+28950	A'ight, what's up?
+28951	So much for the neighborhood.
+28952	Okay, now we good. Let's hit it.
+28953	~sl:0:2.08~You think you a bad motherfucker now, huh?~sl:0.1:0.94~But trust me,~sl:0.3~there's always a badder motherfucker lurkin' corner, bitch.
+28954	You running from the police and this the first place you think to come hide? The fuck?
+28955	This motherfucker...
+28956	Always got to be on the phone.
+28957	Yo, you got shit to do, man.
+28958	Yeah, a'ight.
+28959	What is with these drivers?
+28960	Bitch, that's why yo' ass look like that.
+28961	Just living to see tomorrow.
+28962	Man, the fuck you bringing these motherfuckers round here for?
+28963	Man, fuck all that I ain't running.
+28964	Argh, what the hell wrong with you?
+28965	Yo! What the fuck?
+28966	Ah shit! Oh shit! Nigga, fuck!
+28967	Ay, lil mama.
+28968	Mind how slip through the traffic, I just got her washed and buffered!
+28969	Fuck, anyway.
+28970	Ain't shit, chillin'. What's up though?
+28971	I thought I had me a driver.
+28972	Jason, what-what they got on the radio, dog? How 'bout you just let me hear that.
+28973	Ay next time you need somebody to do your hair you might wanna ask one of the girls.
+28974	Ay, what the fuck? Hell nah!
+28975	Shit, nigga, fuck.
+28976	Ay, don't start nothing you can't finish now. That's all I'm gonna say.
+28977	Where D find your crazy ass?
+28978	Ah, shit, I'm too fat.
+28979	You been takin' care of yourself?
+28980	A'ight I'm 'bout ready to get the fuck outta here.
+28981	You finna deal with the cops, man. Not me. You!
+28982	Ay, dog, you can't be walking around like that, dog. And that's comin' from me.
+28983	A'ight, lil mama, uh... no más conversación, a'ight?
+28984	Oh shit they shootin'! Yo driver, drive, nigga!
+28985	Nah, change the station.
+28986	Ay, what's good with you?
+28987	Fuck off of me!
+28988	Ay stop! Don't even fuckin' try.
+28990	Man, fuck you, bitch!
+28991	Look at this shit! Somebody come look at this shit!
+28992	Fuck it, keep going.
+28993	Shit, man, c'mon.
+28994	I knew I'd see you around.
+28995	No cops at Big Mike's.
+28996	Ay, don't be too long.
+28997	You can't be that stupid, I'm right here.
+28998	This ain't a walking tour, come on.
+28999	Don't even think 'bout sayin' nothing to me, dog.
+29000	'Ey man, don't go doin' nothing dumb, forgetting how close we was just now...
+29001	Hm, a'ight.
+29002	Ay, ay, you wanna try me?
+29003	Ay, you need somethin'?
+29004	Shit, you back already?
+29005	Hehe, they comin' to get yo' ass! Ay, ay but for real though, don't be blowin' up my spots. Get rid of 'em.
+29006	This trip's never gonna end.
+29007	I swear I would've took you for a dog person. Damn.
+29008	This is not the way. You get that?
+29009	A'ight, fuck! Nigga! You gonna break my shit.
+29010	You said what now?
+29011	Oh you got that shit on.
+29012	Jason, you good?
+29013	Ay what's up? I heard about you, champ!
+29014	Been a minute ain't it?
+29015	You wanna step out my way?
+29016	Mind where you walkin'.
+29017	Ay, what they do?
+29018	Yo, yo, handle my shit proper now.
+29019	Oh, hell nah, most people wanna make it out the hood. Y'all looking like y'all tryin' to make it in.
+29020	You getting us outta this shit. Believe me!
+29021	~sl:0:3.23~A lot of niggas they see you dress designer, the car,~sl:0:3.67~all wanna be just like you, but they ain't wanna pay they due.~sl:0~Ain't ready to put in all the work that it take.
+29022	Uh, all I was sayin' was...
+29023	Evening already!
+29024	Ay, yo, yo, yo, don't ever get it twisted, dog, you hear what I'm sayin'? She not just yo' friend, dog, she everybody friend.
+29025	The fuck was I talkin' 'bout?
+29026	Baby girl, how you doing sweetheart?
+29027	Yeah what?
+29028	Ay, don't ask me for nothin'. I already told you get the fuck from round.
+29029	Ay, how the fuck am I supposed fit in? Move, bitch!
+29030	I better see you around.
+29031	What's up, y'all outside, huh?
+29032	Yo, you got the right idea with the wrong nigga.
+29033	Fuck, the hell?
+29034	Man, what you sweatin' 'bout? Relax.
+29035	Go ahead, I bet you gonna see me in yo' dreams.
+29036	We gonna have problem today, Jason?
+29037	Finna fuck up my ride for nothin' goddamn...
+29038	White boy crazy.
+29039	This ain't the way to the River.
+29040	Yeah, fuck 'em, let's go.
+29041	Wait'll we done, then call your chick.
+29042	Goddamn, where you been at? What's up?
+29043	You don't read maps too good, huh?
+29044	What you snitchin' up there. Put ya phone down.
+29045	Yeah you better do what you gotta do. Next time I see you I'mma have somethin' for yo' ass.
+29046	It's about that time, huh?
+29047	Yeah, shit, I ain't forget.
+29048	Fuck you and do somethin'! You a stepper right? Then step!
+29049	A'ight get outta here, I'mma see ya.
+29050	You ain't snitching is you?
+29051	Ay, ay, I appreciate that right here, dog.
+29052	What now, stop playin' around.
+29053	~sl:0:2.47~You see, problem is these hoes think~sl:0:1.99~they gonna be the one to change a street nigga.~sl:0.17:1.79~They delusional as hell,~sl:0.07~and they end up being the ones that get a nigga locked up.
+29054	I know you hear me.
+29055	Yeah, I'mma get you what I promised. I ain't forget about it.
+29056	You calling your friends? Getting 'em down?  Let's just go.
+29057	Yo, I wanna hear what they got on the radio.
+29058	Ain't no way.

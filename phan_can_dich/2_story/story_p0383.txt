@@ -1,0 +1,307 @@
+# GTA6 VIET HOA | phan story_p0383 | 301 dong | id 123992-124292
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 301 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0383_ban_dich.tsv
+# --- nhom 0xf3f639fc52efd241 ---
+123992	Still back there?
+123993	Hey, Raul!
+123994	That shit woke us all up, huh?
+123995	Okay... I guess we'll just wait for him.
+123996	Good, now go drop me off at the spot.
+123997	Hey, this could be the start of, uh, something good.~tone~ [laughs] ~tone~
+123998	What, we're just leaving him?
+123999	Obviously not with me.
+124000	Drive, Lu!
+124001	Come on Lu, let's go!
+124002	No... it's not.
+124003	Aw shit, more coming in!
+124004	Yo, this ride is done.
+124005	Aye, stay ahead of 'em!
+124006	What about the dude?
+124007	He's right. We need something new!
+124008	Oh, so that's the out? The causeway?
+124009	Are you a professional, Lucia, hm?
+124010	Shit, shit! In front!
+124011	Shit.~n~~m~Step on it, babe.
+124012	Jay, watch the front!
+124013	More comin'! More comin' in!
+124014	That's it. Good.
+124015	Lose these cops, man.
+124016	Bro, knock their engines. Please.
+124017	Stay left. Pull into the lower level.
+124018	Reverse, reverse!
+124019	Hello? 2404.
+124020	~sl:0:1.45~That's what I like to hear.~sl:0.39~Team Decoy's all accounted for here.
+124021	Come on Lu, I don't wanna be late.
+124022	Yeah, you're the perfect criminal.
+124023	No, no, no, no. First, you lose this heat!
+124024	Move! Watch out!
+124025	Come on! What's the hold up?
+124026	'Ey! Wh... where she going?
+124027	We've waited this long.
+124028	Right up here.
+124029	Relájate chica. We've had enough heat.
+124030	~sl:0:0.59~Alright.~sl:0.53~Let's go get it.
+124031	Hey, psst. You know this girl?
+# --- nhom 0xf1a402e33724a65b ---
+124032	Stop that! Get off of me!
+124033	Absolutely not! Who do you think I am?
+124034	 Okay... Okay...
+124035	A drink, please!
+124036	Pardon.
+124037	Stop! Stop that!
+124038	You just made the biggest, most expensive mistake of your life! Your life!
+124039	Please, you're making a big mistake...
+124040	Hey, stop that!
+124041	God... oh God!
+124042	Aren't you going to move?
+124043	Aren't you tired? Why won't you give up?
+124044	Why are you doing this? You- you don't have to do this.
+124045	Wait! You don't have to do this!
+124046	I can't believe this... today?
+124047	Alright, alright... we can make that happen.
+124048	Please don't.
+124049	Run! Run! You need to move!
+124050	Someone, help! Get help!
+124051	I can't believe this... really? Really?
+124052	No, no, no, no, no...
+124053	Not this... Why now?
+124054	A little space, please.
+124055	Uh. What was that?
+124056	Ah! What? Why would you do that?
+124057	Not this... not like this...
+124058	I am still talking.
+124059	So... as you were saying...
+124060	What are you doing? Leave me alone!
+124061	Ridiculous...
+124062	You total clown!
+124063	Stop it! Stop! I'm done!
+124064	You- you don't have to do this! Please!
+124065	What are you even supposed to be?
+124066	What the hell do you think you're doing?
+124067	We're leaving. Just... we're just going to go.
+124068	¡Mierda! Oh my God...
+124069	I can't believe this...
+124070	Months of planning... Months of planning and for what? This wasn't the plan...
+124071	Are you insane? Oh my God...
+124072	That's enough. Please? Please. Haven't you had enough?
+124073	Think about this... don't do anything you'll regret...
+124074	Do you know who my father is? I'm always prepared.
+124075	I'm so glad this whole thing is almost done... Every time I blink, I just see blueprints and floor tile samples.
+124076	Ugh... My neck...
+124077	Wait, wait! Stop! No!
+124078	Yes? What is it now?
+124079	I really hoped more would be finished by now... All this permitting is such a headache.
+124080	Please! Get help! Call my team!
+124081	Do you need us for something?
+124082	I won't let you!
+124083	I-I-I can't believe this...
+124084	Hm? Oh, hi.
+124085	Oh God! No! Oh no!
+124086	I mean it! Stop!
+124087	Don't... don't involve me in this...
+124088	No, that's enough. I'm done.
+124089	What are you-? Don't! Hey!
+124090	Oh! Okay! Okay! Okay!
+124091	Argh! Stop! Stop that!
+124092	I'm leaving, okay? That's it. I-I-I have to go.
+124093	I'm not doing this. I'm leaving.
+124094	Oh dear! Oh no!
+124095	Hey! Let's talk about this...
+124096	Why... Damn it! Oh damn it...
+# --- nhom 0x6dbf937ce06aaa62 ---
+124097	Thanks for your patience, Mr. Walker.
+124098	I'm honored, Ms. Palmer.
+124099	Is it possible you're asking the wrong people, sir?
+124100	Being an asshole gets you off, huh?
+124101	Oh, I wish I could, Ms. Palmer! I'm chained to my desk here, unfortunately...
+124102	I'd love to, sir, I'm just not understanding what it is you're looking for...
+124103	I know you know... it's on your computer there.
+124104	Excuse me there...
+124105	Bollocks! This is supposed to be the place. My friends came here and got their shit sorted.
+124106	Enjoy the rest of your day, Mrs. Walker.
+124107	Shit, I'll take an upgrade if you're just handing them out...
+124108	Ah! See!? Look! I fucking knew it!
+124109	Damn. This fucking guy...
+124110	~sl:0~~tone~ [scoffs] ~tone~Please don't flirt with me right now. It is too much going on...
+124111	Come on, mate, come on... it's not a big deal, okay? Just help me out here...
+124112	The shit's meant to be flowing out the taps here, right?
+124113	Uh, okay, well fucking rebook me, eh okay?
+124114	Ugh, dude, come on, you know! You know...
+124115	Occupational hazard.~tone~ [laughs]~tone~ How can I help?
+124116	Hey. I'm clearly fucking going!
+124117	So sorry about that, Mrs. Walker.
+124118	~sl:0:3.01~~tone~ [laughs] ~tone~If only we weren't fully booked.~sl:0.43~Now what can I do for you?
+124119	Ah, I'm so sorry you didn't like the last one...
+124120	Ugh, shouldn't you be under the motorway?
+124121	Well, that guest might not have been in the room at that time, so...
+124122	I should've walked into my room and seen it on my nightstand as a complimentary treat.
+124123	Mrs. Walker, so sorry you had to hear that...
+124124	You know how much money I paid to stay here, right? Right?
+124125	That's a stand-up guy there...
+124126	~sl:0:4.29~I can't be out here eating fried dish rags like the financially challenged... Ugh...~sl:2.3:0.72~Right?
+124127	Nah, you're good. I do need your help though...
+124128	~sl:0:1.82~Mr. Rivera, I will do everything I can~sl:0~to make sure you have a comfortable stay here.
+124129	I'll be with you in just a minute...
+124130	You know what might work? Being less of a cunt.
+124131	Mr. Walker, I'll be with you in two shakes.
+124132	Hey, Santino's got an admirer...
+124133	How 'bout we skip to the end of this...
+124134	~sl:0:3.74~Now, I'm gonna have me a nice lil' cigarette,~sl:0:6.01~while you call me a car to go to a nice lil' restaurant, huh, Santino?~sl:0.24~Don't make me have to come bother you again... or do...
+124135	It's free and clear, just pop my reservation over there...
+124136	Look, just... I want you to arrange to have some stuff brought up to my room. Comprende?
+124137	How about En Papilotte?
+124138	Mr. and Mrs. Walker, my apologies...
+124139	Hey, you two... back so soon!
+124140	You can see me, can't you?
+124141	Read the room, bro...
+124142	Are you listening to me? Fuck that room. Get me another one!
+124143	She seems fun.
+124144	I guess we're sticking with seafood then?
+124145	~sl:0:1.97~And now I need a fresh penthouse.~sl:0.06:1.51~There's one across the hall from me.~sl:0~I knocked this morning, no answer.
+124146	Suppose it wouldn't be Vice City without this type of shit...
+124147	Everybody has some!
+124148	Can we get a move on here...
+124149	I need your help with something...
+124150	All good. Could you help me out with something though?
+124151	~sl:0:1.24~Now, Santino...~sl:0:2.35~I know you don't think I'm 'bout to~sl:0~go to the beach and eat a drumstick...~tone~ [laughs] ~tone~
+124152	Eh, not since 2003.
+124153	No you are not! You just be taking care of me. I have a sensitive palate. And a sensitive gut.
+124154	~sl:0:3.13~Good thing I have her number, right?~tone~ [laughs] ~tone~~sl:0~What can I do for you?
+124155	Somebody has a crush...
+124156	Of course. What can I do for you?
+124157	Oh, Mrs. Walker, hey! I'll be with you in a second.
+124158	Can I get a new penthouse, too?
+124159	See you later, Mr. Walker.
+124160	I don't think he's into you.
+124161	What the hell are you doing? Stop!
+124162	Oh, you think this is funny?
+124163	Uh... don't come over here starting shit. Santino is booked and busy at the moment...
+124164	Sorry about that, Mrs. Walker.
+124165	~sl:0:3.39~Ooh, that would be a good restaurant... The Twin Flame.~sl:0:3.85~Grill me a steak and you a steak right next to our table.~sl:0~That would be cute!
+124166	I guess I came to Vice fucking City to scratch my arse and stare at the fucking ceiling. Great!
+124167	So she's a good time, huh?
+124168	Hey! Don't start something you can't finish...
+124169	Their bouillabaisse is the best in the city. Very popular...
+124170	Then get me my fucking chang! He'll pay!
+124171	Everybody's just walking around here with their heads up their arses, sober as a fucking judge! Great! Fine! Fuck you all then!
+124172	Oi! Fuck off me!
+124173	No... no, it's not fucking possible.
+124174	So... you heading out for something to eat, huh?
+124175	Neither can I. We have that in common.
+124176	They should really let the attractive people smoke inside, right? So unfair...
+124177	If I tell you, I'd have to kill you...~tone~ [obnoxious laugh] ~tone~
+124178	Now you're here with the industrial strength cock-block. It's fucking bollocks!
+124179	Absolutely! What do you need?
+124180	Bet you never used that thing in your life...
+124181	Hey... what went down in your room?
+124182	But you do have some, right?
+124183	Could you help me out with something though?
+124184	I just need your help for a sec...
+124185	Okay, what did bro do in there?
+124186	Dude. Shut up...
+124187	Nope! This is how you get things in life. Trust me.
+124188	Please don't ask the other guests.
+124189	~sl:0:1.99~I can get your room cleaned within the hour.~sl:0~No need to switch.
+124190	Not if they don't have hazmat suits. Listen, Santino... I had a good time...
+124191	I'm sorry I don't speak “poor person”.
+124192	Okay, the 'fit is giving... I see you!
+124193	I don't think he has what you're looking for, man...
+124194	Okay, I gotta know what he did in that room...
+124195	~tone~ [laughs] ~tone~Everybody except you and me, I guess.
+124196	You got it, man. I need a favor though...
+124197	How about you pull a little baggie out of your pocket and hand it over? Simple!
+124198	Business. Find you some that ain't mine. How 'bout that?
+124199	There's nothing our cleaning crew can't handle.
+124200	Well, you certainly deserve better than that.
+124201	Mr. and Mrs. Walker, sorry about all that...
+124202	Well, you sound Spanish and you smell real good, Santino.
+124203	Well, clearly someone's got some...
+124204	No worries. Comes with the territory, huh?
+124205	Hey, nothing I've never heard before. I just need your help for a sec...
+124206	Does this usually work for you?
+124207	~sl:0:1.74~That room needs to be nuked.~sl:0.2:1.52~A hundred percent.~sl:0.27:0.94~I'm just saying...~sl:0.38~The body fluids alone...
+124208	Oh, because none of you know what I'm talking about! Of course!
+124209	~sl:0:4.21~I can't even wipe my ass with an apology, Santino, be useful.~sl:0.03~I know you secretly reserved an extra room for me...
+124210	I need a favor though...
+124211	Ah, Mrs. Walker, just a moment...
+124212	How do the Spanish smell to you?
+124213	Don't come over here on no bullshit...
+124214	~sl:0:1.89~No, not at all, sir...~sl:0.45~how about I give you a recommendation for a bar that might have what you need?
+124215	Mr. Walker, hey, just a second, please...
+124216	Mind if I slide in?
+124217	Mr. Walker, apologies, my friend...
+124218	The life of the party. Can I help you with anything?
+124219	Well, do you?
+124220	Have you tried being less of an asshole?
+124221	Give me just a second, Mrs. Walker.
+124222	It's almost like we the same person, huh? You my twin flame?
+124223	You know... for what my stay here is costing, I'd at least expect you to do some research before you pretend to try to be helpful...
+124224	Cleaned? Hour? Nothing you're saying is making any sense. Have you seen that room?
+124225	Oh, hey! Back again, Mr. Walker?
+124226	~sl:0:1.57~I'm the guy you do that for.~sl:0.26~So just do your little typing thing and pull it up.
+124227	Santino, lemme ask you a question... where the men like you in VC?
+124228	Oh shit, we good... okay? You ain't gotta do all that...
+124229	All that damn talking, just talk-talk-talk-talk-talk, goddamn!
+124230	Hey, sounds like he doesn't have it, man...
+124231	Oh fuck me! Well who the hell am I supposed to ask? You? Well?
+124232	Sweet tantrum, bro.
+124233	~sl:0:3.2~~tone~ [sigh] ~tone~Fine. I'll be outside.~sl:0.17:3.7~Call me a cab to take me to whichever restaurant you think is best.~sl:0:2.4~Now, I'm trusting you, boo-boo.
+124234	I think she likes you.
+124235	A rare gem. And how can I help you?
+124236	~sl:0:2.09~Uh, excuse me, are you dumb?~sl:0:1.49~~tone~ [scoffs] ~tone~You think what you got to say~sl:0~is more important than what I got to say?
+124237	Thank you, I agree. See, you just get me.
+124238	Oh, Ms. Palmer, we're a dime a dozen...
+124239	I'm going out for a walk. And if I don't have a new penthouse booked when I get back,
+124240	Of course. What kind of stuff?
+124241	Back the fuck off! You want me to sue your ass too?
+124242	Help a brother out...
+124243	I just need your help really quick...
+124244	Oh, that's cute.
+124245	Girl, this is desperate...
+124246	Uhh, yeah? What a weird question...
+124247	A mess. Santino, I'm gonna go smoke. You call me a car to take me somewhere I actually wanna go to... witcho fine ass...
+124248	All good. You must deal with a lot of assholes around here.
+124249	~sl:0:3.11~No, I liked it. I did. It was real cute.~sl:0~Well...~tone~ [tuts] ~tone~it was fine, I mean... just loud as hell.
+124250	Long as you saved some “Vice City” for me, I'm good...
+124251	For real though, why don't you just roll with me, then you can pick...
+124252	Can I borrow him for a sec?
+124253	Do not ask my other guests, thank you.
+124254	I know you ain't putting your hands on me!
+124255	Security! Police! Y'all don't see me getting assaulted here!
+124256	Okay. I can call animal control for the tarantula, no problem.
+124257	Mr. Walker, my apologies...
+124258	Ah, Mrs. Walker... welcome back.
+124259	I do need your help though...
+124260	Oh my God, don't you shoot me! Oh!
+124261	Mmm. That's French?
+124262	And they wasn't talking about me! So really, what even is there to say?
+124263	you might as well just pack up your little pens and shit and file for unemployment.
+124264	I know you a fuckin' lie...
+124265	Good to see you, Mr. Walker. Give me just a few...
+124266	Would you like to take a walk on the promenade for now? And I'll get your room situation sorted immediately.
+124267	Fine, fine, fucking fine! I guess no one has any!
+124268	Finally, finally some fucking service around here.~tone~ [laughs] ~tone~
+124269	Mr. and Mrs. Walker, please accept my apologies...
+124270	I can only apologize, Mr. Rivera.
+124271	Hang on there, Mr. Walker, I'll be right with you.
+124272	Can you wrap this up?
+124273	this'll be the “Dominic Rivera Hotel” once we're done in court!
+124274	Please go bathe. I'm getting ready to go to dinner and my palate did not sign up for this...
+124275	Oh, so they let you smoke in here? Mmhmm...
+124276	I don't know if I wanna be up in there with them... when you and me could-
+124277	Will that work?
+124278	So where you're from the hotels just... sell drugs?
+124279	I am aware, sir. How could I forget?
+124280	Is it after hours yet? What can I do for you?
+124281	He's charming.
+124282	Just a second, Mrs. Walker.
+124283	~sl:0:0.98~I'm gonna get some air.~sl:0:3.03~My new, pristine penthouse better be waiting for me when I get back~sl:0~or we're going to have an entirely different conversation.
+124284	Whoa, whoa, whoa... Dude, come on... I'm, like... in withdrawal... please.
+124285	French people be kinda musty, Santino.
+124286	And I can pay... your boy's minted. You know who my dad is, right?
+124287	So, you think you can find me another restaurant? A better one...
+124288	So you going out for something to eat, huh?
+124289	~sl:0:3.5~and unidentified liquids and rope an-an-and chia seeds,~sl:0~and with that random fucking tarantula hiding somewhere and I get injured,
+124290	Girl. Leave the man alone.
+124291	~sl:0:1.78~The perico!~sl:0.08:4.37~The yeyo! The blanca! The charlie! The marching powder! The gak!~sl:0.15~It's the entire fucking Vice of Vice City and no one has any!
+124292	I can smoke in here, right?

@@ -1,0 +1,330 @@
+# GTA6 VIET HOA | phan story_p0092 | 323 dong | id 31372-31695
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 323 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0092_ban_dich.tsv
+# --- nhom 0x322b4b2515de2281 ---
+31372	Oh yeah, look at you!
+31373	God, that ruined my fuckin' week.
+31374	Okay? What the hell was that?
+31375	It's time to get litty like a titty in here!
+31376	You fuckin' kidding me? Again?
+31377	Okay, lookin' sharp. I like it.
+31378	Fuck, the hell happened?
+31379	Oh, you just gonna act like you didn't hear me?
+31380	Yeah it's not up to him!
+31381	What's wrong? Not getting any from Lucia or something?
+31382	You fuckin' piece of shit!
+31383	Oh let's get it, baby!
+31384	Mm! The night has started! Let's get it!
+31385	Just... Just fuckin' leave me alone. I gotta put up with enough of this shit at work.
+31386	Ah, okay, okay!
+31387	Alright, alright, whatever you did? I don't wanna know.
+31388	Ah! You motherfucker!
+31389	Just-just get the fuck out of here. Weirdo.
+31390	Motherfucker! You motherfucker!
+31391	No shit?
+31392	What, you tryin' to get on the FIB's most wanted list? Shit, man.
+31393	Ah, the fuck was that for?
+31394	What no Jay? You finally cut him loose, huh?
+31395	~sl:0:3.9~Do me a favor, try to do a better job at sussing out the creeps, okay?~sl:0.29~There've been too many in here tonight.
+31396	Right on.
+31397	Tsk, I got more important shit to do anyway.
+31398	Hey, I'm busy!
+31399	Ugh, son of a bitch...
+31400	The fuckin strippers hit harder than you.
+31401	The fuck did I just say?
+31402	Shit, That's awesome!
+31403	Holy shit, whose blood is that?
+31404	Again? The fuck? Why does everyone have to film shit nowadays?
+31405	What the fuck, Jay?
+31406	Tsk. Security! Get the fuck over here!
+31407	Look, look kid, I'm... I'm just- I'm just gonna get on outta here, alright?
+31408	God damn, you okay? Lookin' kinda rough there, buddy.
+31409	Oh what, now you wanna act all cool?
+31410	Uh... you on somethin' I should know about?
+31411	Hey, someone's havin' a good time.
+31412	Cool, cool, hey. Good for you.
+31413	Ay, Lucia let you out of the house, huh?
+31414	Oh, look at that fresh cut!
+31415	Ah goddamn it. Getting too old for this shit...
+31416	~sl:0:3.1~So, you've never drank in your life, but you bartend?~sl:0.19:3.59~You're shitting me... I never bartended in my life, but I drink!
+31417	Ugh, the fuck is wrong with people?
+31418	Woo! That's disgusting!
+31419	Uh, the fuck was that?
+31420	Fuckin' drunk.
+31421	Hey! Will you fuckin' knock that shit off?
+31422	Yup?
+31423	Fuck... fuckin' son of a bitch...
+31424	Hey, how's the night treatin' ya?
+31425	How ya been? Good?
+31426	Alright, alright! Fine, fine!
+31427	~sl:0:3.13~Ah, shit. Does anyone remember that guy's name,~sl:0.22:1.16~the one from the other night?~sl:0.34~He keeps hitting me up, I-I saved him as “Weird shirt”.
+31428	Look, look, look! Trust me! Trust me! You-you don't wanna do this!
+31429	What were we talking about again?
+31430	Oh feisty little one, aren't ya?
+31431	What's new with you two?
+31432	Ay, ay, ay, get off of me! Do you know who I am?
+31433	Fucking hell...
+31434	Tsk, get down. Stop fucking around.
+31435	Tsk, can you just-just leave me alone, okay? Christ.
+31436	Ah, fuck...
+31437	Uh, I don't know about that one.
+31438	You'll get yours mother fucker!
+31439	Uh... sorry, what's going on?
+31440	Hey go fuck around with someone else! I'm not in the goddamn mood!
+31441	Start acting your fuckin' age!
+31443	Hey, good to see ya.
+31444	You'd let me know if they were touching you, right?
+31445	Ay, hands off the merchandise!
+31446	Hey! It's Sam! Eh sorry you- No, you gotta speak up!
+31447	Oh, hey, hey, hey. I didn't see a thing.
+31448	~sl:0:2.41~Hey, hey, hey, there's this thing you should try.~sl:0.17:1.72~It's called personal space.~sl:0.22~You're not hot enough to be in mine.
+31449	Ah, goddamn it! Help! Someone call the cops!
+31450	Hey, hey! Yeah can we talk later about a new playlist? Classics only! Find me, alright?
+31451	Whoa, whoa, whoa, hey c'mon now, kid. You don't wanna do this.
+31452	~sl:0:3.03~I'm telling you guys right now, if a stripper tells you she's saving up~sl:0:1.7~to put herself through law school,~sl:0:1.93~I got a bridge to sell you.~sl:0.13~Apart from Cherice, she's legit.
+31453	Yeah. Sure.
+31454	Get regulated.
+31455	Look, I don't care who you're trying to impress in here, can you not name drop me? It's fuckin' embarrassing.
+31456	Yeah, that's gonna be a no.
+# --- nhom 0x624f4dbbce1dd41d ---
+31457	Beta Workout?
+31458	Keep Going
+31459	Look Like Shit
+31460	What's Going On?
+31461	Stank Ass?
+# --- nhom 0x6f36bea9c8fcd9f9 ---
+31462	Another effigy...
+# --- nhom 0xe5be830b21cc7dd4 ---
+31463	Bones, you're with me. Let's roll out.
+31464	In Spanish: Ahh, ah. Agh, it hurts, fuck. Ah!
+31465	Get her ass in there, before the cops show.
+31466	~sl:0:1~And now...~sl:2.08:1.35~Ta da!~sl:0.95~It's a great size, right? Just look at all the natural light.
+31467	~sl:0:5.04~But if you need anything at all, j-just, um, oops, shit, uh...~sl:0.19:2.26~come and get me, okay? I'll be right through there.
+31468	Don't wear yourself out, boss.
+31469	Yeah, maybe we can-~n~~m~Don't fucking move!
+31470	~t~In Spanish: No fuckin' mercy!
+31471	I-I have locations?
+31472	Fucking traitors.
+31473	~sl:0:2.99~Now this I think you will really like.~sl:0.07:1.73~To the back, on your left.~sl:0.42~Corner lot. Lots of sunlight. Multiple vantage points.
+31474	~sl:0:2.43~Umm... look, your second bedroom.~sl:0.4~Could be an office. Room for a nice, proper-sized, professional desk.
+31475	~t~In Spanish: Come out of there, boss!
+31476	That neighborhood has been classified as a Tier six zone,
+31477	~sl:0:2.28~Okie-dokie, plenty more to see.~sl:0.2:5.4~Follow me, um... around to the left... yep, just down this hall.~sl:0:2.84~Note this unique arch entryway above.
+31478	It's a quiet neighborhood, people keep to themselves.
+31479	I got your mama. Don't worry.
+31480	Yo, we better be impressed, puta, or this gonna be a real short trip!
+31481	~t~In Spanish: Terro, where you at, man?
+31482	Baby, watch out!
+31483	Oh, shut up bitch.
+31484	You scared, girl? Where you go?
+31485	~sl:0:2.09~Okay, so, uh... to the back, on your left.~sl:0.34:2.45~This is an excellent option for us.
+31486	~sl:0.43:1.22~This is surreal.
+31487	All she can run is her mouth.
+31488	Just let me handle this, okay?
+31489	~t~In Spanish: Son of a bitch.
+31490	~sl:0.0:1.0~Hm.
+31491	Pick it up a little, why you driving so slow?
+31492	Lucia? Lucia!
+31493	You snitching the cops now?
+31494	Lucia, I really feel you need to see an optician.
+31495	Seven, six, five, four...
+31496	Easy enough to lose it.
+31497	~sl:0:1.67~Wait, wait, wait! Espérate.~sl:0:1.94~I don't think you understand what I'm telling you.~sl:0~I think you're a little confused. You don't under- you don't understand.
+31498	Yeah. She was actually kinda nice about you... you know, for her.
+31499	~t~In Spanish: This the real M7, motherfucker!
+31500	You like that sound? Get your ass in here!
+31501	~t~In Spanish: Coming for you, you fucking bitch!
+31502	I got your mama. Just go.
+31503	So this is it, huh? This your moment?
+31504	Just stay down!
+31505	Three entrances and exits. It's private, but with great lookouts.
+31506	You tryin' to show me an apartment right now?
+31507	~tone~ [tuts] ~tone~Fuck.
+31508	My gear?~n~~m~Thank you!
+31509	which means it's cleared up for urban development.
+31510	I look okay? Verga! Piece of shit traitors!
+31511	Yeah, yeah. I'm fine. Stay here, I'll take care of the rest.
+31512	~sl:0:2.56~Now this one, I think you will really like.~sl:0:1.72~If you can take a look to your left.~sl:0.1:4.44~Corner lot. Lots of sunlight. Multiple vantage points.
+31513	I'd love it if you'd shut the fuck up, and show me what you gonna show me!
+31514	Don't worry about that!
+31515	Here? Oh.
+31516	~sl:3.44:1~~tone~ [growls] ~tone~
+31517	You see where they put my guns?
+31518	Mm-hmm
+31519	~sl:0:2.26~But I do hate the cop shop around the fucking corner!
+31520	Mama!
+31521	Hello, Board of Prisons?
+31522	~t~~sl:0:2.84~In Spanish: You need me, you hear? I'm a fucking asset!~sl:0.22~In Spanish: Get it through your head! I'm an asset! I can- I can help you!
+31523	Oh yeah, that's good. This is a... a good house. Real quiet, great yard.
+31524	~sl:0:3.28~Also, note the original molding. Wow.
+31525	~t~In Spanish: Fuck!
+31526	The homies have got restless. You got too slow, and too old.
+31527	~t~In Spanish: Wow, you're afraid, eh?
+31528	No, wait!
+31529	Okay, good, get down, mami. Away from the windows.
+31530	A'ight, no more bullshit. You pull that again, you gonna eat a bullet. Both of ya'll.
+31531	~t~In Spanish: Shut up.
+31532	~sl:0:2.75~Oh, no, no, no! I-I got more locations. This just the first stop.~sl:0.13~Lucia, drive on.
+31533	Yo, Vipe!
+31534	Do it, Lucia!
+31535	I'm fine, Lucia.
+31536	Ah! No! No! No! I'm trying to help you!
+31537	~t~In Spanish: Afraid, girlie?
+31538	~sl:0:2.82~Now, I-I-I think you will really like this next location.~sl:0.11:1.26~Uh, to- to the right.~sl:0.69:4.46~Corner lot. Lots of sunlight. Multiple vantage points.
+31539	What? No! Lucia!
+31540	Wait-wait-wait...~n~~m~Exchange numbers, come back for a viewing.
+31541	You want your mama dead? Back in the car.
+31542	Verga...
+31543	So, they're gonna start cleaning up stuff, you know,
+31544	Three... two... you think this is a joke? One!
+31545	Hey! Get off of her!
+31546	get back in your cars,
+31547	Hey. Ma! Yo, yo, yo, it was me!
+31548	She can't move no weight.
+31549	~sl:0:4.19~Okay... you see here, um, all your kitchen things.~sl:0.32:3.04~I mean, there's a few small updates to be done,~sl:0:3.14~but the bones are really good, don't you think?
+31550	I swear to God, I'm gonna kill her.
+31551	~t~In Spanish: Goddamnit! Stop shooting my house!
+31552	I-I think they like it...
+31553	In the house.
+31554	Out.
+31555	~t~~sl:0.58:2.19~In Spanish: Hold her down, hold her down.
+31556	Oh, ooh!
+31557	Caminos Associates, for...
+31558	~sl:0:3.05~There is something about an ensuite, you know?~sl:0.18~Think of this, after a busy day at work,
+31559	Now, you listen, you little shit.
+31560	Puta, you did this!
+31561	~sl:0:1.36~You know I'm beginning to think you're full of shit.~sl:0.22:1.49~Don't know how many more of these I got in me.
+31562	You know what you doing, Ma?
+31563	No, no, you listen.
+31564	Back stabbing fucks!
+31565	~sl:0:0.73~No, no, no, no, hey,~sl:0~I figured it out.
+31566	Believing this peseta bullshit.
+31567	Maybe she'll pick up the phone now.
+31568	~sl:0:1.16~Should we go back, boss?~sl:0.15~Or should I dig a hole?
+31569	I'm okay, baby.
+31570	You should listen to what I fuckin' tell you!
+31571	These guys aren't looking for a tour, Lucia, stay on track.
+31572	Back yard?
+31573	~t~~sl:0.6:2.11~In Spanish: Hold her down, hold her down.
+31574	Coño, Mami, don't rush the fucking sale!
+31575	Caminos Associates, for all your real estate needs!
+31576	Where you at, Viper?
+31577	Think you clever, starting shit, getting the pigs here? Your mama pays.
+31578	It's in the GPS, baby.
+31579	and we can forget this shit ever happened...
+31580	You know, I- I knew this was the perfect house for you.
+31581	Mami, are you okay?~n~~m~Yeah. No, yeah.
+31582	Bring me Viper! I want her fucking head!
+31583	~sl:0:2.01~you get that time of solitude.~sl:0:4.14~You know, a big man like yourself, on demand twenty-four-seven, you can...~sl:0.52~close the door... run a bubble bath... and relax!
+31584	I'm calling in regards to a Lucia Caminos. Shh!~n~~m~No, Mami.
+31585	Ah! Watch the fuckin' windows, okay?
+31586	go to war with the Vice-Dale County Sheriff, huh?
+31587	~t~In Spanish: Talk motherfucker!
+31588	Let's take a ride.
+31589	~sl:0:3.78~And the bedrooms... yep, come this way there. Right here, to your right.
+31590	~t~~sl:1.1:1.51~In Spanish: Stay still, bitch!
+31591	No, no, you too messy.
+31592	Mami?
+31593	~sl:1.5:1.0~It's great.
+31594	Good size though. Great potential.
+31595	No, no, where'd they go? Fuck!
+31596	Gotta get out of here.
+31597	Wow. Mmhm. Mmhm. Exactly.
+31598	Lucia, I'll give you the directions to the next place. This next one's great.
+31599	~t~In Spanish: You dead, bitch!
+31600	~sl:0:1.78~You don't know who you're fuckin' with?~sl:1.11~See, that's the fuckin' problem.
+31601	Okay, I'll leave it right there...
+31602	Ma?
+31603	Oh fuck! Ah!
+31604	Uhh...~n~~m~Ay...
+31605	Woo! C-c-congratulations!
+31606	Er, throw a party...
+31607	~sl:0:2.5~Baby, your mama is a genius.~sl:0~Meet me back at the house, I'm heading there now.
+31608	Alright, bye. Have fun!
+31609	You think he's fuckin' around?
+31610	Oh, and if that white boy fucks up?
+31611	~t~In Spanish: Lucia, drive to the next one. I saved the best for last! This one is a top tier destroyer, trust me.
+31612	No, please!
+31613	It's an accident! Just an accident!
+31614	~sl:0:2.06~Hey, hey! No, let go, let go!~sl:0:1.32~In Spanish: Let me go, shit!~sl:0:2.8~You're- you're gonna regret it! No, no, no.~sl:0:4.86~In Spanish: What are you doing? Fuck... Hey! Stop, shit.~sl:0~Please, this is fucking scary! Hey, hey!
+31615	My daughter's served her time, so she don't owe you nothing.
+31616	~sl:0.07:2.41~Communicate with me, please, what do you hate, what do you like,~sl:0.12~what do you love?
+31617	~t~No! No, no, it wasn't her, listen, hey, hey! Take me!~n~~m~In Spanish: Take this.
+31618	Ma, are you sure?
+31619	But who's gonna take you there?
+31620	Uh, oh, it has two hot tubs, I could go on and on and on...
+31621	Nowhere.
+31622	~sl:1.62~Look who it is.
+31623	~t~In Spanish: Motherfucker! You gonna pay for that!
+31624	You got ten seconds to get back the fuck on track or I'mma blast you, you hear me?
+31625	~sl:0:1.89~Okay! Go, go, go-go-go-go-go!
+31626	I have an excellent contractor I can give you.
+31627	Be careful!
+31628	Here! Stay down, mami!
+31629	~t~In Spanish: Wait! Lucia,
+31630	~sl:0:3.67~You can always board up the windows if you want more... privacy.
+31631	You know what?
+31632	~sl:0:1.43~So let me get this straight...~sl:0.17~this is the same Mia who says I'm a bad influence?
+31633	You're good. You can go home.
+31634	~t~In Spanish: Take her out!
+31635	~t~In Spanish: The bitches gotta pay.~n~~m~It's not your call!
+31636	Stay the fuck back!
+31637	Let me talk to him.
+31638	Jefe, I gotta be straight with you. I have done this
+31639	Very spacious.
+31640	Ooh, oh.
+31641	Yo, drop this bitch!
+31642	No, fuck you, okay?
+31643	Mmm. Mmm. Mmm.
+31644	Okay, Mami, okay.
+31645	~t~In Spanish: Fuck, they still on us!
+31646	Tired of these fuckin' games.
+31647	And if this one ain't your thing, we got plenty more back at the office, right, ma?
+31648	Ma, where are you?
+31649	I think it's better you don't know.~n~~m~Oh, um, okay.
+31650	C'mon, we're okay. Good boy, good boy. Okay.
+31651	those few cops are gonna turn into fifty, then you're gonna have watchtowers,
+31652	You done with this, boss?
+31653	Keep with the directions!
+31654	I'll kick his ass.
+31655	Mia Caminos, where the fuck are you?
+31656	So what else?
+31657	We're almost there... yeah... good boy...
+31658	The fuck I just say!
+31659	They getting too close.
+31660	In here, puta!
+31661	Like, when you go back to the rest,
+31662	In Spanish: Cut that shit, motherfucker!
+31663	~sl:0:5~Now, come see this. Just, mm, gorgeous. You see what I'm saying here?
+31664	Put in a pool... you know, I-
+31665	~t~In Spanish: Go to the car.~n~~m~Okay.
+31666	~t~In Spanish: Get the bitch!
+31667	Psst. Lucia, help me out with the sale.
+31668	It's a great place. Got, uh, potential, huh?
+31669	Don't fuckin' try it.
+31670	No one's gonna give you what you want, no, no. You gotta take it!
+31671	~t~In Spanish: Put a bullet in their face, dude!
+31672	Come on, baby.
+31673	She can't run no operation.
+31674	I thought I told you to slow the fuck down, you don't need ta be driving that fast in my wheels.
+31675	Hey, baby!
+31676	~sl:0.39:4.04~No, no... Hey. It's good. You'll see. Meet me there, okay?~sl:1.47~L-love you! Bye!
+31677	Fuck you, adios!
+31678	I'm okay, go get her!
+31679	'Ey, Jefa, someone on our ass.
+31680	Start shootin', cerote!
+31681	We get rerouted again, you're done. We ain't playing.
+31682	What did I tell you?
+31683	Yeah, fuck it.
+31684	~t~~sl:0.25:1.67~In Spanish: Don't wear yourself out, boss.
+31685	Whatever damage you cause to my car, I'm taking out on your ass, got it?
+31686	No, no, no, no, no! Ma!
+31687	Mami, can you get in the house?
+31688	I just- I just knew it!
+31689	they're gonna thank you for all this?
+31690	You're really thinkin' about this sale?
+31691	Mami, get inside!
+31692	It's fuckin' delicious.
+31693	Night. Night.
+31694	Don't worry, Ma... it's all gonna be okay...
+31695	~t~In Spanish: Shoot the girl!

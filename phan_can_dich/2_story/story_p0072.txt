@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan story_p0072 | 350 dong | id 24694-25049
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0072_ban_dich.tsv
+# --- nhom 0x8a705b7720a063bb ---
+24694	This is like you're natural habitat, isn't it?
+24695	Least they know we're not playing around.
+24696	Watch that asshole...
+24697	Aww. Jealous?
+24698	Ugh, what am I doing?
+24699	Try driving, asshole!
+24700	There you go, in the lead...
+24701	Just can't stop me.
+24702	All part of the process...
+24703	Easy, Jay....
+24704	Not over yet, babe.
+24705	Jay, that was sick!
+24706	Damn, do we suck? Ah well, who cares...
+24707	Tide's turnin' now!
+24708	I'll get 'em next time.
+24709	Car's good, c'mon.
+24710	Shit I gotta lock in here.
+24711	The hell do you want me to say?
+24712	No, are you fuckin' serious?
+24713	Holy shit, nice!
+24714	Sucks to suck, right?
+24715	Don't let it get to ya...
+24716	Getting spicy out here!
+24717	Just a dent...
+24718	My bad. Sorry.
+24719	This fuckin' idiot.
+24720	That was nuts!
+24721	Crushed it.
+24722	Oh, shut the fuck up!
+24723	Woo, fuck!
+24724	Mmm. Yep. This is last place...
+24725	Might wanna wait till it's over to talk shit.
+24726	You're so beat.
+24727	Hell yeah, Jay...
+24728	That's it you're up front!
+24729	Jay, rednecks are beating you.
+24730	I promise not to tell anyone I completely whipped your ass, okay?
+24731	Lame.
+24732	Goddamnit!
+24733	Phew we did good, Jay.
+24734	Fuck yeah, babe!
+24735	Yuh-huh...
+24736	You really doin' this?
+24737	That's... not how you do this.
+24738	You're not gonna be in the lead for long.
+24739	Flyin' real close to the sun over there.
+24740	We should do that again.
+24741	No, c'mon.
+24742	Okay! That slow us down...
+24743	Woo! Finally!
+24744	Held our own out there.
+24745	Goddamnit.
+24746	The guy just came out of nowhere!
+24747	Hope you're ready to party.
+24748	Damn, ah well. Doesn't matter.
+24749	Aw yeah!
+24750	Hey, you're in front!
+24751	Alright, now stay here.
+24752	Hey, I went easy on you.
+24753	That was rough, but hey, who cares...
+24754	Damn, last place. You know where the gas pedal is, right?
+24755	Get out of your head.
+24756	Good shit!
+24757	Par for the course...
+24758	Okay, we make'em pay for that, Jay...
+24759	Hey, loser.
+24760	First place, don't choke...
+24761	Whatever. We'll win the next one.
+24762	Damn, didn't finish. Eh, what are you gonna do?
+24763	Didn't know you could do that...
+24764	Woo! That's wassup!
+24765	I know...
+24766	You suck.
+24767	Not bad...
+24769	Damn... You alright?
+24770	Are you fucking kidding me right now?
+24772	'Kay, that... was on me.
+24773	Ooh, unlucky.
+24774	Ohh, this is gonna be fun!
+24775	Kinda wanna do that again.
+24776	C'mon, Lu, eyes on the prize.
+24777	Yeah, yeah, suck my dick.
+24778	Ah well. We got the next one.
+24779	Drinks are on you tonight!
+24780	Okay, that was intentional...
+24781	C'mon, Lu, let's lock in here...
+24782	This is gonna be fun.
+24783	Yup, we did that.
+24784	You suck, you suck, you suck, you suck.
+24785	I think we did pretty good!
+24786	You know we're in last place right?
+24787	Are you still talking?
+24788	Ohh, shit!
+24789	Don't start braggin' yet.
+24790	My bad!
+24791	Makin' it look easy.
+24792	'Ey! The hell, man?
+24793	Ah well. Next time.
+24794	Okay, you have my attention!
+24795	Okay. That... slowed us up.
+24796	Not bad, Lu.
+24797	Okay, you are officially in last to a bunch of rednecks...
+24799	Yeah, yeah! Fuck you too!
+24800	About time!
+24801	Okay, let's see what you got!
+24802	When did you get good at driving?
+24803	What a breeze, huh?
+24804	Okay, that was deliberate...
+24805	Baby, that was easy.
+24806	No shame in losing to a girl, babe.
+24807	You suck, Jay.
+24808	Hell yeah. You killed that shit.
+24809	That was way too easy.
+24810	Fucker can't drive?
+24811	Yeah, Jay!
+24812	Tsk, goddamn it.
+24813	Aw, hell no!
+24814	Nothing to see here...
+24815	Sorry about that!
+24816	Just give it up already.
+24817	Ouch. Back on the horse...
+24818	Jesus, watch it!
+24819	Nice, Jay.
+24820	Oh, they're not ready.
+24821	Well, that was fun.
+24822	Don't mind me.
+24823	Yeah, suck it!
+24824	You tryin' to beat a record or something?
+24825	Careful. I'm gonna open that door.
+24826	Yeah, yeah, we'll see.
+24828	Ugh, come on.
+24829	Could do this all day.
+24830	Whatever, you would've won anyways.
+24831	Just warming up.
+24832	That definitely wasn't my fault...
+24833	Lu. Focus.
+24834	Well, this sucks...
+24835	Not gonna win, Jay.
+24836	Don't worry about it. We got the next one.
+24837	So good.
+24838	Piece of cake, right?
+24839	And she's back!
+24840	Just adding some character.
+24841	When'd you get so good at this?
+24842	Let's go, let's go, let's go.
+24843	Hey, it jumped right out at me...
+24844	Psst. Hey. You suck!
+24845	Working on it...
+24846	Yeah yeah, you got me.
+24847	So is this just you giving yourself a challenge?
+24848	Good job.
+24849	You having fun over there?
+24850	Oof, bad luck.
+24851	Ooof. You okay?
+24852	Almost feel bad. Almost.
+24853	Nice pep talk, babe.
+24854	Open your eyes, buddy!
+24855	Wake up, Lu!
+24856	Lock in, Jay, I'm fallin' asleep!
+24857	Come on, motherfucker...
+24858	Last place, Lu? You scared of the gas pedal?
+24859	Fucking shit.
+24860	Outta my way, bro.
+24861	Let's go, Jay, number one...
+24862	They're really trying...
+24863	C'mon c'mon...
+24864	We killed it.
+24865	You talk too much!
+24866	Eh, we'll get 'em next time.
+24867	Ehh, she can take it.
+24868	Lu, seriously!
+24869	Get 'em, Lu...
+24870	Maybe you should give up.
+24871	And he takes the lead!
+24872	Sucks to be you...
+24873	Hey, eyes open!
+24874	Have you tried... racing?
+24875	I don't wanna brag, but...
+24876	You kidding me?
+24877	Man... Goddamn...
+24878	Hey! Shut up.
+24879	Okay, it's that kinda race....
+24880	You're in the lead!
+24881	Ah come on...
+24882	Eh, occupational hazard...
+24883	You're cute when you win.
+24884	We're fine...
+24885	Hmm... This looks kinda like... Yup, last.
+24886	I thought you'd be happy to see me.
+24887	Ugh c'mon, Lucia.
+24888	First place looks good on you...
+24889	Do you need to ask for directions, or something?
+24890	Who cares, it's fine.
+24891	In the lead...
+24892	Oof! You okay?
+24893	Damn, Lu. You're flying.
+24894	All good, keep going.
+24895	Come on, bro!
+24896	Damn, didn't finish...
+24897	That's fucking right!
+24898	Yeehaw, baby!
+24899	Fucking douchebag...
+24900	You did your thing, babe.
+24901	Least I don't cheat!
+24902	Damn, last place, you want me to drive?
+24903	I knew you had that in the bag, baby.
+24904	Okay. Last place. Trying not to judge you.
+24905	Eat shit, guys! That was fun!
+24906	Hell yeah, top spot, Jay...
+24907	Eh, you're fine.
+24908	What? I didn't feel anything...
+24909	You're alright, just a dent.
+# --- nhom 0x51632815bfdecadd ---
+24910	Gringo... you get to work on the lift bags.
+24911	Gringo, why the fuck are you still alive, huh?
+24912	Get the fuck back over here or it's a bullet in your friend's head.
+24913	Hey, come in... kill that fucking pendejo!
+24914	~sl:0:2.77~Well, I'm certainly not going to drive this thing anywhere.~sl:0.68~Ready when you are!
+24915	And who are you?
+24916	~sl:3.68~Over there. On your knees.
+24917	Bullet to the brain, there you go!
+24918	Give it a rest, bro. You are who you hang out with.
+24919	~sl:0:1.79~Just wanted to say thanks, man.~sl:0.05:1.69~I owe you big time.~sl:0.05:3.08~Come up by the shop anytime, we go buss a lime, eh?
+24920	You can definitely pay your rent with legacy, Cameron, don't worry.
+24921	~sl:0:1.91~Surely you didn't think I was going to marshal~sl:0~this effort forward by myself, did you?
+24922	Got your head on straight now? Let's get a move on before we're too late...
+24923	~t~In Spanish: We need to get off this shit.
+24924	Well that's just about it for Plan A, hmm?
+24925	Here's the door, come on!
+24926	Yo, Kenton!
+24927	Get up here in the next five seconds or you listen to your friend's last words.
+24928	Very serious!
+24929	Quit splashing around and get back on task!
+24930	Maybe we should just jump...
+24931	You got a friend of ours on your ship.
+24932	Are you, like... crazy?
+24933	No matter, no matter. Onward we go.
+24934	Yes, my brother.
+24935	~sl:0.18~You...
+24936	Where the fuck is Kenton?
+24937	Fine. Come.
+24938	~t~In Spanish: Kill them, fuck! We're gonna drown!
+24939	~sl:0:2.34~You would get the satisfaction of having participated~sl:0.04:1.85~in forging my legacy, dear boy.~sl:0.34~A prize of infinite value.
+24940	~sl:0:1~Hola?
+24941	~sl:0:2.73~My self-preservation instinct is quite strong, though truly,~sl:0~it's not a core aspect of my character.
+24942	Whoa, shit! Don't shoot me! Please!
+24943	Hull you, mudda cunt!
+24944	Why are we stopped? Having second thoughts?
+24945	Don't leave us!
+24946	You...
+24947	We've been working very hard since you left.
+24948	You should've stayed down there!
+24949	Hurry the fuck up. Don't piss me off.
+24950	Jason, this way!
+24951	~t~In Spanish: We're sinking!
+24952	Amateur!
+24953	Can you just turn us around anyway?
+24954	Up.~n~~m~~tone~ [nervously] ~tone~Okay... yes. Please, just- just- just, wait, I'll...
+24955	Never better. Glad to see you.
+24957	Be quick, Nobody!
+24958	~sl:0:1.95~You want me to shoot your friend in the face?~sl:0.71~Last chance.
+24959	~sl:0:2.43~Hey, don't forget, we got your friend upstairs.~sl:0.73~Go. And don't come back without a couple tons of cocaine. Go.
+24960	Kenton? You here?
+24961	He's my assistant, Cameron.
+24962	Yep. I think they see us.
+24963	Are you fucking stupid?
+24964	Oh, no you don't! You get back here! This was your idea!
+24965	~sl:0:0.84~Seriously?~sl:0.54~Um, so, would I get a severance package, or...
+24966	It should be around here somewhere... this fog makes it so difficult to see...
+24967	~sl:0:4.51~Well, that's good! Maybe they let him go? He's probably back at his shop celebrating...~sl:0.01~why don't we go back and join him!
+24968	~tone~ [under breath] ~tone~Shut up, Cameron!~n~~m~Sorry!
+24969	Maybe we can come back later? I'll set a reminder on my phone...
+24970	~sl:0:1.3~Great. You're back.~sl:0.86~Onward!
+24971	Let's find some wreckage. Maybe there's a trail we can follow.
+24972	~sl:0:0.49~Ready.
+24973	~sl:0.29~Oh my God!
+24974	Wait, what are you doing? Don't tell me you're abandoning the mission!
+24975	Oh, he's... he's around here somewhere!
+24976	~sl:1.06:2.99~Sir Todd Bancroft.~sl:0.4:2.94~It's an honor to finally have you aboard.~sl:0.85:2.95~But, we have a small problem.~sl:0.53~You sold us a lame dog.
+24977	Down the ladder! Go!
+24978	Not so fast, Jason. There's some sly cats still lurking we gotta put down.
+24979	What?~n~~m~Oh God.
+24980	~sl:0.96~Just a fishing boat...
+24981	I'll kill you, motherfucker!
+24982	~sl:0:2.46~There you are. No more tomfoolery from you.~sl:0.33~This is a serious matter we're dealing with here.
+24983	Shut the fuck up and look around.
+24984	Well... we think the plane broke up underwater.
+24985	Look now! You're not fucking with me!
+24986	~sl:0:2.84~Hey, we found it. Follow my transponder.~sl:0.31~We'll use lift bags to raise the cargo.
+24987	~sl:0.38~Aww...
+24988	Shit! We're going down.
+24989	Or not... I mean...
+24990	Yeah, read the room.
+24991	Yeah, I can see the ship. I can see the assholes. Can't see Kenton, though...
+24992	~sl:0:1.64~Not until we recover our shipment.~sl:0.87~You see, a plane went down in these waters thirty six hours ago.
+24993	Dive in.
+24994	Shit, help me with this. It's stuck.
+24995	Your fucking mom. Now search.
+24996	~sl:0:3.74~Are you in need of a pep talk? Not sure I can help there.~sl:0.15~Ehh... we can do this...
+24997	Great to see you're back on task.
+24998	~t~In Spanish: End him! Now!
+24999	Now's not the time for water aerobics! We need to be searching for the ship!
+25000	Oh, man. Let's get the fuck outta here.
+25001	Am I following you, or?
+25002	~sl:0:3.38~You must not like your friend. You want him to lose his head, huh?~sl:0.48~Get in the fucking water now!
+25003	You heard the boss. Get down there.
+25004	You guys should invest in some higher quality planes.
+25005	I think we got something here...
+25006	What, you got a tummy ache?
+25007	Eh! I ain't hearing shit now, motherfucker!
+25008	We gotta move out, man!
+25009	This fucking guy again!
+25010	Fuck are you doing? Come on!
+25011	Alright, you little fuck. Where's Kenton?
+25012	~t~In Spanish: Fuck, we have to jump!
+25013	Got your friend with me... come say hi!
+25014	That good for you?
+25015	~sl:0:1.7~You finally made it, eh?~sl:0.2~Let's get the last of these assholes so we can get the fuck off this boat.
+25016	We need you!
+25017	~tone~ [weak laugh] ~tone~
+25019	~sl:0:1.69~You're wasting time, Nobody!~sl:0.47~I hope Kenton is still alive once you're done lollygagging.
+25020	Very good. Sending a dinghy to pick up.
+25021	Good. Got that out of your system. Shall we press on?
+25022	~sl:0:1.84~Everything happens for a reason...
+25023	You sure? Pretty far from land...
+25024	That there... was an even better diver than me, that could...
+25025	~sl:0.71~Don't talk.
+25026	You go first, we'll be behind you.
+25027	That was completely, utterly unnecessary!
+25028	Ha! How very courageous of you. Get back up here, Nobody!
+25029	~tone~ [yelling] ~tone~
+25030	We're doing all this for you, anyway...
+25031	Chop, chop!
+25032	Kenton! How you holding up, man?
+25033	Put the gear on. Come on.
+25034	You're such a self-starter, Todd...
+25035	This isn't play time, Nobody! Don't we have a job to do?
+25036	Where you at, Jason?
+25037	Do you really need to do that right now?
+25038	You're not getting out of this, dude...
+25039	Let loose on them!
+25040	~t~In Spanish: Where's the boss? We need to go!
+25041	he reckons he's one of the best divers in the world.
+25042	Oh, g-g-good day, gentlemen. Oh, wow.
+25043	What the fuck are you doing up here?
+25044	Get to work.
+25045	Oh, hey!~tone~ [nervous laugh] ~tone~
+25046	Who do you guys normally do business with?
+25047	Please, please! Just let us go!
+25048	Bad... but coulda been a lot worse.
+25049	Head north under the bridge, then through Gambit Bay.

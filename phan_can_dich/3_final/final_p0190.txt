@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan final_p0190 | 350 dong | id 266611-266960
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0190_ban_dich.tsv
+# --- nhom 0x09c037b5142ee932 ---
+266611	Hey, you hearing me?
+266612	Dispatch, we have a 10-29 here.
+266613	No, no, shit! Again? Stop running!
+266614	Dispatch, I'm at the scene.
+266615	Move the vehicle, move it!
+266616	214, requesting backup.
+266617	Drop the gun or I'll shoot!
+266618	Let's go, move in!
+266619	569, requesting backup!
+266620	214, air support needed.
+266621	That's it, fuck this! You're under arrest, hands behind your back!
+266622	Gun! She has a fucking gun!
+266623	569, units approach from the south side.
+266624	569, suspect has multiple hostages.
+266625	I have to go.
+266626	214, we're about done.
+266627	Shots fired! I don't fucking know where they are!
+266628	Out of the vehicle! Out of the vehicle now!
+266629	Dispatch, suspect is not at the scene.
+266630	214, Subject's in a police vehicle.
+266631	276, I don't see em. Will keep searching.
+266632	Stop now, that's an order!
+266633	Dispatch, I'm trying this again! Getting in front of them now!
+266634	Man, I swear just being sober along here is like having a fucking superpower.
+266635	214, all incoming units to the west side.
+266636	569, all units take your approach from the west.
+266637	Dispatch, I've lost visual. Still looking.
+266638	569, approaching units approach from the east.
+266639	569, I'm doing it, ramming them now!
+266640	Be advised, suspect has heavy weapons.
+266641	So, what's going on with that mask? Looks kinda stupid if you ask me.
+266642	Now headed south!
+266643	Fuck, it didn't work!
+266644	569, requesting fire-rescue.
+266645	You're not pullin' that shit on me!
+266646	Alright alright, aus!
+266647	We got shots fired out here!
+266648	Whatever, better than whining at us about something stupid...
+266649	214, I currently have a suspect in custody.
+266650	Hold on... Can I help you?
+266651	Police, stop right there!
+266652	Yeah, take a walk, just don't bring that back here.
+266653	Hey! Stop that shit now!
+266654	Get this fucking building covered!
+266655	You with me, pal?
+266656	569, we have the suspect.
+266657	569, got a perimeter? Let's set the box!
+266658	Did you hear me? Drop the gun!
+266659	Dispatch, that's a negative.
+266660	569, we are with the vehicle, looks like it's abandoned.
+266661	Dispatch, our suspect is armed with a rifle.
+266662	Do not reach!
+266663	Let's make this quick.
+266664	214. Affirmative, dispatch.
+266665	214, subject is vehicle. Looks armored.
+266666	Hey, you gotta get out of there!
+266667	Dispatch, we got a mask at the scene.
+266668	Excuse me, just a moment.
+266669	Dispatch, get NOOSE here now.
+266670	Mmm, sorry I can't talk right now.
+266671	This is the police! We know you're in there! Exit slowly with your hands in the air!
+266672	Comply now and no one gets hurt.
+266673	Gun! They have a fucking gun!
+266674	Shit! We got a runner!
+266675	Dispatch, moving west!
+266676	Fuck man, I'm not gonna lie. I don't want this shift to end.
+266677	Come out now, I know you're here! Thing's are just gonna get worse for you!
+266678	569, be advised, subject is in a boat.
+266679	214, I'm gonna do it, gonna PIT them now!
+266680	You raise that gun and I will shoot you!
+266681	Dispatch, I got nothing here. Scene's cold. Gonna wrap things up...
+266682	Nah you're fucking with me!
+266683	Fuck, fuck! I'm pinned down! Fuck!
+266684	Dispatch, subject running!
+266685	Hey, gonna need you to leave.
+266686	Gun! Take them out! Take them out!
+266687	569, subject is trying to swim outta here.
+266688	The wall! Eyes on the wall!
+266689	Aw fuck... 214, I've lost them.
+266690	Wait, wait, stop, I give up! Please! Don't kill me!
+266691	Fuck... You're just making it worse!
+266692	I'm into that.
+266693	Hands. Hands!
+266694	Dispatch, 10-29 confirmed.
+266695	Damn it, we're not going anywhere, this thing's totally fucked!
+266696	She's bad news...
+266697	214, can't see them! Shit...
+266698	Watch her! If she brings it up, put her down!
+266699	Dispatch, it's all good, cancel previous.
+266700	569, the subject has a plane.
+266701	Don't make me arrest you!
+266702	Hold it. Need a word.
+266703	569, we have a broken window.
+266704	Suspect contained.
+266705	Negative, dispatch. That's a no.
+266706	Ma'am, I need you to calm down.
+266707	Dispatch, looks like the subject has a motorcycle.
+266708	You gotta be fucking kidding me... dispatch, lost visual.
+266709	Dispatch, on location, subject in sight.
+266710	Damn it, PIT attempt failed, dispatch. Continuing pursuit...
+266711	Don't you move a muscle, you're under arrest
+266712	I could ticket you for that!
+266713	Dispatch, they've taken a police vehicle.
+266714	569, I have arrived. Got no eyes on the subject.
+266715	Dispatch, be advised, subject is on foot!
+266716	Pull over or we will make you stop!
+266717	Dispatch, all units advance from the east.
+266718	So, err...You just wanna pretend last night never happened, or?
+266719	Excuse me. Hey.
+266720	Dispatch, incoming units should look to the west side.
+266721	214, I see signs of a struggle .
+266722	214, I'm on arrival.
+266723	569, we need air support.
+266724	569, incoming units to the west side.
+266725	Not again, didn't I just log you?
+266726	Eyes up, watch for movement!
+266727	276, suspects armed.
+266728	214, just wrapping up.
+266729	214, visibility is low.
+266730	276, looks like the suspect's got a mask on.
+266731	I don't have eyes on her.
+266732	Oh god-fucking-damn it!
+266733	Oh shit, it's on fire, suspect vehicle is on fire!
+266734	You're really gonna want to watch that attitude. I could detain you right now, you know that?
+266735	This is your last chance, stop right now!
+266736	276, suspect has a rifle.
+266737	Dispatch, where's our support?
+266738	But anyway.
+266739	569, set the box!
+266740	214, I have arrived. No clear visual.
+266741	Breathe, okay?
+266742	Okay pussies time to quit it!
+266743	Dispatch, the subject's trying to drop us. Just switched vehicles.
+266744	569, subjects are running for it!
+266745	Put the fucking gun down right now!
+266746	214, I've... I've lost visual. Shit...
+266747	Dispatch, due to leave shortly.
+266748	Alright, I'm flanking!
+266749	Nothing here!
+266750	Got something you should see.
+266751	214, no suspect present.
+266752	569, anyone got a visual?
+266753	Did those tacos fuck you up too? I'm brewing a shitstorm in here, I'm not kidding.
+266754	Dispatch, be advised, subject has taken a PWC.
+266755	Dispatch, prepare the guestrooms.
+266756	Fuck! Gun! Gun! Gun!
+266757	What's the situation here?
+266758	Out. Now. And show me your hands!
+266759	569, there's bodies everywhere out here, dispatch! Suspect is extremely fucking dangerous!
+266760	214, be advised, we might have something here.
+266761	Okay... Then get outta here.
+266762	I'm in position! In position!
+266763	Alright people, let's keep it moving...
+266764	Don't point that gun!
+266765	Dispatch, please be advised, subject now has a motorcycle.
+266766	I'm moving, gimme some fucking cover!
+266767	You gotta calm down. Now.
+266768	Oh, you are going to wish you didn't do that!
+266769	Uh-huh. Bye...
+266770	569, they're trying to lose us in the water.
+266771	Dispatch, gonna try another PIT maneuver...
+266772	Dispatch, standby. We might have a disturbance.
+266773	Need you to move this vehicle! Keep it going, c'mon...
+266774	214, subject has jumped onto a vehicle!
+266775	Suspect headed north on foot!
+266776	569, suspect is under arrest.
+266777	Dispatch, think I see our perp - standby.
+266778	Dispatch, suspect heading west!
+266779	Dispatch, be advised, I no longer have visual here. Will keep looking.
+266780	569, be advised, subject has hijacked a plane.
+266781	They're on the ground!
+266782	Gun! Gun! Open fire!
+266783	I need you to get out, now!
+266784	Calm down! I said calm down!
+266785	Yeah, that's right walk away...
+266786	They're making a break for it!
+266787	By the way, Sunday. You coming over to watch the game after we get off?
+266788	Don't be stupid with that thing, alright?
+266789	Dispatch, all clear.
+266790	You need to go, get back!
+266791	Consider this a warning!
+266792	214, all units approach subject from the west.
+266793	Dispatch, all units are advised, approach from the west.
+266794	Below us, down there!
+266795	Sir, sir! You wanna tell me what's going on here?
+266796	Whoa stop! Stop right there!
+266797	Drop it or I'll shoot!
+266798	569, I can't find them!
+266799	569, looks like the subject is fleeing in a boat.
+266800	Now, drop him!
+266801	Just my luck another crazy chick...
+266802	Check all your angles, people!
+266803	569, I've lost them. Shit...
+266804	Dispatch. Just arrived. Clear visual on subject.
+266805	214, subject on foot! Repeat. On foot!
+266806	What do you think you're doing on this property?
+266807	Dispatch, there are hostages here.
+266808	Is she here?
+266809	Suspect just got on a boat!
+266810	Let me see your goddamn hands!
+266811	276, we need NOOSE, now!
+266812	569, I'm here now. No eyes on subject.
+266813	Uhh, everything okay here?
+266814	Dispatch, requesting aviation.
+266815	If he pulls that gun up, fucking drop him!
+266816	Dispatch, all units take the south side.
+266817	Stop the god damn vehicle!
+266818	I got you, just stay calm.
+266819	569, requesting EMT.
+266820	Hey! Are you fuckin' nuts?
+266821	Hey, I got something.
+266822	214, get that box set!
+266823	Uhh shit, they're not stopping!
+266824	569, I'm here.
+266825	Dispatch, subject is in a stolen police vehicle.
+266826	Step off the scooter please! Now!
+266827	You slow or something, pick it up.
+266828	Please leave the area.
+266829	Stop, stop! You need to get back!
+266830	Hey you! Police!
+266831	321, don't worry, it's alright here...
+266832	569, subjects fleeing!
+266833	569, subject is in the water.
+266834	Shots fired at officers! They're shooting at us!
+266835	Think I got a visual
+266836	Dispatch, there's an open door ahead.
+266837	276, gonna run some questions here.
+266838	569, all responding units to the east side.
+266839	Oh shit, right there!
+266840	Dispatch, what the fuck? Where is backup?
+266841	569, keep on that scooter.
+266842	276, suspect has a weapon.
+266843	I'm taking you in. Let's not try anything stupid.
+266844	Do you know how this all started?
+266845	569, we have a violent suspect here!
+266846	Dispatch, subject has hijacked a plane.
+266847	Dispatch, suspects appear to be armed.
+266848	Alright, let's get a perimeter set up! Come on!
+266849	569, just tying up loose ends here. Done soon.
+266850	What the hell is wrong with this dude?
+266851	Dispatch, looks like they ditched the vehicle.
+266852	Alright, where are they?
+266853	Drop it now or you're gone, do you understand?
+266854	Sir, I need you to cool off, okay?
+266855	Hey! Hey! Guns! Suspects are armed!
+266856	Looking for him now!
+266857	Whoa! Whoa! Drop the gun! Drop that fucking gun!
+266858	569, subject's on a motorcycle.
+266859	Dispatch, got an uncooperative subject here.
+266860	I have eyes on him.
+266861	I think they're slowing down!
+266862	Dispatch, there might be something going down here.
+266863	Dispatch, got someone following us here, might be up to something. Gonna keep an eye on it...
+266864	Suspect in vehicle!
+266865	This is an active scene, clear the area!
+266866	Fucking shit... I need backup!
+266867	I've got your license plate, asshole!
+266868	They've got cover!
+266869	Up! Up in the air!
+266870	We've got another shooter!
+266871	Dispatch, subject is on a bike.
+266872	Be ready if she goes for the rifle!
+266873	569, requesting nearby officers to assist.
+266874	Shit he has a knife!
+266875	Alright, I need you to drop the weapon.
+266876	That corner! You see 'em?
+266877	Dispatch, I'm on arrival.
+266878	321, got a dangerous individual in my line of sight.
+266879	Fuck...  214, subject in custody.
+266880	Hey, area's off limits...
+266881	569, arrival!
+266882	214, I'm bringing this fucker in.
+266883	Fuck! Get down!
+266884	276, running west now!
+266885	Paws where I can see 'em!
+266886	Dispatch, I've arrived. Subject not in sight.
+266887	Now! Fucking, now!
+266888	Move it along now!
+266889	Dispatch don't worry about it, cancel the cars.
+266890	Everyone, back off.
+266891	569, nothing to report.
+266892	569, I'm here, but no visual.
+266893	I need you to turn around and face me
+266894	Let me see me your hands, now!
+266895	I said knock it off! You better listen to me...
+266896	C'mon, such!
+266897	You guys see anything?
+266898	They're driving on rims, multiple blown tires!
+266899	214, EMT as soon as you can.
+266900	Subject's down!
+266901	I will not ask again!
+266902	No! Seriously?
+266903	Dispatch, subject has taken hostages.
+266904	I said, get out!
+266905	Dispatch, subject is in a boat.
+266906	569, they've stolen a police vehicle.
+266907	You want to grab a drink when we're done here?
+266908	Alright, nice and easy, just be good and compliant...
+266909	What? Can I help you?
+266910	569, all responding units take the east side.
+266911	Okay, Ma'am, Ma'am, relax.
+266912	Dispatch, the subject's gone.
+266913	With me.
+266914	Fuck! Shots fired! They're firing on us!
+266915	Dispatch, we need air support.
+266916	Alright dispatch, I'm callin' it. Not gonna waste any more time on this...
+266917	We have a K9 unit down at the scene!
+266918	214, they're in a plane!
+266919	569, they're fleeing on a motorcycle.
+266920	Shit. I can't get to them!
+266921	276, I don't see em. Searching the area.
+266922	Alright sir, move along...
+266923	214, we need support here now!
+266924	Next time, I won't be so cool about this...
+266925	Shit, lost 'em.
+266926	C'mon, we gotta at least be able to find one of 'em!
+266927	Yeah, yeah, it's fine...
+266928	214, we need air support.
+266929	Right in the middle of my coffee... man...
+266930	569, I require assistance.
+266931	Sergeant wants us working late. Says it's “totally voluntary”. I mean, ugh...You gonna do it?
+266932	Stop right there! Hear me?
+266933	Dispatch, suspect went into a building!
+266934	214, subjects are fleeing the area!
+266935	Hey uh, I have eyes on an armed person here.
+266936	Dispatch, get fire-rescue down here .
+266937	I already told you to put it down once...
+266938	Dispatch be advised, I'm seeing someone in a mask.
+266939	You're not getting a rise out of me? Okay?
+266940	Paws in the fucking air! Keep those claws retracted!
+266941	Dispatch, suspect is armed.
+266942	Keep her there. Backup won't be long.
+266943	Are you seriously going to push this?
+266944	Stop right fucking now or we'll stop you!
+266945	I'm taking the shot at their tires now!
+266946	Fuck! He's got a gun!
+266947	214, sorry to keep you waiting. We'll be out shortly.
+266948	I will tase you!
+266949	Hands! Now! I will shoot!
+266950	Get the fuck down, now!
+266951	Now, now!
+266952	Hey. Do not follow an officer, you hear me?
+266953	214, set that box!
+266954	Fuck! I'm just doing my job!
+266955	Stop! Fucking asshole!
+266956	Hey! Be ready if they reach for anything!
+266957	569, on scene.
+266958	569, I got 'em, the vehicle is done!
+266959	Do it! Drop it right fucking now!
+266960	Dispatch, we've taken someone into custody.

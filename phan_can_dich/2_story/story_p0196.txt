@@ -1,0 +1,362 @@
+# GTA6 VIET HOA | phan story_p0196 | 350 dong | id 66573-66924
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0196_ban_dich.tsv
+# --- nhom 0x3235be9c9987314c ---
+66573	~sl:0.43~Shit. This big dick in my pants, that's about it.
+66574	Hm. Can't find anything, huh?
+66575	~sl:0:1.59~Shut the fuck up.
+66576	Aw, hell no! My day is not this bad...
+66577	Hey. Beat it, move along.
+66578	~sl:0:3.08~You saw that, right? Fuckin' cops!~sl:1.84~I'm too good for this hoity-toity, piece-of-shit town, anyway.
+66579	~sl:0:1.43~Keep your mouth shut.
+66580	Got what you wanted?
+66581	Nothing back here but golf clubs.
+66582	~sl:0.82~Bro... thank you.
+66583	~sl:1.26:1.38~Fuck this place...
+66584	You got a problem? Talk to our supervisor.
+66585	Yeah, now move along, before you get it too.
+66586	Now, why would anyone stop a classy lady like you?
+66587	You being smart? Step back.
+66588	You're lucky we ain't got time for this bro. I'm outsies.
+66589	Bro... are you on a pedal bike?
+66590	~sl:0:1.17~Hey... hey, hey!~sl:0.3~Uh-uh, no filming! Turn it off!
+66591	~sl:0.23~She asked you a fucking question.
+66592	~sl:0:3.08~Uh... yeah, we have this situation under control- ~sl:0.09~I'm gonna ask you to go ahead and move along.
+66593	I told y'all. I'm clean.
+66594	Hey! Leave off the horn!
+66595	You need to step back.
+66596	Hey, hey, look... is that?
+66597	Relax. This isn't my fight.
+66598	~sl:0:2.72~Hey! I'll remind you that obstructing an officer of the law~sl:0.05~is a felony in Mariana County.
+66599	~sl:0:2.14~Okay. Okay.~sl:0.42~I will write you up for causing a disturbance. I swear to God.
+66600	Is this... 'cause of what I did in the bar?
+66601	~sl:0:2.89~Yeah. Motherfuckers. And get this...~sl:0.16~They'd go straight to the source but it's outside their jurisdiction.
+66602	~sl:0:1.71~Brooks! Fuck...~sl:0.6~Officer down, officer down!
+66603	Relax... it's not like I told you you're a piece of shit.
+66604	~sl:0:2.05~Five-eight-five, we have eyes on your suspect.~sl:0.23~Hispanic female in her twenties.
+66605	~sl:0:1.4~Y'all need to chill out.~sl:0.39~We all friends here, we good.
+66606	~sl:0:0.84~Enough!
+66607	Five-twenty-eight, we have our suspect. White male, twenties.
+66608	Okay, smartass! That's enough, you're coming with us.
+66609	~sl:0:1.48~Eighty-twenty. Aah...~sl:0.49:2.24~No... no? Alright, seventy-thirty?~sl:0.73~Y'know, spread my happiness around!
+66610	Yeah... see, it was one of the owners of the club who called us...
+# --- nhom 0xeac6552d174d5f35 ---
+66611	Shut Up
+66612	What Are You Doing?
+# --- nhom 0x1804dd1f15619169 ---
+66613	I know you are. You are. Gay guide.
+66614	Aah!
+66615	Argh, no! You won't trick me!
+66616	Ahh! The gays have explosives! Who gave the gays explosives?
+66617	Hey. So, I found your magazine... It's very straight.
+66618	I'm being persecuted by the gays!
+66619	I knew it! Gay guide! You're from the gay guide!
+66620	I know you're out there! Gay guide! Out there!
+66621	Ahh! The gays are trying to kill me! Call the police!
+66622	Ah, that's fruity langauge! Fruity language! Gay guide language!
+66623	Leave Joe alone!
+66624	No. Now chill the fuck out, asshole.
+66625	This is a heterosexual apple farm! Are you from the gay guide?
+66626	No. Fuck you though, FYI.
+66627	Yes. I'm from the Gay Guide.
+66628	I know what you're up to! Can't fool me! This is a nice farm!
+66629	I don't want it! Want a gay guide!
+66630	~sl:0.0:1.0~Oh boy...~sl:5.0:1.2~I don't need that...
+66631	Gay guide!
+66632	I knew it! I knew it! Gay guide!
+66633	Always coming. Always coming. Gay guide! Coming up here, apples!
+66634	I know it's you! Go away!
+66635	Back! Back in the closet! Go on! Shoo!
+66636	I can't hear you! La-la-la-la-la!
+66637	Wha- who? Go away! Are you from the Leonida Gay Guide? Go away!
+66638	What? That's not mine! No! No magazine! Is it from 1982? Which issue number is it?
+66639	~sl:0:1.02~Gay guide!~sl:1.33~Gay guide. You're from them, aren't you?
+66640	Persecution! By the gays!
+66641	Hey. So, I found your magazine. S'kinda... gay.
+66642	Stop honking! Stop it! This is not one of your fruity festivals!
+66643	~sl:0.0:1.3~I'm just... you're just...
+# --- nhom 0xa3d7f0e0875feccc ---
+66644	But here at Sands of Time Assisted Living,
+66645	Even if your vitals say otherwise.
+66646	Oh, Gerald, you're a hoot.
+66647	We offer all kinds of amenities and activities
+66648	that's not your decision.
+66649	So check in, and never check out,
+66650	Like instructor-led exercise sessions...
+66651	You may think your time is up...
+66652	Just let me go! I wanna die!
+66653	highly motivated care will make you feel alive!
+66654	to keep your heart rate just high enough to continue billing insurance.
+66655	at Sands of Time Assisted Living!
+66656	Cardio activation...
+66657	Social engagement programming through our attentive,
+66658	And stimulation of body-mind connectivity.
+# --- nhom 0x45f75c5bb6cb498d ---
+66659	What happened back there?
+66660	I think it went that way? Did you hear the sound it made?
+66661	Whoa, whoa... The fuck?
+66662	I dunno, I hear it over here though.
+66663	Hey- hey, Lu. Are you alright?
+66664	Holy shit... The fuck is that?
+66665	Hey, Jay, you good?
+66666	No, I- I think I heard it over there.
+66667	Okay. Think I've had enough of this place.
+66668	Do you still see it?
+66669	Wait, I think I heard it over there...
+66670	You ever see anything like that?
+66671	~sl:1.76:1.33~Ugh...
+66672	Lu! You... you okay?
+66673	Tripping? You don't hear that? Over there...
+66674	You seeing this, Jay?
+66675	Jay! Are you... Alright?
+66676	So... The fuck was that thing?
+66677	~sl:0:1~Well...~sl:0.39~No fucking clue what that thing was.
+66678	You get much of a look at it?
+66679	The hell is this stuff that we're breathing?
+66680	~sl:0:1.27~The hell is this thing?~sl:6.14:1.05~~tone~ [coughing] ~tone~
+66681	~sl:0:2.73~~tone~ [coughing] ~tone~~sl:0.25:1.08~Ugh, shit...
+66682	~sl:0:0.99~Are you good?~sl:0.79~'Cause, uh... I'm not.
+66683	Damn... I lost it.
+66684	Yeah... I think I'm ready to leave.
+66685	Not really. Arms, legs. Lot of hair.
+66686	Oh shit, Jay. What the fuck is that?
+66687	Okay, are we tripping? Or did we actually see something?
+66688	What is this shit we're breathing, Jay?
+66689	Whoa. You see that thing, Lu?
+66690	~sl:0:0.84~Eh...~sl:0.02~Whatever it was, it was hairy.
+66691	I'm a little... Damn... I feel weird...
+66692	Shit... The fuck is that?
+66693	~sl:1.94:4.99~Ugh... Shit. The fuck happened?
+66694	~sl:0:1.27~It went over there I think...~sl:0.66~What the fuck makes a sound like that?
+66695	I guess. I feel.... fine. I don't know how the hell we got back to the car though...
+66696	Oh shit... The fuck?
+66697	Okay, are we both tripping, or did we actually see something?
+66698	You see that too, right Lu?
+66699	~sl:0:2.65~Ugh... fuck...~sl:2.89:1.14~What happened?
+# --- nhom 0x81d35a94c5c5bbf8 ---
+66700	Go choke!
+66701	Goddamn, every day with this shit...
+66702	Oh big mistake.
+66703	Fuck you... fuck you!
+66704	You think you're so fucking smart!
+66705	We lost him. Great fucking job y'all.
+66706	Ain't nowhere left to run!
+66707	Fuck you, psycho!
+66708	Don't let that one get behind you!
+66709	Aw shit. Gotta feed the cat...
+66710	Fucking coward...
+66711	Stop them now!
+66712	Where are you...
+66713	Ah! Yep! They got me!
+66714	I'll fucking... find you!
+66715	We expecting somebody?
+66716	~sl:1.04:1.07~My God!
+66717	You want more?
+66718	Shut up! I don't give a shit!
+66719	I suggest you beg...
+66720	Here ya go then!
+66721	Go on, try something.
+66722	I'm ready...
+66723	You can die then!
+66724	Fuck you! Fuck you! Fuck you!
+66725	Did... You fucking didn't!
+66726	Whoa, whoa, whoa, whoa! No you don't.
+66727	'Ey, someone's here!
+66728	Agh! Nuh uh!
+66729	Sneaky fucker...
+66730	'Ey, help me look!
+66731	You can't run from us!
+66732	Agh! Alright!
+66733	That motherfucker! Go!
+66734	'Ey, is that another one over there?
+66735	Block the fucking exits!
+66736	Radio it in!
+66737	Call me if something interesting happens.
+66738	Chase 'em! Go!
+66739	Stake it out... This asshole'll come to us...
+66740	Mngh! How many we lost?
+66741	Help! Down here!
+66742	Don't let 'em touch it!
+66743	H-hello? Hello?
+66744	Ay! Hit the brakes!
+66745	Let's call it...
+66746	Give it to me!
+66747	Oh shit! The fuck?
+66748	Come on! Shit.
+66749	'Ey, learn this fucker!
+66750	Was that... Huh?
+66751	The fuck you want this time?
+66752	He's gone? How?
+66753	No! Come on now.
+66754	Ease up! Cover!
+66755	I see...
+66756	Oh shut the fuck up.
+66757	Need someone over here!
+66758	Damn it! I ain't getting to 'em!
+66759	Ha. What now, dumbass?
+66760	Come search.
+66761	Oh damn. Man down!
+66762	Urgh Jesus, that hurt...
+66763	This needs to be over!
+66764	'Ey, motherfucker! Let's talk out here! Get to know each other...
+66765	Shit, they're driving off!
+66766	Think about this! Ah, c'mon, don't be dumb!
+66767	Well fuck me.
+66768	You a tricky prick, ain't ya?
+66769	Right here! Right here!
+66770	Do it! Do it!
+66771	Oh hell nah!
+66772	Ugh, hey!
+66773	Them muscles just for show?
+66774	Oh you dumb son of a bitch.
+66775	Nah, forget it.
+66776	Fuck this shit.
+66777	Get your other rifle, idiot!
+66778	Gone. Fuck!
+66779	They're trapped! Move in!
+66780	Hey! Not nice!
+66781	Ay what the fuck?
+66782	I'm not seeing him.
+66783	'Ey, in that bush... there!
+66784	Don't you fucking dare!
+66785	We're being hit!
+66786	Get the fuck back to wherever you came from.
+66787	Stay alert... I think they're close...
+66788	Christ!
+66789	'Ey, what are you hiding for? Something scary out here?
+66790	You catching my drift?
+66791	The fuck happened?
+66792	'Ey, don't let 'em in the water!
+66793	Kill him... we don't need this fucker alive!
+66794	This better be important.
+66795	Bye, bitch!
+66797	Hang on! I got ya!
+66798	Who... How'd you get in here?
+66799	What that was?
+66800	Intruder! Here!
+66801	That's the bastard! There!
+66802	Off! Now!
+66803	What the- Who sent him?
+66804	~sl:0:1.61~'Ey, how long the judge give you?
+66805	Go! Get in there!
+66806	Oh I like that.
+66807	Yeah! Pummel 'em!
+66808	Get the hell off of me!
+66809	Yeah... This ain't good...
+66810	Come here, y'all!
+66811	Fuck yeah! Good shit!
+66812	Motherfucker robbed us!
+66813	I won't warn you again...
+66814	How brave are you?
+66815	We being hit? What's up?
+66816	How? The fuck are we doing?
+# --- nhom 0xf33f42abea6c1d1e ---
+66817	Uh-huh, uh, whatever.
+66818	Wait! Wait! I got grandkids! I fuckin' hate 'em, but I got 'em!
+66819	Dumbass people...
+66820	What do you want, huh?! I ain't got shit for your ugly ass!
+66821	C'mon! Why you still fuckin' with me?
+66822	Ugh... I don't give two shit nuggets about you!
+66823	Oh, fuck... ain't this some shit...
+66824	Whatever you punk ass, trick ass, ho ass, bitch.
+66825	Fuckin' buster...
+66826	What in the fuck...
+66827	Aw, fuck!
+66828	What's good? With those baby hands!
+66829	See ya later, homie.
+66830	You gotta be fuckin' shittin' me...
+66831	Oh, whoa! Party foul!
+66832	That's what I thought. Fuckin' punk.
+66833	Ahh! My A1 Day 1!
+66834	Fuck off dipshit!
+66835	I told your ass!
+66836	Gimme some goddamn space!
+66837	Oh, you again? What's crackin'?
+66838	You obviously don't know who the fuck I am!
+66839	Fuckin' buster!
+66840	Whoa! Whoa!
+66841	The fuck you think this is? Let's go!
+66842	Hey! My ride! Get back here!
+66843	Oops. My bad.
+66844	You better hope I don't roll up on you in the future!
+66845	Ugh, get the hell away from me, goddamn it!
+66846	Miss me with that fake shit. I'm gone.
+66847	Ooh... ah! I felt that!
+66848	Motherfucker, you're blind as a bat, aren't ya?
+66849	See ya, bitch.
+66850	Tsk, ay!
+66851	Make way, before I run ya down.
+66852	Just leave me the fuck alone.
+66853	You ain't got the balls bitch!
+66854	Hey! Hey, my ride!
+66855	Woo... goddamn. Shit made me feel ten years younger.
+66856	Leave me alone bitch! Goddammit!
+66857	Ahh. Not like this...
+66858	Ain't that a bitch!
+66859	C'mon! Give it to me!
+66860	Ah! Motherfucker you tryin' to give me a pulmonary embolism?
+66861	You better hope I don't roll up on you with the squad!
+66862	You gone learn today!
+66863	Huh? Oh, oh, oh... okay...
+66864	Shit... gotta go faster... mm...
+66865	You back for more bullshit, huh?
+66866	Goddamn, I felt that!
+66867	Yeah, fuck all this shit. I'm leavin'.
+66868	Fuck it! Do me in! I'm ready to go, bitch!
+66869	Whoa, hold it right there, what?
+66870	Ugh, I don't need this. You got me more twisted than a fuckin' pretzel!
+66871	You piece of shit! I feel bad for whoever's coochie you shot out of! Got 'em!
+66872	Okay, I'm done. Chill!
+66873	Oh fuckin' do it then, ya pussy!
+66874	You dumbshit!
+66875	Ugh, the fuck're you still doin' here?
+66876	Hey, you aren't gonna do anything you'd regret to a sweet old lady, right?
+66877	Off the road, motherfucker!
+66878	Hey, baby, what's up?
+66879	Stop toyin' with me, you basic ass bitch!
+66880	Grr!
+66881	My bones! You're hurtin' my bones!
+66882	Yo! If I wanted to be a snail, I'd drag my pussy on the ground! Move!
+66883	Tsk, you tryin' to knock me off my ride?
+66884	Ah, shit! You feel good about yourself for that?
+66885	Bitch, hell no! The fuck I look like?
+66886	I can't... I can't go out like this...
+66887	What's up then? I need to run your ass over or what?
+66888	Woowee... I ain't been hit like that since 1986...
+66889	You crazy asshole!
+66890	You gettin' on my last motherfuckin' nerve!
+66891	Pressin' my fuckin' buttons today.
+66893	Nah, I'm not dealing with your dumbass again!
+66894	Ah... oh, goddamn that shit stings. Oh God...
+66895	Help! Man down! Man down!
+66896	Suck on these long-ass titties, bitch!
+66897	Whoa, take it easy! Chill!
+66898	Okay, okay. Chill!
+66899	Will you cut that shit out?
+66900	Hey, that's my fuckin' whip!
+# --- nhom 0xaaea5ae1d8cb3b7f ---
+66901	Enjoy!
+66902	No Rush
+66903	Not That Serious
+66904	~1b~ Give
+66905	She's Not Wrong
+66906	I Forgot
+66907	Park the scooter inside Shirley's ~o~house~s~
+66908	It's Disappeared
+66909	I'm Working on It
+66910	What Was That?
+66911	Get on the ~o~scooter~o~
+66912	What's Up?
+66913	It's Kinda Weird
+66914	Is Peggy Okay?
+66915	Just This Once
+# --- nhom 0xdc08ab1a64ea2115 ---
+66916	Man, who's your mom so I can fuck her?
+66917	Jason! Alright what's up, kiddo?
+66918	I'm headed to... the eternal... grid girl... pit stop.
+66919	Make some room, please and thank you.
+66920	Well, fuck you too, you little shit!
+66921	Be good, kid.
+66922	Ay... ay... just calm down! Ain't no need for this!
+66923	Hey now...
+66924	Ah, ah to be young again...

@@ -1,0 +1,327 @@
+# GTA6 VIET HOA | phan story_p0244 | 318 dong | id 80071-80388
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 318 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0244_ban_dich.tsv
+# --- nhom 0x8c9ee108e9048941 ---
+80071	~sl:0:3.21~Oh, shit! Show us your willy, Black Dragon Billy!~sl:0.66:0.83~~tone~ [laughs] ~tone~
+80072	~sl:0:2.68~We're almost out! I dropped off a stunt truck here earlier!~sl:0.1:2.27~We'll take that! Always have an exit plan!
+80073	Shit. If the truck's done, I think this is it, Lucia. They'll send the cops and I'll go to prison with my penis out.
+80074	Well, you and your partner should keep feeding the hype machine.
+80075	Call the ambulance! The expensive kind, for important people!
+80076	Yeah, poppin' the smoke! Anyone who saw the smoke will lose it when they see this video.
+80077	Come on! We get this shot and people will be selling their organs to buy some DacityCoin! Get the angle!
+80078	~sl:0:1.54~Oh, good! Let's use it.~sl:0.2:1.65~The more this truck is on the news,~sl:0~the more people will be trying to get in the AudaCity ecosystem.
+80079	The news helicopter is eating this up! Every second is a new AudaCity citizen!
+80080	Oh, and when you get a chance,
+80081	Great. So no actual money?
+80082	Hup! Hup! Here we go!
+80083	Damn, that was a good one, Lucia. The world will remember this day.
+80084	Hey, Papa Audacity wanted our help with something. Wanna come meet with him?
+80085	Okay! Open your parachute now!
+80086	My asset is unsecured! Get me into the truck! It's over there!
+80087	Yes, the engineers did their part too! The AudaCity app is online!
+80088	Never stop recording! This footage is money! Follow me!
+80089	Keep up! Don't miss any of my moves! The moves are key to the marketing plan!
+80090	"Land in the parking lot of that luxury massage place so I can get a fancy happy ending.”
+80091	Quit your job!~n~~m~Quit your job?
+80092	Specifically me. I managed to drag myself to the truck and get away.
+80093	Move to AudaCity!~n~~m~Somebody call an Ambulance!
+80094	~sl:0:2.76~Everyone, they're trying to figure out what's going on right now.~sl:0.11~They're being funneled straight into the AudaCity pipeline.
+80095	We just created a thousand AudaCity citizens right now.
+80096	Excellent question. This... helicopter...
+80097	Agreed.
+# --- nhom 0x020e3b7aaef8fba2 ---
+80098	Commencing evac!
+80099	Listen. If I miss my check in with Control in two hours, things get really bad for you. Be smart.
+80100	Bureau training did not cover this!
+80101	Things I do for the damn bureau...
+80102	I'm not running anymore. You can kill me, but you can't kill the bureau.
+80103	Tactical retreat!
+80104	You have no idea what you're getting into. Walk away.
+80105	FIB, Agent W6. You don't need my name. Can you boys handle this or what?
+80106	You're not getting out of this alive.
+80107	Crap!
+80108	You kill me, your life as you know it is over.
+80109	FIB! Engaging target!
+80110	Control the situation here is FUBAR!
+80111	Control... I'm in a tight spot here.
+80112	Do you have any idea what you're getting into here?
+80113	Control, they're still on me! Trying to shake them!
+80114	Enough! You're not going to ruin my operation.
+80115	Woah! I'm just a regular citizen! Nothing going on here!
+80116	Just follow protocol...
+80117	I was top of my class with this...
+80118	Back up, on me! Immediately!
+80119	Control, protocol broken. Going to have to rely on Jenkins for this one.
+80120	I can do this all day.
+80121	You're entering a world you don't understand. Back down. Now.
+80122	Do you have any idea what you're messing with right now?
+80123	You're making a big fucking mistake.
+80124	Hey. Calm down. Walk away.
+80125	Control, I'm going to need some R&R.
+80126	You moron! I've been working this case for three years!
+80127	Crap! Argh!
+80128	Gragh!
+80129	Fuck... control... how long was I out...
+80130	You can't stop what's coming!
+80131	Listen. Blow my damn cover and I'll blow your head off.
+80132	Control! Civilian is derailing operation!
+80133	You're making a big mistake.
+80134	Control, I... my cover's blown... requesting to be called in.
+80135	Citizen. Citizen!
+80136	Control! Operation is at high risk! Back up, now!
+80137	You have no idea who you're messing with!
+80138	Crap! That hurts more than they said it would in training...
+80139	Requesting evac. Might need full reset.
+80140	FIB! Someone get the police in here, now!
+80141	Control, I'm pinned!
+80142	Crap, crap, crap...
+80143	Got a complete breakdown of protocol here! Cover blown!
+80144	No! I'd never betray the bureau!
+80145	The hell took you boys so long?
+80146	Come with me if you want to not die!
+80147	I'm licensed to use excessive force!
+80148	SWAT on my location, now! I don't care who you have to piss off, just do it!
+80149	FIB, get down!
+80150	Fine. Fine!
+80151	Control! I'm hit!
+80152	Last chance. Walk away. Now.
+80153	Long... live... the bureau...
+80154	I'll never talk!
+80155	The Bureau are watching you! You won't see us, but we'll see you.
+80156	Enjoy the time you have left.
+80157	I'm licensed to remove any obstacle to this operation!
+80158	Hey! Who do you work for? IAA? Globopol? The CC?
+80159	Fucking idiot shot me! Back up!
+80160	You've got no idea what's going on! The cops are gonna be on you in seconds!
+80161	Control! My cover is blown! I need multiple situation outcome analyses, stat!
+80162	Control... this is Agent W6... What do you mean there's no units in the area?
+80163	Years of planning... all for you to fuck it up...
+80164	FUBAR. All of it. Because of you!
+# --- nhom 0xe56608870efbe031 ---
+80165	Give Ride Home
+80166	Cal?
+80167	Get in Cal's ~o~truck~s~
+80168	Give Ride
+80169	Damn, Bro
+80170	I'm All Good
+80171	Talk to ~o~Cal~s~
+80172	Follow ~o~Cal~s~
+80173	~o~Drink~s~ with Cal and Rhonda
+80174	Drive to Cal's ~o~house~s~
+80175	Go to ~o~Cal~s~
+80176	Hang out with Cal and Rhonda
+80177	Give It A Minute
+80178	Still Going?
+80179	Just You Two...?
+80180	Return to ~o~Cal~s~
+80181	I'm Good
+80182	Help ~o~Cal~s~ up
+80183	Be Careful
+80184	You And Cal...
+80185	Classy
+80186	Drink
+80187	She's Your Problem
+# --- nhom 0xab86a622728203cb ---
+80188	My high's wearin' off, and I'm realizin' just how fucked I might be.
+80189	Oh... hey, guys. Uh, I'll introduce you.
+80190	22-80, we've got uh...
+80191	Oh, fuck, man. Shit.~n~~m~But fear not,
+80192	Oh man, are they real?
+80193	My small, green friend.
+80194	I think he already has it, cuz.
+80195	Man... what?
+80196	This is my friend, the chief of police. Hey, chief.
+80197	C'mon, let's go, let's go!
+80198	Um, well we're going into the evidence room to take back
+80199	because Officer Buttski's here, and he has a backup plan.
+80200	Hey, I've still got the shiv I made in the clink!
+80201	Come on, let's go, let's go!
+80202	You're alright.
+80203	One...
+80204	Why, these must be our new cadets!
+80205	all our weed you've confiscated from the citizens of Leonida over the years,
+80206	on that one sunny day in Leonida.
+80207	You know something, Buttski?
+80208	License and registration.
+80209	Welcome to the Forty-First Precinct, boys.
+80210	We need more levity in our ranks. Carry on.
+80211	You got to the count of three to get off my property!
+80212	He's definitely not getting that pound of weed I promised him.
+80213	I-I've got a library card from when I could read.
+80214	I took and oath to serve Leonida, and I will not rest
+80215	One sec... Oh no, it's the po-po.
+80216	I-I was hitchhiking down the road, they picked me up.
+80217	So, where you fellas off to?
+80218	To strangers...
+80219	Crab landlord... I should write that down.
+80220	That's what I'm talkin' about, it worked!
+80221	and-and we'll hop out of your way.
+80222	No! I can't go back!
+80223	Oh... oh... oh shit...
+80224	Thank you, chief banana man.
+80225	Peace out, homies!
+80226	Sir, please, just give us our smoke boat,
+80227	Does that help?
+80228	Oh, you think you're fucked? Well guess who else is fucked?
+80229	The good citizens of Leonida,
+80230	Okay, big guy.
+80231	Oh shit, thanks, police dude!
+80232	Wait, where we goin' now? Our smoke boat dead.
+80233	Oh boy, I hit the wrong-~n~~m~Hell no, dog! I'm gonna puke!
+80234	from remembering the things I did during Operation Desert Raid.
+80235	If I was high, could I do this?
+80236	Hey, I don't even know those guys.
+80237	who will not be able to relax with your chill-ass, dank-ass nug.
+80238	Too bad for you, though!
+80239	The fuck?~n~~m~You did ask him to steal it?
+80240	One time I was smoking your shit, and I imagined
+80241	Hey, come back next time. Okay, okay.
+80242	No offence.
+80243	When we last saw our heroes, they were uh...
+80244	I can't remember any more why today was more important than the other days,
+80245	And, uh, to be honest, your product's the only thing keeping me
+80246	Hop in, boys!
+80247	At night...
+80248	and what the hell's wrong with your eyes? Are you high?
+80249	You ever hear a panda scream?
+80250	thirty-somethin' pounds of weed in it.
+80251	I'll give you a whole pound! Deal?
+80252	Suit up, fellas.
+80253	I'm also extremely high.
+80254	Macca's Magical Chronic is the fuckin' shit!
+80255	I said you what now?
+80256	but I think I'm fucked.
+80257	We get in, and get out.
+80258	They are loud when they go down, man.
+80259	That is pretty cool.
+80260	You need the bong? You like the gummy?
+80261	I always know when someone's tossin' the devil's salad!
+80262	Ahh! Ahh!
+80263	like the real Americans!
+80264	And that's kinda what happened to Macca and his friends
+80265	Macca, huh? Step out of the vehicle, please.
+80266	with what appears to be a trap house kingpin at the helm?
+80267	Unfortunately, some trap house kingpin just stole my smoke boat.
+80268	I have a proposition for you.
+80269	Huh? This is, uh, CBDB.
+80270	No, that's just how I look.
+80271	a vehicle swerving all over with smoke billowing out,
+80272	I-I-I don't...~n~~m~Do you have any idea...
+80273	Don't say anything stupid.
+80274	If you steal that for us,
+80275	That's the basics of our plan.
+80276	Yo, it's the smoke boat!
+80277	You're giving us the SWAT van?
+80278	You're the best weed dealer in town!
+80279	until a fat, dank-ass joint is in the mouth of every weed loving citizen,
+80280	how much I love your work?
+80281	Pour one out for the smoke boat.
+80282	Especially you. Don't you say fucking anything, okay?
+80283	Nice whip, bitch.
+80284	Grab all the weed that you can, nothing else!
+80285	You don't sound American to me,
+80286	A'ight, two of these, yup. Two for fifty. Thank you, thank you.
+80287	Good one, cadet!
+80288	We gon' miss you, dog.~n~~m~No!
+80289	You see, there's a giant green airboat in the impound with, like,
+80290	'Ey, welcome back!
+80291	so we can sell it back to them! For, you know, a little profit,
+80292	I've been your biggest fan since I first confiscated some
+80293	They thought they were safe, I made them not safe.
+80294	Chief?
+80295	and I kept it for my own personal use, dude.
+80296	Let's go kick his ass, and get our smoke boat back!
+80297	Top of the evening, sir.
+80298	'Ey, maybe those cats can help us?
+80299	Buttski! You got a sec?
+80300	I was back in the jungle, drinking panda blood, man.
+80301	We're just trying to pull ourselves up by our boot straps,
+80302	and Macca can pay off his little crab landlord.
+80303	They cleaned us out! We're ruined!
+80304	In their homes...
+80305	Vehicle description: some stupid fucking airboat-car contraption thing. Over.
+80306	Buttski!
+80307	and the smoke of weed is in the air, from corner to corner.
+# --- nhom 0xe518a8311b25d0ec ---
+80308	You can withdraw your money at the nearby ATM ~BLIP_AMBIENT_ATM~ to pay Linda in cash.
+# --- nhom 0x9dd68cbeb517bf22 ---
+80309	Come on, we should really move...
+80310	C'mon, we should be there by now...
+80311	At least I was nice. Could've been worse.
+80312	Fuck you lookin' at? You want some of what she got?
+80313	I'm Harper, by the way. Thanks for not being a huge asshole.
+80314	Man, this fucking dog, bro...
+80315	You know... I don't think Rollsy needed us...
+80316	Oh shit... Harper...
+80317	~sl:0:2.69~red flag, red flag, red flag! But then,~sl:0.12~ugh, y'know, he was just like, textbook eighth house Aries, so,
+80318	So we going, or what?
+80319	I'm goin', alright? Thanks for the place to sleep.
+80320	Do they do plastic surgery for dogs?
+80321	It's cool, alright? I ain't gonna be a problem for you. I just, I needed a place to hide, and your car was unlocked.
+80322	I can't afford a room, and here's your car. Look, I'll get out but... could you give me a ride first?
+80323	He's a cutie...
+80324	What? You got some shit to say? I'll put you down like that fuckin' dog.
+80325	Big percentage of huge assholes around here, so I picked the right car.
+80326	Y'know? Some people around here take shits in unlocked cars, so it's kinda on you.
+80327	Shh... Just give me a second. Shh... Rollsy. Rollsy. Hey. Shh... RichRolls.
+80328	Come on, this would be a whole lot easier if we used the quiet way in...
+80329	Alright. Aww, there he is! My sweet little baby fuzzy-face. Okay. Alright.
+80330	This is taking fuckin' forever...
+80331	~sl:0:1.88~We're gonna get lost before the cops show.~sl:0.4~Thank you again. See ya around!
+80332	Why are you in my car?
+80333	Where you going? We got somewhere to be!
+80334	Shit! Motherfucker!
+80335	~sl:0:1.68~he'd get me in bed and I'd be like,~sl:0~“Welp! Let's make some bad decisions!”
+80336	Fuck. There we go! Oh, baby, baby, hi, I missed you so much, I love you so much!
+80337	Hey, you can just say no, you don't have to be fuckin' weird about it, damn.
+80338	Don't worry, someone will adopt you, buddy. Go ahead, RichRolls, get outta here!
+80339	Yeah, could've been better too.
+80340	Damn! Okay!
+80341	I known crack hoes drive to the ER more careful than this...
+80342	Rollsy! Fuck you!
+80343	~sl:0:3.62~I'm gonna sneak in there and bust my baby out.~sl:0.27~Hopefully they'll be too busy with their fuckin' pills to notice.
+80344	Well, this thing's fucked. We're gonna need another ride.
+80345	They're after you?
+80346	You mind hurrying up a little? These guys wouldn't be happy to see me.
+80347	Damn, that sounds rough. Now, get out of my car.
+80348	Okay, I got your back.
+80349	Don't, you fuckin psycho!
+80350	Go find a new owner, boy! Pick one with a fuckin' brain this time!
+80351	Hey, pull over, I'm getting the fuck outta here!
+80352	Shit, no, no, no... go around, go around. To the fence. They always got someone watching this side!
+80353	Um... why are you in my car?
+80354	Yeah, I stopped by once. They got it back up and running quick.
+80355	Hey, sorry your situation's fucked up, can you get out of my car now?
+80356	Ooh! Ouch!
+80357	Alright. Here we go. This is it. You ready? Come on.
+80358	You high or something? Why we going so slow?
+80359	Fuck! Stop! Please!
+80360	Oh my God, oops! Careful, Rollsy! Good boy!
+80361	Hey, they got guns or drugs or whatever, but it's yours if you want it.
+80362	Damn, okay, you are ready. Let's go.
+80363	Feel like that's a low bar round here, but I'll take it.
+80364	This fuckin' sucks, man....
+80365	Come on, I don't want to get seen. Drive.
+80366	Can you keep it moving? I'm not trying to see any old friends over here.
+80367	Then you know what kind of people we're dealing with...
+80368	Fair enough, I guess. Alright. Thanks for the ride. Wish me luck.
+80369	Okay, look. The plan is, sneak into the garage, bust my baby out, and hope they're too busy with their fuckin' pills to notice. Simple.
+80370	Holy shit, really? Look, I-I just need a ride to a garage, it's right off Highway Nine on Glenwood Avenue.
+80371	Shit! Cops. This is only gonna make this worse. You think you can lose them?
+80372	Ay, yo! This dead bitch yours?
+80373	The quietest spot's right over by the dirt trail, c'mon, we're real close.
+80374	Hope things get better for you.
+80375	Yeah, I think I've run into them. Why are they after you?
+80376	~sl:0:2.05~You ever heard of Dru Kolt?~sl:0.47~He's kinda like the king fuckhead of the junkie army we got makin' life suck shit around here.
+80377	He's fuckin dead... You just sat there... Fuck...
+80378	Hop on up. Good boy. Sweet little baby! Hey, not bad, huh? Nice ride. Let's get the fuck out of here, Rollsy.
+80379	So, what's it gonna be? You gonna help me out or tell me to fuck off?
+80380	Uh-huh, right?
+80381	Can we keep moving? Not trying to get recognized out here.
+80382	Aw, shit... goddammit.
+80383	Damn... Harper...
+80384	Whoa, shit, hey, don't stop here, don't stop. That whole hotel is one big trap house.
+80385	“Kolt and fuckin' Associates.”
+80386	Come fucking get her!
+80387	Scott used to have to keep watch here when they got shipments in. Mostly just keepin' an eye on the other guys...
+80388	Yeah, yeah, I'm acquainted. How'd you piss those guys off?

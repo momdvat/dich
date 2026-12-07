@@ -1,0 +1,245 @@
+# GTA6 VIET HOA | phan final_p0709 | 241 dong | id 420985-421225
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 241 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0709_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+420985	You don't have enough money to rent this vehicle.
+420986	I'm waiting outside by the docks.
+420987	Strength exercises, like weight training and pull-ups, improve your ~b~health~b~ and build ~b~muscle~b~.~n~~n~Stay consistent and hit the gym during your ~b~workout window~b~. If you miss a window, or don't complete a full workout, you'll lose your gains.~n~~n~After a successful workout, make sure to eat some ~b~protein~b~ and ~b~rest up~b~.~n~~n~Eating and being well-rested before a workout will also help with performance. If you're ~b~tired~b~, it will impact your stamina recovery.
+420988	Abismo Key State Park
+420989	@Rochellesohorny
+420990	Reggie - if you're reading this that means you're out. Enjoy that fresh air, brother!~n~You did the time and kept your mouth shut - so here's your cut of the Gonzales bust, as promised.~n~Come find me - you know where to look.~n~I'll be the one drinking Mai Tais and getting his dick sucked HA HA HA!
+420991	Blazer
+420992	Rob the garage safe
+420993	Kolt & Associates use this bowling alley for manufacturing pills from fentanyl shipments they receive.
+420994	*You're working Sunday.
+420995	I'll get to it
+420996	YOU TALK WELL
+420997	JONAH CLEMMONS~n~~n~LOS SANTOS CORKERS~n~AVG | .268~n~HR | 13~n~RBI | 41~n~SB | 2~n~~n~LF 35~n~OFFICIAL PARTNERS OF PBL | STAKS
+420998	Light On
+420999	Wheel 296 - La Perle
+421000	Hey, think I'm starting to feel normal again. Wanna head back? Figured we check out what's on this flash drive and see what it's got on it.
+421001	The intensity of light streaks.
+421002	[♪ upbeat music ♪]
+421003	Y Relax Spa
+421004	If your vehicle takes enough damage, it will be destroyed and undrivable.~n~~n~If this happens to your personal vehicle it can be recovered. Unowned vehicles can't be recovered and are permanently destroyed.~n~~n~You can call Joey from your Contacts ~BLIP_APP_CONTACTS~ to have your vehicle repaired or delivered.~n~~n~~b~Tip:~b~ If your vehicle lands on its side or roof, approach it and hold ~INPUT_SHOVE~ to try and shove it back onto its wheels.
+421005	AVOID ROAD RAGE - SMOKE CRIPPY
+421006	Clothing stores will offer different options for Jason and Lucia. Try visiting a store as each of them to see what's on offer.~n~~n~The different clothing stores you've discovered are categorized in the ~b~map index~b~, ranging from thrift to formalwear.~n~~n~~b~Tip:~b~ Any new clothing you purchase will be added to Jason or Lucia's wardrobe ~BLIP_AMBIENT_WARDROBE~
+421007	Goodnight
+421008	103~n~~n~With one universe-ending crisis averted, you are free to devote your attention to the other four.~n~~n~Which will you choose to resolve next:~n~The rapidly expanding lube nebula in Quadrant 4~n~Turn to 287~n~The rise of Farnaxian raiders in Quadrant 2~n~Turn to 181~n~The lack of objectivity in Quadrant 14~n~Turn to 34~n~Your own feelings of picturesque sadness and lingering trauma from your loving childhood~n~Turn to 188
+421009	@DeDreNells
+421010	Stay up! I'm headed back! Xo.
+421011	Check in regularly
+421012	Custom pistol with a stellar-themed design. Found in a hidden ecstasy lab in Ocean Beach.
+421013	You lost Jason.
+421014	VCRE Retail Space
+421015	@ANNA_MAGLIANO
+421016	A warehouse in Ambrosia used by Final Chapter as a distribution center for cocaine. Drugs are kept on site.
+421017	Xero Gas - Tequesta
+421018	STAKS LEGACY~n~COLLECTORS EDITION~n~~n~FRANKLIN TURNER~n~LOS SANTOS CORKERS
+421019	Move through a series of residential villas, taking out targets as you go. Finish with the highest possible time remaining.
+421020	Meet at Randy's ~BLIP_~1~~
+421021	WEB HOME
+421022	Stylish dessert counter serving ice cream, shakes, and donuts to go.
+421023	Chia Tay Trong Mua
+421024	Kenton runs diving tours from his shop in Key Lento. He'll pay a finder's fee for any treasure found on the ocean floor, plus a bonus if he finds the right buyer.
+421025	Penguin pandemonium in Liberty City
+421026	Whip
+421027	@WASTELAND_OFFROAD
+421028	Stockyard
+421029	Barnyard Blue showrunners receive federal contract to create police training video
+421030	Requires compatible forend
+421031	They didn't mention anything?
+421032	Try to play a few holes, but watch out for course security.
+421033	Cell Phone Zone
+421034	Been busy, huh? Nice drop. Left you your cut.
+421035	Hell yeah! I got the location I'll head over soon. I'll hit your BuckMe with the payment. Try not to bag any other big ones for a bit. Give me some time to get this one processed.
+421036	Lucia is waiting for Dunk to call her when he has a line on painkillers.
+421037	Safe code: 80085
+421038	Hunting - Intermediate
+421039	~BLIP_PICKER_JASON~ Change
+421040	@AliciaBnks
+421041	Valdemar on the River Parking South
+421042	POUNDERS~n~~n~GRANIAN BEACH~n~LOS SANTOS POUNDERS~n~TCK | 29~n~INT | 0~n~SCK | 0~n~TD | 0~n~POSITION: S~n~NUMBER: 16~n~~n~OFFICIAL PARTNERS OF AFF | PRIMO
+421043	Hair & Makeup
+421044	Sniper rifle used for assassinations by the FIB. Discovered on the roof of a luxury hotel in Washington Beach.
+421045	Sexyy Red's Cavalcade XL
+421046	Drop stash bags in the goon's trunk ~BLIP_STYLE_FENCE_SUMMON~ to sell to Tyrone. A cut will be taken for delivery.
+421047	Prosperity St
+421048	SW 1st St
+421049	Browse the ~o~store~s~
+421050	@PhotoPheope34289
+421051	Location
+421052	Got a few things to take care of right now, but will get searching later.
+421053	Fashionable rooftop bar at Ocean View Hotel serving cocktails and other drinks.
+421054	American Shorthair
+421055	Pass Football
+421056	Yeah it got kinda weird. Let's never go to Cleave's crab shack
+421057	Arrow Gas - VCIA
+421058	8th Floor
+421059	Fucking psycho! You'll never work in this town again!
+421060	Press ~INPUT_OPEN_WHEEL_MENU~ to close your loadout
+421061	Def bigger than 6lbs! Your move Hampton!
+421062	Vintage Mod Shop
+421063	Cal good for this?
+421064	Sacred Cow
+421065	Gellhorn Motorsports Park
+421066	@sha_neigh_neigh
+421067	Hand held in a rock sign
+421068	Faded Glory
+421069	Catch 4 different species of fish in under 6 minutes.
+421070	@Betty_the_Nudist
+421071	Don't like to say it but I got a good feeling about working with you two. Think you kids will do ok.
+421072	Jump Shots
+421073	So Vanessa, the girl who used to live in our place. I found a cute car some guy left in a lock-up for her. Why don't you leave me nice surprises? ~BLIP_EMOJI_HEART_BROKEN_STATIC~
+421074	Please, u know me.
+421075	Lol fuck! If Dorean wasn't on my ass about my tab I'd be there. Take a shot for me. Or pay my tab ~BLIP_EMOJI_MISCHIEVOUS~
+421076	Manage Loadout
+421077	You never make time for us ~BLIP_EMOJI_CRY~~BLIP_EMOJI_JOY~
+421078	@IanPutts335
+421079	Shoot a Promo
+421080	thanks again for everything guys. btw if you're wonderin who to hit next: the bikers from the bar are in a gang called final chapter. they run all kinds of shit through their bar in ambrosia - think it's called the 'Thirsty Wolf?' idk, just a suggestion.
+421081	Why you leave? That she caught me off guard.
+421082	@jerryspice
+421083	JuiceLoose legally more loose than juice
+421084	Modded Bravado Gauntlet Hellfire with a custom livery, kept at an Ambrosia garage by the Final Chapter.
+421085	i feel like I can still taste it ~BLIP_EMOJI_SWEARING~
+421086	 ~1~m ~2~
+421087	By Bryan Langford~n~~n~Zanda Burg is no ordinary Vice City DJ. Since building their fortune designing products for iFruit, the Swedish American polyglot has made waves in avant garde streetwear, genome hacking, intergalactic theme parks, and whatever the non-binary version of the manosphere is.~n~~n~And today, Burg is adding another feather to their hat: AI DJing. "How many songs can one human brain possibly remember?" Burg recently asked an investor roundtable in the Arts District. "200 songs? 700? Well, in the time it takes a human DJ to say, 'hit the track," an AI can quantify the artistic merit of hundreds of thousands of records."~n~~n~Using a proprietary algorithm, Burg schematizes and indexes the club's vibe, matching the party's Qualitative Energy Projection (X) to a given track's Rhythm Potentiality (Y).~n~~n~"From our domination over the natural world, to the proliferation of atomic weaponry, if human progress has taught us one thing, it's that machine technology is always an improvement," intones Burg. "As LLMs continue their glorious takeover of our work life and intimate relationships, it's about time AI claimed dominion of the final frontier: the Vice City dance floor."
+421088	A dying pilot suggested there may be something worth stealing from a hangar in Ambrosia.
+421089	Heading to the gym.
+421090	Modified Canis Kamacho with a unique finish. Stored in a Balsero warehouse by some arms dealers.
+421091	Rialto Cswy - K
+421092	@bowbowdwn
+421093	For sure. The little we can do will eventually add up over time
+421094	Besito
+421095	Ziggy's Auto Shop
+421096	Missing you mami.
+421097	By Rusty Travers~n~~n~Leonida is a state divided over its prisoner early release scheme. While panicked residents in the wealthy city of Capri have asked the American army to step in, street parties are being planned in Port Gellhorn and Hamlet to welcome ex-convicts back to the bosom of their families and criminal colleagues.~n~~n~Police said they are keeping a close eye on the situation, with Mariana County officer Tracey Crabb telling The Leonida Journal that the last thing the police wanted was an excuse to apprehend the criminals with lethal force. She then drew her sidearm and spun it in an incredible show of gunplay.
+421098	Ambrosia, by the water.
+421099	Yooo, Wyman just finished the car. When you two are ready meet us at mud park. I'll tell you the what's up when you get here.
+421100	YO! who tf took my catalytic converter?!
+421101	Wait for your group to lose the cops
+421102	Heya handsome
+421103	What did I tell you! La bella Camila told Captain Méndez and NOOSE and everyone else to stay the fuck away from you and just like that you are free!
+421104	Your Account
+421105	What are we debating?
+421106	Star Stalk
+421107	Frontier Golf 9 Holes
+421108	Red Hot Hustler
+421109	Enable Tight Turning
+421110	Bizarre and highly belligerent boar with a unique coat and exceptionally long mane. Its broken tusks can still be lethal.
+421111	Black Vulture
+421112	Time Driven
+421113	Not really looking for the publicity right now, but thanks for the bike.
+421114	Shoreline Tavern
+421115	'64 Declasse Mamba GT
+421116	Power Station North
+421117	Butternut Rd
+421118	Waste Transfer Services Lake
+421119	Oh only 500k? pfft
+421120	You wanna hangout
+421121	93~n~~n~"Strewth, have a squiz at that," the mysterious and sexy nomad says, circling around your Deviant. "Lifted suspension... Duel fuel tanks... all-terrain chassis... she's a little ripper." And so are you, you think.~n~~n~Do you:~n~Ask about her mysterious sexiness~n~Turn to 108~n~Ask "D'you wanna root?"~n~Turn to 125
+421122	~1b~ No vehicle to sell
+421123	@BootLicks
+421124	Applies a pixelated filter.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_DOWN~
+421125	Megamundo
+421126	I dunno I guess I have a gift. If you see the places in those photos let me know. Kinda wanna know what's there.
+421127	Items Found
+421128	@new_llob
+421129	Corner restaurant serving authentic Cuban meals and drinks.
+421130	@xxxxxchribfkewg7467
+421131	Saloon - Beginner
+421132	Acai Dreams VIP Bar
+421133	The ~b~Guardia Brothers~b~ use the Saber Shipping yard to move cocaine.
+421134	Tech Point
+421135	Treasure Hunter - Rivals
+421136	Moses Watkins, Jason, Lucia
+421137	You can now deposit cash into ~b~BuckMe~b~ at an ATM ~BLIP_AMBIENT_ATM~ instead of using your stash.
+421138	3-Star Wanted Levels Evaded
+421139	@richardchristian
+421140	Did you miss me?
+421141	NW 12th Ave
+421142	POWER
+421143	Pool - Zotico's
+421144	Tracker Avoided ~BLIP_EMOJI_TEMPERAMENT_POSITIVE~
+421145	Peekhole
+421146	Stealth Sniping
+421147	Custom '65 Dundreary Chino found at a luxury resort by Lake Tallaloko. Modified for privacy and protection.
+421148	Elven Queen Youga
+421149	Gotcha
+421150	Courses
+421151	LTD Gas - Hamlet
+421152	Room Service
+421153	@marizah.adi2
+421154	Dirt Track Trial
+421155	Clear Objective
+421156	Geographies of Trash - Buckets
+421157	Meet Randy
+421158	Steal the Pegassi Infernus from the Crosstown Police Station parking lot.
+421159	Gangs temporarily cease operations after being attacked ~1b~
+421160	La Perle Docks
+421161	Anyone else feel like that's suspicious?
+421162	Pink Deck Bar
+421163	Abismo Key Carcass
+421164	Detached
+421165	Same. Called a couple times no response. I say we pay the motherfucker a visit.
+421166	You've found a ~b~standout vehicle~b~. Some of its parts may be unique and can't be reapplied if modified.
+421167	Get back on the ~o~train~s~
+421168	Emerald Sweets
+421169	How are those '67 Transgressor shells coming?
+421170	Tracking Animals
+421171	Jason and Lucia's relationship will suffer ~BLIP_EMOJI_RELATIONSHIP_INC_NEGATIVE_STATIC~ if you neglect or mistreat your partner.~n~~n~~b~Ignoring~b~ your partner's calls and messages, spending lots of time ~b~apart~b~, or ~b~abandoning~b~ them while traveling together can all drive a wedge between you and hurt your relationship.~n~~n~~b~Tip:~b~ Even small acts of affection and consideration can add up over time to improve a relationship.
+421172	Clean ride
+421173	december
+421174	Looks like we're good on '64 Mamba GTs. Lemme finish this '67 Transgressor then I'll hop on that.
+421175	Jan
+421176	Snacks
+421177	Took down the lab at the trailer park you guys were talking about.
+421178	Lock Call Out
+421179	Rank ~1~: ~2~
+421180	@AidensMommy211
+421181	Poolside bar at the Doigt d'Or hotel serving beer, cocktails, and other drinks.
+421182	Disgraced worker demands to be uncanceled
+421183	Linda has increased the money you owe her ~1b~ for the room.
+421184	Hand making OK sign
+421185	Hotel gym with strength and cardio equipment.
+421186	@charlesblunder
+421187	Prisoners
+421188	Keep an eye on the bachelor party while searching Kenton's dive spot for treasure.
+421189	(Optional) Return Andy's call
+421190	Stop fucking around come back and get me!
+421191	This is a Free Call From...
+421192	my legs weigh a thousand pounds.
+421193	Vulture
+421194	When I do you better pick up.
+421195	Pfister Comet S2
+421196	@Real_American_Freddy720
+421197	@Andre_Howell
+421198	Vice City Gun & Pawn
+421199	~d~Get off my horse!~d~
+421200	Custom '67 Vapid Dominator Buggy, lifted and modded by Wyman for competition at the mud club. Ultimate Edition reward.
+421201	North Isla Maldia
+421202	I'm all good, don't worry
+421203	Gang Discovered
+421204	 ~1~m  ~2~
+421205	Yeah I haven't forgotten.
+421206	Grimacing face
+421207	omw see you boys in a bit.
+421208	Learn to type lol
+421209	@hilary_fluff
+421210	Hoist/Lower Rope
+421211	Farmers Walk
+421212	Owned Mods
+421213	BuckMe is an online banking app used to manage and save your money. You can view transactions and make and receive payments.~n~~n~BuckMe accounts will upgrade over time. Upgraded accounts come with increased balance limits, special perks, and lower fees.~n~~n~~b~Tip:~b~ If you ever hit your BuckMe balance limit, incoming payments will remain pending until there is space for the full deposit.
+421214	A range depicting a zombie apocalypse.
+421215	Dynamix Fitness
+421216	AYOKUNUMI KASIMU~n~~n~VICE CITY CLUB DE FÚTBOL~n~GP | 93~n~G | 11~n~A | 20~n~SHT | 47~n~~n~MD 27~n~OFFICIAL PARTNERS OF ASS | STAKS
+421217	~1~ And you?
+421218	~BLIP_STYLE_SAFEHOUSE_MISSION_OPTIONAL~ 2nd Floor
+421219	4-Star Wanted Level Failures
+421220	Hey, I found some treasure – think your friend Kenton would be interested?
+421221	Station parking lot code is 5270. Good luck.
+421222	Last stop: The American Frontier
+421223	Whats taking so long??
+421224	Equipping this item will unequip your ~1~.
+421225	Meet with the Dodos Contact

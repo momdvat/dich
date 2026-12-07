@@ -1,0 +1,209 @@
+# GTA6 VIET HOA | phan final_p0669 | 205 dong | id 413453-413657
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 205 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0669_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+413453	23~n~~n~You're lying on your pink quilted bedspread, reading fashion magazines and having a quick flick over your crush Chett Manly's yearbook photo. Suddenly, the phone rings. You answer, twirling the cord flirtily, and are met with silence. Just as you're about to hang up, a deep ominous voice calls you a dirty girl for polishing the pearl and says that skanks can't be prom queen.~n~~n~Do you:~n~Repeatedly ask "Who is this?!"~n~Turn to 95~n~Hang up and continue downstairs DJing with a newfound sense of defiance and empowerment~n~Turn to 145
+413454	Restrained ~BLIP_EMOJI_TEMPERAMENT_POSITIVE~
+413455	Are you coming??
+413456	Rugged vehicles designed to handle rough terrain.
+413457	Witness
+413458	Investigate Hotel
+413459	Jack Sheepe
+413460	~BLIP_CASH|COLOR_STORE_FENCE_DELIVERY~ Stash Box
+413461	Using every ounce of strength, she threw the door slowly open and gasped in shock. The sweaty tangle of bodies before her reminded Sheila of a cottonmouth snake ensnaring a pale field vole. It was an almost unbearably arousing image.~n~"Sheila," panted Andrew, extracting himself from Alejandro's coiling embrace, flushing with embarrassment and a suddenly awakened passion for exhibitionism. "It's not what it looks like!"~n~And before Sheila knew what she was saying, the words "That's a shame" had left her mouth...
+413462	God damn it Jay. If you find any other product take it to one of my lockups.
+413463	Forgot to mention, there's a tower on NW 1st St that's being renovated. You can use the elevator through the construction site that goes to the roof.
+413464	Thrillbilly Mud Club BBQ Tent
+413465	Oh cool, thanks.
+413466	Just walking away from your duties, huh? Well congratulations, you just threw away your DacityCoin fortune. AudaCity doesn't need you.
+413467	The hard drive deal is being finalized. Use the time to tie up loose ends, or move ahead with Abe's offer.
+413468	Ever Been Stolen?
+413469	@DickDweeb
+413470	Seven Lake
+413471	Long Loop
+413472	Pick Up a Gun
+413473	@MiaCaminos
+413474	SW 3rd St - B
+413475	@fynechynawyne00
+413476	Y Hotel Fitness Club
+413477	The world is going under... down under... Welcome to post-apocalyptic Australia — a place far more deadly than post-apocalyptic anywhere else, where cannibalistic mutant bogans rove the outback, where people fight and die over a slab of Jakey's, and where the only thing preventing the last remnants of civilization from collapsing into complete oblivion is a souped-up, tricked-out and super-charged 1970s Deviant that's been with you to hell and back.~n~It's time to get in the driver's seat of your own adventure. Take the wheel of your own destiny. Will you help some photogenic orphans find some non-irradiated food, or install a wicked new set of wheel arch flares instead? Do you save the insanely hot, half-clothed survivors crying out to be rescued, or ensure optimum combustion air intake by rigging an awesome shaker hood scoop?~n~Turn to p. 1 to switch gears, buckle up, floor the gas. Doomsday's about to get totaled.~n~~n~"If this is what the end of days is going to look like, then call me an accelerationist and let's drive headfirst into apocalypse!" — George Hamilton, Editor of Drive Shaft~n~~n~"A literary DUI... tonal whiplash... narrative pile-up... no survivors... made me long for the apocalypse..." Parker McLure, The Liberty City Literary Review~n~~n~"Move over, Put Another Pimp on the Barbie... we have a new contender for best Outback-set Armageddon thriller." Loren Meadows, Vice City Inquirer~n~~n~PICK YOUR PATH: SURVIVAL
+413478	@cock.o.clock
+413479	Reveal Pin
+413480	The Rottweiler is the Doberman's beefier cousin, sharing its black and tan coloration but sacrificing elegance and athleticism for power and muscle. A popular guard dog, for obvious reasons.
+413481	Money received! I'm outta the scrapyard so it's waiting outside for you.
+413482	High Tide Hotel
+413483	~b~Hiding~b~ from the cops can be your best bet. Your player arrow will change color if you're hidden ~BLIP_STYLE_PLAYER_STEALTH~ or if the cops know your location ~BLIP_STYLE_PLAYER_VISIBLE~~n~~n~Use your environment. Climb ladders and slip through unlocked doors. In rural areas, look for woodland and bushes. When in a stationary vehicle, hold ~INPUT_VEH_DUCK~ to duck down and hide.~n~~n~~b~Tip:~b~ K9 units will track you relentlessly. If they're called in, keep moving or they'll hunt you down.
+413484	Mezzasega Espresso - Tequesta
+413485	Call Vehicle
+413486	Scoped revolver stolen from the Kingfishers at a camp in Pelican Valley. Comes with a unique swamp camo finish.
+413487	Lol.
+413488	Interstate Ambulance
+413489	By Kelsey Bobbitt~n~~n~Leonida has seen many fashionable areas come and go, from the faded glory of Waning Sands to the streets of Hamlet, where elderly residents can often be heard complaining the English language is a distant memory.~n~~n~Yet there is one destination that has never lost its charm and allure – Capri. And while the town may have an ambivalent relationship with its state – a recent secession campaign was blocked by Camila Fuentes – many Leonidans can't get enough of this idyllic community. In fact, they say they're hooked on a habit more addictive and expensive than cocaine, which some call "the Capri Craving". For others, it goes by its more traditional name: "antiquing" – and tourists and locals alike are desperate for their vintage fix.~n~~n~Among the well-to-do and the even weller-to-do, you can find several experts in Les Beaux Arts. These professional connoisseurs are part of a scene that caters to every flavor of antiquing addict, be they old money or new.~n~~n~While establishments such as Evelyn Andrews Antiques and Collectibles have built an enviable reputation, two individuals dominate the scene – Daniel Dante of D Dante Antiques (pictured, left) and Justin Spittash of Mulberry Antiques. Both hail from the ancient foggy shores of England. What is it about the British accent that makes us Americans so eager to part with our money? Is it their incredible range of knowledge? Or is it that confident superiority combined with bad breath?~n~~n~One thing's for sure, if you're getting antique withdrawal symptoms and have a spare million knocking around, then high-tail it down to Capri. You'll soon be running your trembling fingers over a Victorian soap dish that may have been used by royalty, or a must-have 16th century milking stool. It's the only known cure for the "Capri Craving".
+413490	Technical difficulties plague iSuppository and more
+413491	C. Palms Condos
+413492	Angle
+413493	Think there was an accident. Be there soon!
+413494	You're not an easy man to find, Jason! Luckily I still have some connections at Lifeinvader that let me use their friend finder facial tracking tech! The AudaCity team was so impressed by your aptitude and willingness to engage with risk at the founder presale bike jump, we wanted to invite you into the blockchain revolution. Will you join us?
+413495	Call me!!!!!
+413496	Fencing
+413497	That's cool, I get it. Let us know.
+413498	Tureaud Block Company
+413499	Yo Juice, real pimp shit, wassup with you bby? You dig what I'm saying? Holla at ya boy!
+413500	Named for the tiny flash of red on the sides of its black-capped head, the red-cockaded woodpecker can be seen across Leonida, and makes its home in large trees.
+413501	53rd Floor
+413502	LIONEL TABER~n~LOS SANTOS POUNDERS~n~~n~POUNDERS~n~DT | 66~n~~n~PRIMO
+413503	Black Route
+413504	[clicking, door unlocks]
+413505	Tennis Court
+413506	Saber Shipping Yard
+413507	Wetness Density
+413508	You've unlocked the Coal Roll emission effect for selected vehicles at Wasteland Off-Road ~BLIP_STYLE_STORE_CAR_OFFRD~
+413509	@40sNothin
+413510	Vinewood Beach
+413511	~1b~ Sell Narcotics (+~2$~)
+413512	???. You dead or something? Give me a call. People been asking questions.
+413513	Fornicator
+413514	Curiosities Scanned
+413515	Rescue Andrés and Petra's son, Rafa, from FAP.
+413516	Brown Rat
+413517	Randy's showroom in Vice City.
+413518	A teal card featuring the official badge for Vice City Club de Fútbol.
+413519	@PussyQueen
+413520	All key valuables found
+413521	Rafa's Kidnapping
+413522	Stash stolen goods at one of Brian's lockups to receive a cash payment from him.
+413523	Safehouse
+413524	Delights Cabaret has locked up due to a disturbance. Come back when things cool down.
+413525	Unique Crocodile
+413526	@auda_city
+413527	Aurum Condos
+413528	If you're wasted or busted by the cops, you'll lose your ~b~pocket cash ~BLIP_STYLE_CASH_TYPE_POCKET~~b~ plus a small BuckMe maintenance fee ~BLIP_APP_PAYMENT~ You'll also lose any unowned weapons, and stash bags you were carrying will most likely be lost.~n~~n~Recover owned weapons from the trunk of your personal vehicle ~BLIP_STYLE_PERSONAL_VEHICLE~ or from an Ammu-Nation weapon locker ~BLIP_STYLE_PERSON_WEAPON_LOCKER~~n~~n~To lessen the risk of losing cash, deposit it at an ATM ~BLIP_AMBIENT_ATM~~n~~n~~b~Tip:~b~ Stash bags in your trunk ~BLIP_STYLE_PERSONAL_VEHICLE_STASH_BAG~ may be lost if you don't escape the cops after hitting a location.
+413529	@good_vibes
+413530	Shit, I lost you.
+413531	Plant Explosives
+413532	Hamlet Thrift
+413533	A tropical yellow fish easily identified by its electric blue stripes, the bluestriped grunt can be found in warmer waters to the south of Leonida.
+413534	Steal the custom vehicle
+413535	[soft bang]
+413536	Return to Kirk
+413537	The Clarissa Hotel North
+413538	Search the storage unit for all the unique valuables.
+413539	@DebbieBrown
+413540	Check the map index ~INPUT_MAP~ for tasks and things to do.
+413541	Empty Checkbox
+413542	Help Andrea
+413543	The young, hot and horny have reclaimed swinging — and it's happening right here in the USA. Gone are the days of suburban driveways, upturned pineapples and station wagon keys in a bowl. Thanks to the Calique hotel's strict "Hot People Only" policy, Vice Beach's premiere new rooftop club is making waves right across the scene. So, we hired a sexually attractive intern to see what all the fuss was about. Having passed the compulsory age, hygiene, BMI and facial symmetry checks, signed the "Zero Gooning Tolerance" contract, submitted proof of his net worth, aced the low-IQ test and demonstrated his ability to use the word "bro" at least twice per sentence, he took up permanent residence at the Calique and never reported back. We'd say that was a glowing review!
+413544	@TouchedGrass
+413545	Hole 16 - Graveyard Shift
+413546	@NinaDoveLove
+413547	Martha's Vamos
+413548	NW 26th St
+413549	Follow Kirk through the swamp as he searches for Mr. Mangrove, the mysterious skunk ape.
+413550	Red car
+413551	Let me see what I can do. I'll need to grab one first.
+413552	A pink legacy card featuring Emma Croydon, a soccer player for Vice City Club de Fútbol.
+413553	Rialto Cswy - J
+413554	Large pawn shop with traded-in jewelry. Also buys collectibles, like ~b~cards~b~, ~b~doubloons~b~, and ~b~meteorites~b~.
+413555	You coming back? We should check the place out together
+413556	With D at the Y.
+413557	@hatibaby
+413558	Fly out to the buyers and drop off their packages.
+413559	Oops. Guess I'll keep an eye out for any effigies.
+413560	~b~Tip:~b~ Check the Brief ~INPUT_MAP~ for any dialogue, help text, or objective text you've missed.
+413561	Paint Wall
+413562	~BLIP_STYLE_HEAT_OUTFIT~ Outfit Known
+413563	More files than expected in the saved game folder for this profile.
+413564	Hey, new merch in Capri.
+413565	Hoffman Observatory
+413566	Fix Up the House
+413567	Black Fox
+413568	I know you didn't get caught cuz that would be on the news.
+413569	Score at 100 different basketball hoops
+413570	Adult American Alligator
+413571	Meet the billionaire using AI to disrupt Vice City nightlife
+413572	@darksodadaddy
+413573	Spadefish Spot
+413574	Not cool. The conditions of your parole prohibit working at any venue with a license to serve alcohol. Your petition has been denied.
+413575	Not for nothing.
+413576	Yo I'm in Grassrivers tracking a package for Donnie. Had to deal with some Kingfishers
+413577	What's in the Bag?
+413578	~COLOR_METER_FILL_VEHICLE_LOW~~1~ failed
+413579	Seriously though, what's going on?
+413580	@ResidentGarbage
+413581	Dre'Quan needs a hand preparing for the Real Dimez' launch party. Meet him at Club VYB.
+413582	Animal Crackers - Grayson
+413583	Don't bother coming. I'm checking out. These idiots don't have a lot going on anyway
+413584	Raul's Next Job
+413585	Fuzzard Drain Canal Railroad West
+413586	Fin & Farm Bar
+413587	Be there in 10
+413588	Giorgio's Alvino V1
+413589	~BLIP_OBJECTIVE|COLOR_MISSION_STORY~ Diamond Ring
+413590	The courier will collect ~b~stolen goods~b~ for Tyrone, taking just a small cut for delivery.
+413591	Yasmani wants you to search a series of jewelry stores in the shopping mall at Waning Sands.
+413592	KANJI
+413593	Vice Gardens Plaza
+413594	@MannyHan38
+413595	Suggested Fence
+413596	Danny, Jason, Lucia
+413597	@thiccmeditator on snapmatic. She knows her shit.
+413598	Juliette
+413599	Strip Club
+413600	MARIO RUGAMA~n~LIBERTY CITY SWINGERS~n~AVG | .324~n~HR | 15~n~RBI | 53~n~SB | 2~n~~n~LF 14~n~OFFICIAL PARTNERS OF PBL | STAKS
+413601	Washed Ashore Souvenirs
+413602	Educated Woman
+413603	Wait at the Cafe
+413604	Tires 262 - Crosstown
+413605	You've unlocked a new tattoo style available at any tattoo parlor.
+413606	Got turned around. Where you at?
+413607	@Benny_bespending
+413608	Miss Caminos – I received a complaint about your behavior toward a member of the public during yesterday's shift.
+413609	Got to keep his interest, right? ;)
+413610	Discovered ~1~
+413611	Salton Overpass
+413612	Guns
+413613	That's a souvenir from little cuba comemierda.
+413614	Found one. Looks taken care of.
+413615	Ride in Decor District.
+413616	Left you something
+413617	'77 BF Bandito sponsored by Patriot Beer. Found outside a home at Wild Hog Point.
+413618	[police sirens]
+413619	[doors clank]
+413620	Ol'
+413621	Emergency Vehicles
+413622	You can't enter a mod shop while towing another vehicle.
+413623	You heard of VYB, right?
+413624	Shirley's Penumbra
+413625	Eye-catching custom shotgun with a unique livery, stolen from a Final Chapter meth operation near Bellville.
+413626	Hoops Scored At
+413627	See you later
+413628	Lucia will appreciate some repairs
+413629	@PoliticalLance448
+413630	'92 Willard Grouse given a new lease of life in demolition derbies. Found modified and reinforced at a gas station in Moreau.
+413631	@TinyTackle5
+413632	Wrecked Sailing Ship
+413633	Raina's Mesa
+413634	Kalaga Reservoir
+413635	the crew members
+413636	An orange base card featuring Vaccerine, a hero from the ED Comics Universe.
+413637	Split Up & Take ~BLIP_~1~~
+413638	Hog Stars
+413639	@sus55man
+413640	Media Player
+413641	Discuss Plan
+413642	Search the ~COLOR_MISSION_SIDE~gas station~s~ for the crystal
+413643	OMW trying to get a ride
+413644	Yasmani will only buy this blammer in person. Take it to his smoke shop.
+413645	Actually gotta do something. See you at home.
+413646	Mario Rugama
+413647	Cafe Orquídea
+413648	Cash moneyyy baybeeeeee
+413649	thanks vic. see u around?
+413650	IAA's Friends of Freedom
+413651	View Trajectory
+413652	VCIA Concourse
+413653	Paper Boys
+413654	Griffin - 3-Point Range - Advanced Challenge
+413655	DUKE KING~n~LIBERTY CITY SWINGERS~n~AVG | .299~n~HR | 5~n~RBI | 59~n~SB | 3~n~~n~RF 17~n~OFFICIAL PARTNERS OF PBL | STAKS
+413656	Unless u think it'd confuse him? He's not gonna remember me...
+413657	Any games you save will be shown here.

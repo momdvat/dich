@@ -1,0 +1,326 @@
+# GTA6 VIET HOA | phan story_p0490 | 322 dong | id 156609-156930
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 322 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0490_ban_dich.tsv
+# --- nhom 0xdb0263ad9ec85a83 ---
+156609	~sl:0.59~I fucked up!
+156610	Karim, right, right. Forgot about that.
+156611	I- I'll be there. Ciao.
+156612	Karim is sending you the second ping now. Don't lose momentum.
+156613	Ah. Not too bad!
+156614	Go check.
+156615	Got it. Huevo between Thompson and Atlantic. Ocean Beach.
+156616	~t~~sl:0:0.61~In Spanish: Shit.~sl:0~You fucking kidding me? Lose the heat!
+156617	Okay, time to go.
+156618	~t~~sl:0:1.39~Fuckin' bloodbath.~sl:0:0.89~In Spanish: Shit.~sl:0.1~You guys.
+156619	They're cleared out! Let's go!
+156620	~sl:0:2.72~Okay, Lucia. Now I know why you got caught last time.~sl:0.34~We're done. You're obviously not ready for this.
+156621	turn over some Fleecas?
+156622	Hey! Come in, come in. It's the blue door by the ladder.
+156623	Yeah, but less money though.
+156624	Give 'em hell.
+156625	That's your cue to leave, boys and girls. Let's go!
+156626	More tests.
+156627	Yeah, yeah. Sometimes you need a scalpel, sometimes you need a hammer.
+156628	Come, watch something.
+156629	~sl:0:1.81~He's gonna need us, trust me.~sl:0.65~Yeah, fuck, let's get back to the apartment, huh?
+156630	Try something! See what happens!
+156631	Perfect. Thanks.
+156632	Move it, Lu.
+156633	See that! Check yourself, bitch!
+156634	~sl:0:3.47~You two gotta get a, a lot better at following instructions,~sl:0.16~or we got a problem.
+156635	Karim will be on comms.
+156636	Pulling up.
+156637	Andrea, she runs the cons.~n~~m~How's it going?
+156638	Hey, Karim's got more gear for us.
+156639	Course. Just say the word.
+156640	Don't die a fuckin' hero!
+156641	We gotta go now, this is gonna get bad!
+156642	What're you doing? The money! The money!
+156643	I think that's mine.
+156644	~t~~sl:0:3.81~You forget the gear? He said to get the gear.~sl:0.1~In Spanish: Shit.
+156645	Okay, set to cut the alarm. Just make the move.
+156646	I got the crowd. Go get the cash!
+156647	I'll tell you what Karim, I'm feeling this dye pack thing you gave us.
+156648	Yeah, well thanks.
+156649	You just never know who you can trust.
+156650	That's all they got! Let's hit it.
+156651	Cleaned them out, let's go!
+156652	~t~In Spanish: You get me?
+156653	Today ain't about going in hot with fireworks.
+156654	Stop playing with 'em! Let's go!
+156655	So, uh, if you want to lose that heat you gotta lose that ride. Remember, we got a clean car at the bank for you.
+156656	What I tell you guys, piece of cake, right?
+156657	Cops are here! I'm comin' in!
+156658	We don't want these cops following us in there. Lose 'em.
+156659	~sl:0.78~Yo, chill out.
+156660	Raul said you had some gear?
+156661	So will I.
+156662	Why are you fuckin' this up? Get another car.
+156663	I've got this bottle of diablo mescal that will put some hair on your chest.
+156664	Okay, Jason. You know what? We're done. You're obviously not ready for this.
+156665	Oh. Well, you made out good!
+156666	Wait in the car. I can be in and out in no time.
+156667	Just do whatever the fuck we say!
+156668	What you don't understand about low-key?
+156669	Wow, real professional.
+156670	~t~In Spanish: Damn. This is too fucking hot, you guys!
+156671	We're supposed to stick together, Lu. I'll meet you at the next bank.
+156672	Right there, babe. On his desk.
+156673	You're the bank?~n~~m~Hmm.
+156674	How many times I'm gonna tell you?
+156675	~sl:0:1~You know,~sl:0.36~we could just take that bag and get out of town.
+156676	Listen, I'm gonna call you right back, okay?
+156677	Get ready to bounce out of there.
+156678	Anyone else? Who's next!
+156679	What we going with?
+156680	I'll tell you where to hit,
+156681	Wow, you're still pretty jacked, huh?
+156682	~sl:0.68~Piggy bank's empty. Let's move!
+156683	No, lose the cops, then we hit the bank.
+156684	They're clear. Sending the ping.
+156685	What you doing? Get the cash!
+156686	~sl:0.56~What, I don't look chill? I'm chill.
+156687	~sl:0:2.46~Okay, focus up. This next one's smaller.~sl:0:4.09~Not so much crowd control. But, more barriers to deal with.~sl:0~Get in and get out clean, and we'll head to the bigger boy.
+156688	Got it. Ocean Beach. Huevo near Jefferson.
+156689	Double dippin'. Fuck, let's go.
+156690	This better be worth it.
+156691	Remember, you're tryin' to avoid the cops.
+156692	Okay, security's back up.
+156693	That's the buzzer.
+156694	Whole different fucking game.
+156695	That's right. Karim, lay it out.
+156696	We're clear. The street's busy though.
+156697	Part of take goes to you,
+156698	Oh shit, it's getting heavy in there.
+156699	Get out, now!
+156700	That's the alarm. Time to go.
+156701	That's one way out.
+156702	Fuck it, the take's good, let's dip.
+156703	Hit it! We gotta move!
+156704	~sl:0:3.38~Okay, oye. Might be time for a new ride.~sl:0~Last thing you need are the cops waiting for you at the next fucking spot.
+156705	Wrap this up. You don't wanna be there when the alarm goes off.
+156706	Paul, right. No. No, you want to overhaul it.
+156707	~sl:0:3.34~To pull this off, we gotta keep the cops one step behind.~sl:0.05~We go in fast, take what we need, and get out.
+156708	Ha! Yeah, sure.
+156709	You calling it? We're not done.
+156710	Just one bag?
+156711	Easy! C'mon!
+156712	Karim and Andrea will gear you up.
+156713	He mentioned I'd be coming?
+156714	~t~In Spanish: Hey Felipe, take a break, okay?
+156715	Yo, chill out, okay.
+156716	Bueno, follow me. Come meet the players.~n~~m~So...
+156717	'Ey, if this dye pack thing works, gonna make it all a lot easier.
+156718	~sl:0:1.13~Grounded.
+156719	Nah, lose the cops first.
+156720	Hands up and shut up! This a robbery!
+156721	Are you trying to get heat before we get started?
+156722	How you doing on that cash?
+156723	You know, we could just take that bag and get out of town.
+156724	Yeah, on it.
+156725	Hey! Do exactly what the fuck we say. Don't give us a reason!
+156726	Upstairs. Go see Andrea and Karim.
+156727	Hand me a bag.
+156728	You gonna take these bombs, or what?
+156729	~sl:0.74~Those motherfuckers bled on me.
+156730	Jason, Lucia. Take what you got and get the hell out of there.
+156731	Fuck, they're freakin' out.
+156732	Maybe don't stand around lookin' stupid!
+156733	That's the buzzer. Let's move!
+156734	~sl:0:1.26~What the fuck are you doing?~sl:0.1:1.79~I don't have time for clowning around.~sl:0.16~You know what? I don't need this shit. You're done.
+156735	~sl:0.48:1~It's not enough?
+156736	We need to get that shit from Karim.
+156737	Hey.~n~~m~Good, thanks.
+156738	Hey, he wanted us to talk to Karim, too.
+156739	Just like that, huh?
+156740	I need operators, not blunt instruments out there.
+156741	Oh, it's not enough?
+156742	Yo, get back here! Get the cash!
+156743	the rest comes back to fund the big job.
+156744	And... security systems back up.
+156745	You want things to go smoother, you need a new vehicle. Become harder to recognize.
+156746	We taking this money “or not?”
+156747	Hey, he wanted us to talk to Karim too.
+156748	Okay. That's it. Can't have this much attention on us.
+156749	Never in doubt.
+156750	Stay focused... cash, get the cash.
+156751	~sl:0:3.57~Guess what? I don't give a fuck what you think.~sl:0.14:2.35~We are gonna do what the boss wants us to do, right?~sl:0.45~Listen, I'm gonna call you right back. Okay, got you. Bye.
+156752	Oh, it works.
+156753	Last time we robbed a bank with Raul, was a piece of cake, right?
+156754	Sorry! Let's go!
+156755	I can do this if you wait in the car. Don't wanna get on top of each other.
+156756	That's all the cash, we're heading out!
+156757	There's a large safe in the back on this one, too.
+156758	I got it handled, get the cash!
+156759	Eyes down, hands up! This a fucking robbery!
+156760	Masks on.
+156761	but it's definitely not boring.
+156762	~sl:1.08~How rude.
+156763	Car's waiting outside.
+156764	Yo, hey! The sticky bombs. On the table there.
+156765	I know you done your share of scores. Burglaries, stick-ups...
+156766	Do what we say, when we say it. We're not fucking around!
+156767	Let me get a bag.
+156768	Yeah, that's not gonna work.
+156769	Easy... get your head in the game, people.
+156770	Maybe. I want you in and out of there fast, no fuck ups, no delays.
+156771	C'mon, this shit's gonna get too heavy, we gotta move.
+156772	Okay, I got you.
+156773	C'mon, what you waitin' on? You tryin' to go back inside?
+156774	You just move in?~n~~m~Like six months ago.
+156775	Here, gimme a bag.
+156776	Hey, talk to Karim and Andrea first.
+156777	We got enough hardware for this? There's an Ammu-Nation round the corner.
+156778	So, what you thinking? Front door, or side?
+156779	Good, head upstairs.
+156780	You know, there's only one way to find out.
+156781	Where you going? Get back in here, registers!
+156782	C'mon. Hurry up.
+156783	Yeah, that woke you up, huh!
+156784	Oh. You must be the manager.
+156785	Did he put you up here?
+156786	Copy. On our way to the spot now.
+156787	~sl:0:1.53~I know, right?
+156788	It's just some lady. With like a bodyguard.
+156789	Just get what you can grab, fast!
+156790	See that? Do what the fuck we say!
+156791	We gonna rob this bank, or what?
+156792	~sl:0.46~Tighten it up! Enough with that small time bullshit!
+156793	~t~In Spanish: And that's fine.
+156794	Hey! We ain't here for that!
+156795	Anyone else wanna stand around and look fuckin' stupid?
+156796	~sl:0:1.44~The fuck you doing that for?~sl:0.05~You keep pulling that shit, we gonna shut this down, get it?
+156797	I like her.
+156798	Okay, show us what you got.
+156799	We need a place that you can strip down and be out fast, twelve minutes.
+156800	Why we still here? Let's go!
+156801	Yeah, except for that bullshit at the end there.
+156802	Should we split up and lose the cops? Meet back at the apartment?
+156803	Finally, now get this shit done!
+156804	Good, get the cash, we gotta move!
+156805	Quit bullshitting! Let's go!
+156806	Finally, think we're clear. Let's head back.
+156807	~sl:3.2~Hi.
+156808	Oh. Tough job, huh?
+156809	We need the seed money,
+156810	Back upstairs?
+156811	Don't forget the safe.
+156812	~t~~sl:0:1.01~In Spanish: Fuck!~sl:0.07~Keep it professional!
+156813	Raul speaks highly of...
+156814	Okay, comms check. Everyone here?
+156815	What the hell? Why'd you ditch me? I'll meet you at the next bank.
+156816	~sl:0:1.28~Stay cool in there,~sl:0.15:5.7~casualties means noise, noise means more cops on the street every single fuckin' day.~sl:0.05~Be fast, be clean!
+156817	And grab some sticky bombs, too.
+156818	Remember, you're after the money. That's it.
+156819	We going or not?
+156820	Yo, why does it feel like we're grounded or something?
+156821	Personally, I like the oldies. Nothing like laying people out as a granny.
+156822	Exactly. Remember, the more money you put down, the more you get back in.
+156823	Oh, fancy meeting you here.
+156824	He's double dipping. Let's go.
+156825	That's what he said.
+156826	Oh, welcome back! The money's over there!
+156827	Yeah, well, nothing you couldn't handle. Okay, now shake the cops.
+156828	~sl:0:2.96~Okay, so get in there, let 'em know you're not fuckin' around,~sl:0.11~and let's make some money.
+156829	There's a whole lotta that in VC.
+156830	Y'all doing some amateur bullshit right now.
+156831	~sl:0:1.04~Yeah?
+156832	Hit the buzzer on the gate.
+156833	~sl:0:2.43~Okay, focus up. This next one's smaller.~sl:0:4.02~Not so much crowd control. But more barriers to deal with.~sl:0~Get in and out clean, and we'll head to the bigger boy.
+156834	C'mon, sit down. Take the edge off.
+156835	Jay? What was that? Your angle's way off!
+156836	Come on, guys. Sharpen up.
+156837	This must be it.
+156838	and you need the practice.
+156839	Hey, you need to go back to Karim and Andrea. You looking light.
+156840	Yo, K, what the hell is this? You said we had time!
+156841	Registers first.
+156842	~sl:2.5~So, fuck... you think we blew it?
+156843	Sure.~n~~m~You'll start by hitting some smaller branches.
+156844	He said three banks?
+156845	Yeah, I pulled a couple options for you.
+156846	They left with all our cash.
+156847	We're fuckin' exposed out here, c'mon!
+156848	Try not to ditch me next time.
+156849	They're coming up on the spot.
+156850	Nah, just some lady.
+156851	Don't push it.
+156852	So, what? You just hold on to Raul's money for him?
+156853	You thirsty? Water, whiskey?
+156854	Jay, we need to choose a mask.
+156855	Jason, Lucia! Valentina. Can't stay long, pleasure to meet you.
+156856	We're on it.
+156857	He's right, this is a small-ass place.
+156858	Cash! Focus!
+156859	“Don't die a hero!”
+156860	~sl:0.26:1.07~So...
+156861	And we got clean cars parked near each of the banks in case you need a switch-up.
+156862	Text from Raul. It's the Washington Beach Fleeca, Southwest 4th and Vickery.
+156863	Did I tell you to fire on anyone? No, I didn't.
+156864	Cast your line, you're gonna catch something if you know what you're doing.
+156865	~sl:0:1.2~With Raul? Nah.~sl:0.39~Everything the guy does ends up in a gunfight one way or the other.
+156866	Good, now clean 'em out!
+156867	Screw it, let's go with what we got!
+156868	Gotta pick a mask. Back upstairs.
+156869	Yeah, maybe we dial it in, keep it smooth this time.
+156870	C'mon, what's the hold up?
+156871	So, we just go out there, and fuckin'
+156872	~sl:4.39~So...
+156873	Got it. Huevo and Jefferson Court. Ocean Beach.
+156874	See! That's what happens to idiots.
+156875	What's up? We gonna do this?
+156876	Hey, you got it?
+156877	Got you. Bye.
+156878	We got the masks, Lu.
+156879	~sl:0:2~Yeah, not much we can do.~sl:1.15:1.3~It's not like we can go anywhere.~sl:0.91~Raul said lay low.
+156880	Alright, he's out.
+156881	~sl:0.0:4.6~Exactly. Remember, the more money you put down, the more you get back in.~sl:0.06~What good does your money do you, sitting in an account, in Nicaragua? Really. Paul, no, no.
+156882	Got it. Ocean Beach. Huevo between Thompson and Atlantic.
+156883	~sl:0.0:4.7~Exactly. Remember, the more money you put down, the more you get back in.~sl:0.06~What good does your money do you, sitting in an account, in Nicaragua?
+156884	Screw it! Let's go with what we got.
+156885	Oh, I move it around a bit. Shell company to an offshore trust and back again.
+156886	With, uh, like a bodyguard?~n~~m~Hmm.
+156887	Nah, we got enough! Let's go!
+156888	Okay.~n~~m~We're on it.
+156889	~sl:0:1.62~Hi.
+156890	~sl:0:1.2~Oh, yeah.~sl:1.28:1.21~Okay.
+156891	Good, now fill that bag up!
+156892	These dumbasses landed in the river.
+156893	Hey, it's okay. He normally warms up to people in... a couple of years?
+156894	~sl:0:1.13~Okay, good...~sl:0:3.39~Now this bank is just the first of three we got for you today.~sl:0.18~You go do this right, we hit 'em all.
+156895	Security's fuckin' done.
+156896	~sl:0.76:1.49~Just one bag?~sl:1.82:1~Nope!
+156897	Make sure no one knows where it came from.
+156898	C'mon, let's bounce!
+156899	Yo, he hang up on us?
+156900	totally fucked up,~n~~m~Uh-huh.
+156901	The take's good enough, let's go!
+156902	Handles re-enforced doors, stuff like that.
+156903	No one can say life with you is boring, Jason Duval.
+156904	We can't do this without masks.
+156905	The money! Don't fuck around!
+156906	It's... real tight in there. No guards, maybe one of 'em should hang back on getaway?
+156907	You see what I mean? Blunt instruments, man.
+156908	Yo, can we choose one of those masks?
+156909	~sl:0:4.19~I don't know. A lady and... a bodyguard?
+156910	~sl:0:3.76~Yeah, so, look, I got a tap on the alarms, okay?~sl:0:1.84~I'll cut 'em the second you bust in there,~sl:0~it should buy you a couple minutes before it reboots.
+156911	What do we do now? I'm still hyped.
+156912	Alright. Raul just texted. Washington Beach Fleeca, just off Southwest 4th and Vickery.
+156913	~sl:0:2.06~Once that happens, you're on your own.~sl:0.2~You'll have to shoot your way out of there, we can't help you.
+156914	~sl:0:3.51~What you say we just take that bag over there,~sl:0.55~grab Tommy, and just disappear?
+156915	You see that? Don't fuck with us!
+156916	~sl:0:1.41~Not much we can do.~sl:0.47:1.14~Not like we can go anywhere.~sl:0.75~Raul said lay low.
+156917	Almost there, almost there.
+156918	Aww, you're cute! But shut up while I do this, okay?
+156919	Okay. Be quick though.
+156920	Oh, that's it?
+156921	You know, shit happens. Stuff goes wrong. He doesn't know how it went down.
+156922	~sl:0:2.93~Okay. Looks like you gave them the slip.~sl:0.41:2.76~Take your asses home and lay low tonight.~sl:0.03~Take the stash with you, I'll be in touch soon.
+156923	What are you on? Let's move!
+156924	Okay, we're here.
+156925	~sl:0.8~Who else wants it, huh? Speak up!
+156926	~sl:0:1.75~Really, was that necessary?~sl:0.09~In Spanish: For fuck's sake!
+156927	He's double dipping.
+156928	Fifteen seconds.
+156929	Start looking at the door, you almost out of time.
+156930	I mean, it's...

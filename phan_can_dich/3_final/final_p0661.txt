@@ -1,0 +1,309 @@
+# GTA6 VIET HOA | phan final_p0661 | 305 dong | id 411756-412060
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 305 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0661_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+411756	Score 90 or above to pass.
+411757	Captain
+411758	@glitterskyzzz__
+411759	Chiliad '62
+411760	You win again
+411761	Market - Master
+411762	Offshore Account: Tier 3
+411763	Aim Weapon
+411764	Japanese
+411765	SCK
+411766	TMC race track.
+411767	If you break into a locked vehicle ~BLIP_STYLE_VEH_STAT_KEY_OFF~ you'll need to hotwire it to start the engine.~n~~n~To hotwire a vehicle, bring together ~INPUTGROUP_LOCKPICK_LSTICK_ALL~ and ~INPUTGROUP_LOCKPICK_RSTICK_ALL~ at the right spots to fill the semi-circles and start the engine.~n~~n~~b~Tip:~b~ Keyless vehicles ~BLIP_STYLE_VEH_STAT_KEYLESS_ON~ can't be physically hotwired and you'll need the right tools to steal one.
+411768	Retail chain specializing in jerseys, selling team apparel, footwear, and accessories.
+411769	@Kie_Guap
+411770	The big idea: give criminals more guns in order to win the war on gun crime
+411771	Spent on Makeup
+411772	Complete the BuckMe Offer
+411773	It's like the Great Clone Cull of '23 all over again!
+411774	Shirley, 67
+411775	Freedom to doomscroll wins in landmark case
+411776	Takeout spot near the Sahara Arena, popular for its flame-grilled burgers.
+411777	How does the Family Savings account work?
+411778	~BLIP_PICKER_LUCIA~ Lucia's Tattoos & Piercings
+411779	Tyrone wants the main synthetics operation shut down for good.
+411780	Vice City
+411781	Waterway Coastal
+411782	Mortal Coils Tattoo
+411783	Contributions
+411784	@gregsaid
+411785	Favorite Weapon
+411786	Scan QR Code
+411787	Freeway Run
+411788	You can hold and release ~INPUT_SHOW_SWITCH_CHARACTER~ to call ~1~ for backup if you plan to rob this location.
+411789	@Sleepypicaa
+411790	199~n~~n~The town drunkard stumbles towards you, dropping his gun in the dirt. "You just hang on a second feller..." he mumbles, his speech a slurred drawl. "Why don't we have ourselves a real duel...?" The townspeople watch him from the saloon door.~n~~n~Do you:~n~Blow his head off in order to spare him further loss of dignity~n~Turn to 219~n~Blow his head off for interrupting your vengeful odyssey~n~Turn to 242~n~Blow his head off in order to avoid a real duel~n~Turn to 221
+411791	Large, low-end jewelry store with a range of merchandise.
+411792	Storage Units
+411793	One-of-a-kind 1980s sedan, heavily customized by Felipe and gifted in return for sparing his life.
+411794	Buckingham Windsor Drop
+411795	@BitchAmy309
+411796	Switching Characters
+411797	Bro! U my bodyguard! I need you on my body. Get ovr here!
+411798	@andre_ye
+411799	(I) SACRIFICE~n~ITS TALKING TO ME~n~SACRIFICE~n~SACRIFICE
+411800	Invite Partner
+411801	Big House Storage has shut down due to a disturbance. Come back when things cool down.
+411802	Longship Dr
+411803	@GellhornRaceway
+411804	@mysticmike
+411805	Came across a lab in Rockridge, right by 8th Avenue. All good now.
+411806	Wyman's Auto Salvage
+411807	Search Storage Container
+411808	@PurplePain
+411809	Vehicle Rental
+411810	Robberies Together
+411811	Use ~INPUT_GAME_MENU_TAB_LEFT_SECONDARY~ or ~INPUT_GAME_MENU_TAB_RIGHT_SECONDARY~ to select your binoculars
+411812	Sports Car Fence
+411813	Cash cassettes dropped
+411814	@savtoobad
+411815	Jason can't wait either. He bought Tommy a crib!
+411816	@infmy_drone
+411817	Rob the office
+411818	Hole 6
+411819	Tequesta Guns
+411820	Locations operated by the M7 gang. Investigate for cash, weapons, and valuables.
+411821	Heard from Ty?
+411822	Mission Blip: Dunk
+411823	Catalan Key East
+411824	Bloodless Jugular
+411825	Tropical Green Paint
+411826	@BragaBots
+411827	H J Edwards Airport
+411828	Italian cafe serving specialty coffee and baked goods.
+411829	Arrow Gasoline
+411830	Coffee Break
+411831	You can only stash up to ~1$~.
+411832	Buddy
+411833	Earnings
+411834	Contacts
+411835	Abe Gonzalez
+411836	@Tsucchina123
+411837	Yordanis, 23~n~is Antoinette's latest star baker boy... and he's desperate to warm up your Croqueta de Jamón, senorita...~n~Next Month: Eager Beaver staffers special!
+411838	@HellurStellar
+411839	Star-Spangled Raccoon
+411840	One-off Pfister Growler left in a Rockridge lockup as a gift for Vanessa, the previous occupant of the Bayside apartment.
+411841	@messymark
+411842	@EcoBROSKI
+411843	Chez Lovelie
+411844	Just working out.
+411845	~BLIP_AMBIENT_RENTAL_BICYCLE~ Rent (~1$~)
+411846	Ex-Clerk
+411847	Raceway Parking
+411848	ANON removed ANON from the chat
+411849	BRUCE GOOSEN~n~LIBERTY CITY WRATH~n~TCK | 30~n~TFL | 8~n~FF | 0~n~SCK | 2~n~POSITION: DT~n~NUMBER: 63~n~~n~OFFICIAL PARTNERS OF AFF | PRIMO
+411850	No! A Latin man. Latin, baby.
+411851	Some settings changes couldn't be loaded and may have been reverted. Your saved games haven't been affected.
+411852	@VannaVibe
+411853	SW 16th St
+411854	Each stunt jump has a unique challenge. Check the ~b~Exploration~b~ section of the map via the Pause menu ~INPUT_FRONTEND_PAUSE~ for more information.
+411855	Sleep at your safehouse ~1b~ to recover depleted health, stamina, and focus.
+411856	/DodosRising~n~BelvilleBoyy99~n~~n~Desperately need clarity~n~hey fellow Terra warriors, some DodosRising guy said in another thread that in order to initiate me to the movement I had to suck a manatees dick, but it was honestly WAY harder than he made it sound though me and the manatee both had a great time but I wanted to check on here that this was all legit???
+411857	Buckskin Swamp Southwest
+411858	Gloriana Dog
+411859	Liquor Stores
+411860	@Ye_Day
+411861	Books Read
+411862	Vice Noveltease
+411863	Sea Swell Gifts
+411864	Tequesta Tides Champagne Bar
+411865	Like I said to J, this can't be done solo. Head to Ocean Beach. Grab a cortadito at Cafe Orquídea. A Gruppe Sechs van route passes by there. Those clowns work with Lombank, so the vault doors are only open when they're working there. Don't hit the van on the way, wait for the vault.
+411866	Jason helps Kenton by leading a bachelor party on a dive to a shipwreck as cover for hunting treasure. The dive goes wrong, but Jason finds treasure and agrees to work with Kenton.
+411867	Two women who needed a ride said this mansion would be a good place to rob.
+411868	Thundergolf
+411869	A special pink card featuring Ellie Burke, a soccer player for Vice City Club de Fútbol.
+411870	There are animals nearby that Bret is looking for.
+411871	Sell the Fuego Necklace
+411872	Big Pine
+411873	Chinese (Simplified)
+411874	Weed Plant
+411875	This Pay 'n' Spray is closed while it handles the recently sold vehicle.
+411876	Leonida Canal Southeast
+411877	@zayrider
+411878	Dollar Domain
+411879	@SquidMen338
+411880	K, so this sent me into a deep dark rabbit hole. Gotta send to Cal, think it'll cheer him up a little
+411881	@GUSOTTOHAN
+411882	A poodle with a holiday-themed trim and dye job, and a jingle bell collar.
+411883	Currently unavailable
+411884	Gable Dr
+411885	Frank's Autocare
+411886	South Vice Ave - D
+411887	Think I just found the ride.
+411888	Never understood this shit. But hey, that's just me. Bills delivered.
+411889	~b~Vice Vinyl~b~ offers exclusive wraps and liveries ~BLIP_STYLE_STORE_MOD_CAR_VINYL~
+411890	This remote factory has heavy security.
+411891	Jacob Jordan Alexander
+411892	Mission Blip: Brian
+411893	Beginner - ~1~, ~2~
+411894	Yo! Welcome to the chat.
+411895	I just wanted to say thank you to you both again. Katerina too. Mama and baby are OK and soon we will be far away from here. Ciao belli!
+411896	@factsonjackson
+411897	Drop made.
+411898	Poolside bar at the Clarissa hotel with views of the bay, serving beer, cocktails, and other drinks.
+411899	Hey Abe. Lucia and I are on the way.
+411900	2B
+411901	@headybetty
+411902	Radio On-U
+411903	Track down the lost drug packages scattered around Pelican Valley.
+411904	@gadoP_official
+411905	@annyeong1
+411906	"I am Toob," a voice snarled behind me, "associate regional manager of the human research division within the Omorgian galaxy."~n~"What do you want?" I asked, shuddering at the thought of corporate jobs plaguing even the furthest reaches of the universe. My body was still stuck in place as the being's footsteps resumed, its shadow creeping into sight. Suddenly, he was in front of me. He stood at around four feet tall, his grayish-green-skin glowing around his stout frame. He had dark eye sockets and a sly slit for a mouth. He was breathtaking.~n~"I am going to examine you," he said, but his lips did not move. He was speaking to me through his thoughts. I was entranced, and I felt a rush of blood enter my groin. "Your front tail is wagging," he thought.~n~It sure was. I couldn't lower my head to look at my girth, but the pressure in my crotch told me I was hard as a can of sardines. Toob snapped his fingers, and my body began to turn until I was belly down
+411907	@dustybills
+411908	@polarb3arz
+411909	Check the ~b~Personal~b~ section for impounded vehicles
+411910	Heavily customized '77 BF Bandito with massive rear tires and extra thrust. Found in a container in a Hamlet junkyard.
+411911	US-183
+411912	Chips Body Shop
+411913	Tricked-out
+411914	@247Heaven
+411915	Hole 2 - Airboat Ride
+411916	You abandoned the van.
+411917	Old Reef Rd
+411918	@ScooterCorporate_Dave
+411919	'67 Vapid Dominator Buggy
+411920	Yeah that's not you flying it? lol
+411921	Aichi
+411922	Large Animal Hunting
+411923	Police heli in the air. Look out.
+411924	[♪ uplifting music ends ♪]
+411925	[handle clunks]
+411926	@Bbygurl_Phila
+411927	Make It To The Data Vault Uplink And Back
+411928	Down Town Pawn
+411929	Gym Exercises Completed
+411930	Crust Fund - Stockyard
+411931	@carlosbear
+411932	Brandi
+411933	@DamondHayes02
+411934	Leg Press
+411935	Purchase headphones at any electronics store ~BLIP_STYLE_STORE_ELECTRONICS~ Access them by opening your loadout ~INPUT_OPEN_WHEEL_MENU~ then pressing ~INPUT_SELECT_NEXT_WHEEL~~n~~n~Headphones allow you to listen to the radio on foot. Hold and release ~INPUT_PLAYER_MENU~ to select a station, and press ~INPUT_GAME_MENU_ACCEPT~ to turn them on or off.~n~~n~~b~Tip:~b~ Getting into a fight can knock off your headphones. Be sure to pick them up afterwards if you get in an altercation.
+411936	Vice Thrifty
+411937	Spawns an Interstate Ambulance at your current location.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_RIGHT~
+411938	An old body shop used by San4San as a front for their weed operation. Drugs are kept on site.
+411939	BF Greta
+411940	Lab Fees
+411941	@laPerl_jr
+411942	Cane Toad
+411943	Demolition Derby
+411944	Group Call
+411945	Pay 'n' Spray - La Perle
+411946	@CreekCrayy
+411947	@monicajonica__xx
+411948	New Statewide Prosecutor aims to stay alive and uncorrupted
+411949	Damn. Shoulda let you cook a little longer.
+411950	Mastodon Sand Mill
+411951	ELECTRIC FANG
+411952	Grotesque combat shotgun with a flesh-themed design. A souvenir from a strange experience with some Satanists.
+411953	Hold and release ~INPUT_SHOW_SWITCH_CHARACTER~ to switch characters or interact with ~1~. Interaction choices change depending on your situation.
+411954	Sry. too risky
+411955	Call Nate and set up an opportunity to bond with him.
+411956	Tactical Goggles
+411957	Yasmani will buy ~b~stolen goods~b~ at his shop. For an extra cut, he'll arrange a pick-up from your garage.
+411958	Banks?
+411959	Pay Wyman for the Deviant
+411960	Lummox County
+411961	~1~ / ~2~ Complete
+411962	Decline Dance
+411963	Drinks Consumed
+411964	Mamba GT Shell Found
+411965	@0Savla
+411966	Head office with marked bills on site. A viable robbery target now that you have a ~b~dye pack jammer~b~.
+411967	@WizzyJ!z
+411968	Jamaica Ivory Towers
+411969	Steal the custom motorcycle
+411970	Unique Pegassi Vitello with a custom finish, discovered at Dante Fresh's mansion on Starfish Island.
+411971	Sell Jewelry to Yasmani
+411972	~BLIP_STYLE_CENTER~ Player
+411973	Some criminals drove here after robbing a bank.
+411974	Pay the entry fee to unlock Top Fun Drones ~BLIP_STYLE_ACT_RACING_DRONE~ at this location.
+411975	Blue Land Crab
+411976	31st Floor
+411977	This one, meet here...
+411978	@Jovani_art
+411979	The plan needed work.
+411980	A two-headed American alligator, the result of an unusual mutation.
+411981	Mirror
+411982	Tablet
+411983	Water Jumps
+411984	@king.jtothelow
+411985	Key Lento pilot who works for Brian alongside Jason, and also handles stolen goods.
+411986	Lucky Longhorn
+411987	My bad, bro. You'll get him eventually.
+411988	5-Star Wanted Levels Evaded
+411989	Crab
+411990	@MacyPlunge32798
+411991	U should shop faster, before the other stores get scared.
+411992	Restored
+411993	Basics
+411994	Turns the world red and orange with a heat haze.~n~~n~~b~To unlock:~b~ Steal 100 cop vehicles.
+411995	Go hit some astro air and you'll forget all about it.
+411996	@Ajacks_sew_WHAT
+411997	Switch View
+411998	~b~Tip:~b~ ~b~Focus ~INPUT_SPECIAL_ABILITY~~b~ to highlight people, animals, and objects you can interact with.
+411999	Search the meth facility for all the unique valuables.
+412000	Burner
+412001	@fuegooo
+412002	Hold ~INPUT_AIM~ and slowly rotate ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~ to attract fish. Press ~INPUT_ATTACK~ when you feel a bite.
+412003	Gang Operations Hit Together
+412004	I know you were trying to follow me in there.
+412005	[fireworks explode]
+412006	For the Tempesta! ~BLIP_EMOJI_HIGH_FIVE~
+412007	Rico's Convenience Store
+412008	Hurry up, the cops are here
+412009	Responses available
+412010	Vaults Hit
+412011	Omg. He looks so big here. How'd he get that big?
+412012	Hardin Rd
+412013	BABY BLAST: EMERALD SPRINGS, LEONIDA. DODO ABDUCTED. APPROX 25 LBS, LARGE BEAK.~n~ANY INFO CALL 911 OR SPRUNK HEADQUARTERS.
+412014	Bro, you free? Boobie been asking for you over at the club. Come find me in the studio.
+412015	Hue
+412016	MR.I
+412017	Sculptures Scanned
+412018	San4San
+412019	Sorry! I gotta cancel. Don't hate me! Lol
+412020	Hold ~INPUT_AIM|PromptId=CTX_AIM,Gutter,UrgentPulse~ to aim when near the table
+412021	Thompson Ave - L
+412022	Vehicle Challenges
+412023	@DomFromLom
+412024	NW 6th St
+412025	You clearly aren't agentic enough to handle the digital future we are building with AudaCity. You are no longer part of AudaCity.
+412026	I'm coming. Be there in 20
+412027	Mile Zero Air Station Southwest
+412028	LA CASCARA MOTEL~n~OCEAN VIEW ROOMS AVAILABLE~n~HEATED & AIR CONDITIONED
+412029	Mister Mangrove moving to Vice City
+412030	Yeah, it sucked.
+412031	Hamlet Speedway
+412032	Gone before he could scam anyone. That's a real crypto tragedy.
+412033	Frank, Jason, Lucia
+412034	4. BODYCARE~n~YOUR BODY IS A POOP TEMPLE. SO, TAKE CARE OF THE DAMN THING! OVER THE YEARS AS A POOP PRACTITIONER, I'VE DEVELOPED A SPECIAL BODY SCRUB RECIPE: A 2:1:1 RATIO OF CACA, SEA WATER AND GROUND UP MANGROVE ROOTS THAT PROMOTES UNPARALLELED HEALTH. APPLY RIGOROUSLY TO YOUR WHOLE BODY AND, ONCE THE RASHES AND SWELLING SUBSIDE, WATCH THE MAGIC HAPPEN.~n~~n~FUN FACT: GANGRENOUS TISSUES STORES HIGHER THAN AVERAGE AMOUNTS OF TESTOSTERONE. YOUR LIBIDO WILL THANK YOU!~n~~n~5. ARTS & CRAFTS~n~EVEN THE MOST AUTONOMOUS AND SELF-SUFFICIENT OF US NEED A HOBBY, SO IF Y'ALL GOT ANY POOP LEFT THEN IT'S TIME TO GET CREATIVE. WITH FECES AS YOUR CLAY AND THE HOT LEONIDAN SUN AS YOUR KILN, YOU CAN BECOME A REGULAR POTTER. OR THIN WITH A LITTLE WATER TO FIX YOURSELF A BIODIVERSE PAINT! WHILE THERE'S STILL SHIT IN YOUR ASS, THE POSSIBILITIES ARE ENDLESS. HELL, EVEN THIS VERY PAMPHLET IN YOUR HAND IS MADE FROM DRIED SHEETS OF MY SPECIAL HOMEBREW SLURRY.
+412035	Stall Owner
+412036	@BeyBeyGrate9035
+412037	Mouse
+412038	'32 Vapid Hustler
+412039	The baggage tug was destroyed.
+412040	Miles
+412041	Been out working with Cal. For Donnie.
+412042	Rodgers Ranch Hunting Range
+412043	Collect the figurine
+412044	You need money?
+412045	yoooo you see me back there??
+412046	Rob the club
+412047	Left me hanging huh? Guess I gotta get an extra one for you ~BLIP_EMOJI_GRINNING~
+412048	Killer
+412049	Bae-Luxe, Roxy, Lucia
+412050	Pallet 434 - Ocean Beach
+412051	Tybee Channel Railroad South
+412052	Online services are restricted on your account.
+412053	Raid the Final Chapter
+412054	I will be in touch. Stay focused!
+412055	@RichInIt
+412056	@GrannyStillGotIt
+412057	Yo. Think I might have found one of those marking things?
+412058	Well fuck me I guess ~BLIP_EMOJI_SILLY~
+412059	Small Saltwater
+412060	@charlieblizak

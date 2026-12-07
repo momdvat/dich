@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan final_p0299 | 350 dong | id 302776-303125
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0299_ban_dich.tsv
+# --- nhom 0xb84da26330aaa859 ---
+302776	You know what? You're not worth it.
+302777	Wha-what? What the hell is wrong with you?
+302778	You know what? Fuck this. I'm leaving!
+302779	Let's go people, we need to leave!
+302780	Ah, right.
+302781	No! Nobody tells me what to do!
+302782	What- what are you, stupid or something?
+302783	That's enough, stop!
+302784	Move the fuck out the way, some people have shit to do!
+302785	Hey, pendejo, this car costs more than your fucking life!
+302786	You're not going anywhere!
+302787	I-Is there a problem? Can't you see us talking here?
+302788	Please, please, you've done enough. Let me be.
+302789	Nah, I'm good. We're good.
+302790	Hey, hey. What seems to be the problem here?
+302791	In Spanish: Watch it, bitch!
+302792	Whatever, I'll just buy another.
+302793	Ugh, fucking idiot...
+302794	Look, whatever this is, can we not, please?
+302795	Hey, loser, you need to move.
+302796	My friend, my friend, what seems to be the problem?
+302797	You fuck with them, you fuck with me!
+302798	Yes, yes, okay, whatever you say!
+302799	Hey, go walk in the ocean and leave them alone.
+302800	Okay, this is stupid, forget it.
+302801	Amigo, hey!
+302802	Oh God! Someone help me!
+302803	Hey. Mind your business, we're discussing important things.
+302804	Argh! Bitch!
+302805	Hola, señorita, I like what I see.
+302806	Please! Oh God! No need for- there's no need for violence!
+302807	Stop, enough!
+302808	Hey, clown, you almost hit me!
+302809	God, yes! Take care of it would you?
+302810	Do what you have to do, I'm staying put.
+302811	Move that car before I move it for you!
+# --- nhom 0x2c04f168f176f874 ---
+302812	Respect
+302813	Accept ($5)
+302814	That Ever Work?
+302815	Accept ($100)
+302816	Accept ($10)
+302817	You Got Me
+302818	Almost...!
+302819	Accept ($1)
+302820	Accept ($1,000)
+302821	Don't Have It
+# --- nhom 0xda91a9ccf04d965e ---
+302822	Collect the ~o~Finbuster~s~
+302823	Device
+302824	Dock
+302825	Pick up the ~o~Finbuster~s~
+302826	I'll Talk
+302827	You Talk
+302828	Lie
+302829	Finbuster
+302830	Return to the ~o~fisherman~s~
+302831	Hold ~INPUT_ATTACK~ to throw the Finbuster.
+302832	Fish Suicide
+302833	Throw the ~o~Finbuster~s~ into the water
+302834	Truth
+302835	Go to the ~o~dock~s~
+302836	Algae Bloom
+302837	Watch
+302838	Area
+# --- nhom 0xdd1d2186870d917a ---
+302839	Return to ~o~Andrés~s~
+302840	Escape with Rafa
+302841	You lost Rafa.
+302842	Chase down ~o~Gustavo~s~
+302843	Max
+302844	Rafa caught the train.
+302845	Protect ~o~Rafa~s~
+302846	Alejandro
+302847	Pick up ~o~Rafa~s~
+302848	Rafa was lost.
+302849	Gustavo escaped.
+302850	Return to ~o~Rafa~s~
+302851	Use your binoculars to find Rafa
+302852	Deal with ~o~Gustavo~s~
+302853	Stop at the ~o~checkpoint~s~
+302854	Drop off Lucia
+302855	Rescue
+302856	Protect ~o~Andrés~s~
+302857	Go to the ~o~quarry~s~
+302858	Rescue ~o~Rafa~s~
+302859	Rafa was frightened.
+302860	Give Rafa to ~o~Gustavo~s~
+302861	Tower
+302862	Get ~o~Rafa~s~
+302863	Watch ~o~Rafa~s~
+# --- nhom 0xbc603f8595262bdd ---
+302864	Some big tippers in here...
+302865	Okay, whatever, you got this, go ahead.
+302866	Do you need assistance?
+302867	Leave now, okay?
+302868	You can't be there!
+302869	You want something for normal self-defense, or the kind of self-defense where you shoot first?
+302870	So I take it you did not enjoy your shopping experience?
+302871	Do you all need drinks?
+302872	Hey, don't be a dick! I don't allow dicks in the car!
+302873	Yes. You look big like a real American.
+302874	Good game, I'd rather go bowling anyway.
+302875	You take what you want, you don't need to hurt anybody, okay?
+302876	You are trying to get into my head, yes? Won't work. I have a very thick head.
+302877	You are banned for life!
+302878	Okay! I'm going! It's been fun! Bye!
+302879	You hear someone is robbing places around here? It is nice there are Americans that want to put in work to get some money. Most are too lazy to even rob places.
+302880	Whoa, what's wrong?
+302881	Go away! Fuck off!
+302882	Remember to smile. You want best bang for buck, no?
+302883	Enjoy it. Looks very cool and freaky.
+302884	You want money? You fight for it!
+302885	It's good you're back. You are dedicated to becoming sexier.
+302886	Okay, if you're sure, I'll stop wherever.
+302887	Let me in this!
+302888	Get out my bar.
+302889	Okay but come to me if you want something later.
+302890	Don't kill me! I like it here! I like the loud sexy women and weather that makes your balls sweat!
+302891	Ach! So fucking loud!
+302892	I hope you want to spend lots of money again.
+302893	Do you have anything to sell me?
+302894	Enough! Out! Get out right now!
+302895	You are a freak, but freaks can still spend money...
+302896	No! Go away! I hate you!
+302897	Hey! This what you want? To die today?
+302898	No! You don't come back here!
+302899	No! Fuck! No! Why?
+302900	No! Not you again!
+302901	Stop this shit or I call the American police!
+302902	Go do something with your life!
+302903	There is something wrong with your head, yes?
+302904	How are you? Everything is good?
+302905	It works better if you drink it.
+302906	Ha! Found you!
+302907	Okay. Get out of here. You are cut off.
+302908	Looking good is a great investment.
+302909	What do you need, I'll do anything, I'm very capable and I do not judge.
+302910	Grab a, how you say, stick?
+302911	Okay, okay, you did not win yet. Save being a dick for then.
+302912	Stop! Please! No!
+302913	What the hell did you do that for?
+302914	That is the one. They are your job now.
+302915	Yes, I'm fine, I don't care.
+302916	Wait, you want to change now?
+302917	Happy to take your money.
+302918	You die now!
+302919	No, I can't help now. Come later.
+302920	Okay, fuck this mess, I have other jobs.
+302921	Ach, fuck off.
+302922	Hey... What are you doing?
+302923	I'll get you your paper.
+302924	Maybe you try going faster?
+302925	Can you go? You have the uncomfortable presence of a little ghost child.
+302926	What do you all want?
+302927	I'll open it, yes, here.
+302928	Hello, my friend. Another trip?
+302929	Okay, okay, fine. This does not need to be a big deal.
+302930	Jump off a bridge!
+302931	Where do you need to be?
+302932	Yes, I can take you there.
+302933	You called for a car?
+302934	Okay, fine. There's shit in the back you can probably make money with.
+302935	I will call the police! They are very intense here!
+302936	We are close now.
+302937	Hey! I am talking to you! Let's talk!
+302938	You must be scared of my skill. You should be. I was pool champion in my country. Don't look that up.
+302939	What happened? Plans canceled?
+302940	A new place again? Are you testing me? I can handle it.
+302941	Nice, get a cue.
+302942	Come back soon, okay?
+302943	No more! I don't want to die this sweaty...
+302944	No, no. Can't be here like that. We're closed to you.
+302945	Maybe you win next time, but I don't think so.
+302946	H-hey! You want this, huh?
+302947	You guys need a lift?
+302948	Fuck you, you dick!
+302949	Police? Hello, yes! You need to do your thing over here!
+302950	Listen to him! He is a very clever guy!
+302951	Wow, everyone loves buying things.
+302952	You want me to shoot this one for you?
+302953	No, no, no. Leave. I watched you do your bullshit. No bullshit in here.
+302954	I don't give a shit, I will call the police!
+302955	Anything! I'll do anything!
+302956	Sorry, it's empty. It's been a slow day.
+302957	Stop it! Just stop!
+302958	What look do you want?
+302959	I think that means I win.
+302960	You go now.
+302961	It is safer if you close the door.
+302962	I-I'll help you guys! I think you're cool, okay?
+302963	Wow, you are buying everything. You are good American.
+302964	You order a cab?
+302965	You piece of fucking shit!
+302966	What can I get you two?
+302967	Fuck this! I won't get deported because of you!
+302968	Time for more cash already?
+302969	Vault! Vault in the back! Take everything!
+302970	Stop! I have to deal with that! Don't be a piece of shit!
+302971	Okay no more changes after this one.
+302972	No! I worked for that money!
+302973	What is wrong with you, you are a crazy fuck?
+302974	Let's do again, okay?
+302975	We are here.
+302976	Go away if you're not ordering.
+302977	There is something you want?
+302978	Okay listen, there's a big vault in the back. Great stuff inside. Go get it.
+302979	I'm fine. I am tough.
+302980	I am on it.
+302981	No, no, no! Don't do anything crazy!
+302982	You want your usual?
+302983	Sorry. Nothing is free in America.
+302984	It's empty. You can take the register if you really want.
+302985	Hey! Come back! You just stole my career, you asshole!
+302986	Hello? Why do people always come in here?
+302987	There's my favorite drinker.
+302988	You want the same again?
+302989	Are you getting in?
+302990	Give me a second. You must wait.
+302991	Last warning to put the weapon away
+302992	Whoa, whoa, hey! No!
+302993	Talk back to me, okay!
+302994	Please, that's enough dead people! We really don't need more!
+302995	Kiss my asshole!
+302996	I think I'll let you keep that.
+302997	Hey! Help me with the freak here!
+302998	Hey, I gave you everything, we've all been nice about it, you'll let us live, right?
+302999	Get out from there! Come on!
+303000	Everything okay? Are you maybe too high?
+303001	I recommend kettlebells. Best workout is picking up something heavy and weird shaped. I used car engine back home.
+303002	Holy shit, this isn't your destination, is it?
+303003	Fine, fine, whatever.
+303004	You two look very thirsty!
+303005	Hey! Do not fuck with people's things!
+303006	Okay but take a break after this. You are sloppy.
+303007	Nothing? Okay. You don't like the stuff. It's fine.
+303008	Okay ready to get fit now!
+303009	Come on, it can still be fun if you lose.
+303010	Ach! Look!
+303011	Big group. We're partying now.
+303012	You need to stop or I will shoot you!
+303013	Don't do it! This is stupid!
+303014	Security! You need to do some work!
+303015	Hello? Are you not understanding me?
+303016	You going to kiss the glass or something?
+303017	Come on, don't waste my time.
+303018	Oh wow, big! Very big now, huh?
+303019	Spend it all then come back!
+303020	I will call security! Do you want this?
+303021	Don't be so lazy! Just get it yourself.
+303022	Do not do weird shit in here please. Weird shit outside is okay.
+303023	Okay, you are a crazy person, that is fine...
+303024	Fuck this! You are wasting my life.
+303025	Ach! Terrible. Filth.
+303026	Yes, so what?
+303027	Who... You can't be here!
+303028	What do you want?...
+303029	I-I'll do whatever you say!
+303030	You really want to listen up, they do not fuck around!
+303031	Sorry, not taking passengers right now.
+303032	Watch it, that one is extra crazy!
+303033	Ah, you are scared chicken, yes?
+303034	Oh shit. Uh. I see nothing...
+303035	Oh, you are the kind of American that likes to shit on service workers.
+303036	Oh yes, I'll definitely take this.
+303037	I... Actually I don't give shit.
+303038	You are lucky! Go enjoy life.
+303039	You have nothing, or what?
+303040	Hello, police? Another robbery over here, go ahead and send cops.
+303041	Okay, so you do not like me or you are just a dick?
+303042	Looks okay. I'll buy it.
+303043	Aw, fuck it! I make enough from my seven other jobs!
+303044	Yes, correct.
+303045	Hey, hey! Say that to me again right to my face.
+303046	That way! They went there!
+303047	Relax! Don't hurt nobody! We're cool! We'll do whatever you want!
+303048	I am here to help you guys! Whatever you need! I respect your hustle.
+303049	Security! Over here!
+303050	Ah, what in the shit?
+303051	Why are you after me! Just stop!
+303052	You are clearly a psycho freak! I will call the police if you don't stop!
+303053	Okay, okay fine, but you better tip well.
+303054	I said no! Now we are speaking the same language, yes?
+303055	Okay, you want to change where we go, we change where we go.
+303056	Some people are just ass...
+303057	There's the asshole!
+303058	Okay, you leave now or I call security. That's it.
+303059	This is gun store. You are not smart.
+303060	My favorite couple to take money from!
+303061	You are very specific, you know that?
+303062	They'll help you over there.
+303063	Members only! You must pay for the privilege!
+303064	That's good, I'll remember that.
+303065	Okay good, this will be fun.
+303066	Take seat, we'll bring it to you. We're nice like that.
+303067	I'll do whatever you guys say! I'm very helpful!
+303068	No! Not allowed in there!
+303069	Why are you back? You are not smart!
+303070	Thank you. That is how you show love in American.
+303071	Ooh yes.
+303072	You leave or I call bouncer and they take you out over their shoulder.
+303073	What? You're crazy, fuck you!
+303074	You should use your eyes.
+303075	Don't attack him!
+303076	Now is the time to walk away! Do it!
+303077	Hello, Jason?
+303078	Here, invest it or something.
+303079	Fine get in, but don't make me regret it.
+303080	Sorry, it is cash only... boss is shady. ATM is there.
+303081	I bet you, I beat you.
+303082	No! Most of my jobs are on apps!
+303083	Agh! No!
+303084	Okay, fuck it! Do what you want!
+303085	Miss! You need a drink?
+303086	We got all of this on cameras, that's probably bad for you, right?
+303087	Just stop, okay?
+303088	There's a vault in the back! Go ahead! Take everything!
+303089	You know what, you don't scare me! I'm pretty sure you won't kill me!
+303090	Why are you around me?
+303091	Ugh, yes?
+303092	What is confusing? You're not going to rob us!
+303093	Very good, I'll get you another one.
+303094	You are not scary. I will give you nothing.
+303095	No weapons allowed in my car.
+303096	I'm just trying to make a living... Remember that when it's time to pay.
+303097	Ha! It's funny every time.
+303098	Good job, now the police will probably kill you. Sorry.
+303099	Later! Have fun out there!
+303100	Fuck this, I'm going to my other job.
+303101	What are you doing back here? Don't you need to be running?
+303102	Very good. I will enjoy taking your money.
+303103	Okay now fuck off, okay? This is a place of business, not reality TV show!
+303104	Sorry, back in my country speed limit is different.
+303105	No problem. Hold on to something.
+303106	Okay, fine, bye.
+303107	Okay one more, I have to get back to work soon.
+303108	What? Hello? Stop!
+303109	You all having good time, huh?
+303110	You have something you don't want anymore?
+303111	No, I'm sorry, you can't come in here looking like homeless person.
+303112	Oh my God, don't blame that on me!
+303113	Be back.
+303114	Yes! You're right!
+303115	You doing good, brother?
+303116	No! Let's do this the American way!
+303117	What? Hey! You gotta stop!
+303118	Psst! I'm out!
+303119	What is happening? Did you give up?
+303120	I'll take all of these.
+303121	I'll play again, why not?
+303122	Let me live! I'm having a good time!
+303123	I think it is time to clock in at my other job.
+303124	Hello, police? You need to get here now! Bring your little stun guns!
+303125	Fine, fine, I'll drive like sane people.

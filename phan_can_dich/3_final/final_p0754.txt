@@ -1,0 +1,171 @@
+# GTA6 VIET HOA | phan final_p0754 | 167 dong | id 429840-430006
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 167 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0754_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+429840	Spawns a Maibatsu Sanchez at your current location.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_UP~
+429841	@PB_ArtLover_1221
+429842	Raul wants to rob a valuable shipment belonging to the Guardia Brothers from a convoy of boats on Vice River. Lucia tails a senior member of the gang and forces him to make a call giving Jason control of the boats, but he is rumbled. They manage to chase and gain control of the boat with the shipment anyway, evading the Guardia Brothers and the Coast Guard and getting back to Raul.
+429843	Recommended Weapon
+429844	Not enough BuckMe funds
+429845	iFred
+429846	Pick-Up
+429847	Endzone - Downtown
+429848	Shiners Leonida - Waning Sands
+429849	Kit Car location
+429850	Desert Island Piano
+429851	4x4
+429852	Invetero Coquette found in the aftermath of a Key Lento house party. Comes with a unique custom finish.
+429853	Some cops got paid off by the ~b~Guardia Brothers~b~ outside this building.
+429854	Down The Hatch
+429855	@TaraLStandup
+429856	Orchard Oriole
+429857	Portable Stereo
+429858	Jason and Lucia return to the antique store in search of the statue.
+429859	thank you for checking in.
+429860	Port Gellhorn Yard Sale
+429861	Dirty Princess is the new heir to the telenovela throne
+429862	Safira
+429863	Alarmed ~BLIP_STYLE_VEHICLE_STAT_ALM_ON~
+429864	Maximum photo storage capacity reached. The next photo taken will overwrite your last photo. Delete unwanted photos in the Gallery App ~BLIP_APP_GALLERY~ to free up storage.
+429865	Tiger in Pelican Valley likely weaponized by foreign power
+429866	Raul should have been in touch about selling the hard drive at auction. Check in with Andrea again to see if she's heard anything.
+429867	Limit ~1$~
+429868	Superior Auto Parts
+429869	Another package at the lockup
+429870	Collectible Weapon
+429871	Journal Entry
+429872	@AssBandit22
+429873	Hey Raul, back yet?
+429874	STAKS~n~~n~THUNDER LEE (SS)~n~VICE CITY FLAMINGOS
+429875	So we're on the same page. We got everything set on our end. Just need to hold until KG is ready to go. We all on standby so I want your phones on, your bags packed, your heads in the game. Lucia it's up to you to tie up any loose ends you may have with these guys. Jason, anything outside of this is irrelevant for now. Our only priority is getting this done.
+429876	Papi
+429877	@Sanjay97
+429878	These clones aren't even TRYING to be convincing anymore
+429879	A card featuring Dartanyon Pearson, a football player for the Liberty City Wrath.
+429880	Kenton? Yeah, I'll message and ask him.
+429881	@henchmamamary
+429882	On the move, be there soon.
+429883	Bobcat Key North
+429884	Oceanarium Jump
+429885	Purchased
+429886	South Isla Maldia
+429887	Small cafe serving drinks, baked goods, and sandwiches.
+429888	Striking Calder Dibnah with a unique design, found at a dock on Dalton Island.
+429889	~BLIP_CASH_BAG|COLOR_PERSONAL~ Stow Stash Bag
+429890	I awoke to the whip-poor-will's frantic cry ripping through the heavy darkness. I sat up, startled and angry that my erotic dream had been interrupted. Then came the cows and the dogs, howling like they were in heat. Something was outside. I shot out of bed and crept toward the window. Nothing was there. Must be coyotes, I thought... and then I heard it. A droning whirrrrr engulfed the room like a stadium filled with horny bees. I covered my ears, but the vibration was permeating deep into my loins.~n~Suddenly, a flash of green light unlike anything I had ever seen penetrated through my bedroom ceiling and surrounded me like a spotlight. My body spasmed and my partial stiffy sprang free from its polyester cage. Ah yes, I must still be dreaming, I thought. The light lifted me erection first, and my limp body levitated off the hardwood floor. It felt as if someone had plucked me from my penis and lifted me into the air like a ragdoll. As scared as I was, I couldn't ignore the sensation in between my legs. It was like getting a blowjob from an intergalactic vacuum cleaner.~n~My body shot forward into the light, and I burst through the ceiling, sending splintered wood and drywall into thousands of pieces. The mixture of the neon green glow and the moonlight enveloped me like a warm blanket. I was close. My eyes shifted into focus, and I could make out my body's trajectory — I was headed directly into the mouth of an alien spaceship.~n~All around me were the cows that once grazed upon my fields. They mooed with ferocity, and I noticed that they were udders-up to the ship — just like me. With one final jolt, my back arched, and my hips thrust forward. I moaned into my orgasm, harmonizing with the moos all around me. It was just me and the cows; all of us getting milked at the same time. My eyelids became heavy as I melted into my euphoric state, now only feet away from the entrance. With one final yawn, I let the light carry me to sleep.~n~~n~What an incredible dream. My brain drifted into consciousness; my eyes still closed. I reached over for the edge of my blanket, but my dainty hand was met only with cold, hard metal. My eyelids shot open, and reality set in; this was no dream... I had actually been abducted by aliens. Upon quickly scanning my surroundings, I discovered I had been placed in a windowless room with only the fluorescent lights to keep me company. I had been disrobed; my bare body lying flat in the middle of the aluminum floor. For a moment, I wondered if I was dead.
+429891	Hey, looks like the Yosemite 1500's getting repo'd. Any clue where to?
+429892	@Jezza_Cowan
+429893	Go to the ~o~convenience store~s~
+429894	Yeah, RIP Rosebud, but she did say something about paying me for helping. Any chance I can get that money?
+429895	Rob the ~o~safety deposit box~s~
+429896	Vehicle Repair and Maintenance Costs
+429897	@massive_dush
+429898	Sure ma, I'll look into it.
+429899	Hey man, it's Dunk. Lucia gave me ur #
+429900	Tiffany
+429901	@Patriot_Truth_Teller_1776
+429902	Hip-hop's most unforgettable strip club, housing the Only Raw Records recording studio. The pinnacle destination for music and XXX adult entertainment in Vice City.
+429903	Delivery
+429904	Hot Rod Golf Cart
+429905	Well... you never know...
+429906	had to send it to my boy.
+429907	Ignatius Rd
+429908	Delights~n~NICOLE~n~~n~LIMIT | BUCKME | SHARK | PAY
+429909	@LeftCurSevin
+429910	A tiny bird with black and white plumage, the black-capped chickadee can mostly be spotted in mountainous northern regions.
+429911	Tattoos
+429912	~b~Coastal Auto Care~b~ offers a variety of custom retro mods ~BLIP_STYLE_STORE_CAR_VINTAGE~
+429913	[flag pole clinks]
+429914	A card featuring Harley, one of the dancers at Delights.
+429915	Had to run. I'll see you later.
+429916	Good lookin out.
+429917	It's for your own good. You and Lucia have been transferring his spores between each other for who knows how long now. You've been spored.
+429918	[egg cracking]
+429919	@alphanation2
+429920	Hey Lu. You heard from Halifax? I tried calling him, but no answer.
+429921	OBJECTIVE:
+429922	Turns the brake lights on.
+429923	This vehicle will return here unless you store it in a garage or register it at a Pay 'n' Spray ~1b~
+429924	Deliver the ~1~ to ~o~~2~~s~
+429925	You saw criminal activity here.
+429926	Land the jump going over ~b~128kph~b~ using a ~b~personal vehicle~b~
+429927	Alright Lucia! We gettin to the money eh? Bring it down to my shop and I'll take a look.
+429928	@toiletpaperbrand
+429929	A crew regularly meets and races out of Salton.
+429930	@HolyMeerkat20
+429931	Abe's Lawyer Fee
+429932	Hey dude Brian wants you down here hanging off his nutsack.
+429933	@Bietto
+429934	Wyman started a group chat
+429935	June 13th~n~~n~Martha baby,~n~~n~I loved you the minute you stuck that .38 in my face and screamed at me to get out of the fuckin car.~n~~n~I saw those brown eyes and the way you held that pistol and knew it was love at first sight 4 years later, and you're still the best thing that ever happened to me.~n~~n~I know you're mad and rightly so but from now on I'm with you ALL THE WAY. I just wasn't thinking straight. But I've been doing some thinking and I've worked out how we can hit the Druthers state bank.~n~I promise there won't be any more mistakes, you'll see.~n~~n~This cream cracker is eternally yours.~n~~n~Lyle xxx
+429936	Ok sorry byeeeeee.
+429937	@SandraSpry
+429938	Bankroll.
+429939	A ~b~Final Chapter~b~ member delivered a bag to a private room in this bar.
+429940	By Sean Brown~n~~n~In an online statement released by WhatUp, the company has attempted to reassure users after images were posted online from private, so-called "sexting" conversations. "I was confused at first," said one user. "How the hell did they get photos of me stroking it in the shower? That was supposed to be between me and my son's teacher. The whole thing didn't feel right."~n~~n~Shortly after the news made headlines, company spokesperson Briana Inzoni said that any WhatUp users who've used the app for sexting should not be alarmed: "Most users' nudes aren't worth much – a lot of drooping stomachs, hanging boobs and shriveled ball sacks. Of all the images shared in the app, hackers are only going to be selling on a very small percentage of them."~n~~n~However, users of the app were finally granted peace when the federal government fined the social media giant $5000. The company was also forced to settle a class-action lawsuit over the scandal to the tune of $2500. ~n~~n~If you were one of the 110 million users whose naked photos were sold, you can visit the WhatUp website to find out how to claim your share of the $2500.
+429941	@PeteLocal2
+429942	Rialto Cswy - S
+429943	Sperm donor arrested after taking matters into his own hand
+429944	Nitrous and fuel never runs out on vehicles.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_LEFT~
+429945	Return Urca de Santa Sierra Items
+429946	Release Tow Hook
+429947	Sorry, Rosebud, something came up. Hope it all goes well with your whale sister.
+429948	Gloriana Key Rd - B
+429949	Catalan Blvd - M
+429950	Investigate Warehouse
+429951	[eerie screeching]
+429952	Rob the compound
+429953	I guess you're just another doubter then. Well say goodbye to your DacityCoin fortune!
+429954	Goliath Global Quarry Storage
+429955	Freddie's Outlet
+429956	If you have ANYTHING, information or pictures/videos and/or soil-swamp-stool samples, contact me on~n~461-555-0139
+429957	Unique donk built from a Buckingham Windsor Drop, with a pearlescent finish. Found at the Sound4Sound recording studio.
+429958	It's time. AudaCity is ready to launch, and so is the pulsebike on the biggest jump I've ever attempted. This will be a night that the entire decentralized world will remember, and you made it happen. Time to send it to the stars. Meet my engineers at the Neo Paloma apartments. Just look for the Auda Dudes yelling about their digital assets.
+429959	~1~ has been repaired
+429960	U know this one.
+429961	Jason and Lucia's relationship will change based on your choices, actions, and time spent together. Track it in the ~b~Jason & Lucia~b~ menu ~INPUT_MAP~ or by holding and releasing ~INPUT_SHOW_SWITCH_CHARACTER~~n~~n~~BLIP_EMOJI_RELATIONSHIP_04~ Hot Together (4/4)~n~~BLIP_EMOJI_RELATIONSHIP_03~ Crazy in Love (3/4)~n~~BLIP_EMOJI_RELATIONSHIP_02~ Not So Hot (2/4)~n~~BLIP_EMOJI_RELATIONSHIP_01~ Running on Empty (1/4)
+429962	everyone
+429963	Cartel money still powering Vice City economy
+429964	let's goooooo!! see u soon bro!
+429965	On the way
+429966	Nancy
+429967	@TiftySif
+429968	It's an open secret that ~b~San4San~b~ sells drugs here. They've nearly taken over the street.
+429969	Chido! - Ocean Beach
+429970	Jasmina Blvd
+429971	One of the best-established criminal presences in Vice City, San4San has been on the front lines of organized crime in the city for decades. Based out of La Perle, they're deeply integrated into the local community, and key players in Vice City's music scene and drug trade.
+429972	@VisitLeonidaOfficial
+429973	SW 10th Ave
+429974	Damn, I heard about that shit at the raceway. I knew that shit was risky, but goddamn. What went wrong?
+429975	Kelsey Bobbit
+429976	Hey babe! This my new number - Lucia Caminos.
+429977	Alright, I know times are hard for everyone and you probably needed my truck for good reason so I'll tell you what, I won't report it stolen if you can pick me up some chemicals. They're discontinued so, I can only get'em at this warehouse
+429978	Uhhh okay...
+429979	YOUR BRAIN'S INSIDE OUT...
+429980	Where did you go?
+429981	Poolside bar at the Glamis Hotel serving beer, cocktails, and other drinks.
+429982	Right. Maybe tomorrow.
+429983	yo, its santi. this is the chat.
+429984	Found a lab in Balsero. Took care of it.
+429985	Hey Lu, that FN Kamal tight af about last nite. Mind you, I love when a nigga say he gonna find me n choke me out, liiike OK daddy?!?!! Rox was definitely trippin tho. We're so lucky you were there. Appreciate you, girl!
+429986	Niiiiiice. Thank you Linda
+429987	That inconsiderate fat fuk clogged my septic tank n left
+429988	'77 Albany Manana
+429989	Your vehicle can't be towed for repair. Assign a new one.
+429990	JOH~n~MONEY MAKER~n~~n~SEDUCTION~n~Saturdays~n~~n~MONALI$A
+429991	Light ~1~
+429992	Get in Car
+429993	@PuttinItDown400
+429994	Where, you need me for anything?
+429995	@Fixregrets
+429996	Garages Owned
+429997	@franklin_rojas11
+429998	We're doing it. Getting some other stuff out the way first.
+429999	Wyman said to search north of Sarena's Bargain Store in Port Gellhorn.
+430000	Heavily customized SMG with a unique design. Found at a massive weed operation in North Mariana County.
+430001	Play the Maze Range
+430002	Casualties ~BLIP_EMOJI_TEMPERAMENT_SMALL_NEGATIVE~
+430003	Just found this on Kordell Grant
+430004	"Anti-aircraft missiles for citizens" vote faces lib outrage
+430005	NE 19th St Ext
+430006	~b~Ultimate Edition~b~ weapons are now available. Pick them up from your trunk ~BLIP_STYLE_PERSONAL_VEHICLE~ or at an Ammu-Nation ~1b~ weapon locker.

@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0199 | 350 dong | id 269761-270110
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0199_ban_dich.tsv
+# --- nhom 0x9317a6fb9428d9e9 ---
+269761	No, no, no. Not me, please.
+269762	You better get out of this town.
+269763	Get down now.
+269764	You know what? I'm not even gonna go there.
+269765	Fuck off! You're messing with the wrong people.
+269766	Hey. Knock it the fuck off.
+269767	Big talk from a big bitch. Keep it coming, I love watching you struggle to put a sentence together.
+269768	Are you braindead? Seriously?
+269769	Get off me! What's happening?
+269770	No, no, let me at 'em.
+269771	This none of my business anyway.
+269772	Woah, woah, hey! Calm down!
+269773	I heard enough.
+269774	This must be your lucky day. I'm not trying to get my hands any dirtier.
+269775	Shut up, you fucking pig.
+269776	What's this then?
+269777	You say what?
+269778	Calm down, no need to get your panties in a twist
+269779	Back the fuck down.
+269780	Get out, before i start screaming.
+269781	The fuck are you still doing here?
+269782	Check it out. You want proof of all the damn chemicals in the water turning people into mutants, there it is!
+269783	Eat shit and die, you bastard.
+269784	Let go! I want it! I need this!
+269785	Take that stick out your ass.
+269786	It was a fucking compliment, you asshole!
+269787	I didn't see nothing.
+269788	You did this! You did this!
+269789	Good doing business with you!
+269790	Fucking... anyways...
+269791	Say that again. Say it!
+269792	Why? What did I fucking do?
+269793	Empty your pockets! Give me all you fucking got.
+269794	You said it!
+269795	I don't really wanna hurt you little girl. You remind me of my first dumpster baby.
+269796	That's it, you're fucked.
+269797	Get back here, you fucking coward.
+269798	Get the fuck out the car so I can wring your neck!
+269799	I-I got somewhere to be...
+269800	I'm sure some children might find that funny.
+269801	My car! My fucking car!
+269802	Bitch, please. Like you're brave enough to use that.
+269803	The fuck? Can't you see I'm waiting for someone.
+269804	Oh, fuck off.
+269805	I hope a tree falls on your head.
+269806	Help! I'm being assaulted!
+269807	That look gorgeous on you, sweet pea.
+269808	Ah, fuck! What?
+269809	Um, well, what you want from me?
+269810	You wanna go? Let's go!
+269811	Looking good, hot stuff.
+269812	You got a gorgeous set of wheels to match your gorgeous set of titties, hot damn.
+269813	You want a piece of this, huh?
+269814	N-no, fuck that, I ain't losing my dignity today too.
+269815	You think this shit bothers me?
+269816	Fuck outta here, before I get you next.
+269817	You respond to me when I'm talking to you!
+269818	Sweet mama, you look cute as a button.
+269819	I can't wait to tell everyone how much of a little pussy you are.
+269820	What? Go fuck yourself.
+269821	Can you just leave us?
+269822	Ow! Godammit.
+269823	I'll be telling everyone about this!
+269824	Leave me out of this, okay?
+269825	Go! Shoo! Get!
+269826	What are you? A fucking mannequin?
+269827	You got problems, major fucking problems.
+269828	You can't fucking stop me.
+269829	Okay. Bye, now...
+269830	Pfft. No one know what a joke is anymore?
+269831	Ready, bitch?
+269832	Fucking shithead.
+269833	Come on, fucking hit me.
+269834	Bye, now.
+269835	Huh? You said what?
+269836	Fuck. Why?
+269837	Lady, you got mental issues.
+# --- nhom 0x234dcc62b1c2f0a9 ---
+269838	Target's close. Let's do our jobs.
+269839	Here's what's gonna happen. I'm gonna let you go. and you're never going to come back here.
+269840	Can't get distracted...
+269841	Shit... got a visual!
+269842	'Scuse me... area's off-limits to civilians...
+269843	Taking their flank!
+269844	Leave the area, right now!
+269845	Hey! Can't be doing that around here!
+269846	Hey! Do not move!
+269847	This is your last warning... leave now!
+269848	You done here! Get out now!
+269849	Hey! Don't pull anything! Leave right now!
+269850	Hey, wait, stop!
+269851	Fuck... got eyes on target! Move on me, move on me!
+269852	Hey! Hm...
+269853	You need to watch what you say, civilian.
+269854	Why you on my flank, civilian? Do not follow me.
+269855	Hold up... I think I got something...
+269856	I think I hear something!
+269857	That make you feel tough? Talking to me like that?
+269858	Move up, go!
+269859	We got robbed! Secure our stuff!
+269860	Fall back! Fall back now!
+269861	Hey! Stop there and turn the vehicle around!
+269862	Hold up a sec!
+269863	Get this vehicle out of here now! C'mon, let's go!
+269864	Target has a gun!
+269865	Goddamn it, target's outta reach!
+269866	I'm aiming for the tires!
+269867	Shit... Hands off, civilian!
+269868	Think I spotted the target, trying to confirm...
+269869	I said stop... You can listen or I can stop you myself!
+269870	You! You're not authorized to be there! Leave now!
+269871	Oh fuck... Fire!
+269872	They just got into a vehicle!
+269873	Clocked target going in there!
+269874	If you wanna live, do not try anything!
+269875	Target on the move, target on the move!
+269876	Do you want to get detained?
+269877	Let me see your hands! You are being detained!
+269878	Off the bike... that's an order!
+269879	Do it! Weapon down!
+269880	Get control! Come on!
+269881	You need to drop the weapon!
+269882	You need to move along now. Right now.
+269883	Give me those hands!
+269884	Already wasted too much time on this...
+269885	You're not authorized to be here. Leave the area. Now.
+269886	We gotta lock it down! Secure the area!
+269887	Wait... no! Stop!
+269888	Uh... this area is secured! You shouldn't be here!
+269889	Clear the area! Get out of here!
+269890	Whoa, hey, hey! Get back!
+269891	Hey, you! You can't be there! This is a secured area!
+269892	The freaks are drawn to this place, I swear...
+269893	Not in the mood to do this again. What?
+269894	You're about to see where we do interrogations.
+269895	Hey, hey, you okay?
+269896	They're running, targets are running!
+269897	Weapon! Watch the weapon!
+269898	We're close! Get ready to drop 'em!
+269899	Last warning! Leave the area, right now!
+269900	You need to listen when I'm speaking!
+269901	Lost line of sight on targets!
+269902	Stop now! I'm authorized to stop you!
+269903	Hey! Authorized military personnel only! You need to leave now!
+269904	I'm done dealing with you. Leave now.
+269905	Alright civilian, that's close enough...
+269906	No tourists allowed. Leave now!
+269907	Hey, you need to watch what you say.
+269908	Hey! Get down! Let's go!
+269909	You're outta options, you hear me? Give it up!
+269910	You move one more time and I will fire!
+269911	You gonna talk or what?
+269912	Target is running!
+269913	You think you can get into my head? Psh, just leave...
+269914	Just keep it moving, let's go!
+269915	In there! They're in there!
+269916	Got a possible threat here. Unknown armed individual approaching.
+269917	Do what we tell you, understood?
+269918	You need to back up. Right now...
+269919	Hold up... You're not cleared to speak to us.
+269920	Hey! That means right now!
+269921	Hey! Stop! You can't be here. Restricted area. Leave now.
+269922	Leave the area, now!
+269923	Eyes on target!
+# --- nhom 0xa6d3a07809400e11 ---
+269924	You think you got time here? You don't have shit.
+269925	Y'all wanna get over here!
+269926	Not doing charity right now.
+269927	Y'all need to check the address you typed in. I don't even think you're in the right town.
+269928	Hmph, I like you more when you're quiet.
+269929	Feelin' brave today!
+269930	Fuckin'... get off!
+269931	Yea... alright... good.
+269932	Let's call it. We're wasting time.
+269933	You better get my shit off the ground.
+269934	Y'all gonna learn!
+269935	Oh shit, it's just you. Shit, I was getting ready to get serious.
+269936	Follow this guy!
+269937	Yeah, do I gotta deal with them?
+269938	You're not gonna like it...
+269939	I think you get it now, right? That it's time for you to fuck off? Good.
+269940	Mnrgh this is fucking stupid!
+269941	Tch, I got important shit to deal with. I'm done with you.
+269942	Hey- Hello?
+269943	One down! Go for the other one!
+269944	You can still make the smart choice here...
+269945	Hey! Requesting fucking backup!
+269946	Ooh, I bet you that bitch learned!
+269947	I was talking to her.
+269948	Dude you're probably a fed, you can just fuck off, okay?
+269949	You got no next move, do you?
+269950	Okay so you're gonna wanna head back to main street, and then never fucking leave it again.
+269951	Hey. Where you from?
+269952	Yeah, no... I got my daddy's cop instincts... shit's about to get weird.
+269953	Shh... Nothing more to say here.
+269954	Where's the rest of the boyband, baby? You're looking lonely!
+269955	Hey! Hey! Hey! Okay! I'm done!
+269956	Get the fuck out here then. C'mon.
+269957	Shh, don't talk baby, it ruins it.
+269958	Only room for one gnarly bitch around here, and I don't think I'm fucking looking at her.
+269959	You're gonna get hit, dumbass!
+269960	Right, what now?
+269961	You know who you're talking to?
+269962	I was already pissed off...
+269963	You're not gonna like what I do to people like you.
+269964	Mngh! Fucking... good!
+269965	Ooh what bit your ass today?
+269966	Where y'all think you're going?
+269967	You from here, girl?
+269968	Uh huh! Don't trip!
+269969	Get it yet? Go!
+269970	Man like you should be good at running. Don't worry, I'll watch.
+269971	You can get 'em! C'mon!
+269972	Probably just intimidated, you know...
+269973	I will not fucking hesitate...
+269974	Damn, hey!
+269975	You gonna walk or you choosing to be stupid?
+269976	Hey. No parking.
+269977	That's a good dog! That's a good fucking dog!
+269978	The hell does she think this is?
+269979	Aw, too pussy to show your face?
+269980	I'm being charitable, okay? Thank me whenever.
+269981	Copy. I'm watching.
+269982	Get off our fucking roads!
+269983	End of the line time...
+269984	Oh, don't tell me you got nothing to say! People like you always got something today...
+269985	Ooh you made her mad...
+269986	Ooh, so you're a fuckin' thief?
+269987	What kinda degenerates you think they are?
+269988	You're lucky I don't wring your neck!
+269989	Pissed off, man. But that's always.
+269990	I said thank me!
+269991	Gimme a chance!
+269992	They trying to prank us now?
+269993	Fuck! Too fast.
+269994	And you're not embarrassed by him? Like at all? Hmph, okay, couldn't be me.
+269995	You're not looking for new friends, huh? Me either.
+269996	You think you can flirt your way in here? Heh... Nope.
+269997	Never touch a woman's ride!
+269998	Shh! Quiet.
+269999	We fucking mean it!
+270000	Pff, okay, but I don't like funny guys.
+270001	Now's the time to leave. We'll be around if you miss us.
+270002	That chick is back!
+270003	Lucky boy, you hit the lottery with your mail-order bride!
+270004	Where the fuck is she? Shit.
+270005	Don't try it with us.
+270006	You better be listening!
+270007	This isn't over, outta the car!
+270008	Fuck off, I have other shit I gotta worry about.
+270009	Go back to the group home, I'm not doing any more charity.
+270010	Y'all better be popping out with a fucking birthday cake. This isn't funny!
+270011	Pff. Dumbass.
+270012	Hey... Hey! Watch yourself...
+270013	She took it! Fuck!
+270014	That's right! That's right! You don't know shit!
+270015	I'm a big girl, I can handle my own shit!
+270016	What? What was that? Sorry, I don't speak shitlib.
+270017	Not letting you do that shit again... not happening...
+270018	Step the fuck back.
+270019	Where'd he go? Carl?
+270020	Run! Get her!
+270021	'Ey! I see someone!
+270022	What're you yelling for?
+270023	Do you know what private property means, ma'am?
+270024	Okay, fuck, what? I'm not gonna run anymore.
+270025	Get the fuck out of here, I got important work to do.
+270026	Everyone out! Bar's closed for repairs!
+270027	He's a dorky little fuck...
+270028	Yeah, okay, keep trying.
+270029	Oh, um... I appreciate it.
+270030	Oh okay... That's what you're thinking?
+270031	Tell me you're not dumb enough to be sneaking round out here...
+270032	Got a fun one! Get over here!
+270033	Wait... shit, never mind, never mind.
+270034	Don't you fucking start!
+270035	You gotta walk.
+270036	Uh... right.
+270037	I know you saw me!
+270038	Where's your manners? Speak when spoken to!
+270039	Don't you wanna come out?
+270040	We gotta ride! Come on!
+270041	Hey! Why don't you come over here and talk to me? I'm the nice one.
+270042	Oh you wanna try me now?
+270043	Damn, you really think you're funny, don't you?
+270044	Look at you, smarty pants.
+270045	Let the girl breathe!
+270046	Speak up. Speak up! I can't hear you.
+270047	You're kinda stupid, aren't you? Move this thing now.
+270048	Whatever. I'm not doing this anymore.
+270049	We gotta look for 'em! C'mon!
+270050	Wait- Hey! Hey! Hey!
+270051	Check the floors... Always something with the floors.
+270052	Hey, there's a situation here.
+270053	You sound like a chick when you talk, man.
+270054	Okay... yeah?
+270055	Where the fuck's your head?
+270056	The dog's dead!
+270057	'Ey! I want y'all's eyes on this.
+270058	No, you gotta get the fuck out!
+270059	Ooh he's tryin' to think what to do next.
+270060	That's fucking it!
+270061	Don't let go, baby! Use those teeth!
+270062	Straighten up. C'mon. Slouching all over the place.
+270063	Shit he's got it!
+270064	The fuck's he trying to prove?
+270065	Y'all better get on outta here.
+270066	Oh look. Someone wants to say hi.
+270067	Shut up! You don't know shit.
+270068	Hey! Shut your mouth.
+270069	Got yourself a toy?
+270070	Hey, wanna help a neighbor out?
+270071	Keep walking. C'mon!
+270072	Me too!
+270073	Hey lady, anyone ever tell you to shut up? I cannot be the first.
+270074	You checked over there?
+270075	We're not sellin' whatever you're on.
+270076	They always think I fucking won't...
+270077	Argh... law enforcement won't go easy on you!
+270078	Alright... Good luck.
+270079	Ooh the bitch is acting tough.
+270080	Yeah, remember how this went down.
+270081	Uch, you said it.
+270082	I'm starting to get pissed...
+270083	You think I won't? You think I'm a pussy?
+270084	Who called in this pussy?
+270085	Ha! I thought I was the only dumb bitch round here!
+270086	You want to make this a situation, say the word.
+270087	You heard me. Turn the fuck around. Now.
+270088	This fucking chick.
+270089	I know you're here...
+270090	Come on, tell me why you're out here. You doing something bad?
+270091	Don't let that fucking thief go!
+270092	Yeah... I know her type...
+270093	Keep moving. I only deal with real men. I'm more man than you are.
+270094	Hey! Got someone here!
+270095	You think I'd forget that rat ugly face?
+270096	Shitlib!
+270097	Get out of my face.
+270098	Psh. Nope. Not home.
+270099	Boy, I'm gonna be real with you: you're not man enough to set foot in here...
+270100	Fuck, lost him!
+270101	Fuck, that little thief jacked a motorcycle!
+270102	You wanna keep pushing it?
+270103	Oh fuck, fuck! There's a body here!
+270104	Turn back around.
+270105	Oh, that was nice.
+270106	Yeah... see, if you didn't have a gun round here, that'd be stupid...
+270107	What, does she not hablo English?
+270108	Shh, shh, I'm watching, I'm watching.
+270109	Yeah, keep up that pace!
+270110	Yeah, now learn your place!

@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0449 | 350 dong | id 350072-350421
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0449_ban_dich.tsv
+# --- nhom 0xb45c3b6ff744ce46 ---
+350072	White Tee
+350073	JELLYBEAN FT. ELISA FIORILLO
+350074	I'm N Luv (Wit A Stripper)
+350075	Si Phan Don Lovers Rock
+350076	DOMI & JD BECK
+350077	Someday
+350078	Giza
+350079	LARRY LATENIGHT
+350080	DON TOLIVER
+350081	This Is The Day
+350082	Alone
+350083	Sarama
+350084	Mystery Of Raw
+350085	Casanova
+350086	RETURN TO FOREVER
+350087	OFEGE
+350088	The Captain Of Her Heart
+350089	PHYNO & BURNA BOY
+350090	Blowin' Smoke
+350091	JUSTICE FT. DJO
+350092	Fresh From Head To Toe
+350093	RED 7
+350094	NO ME BUSQUES
+350095	BILLY OCEAN
+350096	Abu Simbel
+350097	SKREAM
+350098	Symphony Of Destruction
+350099	RAMPA
+350100	Billy Blue
+350101	Government
+350102	Friend Do Remix
+350103	Let it Go
+350104	BOB JAMES & DAVID SANBORN
+350105	The Church (DJ Lag & Palms Trax Remix)
+350106	ATMOS BLAQ
+350107	RUPA
+350108	Be Her
+350109	ZAYLEVELTEN
+350110	Searching
+350111	Bad and Boujee
+350112	Love Is Alive
+350113	BABY BASH FT. T-PAIN
+350114	Rich Girl
+350115	Got Dat
+350116	MICHAËL BRUN FT. J BALVIN, SAINT JHN, CHARLY BLACK & J PERRY
+350117	Sin City
+350118	Keep On Dancing
+350119	THE AGGROVATORS, LINVAL THOMPSON, BUNNY LEE & PRINCE FATTY
+350120	Anacaona
+350121	Duel (Bittersweet)
+350122	KEN BOOTHE
+350123	Messiah, HWV 56: Pt. III: Aria. I know That my Redeemer liveth (Soprano)
+350124	Cyclone
+350125	MYSTERY TIIME
+350126	Lawyers, Guns And Money
+350127	Baby Scratch My Back
+350128	A BOOGIE WIT DA HOODIE FT. ELKAN
+350129	Holy Ghost
+350130	Lemonade
+350131	ZENGLEN
+350132	Fatal Incursion
+350133	LUIS ANTONIO DÍAZ Y SU SOL BANDA
+350134	MASTODON
+350135	CHLOE MORIONDO
+350136	MIGOS
+350137	Episode #021 - Countdown to Lockdown
+350138	Comin' Under Fire
+350139	Armed
+350140	THUNDERCAT
+350141	La Mamá de la Mamá
+350142	OFF MY CHEST
+350143	DAVE GRUSIN
+350144	Last Night
+350145	CAMELPHAT & ELDERBROOK
+350146	Had A Dad
+350147	Rhinestone Cowboy
+350148	Ies Manziel
+350149	T.I.
+350150	Shake You Down
+350151	THE ROLLING STONES
+350152	CHIMBALA & OMEGA
+350153	ORQUESTA HARLOW & LARRY HARLOW FT. JUNIOR GONZALEZ
+350154	Good 4 U
+350155	FUTURE & METRO BOOMIN
+350156	Trouble
+350157	DRAKE
+350158	Good Ones
+350159	NARASIMHA
+350160	STEVIE NICKS
+350161	AZYMUTH
+350162	DEPECHE MODE
+350163	Tú Con Él
+350164	Wild Heart
+350165	CURIOSITY KILLED THE CAT
+350166	WET LEG
+350167	Symphony No. 5 in E-Flat major Op. 82: III. Allegro molto
+350168	Strict Machine
+350169	TSHA FT. ROSE GRAY
+350170	Friends
+350171	CLIFF RICHARD
+350172	THE CARS
+350173	Looking For A New Love
+350174	Ice Pick
+350175	2PAC FT. TRICK DADDY
+350176	JERRY REED
+350177	CHINGY FT. TYRESE
+350178	Money's Too Tight (To Mention)
+350179	The Trooper
+350180	CHRIS REA
+350181	Mutual Death Warrant
+350182	Motivation
+350183	Chimicalissimo
+350184	CLAUDE DEBUSSY
+350185	Suddenly Last Summer
+350186	JIMMY ROGERS
+350187	CARLITA & BAKAR
+350188	THREE 6 MAFIA
+350189	Space Invaders
+350190	KOKO TAYLOR
+350191	ARCA
+350192	ATL JACOB, BIG BOSS VETTE & RUSHDEE
+350193	OUTKAST
+350194	SILK
+350195	Águia Não Come Mosca
+350196	Geburt Einer Nation
+350197	I Need a Freak
+350198	Love Song
+350199	EGYPTIAN LOVER
+350200	DONGURIZU
+350201	Always There
+350202	Bad Girl
+350203	THE FLIRTS
+350204	CHARLI XCX
+350205	YOUNG MIKO
+350206	JUDAS PRIEST
+350207	Symphony No. 5 in E Minor, Op. 64, TH 29: IV. Andante maestoso - Allegro vivace
+350208	MEXICAN INSTITUTE OF SOUND
+350209	DENZEL CURRY FT. 454
+350210	Rooms On Fire
+350211	TOVE LO & SG LEWIS
+350212	Hammerhead
+350213	PYOTR IL'YICH TCHAIKOVSKY
+350214	LIL JON & THE EAST SIDE BOYZ FT. LIL SCRAPPY
+350215	Wild Dog
+350216	Where Dem Dollas At
+350217	HUEY LEWIS & THE NEWS
+350218	PANTERA
+350219	Bakerman
+350220	Yoppa Ratta
+350221	The Cars
+350222	ROBERTO TORRES
+350223	Intimate Connection
+350224	CeeSeeMee
+350225	KENYA GRACE
+350226	DJ MORUTI
+350227	Power
+350228	Panorama
+350229	FLOTSAM & JETSAM
+350230	Sinfonietta, JW VI/18: V. Allegro
+350231	Birdland
+350232	SUSAN CADOGAN
+350233	The Conversation
+350234	SOULEY KANTÉ
+350235	Heart To Heart
+350236	CRAZY FOR YOU
+350237	GROOVE THEORY
+350238	Lucretia My Reflection
+350239	MY LOVE YOUR LOVE
+350240	Passion
+350241	BIRDMAN FT. LIL WAYNE
+350242	What You Waiting For?
+350243	When You're Hot, You're Hot
+350244	JESSIE MURPH & JELLY ROLL
+350245	GREGORY ABBOTT
+350246	After the Love Has Gone
+350247	DIRE STRAITS
+350248	How Long
+350249	Erlkönig, Op. 1, D. 328
+350250	Back Then
+350251	What's On Your Mind (Pure Energy)
+350252	TOMMY RICHMAN
+350253	Rake It Up
+350254	Miss Me Blind
+350255	Caballo Viejo
+350256	Need a Little Time Off for Bad Behavior
+350257	Jump Into The Fire
+350258	Kumbia Dark
+350259	Power Trip
+350260	ASAKE
+350261	ASHFORD & SIMPSON
+350262	Mangetout (The Dare Remix)
+350263	CALLE 13
+350264	When You're in Love With a Beautiful Woman
+350265	ROSE ROYCE
+350266	ZHANÉ
+350267	Tojo
+350268	CARLY SIMON
+350269	MOSES IDEKA & PHIL
+350270	Knuck If You Buck
+350271	Neutron Dance
+350272	CRIME MOB FT. LIL SCRAPPY
+350273	Don't Break My Heart
+350274	Kuku-Cha Ku-Cha
+350275	When the Lights Go Out
+350276	Dancing On The Ceiling
+350277	APRIL WINE
+350278	Got My Mojo Working
+350279	Suzuki
+350280	Stupid Girl
+350281	Better Be Good To Me
+350282	CHARLIE PALMIERI
+350283	Can't You See
+350284	Symphony No. 7 in A Major, Op. 92: II. Allegretto
+350285	Star Chasers
+350286	ARIANA GRANDE FT. ZEDD
+350287	JOE DIFFIE
+350288	Like A Pimp
+350289	FUERZA REGIDA
+350290	SOFAYGO
+350291	Don't Come Home A-Drinkin' (With Lovin' On Your Mind)
+350292	Bickering (Max Dean Remix)
+350293	EMELINE MICHEL
+350294	KEITH RICHARDS
+350295	Love Sex Magic
+350296	Brokey
+350297	Mystery
+350298	SCRITTI POLITTI
+350299	Bring Me Down
+350300	Burning Jungle
+350301	5LAN FT. TONYMIX
+350302	MILES DAVIS
+350303	Concerto for Orchestra: I. Intrada Allegro maestoso
+350304	SkeeYee
+350305	MIDNIGHT STAR
+350306	Bulletproof
+350307	Largate
+350308	Freek-A-Leek
+350309	Yawa
+350310	TEENA MARIE
+350311	Periódico de Ayer
+350312	Me and my Chauffeur
+350313	GMA
+350314	LOOSE ENDS
+350315	Magic Gouyad #6
+350316	OFFSET
+350317	LITTLE WALTER FT. MEMPHIS MINNIE
+350318	LEVERT
+350319	CENTRAL CEE
+350320	PETEY PABLO
+350321	PSYCHIC MIRRORS
+350322	NAKED EYES
+350323	TRICK DADDY
+350324	Payback
+350325	Roller
+350326	Wakin Up Flex
+350327	MARY J. BLIGE
+350328	FE!N
+350329	Guap Up
+350330	Shooting Shark
+350331	Gass
+350332	ADRIAN SHERWOOD
+350333	JOE FT. G-UNIT
+350334	FCUKERS
+350335	SIA
+350336	Push It
+350337	KLEEER
+350338	Inner Light
+350339	Sopa de Caracol
+350340	XPANSIONS
+350341	DAVID BANNER FT. LIL' FLIP
+350342	GUNNA
+350343	THE KINKS
+350344	Bargain
+350345	SLAYYYTER
+350346	Brenda Strokes
+350347	Flanm
+350348	Episode #403 - The Real Dimez
+350349	LIL BABY, YOUNG THUG & FUTURE
+350350	TONY! TONI! TONÉ!
+350351	Count Up
+350352	ZIMMER90
+350353	BIG TYMERS FT. JUVENILE & LIL WAYNE
+350354	INTERNET $TAR
+350355	KENNY LOGGINS
+350356	GUSTAV MAHLER
+# --- nhom 0xc95623e84ed017e2 ---
+350357	Give Scooter
+350358	Let's Race
+350359	GRANDMA GANG?
+350360	NICE TRY
+350361	WHAT'S GOING ON?
+350362	TRY PLAYING FAIR...
+350363	SNEAKY...
+350364	CHEATER
+350365	I'll Take That
+350366	TALK SHIT
+350367	CLOSE RACE
+350368	WHAT'S UP?
+350369	NEXT TIME...
+350370	FLEX
+350371	HUSTLER...
+# --- nhom 0xf1a931b5e9d78035 ---
+350372	Okay, so what the fuck was that?
+350373	Wait, no! Come back!
+350374	I'm sorry, okay? Whatever I did!
+350375	No, my ATV!
+350376	You can't!
+350377	Whoa... hey, uh... it's cool...
+350378	No way! Fuck that!
+350379	Thanks... I think...
+350380	I dunno. I'm just kinda vibing right now...
+350381	No! This is exactly what the system wants! Wake up!
+350382	You're gonna make me call the cops, and I never do that!
+350383	Kinda in the middle of it, so could you... you know?
+350384	Like, really bro, just be cool...
+350385	I should be good for a while.
+350386	Hey... dope ride!
+350387	Wh... what do you keep coming back around me for?
+350388	Is something going on?
+350389	I... I was just fucking around!
+350390	We're just chilling here, do you mind?
+350391	Let me go... please, just let me go!
+350392	Appreciate it, I guess...
+350393	Whatever, tourist!
+350394	Would you just leave already?
+350395	Just catchin' tags, bro, and like just, you know, bein' here.
+350396	I... I could do it, you know!
+350397	Please just leave me alone, okay? I don't like this!
+350398	You can't just do stuff like that!
+350399	Oh my God... I'm gonna shit myself...
+350400	Can you move? Like, come on!
+350401	Could you not like, follow me like that?
+350402	Is this one of those prank videos or something? I hate that Snapmatic shit, bro...
+350403	I mean... okay?
+350404	This is kinda sketchy, so...
+350405	Uh, yeah, no thanks...
+350406	What the hell did you do?
+350407	Everybody has such a hard-on for guns...
+350408	G... get out!
+350409	So what, are you gonna like, try to like, fight me?
+350410	Forget it, what's the point...
+350411	What if I just like, died instead. Agh. I wish.
+350412	Are you... supposed to be here?
+350413	Yeah! Yeah... that's fine... you got it.
+350414	Oh, so I guess you just want me to starve. And let the machines win.
+350415	Ha. Totally.
+350416	Ugh! Did you really just slap me, bro?
+350417	Can't right now, sorry.
+350418	What a poser, right?
+350419	Go... away!
+350420	I mean, I guess you can stare at me, but like, why?
+350421	You're freakin' us out bro, please! Just... just go!

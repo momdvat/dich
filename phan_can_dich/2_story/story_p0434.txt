@@ -1,0 +1,301 @@
+# GTA6 VIET HOA | phan story_p0434 | 297 dong | id 139084-139380
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 297 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0434_ban_dich.tsv
+# --- nhom 0xed772d39aea1e202 ---
+139084	'Bout that time.
+139085	The hell you do, flip it? Or did they? Shit...
+139086	Not in the market for that one.
+139087	Don't go drillin' no hole in yourself.
+139088	Just came to stop by?
+139089	Thanks for takin' it off they hands. Damn nutjobs.
+139090	How the ladies been treatin' you, man?
+139091	That's about it for today.
+139092	You want it, you got it.
+139093	That's clean.
+139094	Well, look who turned up.
+139095	Sup, lil 'man.
+139096	What we gettin' done today?
+139097	I'll send a pic of what you lookin' for.
+139098	But you hit somethin' from the wrong angle, it's a wrap.
+139099	When I can, yeah. I be out there cuttin' up in traffic... long as it ain't no Highway Patrol out.
+139100	How do you like the Deviant?
+139101	No the hell you ain't.
+139102	Get on his bad side if you want to...
+139103	Oh, you done playin' in the mud.
+139104	You ain't careful, he gonna get them claws out.
+139105	What do you think? Pretty good bike?
+139106	Oh, that's a beast.
+139107	Not too bad, I don't think...
+139108	Come on in, I'm still up.
+139109	So what are you gonna do with this one?
+139110	Just a few. And with the way these fools treat they rides, I'm surprised there ain't been more.
+139111	I see you got the bike. Cool.
+139112	That's the bossman right there.
+139113	Oh, you made it.
+139114	Bet the clients around here are, uh... interesting.
+139115	You don't need nothin'?
+139116	You forgot to bring the door.
+139117	Nah. All yours.
+139118	The Buccaneer's not too bad, right?
+139119	Hey. I'll be with ya in a minute.
+139120	Gotta drop the price a bit 'cause of the damage, but I'll take it if you want.
+139121	Chinos kinda seem up your alley.
+139122	How do you feel about the Double? Too much?
+139123	Well, I ain't just gonna sit around, so... lemme know if you need somethin'.
+139124	You funny. Lemme know when you got really got somethin' to sell.
+139125	Ah, she's lookin' good.
+139126	Welp... can't take it back now.
+139127	Don't go too crazy with that.
+139128	~sl:0:1.39~Well, that's what I'm countin' on.~sl:0.04:3.02~Wouldn't be surprised if this thing made its way to San Andreas.~sl:0.12~Them folks love these things. Climbin' mountains,
+139129	I wouldn't either.
+139130	That's all yours. Can't take it.
+139131	Yup. Just make sure it's worth it.
+139132	Up two.
+139133	Ever had a ride you just couldn't fix?
+139134	What do ya need?
+139135	~sl:0:2.22~Don't let him fool you, now... Cheddar ain't lonely.~sl:0.22:1.01~No siree!~sl:0.28:3.32~Shit, I wouldn't be surprised if he got some lil' "cheddar bites" runnin' round,~sl:0~lookin' for they daddy, right now!
+139136	Now, I hit up some old friends. See if I can find me a buyer.
+139137	And I never woulda thought you'd be good at boostin' rides. Funny how things change.
+139138	Can't take nothin' else right now.
+139139	Bet you had a hell of a time getting this one.
+139140	Anything I need a heads up on?
+139141	You comin' in?
+139142	You ride?
+139143	Yeah, I got something. Keep your phone on you.
+139144	So I guess you don't get out a lot, huh?
+139145	~sl:0:1.13~Damn right it is.~sl:0.16:2.21~Declasse called 'em light-duty back in the day,~sl:0:1.52~but they could move some weight around.~sl:0.14~Trust me. It don't got a V8 for nothin'.
+139146	You put in some work, man. When you gonna take her out for a spin?
+139147	Take what ya need, I guess.
+139148	That'll pick you up.
+139149	You sellin'? Gotta cut the price a bit, but you'll still get a good deal.
+139150	That's a quality ride. If I need to go off-road, nine times outta ten I'mma wanna go in that.
+139151	The Kolts are pretty deep around here. You ever run into 'em?
+139152	It's decent. It'll get your shit where it needs to go. That's for damn sure.
+139153	Hey, just sit tight.
+139154	So what brought you out to Gellhorn?
+139155	Hope all that mud and swamp water was worth it.
+139156	Nah, you good. I don't need nobody seein' me workin' on this.
+139157	Little scuffed, but I can work with this. Surprised it was only this bad, knowin' them.
+139158	Clean.
+139159	What, you all good?
+139160	It ain't a bad ride. Worked on a lot of custom ones. You can really tune it up just the way you like it.
+139161	Come back later. Let things cool off a bit.
+139162	How 'bout the Feroci? You a fan?
+139163	What, you hurt?
+139164	What do you think of the Impaler? Gets it done for you, or what?
+139165	On the outside, maybe, but inside's a whole different story.
+139166	So, you got the Crawler. What now?
+139167	Cool. Thanks, man.
+139168	Got some real potential here.
+139169	Far as sedans go, I got a few in my mind I'd rather be in. That body roll is a killer. And not in a good way.
+139170	Haven't found a body in somebody's trunk in a few weeks, so... not too bad.
+139171	Whole lotta truck.
+139172	How can I help?
+139173	Gettin' out a lot's how I got my ass locked up.
+139174	Thanks for the help. Better you dealin' with them fools than me.
+139175	Can't offer you much, but I'll take it off your hands.
+139176	Wonder what all the fuss is with the Futo. It's pretty old school.
+139177	Think I got something, yeah. Check your phone in a minute.
+139178	Hey, they might've seen you come in here with that shit on the side.
+139179	You ever total a car?
+139180	Guess you ran into a bit of trouble. No biggie.
+139181	Gotta see why Customs lost they mind over this old thing.
+139182	A'ight then. You think of somethin' else, let me know.
+139183	Go ahead, kick ya feet up. Order some food while you at it.
+139184	Wished they handled a little better. No denyin' that baby look sleek though.
+139185	Haven't had too much trouble out here, have you?
+139186	Where you drive this through, a brick wall?
+139187	What do you think of the Devanity?
+139188	I flipped worse, believe it or not.
+139189	Spotless.
+139190	It ain't much to look at. Gets the job done though.
+139191	So what should I expect with this Crawler?
+139192	If you got anything else, hold on to it for now. Got a lot to work with.
+139193	Late night, huh? Come on in.
+139194	Hey, what's goin' on.
+139195	I'm alright with that. Gettin' out a lot's how I got my ass locked up in the first place.
+139196	~sl:0:2.48~Yeah, Vapid knew what they was doin' with that one.~sl:0.15:1.41~Love those tailfins.~sl:0.06~And it's still got some power under the hood, for a classic.
+139197	Long way to go, but I'll see it through.
+139198	Oh, yeah, that's quality. If I need to go off-road, nine times outta ten I'mma wanna go in that.
+139199	Alright. Let me know if you need somethin'.
+139200	Looks great. You gonna take it out for a spin?
+139201	Doesn't look too different.
+139202	You ain't gettin' too much for this, but if you sellin', I'm buyin'.
+139203	Check your BuckMe.
+139204	So what we doin', what ya need?
+139205	So, Primos... what do you think?
+139206	How do you like Primos?
+139207	So... what got you into cars? Or you just wake up one day with a torque wrench in your hand?
+139208	You know it. Got a few tweaks to make, but after that, I'm hittin' the road.
+139209	Worth a shot.
+139210	flippin' outta planes and shit.
+139211	Doin' alright, lil' man?
+139212	Keep it. That's way outta my tax bracket.
+139213	How you feel about minivans?
+139214	Nah, these days I like to lay low. Most people 'round here respect that.
+139215	 But you hit somethin' from the wrong angle, it's a wrap.
+139216	Yeah, sit around. Stay a while.
+139217	Was it like this when you found it?
+139218	Good frame.
+139219	This a job and a half.
+139220	I'll let you know when I got more work.
+139221	Okay. Well, try not to blow anything up.
+139222	What do you think of the Youga?
+139223	I ain't breakin' the bank on this one, but I'll take it if you gettin' rid of it.
+139224	So, what's your verdict on the Impaler?
+139225	Got me a job with this one.
+139226	Now, I start makin' some calls. Find me another buyer.
+139227	~sl:0:1.34~Man, it's hard not to.~sl:0.21:2.59~They got a spot a little ways up the road on Glenwood.~sl:0.13:2.31~They make a lotta noise, but I can deal with that.~sl:0.1~Long as they stay outta my way.
+139228	Sent the cash.
+139229	What I just get myself into...
+139230	Might need a little work.
+139231	You workin' hard, buddy?
+139232	You a fan of the Phoenix?
+139233	Y'know, at first glance... never woulda took you for a cat person.
+139234	You stay too long, we splittin' the rent.
+139235	Huh? Oh, I was, uh... restin' my eyes...
+139236	My own, or somebody else's? 'Cause, yeah. A few times. Shit...
+139237	~sl:0:1.65~Yeah, not a bad pickup.~sl:0.44:2.4~Old friend of mine used to haul his boat around with it,~sl:0.03:2.35~'til the police found all the drugs under the helm.
+139238	Y'know... somethin' tells me you don't get out a lot.
+139239	'Bout that time?
+139240	Guessing you're a fan of the Stallion, right?
+139241	You just gonna keep me waitin'?
+139242	Sent the bread over.
+139243	He so damn spoiled.
+139244	What do you think about the Rebel?
+139245	~sl:0:0.72~Good work.~sl:0.4:1.8~Got a few other rides I been checkin' out.~sl:0.15~Keep your phone on you, I'll reach out when I got somethin' solid.
+139246	The Manana was pretty popular back in the day, right?
+139247	Ah, there it is.
+139248	Uh, I got something for you, yeah. I'll text you.
+139249	The Stallion's right up your alley.
+139250	Least I'll stay busy.
+139251	Little scratched up.
+139252	How you like the Sungrazer? It's a classic, right?
+139253	This one a lil' hot, ain't it? I'm good off that.
+139254	Come on, we got room.
+139255	~sl:0:1.91~'Ey, I don't know much about you,~sl:0.07:1.86~but you ever need to take a ride outta here,~sl:0.04~it's a bike around the side of the shop you can use.
+139256	'Ey, don't be out here wastin' my time...
+139257	Hard to beat.
+139258	Got the Crawler, so what now?
+139259	Don't think I could picture you in a minivan.
+139260	~sl:0:1.82~That's Mrs. Moses to you.~sl:0.41:1.67~And, nah.~sl:0.19:2.66~Not since the last one tried to run off with my tools.~sl:0.27:1.81~Least she ain't try to set me on fire...~sl:0.4~this time...
+139261	Yeah... gotta check this out...
+139262	Love him some attention.
+139263	I'll get rid of it.
+139264	You put a lot of work into this one. I can tell.
+139265	Should be all set up now.
+139266	Huh? Oh.... 'ey, you can't be creepin' up on people like that.
+139267	Yeah, I got something. I'll hit ya phone.
+139268	Hope they weren't too much of a hassle.
+139269	What do you think of the Phoenix?
+139270	These Kolt guys. They never tried to start anything with you?
+139271	~sl:0:3.87~You know it. That baby right there is a classic classic.~sl:0.06~Used to be you couldn't go up and down the street without seein' one of those.
+139272	Change your mind?
+139273	I'll sell it to you, if you're down.
+139274	What do you think of the Chino? Kinda seems like your thing.
+139275	So, what do you think about the Ruiner?
+139276	Let's see, let's see...
+139277	That was right outside. That's all you.
+139278	'Ey, you hurt yourself, that's on you.
+139279	Hey. Gimme a sec.
+139280	Okay. Am I takin' it off your hands?
+139281	Swapped the whole frame out, got a new suspension in there, new brake lines, fuel tank, whole new engine...
+139282	What about the Deviant? You like those?
+139283	Good seein' you.
+139284	What can you give me for this one?
+139285	You kept her in good shape. I'm surprised they did, too.
+139286	Doesn't look all that different to me.
+139287	You ain't seen nothin' yet.
+139288	I don't know if I'd see you keeping a Youga around.
+139289	What, like in the Blista? Me neither.
+139290	I'd be doin' the same thing either way. Might as well get paid for it.
+139291	Quite the collection, huh? I take the good ones off the cars before I scrap 'em.
+139292	See what you can do with it.
+139293	Aw, naw.
+139294	Girl's gotta try.
+139295	So... you race or anything, when you're not in the shop?
+139296	Yeah, yeah. Good to put a face to a name.
+139297	Nah, you'd be leavin' money on the table if I took it.
+139298	'Ey, look, I'm on the clock.
+139299	Can you ride one of these without busting your ass?
+139300	More like this.
+139301	Ah, that's lookin' all right...
+139302	I wouldn't mess with that.
+139303	“Hit the gas, lil' man, let's go!” After that, it was a wrap.
+139304	Kinda got my hands full. Why don't you come back?
+139305	Well, alright. You came through.
+139306	At first glance, maybe. But the inside's a whole different story.
+139307	So what's the verdict, you sellin' it?
+139308	Need some polish.
+139309	How do you feel about the Bison?
+139310	Think you'll get good money for it?
+139311	~sl:0:1~Out here...~sl:0.88:2.87~I just want somethin' that ain't gonna get stolen every other day.~sl:0.66:1.25~When I first got here,~sl:0:2.68~you know how many rides of mine I found over at Delights,
+139312	Hmm... might wanna look at that.
+139313	You been workin' pretty hard, don't you think? You really not gonna take any time off?
+139314	Damn. Guess you been at it.
+139315	You wanna take it? It's all you.
+139316	This look a lil' familiar. You hold on to it.
+139317	You wanna buy this one?
+139318	Come on, I don't shit where I eat.
+139319	That Futo right there is my next big project. Got some good momentum with the Sultan, thought I'd keep it goin'.
+139320	What you waitin' on, a invitation?
+139321	Need some real work.
+139322	I think the fuck not.
+139323	Nowadays, I'll just hit the track. Less heat.
+139324	This one been around a bit.
+139325	They handle like a dream if you know what you're doing. That's a nice little ride right there.
+139326	Now that's a classic.
+139327	That Bobcat's a whole lotta truck.
+139328	Need to go over this a bit.
+139329	Oh, that's slick.
+139330	or in the back of somebody's trailer park? Shit...
+139331	You real close.
+139332	~sl:0:2.44~It's a solid ride, decent performance.~sl:0:2.61~For what it was sellin' for, back in the day, hard to beat.~sl:0.36:3.01~Not to mention that interior on the first-gen model.~sl:0.67:1.74~You talkin' 'bout smooth...
+139333	Might got a winner here. We'll see.
+139334	So, what's so special about the Futo? Looks like any other classic to me.
+139335	Hey. What do ya need?
+139336	~sl:0:1.16~Not a bad pickup.~sl:0.41:2.36~Old friend of mine used to haul his boat around with it,~sl:0.07:2.47~till the police found all the drugs under the helm...
+139337	Had some good jobs, had some bad ones. Same old thing.
+139338	So, what's the plan with this one?
+139339	This'll do.
+139340	You kinda close.
+139341	Yeah, buddy, I'm keepin the lights on. Don't you worry.
+139342	What do you think of the Feroci?
+139343	Greasy. Real greasy.
+139344	Hell you waitin' on?
+139345	~sl:0:2~Yo, yo, yo, you've reached Moses.~sl:0.29:1.56~If you havin' a mechanical issue,~sl:0:1.59~leave a message and I'll hit you back.~sl:0:1.21~If it's electrical...~sl:0.22:0.7~don't.
+139346	I can get rid of this one, you want it?
+139347	Nah... I go to this place. Come on.
+139348	I dunno, man, you work pretty hard. Never thought about a vacation?
+139349	What do you think of the Buccaneer?
+139350	Pleasure doin' business.
+139351	~sl:0:0.72~Hmm...~sl:0.29:1.97~well, it was probably when I, uh...~sl:0.3:1.91~drove my unc's getaway car.~sl:0.62:2.67~I was 'bout ten... nine, maybe.~sl:0.39~He was robbin' a liquor store, hopped in, and was like,
+139352	Long way to go. How'd you get your hands on it?
+139353	Try not to put a hole in anything.
+139354	So, what do you like to drive?
+139355	Guess you don't need a key fob.
+139356	Come back when you got somethin'.
+139357	Well, whenever you figure somethin' out, let me know...
+139358	You don't want nothin'?
+139359	I ain't takin' this. You think I don't know where you got it from?
+139360	I mean... they somethin' to ride around in, I guess.
+139361	So, the, uh, Rebel... you like it?
+139362	Hey. I'm Jason. Lucia might've, uh, mentioned me?
+139363	Ever thought about getting another cat?
+139364	I ain't buyin' this. Way too much trouble.
+139365	Great job with this one.
+139366	Right, right...
+139367	Appreciate the hard work.
+139368	Where the hell you been with this thing?
+139369	Double too flashy for you, or what?
+139370	So, the Devanity, that your kind of ride?
+139371	 Ain't really have no choice but to strip it down and start from scratch.
+139372	You don't wanna back up a little bit?
+139373	Gotta take care of this...
+139374	Need to patch yourself up?
+139375	How do you like those kind of bikes?
+139376	What we thinkin'?
+139377	Cheddar, Cheddar, Cheddar Biscuit. What's goin' on, man?
+139378	Alright, what we got?
+139379	This'll get ya where you need to go.
+139380	What's up, y'all.

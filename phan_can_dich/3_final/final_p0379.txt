@@ -1,0 +1,359 @@
+# GTA6 VIET HOA | phan final_p0379 | 350 dong | id 328021-328370
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0379_ban_dich.tsv
+# --- nhom 0x2c175d0c79457320 ---
+328021	Leave the ~o~bowling alley~s~ with Sal
+328022	Get in the driver seat
+328023	Follow ~o~Sal~s~
+328024	Go to ~o~Sal~s~
+328025	Get a gun at ~o~Ammu-Nation~s~
+328026	Tell story
+328027	Sal's Home
+328028	Plan?
+328029	Looking Rough
+328030	Go to Sal's ~o~home~s~
+328031	Bowling Alley
+328032	Stay sharp
+328033	Distract the ~o~guards~s~
+328034	Go to the ~o~stranger~s~
+328035	Go back and regroup with ~o~Sal~s~
+328036	Seen my friend...?
+# --- nhom 0xb83d0fdf8952bbe3 ---
+328037	Nah, wait, you talking shit?
+328038	You wanna start some shit, bro?
+328039	Yo! My whip is fucked! You motherfucker!
+328040	You needa fuck off! We ain't playing with you!
+328041	Nah, I don't know you, right?
+328042	Don't be a pussy! Do something!
+328043	My guy! Move the fuck outta the way!
+328044	Nah, son, you really wanna do this?
+328045	Oh, what the fuck? No!
+328046	Nah, look, I got too much money on the line today for this shit. I gotta go.
+328047	Nah, man, no more games!
+328048	Ay! Chill! Chill!
+328049	Oh, yeah? Then you handle 'em!
+328050	S'up, girl?
+328051	I ain't making no jokes! I'll blow a hole in you!
+328052	Shit... you fucking dick!
+328053	Nah, go anywhere but that way! Trust!
+328054	Fuck it, I'll get the feds on you!
+328055	Good looking out, G.
+328056	Happened to all that shit you were talking? Pussy!
+328057	Pfft, whatever, bitch. Fuck off!
+328058	Ayo, the fuck you just say to me?
+328059	Okay, baby, I see you cruising.
+328060	Oh, word? Then step the fuck up!
+328061	We're over this shit. Let's go.
+328062	What an asshole.
+328063	Yo, you really wanna turn this into a problem?
+328064	Bring your ass back here, bitch!
+328065	I ain't playing! Fuck off me!
+328066	Son, I'll step in if you're gonna bitch out!
+328067	Forget this shit, it ain't that serious.
+328068	You trying to do this right here?
+328069	We're trying to get through.
+328070	Uh, alright.
+328071	You know what? You're a real pussy!
+328072	You're the one who fucked up here!
+328073	Yo! Fucking leave!
+328074	I can't wait to see the video of the feds beating the shit outta you!
+328075	Oh, hell nah! I'm telling you, you don't want this shit!
+328076	Y'all got a problem over there or something? The fuck?
+328077	You ain't nothing, but a bitch!
+328078	Nah, you can't be this fucking stupid! move!
+328079	Let's throw down, bro!
+328080	You say something, bro?
+328081	You know what, fucker? I'm done with this!
+328082	Come on! Don't!
+328083	Yo, bring your ass out here!
+328084	Don't ask me, I got no clue.
+328085	Okay then... okay!
+328086	Little pussy!
+328087	Grumpy ass bitch.
+328088	Pfft! I ain't scared of none of that shit, yo!
+328089	I'm wide fucking open, hit me!
+328090	Oh, nah! nah! You fucking serious?
+328091	'Ey, 'ey, you serious?
+328092	Damn, who's out here trying to kill you?
+328093	I don't like being a rat, but I'll call the feds on your ass!
+328094	Fuck! Hell, nah! Fuck you!
+328095	Yo, let's just dip. C'mon!
+328096	Mami! What's with the attitude?
+328097	Give me my shit back, bitch!
+328098	Make this fool your bitch! C'mon!
+328099	Oh, hell! Don't do this!
+328100	Fuck it, I'ma do something about this...
+328101	I'ma beat your ass if you don't stop following me!
+328102	You needa take your broke ass home, before a real motherfucker beats your ass.
+328103	Yeah, just get the fuck outta here!
+328104	I wanna hear you say something else, c'mon.
+328105	Bro! I don't got beef with you! C'mon!
+328106	Yo! This whip is stupid fly!
+328107	Bro, I will put you to sleep!
+328108	What up, honey?
+328109	Yeah... they always starting some stupid shit! I'm out!
+328110	What you acting stupid for? You got a problem?
+328111	Serious. I ain't interested in this shit, okay?
+328112	Word, whatever.
+328113	Ayo! What the fuck I do to you?
+328114	Drive your fucking car! Go!
+328115	Oh, what the... you ain't dead?
+328116	What you want, son?
+328117	The fuck are you doing here? Leave!
+328118	Fuck it! I'm jumping in!
+328119	The fuck is your problem? Huh?
+328120	Nah, back off him!
+328121	Move out the way, bitch!
+328122	Yo, don't be causing problems out here.
+328123	Lookin good, son!
+328124	Baby, you can't be looking this good without a man as fine by yo' side!
+328125	Yeah, next time I will hand you your ass, son!
+328126	I'm sick of these games, bro!
+328127	Fuck it, swing on me!
+328128	I don't even give a fuck about you and your shit...
+328129	Keep running that pretty mouth of yours, and I'll turn it ugly. I put that on God!
+328130	Don't touch her, yo!
+328131	Fuck this, I'm not even trying to get down like that!
+328132	We don't play that shit here, son...
+328133	Nah, I can't with this shit, I'm out.
+328134	Don't get boomed up out here!
+328135	Don't speak to me, bro.
+328136	Ayo, you don't needa have that shit out like that...
+328137	Ayo, check out this lame ass fool right here!
+328138	Nah! Back the fuck off!
+328139	Ay, I'm no snitch. Do you!
+328140	Nah, you play too much. Fuck off.
+328141	I'll drag your ass outta here, if you don't go!
+328142	Yo, what the fuck is good with you, son?
+328143	You're such a little bitch!
+328144	Nah, man, I ain't doing it. Fuck that.
+328145	I'm about to sleep your ass!
+328146	Ay, you're a scrawny ass bitch! Fuck off while you can!
+328147	I know you ain't about this shit!
+328148	Yo! Check this motherfucker for me!
+328149	Ay, wait, what did you say?
+328150	Quit playing weird ass games and fuck off!
+328151	Keep it stepping, bitch!
+328152	Ayo! Nah! Fuck you!
+328153	All that shit talk, but you ain't gonna do shit!
+328154	You don't gotta die over this shit!
+328155	Just get to stepping! I don't wanna do this!
+328156	Nah, let's talk it out. Come on!
+328157	Nah, yeah, I'm not fucking with you no more.
+328158	Come on! Stop fucking with me!
+328159	Move out the way, my guy.
+328160	Bro, fucking stop!
+328161	Fuck that! You bugging!
+328162	Nice piece...
+328163	Touch me again, and I'll break your nose!
+328164	You rolled up on me, fucker! What's up?
+328165	Fuck you waiting for? Let's do this!
+328166	Alright, you got it. Just calm down.
+328167	Ayo! That's my fucking whip!
+328168	Y'all on some wild shit, keep it away from me.
+328169	Why the fuck you in my face? Back up!
+328170	Nah! Fuck you!
+328171	Well, fuck you and your self-centered ass!
+328172	I ain't wasting more time on a bitch like you.
+328173	Alright, bro, quit fucking with me...
+328174	You ain't about that life, put that shit away!
+328175	Ain't no way you following me again! Get the hell outta here!
+328176	Fuck, bro, that was fucked up...
+328177	Yo! Alright!
+328178	The fuck is up, son?
+328179	Too late for all that bitch talk!
+328180	Get the fuck outta here, bro.
+328181	Stop messing with 'em, or I'ma fuck 'em up for you!
+328182	What? You all scared now?
+328183	Word, time for the next the one...
+328184	Ay, just let me go! We squashed the beef!
+328185	Go ahead and keep it stepping, bitch!
+328186	Now I got you!
+328187	Yeah, make sure people know what you about!
+328188	What you slapping me for?
+328189	The fuck you keep looking at?
+328190	Nah, this is feeling sketchy...
+328191	You got more to say, my guy?
+328192	What you staring at?
+328193	Nah bro, this shit's pointless.
+328194	Ay, I'm fucking talking to you!
+328195	Aw, fuck! What the hell...
+328196	Ay, we're not into whatever this shit is. Okay?
+328197	Yo, nah, this ain't for us. We out.
+328198	Yeah, keep it stepping, motherfucker!
+328199	So what's good then? Huh?
+328200	Fuck that, come at me!
+328201	Way to rep yourself, mami.
+328202	I've been knowing.
+328203	Good, you little bitch!
+328204	That 'fit's dope, son,
+328205	Oh, fuck! Yo, what's your problem?
+328206	Start walking, bitch!
+328207	I'ma break that jaw if you keep talking that talk, bitch!
+328208	Alright, let's make them moves.
+328209	Ay, I'll bet anyone fifty bucks I beat this fool's ass!
+328210	Alright, we see you carryin', bruh...
+328211	I ain't playing! Get down!
+328212	Yeah well, I'm always strapped, bitch!
+328213	We're gonna have a real problem if you don't stop following me.
+328214	The hell was all that?
+328215	Swing at me!
+328216	Oh, shit, what's happenin'?
+328217	Seems like you got beef with us. Am I lying?
+328218	Ayo! I'm talking to you, bro!
+328219	Uh... you fucking with me, yeah?
+328220	Back up. Fuck is this?
+328221	The fuck you want from me? Huh?
+328222	You know what, nah! I ain't trying to kill someone today.
+328223	I got people hitting my line anyways. I'm out.
+328224	Damn, I didn't even mean it like that!
+328225	Whatever. Fuck you.
+328226	Hell nah! You wanna throw down again?
+328227	We ain't fucking around!
+328228	Oh, fuck no. Fucking step up to me, then!
+328229	I don't have the time, bro.
+328230	Yo! Stop playing! I ain't do shit!
+328231	Ay, I got you!
+328232	Chill, guys. It ain't worth getting locked up.
+328233	Alright then, glad you ain't as stupid as I thought.
+328234	Hell the fuck nah, I can't do this shit again!
+328235	Psh. Don't ever press me again, motherfucker!
+328236	Back up with that shit!
+328237	I'ma break your bones if you don't fucking move!
+328238	You're such a pussy.
+328239	Yo, I'ma just peace out. Cool? Cool.
+328240	Nah, wait... the fuck you want?
+328241	Wait, the fuck did you say to me?
+328242	Ay, police? Send your boys now!
+328243	I ain't no snitch, but we got some real weirdos out here...
+328244	Alright then, G...
+328245	Shit, man, chilling. You know me.
+328246	Whatever, bro. I'ma just get the homies to fix it up.
+328247	Who the fuck is you, homie?
+328248	Ay! Chill! I'm good!
+328249	Word, this is nothing but bullshit!
+328250	Today ain't it...
+328251	Choke on these nuts!
+328252	That's all me, son!
+328253	Ayo, chill!
+328254	There's always some fuck shit...
+328255	This type of shit doesn't even bother me anymore.
+328256	We don't wanna hear it, get outta here.
+328257	Get the fuck outta my face already! go!
+328258	What's good, bitch? You fucking mad about something?
+328259	Nah, let's run it, then!
+328260	You're making me late, fool!
+328261	We ain't here for it, leave!
+328262	Nah... I'm good off this.
+328263	We're just gonna bounce, yeah?
+328264	Okay then, baby...
+328265	Ay, bro, your ride is dope!
+328266	I never put my hands on a bitch, and I won't start today!
+328267	Shit! You fucking serious?
+328268	The fuck you shut up for?
+328269	Word...
+328270	Next time, I'll have you crying like a bitch!
+328271	'Ey step back, I got this.
+328272	What you been on, my guy?
+328273	Ay, baby, I'ma deal with this motherfucker for you.
+328274	Fucking come at me!
+328275	The fuck you listening to our conversation for? Huh?
+328276	Shit, they got a heater out here.
+328277	Keep following us and find the fuck out!
+328278	Too many crackheads out here...
+328279	Yo, what's going down?
+328280	Fuck off me! Stop!
+328281	Ay, chill out! It ain't that deep!
+328282	Yo, G, we ain't no fucking rats. Let us bounce!
+328283	Yo! Stupid! Get off the road!
+328284	Nah! Pick that up, pussy!
+328285	You wanna get fucked up? Move!
+328286	Let's fucking get down, then!
+328287	I can't stand motherfuckers like you!
+328288	You pressed us! You can't back out like a bitch!
+328289	Ay, stop tryna drag me into your shit! Fuck off!
+328290	Yo, fuck it, catch these hands instead!
+328291	Oh, word? You got more shit to say?
+328292	Ay, leave us the fuck alone!
+328293	Fuck, I'ma get the cops to fuck you up!
+328294	Go ahead, keep following me and find the fuck out!
+328295	Forget this shit.
+328296	Bro! I'm done! Stop!
+328297	Fucking dick.
+328298	Fuck, that's real huh...
+328299	Let's just get outta here, fuck this!
+328300	Forget you then, dick!
+328301	You better not press me again, bitch!
+328302	Ay! I see you got ears bitch!
+328303	Word, I'ma head out then...
+328304	Aw, fuck! My nose! It fucking hurts!
+328305	Catch this fade, bro!
+328306	Ay, mami, you dressin'!
+328307	You's a bitch! Pussy ass bitch!
+328308	You got a problem with me, baby?
+328309	You're nothing but a bitch!
+328310	Fuck! I was putting in some bets!
+328311	Ayo, just stop, son!
+328312	Whack ass fool.
+328313	Oh, fuck, we out! Come on!
+328314	Peace, then...
+328315	Bro! You fucking kidding me? You need to chill!
+328316	Well, stay up, homie. I'm out.
+# --- nhom 0xfc6e31f6c91aed59 ---
+328317	Arcade Machine
+328318	Bang For Your Buck
+# --- nhom 0x9765974133c5c6f7 ---
+328319	Cryptic Message
+# --- nhom 0x6a430132ca0f8533 ---
+328320	Weapon
+# --- nhom 0x16a674a18fca947a ---
+328321	The fuck you still here for? Move those skinny legs.
+328322	I'm done askin'...
+328323	Real ladylike.
+328324	They stealing our stuff!
+328325	I don't see 'em?
+328326	Last chance before I enjoy myself!
+328327	Fuck, they was quick.
+328328	Too fuckin' close.
+328329	Little bitch, move that skinny ass!
+328330	Who all these shitheads?
+328331	He on the shitter again?
+328332	You ever use that thing before?
+328333	Hey! Somebody over here!
+328334	You lost, my friend?
+328335	Teach 'em something!
+328336	Hey, we got some action!
+328337	Oh, don't threaten me with a good time.
+328338	Better get lost.
+328339	You stupid motherfucker!
+328340	Probably some dumb fuck.
+328341	Okay, I'm done, you win.
+328342	Dumb-ass little freak ain't worth it.
+328343	You bad at this!
+328344	Oh yeah, we coming.
+328345	I knew you was a pussy.
+328346	Hey, we got someone in here!
+328347	Ain't seen them a day in my life.
+328348	You need a dick for that mouth, boy?
+328349	So are y'all all stupid?
+328350	So, where we going next?
+328351	The fuck kinda stupid are you?
+328352	Let me handle 'em.
+328353	Nah. We're good.
+328354	Whoa, that lady real fuckin' lost.
+328355	Uh-huh, walk away!
+328356	Ah, it's nothing
+328357	What the... Where they go?
+328358	Damn, she tough, huh? Bet she could stomp some nuts clean off.
+328359	Huh? Somethin' goin' on?
+328360	Okay, you want trouble then?
+328361	Oh, you a tough lady then? Show me something!
+328362	I mean, your guess as good as mine.
+328363	They're tryin' to take the ride!
+328364	Lady, walk away...
+328365	You wanna do what he says.
+328366	Yeah I run this shit!
+328367	I'll beat the shit outta you with this.
+328368	Aw, that's cute.
+328369	Look at you, tryin' to look tough! You got pussy face.
+328370	Where is everybody?

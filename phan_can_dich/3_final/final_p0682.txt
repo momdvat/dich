@@ -1,0 +1,234 @@
+# GTA6 VIET HOA | phan final_p0682 | 230 dong | id 415714-415943
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 230 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0682_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+415714	Hey, just thinking, if you like fucking up some mud, you should race these dudes that meet up at the gas station on the southside of Grayson. They ride on anything, streets, backroads, dirt trails, backyards and shit. Check it out. Or don't. I ain't your boss.
+415715	Healthy
+415716	UGH, that's so unfair.
+415717	@MsMargaret40
+415718	Purchased ~BLIP_ITEM_EQUIPPED~
+415719	Saloon - Intermediate
+415720	ROCKY PUTS THE STUD IN STUDENT
+415721	Small (Default)
+415722	Noon
+415723	Wendy's Wonders
+415724	Buy Waiver (~1$~)
+415725	Followed them all the way but didn't hit the vault.
+415726	Context Cam
+415727	@Papiiiiiito__
+415728	@SoccorFan1
+415729	Rodgers Ranch - Zombie Range - Advanced Challenge
+415730	Check it out. You gotta date a man like this.
+415731	Wyman's '67 Dominator Buggy
+415732	Soon!
+415733	Barlow St
+415734	With the Coast Guard distracted, infiltrate their HQ and recover the coke.
+415735	Hey Kyle, added Jason here. He might be able to help out too.
+415736	@jilapidated_hire19
+415737	SWEET DREAMS
+415738	One step closerrrrr
+415739	@GioDeols
+415740	Leave the ~o~Ammu-Nation~s~
+415741	Move between three stations in a straight line, taking out the targets at each. Finish with the lowest time possible.
+415742	Fishing spot for American eels, where unusually large specimens can be found.
+415743	centimeters
+415744	Enemies Killed
+415745	Damn, that's fucked up. Guess he couldn't handle his shit. RIP. Does he still have the money?
+415746	Wowww look at you. ~BLIP_EMOJI_FACE_HEARTS~
+415747	Dock your boat at your owned marina ~BLIP_STYLE_PARKING_SPOT~ to store it.
+415748	Podcast Text
+415749	HOMICIDE
+415750	Nothing really.
+415751	S-17 Canal Drawbridge Central
+415752	Richardson Hunting
+415753	BuckMe
+415754	Lethal By Design~n~Tom Everett
+415755	~BLIP_STYLE_FENCE_HUNTER~ Selling Hunted Animals
+415756	Cozy rooftop bar at the Calique hotel serving poolside drinks.
+415757	A bronze legacy card featuring Blake Balls, a baseball player for the Liberty City Swingers.
+415758	Atlantic Ave - Q
+415759	Shoe store selling discount sneakers, boots, and sandals.
+415760	Cop murders disturb the peace in Capri
+415761	[whoosh]
+415762	A set of collectible cards picturing winners from America's Next Top Hooker.
+415763	@FatDickDeCarlo
+415764	Fishing spot for lake chubsuckers, where unusually large specimens can be found.
+415765	@I_run_marathons
+415766	@swaggerdagger
+415767	Unique Airgator Airboat 09 with a custom finish, owned by a woman attempting to train alligators in Buckskin Swamp.
+415768	Food truck by a rest stop in West Vice-Dale County serving coffee, sandwiches, and donuts.
+415769	Breaking and Entering Vol II
+415770	SATURDAY
+415771	@bubbles25
+415772	Estrella
+415773	Sports Challenges
+415774	I knew our energies would align! We're meeting at the site of her torment. Well, the parking lot of the site of her torment. Find us at the Oceanarium aquarium parking lot. We will fill you in there.
+415775	@KeeryKells946
+415776	Mission Blip: Boobie
+415777	Farm Fix Meth Lab
+415778	Yeah omw
+415779	Found a '64 Mamba GT out here. Kinda waterlogged.
+415780	Cal needs his friends now more than ever. Be a pal and support him through his grief.
+415781	Got it, all good.
+415782	Thunderstorm
+415783	Sell (+~1$~)
+415784	Applies a motion blur and accelerates cloud movements.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_LEFT~
+415785	10th Floor
+415786	Flatbed
+415787	Noah, Jason, Lucia
+415788	Adult entertainment has everyone streaming in Vice City
+415789	~BLIP_STYLE_TOWABLE_ATM~ Towable ATMs
+415790	Delights~n~CHIP~n~~n~LADIES NIGHT~n~The Full Package
+415791	1618 - Decor District to Washington Beach
+415792	@PortGellhornRaceway
+415793	Silver Classic Gelatin
+415794	Fence loot
+415795	Pauses the current time of day.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_LEFT~
+415796	Meet Lucia before she leaves
+415797	Palmer Fishing Warehouse
+415798	@aamy.adventure
+415799	Massage Parlor Front
+415800	Hey, check this spot.
+415801	Slammer
+415802	Undiscovered
+415803	Thrift Clothing Store
+415804	A gold legacy card featuring Rider Butler, a football player for the Los Santos Pounders.
+415805	The AudaCity crypto group wants to test you before bringing you on board. Meet them in La Perle.
+415806	Thanks Kyle.
+415807	Lothario, Jason, Lucia
+415808	Nothing. I'll handle it.
+415809	TV 422 - Tequesta
+415810	Tiger Shark
+415811	Muscle ~BLIP_STYLE_STORE_MOD_CAR_MUSCLE~
+415812	News
+415813	Risen From the Ashes
+415814	Del Perro Scorcher with a striking purple finish, discovered outside a Port Gellhorn convenience store.
+415815	You know what's bs? Me having to call the cops to tell them I have a guest who won't settle up. Get me the money. L.
+415816	Sergeant Steven DiResta from the VCPD has declared this month's safety workshop "an extraordinary success" after only four participants and 12 bystanders were shot, resulting in an impressively low body count of three deaths.~n~~n~"It's all about improving safety and ensuring officers are prepared to handle any situation that may arise," were the last words of safety training instructor Shawn Casey before catching a stray bullet fired by Sergeant DiResta.~n~~n~The VCPD has stressed that while police safety workshops should reduce the likelihood of officers accidentally discharging their firearm, before being placed on paid leave, there are actions the public can take to increase their safety in the event of a police encounter:~n~- Calmly identify yourself in a non-threatening manner.~n~- Do not make sudden movements or direct eye contact.~n~- Keep a safe distance of at least 50 yards.~n~- Just run if the officer seems to be confused or angry~n~~n~It appears that the program's "success" is backed by data, as reports show Vice City police shootings are down 60% from this time last year; however, analysts are predicting a slight uptick in the coming weeks as protest season approaches.
+415817	Leaf Links Golf Course
+415818	75% OFF
+415819	A rookie card featuring Juan Carlos Garcia, a baseball player for the Liberty City Swingers.
+415820	Hughie's Bait & Tackle
+415821	The invasive green iguana has spread all over warm, southern regions of Leonida, including urban centers. It seeks out sources of water, and like most cold-blooded reptiles, spends the day basking in the sun to maintain its body temperature.
+415822	Nah, I don't see it.
+415823	@TobyStanton75
+415824	Public Transit
+415825	Jason now has a ~b~hardened ~BLIP_EMOJI_TEMPERAMENT_03~~b~ criminal profile as a result of aggressive behavior.
+415826	Compete in drone time trials around Vice Beach and St. Vitus Medical Center.
+415827	You got a package.
+415828	~b~Tip:~b~ Hold ~INPUT_INTERACT_LOCKON~ and press ~INPUT_AMBIENT_INSPECT~ to more closely inspect your surroundings.
+415829	LMG
+415830	Come pick me up
+415831	Shorebeach Rd
+415832	Land the jump with a distance over ~b~46m~b~
+415833	Checkpoint Missed (+~1~s)
+415834	Spent on Vehicle Mods
+415835	One-off '55 Vapid Stanier with a custom paint job. Vintage Vice City Pack reward.
+415836	Livid Circles
+415837	Bro, this is seriously your last chance. I don't know what else to tell you. The finance is decentralized. The guests are desensitized because they've seen so much crazy shit already. And the models are declothesified, as in they're NAKED! You miss this one and your opportunities for crypto millionaire life are over!
+415838	A silver legacy card featuring Robbie Stine, a football player for the Liberty City Wrath.
+415839	Cheats have been activated. Achievements will not be awarded and saving will be disabled for the duration of the session.
+415840	Amazing! Thanks Jay.
+415841	Rob the Party
+415842	YOU'RE GONE...
+415843	Crow
+415844	MY COMP
+415845	Quit Your Job, Sell Your House
+415846	[water lapping]
+415847	@Steve_Champs_899
+415848	@killer_whale_
+415849	@k1t1r
+415850	Dodo, something really unchill just happened. The orca we have been planning on rescuing was just killed. Kinda fucking crazy. Do you think someone targeted her? Everybody's kinda freaked out, but we'll let you know when we have a new mission. Be careful out there, dodo. There are whale murderers on the loose.
+415851	@coco_fuego77
+415852	Intimacy
+415853	Micky Sobieski
+415854	Got that lure. Get ready baby boy.
+415855	TARGET PRACTICE
+415856	NW 12th St
+415857	I know you proud of me baby. Love you.
+415858	@KayalaAlverez77
+415859	Took one of the catering trucks. Gonna drop it off now.
+415860	A special red card featuring Mario Rugama, a baseball player for the Liberty City Swingers.
+415861	Ayyy cooties video doing numbers rn! You know numbers equal numbers $$$. Had to buck you a little something from me. We blowing up!
+415862	Gonna add my business partner Mr. Duval. He loves things like this.
+415863	'84 Karin Rebel with a distinctive DIY paint job, found in a garage near Port Gellhorn. Customized specifically for demolition events.
+415864	Scared Hiker
+415865	@RonnieMckay243
+415866	A blue base card featuring Illuminaughty, a villain from The Legends of Ratface.
+415867	Streets talking, man. I'ma need my shit back. RNS. Otherwise, it's a lot of ways this could go wrong for y'all.
+415868	ED Comics~n~$1.25 | #496 March~n~Authorized Liberty Comics Syndicate
+415869	Santino just called. There's a letter for us at reception. This could be it!
+415870	Tell those boys to pay their damn tabs.
+415871	Adjust Range (~1~yds)
+415872	"Remarkable!..."~n~"Hurry, Side Effect! You're the only one who can bring him down!"~n~"Sorry, not feeling great, to be perfectly honest. My IBS, osteoporosis, atrial fibrillation, ringworms, and spina bifida are acting up today."~n~"Damnit! Diagnosis! It's all up to you!"~n~~n~"Dr. Placebo, stop! You've got a sickness of the heart! And the cure is a hot, busty Asian chick to hook up with on the reg..."~n~~n~"...No strings."~n~"H-how did you...?"
+415873	Choose Ryde
+415874	[train horn blows]
+415875	Filter
+415876	@OilledOnRon
+415877	Not all clothes are owned
+415878	Badge
+415879	OUTPERFORMS THE BIG ONES.
+415880	Got to distract 'em. Split up!
+415881	B.A.M~n~BACKYARD AMERICAN MANIA~n~~n~CHICO BONEZ
+415882	@_V1ralV1dsVC_
+415883	Venture Apartments pulverized in precision police raid
+415884	@giggle_gyat
+415885	Criminal activity isn't limited to well-established gangs. Turn over any rock in Leonida and you'll find thugs, crooks, and hoodlums trying to make their mark. Keep an eye out for their operations and be ready to take what's theirs.
+415886	Noted for its unusual intelligence and distinctive cry, the common American crow can be spotted perching on trees and buildings across Leonida.
+415887	Coastal Auto Care
+415888	NW 19th St - B
+415889	Making Gainz
+415890	Shit okay whats not 100? Like 30%? 50?
+415891	Lat Pulldowns
+415892	Magic show
+415893	Caridad
+415894	Muscle Lost
+415895	An old community center where PTT Youngin$ hang out and store stolen goods. Cash is kept on site.
+415896	@blindbackbobby
+415897	Sorry, got cut off there. Anyway, the car needs some work.
+415898	You can't enter the Bayside Apartment while wanted. Come back when it's safe.
+415899	Never doubted you. I can hook u up for more gigs like that, for a price ofc. Come see me or call.
+415900	The Baker's Rack
+415901	Electronics Store
+415902	@DrayDaze
+415903	FYI we found the rental. That's... gonna take some time to fix up, but we'll get right on it.
+415904	Everything went smooth? Cool.
+415905	Second Left
+415906	Antique military knife, discovered in the rusted hulk of an old tank on a beach in Bobcat Key.
+415907	A silver legacy card featuring Beverly, winner of America's Next Top Hooker 2014.
+415908	You find your way up to the Banner Hotel roof yet? If not, just go through the parking lot. The elevator is right near the entrance on SW 2nd St.
+415909	Need a little more time. I'm on it.
+415910	Thanks Sandy. Appreciate it.
+415911	WHAT MOST FOLKS DON'T SEEM TO REALIZE IS THAT WE ARE WALKING POOP FACTORIES, PRODUCING THE MOST RELIABLE AND VERSATILE RESOURCE ON GOD'S GREEN EARTH. WITH THAT IN MIND, REMEMBER: DON'T WASTE YOUR WASTE! HERE'S FIVE SOLID REASONS WHY:~n~~n~1. FERTILIZER~n~YOU MIGHT NOT BE FAMILIAR WITH 'HUMANURE', BUT FOLKS HAVE BEEN USING POOP TO ENRICH THEIR CROPS FOR MILLENNIA. HELL, IT ISN'T JUST AS GOOD AS COW OR CHICKEN SHIT... IT'S BETTER!~n~POTASSIUM, NITROGEN, PHOSPHORUS, SWEETCORN — YOU NAME IT, EVERY LOG YOU LAY CONTAINS WHAT ANY PLANT, FRUIT OR VEGETABLE NEEDS. TRUST ME — I'VE READ THE LITERATURE. JUST TAKE A GANDER AT MY OWN VERDANT HARVEST AND SEE FOR YOURSELF. THEY MIGHT TELL YOU THAT IT NEEDS "EXTENSIVE TREATMENT" BEFORE YOU CAN "SAFELY" USE IT, BUT THAT'S JUST ANOTHER WAY FOR BIG COMPOST TO KEEP YOU DOWN, MAN.~n~~n~2. POWER~n~TOURISM MAY KEEP THE LIGHTS RUNNING IN VICE CITY, BUT TAKE A GUESS WHAT POWERS MY LITTLE CORNER OF PARADISE? THAT'S RIGHT: NEARLY EVERY LIT BULB AND BURNING STOVE IS FUELED BY MY BEAUTIFUL STOOL. THE FIRST STEP IS TO STEAL YOURSELF A BIOMASS GENERATOR. FROM THERE ON OUT IT REALLY IS AS SIMPLE AS BURNING SHIT. DROP YOUR DRAWERS RIGHT OVER THE FURNACE, LIGHT HER UP AND ENJOY YOUR FOSSIL-FREE, CARBON NEUTRAL ENERGY BABY!
+415912	Lie Down
+415913	Wyman wants the old Impaler stolen and taken to a drop-off.
+415914	20lb 2oz permit boyyyyy! Suck it! Had to use my large saltwater lure for this big ol bitch.
+415915	As we disgust. Our rendezvous will b here
+415916	ON
+415917	Weapon Kills
+415918	@rickridgerealone
+415919	FGM
+415920	I'll try to fit in.
+415921	Our next stunts are ready to go. We've got our target DacityCoin buyers in our sights, you just need to pull the trigger. For one you need to head to the Piker Financial Center skyscraper. One of the engineers will meet you on the roof.
+415922	Car Pool
+415923	Deliver the Granforma Zorrusso to Randy to complete the job.
+415924	Yeah, fuck that. Sum gotta get done about this. Cant have this shit taking out my regulars.
+415925	Invoice.cell
+415926	GERRY NORTHGATE~n~~n~VICE CITY CLUB DE FÚTBOL~n~GP | 88~n~G | 5~n~A | 12~n~SHT | 24~n~~n~CB 52~n~OFFICIAL PARTNERS OF ASS | STAKS
+415927	CHARLIE SPEARS~n~~n~VICE CITY FLAMINGOS~n~AVG | .266~n~HR | 9~n~RBI | 52~n~SB | 4~n~~n~3B 33~n~OFFICIAL PARTNERS OF PBL | STAKS
+415928	Gas Mart and Deli
+415929	Ash Ln
+415930	Buy some new clothes. Shop around or get clothes for cheap at Bargain World.
+415931	A rusted bronze piece.
+415932	Payday Loan Jobs Fully Completed
+415933	Swung by. Left you somethin
+415934	Andy's '71 Parkland
+415935	@NebbieHon
+415936	Fresh laundry ;)
+415937	Jay, come back. We're in this thing now.
+415938	Brute Rental Bus
+415939	Ok...?
+415940	Locate Brian's sunken boat and retrieve the drugs stashed on board.
+415941	Move across the tables, shooting targets in each section. Each table has a new weapon to use for the current section. Hit every target, or risk incurring penalties.
+415942	Hatchback
+415943	as I put myself through life threatening conditions? Would I have been better off taking over my dad's multi-million-dollar toy company?~n~~n~That's when you need to endure, because if you don't learn how to shut that voice up, it follows you into battle. I can't tell you how many squadmates have turned to me and gone: "What the fuck are we even doing in the Middle East?" BOOM! Reported their asses for instant dishonorable discharge. You don't become a member of the most elite squadron on the face of the earth by asking questions. You do it by becoming the solution, through endurance.

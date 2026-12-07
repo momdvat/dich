@@ -1,0 +1,275 @@
+# GTA6 VIET HOA | phan story_p0103 | 271 dong | id 34735-35007
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 271 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0103_ban_dich.tsv
+# --- nhom 0xb558969da3843914 ---
+34735	~sl:0:2.53~Yeah. Heard some fiends talkin' 'bout them New Avalon Apartments~sl:0:2.13~in Crosstown, right there on 10th Street.~sl:0.36:2.28~Might wanna check it out, see if it's that Kitty Litter shit.
+34736	I don't know, that sounds like it might smack.
+34737	Cool. Got it.
+34738	Hey, Dook. Got a pickup for you. I'll share my location.
+34739	Lucia, you ever down for a pickup, just let me know.
+34740	My boys ain't turn nothin' up. Might have to do a lil' legwork on ya own.
+34741	Yo. Think you guys can pick something up for me? I'll share my location.
+34742	I think you're gonna like Tyrone.
+34743	Uh, yeah, I can hook you up. I'mma send you somethin'.
+34744	Seem to me, you need something to do.
+34745	Still a work in progress.
+34746	That picture go crazy, don't it?
+34747	Oh, a'ight. I'll let you work it out, then.
+34748	'Ey, Lucia, wassup?
+34749	All that smoking you do is really paying off, huh?
+34750	'Ey, man, my boy said you out here startin' shit when he came to pick up. You gotta chill with that.
+34751	~sl:0:2.59~Yeah. You know that auto shop in Rockridge?~sl:0~'Bout like 8th Ave, right across from the ninety-nine cent store?
+34752	Oh. Guess I'll figure it out, then.
+34753	Tried to tell her change what she had on. She ain't wanna listen.
+34754	Well, shit, maybe I did.
+34755	What's going on, my boy?
+34756	Yeah, it's somethin' goin' on with them. I'll hit you up.
+34757	Yo. Anything new on those Kitty Litter labs?
+34758	Cool. Just checking in.
+34759	Alright. Works for me.
+34760	S'up, Dook. Is your guy gonna make it over here?
+34761	Oh, a'ight. I'll send one of my boys out.
+34762	'Ey, Ty ain't buyin nothin' right now. Gotta clean house a lil' bit.
+34763	~sl:0:2.55~Well, my bitch ain't acting right, so you know how that go.~sl:0.12~Anyway, if you don't want a pickup or nothin' though just hit me back.
+34764	Uh, still going.
+34765	What it do, man?
+34766	Uh-uh, she had to take her ass right on home. She ain't even get past the bouncer.
+34767	Not much. Just need a pickup.
+34768	Hey. Anything new with those labs?
+34769	Yeah, you right on time, too. I'mma text you.
+34770	Jason. What's good?
+34771	Think it's already somethin' you dealin' with, right?
+34772	There he go. What's goin' on?
+34773	Y'all make sure we good at that trailer park on Bayside Drive first. Can't have 'em still up and running.
+34774	Uh, yeah, we got a spot you can check out. I'll send somethin' through. Check your phone.
+34775	Hell yeah it is, something goin' on across the street from, uh, Coconut Thrift Store in Salton.
+34776	Yeah, need you to have a lil' sitdown with somebody. I'll hit your line.
+34777	Lucia. We got a good thing going on wit' this pickup shit. You can't be out here fuckin' it up.
+34778	Not much. Could use a pickup, though.
+34779	~sl:0:3.22~Lookin' for a job. Anything going on with those Kitty Litter labs?
+34780	I think they layin' low. I ain't heard nothin'.
+34781	Not much. What's the word on those Kitty Litter labs, they still at it?
+34782	Anybody give you trouble out here?
+34783	That's what I'm talkin' about. Keep it up.
+34784	'Ey, we gotta get some of this on a street 'fore we buy anything else.
+34785	'Ey. Every lil' bit count. 'Preciate it, fam.
+34786	Yeah. See ya, man.
+34787	Boy, ain't none of my shit fake. I ain't up in no pawn shop lookin' for a discount like you.
+34788	So, this what that fool Charles had on him?
+34789	Ain't heard nothin' yet.
+34790	Another lab out the way, I heard. Cool.
+34791	Nah, I know how it go. Do your thing.
+34792	Hey. Anything new come your way?
+34793	Trying to stay busy?
+34794	Yeah. What's up though, you heard anything else?
+34795	Hey, where do I gotta meet this guy?
+34796	Yo. That storage spot on 2nd Avenue, y'all still on that?
+34797	A'ight, bet. They ain't finna last long at this rate.
+34798	Uh, yeah, yeah, lemme get on that.
+34799	Got time for a job, anything going on?
+34800	Damn. Oh well.
+34801	Fo' sho'. We'll get you all set.
+34802	All good. Do your thang.
+34803	What's up, bro? Got anything you could send my way?
+34804	Yeah, a'ight, White Bread.
+34805	Got you, got you. Lemme send somebody yo' way.
+34806	Not much. Could use a pickup.
+34807	Hey, Dook. You guys find any more Kitty Litter labs?
+34808	Don't need anything. Just letting you know we got a bunch of those labs shut down.
+34809	Ah, just seeing if you had anything for me.
+34810	Yeah. Let us know when you around, though.
+34811	You good, come on.
+34812	Hey, if the drug thing doesn't work out you could always drop a mixtape.
+34813	Can't go wrong.
+34814	Yeah, we can't buy nothin' else off you for a hot minute.
+34815	Hey, I gotta hand it to you. You're real good at dressing like you just rolled outta bed.
+34816	Not yet. We'll take care of it, though.
+34817	~sl:0:4.01~Aww, yeah. That's just one spot, though. They probably got a bunch.~sl:0.19~You find anything about whatever else they got going on?
+34818	It's Dook.
+34819	'Ey. Y'all handle what was going on behind the hardware store on 15th?
+34820	Just straight up cheese? We ain't have no bread?
+34821	I found this flyer at one of the labs. It's from Grayson, way up north.
+34822	'Ey, wassup with them Cuban projects on Avenida tres? Y'all get to that?
+34823	Yup. Just letting you know.
+34824	'Ey. So they did have something going on in that trailer park on Bayside Drive. That's good info.
+34825	I'mma get back to it, then.
+34826	Yeah, this straight.
+34827	So, this what Jason found on Charles?
+34828	Cool. Just seeing what's what.
+34829	It's kinda dry out there. See what you can dig up on ya own.
+34830	Yeah, for sure. You heard about anything new?
+34831	Juice go pretty quick in this town.
+34832	Well, a'ight, you know if your boy found ol' dude I was looking for?
+34833	That's true. Maybe I'll cut back on the caffeine.
+34834	It's quiet right now.
+34835	Probably more out there, right?
+34836	What's up, you got somethin' for me?
+34837	Seems like a lot happens here.
+34838	So you can pretty much move anything.
+34839	Nah. Ain't nobody dumb enough to try.
+34840	Yeah, I can hook you up. Keep your phone close.
+34841	Hey, so your Kitty Litter problem. Cleaned up a few of those labs.
+34842	Lookin' for a job. Anything going on with those Kitty Litter labs?
+34843	The crackheads trying to unionize again. Passin' out flyers and shit.
+34844	Still working on that.
+34845	It's ya boy.
+34846	Oh, shit. Cool. Out here getting it in.
+34847	Same ol' shit you do in any hood. Whole lot of nothin'.
+34848	~sl:0:0.7~Yo, wassup?
+34849	Still gotta get done.
+34850	Yeah, I can send somethin' your way.
+34851	How's it looking, you got anything?
+34852	That tracks. Guess I'll figure it out.
+34853	I don't know, man. Can't tell what these fools up to when they on that shit.
+34854	And you better stream that shit, too.
+34855	Me and your boy been working on a lil' side project. Tryin' to stamp out this Kitty Litter shit for good.
+34856	'Ey, look... homeboy'a mine took a lil' shawty out to Lil' Cuba, right? Safia Restaurant on 3rd Ave.
+34857	Shit kinda quiet right now, I ain't goin' hold you.
+34858	You tell me. That Kitty Litter still giving you trouble?
+34860	~sl:0:4.38~Huh. Might be a cover-up they're using or something, it's hard to say.~sl:0.46~Let's see what else we can find.
+34861	Got it. I'll see what I can do.
+34862	Usual. Got something for Tyrone though, can you send somebody out? I'll send my location.
+34863	~sl:0:2.91~Yo. I don't know what the fuck going on with you,~sl:0.3:1.82~but we ain't doin' no more pick-ups.~sl:0.23~You wanna sell somethin', you come straight to us.
+34864	Guess we'll see. Alright, though, see ya.
+34865	'Ey. Y'all make it over to that condo on 7th yet? See what the deal is out there?
+34866	Nothing. Just letting you know we took care of a lot of those Kitty Litter labs out here.
+34867	When somethin' go down, I'll let you know.
+34868	~sl:0:2.46~Shit, you know they is. They over in Balsero.~sl:0.1:2.08~Weird niggas hanging round the back of the hardware store on~sl:0~15th and Westbrook.
+34869	Hey. Took a few of those labs outta commission. Just letting you know.
+34870	'Sup. Need someone to pick something up.
+34871	Right around the car wash. Got it.
+34872	Yeah, no problem. Lemme get goin' wit that.
+34873	~sl:0:0.7~Yo.
+34874	'Ey, wassup.
+34875	Cool. We'll take care of that.
+34876	He ain't busy, come on.
+34877	Yo. That thing over on Santiago, we good on that?
+34878	Oh. Okay then.
+34879	Man, I ain't trustin' shit.
+34880	Think it's somethin' you gotta finish up over on 7th, right? The condo? Let's get that settled first.
+34881	Look at yo' calorie countin' ass.
+34882	Hey. Got time for a pickup? I'll send my location.
+34883	Yeah, I got somethin' worth your while. I'mma hit you up.
+34884	He close by. I sent you a text, that's where we at.
+34885	I need some new damn clothes, man, it's been a minute.
+34886	Think you set.
+34887	Something like that. Later, bro.
+34888	My pride and joy right there. 24 carat, baby.
+34889	Fo' sho'. We'll get somebody your way.
+34890	S'up man, what you need?
+34891	Hey. Need a pickup when you got a minute. You see my location?
+34892	What up, Jay. Got somethin' to pick up?
+34893	Alright, bro.
+34894	'Ey. It's all about who you know.
+34895	Nah. Still gotta handle that.
+34896	Yeah, no problem. I'll send somebody your way.
+34897	That what he said?
+34898	Yo, man, wassup?
+34899	This'll work.
+34900	~sl:0:1.76~Got any Kitty Litter labs on your radar?
+34901	Yo. What's going on with that condo on 4th? Y'all went out that way yet?
+34902	Yeah, he told me about your little bromance.
+34903	Huh. Maybe they got something goin on up there. I'mma check it out. Good work.
+34904	That makes sense.
+34905	Yo. Good work over on 23rd. Heard you blew that lab up. The whole trailer park talking about it.
+34906	So, what's there to do around here?
+34907	Got it. Will do.
+34908	Hell yeah they do.
+34909	A'ight, got you.
+34910	Uh, yeah, I know a spot one might be at. I'mma hit yo' line.
+34911	Hey. Got something I wanna send your way.
+34912	Uh, you gon' have to get up wit' us another time. You a lil' far out.
+34913	Was I there for... Motherfu-!
+34914	This Dook. I'mma holler at you when I get a minute.
+34915	'Ey. Glad y'all took care of that lil' situation over at New Av we was dealin' with. That's another lab down.
+34916	Yeah, but uh... it look like you a lil' too far from any of my boys. Can't make it out that way.
+34917	Yeah, it's been a lil' quiet out here. Thought y'all might'a had something to do with that. Cool.
+34918	Y'all solid, you know that? Real shit.
+34919	'Ey, my boy still on the way back. We'll get the bread your way when we look over everything.
+34920	Yo... one of my guys said you was starting shit at the pickup. You can't be doing that.
+34921	Yo, wassup, man?
+34922	'Ey, you all good?
+34923	'Ey, you ever want to switch it up, you should hit up a stylist. Get you some cornrows, or something.
+34924	We should head to Port Gellhorn. You'd love it there, trust me.
+34925	Let me know if you need somethin'.
+34926	What up, playboy?
+34927	Lemme see, hold on... uh, yeah, yeah, I'mma hit yo' line.
+34928	Not yet. But we'll get on it.
+34929	Hey, got something for Tyrone. You got my location, right? Can you pick it up?
+34930	This'll move.
+34931	Uh-huh. See ya.
+34932	Yo, what it do?
+34933	~sl:0:1.38~Might be. Yeah.~sl:0.09:3.19~It's a condo over in Tequesta, right on the corner of 4th.~sl:0.27:3.17~Been gettin' a whole lotta foot traffic these days from our regulars.~sl:0.25:1.36~Gotta be somethin' up with that.
+34934	For sure. I'll hit you up when it's done.
+34935	Yeah. I'll send you what you need.
+34936	Hey, I'm gonna share my location. Can you send someone for a pickup?
+34937	'Sup, man. Took a few of those Kitty Litter labs out. Thought you should know.
+34938	What you lookin' for, change of pace?
+34939	So, where'd you get your look?
+34940	Crank, a'ight.
+34941	Any reason why this dude Charles went off the grid?
+34942	Most def. Lotta shit to get done.
+34943	For sure. Got any leads?
+34944	~sl:0:2.67~Yeah. Bunch of white folks out in the Decor District~sl:0~been complaining about a storage unit, right around 17th and Crockett.
+34945	Yeah. Just how I like it.
+34946	'Ey, Lucia.
+34947	Okay, that works.
+34948	You got anything we can go on?
+34949	So what's going on with you?
+34950	Not yet. Still working on it.
+34951	Uh, okay.
+34952	Yeah, we don't need to do all that. You can hit me up when you need a pickup or somethin'.
+34953	Yo, you blockin' the TV.
+34954	Yeah, I got somethin' for you. I'mma hit you up.
+34955	Seeing if you got anything new on those Kitty Litter labs.
+34956	~sl:0:1~Fuck you supposed to be?~sl:0.79~Cleanin' lady?
+34957	I like that follow-through.
+34958	Uh, yeah, hold on...
+34959	Man, I was doin' some laundry today,  I got choked up doing my whites, bro. Put a bullet in big Rocky C, shit.
+34960	I don't know, man. Maybe it was something I ate.
+34961	Well, a'ight. So you know the deal with these labs that's poppin' up?
+34962	~sl:0:1.17~You guessed right, my boy.~sl:0.15:3.71~Last I heard, connect said somethin' 'bout a storage unit in Balsero.~sl:0.14:3.31~Right by some hardware supplier on 12th Avenue and 16th.~sl:0.15~You should check it out.
+34963	I mean... not too much, but it's somethin'.
+34964	You know I seen Veronica up in here makin' a grilled cheese with a hot dog bun?
+34965	Yo, Dook. Ol' girl comin' through tonight?
+34966	You already know, man. We'll hook you up.
+34967	Oh, a'ight, bet. Good shit.
+34968	You know. Still makin' it happen.
+34969	~sl:0:2.28~It's right around 2nd Avenue and Vespucci Boulevard.~sl:0.16~See what's up with it.
+34970	Nothing. Just checking in.
+34971	What that supposed to mean to me?
+34972	Yeah, okay. Just for you, Dook.
+34973	Hey. I shut down a few of those labs you were looking for.
+34974	Yo. Y'all take care of what was going on behind the hardware store on 15th?
+34975	Wassup man, whatchu need?
+34976	~sl:0:1.89~Yeah. We thinkin' they out in Salton.~sl:0.11:2.34~It's some storage units right by a car rental spot.~sl:0.04~Corner of 19th Street and 15th Avenue.
+34977	No problem. I'll hit yo' line after we pick it up.
+34978	Hey. I took care of some of those Kitty Litter labs you guys were talking about.
+34979	~sl:0:2.56~One of Dook's homies said she seen a bunch of crackheads out there~sl:0~beggin' for Kitty Litter. Somethin' probably goin' on round there.
+34980	Check out this flyer... found it at one of the Kitty Litter labs. It's from Grayson. That town way up north.
+34981	Uh, okay. Sure.
+34982	Oh, you out here trying to play on my name.
+34983	Fo' sho'. You'll know when it's done.
+34984	Still gotta come through on that.
+34985	Yeah, we'll send somebody through.
+34986	Hey. You guys dig up anything on those Kitty Litter labs?
+34987	Yo. Now a good time for a pickup? I can share my location.
+34988	Yeah. What about your guys, you heard anything?
+34989	We can take that.
+34991	Alright, then.
+34992	Uh-huh. Anything new you heard about?
+34993	Cool. Lemme get somebody down there.
+34994	'Ey, I can't get nobody out to you right now. You gon' have to sit tight on that.
+34995	S'up, man. Got something for Tyrone. I'll send my location if you guys can pick it up.
+34996	You got anything new?
+34997	~sl:0:2.28~Yup. Think they tryin' to get active again.~sl:0.17:2.08~We saw some niggas hauling shit in Balsero.~sl:0~Trailer park on 23rd, right across from Buddy's Auto Scrap.
+34998	Yo. Heard about the lab over on Santiago. Keep that up.
+34999	Hell yeah. They ain't finna last long at this rate.
+35000	What's good, cuz?
+35001	Looking for some light work?
+35002	Yeah, no. Lucia.
+35003	Don't you already got somethin' you handlin'?
+35004	What about New Av? We got fools try'na set up shop right down the street. How 'bout you get on that first?
+35005	Can you get somebody over my way? Got something for you.
+35006	Yeah, a'ight, with whatever you got goin' on with your head.
+35007	Yeah. A lot of those Kitty Litter labs got taken care of.

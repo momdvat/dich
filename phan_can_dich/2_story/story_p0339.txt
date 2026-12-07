@@ -1,0 +1,326 @@
+# GTA6 VIET HOA | phan story_p0339 | 321 dong | id 110192-110513
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 321 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0339_ban_dich.tsv
+# --- nhom 0x102e2e403ad9e886 ---
+110192	I'll have the ravioli.
+110193	~sl:0:1.12~I mean...~sl:0.02~if he can tap into those kinda networks, he can probably help us with our thing.
+110194	Yeah, no. Can't tell you, is there anything else?
+110195	We copy. Get units on nearby highways. Let's secure this area.
+110196	That sounds like something.
+110197	Don't lose that truck!
+110198	Like a cop?
+110199	Good. Get to work.
+110200	We're close. Let's find a place to park.
+110201	Follow me.
+110202	Can we go? Brian's already there.
+110203	Real professional. Get your ass clear, then we'll get back to work.
+110204	Grab that angle grinder, we gotta move.
+110205	Was that your party? Think you've been seated up on the platform.
+110206	Let's move, boy.
+110207	~sl:0:0.82~Are we safe?~sl:0.2:1.52~Don't worry, I'm packing.
+110208	Come on, I'm starving.
+110209	Don't worry Jay, I'm on it.
+110210	I never get to smoke these in front of Lori.
+110211	We have been busy island hopping in the Bahamas,
+110212	Brian wants to meet us for cocktails.~n~~m~Uh-huh.
+110213	What we got?
+110214	Brian, I would not have guessed that you were a blond.
+110215	I'll be back for dessert.
+110216	Copy that, we are en route to the Port. Got a ping from the Coast Guard, too. Any updates dispatch?
+110217	They're peeling out!
+110218	Tonight?
+110219	Who's waiting on who, now?
+110220	They'll be heading back to one of their compounds. Better if we grab it in transit.
+110221	Let's go, you in the car?
+110222	Oh, you think?
+110223	Shit, I don't have an angle on it.
+110224	Back entrance.
+110225	Hey, it's this way.
+110226	Hey, Lori, it's good to see you, Brian.
+110227	~sl:0:2.29~I know as much as you. I dunno.~sl:1.04:1.26~Cal might have said he was, like,~sl:0.14~former Dominican intelligence, or something.
+110228	Sit, Jay!
+110229	Give me a sec!
+110230	Okay, back to it.
+110231	~sl:0.85:1.66~I don't think they know who they were lookin' for,~sl:0:1.48~but you gotta come clean with me.~sl:0.52~What've you got yourself wrapped up in?
+110232	Yeah... you're trippin' if you think I'm gonna do some dumb shit like move these containers around.
+110233	You're all clear!
+110234	I never leave home without my Klose. Live by the thing.
+110235	Sometimes I'm just more comfortable when I have to use a gun, you know.
+110236	Sit, boy, sit.
+110237	Oh yeah? Alright, shit, just one sec.
+110238	~sl:0:2.55~Now, what have you gotten yourselves into?~sl:0.17~I wanna know everything.
+110239	Really? Lose them, we don't have time for this shit.
+110240	Cool, so, that's it?
+110241	~sl:0:1.22~Best case scenario,~sl:0.04~we've already sold the thing and we're out of the fucking state.
+110242	Alright, I'm back.
+110243	Well, it's not really the car we're after.
+110244	Oh. I tell you, we have been busy.
+110245	And now we move...
+110246	~sl:0:2.86~I tell you, take all the pictures you can now.~sl:0:2.49~Pretty soon Jason will get the beer belly,
+110247	That job, it has to be done tonight.
+110248	I want to see everything inside, laid out on top of this asphalt!
+110249	They're doing a sweep.~n~~m~The Guardia Brothers?
+110250	Back up's done!
+110251	~sl:0:3.14~Oh my God, as I live and breathe.~sl:0~Look at the two of you.
+110252	Slam on the gas! We got back up incoming!
+110253	Lose them, then drop off the car.
+110254	It's waiting to clear customs.
+110255	~sl:0:1.8~Look, we got this thing.~sl:0.41:2.1~It might be worth something, but it's encrypted.~sl:0.43~Cal says you might know somebody who can help us move it.
+110256	~t~~sl:0:2.25~In Spanish: 'Ey, yo! She jumped onto the trailer.~sl:0.2~Where is my backup? Send backup now!
+110257	Hey, Lu, how'd it go...
+110258	You gotta lose the cops.
+110259	~t~~sl:0:2.62~In Spanish: 'Ey, damn! The bitch jumped to the truck!~sl:0.29:2.3~In Spanish: What are you fucking doing people?~sl:0.06~Where is my backup?
+110260	So you can drive, huh?
+110261	No, no... that's it.
+110262	And... nothing.
+110263	~t~In Spanish: You follow us? Nah, nah, nah. Big mistake, girlie.
+110264	~sl:0:0.74~Yep.~sl:0.49:1.89~You make a good team, the two of you.
+110265	Uh... you waiting on the backup? Get in the fuckin' car!
+110266	Classic.
+110267	It's a bit of a drive.
+110268	Yeah. Get that a lot.
+110269	The fuck you going, bitch?
+110270	~sl:0:2.16~So, uh, why we meeting for dinner?~sl:0.2~Couldn't Brian just, I don't know, do this intro over text or something?
+110271	Uh... yeah, we'll be in touch if we need anything else.
+110272	I'll have the Surf n Turf. Medium rare.
+110273	Yeah. Bam! Screwed up my knees really bad.
+110274	You know what you're gonna wear yet?
+110275	What you standing there for? Sit down!
+110276	Guess that works.
+110277	~sl:0:0.39~Uh...~sl:0.4~whatever's fine.
+110278	Damn, Lucia.
+110279	~sl:0:3.02~you'll start adding to those thighs of yours. You live life right,~sl:0:3.17~you pack on a few pounds, you know what I'm saying?~sl:0~Comes with the territory.
+110280	You know, it could be buried in the middle of the stack?
+110281	You just sitting there? C'mon!
+110282	Guardia Brothers?~n~~m~They're distributors.
+110283	Where are you going? The container was in that stack.
+110284	~sl:0:2.84~Can you at least tell me what's so special about this Pegassi?~sl:0.32:3.02~There's gotta be an easier way to get your hands on a sports car, c'mon.
+110285	Let's go! Right fuckin' now!
+110286	Not doing it on purpose!
+110287	Shit, they're pulling into their compound.
+110288	Sure, I'm sorry.
+110289	Why you eating? We're going to dinner.
+110290	~sl:0.93:3.12~Sex dolls, I think? It's creepy.~sl:0.28:3.67~Man, I guess there's a lot of lonely souls in VC.~sl:0~You got one of these?
+110291	I'd go in quiet. Truck's parked up beyond the gate. Doesn't look like they've unloaded yet.
+110292	Whoa, whoa, whoa, woah, woah, the tracker's on the move.
+110293	I'll have the fish taco.
+110294	Sorry, baby, one sec.
+110295	~sl:0:4.36~But I walked away. Now he, Jimmy Canto, stayed on...~sl:0.32:3.91~he got tossed from the thing, he cracked his head open...~sl:0.47~died that night.
+110296	I mean, he might have some questions for us...
+110297	Aw, what? Now what's going on here?
+110298	Come on, where you going?
+110299	~tone~[laughs] ~tone~You're gonna blow up my house, and not tell me a thing?
+110300	Get the car.
+110301	The heck?
+110302	Can I put in any drink orders, apps?
+110303	~sl:0:1.17~Easy there, Lori.~sl:0.08:2.24~Let 'em breathe. Tell you what, why don't we~sl:0.18~order you both a drink. What are you having?
+110304	I'll take some pictures.
+110305	~t~In Spanish: This what happens when you play explorer.
+110306	Alright, just making sure.
+110307	Hey.~n~~m~Hey, Jay.
+110308	Former. Anyway, we need someone at that level.
+110309	On their ass. I thought they were sending this container out?
+110310	You're close. Looks like it's in that stack.
+110311	Can you chill? It's Vice City. No one's on time.
+110312	Compound's up on your right there.
+110313	Hey, Lu? Gotta lose the cops first. They'll follow us in there.
+110314	~sl:0:2.62~Wait, what view are you looking at?~sl:0.48~Brian, you sit here.
+110315	~sl:0:0.51~Yeah.~sl:0.58~I think so.
+110316	but would they look this good?
+110317	Find a way to stop the truck, fast. More backups en route.
+110318	Just kinda wish we weren't running late.
+110319	~t~In Spanish: Shoot her! Fucking shoot!
+110320	Nothing, I just don't like being late.
+110321	You just ride it all the way to the top.
+110322	I can like normal.
+110323	Fuckin', goddamn!
+110324	How?
+110325	Shit. Yeah, Guardias? Always. Keep on them!
+110326	~sl:0:1.45~I will leave you with the menus.~sl:0~Take your time, I will be back in just a few minutes.
+110327	Yeah, we'll be in touch if we need anything else.
+110328	By all means, work at a glacial fuckin' pace. Good God!
+110329	Okay, just uh... just keep looking.
+110330	Okay, just two minutes!
+110331	Hey, Lu. Brian and Lori just got there.
+110332	You're moving out of range. Go back. It's a yellow container. Should say SCOOP on the side.
+110333	Hey! Stay on them!
+110334	Hey, Lu?~n~~m~In here.
+110335	Yeah, those wooden horses on poles.
+110336	Must have someone on payroll, got word of the raid. Shit. Stay on 'em!
+110337	~sl:2.2~Okay.~tone~ [exhales]~tone~ Okay.
+110338	We just need the intro, that's it.
+110339	Jay, you gonna sit?
+110340	Figure it out.
+110341	Skipped dinner.
+110342	Okay. Let's head to the restaurant.
+110343	Empty...
+110344	Whatever. You got a to-go bag for my tacos, right?
+110345	Whoa! Whoa! Whoa!
+110346	They're distributors.
+110347	Signing off now. I'm gonna let you drive.
+110348	What you doing? After the fuckin' truck!
+110349	I didn't say anything.
+110350	What, you wanna walk in those shoes?
+110351	Oh, thought you were going to the car. What're you waiting for?
+110352	~tone~[laughs] ~tone~Yeah.
+110353	Honey, take a seat.
+110354	Oh shit. You know I can order you something.
+110355	You gotta keep on them.
+110356	~sl:0.66:0.93~Oh!~sl:0~What a view.
+110357	I get that too.
+110358	It's not rocket science. Yellow containers, SCOOP branding, pelican on the side. Can't miss'em.
+110359	~sl:0:2.16~They found us, and they're gonna keep finding us.~sl:0.41:1.74~This is the only way I see us getting out.~sl:1.77~I know it.
+110360	I get it, Jay. Okay? I understand.
+110361	Go back to that container stack, you're out of range.
+110362	You don't wanna tell me, that's fine.
+110363	It handles nice.
+110364	There they are, at the bar.
+110365	~sl:0:2.13~What? I didn't know all this.~sl:0.25~Relationships are about communication, Jay.
+110366	Uh... Sequins?
+110367	You.
+110368	Run most of the product in town for the Cartel.
+110369	Take a load off, handsome.
+110370	I'm alright, thanks.
+110371	What happened? Didn't like what I bought you?
+110372	In one of those containers, let's go.
+110373	~sl:0.56:1.15~Okay.~sl:0.09~You're looking for a yellow SCOOP container.
+110374	~sl:0:0.62~Great.~sl:0.45~And you, sir?
+# --- nhom 0x32a2f854b491aaab ---
+110375	Hi. Bye.
+110376	Gimme some room, I'm good.
+110377	Look, you see that?
+110378	You need to back up, you hear me?
+110379	Boy, what's goin' on with you?
+110380	So you finna come with me to pop my ex's tires or not?
+110381	~sl:0:3.77~I wish motherfuckers would leave me alone when they see I ain't in the mood for that shit.~sl:0:5.02~Gonna see me outside damn near foamin' at the mouth and wanna ask how my day goin'. Bitch?~sl:0~Bad! Now go on somewhere!
+110382	~sl:0:3.23~I don't care if you get paid next week! Figure that shit out!~sl:0:4.11~Call ya niggas, call ya mama, call ya baby daddy, I don't give a fuck!~sl:0~You do what you gotta do!
+110383	You talkin to me?
+110384	'Ey. Stop all that playin', a'ight?
+110385	Oh you won't care who see you, huh?
+110386	Shit, you a'ight?
+110387	You better go on somewhere.
+110388	Y'all need some help or somethin'?
+110389	Wonder where the party at tonight...
+110390	Play with ya mama, not me!
+110391	Pretty sure I know who it is who been stealin' them packages. And it's exactly who you think.
+110392	That's alright. I'mma haunt you when I die.
+110393	Motherfuckers wanna play until it's too late...
+110395	Get up outta here fore I embarrass you.
+110396	Oh my God... fuck...
+110397	Don't let me interrupt.
+110398	Oh. Well thank you.
+110399	Damn, you need a ride that bad?
+110400	Y'all don't got no home trainin'!
+110401	Lookin' like you 'bout to raise some hell.
+110402	'Ey! I can do that, you can't!
+110403	I just know they out here tearin' up...
+110404	I been a'ight. Just tryin' to make it do what it do.
+110405	Do I look like I wanna keke with you right now?
+110406	Oh, I like this. Mmhm.
+110407	Wish I could relax like this all the time...
+110408	You a mess.
+110409	~sl:0:3.63~I don't give a fuck! Is that finna put some money in my pocket?~sl:0:3.79~Some food up in my fridge? No? Then shut yo' ass up.~sl:0:1.9~You know I don't do a whole bunch of noise.~sl:0~I wanna sit my ass down and enjoy some peace and quiet for as long as I can.
+110410	Messin' with my shit... the hell?
+110411	Where what's-her-name at? Don't tell me you a bachelor now.
+110412	You need to go. Don't be bringin' no police around me.
+110413	Ooh, damn!
+110414	Gettin' on my last goddamn nerve...
+110415	Well, well...
+110416	Damn, where you been at?
+110417	You a damn lie.
+110418	Oh, that's how you feel?
+110419	'Ey, 'ey, watch out!
+110420	The hell you want now?
+110421	Don't be out here catchin' a charge!
+110422	Well damn. Don't let me interrupt.
+110423	She finna mess around and get herself in some trouble.
+110424	Bet you out there whippin' all up and through that traffic.
+110425	Why is you followin' me? Where you think I'm finna go?
+110426	Um... alright...
+110427	The hell you ridin' around in?
+110428	You ain't goin fast enough! Must not wanna get away!
+110429	Find yo ass somethin' to do, a'ight? Away from me.
+110430	Mm. You up late.
+110431	Um... what the hell?
+110432	We just finna go, alright?
+110433	Call me later.
+110434	Nah, he gotta Go. That is crazy.
+110435	Tch...
+110436	Uh-uh. Stop.
+110437	Is you outta yo' mind?
+110438	You 'bout high as hell.
+110439	You got a problem or what?
+110440	With how high the rent is, they could at least clean this place up...
+110441	Hey. Good seein' you.
+110442	Now how the hell you get yo' hands on that?
+110443	Y'all need to relax. You doin too much.
+110444	That's somethin' nice to get around in.
+110445	Wouldn't happen if you was payin' attention.
+110446	You need to watch where you goin'.
+110447	What you doin' to my shit?
+110448	What you 'bout to put on?
+110449	I ain't doin' this with you.
+110450	Mm. You park like me.
+110451	Damn, what happened?
+110452	'Ey! What the fuck you doin'?
+110453	A'ight, we out.
+110454	Oh, I see you what you on...
+110455	That is some crazy shit.
+110456	Oh you drinkin'-drinkin'.
+110457	Already happened, you know? Ain't much we can do now.
+110458	'Ey... I ain't finna sit here and let you keep playin' with me!
+110459	Chile, anyway...
+110460	Hush up.
+110461	Well go on, then!
+110462	This a whole different place when the sun go down...
+110463	Y'all been alright?
+110464	See... c'mon, now...
+110465	Just go. We ain't messin' with you.
+110466	Hold on, what you want?
+110467	You and me need to figure out a schedule 'cause you be talkin' too damn much. I need a lunch break or some shit.
+110468	Good to get a break every now and then...
+110469	Nah. I ain't wastin' another goddamn second on you.
+110470	Wakin' me up for what?
+110471	Guess that's it.
+110472	'Cause if it ain't the construction that's keepin' me up all night, it's damn sure gonna be the niggas.
+110473	Damn, you whoopin' ass!
+110474	That is just nasty.
+110475	~sl:0:4.26~And I just sat there and listened, lil' shoulder to cry on, all that...~sl:0:2.12~And when she finish up she talkin' 'bout,~sl:0:2.8~“I love that I can tell you anything, Jaylah...~sl:0~'cause I know you ain't never gonna judge me or nothin'.”
+110476	~sl:0:3~If Jamal come around, don't y'all be givin' him no money.~sl:0~That nigga turn twenty dollars into a damn felony with everything he be gettin' into.
+110477	We need to go.
+110478	Yeah a'ight, boy...
+110479	With yo' goofy ass...
+110480	They finna put yo' ass in that goddamn super max!
+110481	I know you hear me! You ain't slick!
+110482	A'ight, a'ight...
+110483	What you up to tonight?
+110484	Think my grandaddy had him somethin' like that.
+110485	Hold on, who is you talkin' to?
+110486	I gotta go...
+110487	Mm... lemme get on somewhere...
+110488	You was supposed to come through the other night and bring over them jeans you borrowed. So where they at?
+110489	~sl:0:5.66~I was lookin' round like, “Where the hell am I at? And how do I stay?”~sl:0~Shit... where you want that rent check? Mm. If I was a few years younger?
+110490	Is you hard of hearin'?
+110491	Mm. Um... yeah.
+110492	Wait a minute!
+110493	Chile... some days? I don't even know how you made it this far. Just be sayin' some of the dumbest shit I ever heard.
+110494	Why the hell you doin this, huh?
+110495	Nah, that nigga goin to hell. Fuck that, he goin to super hell.
+110496	You alright? The hell was that?
+110497	Uh-uh. Don't even do all that.
+110498	Hmm... could probably get me a lil' somethin' at the liquor store...
+110499	Shit, for real?
+110500	Who is you lookin' at so hard?
+110501	I ain't messin' with you.
+110502	Run! Hurry up!
+110503	You need to get from around us, alright?
+110504	I kid you not. Everybody at the salon was talkin' 'bout it.
+110505	Shit, okay...
+110506	Ain't no problem.
+110507	A'ight, girl.
+110508	~sl:0:2.1~Went to this lil' rooftop bar,~sl:0~I ain't never seen that many beautiful, chiseled, chocolate niggas in my goddamn life.
+110509	Shit... niggas do anything for a lil' bit a play...
+110510	Um... 'scuse me?
+110511	You need to take that to the shop.
+110512	Chile...
+110513	Girl, you better watch it.

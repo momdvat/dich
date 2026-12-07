@@ -1,0 +1,204 @@
+# GTA6 VIET HOA | phan final_p0684 | 200 dong | id 416176-416375
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 200 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0684_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+416176	1950~case_lower~s~case_end~ Military
+416177	Beat the Race Par Time
+416178	Stall at Tisha-Wocka Flea Market, selling a few basics like Zombix and smokes.
+416179	~b~Tip:~b~ Explore the Help menu ~INPUT_FRONTEND_PAUSE~ for more tips and guidance.
+416180	Open Snapmatic
+416181	'84 Karin Rebel
+416182	Rainy Day Fund
+416183	By Andrew Matoya~n~~n~In what's being heralded as a major policy shift, controversial Leonida Governor Mike Jimenez has said he is no longer a climate change skeptic. "Climate change is just a sign that the Earth is growing up," says the Governor. "When your body changes during puberty, some of the changes are great – getting a sex drive, getting a killer rack or a big old schlong. That's what climate change is – the Earth is growing up and getting hotter, and that's great. More bikinis in the workplace. Bring it on!"~n~~n~Governor Jimenez's comments have met with criticism from Leonida progressives. "This is typically irresponsible talk from Governor Jimenez – climate change is not like the Earth growing breasts," said the one remaining Democrat in the Leonida Legislature, Martha Davis. When asked if she would support cutting subsidies for Leonida oil companies, Davis replied: "Let's not be ridiculous. We support sensible measures to curb climate change, like refreezing the icecaps in a massive refrigerator and encouraging anyone below the poverty line to eat plastic."
+416184	You got another drop off
+416185	First mention I could find was this from like a decade ago ~BLIP_EMOJI_EYES~
+416186	Bananas to flow to Europe again
+416187	Go to ~o~~1~~s~
+416188	~b~Tip:~b~ Before starting a robbery, look at a guard and hold ~INPUT_INTERACT_LOCKON~ to tag them and keep track of their location.
+416189	Junkyard Photo
+416190	Identifiable by its reddish fins and the wavy pattern on its scales, the redfin pickerel can be sighted in bodies of fresh water all over Leonida.
+416191	The ~b~stash bag~b~ you were carrying was stored in your trunk ~BLIP_STYLE_PERSONAL_VEHICLE~
+416192	@fullyflanel
+416193	The Amalfi
+416194	You are ~b~Decently Bucked~b~. Keep adding to your Family Savings account to reach the next goal and earn higher interest payments.
+416195	It's all good. I'll just see you at home later.
+416196	A silver legacy card featuring Angel, winner of America's Next Top Hooker 2009.
+416197	Yo, nice riding. U kinda sucked, but u handled your shit. Get out there again and beat one of my guys and maybe we'll talk about getting some real money.
+416198	@totallykatie
+416199	@DeLUGE
+416200	A clerk whose store got ransacked said the ~b~PTT Youngin$~b~ responsible hang out at this community center.
+416201	The Wipe
+416202	Check your new ~b~DacityCoin app ~BLIP_APP_CRYPTO~~b~ to view the value of your coins.
+416203	By Greg Beaumont~n~~n~A patient caught up in the deadly shoot out at Vice City Hospital says he is taking legal action after being put in harm's way.~n~~n~A gun battle at the hospital, believed to be between rival gangs, left several dead and many others injured. But one victim was already on the operating table when the shooting broke out: 34-year-old Scott Bliskin of Salton, who was receiving surgery for a back injury sustained while hiding in a car trunk as part of a viral Snapmatic challenge.~n~~n~According to his lawsuit against the hospital, Bliskin sustained injuries from fragments of glass and a single bullet in his right leg while under anesthetic. "What's the point of expensive health insurance and luxury hospitals if you can't sue the ass off them after you've been shot up in an operating room," said Bliskin before his attorney could intervene.~n~~n~A spokesperson for Vice City Hospital said the institution could only be held responsible for injuries sustained during surgery and other medical procedures, not due to external events such as hurricanes, gun fights or rogue Spring Break parties.~n~~n~In a separate development, police have recovered an ambulance believed to have been used as an escape vehicle by suspects involved in the shootout.~n~~n~A forensics team is currently examining the vehicle for clues as to the identity of those involved, now believed to be in the Kelly County region of Leonida.
+416204	Mentor Yago
+416205	~b~Tip:~b~ Bank vaults are only unlocked when a security van arrives for a pick-up. Tail a van then wait for the right moment.
+416206	NE 5th Ave - F
+416207	I dunno, let's see.
+416208	~1b~ ~2b~ ~3b~ Sell
+416209	By Tom Piper~n~~n~The city of Los Santos was left shaken this weekend after an unidentified female mowed down and killed three shoppers in a Crosshairs parking lot with her Boomazoom Mobility Scooter. Believed to be the slowest hit and run on record, the incident took place in the early afternoon during peak shopping hours, with police stating, "we're just happy she didn't claim more victims."~n~~n~A low-speed police chase ensued, with the Los Santos Police Department holding up highway traffic for 12 hours in pursuit of the suspect. Despite a near miss encounter with NOOSE, the fugitive evaded capture.~n~~n~According to helicopter footage obtained by Weazel News, the perpetrator exited the highway and made a bee-line for a forested area at approximately five miles per hour. Nobody has seen or heard from her since.~n~~n~"You just don't think something like this would happen in your shopping center," said Crosshairs manager Dana Reed. "Murders and firebombings, sure, but never this."~n~~n~The woman is still at large and believed to be middle-aged, approximately 250 pounds, and wearing a pink top with gray joggers.
+416210	By Mika Chavez~n~~n~Vice City's appetite for excess has reached new heights, or should that be depths. Jennifer Cortez from Rockridge wanted a supersized 'culo', but – and that's a big butt – she couldn't afford to get a BBL through a regular clinic as her insurance wouldn't cover it.~n~~n~The only person who could make Cortez's dream of a towering tush come true was a cut-price, unregistered surgeon who operated on her in a makeshift underground surgery. Happily, the operation was a success. Sadly, Cortez's buttocks were now so large she became stuck in an access hatch and had to be freed with industrial grease and a crane. Luckily the BBL remained intact, and Cortez's boyfriend says she "looks ass-tounding".
+416211	Saddle up for a swingin good time!~n~BOOK NOW
+416212	Ocean View Rooftop Bar
+416213	~COLOR_YELLOW~Low~s~
+416214	By Ted Ramos~n~~n~VCPD has admitted that it let a furry escape its clutches. Furries get their sexual kicks from dressing up in animal costumes and are just as happy to fornicate in a park bush as an office supply cabinet. The hairy deviant was caught in the sights of a police chopper, which had broken off pursuit of a serial murder suspect to pursue the bestial pervert.~n~~n~VCPD said that prioritizing the extermination of a furry was now police procedure following the signing into law of the 'No Paws Clause'. Citizens have been told to be on their guard for strange howls and to alert authorities immediately if they hear one, before they are "drawn into the sickening world of furry perversion".
+416215	Salton Lab
+416216	Master - ~1~
+416217	Use the ~b~WAiNK~b~ app ~BLIP_APP_AI_ASSISTANT~ to scan vehicles and points of interest for additional info.
+416218	Answer Phone
+416219	Screamin'
+416220	@berrynight
+416221	Junk
+416222	Rustler's Grill
+416223	The cops visited the motel today. They asked a lot of questions about an ambulance and a couple they were looking for. I'm sure you can appreciate the distress it caused me. L.
+416224	Dropped it off.
+416225	Maybe if you weren't so greedy with your mushrooms I would've stuck around.
+416226	Hey, free to meet up? Sending you the location now
+416227	No shit. You looked like you were exiting your body. I should've taken a video.
+416228	@ImSoberXD
+416229	Unusual Bravado Banshee, lifted and reinforced for dirt track racing by an Emma Gary. Discovered in a junkyard in Hamlet.
+416230	@LayinInk
+416231	Gimme some more time.
+416232	Ay fam we all gotta eat. Macroeconomics type shit.
+416233	@carolsnotsteril
+416234	Shrimp & Save
+416235	Few things at the lockup for you
+416236	[♪ orchestral cover of 'She Works Hard For the Money' ♪]
+416237	Get on the ~o~~1~~s~
+416238	Current
+416239	A set of collectible football cards picturing the Vice City Manatees.
+416240	Wildland Zoo
+416241	Smuggler Caracara
+416242	Bret's Bison 1800
+416243	@KMBMKM
+416244	Objective Text
+416245	Protein reduced your recovery time
+416246	Randy will buy ~b~tracked vehicles~b~ at his showroom, paying more for those with advanced trackers. He also offers repairs and resprays.
+416247	Sorry Shirley we'll keep it down.
+416248	Story & Tasks
+416249	Save Game
+416250	~b~~1b~~b~ is a specialty garage for classic American vehicles.
+416251	Can
+416252	Elm St
+416253	Ounces
+416254	Leonida Canal North
+416255	~BLIP_OBJECTIVE|COLOR_MISSION_SIDE~ Bracelet
+416256	Haven't got anything from KG since sending the photos. Now numbers blocked. Let us know what you hear.
+416257	Meet at the Piker Financial Center
+416258	@Shannon_Oaks
+416259	Citrus Stop
+416260	DWNPLY here with his people in VIP Lounge.
+416261	Locations operated by the Kingfishers. Investigate for cash, weapons, and valuables.
+416262	Sell it! See you later ~BLIP_EMOJI_FACE_KISS~
+416263	@lolo_nono
+416264	Masks Equipped
+416265	Sorry, Kirk. Better luck next time.
+416266	@lester_silverstor
+416267	This outfit has heat
+416268	Alright. Creepy. I'm not getting involved in whatever giant crypto scam this is. Unsubscribe.
+416269	Food truck at the Tisha-Wocka Flea Market serving Caribbean fusion food and drinks.
+416270	sidearm
+416271	Vicki said a mechanic named Moses could set you up with a ride. Take a low-key vehicle to his auto shop.
+416272	The price of success is that you can't take everyone with you. Didn't you say that?
+416273	@Twinklebox
+416274	~1b~ Max stolen vehicles sold today
+416275	@DrewDoesStunts
+416276	~BLIP_PICKER_MULTI~ Browse
+416277	'82 Imponte Ruiner
+416278	Get the Chop
+416279	Sorry I figured you were still talking to that guy. I just ran over to the bodega to get a water.
+416280	Ay we can't be doin no road trips bruh. Hit me when u closer to VC
+416281	Fully Interrogatored ~BLIP_EMOJI_TEMPERAMENT_POSITIVE~
+416282	Rusty Willis Jr. Hunting Supplies
+416283	IAA Black Site
+416284	[ambulance sirens]
+416285	@FRIEDFEET10
+416286	@zad_fad24
+416287	Kelly County
+416288	Illuminaughty
+416289	Open BuckMe
+416290	Witness "The End."
+416291	For the Baller
+416292	Officer
+416293	A bronze card featuring retired basketball legend Leroy Rook, a former player for the Vice City Narcos.
+416294	Noah from the Dodos Rising protest group wants to shut down the chimp sanctuary. Meet him by the river.
+416295	@GirlsGrillsGuns
+416296	Skorpen Brothers Recycling
+416297	Uniquely modified Nagasaki Tao, full of festive cheer. Found outside a house in Key Lento.
+416298	As a repercussion for their run-in with the Kingfishers, Brian is ghosted by his long-time broker, Arnold. Jason and Cal help track him down and a confrontation ensues.
+416299	Port Gellhorn safety initiative gets mixed results
+416300	A warehouse outside Ambrosia used by Final Chapter to manufacture meth. Drugs are kept on site.
+416301	We had some good times. Make sure Cal's fatass ain't sleeping in any of the boats.
+416302	[radio stops]
+416303	@FinalChapterContent
+416304	Yeah, you are ~BLIP_EMOJI_DEVIL_RED~ Call when you're there.
+416305	Classic American dessert shop serving ice cream, shakes, and drinks to go.
+416306	Eyyyy u done good so far guys. Need to pause them wrecks til I find summore. Gonna look out for buyers on the haul we got so far.
+416307	Jemila
+416308	100% Accuracy in all Stages
+416309	Sign in to your Rockstar Games account
+416310	Stop by the Ocean Beach spot.
+416311	Leonida Wild Tom
+416312	Gifts A GoGo
+416313	I'm back at our spot if you wanna come hang out? Just gonna sleep if not...
+416314	Hole 15 - Feeding Time
+416315	Cops are pulling up out here!
+416316	~BLIP_EMOJI_JOY~ it's about nos
+416317	@2Cool4Pool
+416318	@IslandBoyJean
+416319	Got you beat. Go get those ribs removed ~BLIP_EMOJI_JOY~
+416320	~d~Hey, stop that!~d~
+416321	I've set up a secure group chat.
+416322	Box Turtle
+416323	~b~PTT Youngin$~b~ hang out at this house and use it to grow weed and stash stolen goods.
+416324	Zombix Taken
+416325	Brianna Blue
+416326	Foothills
+416327	'95 Bravado Bison 900 used for deliveries and advertising by a gator meat restaurant in Big Pine.
+416328	American Crow
+416329	Stuff is sold. Wanna meet up? Or I'll see you at the Y.
+416330	@iWASNOThere
+416331	Return to the Apartment
+416332	Your destroyed vehicle has now been assigned to this garage. Manage your vehicles on the Scooter Bros app ~BLIP_APP_VEHICLE_MANAGEMENT~
+416333	Get a hole in one twice in a row in a single game, at either King Gator or Frontier Adventure Golf.
+416334	Yeah, just taking care of business. Sleep tight big guy.
+416335	Palladia Ln
+416336	Zuzu
+416337	246~n~~n~The nasty little goblin man sneers with his nasty little teeth. You grab your sword and prepare to fight.~n~~n~NASTY LITTLE GOBLIN MAN~n~LIFEFORCE: 10 | POTENCY: 16~n~~n~Beat him off then turn to 367
+416338	You are ~b~Bucked Dry~b~. Keep adding to your Family Savings account to reach the next goal and earn higher interest payments.
+416339	HOOF IT ON OVER!
+416340	Average
+416341	Vice City Airport Village
+416342	Quickscope
+416343	Who is this?
+416344	@haroldfem
+416345	Heard y'all never got my shit back. Fuck both y'all. Prepare to stay the fuck out my apartment. Throwing all your shit out.
+416346	That lab in Crosstown's not a problem anymore.
+416347	Jay. Did you just spend ALL of our money on a fucking NFT?
+416348	Get more Cellerica products from Andy's garage.
+416349	Ascent Meditation
+416350	~COLOR_METER_FILL_VEHICLE_LOW~Drone Race failed ~BLIP_AMBIENT_DRONE|COLOR_METER_FILL_VEHICLE_LOW~
+416351	Westbrook Dr - C
+416352	@ManicMule
+416353	Ugh, it's fine. I'll just put a rush order in for her.
+416354	A blue base card featuring Wokester, a villain from The Legends of Ratface.
+416355	@da_paradigm14
+416356	You are ~b~Buckin' Set~b~. Keep adding to your Family Savings account to reach the next goal and earn higher interest payments.
+416357	Locks Cut
+416358	Hole 4
+416359	Go to Dunk's trailer and find out how he plans to get some stronger painkillers for Jason.
+416360	Unique '86 Declasse Rancher with a trippy paint job, discovered in a barn near Kalaga Reservoir.
+416361	Hell fuckin' yeah! Sparky will go pick it up soon. You're grand plan's comin together Billy!
+416362	@snipermatic_vc
+416363	A Wild West saloon-themed range, full of futuristic bandits.
+416364	If N0de uses my DNA harvested from my turds and makes a clone of me and tweaks it so it's got a huge dick and balls, it stops being a clone?
+416365	An open range where you can shoot targets for as long as you want, using the weapon of your choice.
+416366	Get back on the ~o~~1~~s~
+416367	County Route 62
+416368	Derelict Spy Vessel
+416369	Next Page
+416370	@SaharaOwnsYou
+416371	Armadillo
+416372	SW 5th Ave - C
+416373	You got time for a pick up?
+416374	51st Floor
+416375	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~Based on the proximity to the Country Store Wi-Fi half a mile away, this appears to be an abandoned rural home in Emerald Springs. People abandon their homes in the USA for a variety of reasons. According to Leonida State court records, the five most commonly cited causes for home abandonment are: 1) Seeing the Skunk Ape. 2) Seeing two Skunk Apes. 3) Having a haunted car. 4) Mortgage default. 5) Alien abduction leading to a pathological mistrust of cows.

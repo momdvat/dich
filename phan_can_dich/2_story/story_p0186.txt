@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0186 | 350 dong | id 63146-63497
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0186_ban_dich.tsv
+# --- nhom 0x654e891ac94f1663 ---
+63146	I'm on these guys!
+63147	I mean, this is definitely the wrong way, but hey, I'm down.
+63148	Wow... you're an intense human being. Okay.
+63149	I get it. I'll leave you be.
+63150	That looks new...
+63151	Uh-oh, hater alert...
+63152	Ooh, you still got it, girl!
+63153	Why? You got something to hide?
+63154	Oh I am. You can't tell?
+63155	Relax! Come up? It's nice!
+63156	Yeah. Nice talking to you.
+63157	You trying to get run over?
+63158	Yeah, I'll get an eCola.
+63159	Oof! Look both ways, Jay!
+63160	Oh see now? You're fucked.
+63161	Great, good.
+63162	That's it. We're friends, see?
+63163	Group vacation, huh? Really get to know each other.
+63164	All part of the plan.
+63165	Whoa, actually, what the fuck?
+63166	Stop freakin' out!
+63167	It's cool, dude. Relax.
+63168	Don't get brave. You saw how this goes.
+63169	Yup, I know.
+63170	I'll handle this ride. You cool to take ours?
+63171	Should've let this go!
+63172	What, we chattin' up randos today?
+63173	Okay, loving this story.
+63174	Make a move then!
+63175	Watch it, Jay!
+63176	Gotta show 'em, right?
+63177	Oh shit... that's it. They're callin' it.
+63178	I can fit through there.
+63179	Careful, asshole...
+63180	What you got, bro? Hand it over!
+63181	Well go jump in there.
+63182	Oh now it's a party...
+63183	What the fuck is it?
+63184	Wrap it up, or I'm ditching your ass.
+63185	Oh, that's gonna come out sick!
+63186	Talk to me. That all of it?
+63187	You get past page one?
+63188	I make you uncomfortable? Fucking meditate or something.
+63189	Jason! Get a grip!
+63190	You're trying real hard
+63191	So popular.
+63192	Okay, now beat it, your momma wants you home.
+63193	Guess we'll get 'em later?
+63194	Get outta my face.
+63195	I'm sorry what d'you say?
+63196	Okay... let's get out of here.
+63198	Hey babe, I missed you.
+63199	The sea gets dark at night.
+63200	Guess you had enough then.
+63201	Find me later!
+63202	What the? I gotta call you back.
+63203	Um... Where am I gonna sit?
+63204	Hey! You got something you wanna tell the class?
+63205	What's he sayin'?
+63206	What do you think of this bad boy?
+63207	Ugh, I gotta get outta these clothes.
+63208	~sl:1.53~Just wanna squeeze you.
+63209	So, what you got cooking for today?
+63210	Just bein' silly.
+63211	~sl:0:3.6~Hi, so you know anything about the weird smells around here?~sl:0~I work for the condo association, there's been a ton of complaints.
+63212	Jay! The bags!
+63213	And I still look better than you.
+63214	Look, we can buy clothes in there!
+63215	Really blending in with the locals there.
+63216	Hey, no one likes a quitter.
+63217	Yeah don't pretend it's got nothing to do with you.
+63218	Wanna rent something fun?
+63219	Looks good, huh?
+63220	We should probably get outta here.
+63221	Okay... That works.
+63222	Wait here. But be ready.
+63223	I thought you were gonna be bros...
+63224	The fuck did I do?
+63225	Nice day for a swim, right?
+63226	Who gives a shit?
+63227	Alright, you can go.
+63228	Oof, girl, try again.
+63229	Hey, let's do this again some time.
+63230	Fine. Just relax.
+63231	Cash. Right now.
+63232	That's it, babe.
+63233	Girl, there's desperate, then there's desperate.
+63234	~sl:0:2.54~Gonna turn my brain off for a bit.
+63235	Hey, I'm down for whatever.
+63236	Girl, c'mon, let's just drop it.
+63237	Crazy, right? Thanks.
+63238	Where did you escape from, sis?
+63239	You going? Bye!
+63240	Sorry I think we're just going the same way.
+63241	Uh, okay if I pet 'em?
+63242	Leonida's finest, everybody...
+63243	You know what? Let's not.
+63244	Okay, I'm just gonna ask, you good?
+63245	Yeah. Definitely no.
+63246	See the cops? Right over there...
+63247	Y'know, we could've been besties. Now? I just wanna take all your cash.
+63248	You have a good time back there?
+63249	Hey! I'm still right here!
+63250	You think that shop can do a quick paintjob?
+63251	Fuck with us and that's what happens!
+63252	Shit, I'm that customer huh?
+63253	Don't you fucking move!
+63254	Can't stop here. They're still comin'.
+63255	Nah, I think I got everything.
+63256	Nice morning.
+63257	I tried, OK? Take it or leave it.
+63258	I heard Roxy was in here.
+63259	Shit! That way!
+63261	Well, fuck you too, mami.
+63262	Hey, I need a gun!
+63263	Keep your mouth shut!
+63264	Yup. It's a gun.
+63265	I love them too...
+63266	Damn. This place is crazy big, right?
+63267	The fuck is this guy's deal?
+63268	Man I should get my tan on, too.
+63269	Hey! C'mon, it's their fucking kid, dude!
+63270	Where we gonna go?
+63271	Alright, fuck. Forget it. You guys deserve each other.
+63272	Eh, one day at time.
+63273	We gotta restock that shit...
+63274	Better listen up, dickhead!
+63275	Please break up.
+63276	Eugh, you don't look good.
+63277	No way, are you crying?
+63278	Chill, Jay! We got some cargo.
+63279	You wanna chill somewhere else?
+63280	No... Just, all of it. No.
+63281	Girl, this cannot be the dream...
+63282	Hi! Don't talk to me.
+63283	Okay, stop. I don't care.
+63284	Chill. I'm done.
+63285	What, there ain't enough of you?!
+63286	Well? Go get 'em.
+63287	Stay!
+63288	Uh... we're good.
+63289	Don't be a dick tonight!
+63290	Yeah, see you back at the house?
+63291	I dunno, let's just light 'em up.
+63292	C'mon. How much cash you got?
+63293	Oh, I'm about to go crazy!
+63294	Trust me. Let him win.
+63295	Chill I'm leaving, look!
+63296	Damn... you see that?
+63297	I knew that was gonna get ugly.
+63298	You pick it up then.
+63299	For real, I'm getting a kinda pervy vibe off you.
+63300	So, welcome to Leonida, give me your money.
+63301	Just call it. You're fucked.
+63302	Shit, c'mon, c'mon!
+63303	Once we get some money, we're burning that outfit.
+63304	Good music?
+63305	Yeah, been busy. But hey.
+63306	Ugh, ow.
+63307	Smile, bro, let me see them rusty ass grills...
+63308	Off! It's mine!
+63309	If I told you I stole it would you shut the fuck up?
+63310	Fuck, Jay, go around 'em. Let's move.
+63311	You goin' somewhere? Let's do this.
+63312	Hey, you see that?!
+63313	Well look at that, you still piss me off.
+63314	Have a great ride, man.
+63315	Ugh, it only hurts... a lot.
+63316	Ugly too.
+63317	Oh, you're definitely dumb.
+63318	Boo! Your fucking face...
+63319	Yeah, I'll just call a RydeMe or something.
+63320	Okay, tank top. Relax.
+63321	I'm not the only one here, right?
+63322	Ugh! Are you serious?
+63323	'Kay bye!
+63324	Gimme the scooter now!
+63325	What'd she want?
+63326	Jason! Let's get outta here!
+63327	Hey....
+63328	I wanna check out that place Yasmani told us about.
+63329	What you see?
+63330	Appreciate you! Bye now.
+63331	Are you fucking serious? I'm not.
+63332	Go ahead! Let's see it!
+63333	Mm, okay, we're not doin' this.
+63334	Faster, faster!
+63335	Dude, your man is bored...
+63336	Out the car man.
+63337	This conversation is crazy.
+63338	I don't like you, girl!
+63339	That's got cheese on it, right?
+63340	Bike's down!
+63341	Hm, not a care in the world...
+63342	Hey, a ratchet bitch.
+63343	Pick it up!
+63344	You gonna do something besides fucking snitch?
+63345	Ugh, that does not sound good.
+63346	Let me guess, Liberty City bitch.
+63347	Are you tryin' to mess this up?
+63348	Any questions? I fuckin' hope not.
+63349	Got what ya need?
+63350	Three's a crowd, Jay.
+63351	Jay, you grabbed everything, right?
+63352	Why don't we go somewhere?
+63353	You're both fuckin' clowns.
+63354	It's nothing!
+63355	Got you something.
+63356	Damn, Jay. This is nice.
+63357	Seriously butt the fuck out.
+63358	Hey! It's been a minute. You good?
+63359	Oh. This is new.
+63360	We fucking killed it.
+63361	Oh no. Don't.
+63362	Something in the air today, right?
+63363	Was that the last one? Damn.
+63364	Girl, you are lookin' raggedy as hell.
+63365	Well, I'm always down to make some money.
+63366	So, was that like a guy thing, or?
+63367	I didn't think you'd actually drop it!
+63368	I just love people watching here.
+63369	Man, you're little.
+63370	What's going on over there?
+63371	What's up, lady?
+63372	Might wanna spend a little more time in the mirror though.
+63373	Just do it!
+63374	Relax. Why would I be following you?
+63375	Hey, so... you feel like going out?
+63376	I want everything you guys got! Right now! Let's go!
+63377	Hey I've been looking everywhere for you!
+63378	I bet you're sick of this TV, huh?
+63379	Lemme get some of that... energy gel.
+63380	Ooh, thank you!
+63381	Why'd you steal a taxi?
+63382	Looking like a damn mess. That's a shame.
+63383	Now this is some shady ass shit.
+63384	Stay there! Don't even get up!
+63385	Doing you a favor, bro. Trust me.
+63386	You really want another dead body in here?
+63387	Okay! Let's stop the crazy before it starts!
+63388	Just trying to jump start your nap, grandma, that's it.
+63389	Get the fuck in there before I mow you fuckers down!
+63390	'Ey, 'ey, what the fuck?
+63391	What the fuck is this shooting?
+63392	Talk to me what else you got?
+63393	Mm, thanks.
+63394	Aw, you're welcome.
+63395	Ooh, new ink? I like it.
+63396	Girl, let your friend take care of this herself.
+63397	Fuck these guys!
+63398	I don't think that'll leave a mark.
+63399	I got you, just c'mon!
+63400	Sir.
+63401	C'mon, babe, shake some ass!
+63402	Well in that case, fuck you!
+63403	Wrong place wrong time.
+63404	Jay. C'mon.
+63405	You just take this shit and eat it, huh?
+63406	Okay, okay! We're doin' it!
+63407	Stay low!
+63408	You got this, Jay, or...
+63409	Why the fuck would I wanna be near you?
+63410	Yeah, we gotta get outta here!
+63411	But you really shouldn't be.
+63412	Wow, you guys suck.
+63413	Oh you got the tattoo again! Hm. It's not as good as when I did it.
+63414	Do it, or it's gonna be a bad fuckin' day.
+63415	Wow, what?
+63416	Oh you know I got you.
+63417	Just taking a minute?
+63418	Hold on, I gotta call you back.
+63419	Should we go back for the safe?
+63420	Jay! Stop!
+63421	Oh that's nice pic, dude.
+63422	Oh no you fucking didn't, bitch.
+63423	I'd show you guys how to dance, but this is too funny.
+63424	Let's talk about it later.
+63425	'Sup, dumb-dumb?
+63426	Okay. I'm going back.
+63427	Ugh, don't blow up!
+63428	You got it, girl.
+63429	It was a joke, not a dick. Don't take it so hard.
+63430	'Kay, bye I'm out!
+63431	Take it easy, okay?
+63432	Let's go, we gotta use it!
+63433	Woo! Hey babe!
+63434	You need to fuck all the way off, lady.
+63435	They'll be fine.
+63436	Didn't he already steal this from you?
+63437	Yeah. This got messy.
+63438	Is it just me or is the remote kinda sticky?
+63439	He's not wrong!
+63440	Whoa, whoa, chill out!
+63441	Least it's nice out.
+63442	Stay right where you are!
+63443	'Kay... gotta go.
+63444	Oh start swingin', Jay!
+63445	Actually, I got some things I gotta do. Rain check?
+63446	Okay, you guys are something.
+63447	You seriously just wanna wait around?
+63448	Guess we're not gonna stop.
+63449	Hey, can you slow down?
+63450	Okay! Just chill...
+63451	Yeah, I'm trying to freak you out. Kinda working, too.
+63452	Yeah little late for that.
+63453	Pfff, what the fuck?
+63454	How are you still here?
+63455	Honestly never been so entertained.
+63456	I got it removed? C'mon. Keep up, babe.
+63457	Shit, I gotta go!
+63458	Don't try to play it cool. You're not cool.
+63459	Oh stop, he was just being nice.
+63460	Go, Jay! Go, Jay!
+63461	Oh, remember me? Let's go.
+63462	What the fuck is happening?
+63463	Your hair!
+63464	'Sup, dude.
+63465	Don't fuckin look at me.
+63466	Bet she's feeling great about her man...
+63467	I want our house to smell like this.
+63468	Hey, my bad.
+63469	Never
+63470	Mm, yeah who cares.
+63471	Oh, we'll show you what happens to heroes.
+63472	I want all the drawers open! Let's go!
+63473	I think I could stay out here all day... like, literally all day.
+63474	You waitin' for your song?
+63475	Relax, not a big deal.
+63476	Ah that was fun.
+63477	Fuck's it got to do with you, mister?
+63478	Talk to your therapist about it.
+63479	Jay, I gotta go. Call you later, okay?
+63480	Ooh, they probably thought they had us too.
+63481	Aww, you noticed.
+63482	What' sup, guys?
+63483	They're about to break in!
+63484	She really freaking out about that?
+63485	I put some coffee on, if you want.
+63486	You guys are cute.
+63487	Yeah, hilarious!
+63488	You're kinda corny, huh?
+63489	'Kay, be like that...
+63490	They're comin' for your fit, Jay.
+63491	Hm. What's your deal?
+63492	I can make the call.
+63493	Throwing money at the wrong clothing choices, bro.
+63494	Okay, take a breath. Really.
+63495	Your face doesn't scare the fish?
+63496	Don't mind me, dude, I'm just here for the story.
+63497	Go. Get the jewelry.

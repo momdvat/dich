@@ -1,0 +1,224 @@
+# GTA6 VIET HOA | phan story_p0346 | 219 dong | id 112035-112253
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 219 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0346_ban_dich.tsv
+# --- nhom 0x7ebd8d5564e1d63d ---
+112035	~sl:0:3.96~In Spanish: Today's race is sponsored by Valetin's Cuban Cuisine.~sl:0.52~In Spanish: Stop by for some of their famous Pollo Frito, if you survive.
+112036	In Spanish: Well after this race, the gringo is invited to the carne asada.
+112037	In Spanish: In a matter of seconds, we'll have a winner!
+112038	In Spanish: Take some risks! The police haven't been here in three years! They don't want to lose any more people!
+112039	In Spanish: They can't continue after taking all those hits.
+112040	In Spanish: Looks like their steering wheel isn't working! They lost control!
+112041	In Spanish: Congratulations to the winners and to the survivors, thanks for coming.
+112042	In Spanish: Wow! A somersault!
+112043	~sl:0:2.74~In Spanish: And it's a great start from the front of the pack!~sl:0.33:3.58~In Spanish: Not surprising, they're all in the mara, and we're all terrified.~sl:0.39~In Spanish: Make some noise for the M-Seven!
+112044	In Spanish: Into the first corner! Antonia, the crack dealer, goes all out, no breaks.
+# --- nhom 0xdc34daf534d84cb1 ---
+112045	~sl:0:2.78~Folks, I hope you already got your beers,~sl:0.03~because you ain't gonna want to miss a second of this Demolition Race!
+112046	That's a bad spot for Wesley Simmons, folks!
+112047	~sl:0:3.43~Buck Wilder cannot believe it!~sl:0.2~The tourist is the last man standing!
+112048	They ain't finished yet!
+112049	Amen!
+112050	We got ourselves a coward, Ambrosia!
+112051	That's a huge hit by Bailey Moore!
+112052	Buck Wilder has never seen so many quality drivers!
+112053	We're down to our final few!
+112054	Get ready! It's about to go down!
+112055	~sl:0:0.81~Hey, tourist!~sl:0.04~Ask nice, maybe somebody will give you the bus fare home!
+112056	Bad luck, buddy. You are outta here!
+112057	Out-of-towner too scared to trade a little paint?
+112058	~sl:0:1.9~Bronze is better than nothin'!~sl:0.05~Let's hear it for the out-of-towner!
+112059	Ooh, you don't gotta be a mechanic to know that ain't good!
+112060	Bailey Moore, bringing the thunder!
+112061	That's a big hit on Bailey Moore, but she's still going!
+112062	Hell yeah! That's what we like to see!
+112063	That fireball's on a one-way road to the grave, folks!
+112064	Wesley Simmons, showing us how he puts the car in carnage!
+112065	Hope you didn't bet your house, tourist!
+112066	Bailey Moore's stuck tighter than the lid on a pickle jar, folks!
+112067	~sl:0:1.62~She wins!~sl:0.1:4.18~Folks, right here, right now, Buck Wilder needs to hear a cheer~sl:0.09~for Bailey Moore!
+112068	~sl:0:1.95~A big cheer for third place,~sl:0.12~it's the tourist!
+112069	~sl:0:2.94~I don't know how, I don't know what!~sl:0:3.3~Heck, I barely know who! But tonight's winner...~sl:0.08~is the tourist!
+112070	Yeah! Bite that dust!
+112071	Ooh! The out-of-towner knows what it's all about!
+112072	I can't look away! These boys are unstoppable!
+112073	Number three, it's the out-of-towner!
+112074	~sl:0:2.69~Tonight's winner!~sl:0.08:1.59~The tornado of torque,~sl:0.03~it's Wesley Simmons!
+112075	~sl:0:2.56~Drivers! I hope you got somethin' left in the tank~sl:0.03~'cause it's the last lap!
+112076	I seen enough Sunday driving from my grandma! Let's go!
+112077	~sl:0:4.12~Drivers! These people want some patriotic carnage!~sl:0.22~Let's give it to 'em!
+112078	~sl:0:1.24~Who will get the gold?~sl:0.13~And who will get a spinal fracture? Let's find out!
+112079	~sl:0:3.96~Call the police! Call your momma! Call the exorcist!~sl:0.12~The tourist has won!
+112080	~sl:0:2.58~Let me hear those revs, drivers!~sl:0.08~It's Demo time!
+112081	~sl:0~Checkered flag's coming, folks! But who will take the victory?
+112082	~sl:0:1.9~Anyone fancy a barbecue?~sl:0.06~We gotta get us some ribs on that smoker!
+112083	~sl:0:2.36~Well, smack my ass and call me Shirley!~sl:0.11~The out-of-towner is our winner!
+112084	~sl:0:2.15~Respect where it's due for the tourist!~sl:0.11~Second place ain't bad!
+112085	Buck Wilder ain't a mechanic, but I think the wheels go on the dirt?
+112086	Like the fourth of July! Hoo-wee!
+112087	Again! Stomp 'em!
+112088	~sl:0:4.07~Ambrosia!~sl:0.14:2.41~This is what you've been waiting for!~sl:0.05~Welcome to the D-D-D-Demo Race!
+112089	The out-of-towner is gettin' down and dirty, like a hog in the trough!
+112090	~sl:0:5.01~Aww, the out-of-towner running back to their mama! Hey, do us a favor~sl:0.05~and take the rest of the trash with you on your way out!
+112091	The tourist is gettin' crushed like a beer can!
+112092	~sl:0:1.73~May be time to grab a beer, folks!~sl:0.13~Our drivers are just gettin' started!
+112093	~sl:0:2.82~A thank you, as always, to our boys in blue~sl:0.03:2.55~for keeping the good folks of this town safe.~sl:0.29~Now, let's fuck shit up!
+112094	~sl:0:1.93~That fire's taking one down!~sl:0.14~But how many drivers are going with 'em?
+112095	~sl:0:2.67~Ambrosia's sweetheart is in tonight!~sl:0.09:3.26~Get ready to witness the princess with the twin-set...~sl:0.06~it's Bailey Moore!
+112096	And we're off! Buck Wilder can't wait!
+112097	Who's ready for some wreckin'?
+112098	Bailey's locked up tighter than my brother's wife!
+112099	~sl:0:2.38~He's got to afford that alimony somehow...~sl:0.08~here comes Wesley Simmons!
+112100	Ouch! That'll leave a dent...
+112101	~sl:0:2.45~Ka-boom! Don't worry, folks...~sl:0.09~The driver signed a waiver before the race!
+112102	~sl:0:6.07~Racers! I wanna see some fender-bendin', hell-raisin', beer-throwin' action!~sl:0.16~It's time, ladies and gentlemen, for the Demolition Race!
+112103	~sl:0:2.05~Has the out-of-towner got what it takes?~sl:0.06~Right now, I don't think so!
+112104	And... that's an elimination!
+112105	Only two racers remain!
+112106	Wesley's stuck tight there, folks!
+112107	~sl:0:4.11~Ladies and gentleman, did this track just get two hundred percent prettier?~sl:0.05~I think it did! That must mean Bailey Moore is in the house!
+112108	~sl:0:3.59~Folks, I am in disbelief! I am a-jumping,~sl:0.06:4.24~I am a-praying to the Lord and booking my seat for Sunday,~sl:0.17~because this out-of-towner... has done it!
+112109	~sl:0:1.4~Ooh, yeah!~sl:0.06~That boy got put down like a rabid dog!
+112110	~sl:0:1.5~Is that allowed? Who knows!~sl:0.02~We threw the rule book away, years ago!
+112111	~sl:0:2.4~Come on now, folks, I want you on your feet,~sl:0.06~hollering so loud they can hear us in Gellhorn!
+112112	~sl:0:3.02~Looks like it's all too much for the tourist!~sl:0.17~Can't handle real Leonida?
+112113	Looks like they're still warming up down there!
+112114	Elimination!
+112115	~sl:0:4.58~Bless this town, bless our officers, and ladies and gentlemen...~sl:0.12~Start... your... engines!
+112116	~sl:0:1.71~Bailey Moore is locked down!~sl:0.05~She's gonna need a miracle tonight, folks!
+112117	That's an early bedtime for another racer!
+112118	~sl:0:1.31~Boomerang!~sl:0.1~Goodnight, brother!
+112119	Buck Wilder doesn't know if he likes this!
+112120	~sl:0:2.41~Remember, ten percent of every sale goes to~sl:0.08~fresh underwear for our boys in blue! Thank you, officers!
+112121	That's right! Do it!
+112122	Bang! Bailey'll feel that in the mornin'!
+112123	~sl:0:2.21~Folks, let's hear it for tonight's winner...~sl:0.1~Wesley Simmons!
+112124	Give 'em a cheer, folks! Better luck next time!
+112125	Whoa! We got ourselves a flamer!
+112126	~sl:0:2.4~Ooh, it's the end for the tourist!~sl:0.16~So long! Farewell! Thanks for stopping by!
+112127	~sl:0:1.45~Drivers!~sl:0.09~Remember, the smashin' don't stop 'til there's only one left!
+112128	Ooh! Hope you got insurance!
+112129	~sl:0:2.08~Just when we thought they were out,~sl:0.06~the tourist has come back like a bad rash!
+112130	Let's go hit somebody!
+112131	He's off to the great parking lot in the sky!
+112132	He died as he lived... gettin' wrecked!
+112133	Ooh! I heard that!
+112134	You hate to love 'em, here comes the tourist!
+112135	~sl:0:1.37~Lady down!~sl:0.06~Bailey Moore is outta luck, and outta this race!
+112136	In second place, the out-of-towner!
+112137	Maybe that'll give them a fresh perspective, huh, folks?
+112138	~sl:0:1.38~Whoa!~sl:0.11~I hope he fastened his seat belt!
+112139	The out-of-towner has smacked down the Ambrosian warrior!
+112140	That's a wr-wr-wr-wr-wreck! See ya!
+112141	~sl:0.42:3.84~Buck Wilder can't believe it! The wrecker becomes the wreckee!~sl:0.1~The out-of-towner pulled that out of nowhere!
+112142	~sl:0:0.9~Ambrosia!~sl:0.09:3.64~We all know there ain't but one rule tonight... winner takes all!~sl:0.12:4.19~And by "winner" we mean "the only functioning goddamn car left!"
+112143	Now, let's see some damage!
+112144	Bang! That's a lot of damage!
+112145	Sorry, Wesley! You're out!
+112146	The tourist is rising up!
+112147	~sl:0:1.47~Always the bridesmaid,~sl:0.07~second place tonight is the tourist!
+112148	There ain't but two rules: "Race the best, and wreck the rest!"
+112149	Boom! That's a huge hit for the tourist!
+112150	He's dead, done, delivered, destroyed!
+112151	Let's see some carnage!
+112152	~sl:0:3.34~Once again, taking it home, the princess with the twin-set...~sl:0.05~Let's hear it for tonight's winner, Bailey Moore!
+112153	Oh, look at that thing go!
+112154	That's a wreck!
+112155	~sl:0:1.55~You all know how it goes!~sl:0.06~Last car standing!
+112156	We all havin' a good time in the best town in the state of Leonida?
+112157	~sl:0:1.88~I can't believe my eyes!~sl:0.12~The tourist takes the win!
+112158	Wesley taking hits left and right today!
+112159	~sl:0:4.1~We got something special today! It's the racer eraser!~sl:0.06:1.68~The hot-rod hot-head!~sl:0.04~Wesley Simmons!
+112160	Jammed, stuck, stopped! You're getting nowhere fast!
+112161	~sl:0:1.6~Not this time, tourist!~sl:0.06~We've got a home grown Ambrosian champion tonight!
+112162	~sl:0:1.21~Whoa!~sl:0.06~I love this job!
+112163	Ooh! Wesley is not gonna be happy about that!
+112164	I got a buddy with a tow truck! Need a number?
+112165	~sl:0:2.06~Just like our heroic officers,~sl:0.04~the out-of-towner is taking down drivers with extreme prejudice!
+112166	Folks, Welsey Simmons is eliminated!
+112167	This one's in more trouble than a hog at the barbecue, folks!
+112168	~sl:0:1.57~Last and least...~sl:0.39~Tourist!
+112169	Mmm! You're gonna feel that in the morning!
+112170	~sl:0:3.4~Somebody better shake me, slap me, shoot me!~sl:0.07~The out-of-towner takes first place!
+112171	They're gettin' into it now, folks!
+112172	That's a serious upset!
+112173	Big smack on Wesley there, that's some real damage!
+112174	~sl:0:2.93~Ambrosia!~sl:0.06~Let me hear you scream!
+112175	That's a wreck! Goodbye, Bailey!
+112176	Let's go, Ambrosia!
+112177	~sl:0:2.78~Like the great American buffalo, crashing horns!~sl:0.1~That's gotta hurt!
+112178	~sl:0:3.29~Drivers! These good folks paid to see some action!~sl:0.06~We gotta give it to 'em!
+112179	Stuck in the mud! How's the tourist gonna get outta this one?
+112180	Folks, it's a beautiful day!
+112181	Not so bad after all, let's hear it for the tourist!
+112182	Home run!
+112183	He ain't getting out of that one easily! Woo, boy!
+112184	~sl:0:3.43~Folks, let's hear a cheer for our Final Chapter brothers~sl:0.04~and all the good they do for this town!
+112185	Just two warriors left!
+112186	~sl:0:1.92~Putting the "bro" in Ambrosia,~sl:0.13~welcome Wesley Simmons to the track!
+112187	Sweet Bailey Moore! It's all over!
+112188	Boom! Driver down!
+112189	~sl:0:2.61~If you bet on 'em, maybe stop gambling...~sl:0.06~In last place, it's the tourist!
+112190	Hit somebody!
+112191	~sl:0:3.12~Ohh! She never lets us down!~sl:0.09~Bailey Moore is tonight's Ambrosia Raceway champion!
+112192	That racer is flying!
+112193	And here... we... go!
+112194	~sl:0:1.75~It ain't over 'til the fat lady sings,~sl:0.02~and I don't see Troy's wife here!
+112195	~sl:0:3.74~No! The princess with the twin-set is down!~sl:0.06~Goodnight, Bailey Moore!
+112196	Hot damn! That stung, boy!
+112197	That's what we're all about here at the raceway!
+112198	~sl:0:2.22~And, saving the worst for last...~sl:0.16~The out-of-towner!
+112199	Again! Get a rhythm going!
+112200	That ain't a spot I'd like to be stuck in!
+112201	The V8-degenerate, Wesley Simmons himself, has been wrecked!
+112202	And you're done!
+112203	~sl:0:1.67~First across the line wins!~sl:0.05~However many racers you crash to get there... we don't care!
+112204	~sl:0:3.19~Doctor! I'm about to have a heart attack!~sl:0.12~The out-of-towner is Ambrosia's new champion!
+112205	~sl:0:2.66~Crossin' the line and doin' just fine...~sl:0.34~It's the out-of-towner!
+112206	~sl:0:3.08~Welsey is trying everything to get outta that spot,~sl:0.08~but he just can't do it!
+112207	You love to see it, folks!
+112208	~sl:0:1.14~Oh no!~sl:0.11~Sweet Bailey Moore is out! Sorry, ladies!
+112209	Ooh! That's what we're talking about, Ambrosia!
+112210	Tourist dropping places like shit from a heifer's ass!
+112211	Boom! Big hit!
+112212	~sl:0:3.55~Leave your brain at the door, and put your foot to the floor!~sl:0.08~It's time... for the Demolition Derby!
+112213	Ambrosia's champion, Wesley Simmons, is outta here!
+112214	~sl:0:2.89~If I know Wesley Simmons, he might just be angry enough~sl:0.02~to get out and flip that car back over himself!
+112215	This is what you paid for, folks!
+112216	~sl:0:1.6~It all comes down to this!~sl:0.22~Final lap!
+112217	~sl:0:2.69~Ouch! That's a big hit on Wesley there,~sl:0.06~and bad news... he don't forgive, or forget!
+112218	Bailey Moore has been flipped like a waffle!
+112219	Wesley is really jammed up, there!
+112220	I can barely sit still! I got the passion for smashin'!
+112221	Ohh! That's goodbye, Bailey! Tonight just ain't her night!
+112222	~sl:0:3.39~Some call it strategy, I call it cowardice!~sl:0.09~Get in there, tourist!
+112223	~sl:0.95~Like two babies fightin' for the same tit!
+112224	~sl:0:2.52~Not a winner, but at least they're drivin' home...~sl:0.06~It's the tourist!
+112225	Boom! Buck Wilder knows that hurt!
+112226	~sl:0:1.1~Hey, you!~sl:0.17~Come on, give it to 'em! Get in there!
+112227	We are down to a gruesome twosome, folks!
+112228	Ohh! That's a bad one for the out-of-towner!
+112229	~sl:0:2.42~Not the worst, but sure-as-shit not the best!~sl:0.03~Let's hear it for the tourist!
+112230	~sl:0:2.2~Bailey Moore is behind the wheel tonight!~sl:0.08~The thing about Bailey is we always want more, more, more!
+112231	Looks like Bailey's getting value outta that roll cage, folks!
+112232	No metal, no gumption, no talent! This no-body is done!
+112233	Bailey Moore is on the hunt tonight!
+112234	T.K.O!
+112235	~sl:0:2.01~Buck Wilder can't believe this!~sl:0.07~Wesley Simmons has been wrecked!
+112236	~sl:0:2.07~I'd have told you to lay off the booze,~sl:0.08:2.91~but folks, if you said the out-of-towner would win...~sl:0.09~you were right!
+112237	Damn! Hope you got insurance!
+112238	Woo! Air traffic control, get down here now!
+112239	Yes! Do that again!
+112240	~sl:0:3.23~This it it, folks! The Demolition Derby!~sl:0.06~Let me hear the ladies scream, and the engines roar!
+112241	~sl:0:1.41~Ain't that worth a cheer?~sl:0.1~Ambrosia, let me hear ya!
+112242	Ladies and gentlemen, the tourist is moving up the pack!
+112243	Big hit on the out-of-towner!
+112244	~sl:0:2.59~Driving like he got a hurricane under the hood,~sl:0.19~today's winner is... Wesley Simmons!
+112245	Wesley Simmons is just unstoppable tonight!
+112246	That's what we call an "Ambrosia handshake"!
+112247	Ooh! Taking a shortcut home!
+112248	~sl:0:1.98~Good, but not good enough...~sl:0.17~Let's hear it for the out-of-towner!
+112249	~sl:0:4.53~For any newbies in the crowd, this is just a good ol' fashioned race.~sl:0.05:1.96~Oh, but I forgot to mention...~sl:0.1~You can raise just as much hell as you like!
+112250	They are dropping like flies tonight, folks!
+112251	Is that Bailey Moore on her roof? It is!
+112252	Uh oh! Wesley Simmons is on his roof!
+112253	You're out for the count!

@@ -1,0 +1,287 @@
+# GTA6 VIET HOA | phan story_p0023 | 278 dong | id 9130-9415
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 278 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0023_ban_dich.tsv
+# --- nhom 0x9703481493f4ec1d ---
+9130	Are you fucking crazy? That bear's gonna eat us both!
+9131	~sl:0:0.9~Shit!~sl:0.89~What are you supposed to do?
+9132	Yes! That's it! Kill them instead! Bye!
+9133	~sl:0:1.23~Great. Perfect.~sl:0.26~I'm about to die and some drunk Leonidan is just gonna watch.
+9134	Oh shit, are you drunk?
+9135	~sl:0:3.58~Oh fuck! Why? What the fuck is happening?~sl:0.53~You people are insane!
+9136	~sl:0:1.82~You getting out of this nature bullshit too?~sl:0.36~Honestly, who's fucking idea was this?
+9137	Try playing dead, maybe that'll work?
+9138	In its defense, you do kinda look like an easy meal. Just saying.
+9139	~sl:0:3.42~Shit, shit, I can't fucking remember.~sl:0.32~Stay back! I work in tech!
+9140	Tell that to the piss running down my leg. Fuck.
+9141	Black bear. You gotta run at it, make some noise, scare it off.
+9142	Holy fucking shit, it was about to eat me! I was gonna be food! Thank you.
+9143	Yeah! Yeah! You like that, asshole?
+9144	~sl:0:1.35~It's not gonna come back, right?~sl:0.68~Hey, thank you!
+9145	Hey, at least you know what to do now.
+9146	~sl:0:2.22~Just play dead.~sl:1.17~Okay...
+9147	~sl:0.84:1.86~Agh! What was that rhyme?~sl:0.2:3.17~If it's black fight back, if it's brown flush it down?~sl:0.14:2.22~Shit, that's not right!
+9148	~sl:0:1.61~Honestly, good luck out here.~sl:0.41~If you're ever on the West Coast, hit me up.
+9149	~sl:0:1.93~What the-? Don't shoot me!~sl:0.26~The bear! The bear!
+9150	Maybe find a hospital. Good luck!
+9151	~sl:0:4.46~Holy shit, that fucking worked! Ha! Yeah, run, bear!~sl:1.79~Shit...
+9152	~sl:0:2.83~Holy fuck! I thought you were just gonna watch me get eaten.~sl:0.29~What took you so long?
+9153	Get out of here! Scram!
+9154	~sl:0:2.19~Holy fucking shit! You just run at it?~sl:0.36~Honestly, I was about to give it a granola bar.
+9155	~sl:0:3.29~Well, at least the rain makes it less obvious I pissed myself...~sl:0.44~This fucking sucks.
+9156	~sl:0:1.3~Thank you.~sl:0.12~Fuck nature, and fuck Leonida!
+9157	That's weird... being an asshole didn't scare it off.
+9158	Holy shit, what are you doing? Are you gonna fight it or something?
+# --- nhom 0x6c2ad7ef11a7196c ---
+9159	Welcome to the Y.
+9160	~sl:0:2.05~Fourteen's like twice as good seven, right?~sl:0.1~Maybe like ten times if we talking price per square foot.
+9161	Err, hey.
+9162	Oop. Not my floor...
+9163	Yeah, I bet...
+9164	You coming?
+9165	~sl:0:1.83~And does Miss Mojo want a pedi?~sl:0.35~Does she? Does she want a pedi?
+9166	Good luck with that, sounds really cool.
+9167	Whoa, whoa, whoa, whoa, room for two more?
+9168	Would if I could. I only got one speed, hard...
+9169	~sl:0:2.05~I spin, you know. Produce my own stuff.~sl:0:2.91~Kinda like invented my own, uhh... genre.~sl:0:3.42~I call it Asian Afro House. Goes hard.~sl:0.02:2.58~The models love it. Like- like, love it!
+9170	Whatever, I got places to be.
+9171	So, Andre...
+9173	Going down...
+9174	Are we there yet?
+9175	~sl:0:3.95~Yeah, I'm doing the math, so what? We're good at it. You DJ?
+9176	Andre, huh?
+9177	You look like a DJ. That's a compliment.
+9178	Take it easy, man.
+9179	Cool, well, I'm leaving, so...
+9180	Let's see what's up!
+9181	Do you wanna get out?
+9182	Whoa, whoa, whoa. Room for one more?
+9183	~sl:0:2.2~Sorry, amigo. The line ends here.~sl:0.17:3.38~I got a date with a bubble bath and a fat stack of BamBams.~sl:0.11~See you later!
+9184	Mm-hm...
+9185	Yeah, join the party.
+9186	Meh. Whatever...
+9187	~sl:0:3.45~So, you're on seven, huh? You know what's better than seven?~sl:0~Fourteen. Penthouse condo. Casa Andre.
+9188	Good luck with... whatever the fuck it is you do.
+9189	This ain't our floor, huh, Miss Mojo? No, no, no, no, no, no...
+9190	~sl:0:2.58~You got pets? Nah? I got a dog...~sl:0:2.5~and all the pussy I can handle.~tone~ [laughs] ~tone~~sl:0.49~Penthouse livin', baby. Woo!
+9191	Take it easy, bro.
+9192	~sl:0:1.53~I don't need luck, amigo.~sl:0.15:3.47~I got a phat ass black-card and big bag of boogie shuggie.~sl:0.24~The world is mine.
+9193	~sl:0:3.57~If Haraboji Ye could see what little baby Andre did with the trust fund?~sl:0.07~He'd been so fuckin' proud right now.
+9194	Oh... hey.
+9195	Shots!
+9196	We there yet?
+9198	Mami...
+9199	~sl:0:2.14~Warm up that massage table, baby!~sl:0.05~Andre's ready for his rub down!
+9200	~sl:0:1.09~Who wants a drink, huh?~sl:0.28~Who wants a big drink in their tum-tum? Err, I do!
+# --- nhom 0x253b873ac3036a31 ---
+9201	You ready to be Pindayho?
+9202	It's who... you are.
+9203	He... is Pindayho.
+9204	She... is Pindayho.
+9205	Because Pindayho isn't just a beer.
+# --- nhom 0xe5b9ac564d36a6b2 ---
+9206	In Spanish: Agh! Fuck!
+9207	In Spanish: Quit playing around.
+9208	This is it! You better run!
+9209	In Spanish: Where'd they go?
+9210	In Spanish: They're over here!
+9211	In Spanish: Huh? Oh shit. I'm so fucked.
+9212	In Spanish: I told you to stop making friends here.
+9213	In Spanish: Come on, show me.
+9214	In Spanish: Get down!
+9215	In Spanish: Leave me alone, motherfucker.
+9216	In Spanish: For fuck's sake.
+9217	In Spanish: I need guns here!
+9218	In Spanish: There's no rush. Let them wait.
+9219	In Spanish: Did anyone see where she went?
+9220	In Spanish: Who the hell are they?
+9221	In Spanish: I'll shoot you in the skull, huh? Bang!
+9222	In Spanish: These fuckers.
+9223	In Spanish: Watch her!
+9224	Bueno...
+9225	In Spanish: Don't let them escape!
+9226	In Spanish: Goddamn it, motherfucker.
+9227	~sl:0:2.4~In Spanish: We're here so often these days~sl:0.12:2.95~I'm thinking of buying a mansion on Leaf Links.~sl:0.19~In fact, I think we all should.
+9228	In Spanish: Agh! What's wrong with you?
+9230	In Spanish: Come on! Come on!
+9231	In Spanish: I can't get them, not like this.
+9232	In Spanish: Close up... idiots!
+9233	In Spanish: Nobody gets out. Understand?
+9234	Agh, shit!
+9235	You understand this huh?
+9237	In Spanish: You can't run from us! We find you!
+9238	In Spanish: Shit. Did we lose them?
+9239	In Spanish: You're in too deep now, lady!
+9240	In Spanish: Go, get them!
+9241	In Spanish: Okay, so tell me what happened at the end.
+9242	In Spanish: On my flank!
+9243	You like this huh? Imbécil.
+9244	Ah. Okay, fuck you.
+9245	In Spanish: No, no, no, no. Don't do it!
+9246	In Spanish: Hey! Get off me!
+9247	Okay... we do this?
+9248	In Spanish: Come on, bro, wake up!
+9249	In Spanish: Don't let her go that way!
+9250	In Spanish: Woman, I'm gonna teach you a lesson.
+9251	In Spanish: No way.
+9252	In Spanish: You haven't killed them yet?
+9253	In Spanish: Get over there... cover from there!
+9254	In Spanish: Are you kidding me?
+9255	In Spanish: There! They're making a break for it!
+9256	Oh fuck! No!
+9257	You crazy coming here, gringo!
+9258	In Spanish: It's you or me!
+9259	In Spanish: Shit, for fuck's sake.
+9260	In Spanish: Agh! I'm hit! I'm hit!
+9261	In Spanish: Piece of shit.
+9262	In Spanish: Fuck. Where are they?
+9263	In Spanish: Shit...
+9265	In Spanish: Get off me, motherfucker.
+9266	In Spanish: Ay shit.
+9267	Eh.
+9268	In Spanish: You really fucked up, asshole.
+9269	Urgh fuck...
+9270	In Spanish: Help! I need help!
+9271	In Spanish: Agh, fuck!
+9272	In Spanish: I'll find you, motherfucker!
+9274	Do you know who you just did that to?
+9275	In Spanish: Who is she?
+9276	In Spanish: Okay then...
+9277	In Spanish: Shit, shit, fuck... Stupid country...
+9278	In Spanish: Fight me.
+9279	In Spanish: Move! Stop them!
+9281	In Spanish: You can do it!
+9282	In Spanish: Shots! Get into cover!
+9283	In Spanish: I'm cornered here!
+9284	In Spanish: Asshole, suck my dick!
+9285	In Spanish: That's a winner, right there.
+9286	In Spanish: Intruders!
+9287	In Spanish: Fuck him up!
+9288	In Spanish: Shit, shit, shit...
+9289	Eugh.
+9290	In Spanish: Forget it. They're gone.
+9291	In Spanish: Hey... 'Ey... Stop!
+9292	You comfy, huh?
+9293	In Spanish: Get back!
+9294	In Spanish: What happened?
+9295	In Spanish: Ay fuck!
+9296	In Spanish: On my way!
+9297	In Spanish: So be it.
+9298	No! Let me live! Let me live!
+9299	In Spanish: Shut up and don't fuck around, dickface.
+9300	I swear you will regret it!
+9301	In Spanish: You fucking coward!
+9303	In Spanish: Keep looking.
+9304	Fuck you, coward! Come back!
+9305	In Spanish: Don't let anyone escape!
+9306	Now what, huh? In Spanish: You gonna fight?
+9307	In Spanish: Americans, always entertaining...
+9308	In Spanish: Fucking die then.
+9309	In Spanish: If they get away, we're all fucked.
+9310	In Spanish: They're here for the goods!
+# --- nhom 0xa66b3c8b1873ed49 ---
+9311	“The Bluegrass Research Facility is doing safe, innovative,
+9312	Here's Weazel News' Hannah Garcia with the protestors
+9313	Back to you, Marissa.
+9314	Let's see if we can get one of them to stop howling long enough to talk to me.
+9315	You know, I bet the people who own this chimp torture facility sent you.
+9316	Environmentalist nutjobs? Dangerous extremists?
+9317	anytime soon, by the sound of it.
+9318	Either way, these agitators aren't going anywhere
+9319	to find out more about this monkey business.
+9320	how crying and waving your fists is going to change anything?
+9321	Or maybe, a bit of both?
+9322	"Doo-doo." A pathetic cry for help, or a terrifying war cry?
+9323	and I'd like you to tell me, Noah,
+9324	Dodos Rising activists have been protesting for one hundred days
+9325	And for anyone wanting to teach those deviants a lesson,
+9326	over the alleged abuse of chimps at Bluegrass Research Facility.
+9327	should feel free to aggressively defend themselves.”
+9328	Anyone feeling threatened by these radical protestors,
+9329	And the Governor's office has just released the following statement:
+9330	on Snapmatic. That's enough!
+9331	Protesting is always the first step towards communism.
+9332	Thank you, Hannah.
+9333	Dodos Rising is a group of environmental extremists.
+9334	This is Marissa Tercio, for Weazel News.
+9335	But enough about the protestors!
+9336	Are you a terrorist, sir?
+9337	You know what? Don't listen to this mouthpiece of the chimp abuse industry.
+9338	of these wildly unhygienic animals.
+9339	Not that we here at Weazel News would ever condone such actions.
+9340	And I do warn you that I am currently armed.
+9341	You listen to me. I have superior intelligence,
+9342	Thanks, Marissa. We're here at the Bluegrass Research Facility
+9343	And it is so sad to hear the incoherent screaming
+9344	is apparently both effective, and easy to manufacture.
+9345	Come on! Doo-doo! Doo-doo!
+9346	and I-I don't even watch the news, okay?
+9347	a stick with some nails banged in at the end
+9348	We won't stop until the chimps are free!
+9349	near Vice City International Airport.
+9350	I get my info from thirty-second clips of documentaries
+9351	the nation of nature every day in that facility.
+9352	I'm Hannah Garcia, on behalf of Weazel News,
+9353	One hundred days... wow,
+9354	Noah. What is your name?
+9355	and profit-generating work.
+9356	The only terrorists here are the ones attacking
+9357	Uh, uh, sir, sir. Can I ask you your name and what you're doing here today?
+9358	that is longer than most of my marriages.
+9359	Oh, Weazel News. Part of the corporate lie machine.
+# --- nhom 0x0fea9727f7e9bf60 ---
+9360	Oh. Well shit.
+9361	~sl:0:1.71~Know what I'm saying, now that I think about it,~sl:0~I've never seen y'all go to work. I know y'all ain't got no degrees or nothing.
+9362	~sl:0:1.67~Know what I'm saying? Now that I think about it,~sl:0.16:1.73~I've never seen y'all go to work.~sl:0.15~I know y'all don't got degrees or nothing.
+9363	I dunno. With food, I kinda just go with the flow.
+9364	What exactly do y'all do for jobs? How y'all paying your rent?
+9365	It's okay man, you don't gotta eat frogs. This time.
+9366	~sl:0:1.86~Right where you left me, cinnamon stick.~sl:0.02~You know where I can get somethin' good to eat? My usual spots ain't been cuttin it.
+9367	It's okay Marv. We don't kink shame.
+9368	Well damn.
+9369	~sl:0:1.7~You wearing a wire? Let me talk to the wire.~sl:0:3.21~Excuse me, officer, I am not doing anything wrong.~sl:0:2.23~I am following probation, thank you!~sl:0.27~Alright? I have no evidence for you.
+9370	Well damn, a'ight...
+9371	~sl:0:1.65~Know what I'm saying? Now that I think about it,~sl:0.18:1.76~I've never seen y'all go to work.~sl:0.1:1.98~I know y'all don't got no degrees or nothin'.~sl:0.58~What exactly are y'all doing around here?
+9372	Yeah, maybe I could steal you a better outfit.
+9373	Ay, what's good, white man? And the Puerto Rican. What exactly do y'all do for jobs? How are y'all paying for rent?
+9374	Oh. You back. And I'm still hungry.
+9375	Not type of y'all live around here. Y'all always weird walking around any time of night, asking me questions.
+9376	I'm sure you'll find something, man. See you around.
+9377	~sl:0:1.92~What's up my sociopaths?~sl:0:4.55~Listen man, I can tell y'all a weird couple. I don't do that couple stuff.~sl:0~Last time a dude tried to wear my skin and tried to make me eat three frogs.
+9378	Who knows, man? Might be a good time for a diet.
+9379	~sl:0:3.2~Don't act like y'all don't be happy to see me. 'Ey, but help me out.~sl:0:1.5~You know where I can get somethin' good to eat?~sl:0.14~My usual spots ain't been cuttin' it.
+9380	What exactly do y'all do for jobs?
+9381	We got enough to deal with right now.
+9382	I dunno. Maybe try a salad bar or something? Lot of fiber.
+9383	'Ey, you know I'm always lookin' out.
+9384	You just want an excuse to dress up.
+9385	Lot of good places around here, right?
+9386	Damn, you blew our cover, Marv. You know what happens next.
+9387	~sl:0.12:1.61~What's going on, my people?~sl:0.28:2~You know what, I bought an outfit for y'all,~sl:0.36:1.57~I got 'em one of them outfits where it's like~sl:0~the bandana with the eyes cut out.
+9388	You ain't even gonna help me out?
+9389	Better than what you got on, that's for sure.
+9390	~sl:0:1.17~~tone~ [laughs] ~tone~~sl:0:2.4~And it might be a good time for you to go on somewhere,~sl:0.06~playin' in my face like that.
+9391	All y'all do is hurt, kill, steal. What exactly are y'all doing round here?
+9392	Think I'll be alright. But thanks, Marv.
+9393	Hey, man, are y'all the feds? Y'all are the feds. That's why y'all are here, I knew something was up with y'all.
+9394	Go figure.
+9395	~sl:0:2.41~I mean look, I ain't picky when it come to food.~sl:0.07:2.67~But I gotta switch it up every now and then, you feel me?~sl:0.24:1.13~Last hoe I was with...~sl:0.41~she ain't get that.
+9396	We'll be alright. We'll just hide behind you.
+9397	What ya got planned for today, Marv, more nothing?
+9398	~sl:0:1.05~What's going on, boss?~sl:0.21:1.19~Stay out of trouble, a'ight?~sl:0.98:2.21~I'm just sayin', man, them young boys goin' round~sl:0~tearin' up all kinda shit nowadays.
+9399	Ohh, you're breaking my heart, Marv.
+9400	~sl:0:3.66~What's up my Puerto Rican princess? You know I wrote you a song, right?~sl:0:6.7~♪ Lucia, my Puerto Rican girl, me besa. ♪~sl:0:2.31~~tone~ [coughing] ~tone~~sl:0.86~Sorry, I'm still working on it.
+9401	Dang, oh, you asking me about my business. Wanna know what I'm doing... What about what you doing?
+9402	Damn, you don't got an off switch? Or like a sleep mode or something?
+9403	You better hope they don't try to hit a lick on you.
+9404	If you wanna dress up, just say that. I'll let you borrow some clothes.
+9405	Damn, it's like that?
+9406	Yeah, I'll think of somethin'.
+9407	Oh, now you just playin' in my face. Go on somewhere...
+9408	Can't believe you have a hard time finding food.
+9409	What's up, Marv?
+9410	~sl:0:1.91~They ain't even stayin' in they hood no more.~sl:0.42:1.63~They see a white boy rollin' round,~sl:0~they might get a lil' bold, you feel me?
+9411	Thanks for the heads up. We'll be alright.
+9412	~sl:0:3.24~Y'all are... Y'all some undercover policeman,~sl:0:1.76~I knew it when I saw y'all,~sl:0~'cause nobody else around here look just like y'all.
+9413	That's new.
+9414	Hey Marv, how ya doin'?
+9415	~sl:0:5.31~Ay, the Princess of Puerto Rica and her gentrifier!~sl:0.46~Man, it's good to see y'all.

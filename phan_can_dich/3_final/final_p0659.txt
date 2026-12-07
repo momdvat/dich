@@ -1,0 +1,248 @@
+# GTA6 VIET HOA | phan final_p0659 | 244 dong | id 411259-411502
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 244 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0659_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+411259	High-end bar offering outdoor seating, a relaxed ambience, and cocktails.
+411260	Hunting Area
+411261	Blotched Tabby
+411262	Vinny started a group chat
+411263	Slator Towing Inc
+411264	Missed Call
+411265	Press ~INPUT_SELECT_NEXT_WHEEL|UrgentPulse~ to access your items
+411266	Alright well they're not going anywhere. SOMEONE better man up.
+411267	~BLIP_STYLE_SAFEHOUSE~ 2nd Floor
+411268	@KevDatMan
+411269	Aminita Rd
+411270	Planes
+411271	NW 15th Ave - B
+411272	Task Rewards
+411273	Kitty Litter Labs
+411274	Brian Heder
+411275	~COLOR_GREY~(ADVERT) "Chill out, man!"~n~Try the new Berry Blitz Squatch Attack!~n~SLUSHSQUATCH~s~
+411276	Cash is safer stored at home ~BLIP_STYLE_SAFEHOUSE~
+411277	Catch up with Raul on his boat at Ocean Beach Marina.
+411278	Where are you, Jay? Don't leave me here
+411279	Badger Data Center
+411280	Candidate List
+411281	Where at?
+411282	Podium Sports - Tequesta
+411283	Go back to Orquídea's, you'll see them again.
+411284	A fast-food outlet offering both dine-in and drive-thru meals.
+411285	meters
+411286	Offshore
+411287	Feeding these to Slop.AI - triangulating N0de location. Getting CLOSE
+411288	Some vans were being unloaded under armed guard at these docks.
+411289	[forklift beeps]
+411290	+1 Empty Parking Spot
+411291	By Greg Beaumont~n~~n~Eco activists, Dodos Rising staged an audacious stunt yesterday that backfired when they freed a polar bear being transported to Marshland Animal Park. Mariana County Sheriff's Department has warned the public to stay away from the creature, which is described as "curious and playful but, above all else, 1,600 pounds of fur and sharp teeth".~n~~n~Staff and visitors had been preparing to give a warm welcome to the cold-loving animal when Dodos Rising members blocked the path of the truck carrying the bear. Despite the heroic efforts of the park's transit team, the green-radicals were able to release the animal from the vehicle.~n~~n~But, as the saying goes, nature abhors a vacuum, particularly the one between the ears of an eco-terrorist. While making its escape, the bear mauled several Dodos before running off.~n~~n~"I hope the taste of the protestors' flesh wasn't spoiled by their toxic bullshit," said Marshlands Animal Park Conservation Director Thelma Benson. "Surely the savage beasts that most deserve to be in captivity are these so-called peaceful activists? Come on Leonida, time to make these Dodos extinct again."
+411292	~BLIP_PSI_SPECIAL_ABILITY_ADRENALINE~ Smoke
+411293	I have to go. There's too many cops. Any second one of them is gonna ask me why I'm sitting here.
+411294	Pool - The Thirsty Wolf
+411295	Platypus IV
+411296	Hole 8 - Shifty Bill's Fort
+411297	~1~ (Driving To Fence ~2~)
+411298	Bar at the Jack of Hearts, serving beer, cocktails, and other drinks.
+411299	Jason's House
+411300	Yasmani ATM Tip
+411301	Westbrook Dr - I
+411302	@glorious_stephan
+411303	Compound - Intermediate
+411304	Jul
+411305	Oh, you did? That little scammer! She's just trying to get a free order out of us. Not this time, Sally!
+411306	Tourists
+411307	50th Floor
+411308	Fridge 53 - Ocean Beach
+411309	Anything's paw-sible as drug dog gets keys to the city
+411310	Tactical shotgun with a wooden furniture, used but in great condition. Purchased at Vice City Gun & Pawn in Rockridge.
+411311	Use Relay Box
+411312	The Jamaica
+411313	Outdoor sports bar at the Sailor's Rest Condominiums, serving beer, cocktails, and other drinks.
+411314	Eco-protestors running out of gas
+411315	Lilcoochie
+411316	@IAmHer
+411317	Open in Gallery
+411318	@HardRockCock
+411319	'70 Reclaimer Flatbed
+411320	NW 24th Pl
+411321	Unusual golden Maibatsu Boomazoom, found outside a mansion on Rialto Islands.
+411322	@saltyfryslies
+411323	No reminders
+411324	Country Route
+411325	THE ALL-NEW DECLASSE AKANE.
+411326	Blessed Food Market Deli
+411327	119~n~~n~You light another Redwood cigarette, inhaling deeply. This is not the first time a woman has kneed you in the plums today. You look down at the quick-witted dame, noting with some confusion that her cheek doesn't appear to be smarting at all.~n~"I won't ask you again, toots," you say, in a brutalized squeak. "Where's Ms. Mahoney?"~n~Click. That's when you notice the .38 that she's got pointed between your legs.~n~~n~Do you:~n~Reach over to try to do a better job of slapping her other cheek~n~Turn to 145~n~Laugh wryly and make a quip to distract her from the fact that you've wet yourself~n~Turn to 132~n~Light another cigarette~n~Turn to 124
+411328	@AngryGoose7
+411329	@sunsetcity666
+411330	Small, low-end jewelry store with a range of merchandise.
+411331	A card featuring Lupin Juarez, a soccer player for Vice City Club de Fútbol.
+411332	~1~ new post
+411333	You've unlocked new rear window decals for selected vehicles at Wasteland Off-Road ~BLIP_STYLE_STORE_CAR_OFFRD~
+411334	West Moreau Railroad South
+411335	Avarice Petroleum
+411336	Rose Bokeh
+411337	Mariner's Hwy
+411338	Boundary Rd
+411339	Work out to improve your health, stamina, and focus.
+411340	Tyrone mentioned that ~b~M7~b~ has a drug operation in this compound.
+411341	Blast your way through DominiCorp's evil forces using your newly discovered time manipulation powers to save your squad and secure a brighter future for all of humanity.
+411342	Test your skills at the Griffin Shooting Range near Balsero to earn a range of rewards.
+411343	Is this a game to you? All your nonsense has the skunk apes furious. I can't be out there with you. They know your scent and your EMF signature. You're a liability. Keep your distance from me. We're done.
+411344	Hotel Bello Champagne Bar
+411345	A55 - Downtown to Balsero~n~N02 - VCIA to Washington Beach
+411346	@scotty365
+411347	Move Group Back
+411348	Basketball Hoops
+411349	Potential initiates must be 1) personally known by a MINIMUM of 2 members of the group 2) willing to submit full birth certificates, medical records, DNA results and 3) ready to prove their own NoFlusher waste disposal methods
+411350	Available
+411351	Lewis St
+411352	Galerina St
+411353	You must get threatened a lot doing this, huh?
+411354	Hey, don't like surprises. We good?
+411355	Enter a Street Race
+411356	LOB DUNKS~n~~n~D'ANGELOU MILES
+411357	Repair the house
+411358	Worn Stone Meditation Spot
+411359	Key Valuables Found ~BLIP_EMOJI_TEMPERAMENT_POSITIVE~
+411360	Mayhaw St
+411361	Cable Crossovers
+411362	94~n~~n~It looks exactly like the landmark you've been searching for all this time, but the Deviant has got up to such a wicked speed that you shoot right past it. Your seatbelt was the first thing you uninstalled to lose a few ounces. If you slam on the brakes now, you'll certainly fly through the windshield.~n~~n~Do you:~n~Skull a beer and slam on the brakes~n~Turn to 209~n~Continue to absolutely fang it~n~Turn to 194
+411363	ay ricky, your homie still got that shop in hamlet? need some work done
+411364	@fuckhappeneddoug
+411365	Porn king's safe gets jacked
+411366	Auto Drive - Off
+411367	View the task on the ~b~map~b~ in the Pause menu ~INPUT_FRONTEND_PAUSE~ to check what you need to buy.
+411368	He won't be in Millport forever.
+411369	PPG
+411370	Inflatable Tow Ring
+411371	Larger than most domestic cat species, the Bullworth coon can also be identified by its unusually shaggy coat. These rare attributes make it a highly sought-after pet.
+411372	Land the jump going over ~b~120kph~b~
+411373	Mezzanine
+411374	Swordfish Way
+411375	Compete in drone time trials around the colorful tourist spots of Buckskin Swamp.
+411376	Ray
+411377	Come scoop me up!
+411378	Eddie, Jason, Lucia
+411379	Bourbon Windsor
+411380	[plane judders]
+411381	Powr Btms
+411382	@ButtBalls
+411383	Throw Food
+411384	Slator Towing Inc.
+411385	Thanks for the upgrade.
+411386	Parlor No.13
+411387	@SweetpieCosmo
+411388	Grab the groceries from your trunk ~BLIP_STYLE_PERSONAL_VEHICLE~ and bring them inside.
+411389	Change of plans. Forget the ambulance. We'll be alright.
+411390	Barra Rosa Food Stand
+411391	Anthony's Repair
+411392	Ringtone ~1~
+411393	@kaymanselling
+411394	Get out of your plane
+411395	High
+411396	Leave the crime scene with no witnesses before the cops arrive to avoid being identified.
+411397	@grovvver
+411398	Drop Off Groceries
+411399	Calorie Surplus
+411400	[bags rustle]
+411401	127~n~~n~With the killer behind bars, the Venezuelan diamonds returned, the families of the twelve dead beauty pageant finalists apologized to, the librarian bedded, and the red herrings all followed, it's finally time to get wasted in an airport bar on your way home. Los Santos is calling.~n~~n~CONGRATULATIONS! YOU SOLVED THE CASE!
+411402	[♪ determined music ♪]
+411403	~1b~ Won't take large vehicles
+411404	Tf bro?
+411405	Escort the targets to the ~o~destinations (~1~/~2~)~s~
+411406	Steal from the safe
+411407	THUNDER LEE~n~~n~VICE CITY FLAMINGOS~n~AVG | .260~n~HR | 9~n~RBI | 31~n~SB | 31~n~~n~SS 17~n~OFFICIAL PARTNERS OF PBL | STAKS
+411408	[♪ Just Like Paradise - David Lee Roth ♪]
+411409	Options
+411410	Requires compatible iron sight
+411411	Fuck. Forgot my headphones. U mind dropping them off at the check in desk? Heading back now. FUUUCK!
+411412	69 - Salton to Port Vice City
+411413	Bushwack Rd
+411414	Speak with the Drone Operator
+411415	You alerted the cartel.
+411416	Bogwood Rd
+411417	~BLIP_CASH|COLOR_CURRENCY_POCKET~ Cash to collect
+411418	A crew regularly meets and races out of Salton. If you prefer, they'll loan you a decent car for $100.
+411419	Find and destroy the Kitty Litter lab in north Crosstown.
+411420	Select Two
+411421	RON Car Wash - Salton
+411422	Cecilia had invited you to a secret Cellerica warehouse.
+411423	Cruise Control: Dynamic ~1~mph
+411424	Maximum amount owned
+411425	Fuck it, I'm gonna head to youu. Not much going on out here. See you soon babe.
+411426	Bitch better start on those passports.
+411427	Buy Ticket (~1$~)
+411428	Meet me home.
+411429	Mariner's Hwy - A
+411430	[bag unzips]
+411431	Buy & Wear
+411432	Nail
+411433	Jason and Dre'Quan get dressed to impress then meet Royce Jones, proprietor of VYB nightclub and gatekeeper for the Vice City hip-hop scene. Royce says VYB can't open until his old friend, rap superstar Dante Fresh's, blackmail over him is taken care of.
+411434	Patriot
+411435	Inside Purse
+411436	THE SHIFT FROM 'UFO' TO 'UAP' | HOW DEEP DOES THE DEEP STATE GO | GOVERNOR MIKE JIMINEZ IS A REPTILOID~n~FOILED~n~FLD329 | SEPTEMBER
+411437	@Quickscope
+411438	@DickNollan460
+411439	It'll Be Okay...
+411440	La Cascara Motel
+411441	Freddie's Patriot
+411442	248~n~~n~The beautiful elf maiden turns to you. "Good sir, place your sword betwixt my hands. I shall use the graceful magics I possess to cast a spell of enlargement upon it." She bows politely and is incredibly well endowed.~n~~n~Elves can NEVER be trusted, especially the hot ones~n~Turn to 303~n~Present your sword~n~Turn to 295
+411443	Stamina - Level: ~1~
+411444	By Andrew Matoya~n~~n~As managing partner of one of Leonida's most respected blue-chip legal firms, Harland Fulkirk has finally decided to put down the small print and see the bigger picture.~n~~n~Fulkirk founded the firm Lucretia Law in 1985 with nothing more than an overstuffed address book, a lemon-yellow double-breasted suit, a pair of sockless deck shoes and a dream in his heart. Since then, he has taken the firm to places most law firms would fear to tread. And if that means that sometimes he's sailed a little too close to the legal wind, well that's what the deck shoes are for.~n~~n~The first ever recipient of a Lifetime Achievement Award from the Vice City Legal Circle, in honor of his work growing Lucretia into the legal powerhouse it is today, Fulkirk is due to retire at the end of the month. Though he says he'll be sad to say goodbye, he seems confident that a bright new crop of Lucretia legal eagles, including apex predator Abraham Gonzalez, stand ready to steer the firm to even greater heights.~n~~n~Enjoy your retirement, Harland, you earned it.
+411445	Candy fish destroying marriages in Ambrosia
+411446	@guapofever_inc
+411447	Lucia has set up some wheels, got supplies and found a way to earn some money.
+411448	Muck Scramble
+411449	[scoffing]
+411450	Use Tracker Jammer
+411451	Karim recommended using the elevator in the parking lot
+411452	Capri Police Impound
+411453	Critter Kills
+411454	Never been.
+411455	MS But 5
+411456	Buckin' Set
+411457	You can stash ~b~stolen goods~b~ to sell to Yasmani in his old cars. He'll send a guy to collect them for a little extra cut.
+411458	You're wearing found headwear, which can be lost. Save it to your wardrobe to keep it.
+411459	Girl u killed it!!! The video came out soooo good!!
+411460	Taci Ragno
+411461	Microwaved urine leaves bad taste in store owner's mouth
+411462	Sry, got antsy. I'll see you at home.
+411463	@MakeyousCream
+411464	Server connection failure
+411465	Asked around, no word of our man.
+411466	[crack]
+411467	Got you when I can.
+411468	Malibu Zombie Bobber
+411469	37th Floor
+411470	By Josh Gray~n~~n~Vice City Manatees star player, running back Georgie "the Wrath" Macklewrath, horrified sports during a high-stakes game against Los Santos Pounders when he took out his frustrations on the team's giant manatee mascot.~n~~n~Currently holding the world record for the highest number of receptions in a game, Macklewrath hurled abuse at teammates about the quality of the forward passes at Fleeca Field. During a time out, Macklewrath sprinted over to the mascot, who was dancing a jig, before launching into a flying kick that took the manatee's giant foam head clean off its shoulders and into the astonished crowd.~n~~n~Coach Christopher Herzon, who has been criticized for indulging Macklewrath's bad behavior in the past, said they will now be looking into hiring a new performer to wear the manatee outfit and potentially tweaking its appearance.~n~~n~"You've seen Georgie's girlfriend, right? Gorgeous. Maybe we give that manatee a great ass just like hers. That'll keep my boy feeling positive," said Herzon, closing the press conference and ignoring questions about steroid use and concussion.
+411471	Place ~1~
+411472	Left u something in Washington Beach.
+411473	East Buckskin Swamp
+411474	Pilot Pete
+411475	'Absolutely gripping.'~n~Ricky-Joe Texeira~n~~n~'I'm gonna worry about that hole my whole goddamn life.'~n~Ralph Innes Ardler~n~~n~SHORTLISTED FOR THE HOLLOW EARTH SOCIETY'S BOOK OF THE YEAR~n~~n~$16.00~n~NON FICTION~n~COVER DESIGN: MICK FRIEDMAN~n~HOLLOW EARTH SOCIETY PRESS
+411476	Might be seeing us sooner than you expect. Just a heads up.
+411477	Locations operated by the San4San gang. Investigate for cash, weapons, and valuables.
+411478	Pool - Riquezas Keys
+411479	@miesha_wardenshiii
+411480	Really trying not to think about what Clive is doing out there. Any chance I'm gonna get paid for that?
+411481	Safe code from Yasmani: 9283
+411482	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~This poignant memorial has been erected in honor of a man who died a presumably violent death while riding his motorcycle. The winged chariot, the use of 'Valhalla' and the reference to 'Asgard' all signal a dynamic intersection between biker culture and Norse mythology, built on themes of strength, glory and a 'warrior' ethos. As per this year's State Census, the average body weight of a Leonida biker is 138 kg.
+411483	Crafts of the Sea
+411484	Ambrosia Liquors
+411485	Land a ~b~front flip~b~ over the ~b~Visitor Center~b~
+411486	A special gold card featuring Boris, winner of America's Next Top Hooker 2017.
+411487	Dale's Shopwell
+411488	View Bio
+411489	Diablo Roofing
+411490	Liquor store selling beer, snacks, and smokes.
+411491	Engraved silver pistol, found at the site of an ill-fated drug deal in a trailer in Lummox County.
+411492	Santiago Ave
+411493	Footwear
+411494	Ms. Lindsey
+411495	BuckMe Family Savings Account Interest
+411496	Memaw
+411497	Yellow crescent moon
+411498	"ARTFULLY ALTERED BEYOND RECOGNITION"
+411499	100% reached! Good work!
+411500	Check out Frontier Adventure Golf in Leonard County and play a few holes.
+411501	Dislike
+411502	DONT SEXT AND DRIVE UNLESS THEY AN 8 OR HIGHER

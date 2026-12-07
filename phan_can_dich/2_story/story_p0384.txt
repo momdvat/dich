@@ -1,0 +1,323 @@
+# GTA6 VIET HOA | phan story_p0384 | 314 dong | id 124293-124606
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 314 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0384_ban_dich.tsv
+# --- nhom 0x6dbf937ce06aaa62 ---
+124293	Ugh, you are stressing me today.
+124294	Uh... I know this place doesn't have much of a dress code, but... honey...
+124295	Oh, you're fine. I just need your help really quick...
+124296	So are the concierges usually drug dealers where you're from?
+124297	Or you could have some delicious paella at Palometa? That's Spanish.
+124298	You know I can't do that, Mr. Lunden.
+124299	No worries, man. Actually, I need your help with something...
+124300	So, what'd you do to your penthouse?
+124301	You wait your fucking turn. What is it with you people?
+124302	~sl:0:1.58~Then they clearly don't need it!~sl:0.15~Look, if you send me back to my fucked up room that's covered in glass
+124303	I appreciate your flexibility, sir.
+124304	What're you-? Stop, stop! Fuck this place!
+# --- nhom 0xd0613106e72318e9 ---
+124305	Hey, let's just go! Now!
+# --- nhom 0xb41cc11a170c4e61 ---
+124306	Give it a rest
+124307	"We"?
+124308	Just you...?
+124309	Embarrassing...
+124310	Get out of my face
+124311	Cut it out
+124312	I like it here
+124313	Hey that rhymes
+124314	I'm going
+124315	Really...?
+124316	Ring the bell...
+124317	Cool rhyme
+124318	Taking notes...
+124319	Chill
+124320	I'm leaving
+# --- nhom 0x2526f042bcb95d5b ---
+124321	~t~In Spanish: Bold, you say? In Viejo Viento, your beloved hometown,
+124322	~t~In Spanish: It has the mayor's seal.
+124323	~t~In Spanish: deserves only the best.
+124324	~t~In Spanish: José Luis... how bold you are.
+124325	~t~In Spanish: But I won't give my bread to a vulture.
+124326	~t~In Spanish: before this hacienda is yours.
+124327	~t~In Spanish: She needs real medicine.
+124328	~t~In Spanish: Marisol, a woman that gives as many pleasures as you,
+124329	~t~In Spanish: Oh, José Luis. Many moons must still pass
+124330	~t~In Spanish: Now come... and let me make you mine.
+124331	~t~In Spanish: How foolish you are...
+124332	~t~In Spanish: Oh, Teresita, one day... all of this...
+124333	~t~In Spanish: Oh, forgive me, Teresa.
+124334	~t~In Spanish: I'm a poor sour, trapped in this cursed town.
+124335	~t~In Spanish: all of this will be mine. Totally mine!
+124336	~t~In Spanish: This conversation has given me much to reflect upon.
+124337	~t~In Spanish: Enough laughter! You don't understand... I do not jest.
+124338	~t~In Spanish: It seems the wine itself compels me to touch you.
+124339	~t~In Spanish: I would pay heaven itself if it could heal my grandma.
+124340	~t~In Spanish: if you were the master of this hacienda.
+124341	~t~In Spanish: to believe you can already call yourself the master of this house.
+124342	~t~In Spanish: My grandmother doesn't need bottled prayers.
+124343	~t~In Spanish: José Luis... the things you say!
+124344	~t~In Spanish: and, if you believe, can resurrect hope itself!
+124345	~t~In Spanish: Or is it that, one day, all this will be mine?
+124346	~t~In Spanish: And you, Teresa...
+124347	~t~In Spanish: I think I'd find you even more irresistible
+124348	~t~In Spanish: But I shall tear its chains apart
+124349	~t~In Spanish: we honor Auntie Paula of Miracle with prayer and gratitude,
+124350	~t~In Spanish: Give me wings to soar above this pain, even if it costs me my life.
+124351	~t~In Spanish: will you be part of my estate as well?
+124352	~t~In Spanish: That'll be four reales.
+124353	~t~In Spanish: Suit yourself, little bird.
+124354	~t~In Spanish: would you dare to defy destiny at my side?
+124355	~t~In Spanish: I laugh at destiny itself, because it thinks it can bind me.
+124356	~t~In Spanish: not with dishonor!
+124357	~t~In Spanish: You are a danger, José Luis Antonio, son of Don Antonio...
+124358	~t~In Spanish: Auntie Pancha of Mercy... please protect me.
+124359	~t~In Spanish: and to those wise enough to bottle it.
+124360	~t~In Spanish: And you...
+124361	~t~In Spanish: with the fire that burns in my veins!
+124362	~t~In Spanish: and yet, why do I find you so irresistible?
+124363	~t~In Spanish: Auntie Pancha... is suffering truly my destiny?
+124364	~t~In Spanish: Morals don't cure fevers.
+124365	~t~In Spanish: More wine?
+124366	~t~In Spanish: That river gives generously to the sick...
+124367	~t~In Spanish: If that's the truth, give me wings.
+124368	~t~In Spanish: Perhaps it is my good looks?
+124369	~t~In Spanish: Please.
+124370	~t~In Spanish: Your stubbornness will bury the old woman.
+124371	~t~In Spanish: It's energized creek water.
+124372	~t~In Spanish: It cures fevers, banishes coughs, fortifies the soul,
+124373	~t~In Spanish: Give me the strength to protect my Grandma Tomasa,
+124374	~t~In Spanish: deliver this message to her as well.
+124375	~t~In Spanish: This is creek water!
+124376	~t~In Spanish: save her from the lies of these heartless men.
+124377	~t~In Spanish: Grandma, you can come out now.
+124378	~t~In Spanish: Behold! The Elixir of Auntie Patri of Salvation!
+124379	~t~In Spanish: There are... arrangements for the less fortunate.
+124380	~t~In Spanish: the doctor's secret?
+124381	~t~In Spanish: Last time you brought me “Uncle Roberto Ángel's Healing Ointment"
+124382	~t~In Spanish: In this house,
+124383	~t~In Spanish: Ingredients: pure water, the spirit of healing, and...
+124384	~t~In Spanish: And if Auntie Cuca of Eternal Light is there with you,
+124385	~t~In Spanish: and it turned out to be nothing more than old leaf tea.
+124386	~t~In Spanish: there are men far bolder than I am.
+124387	~t~In Spanish: Do you dare mock José Luis de Ramos?
+124388	~t~In Spanish: It's progress! Science, little bird!
+124389	~t~In Spanish: Your laughter, Teresa, is that of a drunken parrot.
+# --- nhom 0xf743f4a7aa59168d ---
+124390	In Spanish: Shut up and don't bother me, dickface.
+124391	In Spanish: Chase them!
+124392	In Spanish: I need some backup over here!
+124393	In Spanish: Shit... What happened?
+124394	In Spanish: I lost them!
+124395	In Spanish: Don't hold back!
+124396	In Spanish: Watch out!
+124397	In Spanish: This is where you die.
+124398	In Spanish: Did anyone see where they went?
+124399	In Spanish: Shut up and shoot!
+124400	In Spanish: Little girl, don't hide from me!
+124401	~sl:0:1.97~In Spanish: In Spanish: Me and them, we understand each other.~sl:0.25~In Spanish: I'm like a cock whisperer.
+124402	In Spanish: Wait... Gotta come out eventually...
+124403	Now, you beg or you die.
+124404	In Spanish: Now we're talking.
+124405	In Spanish: Agh! Let's go then!
+124406	In Spanish: See those eyes? Eyes of a killer.
+124407	In Spanish: Then you can die!
+124408	In Spanish: Agh fuck!
+124409	In Spanish: They're gone!
+124410	In Spanish: Enough! Fuck you!
+124411	In Spanish: You can't tap out this time!
+124412	In Spanish: Get down, asshole!
+124413	In Spanish: Don't! Don't do it!
+124414	My friend! Your time is up!
+124415	You're in trouble now!
+124416	In Spanish: I'm too far away!
+124417	In Spanish: Move around! Around there!
+124418	In Spanish: Wake up!
+124419	Enough playing around!
+124420	In Spanish: Lock this place down!
+124421	In Spanish: Come here, crazy!
+124422	In Spanish: Get back! Cover!
+124423	In Spanish: Are you kidding?
+124424	In Spanish: Cover that way!
+124425	In Spanish: I'm stuck!
+124426	In Spanish: That's ours!
+124427	In Spanish: They make them crazy in America...
+124428	~sl:0:2.2~In Spanish: We're here so often these days~sl:0.12~I'm thinking of buying a mansion on Leaf Links.
+124429	Have you seen Emiliano?
+124430	In Spanish: Agh! Son of a bitch, I'm hit! I'm hit!
+124431	In Spanish: What the fuck you gonna do, huh?
+124432	In Spanish: Ay! Screw this!
+124433	In Spanish: They're driving off!
+124434	In Spanish: Done.
+124435	In Spanish: Hey! You'll regret that!
+124436	In Spanish: They're there! I've seen you!
+124437	In Spanish: What's the problem?
+124438	In Spanish: Bro, I told you to stop making friends here.
+124439	In Spanish: We're not done!
+124440	In Spanish: Move, come on!
+124441	In Spanish: Get behind her!
+124442	In Spanish: You see that one?
+124443	In Spanish: Dickhead, suck my dick!
+124444	~sl:0:2.98~In Spanish: Shit, shit, son of a bitch...~sl:0.74~In Spanish: Stupid country...
+124445	In Spanish: What's wrong with them?
+124446	In Spanish: She's trying to move that way!
+124447	Come on! You tired?
+124448	In Spanish: Yes! Let's go!
+124449	In Spanish: Ah, what's wrong with you?
+124450	In Spanish: They're all gone. It's over.
+124451	In Spanish: Who saw them?
+124452	In Spanish: You got guts, girl!
+124453	In Spanish: Go! Don't let them get away!
+124454	In Spanish: Struggle for me...
+# --- nhom 0x009450cb18f4569d ---
+124455	~sl:0:0.81~Hey.~sl:0.84~How was your day?
+124456	~sl:0.41:2.63~I don't tell. My shit's straight.
+124457	~sl:0:0.7~I don't care.
+124458	When I get this ankle bullshit off, what's the first thing you wanna do?
+124459	Yeah. Keep those elbows up.
+124460	~sl:0:3.62~You know, I don't know about you going out on jobs with that Donnie dude.~sl:0~I got a real bad vibe off of him.
+124461	~sl:0:1.88~I gotta go to work.~sl:1.25:1.18~I dont wanna be late.
+124462	~sl:0.42:2.07~Maybe we could run out of the bill at Chacey's, y'know,~sl:0~get you some extra time on house arrest?
+124463	Oh... no guard?
+124464	Lu, c'mon.
+124465	You wanna hear something crazy?
+124466	Yeah, I've been reflecting. Really wanna get it right, you know?
+124467	Oh, hell yeah. Hey, you need some back up, I'm right here.
+124468	~sl:0:2.03~I don't know, something in sales.~sl:0.25:3.54~Said he did pretty good. Not that he spent like any of it.~sl:0.03~Cheap-ass. Man did not know how to have fun.
+124469	We're gonna go see Tommy, right?
+124470	For a bit. He stayed the other night, too.
+124471	~sl:0:2.09~You mean Shirley? With the dog?~sl:0.52~Yeah, there's no avoiding her. She ask you to do something?
+124472	~sl:0:3.54~Yeah, well, I need you to finish the house, you know?
+124473	~sl:1.46~Hey. This is a nice view, Jay.
+124474	Want me to kill him?
+124475	Yeah... exactly.
+124476	~sl:0.89:1.45~What's got into you?
+124477	~sl:0:2.57~Even if we pay into that savings account every week.~sl:0.28:1.12~The math ain't mathin'.
+124478	It's Mia.
+124479	I think it's mostly invested in Peekhole subscriptions.
+124480	~sl:0:0.7~Who is it?
+124481	Yeah, yeah. I dunno.
+124482	~sl:0:0.7~It's clear.~sl:1.04~This is a lot.
+124483	~sl:1.31:0.7~Yeah.~sl:1.26:2.65~I just want our lives to be stable when Tommy comes home.~sl:0.94:1.46~Me growing up with my mom?~sl:1.21:1.12~Well, you know.
+124484	~sl:1.4~Yeah, yeah, yeah. Sure.
+124485	~sl:0:1.45~Sucks for you.~sl:0.22:2.37~Thinking I might spend the whole day on this deck.~sl:0.14:2.56~Get a little pump in, work on my tan,~sl:0.08~y'know, just relax.
+124486	It was no trouble.
+124487	~sl:0:1.72~Ha. Very funny.
+124488	Goddamn, I look good.
+124489	~sl:0:0.7~Really?
+124490	Okay, that's it, I'm done.
+124491	~sl:2.86~No. I want two more sets. No cutting corners.
+124492	~sl:0:2.18~Yeah, the email. I saw it.~sl:0.6~You know, funny you called, I'm filling out the questionnaire right now.
+124493	Oh, you're gettin' cozy.
+124494	~sl:0:1.55~Jay! Get out here.~sl:0.82~Back deck!
+124495	~sl:0:0.99~Yeah, maybe.
+124496	Yeah? What, you're saying I should take you to the shower?
+124497	Oh, you sound real excited.
+124498	You gotta know when it's not worth it, you know?
+124499	~sl:0:1.13~Hey, you know, uh,~sl:0.2~I'm pretty sure Brian's gonna cut ties with Donnie.
+124500	~sl:0:0.7~You know,~sl:0.88:2.11~you could call Mattia...
+124501	~sl:0.58~I gotta get to work. I dont wanna be late.
+124502	A lot of distractions in a gunfight.
+124503	The nerve of that guy. Dogshit credit?
+124504	~sl:0:3.82~oh my God, so cute. That was a trip.~sl:0.64~Anyways, um, hit me back.
+124505	Helps clear your mind.
+124506	Then they got this new baby clothes like mega store.
+124507	~sl:0:1.13~Yeah, of course.~sl:0.52~But I mean before we go see Tommy. What's the first thing?
+124508	~sl:1.05~I was young, Mia was all about him, 'cause he had, you know, a “real job”.
+124509	Worrying about me, huh?
+124510	~sl:0:1.85~The rent is crazy expensive.~sl:0.47:2.41~I mean, Brian lets us stay here, and we're lucky for that,~sl:0~but how long is that gonna last? The math sucks, Jay.
+124511	Ugh, my P.O.
+124512	Oh... okay!
+124513	It'll be okay, Lu.
+124514	Weapon on safe. Remove magazine. Check chamber.
+124515	Oh, yeah, yeah, for sure. You got it.
+124516	~sl:0.12~Whatever. Do what you're gonna do.
+124517	Yeah, I guess. Sure beats jail.
+124518	~sl:0:0.7~Lu.~sl:0.51:0.7~You okay?
+124519	And his mother.
+124520	~sl:1.11:3.04~That's nasty. But hey, we all got our kinks.
+124521	Hey, pop quiz.
+124522	And where were you?
+124523	~sl:1.16:0.7~See?
+124524	Catch you tonight?
+124525	Yo, Jay?
+124526	~sl:2.11~I need to shower first.
+124527	~sl:0:2~No, I'm not in touch with her anymore.~sl:0.02:1.19~Wait, I thought you were, like,~sl:0.1~doing that make up thing, no?
+124528	Apparently, her daughter needs a friend.
+124529	Oh. You're gettin' cozy.
+124530	You know, the one thing you've always wanted.
+124531	Are you trying to distract me?
+124532	Aww, thanks, babe.
+124533	Ugh, this sucks. I gotta go soon.
+124534	So what happens next?
+124535	~sl:0.33:0.7~Okay.
+124536	Hey, foot rub?
+124537	~sl:1.04~~tone~ [laughs] ~tone~And you dated him?
+124538	Yeah, fuck the banks.
+124539	Cal? Yeah, Cal's “Cal,” y'know?
+124540	~sl:0:1.7~What? You didn't get the time sheets?~sl:0.21:3.02~Oh, you did. Great. So what did you want to ta- oh.~sl:0.05~Oh, okay. I'm sorry.
+124541	Better now.
+124542	~sl:0.8:0.7~Right.
+124543	Look, I already called, he didn't answer.
+124544	You don't gotta tell me that.
+124545	~sl:4.32~Alright, I gotta get to work.
+124546	Okay? Alright. Bye.
+124547	Ah, shit. Sorry, Lu. I forgot.
+124548	~sl:0:2~You know, Cal says that banks use your late fees to fund~sl:0~pleasure cruises for washed up celebrities and war criminals.
+124549	Shush!
+124550	Sure. If you wanna get caught up with something.
+124551	~sl:1:2.18~Yep, the best one.
+124552	You should hear how he's talking now, he's really made up his mind.
+124553	That's a duck face? Looks a little more platapuss-y.
+124554	~sl:0.1:0.96~I don't see it.
+124555	~sl:0:0.7~Yeah.~sl:1.03:2.75~My Tia Lorena tells me she's doing fine, but you're right.~sl:0.32~You never know.
+124556	~sl:0:0.7~You did?
+124557	~sl:0.72~Oh, boy.
+124558	You could use it anytime you want.
+124559	To hydrate.
+124560	~sl:0.22:0.7~Leave it.
+124561	Got all these really cute things, you could spend like, your whole day there.
+124562	You know, forget it.
+124563	Dolphins, Jay.
+124564	~sl:0:1.92~Ah. 'Ey, 'ey.
+124565	Okay, well I gotta get to work, dont wanna be late. Good luck!
+124566	~sl:0:1.15~Me?~sl:0.81~I stayed the fuck out of it.
+124567	~sl:0:2.65~I don't know, he liked to point at it all the time. Like~sl:0.57~"Look, look at all the nice things I do for you. See?"
+124568	Oh, you guys best friends now?
+124569	~sl:0:2.87~Yeah. People are too fuckin' stupid.~sl:0.49:1.77~I can just tell it's gonna get messy.
+124570	Good, rifle.
+124571	~sl:0.77:3.55~Jay? Come over here!~sl:0.94~Oh, Jeez. Ow.
+124572	Mm-hmm. And you know what's crazy? The girls acted like this was normal.
+124573	Got your coffee, good to go?
+124574	They say you do what you love you'll never work a day in your life.
+124575	Ah, shit. I'm gonna be late.
+124576	~sl:0.1~You lift your left shoulder and then two weeks later you throw a punch.
+124577	~sl:0.81~Yeah, okay.
+124578	Uh, yeah. Mm-hmm, I'm at the house.
+124579	~sl:0:0.79~I got a job.~sl:1.32~We got a house.
+124580	It's cool. Let's try tomorrow, then.
+124581	Help you get the blood flowing.
+124582	~sl:0.08:1.28~Fuck you, I do!
+124583	You gonna stay right there?
+124584	It's gonna be okay, I got a good feeling about this.
+124585	~sl:1.05:4.03~Look, all the investors I know are serving five to seven right now,~sl:1.23~'Ay, okay Okay, I'm sorry.
+124586	~sl:0.47:1.52~Urgh, I'm all sweaty.
+124587	Pfft.
+124588	~sl:0:0.7~Like this.~sl:0.69~Really square up.
+124589	~sl:0:1.29~Yeah. A little.
+124590	Ah, sure.
+124591	But I got details.
+124592	How was your day?
+124593	~sl:0:1.7~Nice gym set up, too.~sl:0.77:2.95~Though I do see some cobwebs on those racks.
+124594	~sl:0.73~Fuck you.
+124595	~sl:0:3.08~Uhh... I-I'm very supportive of that for you though.~sl:0.63~I th- I think it'll help.
+124596	Wait, how do you get what you want, if you don't know what you want?
+124597	~sl:0:1.34~Yeah, I'm home.~sl:0.81~Sure, yeah. Go right ahead, I'm listening.
+124598	How many empty bottles do you think were thrown at our heads today?
+124599	What you doing down there?
+124600	So, hey, you ever miss having this place all to yourself?
+124601	~sl:0:0.7~Now?
+124602	~sl:0:2.28~Over here. Dolphins!
+124603	~sl:0:1~Oh...~sl:0.7:3.3~You like that? I get the job done, huh?
+124604	Yep. Can't fuckin' wait.
+124605	~sl:0:1.41~What, you don't wanna say hi?
+124606	Oh, it's flowing.

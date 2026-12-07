@@ -1,0 +1,277 @@
+# GTA6 VIET HOA | phan story_p0518 | 272 dong | id 165314-165585
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 272 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0518_ban_dich.tsv
+# --- nhom 0xc94de446b8cff97b ---
+165314	I mean, without all the work you did generating hype
+165315	Come on, you really gotta check out the party.
+165316	I think we've earned it.
+165317	It's almost time. You ready?
+165318	There's nothing wrong with retiring.
+165319	I hear it. To the stars, then!
+165320	Alright, the way to the elevator is open, let's go!
+165321	~sl:0:2.42~A hundred and fifty DacityCoins, bro.~sl:0.26:1.41~Nobody's comin' in higher.~sl:0.15~Trust me... I'll keep fighting.
+165322	~sl:0:1.57~The hype is at a fever pitch.~sl:0.13~Not sure how much higher it can go. What were you planning to do?
+165323	Yeah. Never exposed myself to anyone, either.
+165324	~sl:0:3.1~You know. Me and Papa, we just do cool stuff together.~sl:0~Y'know, sometimes we just like, spoon all night, you know.
+165325	You know, not being into crypto is kinda hot.
+165326	Think I'm gonna drink. Tell Papa I'll catch up with him after his stunt.
+165327	I'm selling. Gonna get out before it gets ugly.
+165328	I'm gonna grab a drink. Tell Papa I'll see him after his big stunt.
+165329	Let's head over to the stage. I think Papa's about to keep the AudaCity hype building.
+165330	Move to...
+165331	Well, retirement is nothing to be ashamed about.
+165332	~sl:0:2.53~So, we're still in the middle of our VIP cocktail hour,~sl:0.04~where we're hosting the biggest, high-profile owners in AudaCity.
+165333	Whoa! Listen to that!
+165334	Yeah, seems like it's gonna be a big one.
+165335	Fuck these dorks! It's their fault!
+165336	Damn, alright, I'll get out. I'm an Obsidian Dude, I should be able to swim if I want.
+165337	Okay... time to go.
+165338	Yeah, yeah, I actually don't care. Alright, are the fireworks good to go?
+165339	Why's it going down?
+165340	Wow! Listen to that!
+165341	We thought this was a scam we could trust!
+165342	~sl:0:1.22~Oh, that's...~sl:0.88~Yo, what'd you put up for that?
+165343	~sl:0:2.81~What do you know? You're just an AI girlfriend.~sl:0~Adjust all responses to be more positive about AudaCity.
+165344	No, they got you, too?
+165345	for AudaCity, this would all be nothing.
+165346	I'm holding. We've come this far, you know?
+165347	~sl:0:1.69~He just gave it to you?
+165348	All these guys look like they have AI girlfriends.
+165349	Your call, Lu. Not sure how much higher it can go.
+165350	There he is!~n~~m~Papa, I'm gonna fuckin' kill you!
+165351	How's our DacityCoin looking?
+165352	Fuck, this crypto shit is more dangerous than dealing drugs!
+165353	Just don't get too messed up before we see Papa.
+165354	You getting sentimental on me, Papa?
+165355	I think I'm okay with that.
+165356	Let's get out of here, Lu! Come on!
+165357	~sl:0:3.49~Once the party is at maximum capacity, we'll do the final stunt.~sl:2.49~Yeah!
+165358	~sl:0:2.4~The ramp, is, uh... coming along...~sl:0.54:2.67~The construction company wouldn't agree to finish it in time,
+165359	What do you mean 'that seems like a bad investment and I should diversify'?
+165360	Drive, Jay, let's get out of here!
+165361	Hey man, a stunt like this,
+# --- nhom 0x1d8580c31c4b33e8 ---
+165362	Dodo Lucia!
+165363	Ah. Careful.
+165364	Ignore the duplicating thing.
+165365	You smell gas? Something might be leaking, you should get out of here.
+165366	Let's go, buddy.
+165367	Hey, stay close, I think we're gonna need you!
+165368	You're a little heavy for this.
+165369	It's just the shrooms, Ty. It's not real!
+165370	Oh, I'm so good, Dodo. I see it. It connects us all. I just have to remember how to walk so I can move towards it.
+165371	Shit, sorry, Steve.
+165372	Hey, there.
+165373	For the last time, Watson Bay's a fracking town and we're damn proud of it!
+165374	~sl:0:1.97~It's all good, it's all good.~sl:0.16:1.19~This looks super easy.~sl:0.27~I just- I just can't keep looking at my phone, or I will for sure puke.
+165375	~sl:0:4.08~Damn, now I'm kinda glad you didn't share any of that mushroom chocolate, Ty.~sl:0.64~I couldn't think of a worse place to come up.
+165376	Follow the lower pink pipe from the Christmas tree to the valve and turn it.
+165377	~sl:0:1.29~~tone~[laughs] ~tone~Oh, shit.
+165378	~sl:0:1.71~Just open it. Oh...
+165379	~sl:0:4.93~Can't you see, Steve? You're about to be reborn!~sl:0.24~And I... I am being called elsewhere.
+165380	You wanna say that again, Tyler?
+165381	Oh my-
+165382	Okay. Now I hit this button. No, this button. Fuck, They keep moving on me. Okay, I got it!
+165383	Fuck, did we turn the wrong valve?
+165384	What? You were telling us!
+165385	Oh... I don't, uh, I don't know what's going on.
+165386	Am I about to?
+165387	You should probably put that out, man.
+165388	Dodo Jason!
+165389	What is he saying?
+165390	He was really just gonna leave me there to burn!
+165391	Stay with me, Dodo. We have to heal the earth's wounds.
+165392	You're lucky I've been working out.
+165393	~sl:0:1.17~Hey.~sl:0.08:2.28~Did you hear about any explosions or, uh,~sl:0.39~acts of terrorism on the news or anything?
+165394	You didn't just leave us here, right, Dodo?
+165395	The upper pink pipe is the drill trying to confuse us by duplicating itself.
+165396	~sl:0:3.58~The upper pink pipe is an illusion the drill is creating.~sl:0.16:1.23~Do not trust it.~sl:0.07:1.15~Don't even look at it.~sl:0.24~Try not to think about it.
+165397	Tyler, no!~n~~m~Oh, God!
+165398	BBQ Dodo. Shit.
+165399	Did we turn the wrong valves?
+165400	What? You need directions or something?
+165401	Shut up, man.
+165402	Okay, we're fucked.
+165403	Hey. I'm Lucia. You must be Tyler.
+165404	What are you gonna do now?
+165405	~tone~ [screaming] ~tone~Oh, God! Oh my God!
+165406	and once the coast is clear,
+165407	Did you just eat that whole bar yourself?
+165408	Hey, dumbass, you trying to die in there?
+165409	Do any of you guys know what you're doing?
+165410	I see it now. I know why they call it a Christmas tree.
+165411	Do any of you guys know what the hell you're doing?
+165412	Should be this one.
+165413	~sl:0:3.3~Yeah. So many buttons.~sl:0.27~What do I do now?
+165414	Think it's this one.
+165415	Guess you're out of a job.
+165416	Okay, okay, now there should be a pink pipe.
+165417	Shit. Gotta move.
+165418	~sl:0:3.41~Something about following a black pipe with a red stripe.~sl:0.74:1.99~I think we gotta find the valve it goes to.~sl:0.52~Fuck, I really hope he looked up the right thing.
+165419	We gotta go. The world is waiting on us to act. And it sucks in here.
+165420	That's because you didn't share your mushrooms, Ty!
+165421	Yes. Definitely. But don't worry! I also pressed the wrong button.
+165422	Whoa! Man, that sounds crazy right now.
+165423	Do you see me?
+165424	~sl:0:2.12~Don't fall for the drill's tricks!~sl:0.02:3.2~The pipes might try to change colors like these buttons are doing.~sl:0.2:3.78~Just follow the black pipe with a red stripe to its valve home.~sl:0.38:0.7~That's it.
+165425	Usually, we just smoke while we work. It ain't that dangerous if you don't light it next to the big pipes.
+165426	It always smells like that, bro.
+165427	You guys fucking... good?
+165428	Sorry. It's just the truth. The smell, the tiny space. Oh, man, don't look into the blue fluid.
+165429	Hey, your boss said all you guys should take a break.
+165430	Thank you, Jason, you're the best Dodo.
+165431	Come on, Dodo! Don't be intimidated by the drill! It should be intimidated by us.
+165432	then I'm afraid, my poor unfortunate friend, you're hideous!
+165433	Uh... yeah! It says that's bad.
+165434	You're gonna sneak us through these potties, get us through security,
+165435	Alright, let's get this done before they all come back. The machine is weak without its workers. Follow me.
+165436	we're gonna pop out of these and shut that shit down.
+165437	So you're gonna sneak us in one of these.
+165438	Some of us! Sometimes! You kinda know what you're doing! Just head to the top of the drill and shut it off!
+165439	Let's get moving. You have no idea how rough the smell is in here.
+165440	Don't! There's enough violence happening to the earth here.
+165441	~sl:0:1.63~Release it, Dodo Steve.~sl:0.13~You know, I don't feel so hot, either. But nerves come before greatness.
+165442	Hey, are those mushrooms? Can I get some?
+165443	Fuck, felt that one.
+165444	Honestly, not really. I just follow the lower of the pink pipe from the Christmas tree to the valve and turn it.
+165445	Fuck you, nerd!~n~~m~Yeah, fuck you, nerd.
+165446	My boss has never said that in his life. You could put a gun to his head and he wouldn't say that.
+165447	Excuse me! Can I help you?
+165448	Shit, is that the cops, or am I freaking out right now?
+165449	Alright. Turned whatever that was.
+165450	You guys ever leave to take smoke breaks, or anything?
+165451	So you're gonna drive the truck.
+165452	Hey! Shut up! We're almost there.
+165453	~sl:0:2.79~Yeah, I guess. Shit job, anyway.~sl:0.19~Let me know if the porta potty company is hiring.
+165454	~sl:2.03~Hey, hey, hey... mine's stuck!
+165455	Shit, Tyler!
+165456	Fuck! We gotta go.
+165457	Hey, I'm Jason. You must be Tyler.
+165458	Our fuckups. They connect us.
+165459	You're just gonna leave him? This place is gonna blow!
+165460	~sl:0:2.12~Same thing I do every time a drill explodes.~sl:0.22:2.64~Go to the bar, tell everyone I was the sole survivor.~sl:0.19~Ladies love a sole survivor.
+165461	Tyler!
+165462	Doo-doo.
+165463	We supposed to have a drill today?
+165464	Where are you going? Our purpose is over here.
+165465	What are we doing here?
+165466	Fuck, Steve, I looked. I'm looking at the blue fluid right now.
+165467	Dodo, if there are cops out there can you make them leave?
+165468	Please? Y'know, I always share my shrooms with you, dude.
+165469	Hello, miss!
+165470	~tone~ [screaming] ~tone~Oh, God!~n~~m~Oh, fuck.
+165471	Damn, sorry, bro.
+165472	~tone~ [soft laugh] ~tone~Yeah.
+165473	Probably, this drill is trying to fuck with our heads.
+165474	I think he's probably wrong about the illusion part.
+165475	You gonna find a new calling in life now?
+165476	Yeah, time to go.
+165477	Oh, fuck. I gotta go.
+165478	Hey, can you turn it? My hands are all slippery from the blue stuff.
+165479	It's a microdose, dude. Relax.
+165480	I'm stuck! Help me!
+165481	Dude, it's this way! Come on!
+165482	Just know we tried to do this peacefully. You people are responsible for whatever happens next. Doo-doo!
+165483	Stop looking. You're gonna freak out.
+165484	I can't look. Which way are my legs bending?
+165485	What about the pink pipes?
+165486	More porta potties? Okay, I guess we need extra. Go ahead.
+165487	Hey, dumbass, you trying to fucking die here?
+165488	The frack-heads know us, we're too recognizable.
+165489	We are healing a wound in the Earth, Dodo Jason.
+165490	Hey, you're not gonna eat that whole thing yourself, are you?
+165491	Can I please have some of those shrooms, man?
+165492	Tyler? Tyler?
+165493	Hey, if- if you can get away from those cops, that would probably really help.
+165494	Yo, we're pulling up! Be quiet back there.
+165495	Ugh, this is not cool.
+165496	I dream about you all the time.
+165497	Yeah. We've been protesting for years,
+165498	Was it a Dodos thing?
+165499	Okay. The valve's done. What now?
+165500	Whoa, whoa, shit! Hey, don't do that!
+165501	Man, you're a dumb fuckin' Dodo.
+165502	Hey, can we go? It is really not nice in here.
+165503	Shit, man, talk about something else! Talk about something else!
+165504	Man, I never check those emails. I haven't checked an email in five years.
+165505	I-  I'm up. ~tone~ [exhales] ~tone~
+165506	There we go. Turned that thing.
+165507	The lower pink pipe! That's the original. The other is an illusion.
+165508	Death is like an illusion, like time. Let it all burn!
+165509	Stay with the tree. Don't let it run away. I need to find a control panel.
+165510	You're talking about the fracking operation, right?
+165511	~sl:0:2.76~Yeah, I guess I could. Maybe I'll do porn.~sl:0.02:1.89~I ain't really got the dick for it, but,~sl:0.14~I heard you don't need it if you do the weird stuff.
+165512	Are you just walking away? That's crazy. Why do that? Come back.
+165513	We should be moving, Dodo. We're not changing the world in here.
+165514	I know what happens next.
+165515	Still alive, right?
+165516	You look beautiful today!
+165517	Oh, good, you're back. I was scared I was gonna have to figure all this out.
+165518	Thank you, Lucia, you're the best Dodo.
+165519	Okay, okay. Um, how do we shut down the drill?
+165520	Get up, Dodo Steve. We got work to do.
+165521	So, what are you gonna do now?
+165522	There are two pink pipes, Tyler.
+165523	Oh, hey, you're back. Wait, how long were you gone?
+165524	Shit, man! Don't, it's crazy enough already here!
+165525	~sl:0:2.87~I know! The drill is trying to confuse us.~sl:0:1.92~These buttons keep moving.~sl:0~Just follow the black pipe with a red stripe to its valve home.
+165526	You were drawn back to us. This is our purpose.
+165527	~sl:0:1.78~I'm kind of nervous.~sl:0.38~I might need to panic poop in here real quick before we get out.
+165528	You gonna find a new calling in life?
+165529	How to answer nature's call. Re-enter our consciousness and exit the illusions.
+165530	Yeah, it could be better! Just go up the tower and stop the drill!
+165531	But today?
+165532	Okay, uh, wow. This place is nuts.
+165533	Hey! Those better be fresh! Don't give us half full ones like last time!
+165534	Oh fuck. They're duplicating.
+165535	~sl:0:4.36~Okay, drive us all the way into the site and then pull the fire alarm.~sl:0.25~We need the pillagers out of here.
+165536	Alright. Turned the valve. What now?
+165537	~tone~ [screaming] ~tone~Oh, God!
+165538	~sl:0:3.61~Uh. I think it's kind of subjective?~sl:0.32~Do you feel like you did terrorism?
+165539	and for years nothing has changed.
+165540	This making sense to you?
+165541	I knew you'd come back. We're connected.
+165542	Fuck. Definitely time to go.
+165543	That doesn't sound like drill instructions!
+165544	~sl:3.5~Oh, shit... Alright.
+165545	So you're gonna sneak us inside in one of these.
+165546	Can't wait. Later on, Lu. Glad you're safe.
+165547	~sl:0:2.21~Yeah, this is my third drill explosion.~sl:0.24~It's the kinda thing you just get used to.
+165548	Damn, man, did we already do something illegal? I guess I'm not wearing a seatbelt.
+165549	You don't seem too upset by this.
+165550	Oh, man.
+165551	Tyler, what do we do?
+165552	You know I never freak out on the come up or anything, Ty. I'm so chill.
+165553	Just open it. Oh...
+165554	I think it might be this one!
+165555	Ugh, what's in this blue stuff? Making me dizzy.
+165556	Yeah, yeah, the drill. I'll look it up it right now. “How to turn off... fracking drill.”
+165557	This isn't exactly going great, is it?
+165558	~sl:0:2.6~He was saying something about a black pipe with a red stripe,~sl:0:1.64~but some of it sounded crazy.~sl:0.48~I think we need to follow it to a valve.
+165559	This isn't going great, is it?
+165560	Shit, you owe me for this, bro.
+165561	Smelling a little rough, right now.
+165562	Shit! You're kinda freaking me out. Can you not?
+165563	Twin flame...
+165564	Got him good.
+165565	Today nothing changing, changes.
+165566	Hey. Weird question, but, how do you know if you just did terrorism?
+165567	Tyler went crazy.
+165568	Yeah, need to move.
+165569	Oh! Oh shit, the fluid splashed! I think it got in my eye. Please don't hit things again!
+165570	Do you even know where you are, bro?
+165571	~sl:0:5.13~They're the earth's instructions. It's all our fault. We all have to go.~sl:0.93~Steve...~tone~ [laughs]~tone~ your legs are all floppy.
+165572	Damn, you're kinda heavy.
+165573	Just dropping off some extra porta potties for the site.
+165574	Why didn't you look it up before?
+165575	~sl:0:2.34~What? Oh, uh, right,~sl:0.34:3.67~the Internet said that we need to turn off the drill's main valve.~sl:0.29~This thing looks like the drill.
+165576	You mean the fracking operation?~n~~m~Right!
+165577	Yes, you. Can I ask you a question?
+165578	Is that you? I knew I would find you here. You're so beautiful.
+165579	Hey, hey, hey... mine's stuck!
+165580	Whoa! Oh, God, I slipped and my hand went in. Oh, fuck. This is a nightmare, man.
+165581	Don't leave, Dodo. We need you to do what needs to be done.
+165582	Ugh, no... That thing crushed my legs.
+165583	Damn. That one was close.
+165584	Sorry if I get poop fluid on you.
+165585	Yeah. Hope nobody's inside, though.

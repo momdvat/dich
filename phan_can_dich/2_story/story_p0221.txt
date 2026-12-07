@@ -1,0 +1,207 @@
+# GTA6 VIET HOA | phan story_p0221 | 203 dong | id 73535-73737
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 203 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0221_ban_dich.tsv
+# --- nhom 0xc471367291c773f3 ---
+73535	~sl:0:3.23~I'm good, I'm good. How are you? How's Tommy?
+73536	And Brian told you that somebody was me...
+73537	Yeah, sometimes. We've hit a bunch of spots around here. Could maybe use a change of scene.
+73538	Nah, I don't think so. I don't see that way. We've been living.
+73539	See you soon, Jay.
+73540	And that Lucia, now she out, I thought she was gonna dump your ass again.
+73541	Uhh... no. Uh, look, I'm-I'm- I'm doing it a different way.
+73542	~sl:0:2.22~She's a Node clone, dude!~sl:0.08:2.79~I mean, you've probably got her whole DNA mapped out on that drive.~sl:0~You've probably got all our DNA mapped out on that drive!
+73543	You the one calling me, talking crazy!
+73544	Yeah, we don't know what's on it, but, at least we know who's involved.
+73545	Yo, you got, Cal. Well, you don't actually. I'm not here so leave a message then wait and see if I call back.
+73546	What did you do to it?
+73547	Hell yeah, it is. The sooner we shut this down, the sooner we figure out how Spin On This came into the fold.
+73548	Aw, that's cool... Well then just BuckMe my check!
+73549	~sl:0:2.92~I mean, when I say we, it's really my lady friend,~sl:0:2.61~her sister, and her sister got a friend with her, too,~sl:0.11:1.51~and the friend got a boyfriend,~sl:0:1.9~and the boyfriend got a sister with him, too.~sl:0.3~So, it's a bunch of us tryin' to, you know...
+73550	Cool, find out when and where and just let me know.
+73551	Wyman, what's up, man?
+73552	You know what? I gotta go. I said what I said. We cool, right?
+73553	~sl:0:1.26~Damn, dog.~sl:0.48:2.19~You see how they put that shit all over the news, right?~sl:0.39:3.4~That'll tell you one thing. My shit gone.~sl:0.08~That's it, that's all. Ain't shit no one can do about it!
+73554	Message from Boobie. He wants us at the apartment.
+73555	Yeah, of course. It's the right thing to do.
+73556	Wait, is this the antiques lady?
+73557	~sl:0:2.37~Girl, he had that nigga crying in the car,~sl:0:2.39~nigga was so scared he tried to reach for the wheel.~sl:0.25:3.03~So, me and Roxy started punchin' the nigga up,~sl:0~tryin' to, like, just do somethin'.
+73558	Oh. Okay... Well it was nice to catch up! I have to go now, my date just got back from the bathroom. Later, bye!
+73559	You get a bank account, you're in the system, they know everything you're doin'...
+73560	I know, but we'll get the money together. Don't worry about that.
+73561	~sl:0:1.14~Get us that fox, Duval.~sl:0.26:1.98~It's public enemy number one right now!~sl:0.25~I'll send you its last known location.
+73562	I'm happy for you. Don't get divorced, that's all I'm gonna say.
+73563	~sl:0:3.81~Yep. It's like everything came together, it's all worked out.~sl:0~We just paid our lawyer to handle it a minute ago.
+73564	Where are you? I'll come get you.
+73565	What's my command, sergeant?
+73566	I need you at the Marina! When your phone says Brian...
+73567	Just destroying a drugs lab, helping clean up the streets.
+73568	Nah, the guy loves us.
+73569	He thought he had it all figured out.
+73570	I don't sweat. I don't ever sweat.
+73571	~sl:0:3.36~Lucia. I have been making some calls about you.~sl:0~A little background check, you understand.
+73572	~sl:0:0.9~Damn.~sl:2.21~Girl, I say go for it then.
+73573	Knew you'd understand.
+73574	Okay, man. Bye.
+73575	Okay, so what, we just wait?
+73576	Nah, you're not crazy... least not about this.
+73577	Mm-hmm, it is. You coming to save the day?
+73578	Did we just pay that motherfucker?
+73579	~sl:0:3.14~Dr. Bill! Yeah, shit... you know what?~sl:0.24:1.68~Just come back to the trailer.~sl:0.37~Time waits for no man, do you know what I'm saying?
+73580	~sl:0:2.96~Hm. Do you have any information there?~sl:0.26:3.16~Raul's not really... contactable at the moment.~sl:0.38~And we'd really like to get this done quick.
+73581	~sl:0:1~Yeah.~sl:0.43~They didn't ask any questions about us, so, that's something.
+73582	Hey D, what's up?
+73583	Much as it hurts, yeah we did.
+73584	Alright. Bet.
+73585	Hey, kicking rocks is fun. Just try and wear some closed-toe shoes.
+73586	Yeah. Back at the warehouse in Gellhorn. He said something about there being another victim too.
+73587	Yeah, him and Lori. What you think?
+73588	~sl:0:2.77~Just give him what he wants. He'll get to business,~sl:0~and by time you're done with this job, it's all taken care of.
+73589	Yeah, yeah, I know what you mean.
+73590	Of course. Should we worry?
+73591	I dunno, just got this feeling you're slowing down on me.
+73592	Ciao, guys! How is everything going? Are you enjoying the penthouse?
+73593	~sl:0:2.31~Yeah, Ocean Beach,~sl:0:1.82~that's where I be chillin' most of the time~sl:0~and ain't never seen you, so I'm just saying, y'know, what's up?
+73594	Sounded bad. She wants us to come to her spot.
+73595	Jason, you okay? You must be still sleeping. I'm gonna come check on you. Hold tight, alright?
+73596	Hey, so...
+73597	~sl:0:3.6~Yeah, man! Time to pass the baton, y'know?~sl:0:2.83~If you can handle it, you can take the work and the pay.~sl:0~All of it. You interested?
+73598	Yeah, would be nice to be comfortable. But we're his parents, we'll look after him no matter what.
+73599	~sl:0:2.42~Ciao, Jason! How is everything going?~sl:0.09~Are you and your amichetto enjoying the penthouse?
+73600	You never, ever need-
+73601	Man, they look after their people.
+73602	Yeah, I don't know what that means.
+73603	Boy, you better watch your mouth.
+73604	Oi, yeah, top me up, sweetheart, don't be shy!
+73605	Yeah, uh-huh, not really narrowing it down honey. Oh! Were you the super cute Dominican guy? Que bola tigre?
+73606	~sl:0:3.4~putting all that up against foreign investments in the companies she owns,~sl:0:1.33~but dude...~sl:0.1:2.04~it is just so boring!
+73607	Yeah, right. Fuck you, dude. You know, I'll always...
+73608	Has Boobie seen you drive?
+73609	Yeah. Me too.
+73610	Tell them you do!
+73611	~sl:0:3.98~The twins, he calls Benito, Nino and Tony, Noni.~sl:0.08:2.08~Now we're all starting to use those names.
+73612	Kinda but not all. Look, just fuckin' get here. Please.
+73613	Some hick could have thought those guys were middle eastern.
+73614	So, we're gonna cash out?
+73615	Oh yeah. It's about time.
+73616	Nah, fuck you! Ooh when I catch you, I'mma rock you to sleep nigga!
+73617	There's a note at the front desk for you. Apparently something you've been waiting for. They said it's important.
+73618	Nice! I'm happy it's workin' out. I just wanted to say hey, so I'll let you go.
+73619	Brian baby, the table's ready.
+73620	~sl:0:2.4~I just start crying and saying how much I miss you.~sl:0.46~No one knows how to handle it.
+73621	Keep it. Tell me what happened.
+73622	Yeah, me neither. Been kinda quiet on that side.
+73623	Not so much now, but once we get some more, it's the value of the collection, Jay.
+73624	~sl:0:2.52~No, I was looking into Camila's stock trades.~sl:0~Trying to see when she switched positions on certain bills, versus trades and market movements, then
+73625	Kiss Tommy for me, alright? I love you.
+73626	Yo, what's happening with... everything? You said you might get out of the shit.
+73627	Rght, right... alright, bro! Listen, I gotta shoot. Be safe out there.
+73628	~sl:0:3~It's a payday, alright. You are gonna take that to the bank.~sl:0.04~The other guy's like what? A shipping magnate? Cha-ching!
+73629	~sl:0:1.88~Okay, you're back on bodyguard duty.~sl:0.07:1.87~I just need a little more goodwill with the family~sl:0~and I will get this over the line.
+73630	He thought he could see all the angles.
+73631	So, Yasmani's hooked us up with a couple payday loan stores to hit.
+73632	Yeah, man. Still kinda reeling from that Camila Fuentes reveal. Plot twist, or what?
+73633	Everyone's a winner.
+73634	Lucia. Where are you?
+73635	~sl:0:3~Okay, okay, listen to this. It's in the Liberty Tree.~sl:0.45~Statistics office reports record reduction in sex worker numbers in capital.
+73636	Good luck with it.
+73637	Ah, c'mon, I'm sure it's for both of us.
+73638	You dunno what this is all about, do you?
+73639	Oh, it would have been sexy. I crash cute.
+73640	~sl:0.41~You really want to do this? Okay, I'll see what I can do.
+73641	From him? Nah. If it was from Dook, well...
+73642	Rockridge and Southside. Says the safe has more cash than normal, so... we should help them move it.
+73643	Yeah, she's good, man. We're working on a deal, gonna get our little boy back.
+73644	Nothing, said it was probably just a bad pester date or something,
+73645	~sl:0:1.02~Don't check your phone.~sl:0.45~Asshole just came back with how much he's gonna charge us.
+73646	I'm not taking any calls right now. I'll get back to you when I can.
+73647	I just told you to pick up the safe, man. What you get into?
+73648	Who woulda thought it. Raul wants to meet at a bank.
+73649	You got it. Bye.
+73650	Thanks, Andrea.
+73651	Last thing, I promise. Get prepared, J-Dog. I'll see you both soon.
+73652	That all you fuckin' called to say?
+73653	Ha. Just mom stuff.
+73654	Alright, I'll come through.
+73655	To blow Cisco? Trust me, you don't need an invite, trust me!
+73656	Be careful. If you feel like anything is about to go down, you run, okay? The guy's dangerous.
+73657	So, Vicky says those biker guys are based out bar in Ambrosia.
+73658	The more we find the better I can get this stuff appraised and find us buyers.
+73659	~t~~sl:0:1.45~In Spanish: Oh boy.~sl:1.24:1.18~Yes, ma'am.~sl:0.51~I'm guessing you wanna know how much we stand to make out of this job?
+73660	Yeah, was that? Valentia with Fuentes?
+73661	~sl:0:3.95~No, no, no. Guys that go to Ajax are a bunch of impotent gooners.~sl:0.09~You gotta come to Muscle Sands, girl.
+73662	A key cloner? No...
+73663	Apparently I got to meet Andrea at some bar called Sloppy Molly's, you know it?
+73664	How's Andy? She good?
+73665	Called us freaks, too.
+73666	Oh my God, Lucita! So fancy.
+73667	Yeah, I have no idea who that is.
+73668	Hear that? She wants the night manager to service the room.
+73669	What's goin' on, diva?
+73670	'Ey, 'ey,  I'mma tell you something.
+73671	~sl:0:5.19~Anyway, the birdie told me they're getting ready to ship a Coquette D10.~sl:0.49:1.09~Maybe you take that,~sl:0~show them Leonida is Randy Kozlov's territory!
+73672	Had a run in with some English asshole and his little henchman.
+73673	That's fair.
+73674	~sl:0:1.49~Anytime you wanna go see Abe,~sl:0:1.89~find out what this pardon's all about,~sl:0:1.29~you let me know, okay?~sl:0~Remember, they're waiting for us.
+73675	I will knock you spark out, son! Ya mug! I'll do ya!
+73676	Nah, we can go when we're ready. Might be nice to let him sweat a minute.
+73677	I hope not too much. Works is work though, right?
+73678	~sl:0:0.9~Hi, Ma.
+73679	~sl:0:3.48~Yes. Listen, I am so trusting you on this, dog.~sl:0.32:2.59~"I won't let you down". Those were your words, remember?~sl:0~So don't let me down!
+73680	Okay, well. Let me know if I can help, I guess.
+73681	Alright. See you soon.
+73682	Call me when you there.
+73683	I don't know. It's weird. He was really into this case too.
+73684	Oh, hey, Pete. You good?
+73685	So much for not leaving me hanging!
+73686	Anyway, listen, I'm in the middle of doing an at-home enema. Found a guy online. Best to talk later.
+73687	~sl:0:2.69~Yeah, I heard it all. Shit.~sl:0.02:2.85~Listen, dog, don't you worry 'bout a goddamn thing, feel me?~sl:0.03~I talked to Boobie, got him caught up with one of the dancers, again,
+73688	~sl:0:1.74~Well, listen, my friend.~sl:0:3.62~If you really want to make money, you got to start investing.~sl:0:1.37~Money makes money, huh?
+73689	That bitch, Valentina?
+73690	~sl:0.48:3.98~I feel you there. Man, do we need 'em.~sl:0.35~Just hold tight a little bit longer and we are cooking.
+73691	~sl:0.89~Wait. No.
+73692	Yeah, that's just rude.
+73693	~sl:0:3.07~Hey, hey. I got to give it to you, you guys surprised me.~sl:0.05~Here I was thinking you were a coupla junkie idiots who'd never amount to nothing.
+73694	~sl:0:1.74~Write it down, or memorize it,~sl:0~whatever, put it in your phone, I don't care. Are you ready?
+73695	You finish your probation? You call that lady back?
+73696	Lu, I was joking.
+73697	Aw. You're the best.
+73698	Uh, okay. We can text him when we're next home.
+73699	Damn. You need me to keep my eye out for another?
+73700	Back at ya, boo. Good luck.
+73701	It's starting to get little creepy, bro.
+73702	Hey, Lucia! Bailey here. Can you talk quickly?
+73703	Okay, glad its helped at least. Love you all and double dose for that little guy.
+73704	Hey, De-Lulu, it was good! I got plenty out of it. Transmission. Radiator. Bunch of fittings.
+73705	Nothing comes to mind, man. You got some issue with D, you should just talk to him.
+73706	~sl:0:4.02~His owner trained it to say shit like, “Get that paper” and “Rise and grind?”~sl:0.78~Well, it just got eaten by this all-white fox.
+73707	That's the spirit! Call me when you are there.
+73708	Don't lie me to me, dog. He hiding over there with you?
+73709	S'up, my boy! So, Jason... we're planning something pretty big, over in Ambrosia. Ever heard of it?
+73710	Yeah she sounds ready. I'll get there when I can.
+73711	~sl:0:2.61~It was, it was, but, does it have to be?~sl:0.23:2.95~Lucia, you do know I would punt a orphan into traffic~sl:0:2.57~if it meant I could fuck over Frankie even once...~sl:0.67:1.72~and I know the code to his safe.
+73712	~sl:0:1.05~Us, Lu.~sl:0.63:2.4~What's life gonna look like after we sign those pardons?~sl:0.28~I know we said we were gonna stick together.
+73713	~sl:0:0.92~When in reality,~sl:0:3.77~you are a couple of junkie idiots sitting on the mother of all paydays.~sl:0.12~Bravo, it's a pleasure to know you.
+73714	~sl:0:1.16~Now that's straight up.~sl:0.3~Your friend too, when he's back on his feet.
+73715	~sl:0.9:3.39~Nah, nah, that ain't no problem. Ain't no problem at all.~sl:1.05:0.98~Hey, listen,~sl:0~I'm with some of my people and we looking for somewhere to post up for a while.
+73716	Sure, I'm sure. Life's good right now, buddy. Nice and quiet. Peaceful. Relaxing.
+73717	Alright, so let me make some moves. What do we have do?
+73718	Just... text me when you're there, I'll take a break and come down.
+73719	~sl:0:3.52~This day and age, getting real money is too easy, dog.~sl:0.14~You not supposed to die about it, man... and that's all I'm gonna say on that.
+73720	Mami! Mami! Uh... No hay fiesta! No hay rumba! Si, si, no hay fiesta!
+73721	Let me guess, you want me to keep my eye out for another?
+73722	Of course. Just, y'know, we had some trouble, so don't tell anybody.
+73723	Cal, you're being weird.
+73724	~sl:0:1.08~I don't know.~sl:0.32:2.82~Dunk says we should think about getting our shit together and leaving.
+73725	Look, you're the only person who's ever made any progress on this case.
+73726	Great news, Jay! I sold the medallions! The money is coming your way.
+73727	Nate?
+73728	Hey, that's pretty much everyone I know.
+73729	~sl:0:3.94~Ay Bendito! Lucia. Tommy's gonna be so happy.~sl:0.37:1.77~He's gonna hit you so much.
+73730	No, no, Lori's got about three of everything in there. We're fine.
+73731	Bueno, Bye.
+73732	Where have you been? You were all about helping me and then you just dip?
+73733	Alright, I'll talk to you later.
+73734	~sl:0.82~Maybe you saved humanity.
+73735	Okay... that's great for you.
+73736	Juice, I need you to head over to this address.
+73737	~sl:0:2.47~So, when you do work for me, I want you to aim high.~sl:0~Good cars, good money. And trackers? No problem. We can deal with the trackers.

@@ -1,0 +1,280 @@
+# GTA6 VIET HOA | phan story_p0097 | 275 dong | id 33010-33285
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 275 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0097_ban_dich.tsv
+# --- nhom 0x6de3f61c339a2bb5 ---
+33010	Ay, kill this stupid motherfucker!
+33011	Hey, you'll get your ass kicked just right next time.
+33012	You probably don't want to hang around here after that...
+33013	What's wrong with your fuckin' head? Off the fucking car!
+33014	Think the words you're looking for are “thank you”, asshole.
+33015	Nah, you fucked the car, I'll cut your face off!
+33016	Run and we stomping you out, straight up!
+33017	~sl:0:1.92~Oh, fuck...
+33018	Ah, shit, what the fuck's goin' on?
+33019	~t~In Spanish: What you gonna do?
+33020	~sl:0:1.64~Helping move all that weed outta Millport,~sl:0.33:1.43~I coulda gotten paid, man.~sl:0.2~Ahh... fuck, fuck. But that shit's earned...
+33021	~t~In Spanish: You remember when we jumped Marvin? His arm was hanging backwards when he stood up and he just asked for a cigarette.
+33022	Ahh, fuck... I couldn't take it...
+33023	~t~In Spanish: Shit, Police! Let's go!
+33024	Ah, fuck... I guess... You wanna help me up?
+33025	Hey, assholes! I think you won already!
+33026	~t~In Spanish: That's how it should go. RIP Marvin. He was a real one.
+33027	Just like mami papi did,
+33028	~sl:0:2.92~Yo, I should fuck your ass up- mngh...~sl:0.27~You're lucky they broke all my ribs!
+33029	~t~In Spanish: Let's go!
+33030	You're fucking welcome, idiot.
+33031	The fuck are you talking about? They're just gonna kill me now... fuck... fuck you, bruh.
+33032	Hey, I thought you were doing a great job getting your ass kicked.
+33033	And I ain't earned that shit now...
+33034	Your new recruit's got brain damage. Eh. He'll fit right in.
+33035	In Spanish: Ay, who the fuck? Shoot 'em!
+33036	Hey, I'm tagging in...
+33037	Who this goofy-lookin' motherfucker?
+33038	Oh shit! Someone's in the fucking car!
+33039	He must've really wanted the gig...
+33040	The fuck are you on? Get your tweakin' ass out of here!
+33041	They're gonna kill me now... they're gonna cut my eyes out... fuck!
+33042	Why the fuck you talking? Fuck outta here...
+33043	Get up! Get ya bitch ass up, homie! Get up!
+33044	Oh shit, what the fuck? Who the fuck is this?
+33045	~sl:0:2.19~Pushing meth outta the junkyard on Galerina,~sl:0.2~I coulda gotten paid, man. Ahh... fuck. But that shit's earned...
+33046	~sl:0:2.54~On my daughter's life if he got through that shit,~sl:0.03~I'd be the first one to pick him up and dust him off, he's a bitch.
+33047	Nah, you guys wanna take a break? Fight someone who isn't curled up on the ground?
+33048	Walk, bitch. You ain't a part of this!
+33049	Motherfucker got in the car!
+33050	~sl:0.66:2.72~You know what? I'mma get out of here.~sl:0.52~Hey, you didn't see me, you didn't see nothing!
+33051	~sl:0:4.3~No, that's family! Marabunta Grande, motherfucker. M7.~sl:0.43~I could've been certified.
+33052	~sl:2.63:2.26~Wait.. I can go again... I...~sl:1.74:2.58~I can go again. Wait.
+33053	Doing alright, bro? You gonna make it?
+33054	Could you... ah... help me, bruh.
+33055	Fuck, what did you do to them?
+33056	~t~In Spanish: Dude, c'mon!
+33057	Stop what? Huh? Stop what?
+33058	Alright, gotta be a better hobby though...
+33059	So you guys just recruit people who can get their asses kicked?
+33060	Ahh, fuck you. Fuck you. I was gonna be in... no one would've been able to touch me.
+33061	Y'all want pupusas?
+33062	Shit, bruh, thought homie could take it.
+33063	You gonna give up?
+33064	You can't try again, it ain't a fucking driving test, why the fuck are you still talking to me?
+33065	~sl:0:1.17~Fuck...
+33066	Ay! He's here 'cause he wants to be! Now, you tryin' to get stomped out too? Fuck off.
+33067	Ay, you wanna keep that pretty face? Quit fuckin' around!
+33068	Ah! Ah! Fuck!
+33069	No, bro! You don't celebrate findin' out homie is a bitch! No pupusas for anyone.
+33070	~sl:0:2.18~Yo, I should fuck your ass up- mngh...~sl:0.46~You're lucky they broke all my ribs!
+33071	You fuckin' hear me? Walk away!
+33072	They friends of yours?
+33073	Nah, soon as you start hearin' those scared dog sounds, you know what I'm sayin'?
+33074	You alright, bro?
+33075	Bruh, fuck you... damn.
+33076	Not totally sure what I just stopped, but you were bad at it.
+33077	Should probably avoid those guys now, huh?
+33078	~sl:0:3.1~Stop, stop, stop, stop!
+33079	~sl:0.81~Stop...
+33080	All them guns ain't gonna help after we cutoff your hands. Keep walkin'.
+33081	You guys sure you got the numbers?
+33082	How you doing, bro? Still alive?
+33083	Ahh, this is all fucked up! The fuck were you thinkin'?
+33084	Hey, back up. Back up, back up!
+33085	You just need more getting-your-ass-kicked practice.
+# --- nhom 0xb0601a62909b1072 ---
+33086	Damn. I thought we fixed the “buy a gun” bug.
+33087	I had him doing the splits with his wiener out as the background on my phone for months.
+33088	Do you still have a job if Papa Audacity's dead?
+33089	You definitely got people's attention.
+33090	This marketing working on you?
+33091	You really gonna to buy into that thing?
+33092	~sl:0:4.13~Maybe. He does backflips like Black Dragon Billy.~sl:0.34:3.17~But that guy went quiet after everyone saw his junk on TV.~sl:0.35~I'd still buy his crypto thing.
+33093	You just out here, asking to see people's wieners?
+33094	No hesitation! No second thoughts! No first thoughts, either! Light the fuse!
+33095	~sl:0:3.28~'Ay, what's up, people? Woo!
+33096	Hold- hold on, look, look, look, look, look,
+33097	I honestly don't know.
+33098	~sl:0:1.48~Yeah, why not?~sl:0.46:1.78~I'll never own physical real estate....~sl:0.03~I gotta get in on the digital real estate before I can't afford that, either.
+33099	Fix that thing and come back! You can light the fuse on the hype rocket!
+33100	Don't lie. You wanna see the corpse. You wanna see it. I don't think there is one, though. Kinda disappointing.
+33101	This some kind of party?~n~~m~For crying out loud!
+33102	~sl:0:2.8~Whoa... I think you killed him, lady.
+33103	~sl:0:2.41~AudaCity, bro. It's the future.~sl:0.16:2.02~It's like real life, except it's on the internet,~sl:0.02~and you get to be rich and have a hot, digital girlfriend.
+33104	And that is before we launch.
+33105	I don't think you can just make people show you their junk.
+33106	Gross, I don't want to look for meat chunks.
+33107	I trust a guy whose dick I've seen.
+33108	No he isn't.
+33109	I think he made it.
+33110	Alright, come on, come on, come on...
+33111	Okay, sure. Here.
+33112	Come on, go!
+33113	Yeah! Do it!
+33114	I don't know. If I saw a few more explosions or injuries, then I'd definitely be convinced to buy.
+33115	Sure, why not? Here.
+33116	Look, I'm doing it!
+33117	Successful jump?
+33118	Honestly... kinda. No one else trying to get me to buy bullshit is going off ramps about it.
+33119	Nah... I thought I saw a hand floating in there, but it was just a weird looking bird.
+33120	Hey! Come on, go!
+33121	I hope he didn't die, but that was an awesome way to go!
+33122	but, also, all of the DacityCoin you could possibly spend,
+33123	Hard to say. I mostly get paid in DacityCoin, so my employment situation is a little loose.
+33124	You a little sad you didn't get to see his wiener?
+33125	Alright, watch, watch, watch, watch. He's about to go!
+33126	You weirdos trying to get a look at the corpse?
+33127	Once we hit our membership goal,
+33128	Fucking amazing, dude! Black Dragon Billy outdid himself. This is even better than his dick popping out on TV.
+33129	~sl:0:3.8~Yeah, he is. He did that backflip-split thing at the Mega Bowl~sl:0:1.78~and his dick popped out.
+33130	Let's see it! Come on!
+33131	You are that stunt guy!~tone~ [laughs]~tone~ Oh my God, dude!~n~~m~Nope, nope, nope, nope,
+33132	Yeah, but it was better when it exploded.
+33133	but also, all of the DacityCoins you could possibly spend,
+33134	Damn, that was cool!
+33135	I am a stunt-doing ghost, a money-making world builder,
+33136	~sl:0:2.92~Yeah, we have a spot open on the marketing team if you want it.~sl:0~Let us know.
+33137	So, you know who that guy is?
+33138	Woah, hey! Please don't do that!
+33139	So awesome! Let's go!
+33140	Look, the more investors that we can attract,
+33141	Oh, yeah. I'm definitely buying in after this.
+33142	That was crazy!
+33143	What'd you think of the jump?
+33144	Dude, I'm kinda pissed Black Dragon Billy wouldn't show us his wiener. That was his iconic moment!
+33145	Damn. Wonder if he made it.
+33146	Yeah, you should've exploded.
+33147	That means not only a home in AudaCity,
+33148	Oh, yeah, absolutely. More than ever. Black Dragon Billy died for this crypto thing. I have to honor his memory.
+33149	Hey, hey, let me see that wiener, stuntman!~n~~m~nope, nope, nope.
+33150	This some kind of party?
+33151	Do it! Do it! Do it! Do it!
+33152	AudaCity.
+33153	~sl:0.62~So how many Coins do I get when I pay the sign up fee?
+33154	and very soon,
+33155	~sl:0:1.27~Did you see that? Did you get that?~sl:1.2~Aww, man, we gotta get the fuck out of here.
+33156	I mean, I'm putting my ass on the line every day
+33157	You into this crypto thing?
+33158	You guys too scared to get closer?
+33159	You guys run over to get a look at the corpse?
+33160	I guess the jump went well?
+33161	How'd you like the jump?
+33162	Alright, fine.
+33163	What's that all about?
+33164	Bro, you'll buy anything if they advertise. If this was cult doin' a bike jump, you would join.
+33165	~sl:0:3.35~Correct. After developing the “stalk” button for LifeInvader,~sl:0~we abandoned our prestigious roles there to build AudaCity.
+33166	A thousand. And for an additional small deposit, you will receive a house in AudaCity.
+33167	Whoa! That was kinda sick.
+33168	Yeah, explosions will do that.
+33169	Damn, did we just watch Black Dragon Billy die?
+33170	Alright, alright! Here goes nothing...
+33171	Not really, but I am into dudes doing crazy shit.
+33172	Black Dragon Billy kicks ass!
+33173	Damn! That was pretty good!
+33174	~tone~[laughs] ~tone~Do another backflip and show me your dick!
+33175	trying to generate hype for this fuckin' bullshit,
+33176	You recognize that guy?
+33177	What's going on there?
+33178	Could've been more sick, though.
+33179	~sl:0:1.59~Holy shit, man...~sl:3.38~What... can't believe that shit...
+33180	For crying out loud.
+33181	and we deserve to see it again.
+33182	~sl:0:1.2~Oh my God...~sl:0.49~Woah, I think you killed him, dude.
+33183	Yeah. That sounds like a cool ass cult.
+33184	This is no scam. I am Papa Audacity.
+33185	You ready to buy into the scam, now?
+33186	You know... with assets, and coins, and blockchains and shit. I don't know, I'm not a nerd.
+33187	~sl:0:2.79~Excellent! We needed someone who can handle the more...~sl:0.23~physical elements of the marketing plan.
+33188	You guys excited for the jump?
+33189	I think you really got people's attention.
+33190	Give us your contact info.
+33191	Come on, you gotta do it, man!
+33192	The cavemen figured it out, but apparently my two engineers can't.
+33193	Maybe... I bet you feel weird about asking to see his wiener, now.
+33194	See that ramp over there? It's supposed to be on fire.
+33195	~sl:1.58:2.04~Yeah! What's up!
+33196	You were just hoping to see some violence, weren't you?
+33197	Come on, you gotta do it, lady!
+33198	and assets like digital cars, art, exotic animals-
+33199	~sl:0:0.96~I'll do it.
+33200	because I want the same thing.
+33201	Roll the tape.
+33202	You just wanna watch this guy crash, don't you?
+33203	I think the canister thing's the problem.
+33204	~sl:0:1.34~No!~sl:0.45:2.76~Like, sometimes! That's Black Dragon Billy!~sl:0.15~I don't care what he calls himself now, everyone saw his wiener on live TV,
+33205	Did you see if he survived?
+33206	Oh, shit, he's gonna go through the fire! Now I really wanna buy this shit.
+33207	What? N-n-no I didn't!
+33208	~sl:0:2.32~Black Dragon Billy? Yeah!~sl:0.02~His dick popped out on live TV a while back. It was amazing.
+33209	Can you go turn it on?
+33210	Oh, man, I definitely want to buy whatever this thing is now!
+33211	Go ahead, Jay. Fix the fire. I kinda wanna see the jump.
+33212	But all you all have built is the landing page?
+33213	~sl:0:1.67~Oh shit, look, he's lighting that shit up!~sl:0~Aww, what, what, what, what, aww, man, it's gonna be wild!
+33214	I wake up every day ready to get scammed. But I kinda wanna see more crazy shit before I buy in.
+33215	Light the fuse. Join AudaCity.
+33216	We never get to do cool shit because you're always scared of catching on fire.
+33217	I don't know about that.
+33218	You still interested in buying, now that he's exploded?
+33219	I'm Lucia. And you're some lame crypto scammer, aren't you?
+33220	~sl:0:3.64~Wait a second, I just figured out who you were, I know y-~sl:0.18~Aren't you that Black Dragon stunt guy?
+33221	You just wanted to see some violence, huh?
+33222	Do it, do it, do it!
+33223	Yeah, no. I'm not buying any DacityCoins, bro.
+33224	I'd know for sure if he showed us his wiener.
+33225	You have a deep, burning desire for extreme wealth in you.
+33226	Why? Are people taking bets or something?
+33227	Come on! It's not as fun if there's no chance he'll catch on fire.
+33228	You still wanna buy in after he exploded?
+33229	the more that all of this is gonna be worth.
+33230	What's up? Ooh, uh, uh, uh...
+33231	~sl:0:2.63~Damn. We really need someone to help with the more...~sl:0.38~physical elements of the marketing plan.
+33232	You get scammed often?
+33233	~sl:0.37~Oh, man, this shit's gona be badass, I can't believe it!
+33234	Come on, light me! Let's set this thing off!
+33235	You into this crypto stuff?
+33236	You convinced by this marketing?
+33237	Do you go around asking to see people's wieners often?
+33238	This advertising working on you?
+33239	I see you, yeah?
+33241	Nah, that thing looks like it'll catch on fire or something. I'm keeping my distance.
+33242	You guys look excited.
+33243	~sl:0:1~Oh!
+33244	What's this thing for?
+33245	This convincing you to buy in?
+33246	No, thanks.
+33247	Yeah, I think I'll pass.
+33248	Yeah, bro, let's go over there.
+33249	It was awesome, dude! Now I get to say, I saw someone explode today.
+33250	Huh, this a party?
+33251	I don't know, Black Dragon Billy did some crazy stunts and survived, before!
+33252	RIP Black Dragon Billy! So sick!
+33253	I wake up every day, ready to get scammed. But I kinda wanna see more crazy shit before I buy in.
+33254	Fuck yeah, bro... if there's a corpse, I wanna see it.
+33255	~sl:0:2.07~I think the gas canister is the problem.~sl:0.23~We're really more software engineers than flaming triangle engineers.
+33256	Let's go! I wanna see this!
+33257	You two couldn't handle this one, huh?
+33258	~sl:0:2.75~Yes, we never question him when it comes to the stunts.~sl:0.15~Best to assume everything is entirely intentional. Know what I mean?
+33259	I'm Jason. And you're some bullshit crypto scammer, right?
+33260	Maybe we just tell them to use the Papa Audacity AI now? Did we get that working?
+33261	No. Why would I?
+33262	You buy into scams often?
+33263	And then, you can sell all of your digital assets for a fortune.
+33264	Stop saying meat chunks, or I'm gonna puke!
+33265	You guys scared to get closer or something?
+33266	I mean, yeah, a little. But that was sick. Black Dragon Billy is awesome. Or, was awesome.
+33267	You know who that guy is?
+33268	They're afraid I'll sue them if something goes wrong.
+33269	Okay, how do we generate hype?
+33270	You really gonna throw your money away on this?
+33271	Go turn the fire on! We have bikes to launch and hype to build!
+33272	Come on, Lu, light the fire. I kinda wanna see this.
+33273	Was that supposed to happen?
+33274	Do it, do it!
+33275	Yeah. I live in Vice City. Half my paycheck goes to scams.
+33276	~sl:0:0.96~Not really.~sl:0.04:2.39~Last time I asked it how to get DacityCoin,~sl:0.01~it told me to buy a gun and aim it at a computer until it gave me crypto.
+33277	I don't.
+33278	Hoo!
+33279	I'm in, take my money.~n~~m~Oh, you are such an idiot, bro!
+33280	look, look, look?
+33281	this is what one DacityCoin will be worth.~n~~m~Oh.
+33282	Okay, that was actually kinda cool.
+33283	this is what one DacityCoin will be worth.~n~~m~Wow.
+33284	LifeInvader...
+33285	You disappointed you didn't get to see his wiener?

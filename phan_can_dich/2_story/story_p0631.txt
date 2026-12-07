@@ -1,0 +1,272 @@
+# GTA6 VIET HOA | phan story_p0631 | 268 dong | id 199254-199521
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 268 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0631_ban_dich.tsv
+# --- nhom 0xe6fd81eb25930e8f ---
+199254	~sl:0:1.53~Bro, you heading for the jugos?~sl:0.2:1.88~~rp~Nah, bro, I already cancelled that shit.~sl:0.23~~rp~Let's- let's get to the party, man.
+199255	~t~In Spanish: Come here, you bitch!
+199256	~sl:0:1.83~Holy shit! Ah!
+199257	Wait, no, no! No, no, no, no, no- wait, wait! No, no! No!
+199258	~sl:0:1.83~Jay? Jay, you there?~sl:0.59~I think we're clear on this level. You found Andrés?
+199259	I don't wanna listen to another dumb word come outta your fuckin' mouth.
+199260	Big night?~n~~m~Yeah, you could say that.
+199261	I'm a hugger, come in here, get in here!~n~~m~Oh.
+199262	I just want to thank you all for coming here tonight
+199263	What are you doing? What's the plan?
+199264	Yo, yo, yo, yo. Let's just wait till we're there, bro. Wait 'til we in there, yeah?
+199265	See, I told you. I'm testing through the roof in eighteen-thirty.
+199266	~sl:0:1.71~Okay, a'ight. a'ight.~sl:0~But you're gonna need a twin rotor heavy lift to haul this one up, bro.
+199267	to join us in celebrating the
+199268	Do something. There's so many of them!
+199269	And Jason?~n~~m~He's on his way.
+199270	C'mon, man. Let's go.
+199271	~sl:2.1~Guess the only way is up.
+199272	~t~In Spanish: Unbelievable.~n~~m~Come on, come on!
+199273	You're the fucking perra!
+199274	Yo, man, come back!
+199275	Fuck, safe room? I thought we had this handled.
+199276	So it's time to flip the script, literally.~n~~m~Uh-huh.
+199277	Petra's gonna lose her shit!
+199278	It's the opening party. Aren't you supposed to be done?
+199279	~sl:0:1.87~~tone~ [laughs] ~tone~Yeah, yeah, yeah.~sl:0:2.76~Yo, yo, ~rp~so César, he's gonna be there tonight, right?~sl:2.53~Alright.
+199280	~t~~sl:0:1.63~Time to be a hero.~sl:0.34~In Spanish: Go, go.
+199281	Jay, come on, let's go in.
+199282	No! No, f-fuck that shit. Fuck that.
+199283	~sl:5.5:1.11~Time to fly.
+199284	You want to play, little girl? Let's play.
+199285	~sl:0:1.25~Amen.
+199286	Nice! ~rp~You got me, bro. I like you! ~rp~Let's ditch these losers.
+199287	Aren't you security, or something?
+199288	~t~In Spanish: Fuck! Stop shooting each other!
+199289	~sl:0.15:0.98~Yeah, yeah.~sl:2.84:0.9~A'ight. ~tone~ [laughs] ~tone~
+199290	What's up, Sara? Damn! You lookin' gorgeous, baby!
+199291	What a fucking shitshow.
+199292	Yeah, yeah, real good time. Hey, those waitresses were all NDA'd, yeah?
+199293	What's this dude doing?
+199294	I'll get there as soon as I can!
+199295	You know, I've done drama, I've got the silverware.
+199296	It's all good.~n~~m~Woo!
+199297	~sl:0.55:2.36~Oh, fuck. This is a wake up call for me, man.~sl:0.2:2.8~I'm gonna, like, go cold turkey, shit.~sl:0:1.9~Y'know, like, I'm gonna go on a juice cleanse.
+199298	~t~In Spanish: Hey, what the fuck is going on in there?
+199299	~sl:0.91~Ahh!
+199300	~t~In Spanish: You're dead.
+199301	I need to know what's happening on twenty four. How's that sweep?
+199302	Hey.~n~~m~Jason! Come, have a seat.
+199303	~sl:1.52~I guess the only way is up.
+199304	You saved us!
+199305	Some security guy just took my guns.
+199306	~t~In Spanish: Shit, I can't look. Makes me dizzy.
+199307	So, what do you have for me?
+199308	And you guys got our room sorted?
+199309	Can you do something?
+199310	Jay, come in.
+199311	Just be calm, everybody!
+199312	Alright, strong. Good job.
+199313	~t~In Spanish: We are not scared, asshole!
+199314	~sl:0.64~¡Dale! Give me the damn gun, you-
+199315	Please, man, please. H-he's for real, okay? Argh!
+199316	Cheers.~n~~m~Trust me, these are good people for you to know.
+199317	Hey, sorry I'm late. Did I miss anything?
+199318	Buenas noches, señoras.
+199319	you know, think-tank stuff. 'Kay?~n~~m~Seriously? Right now?
+199320	~t~~sl:0:2.06~In Spanish: Rosa María.~sl:0.82~I loved you before your mother killed my father.
+199321	Are you okay? That playsuit was so cute.
+199322	Andrés, where'd you go, man?
+199323	~sl:0.39~Yeah, I'll try.
+199324	what was your name again?
+199325	Should have got a different job.
+199326	Andrés, back!
+199327	Shut up, shut up, shut up.
+199328	~t~~sl:2.16:1.64~In Spanish: Bitch!
+199329	The whole career. Every interview, every premiere, every groupie.
+199330	Okay, love you!~n~~m~Great to meet you!
+199331	Enough, already.
+199332	Can I get you anything? Tea, coffee, champagne?
+199333	you should see me. Is this them?
+199334	~t~In Spanish: The orange!
+199335	~sl:0:2.66~So let's make it fuckin' good, okay?
+199336	~sl:2.01:3.57~~tone~ [grunts] ~tone~Oh, shit...
+199337	~t~In Spanish: I'd die before sleeping on the floor, I'm scared of snakes.
+199338	Let me know if you need anything else.
+199339	I'm waiting on the ETA for the flight.~n~~m~Can I get you anything? Tea, coffee, champagne?
+199340	~sl:0.82~Oh, please, God! Jesus! Ahh!
+199341	~sl:0:3.59~No more picking up randos. I swear, I-I'm gonna like.~sl:0.08:2.09~I'm gonna, like, live like a monk.~sl:0~None of that external gratification, you know? Just deep fuckin' substance.
+199342	Hey, Andrés.
+199343	~t~In Spanish: Yeah. That's the opportunity. ~rp~Vice City hospitality, at its best.
+199344	Hola, Andrés.
+199345	~t~In Spanish: Night-night.
+199346	~t~In Spanish: Give up, asshole.
+199347	That's a rookie move, bro.
+199348	I'm just waiting on the ETA for the flight.
+199349	Think I got all of 'em. Going to Vale.
+199350	~sl:0:1.31~It's a good thing you're good with your hands.~sl:0.57~These guys seem to have it covered. We should be fine.
+199351	So we'll be up in the conference room, doing a little business hang,
+199352	~sl:0:0.89~You done, bro?~sl:0.33~Alright, corner of Third and Fourth in Little Cuba. Dale!
+199353	Ahh! Papá! Papá!
+199354	~t~In Spanish: Huh? Excuse me?
+199355	~t~In Spanish: For real. How'd he get to the panic room, huh?
+199356	I'm moving into more action stuff.
+199357	Thank you.~n~~m~You're welcome.
+199358	Okay? I'll be there in a minute, I promise.~tone~ [blows kiss] ~tone~
+199359	Bro, we're holding. Can't be seeing no cops right now, man.
+199360	~sl:0:1.23~Christening the new building.~tone~ [laughs] ~tone~
+199361	We could hit the juice bar and literally still be there before them.
+199362	~sl:4.24:2.8~I'm gonna die! No!~sl:2.01:2.16~Oh my God!
+199363	~t~In Spanish: Pay, or he dies.
+199364	~sl:0:2.74~Yo, yo-yo-yo, uh, um, ~rp~that's another thing I gotta tell César.~lr:0.12:1.87~Yo, Abe can help with the property deals,~sl:0.02:1.9~but he can also calm down those weather girls, bro.
+199365	~sl:0.81:0.87~What?~sl:0.29:3.39~~rp~Oh, yeah, yeah. Okay, well wh-where's my phone? Oh, shit, you seen my phone?~sl:0.03~Oh fuck, it's right here. Hold on, hold on, hold on.
+199366	~sl:0.99:2.67~Alright wait, hold on, hold on, hold on, hold on!~sl:0.36~Oh fuck! Oh. Oh, shit!
+199367	Be pleasant, and invisible.
+199368	The party's over!
+199369	Yo, it's gonna be lit! Fuckin' yeah!
+199370	Oh, it's part of the secret menu! Sea moss, cayenne, horseradish, Bee Saliva. Called The Purge.
+199371	lf there's one thing we know by now,
+199372	~sl:0:2.83~Shut the fuck up! Transfer the money now.~sl:0.25~You have two minutes, then we're done here.
+199373	Lucia, Jason. Please meet Andrés de León.
+199374	~sl:0:1.86~I'm not gonna take a selfie with you right now,~sl:0~if that's what you're gonna ask me.
+199375	Simon says, you crazy motherfucker!
+199376	~t~In Spanish: Don't understand.
+199377	Yeah, we're babysitters.
+199378	~sl:1.66:2.72~I'm slipping! My hand, I can't...~sl:2.99:1.04~Oh, fuck!
+199379	Quick, my hands.
+199380	Hey.~n~~m~Lucia! Hi, come have a seat.
+199381	~t~~sl:0:1.44~In Spanish: My God, finish this shit.~sl:0.29~I wanna go home.
+199382	~t~~sl:0:3.05~Now, this is why you need security. What a fucking shit show.~sl:0~In Spanish: My God.
+199383	Woo! Oh, uh-oh. Eh...
+199384	~sl:0:0.9~You're welcome.~sl:0.53~I'm going upstairs. Elonzo's one of 'em, he's got Andrés.
+199385	~sl:0:1.52~Yeah, bro, your boys are hooked up!~sl:0.18:2.39~And- and ~rp~I got a spot where we can chill, too. 'Cause~sl:0.06~~rp~I'm the fuckin' boss, bro. They do whatever the fuck I say.
+199386	Everybody on the ground, now!
+199387	I think I told you,
+199388	Hey, look, this could be big for me, honey.
+199389	Ah, that's the plane.
+199390	Get him off of me!
+199391	Okay, I'm gonna need a statement from you, and you as well, okay?
+199392	Just perfect.
+199393	~t~In Spanish: Thank you, my God, thank you.~n~~m~Lu?
+199394	~t~In Spanish: Do you want to destroy this family?~n~~m~Oh, shit!
+199395	J-Dog! J-Dog!
+199396	Don't make me a hostage! I'm worthless! I don't even get paid overtime!
+199397	~t~In Spanish: Hey, buddy, you alright?
+199398	~sl:0:1.52~You're- you're bluffing, right?~sl:1.14~I- I can't tell, bro, and I mean, I know acting and that's fuckin' great.
+199399	~sl:0:1.38~Where's the other fucking weather girl?~sl:0.32~I swear there was another weather girl, right here.
+199400	~t~In Spanish: We're working on it, okay? He's a stubborn old bastard.
+199401	~sl:0:2.62~Ahh!~sl:0.18~Ah, Jason!
+199402	Just... relax. Take a breath.
+199403	Knees!
+199404	~sl:0:2.42~Let's just, just go to this fuckin' party.~sl:0.3~~rp~And if my throat gets dry, it's on you, man.
+199405	Chopper, Jay. The roof!
+199406	Sir.~n~~m~Thank you.
+199407	~sl:0:1.12~Let him do what he does.~sl:0.1~Then I want him down here, okay?
+199408	~sl:0.5~Come on, guys. You know, they want us down there.
+199409	~sl:0.83~Bro! Bro! Fuck, bro! Bro! Bro! Bro! Aw, bro!
+199410	Come on, let's finish this!
+199411	This is Petra Navarro, COO of Megamundo.~n~~m~Yes, good.
+199412	It's not cool. It's ruined.
+199413	Yo, there's no cameras here, right?
+199414	Right. Yeah, no, no. Yeah. I get it, bro, I get it.
+199415	Bro, you alright? Lemme get you back to Megamundo.
+199416	~sl:1.2~Jay, you've really set it off down here.
+199417	~sl:0:2.91~Okay, just make sure he gets to the party.~sl:0.16:2.91~His wife, who we want to impress, will lose her shit if he doesn't show.~sl:0.06~I've sent the address.
+199418	You want some more? There's a little bit left here.~n~~m~Fuck, no.
+199419	Lucia! Thank God!
+199420	We'll get you out of this!
+199421	I'm just waiting for the ETA for the flight.
+199422	Hey, hey. You gonna go?
+199423	Put your hands on your head!
+199424	~t~In Spanish: Okay, what's going on with the old man?
+199425	Fuck it, you ready for this party, bro?~n~~m~I don't know, maybe.
+199426	I dunno. Sit tight, okay?
+199427	~t~In Spanish: Shit, shit, grenade!
+199428	I know you like the sound of your own voices, but shut the fuck up!
+199429	~sl:0:2.51~Yeah, ~rp~but fuck it. I guess he should enjoy the throne, you know?~sl:0:1.2~~rp~Only a matter of time before~sl:0.12~someone else is sitting up there, ~rp~you feel me?
+199430	What? Elonzo, seriously, what the fuck is going on?
+199431	That's my boy, Elonzo. You're gonna love this guy.
+199432	I'm fine. It's cool.
+199433	I know! Jeez. Calm down.
+199434	Oh. Sorry to interrupt.
+199435	Yes, alright!
+199436	~sl:2.77~Are you waiting to get in here? Because I'm gonna take a while.
+199437	Come on, typical. Nah, it's all good! It's good-
+199438	You know how it goes.~n~~m~I know!
+199439	~t~In Spanish: Shit, great fucking party.
+199440	Oh, shit, J-dog, my whole entire life flashed before my eyes, bro.
+199441	~t~In Spanish: You and the other fucker gotta pay.
+199442	I thought we were dead!
+199443	~sl:1.45:2.81~Oh, shit, m- shit man, I'm gonna throw up.~sl:0.1~L-l-like seriously, I-I'm gonna hurl.
+199444	~sl:0.46:2.27~It's like- it's like the band's back together~sl:0:2.11~and I've just met these fuckin' guys.~tone~ [sniffs] ~tone~
+199445	~t~In Spanish: Die, motherfucker.
+199446	Yeah, it could.
+199447	~tone~ [laughs] ~tone~Sure, bro.
+199448	~t~In Spanish: It's time, let's go!
+199449	~sl:0:1.1~Yo, who you talking to?~sl:0.45:1.6~~rp~You guys are NDA'd, right?~sl:0.55~What the fuck am I saying?
+199450	Hey! These things take time.
+199451	~sl:0:2.71~What? What? No, no, no, bro. What the fuck? No, not-~sl:0.04~not these fuckin' thumbs! I need these thumbs.
+199452	Holy shit. How did I find the one guy in Vice City who doesn't do blow?
+199453	You think I'm fucking acting? You think I'm fucking acting? Come on!
+199454	No sign of Andrés, he's somewhere above me.
+199455	You gotta save all these rich, beautiful people!
+199456	~t~In Spanish: You have brought strangers into our house.
+199457	~t~~sl:0.84~In Spanish: Now you die, bitch!
+199458	Go to a few parties, keep an eye on him, have some fun...
+199459	Just hold tight.
+199460	Gonna go back to Valentina.
+199461	Okay, well... I guess she can wait.
+199462	~sl:0:0.9~Oh, you're welcome.~sl:0.54~I'm going upstairs. Elonzo's one of 'em, he's got Andrés.
+199463	You'll be driving Andrés' car, and a valet will take yours back to the Y.
+199464	~sl:0:3.92~Yeah, no- I mean, no! No. I-I-I'm not okay.
+199465	~sl:0:3.55~Man, ~rp~I hope César brings on the Gonz's legal council, bro.~lr:0:2.59~I really do. ~rp~That guy can open doors.~lr:0:2.12~And I'm not just saying that 'cause he got me my security,~sl:0:1.48~I see you guys up there.
+199466	You're welcome.~n~~m~Cheers.
+199467	Bro. What the fuck? Aren't you gonna drive us?
+199468	Whoa, whoa, whoa! What?
+199469	~sl:2.34~Ahh!
+199470	~t~In Spanish: Is it time for my pills?
+199471	~t~In Spanish: Pussy.
+199472	Everyone just take a breath, okay? What do you guys need?
+199473	in the world!
+199474	~t~~sl:0:2.03~ This is going out to the host of the party.~sl:0.4~ In Spanish: César Navarro. I know you're listening.
+199475	~sl:0:2.33~Gustavo, I want you to meet Lucia.~sl:0~She's part of the new security detail that we hired for Andrés.
+199476	Jason and Lucia.
+199477	Oh. Hey, hey, hey, how you doing?
+199478	Alright, he's back! Okay, lets fuckin' go.
+199479	Wait, what is this?~n~~m~Let's go!
+199480	Everyone, stay down!
+199481	Come on, let's go up.
+199482	~sl:1~I got ya!
+199483	Sorry to interrupt the festivities,
+199484	~sl:0:1.02~Jason!
+199485	Colombian?
+199486	Lucia, Jason. Come take a seat.
+199487	am I getting “stanned” here?
+199488	Yo, man? We in the convoy, or we not in the convoy?
+199489	~sl:2.49:1.47~Gah, you!
+199490	~sl:0:2.27~Someone handsome with charisma and, like,~sl:0.11~~rp~great dramatic range. You know what I'm sayin'? Yeah, ~rp~you get it!
+199491	And your family?
+199492	Ah, 'ey, man, can you run and get us a bottle of tequila,
+199493	~sl:0:1.93~And there's gonna be photos at this party, dude.~lr:0~Might have to hit up hair and makeup before anyone sees me.
+199494	Hello, everyone.
+199495	They got him in the heli. I'm gonna intercept.
+199496	My-my father-in-law thinks I don't need my own security, but fuck him!
+199497	Yo, these guys are literally curb-crawling right now, bro.
+199498	~sl:0:7.34~Shh, shh. That's it. That's it. Just let it happen.
+199499	~t~In Spanish: Fuck, kill that fucker and meet me upstairs.~n~~m~Wait. Wait, wait!
+199500	Papá!
+199501	FAP?
+199502	~t~In Spanish: You're dead, fucker.
+199503	You gotta clear the guards first or they'll be all over you.
+199504	So many, bro, so fuckin' many.
+199505	That could be somethin'.
+199506	~t~~sl:0:3.02~In Spanish: I don't like heights, man.~sl:0.24~You know I sleep on the ground. Even like a hammock's too high for me.
+199507	I hope you're listening to this, old man. Final warning!
+199508	~sl:0:1.09~All of you, shut up!~sl:0.46:3.34~I'm gonna start shooting telenovela stars in two fucking seconds.~sl:0.3~You first!
+199509	~sl:0:1.71~Lu? Lu, you okay?~sl:1.7~Comm's been out.
+199510	~t~In Spanish: Yes, let's go! I love it!
+199511	Great. ~rp~J-Dog. ~rp~You on some, like, executive protection driving shit?
+199512	You, head down!
+199513	I said, turn around!
+199514	Okay, dropping back onto the party floor.
+199515	~sl:0:2.14~Yo, yo, yo- but how my boys gonna find us, though?~sl:3.28~I don't know, bro.
+199516	~sl:0:3.18~Yo, they-~rp~they good looking, too, bro, right? Yeah,~sl:0.13~~rp~shit. It's the only DEI I believe in, hiring hot people!
+199517	~sl:0:1.71~Where the fuck you think you're going?
+199518	We don't want a fight.
+199519	~sl:0:1.73~Bro. ~rp~Andrés. Please.~sl:0.22:3.3~And, uh, ~rp~yeah, it's this boring-ass function at the company's new building.~sl:0:3.75~Just ~rp~look out for a giant fucking Megamundo sign on the top, you know?
+199520	~t~In Spanish: Fucking asshole.
+199521	Good work, Lu. Still headin' up.

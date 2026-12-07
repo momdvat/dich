@@ -1,0 +1,219 @@
+# GTA6 VIET HOA | phan story_p0218 | 215 dong | id 72888-73102
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 215 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0218_ban_dich.tsv
+# --- nhom 0xc471367291c773f3 ---
+72888	Ha. Okay, man. Good work.
+72889	What's up, Vicki?
+72890	Oh. Yeah, that's cool. Thanks, man.
+72891	Yeah, if I remember correct there's a place called Jacob's Tavern. We could start there.
+72892	Hey. You still in the market for new rides?
+72893	~sl:0:3.49~Hey, big head. When are you gonna come see me?~sl:0.08~I'm starting to feel like you don't really like me for real.
+72894	~sl:0:2.15~Okay. Bueno.~sl:0.07~So I'll see you soon, right? Love you.
+72895	Sounds like they're ready for us to do something with those charges.
+72896	Thanks, Andy. I'll call you when I can.
+72897	Kenton, hey.
+72898	For real? Who do you think they are?
+72899	Ah, man, now's not a good time, bro.
+72900	It's Mandy. She's behind on her rent again. You gotta swing by there, see what the holdup is.
+72901	Then we gon' pull up and take his shit! A'ight?
+72902	'Ay, I don't know about all that. We just waiting to see if he comes through on his promise.
+72903	Keep up the good work, man. We gonna be real rich.
+72904	Yeah, no, you got a point. We'll get 'em next time.
+72905	That's something a lot people won't ever do in their whole lifetime.
+72906	Hey, I'm here. I dunno what happened.
+72907	Yeah, probably.
+72908	~sl:0:2.54~I just start crying and saying what a great guy you are~sl:0:1.42~and how much I miss you.~sl:0~No one knows how to handle it.
+72909	Man, I always got time for you, you know that.
+72910	Manatee's Rest.
+72911	A'ight, for sure, dog.
+72912	Forgot about me already.
+72913	Okay, that's cool. Whenever you want to go...
+72914	Yeah, okay. Sounds good. If I get a second I'll try and call him.
+72915	Raul didn't tell you? Shit. If he's hasn't filled you in, I'm not gonna. But anyway, well done.
+72916	Yeah, I dunno.
+72917	There's a reason he never tells us the price to our face.
+72918	Other than he's insanely rich? Not that much.
+72919	Where?
+72920	Yeah, I knew you couldn't resist.
+72921	~sl:0:1~Okay...~sl:0.46:3.22~But if I do find any cash laying around, I'm gonna buck you.
+72922	Uh, too old for what? Speak for yourself. I've barely even hit my prime and you... you still got a little y'know, swag.
+72923	Hey, I meant to hit you up. Shit's just been, uh...
+72924	She sounds nice.
+72925	Alright, man. Keep us posted.
+72926	A mother knows. Where are you?
+72927	A'ight, a'ight, I'm let 'em know. We gon' figure it out.
+72928	Alright. Alright. You're killing me right now. It's like you must be doing everything you can to not sign this pardon.
+72929	If you say so. But what's his idea of a gift, anyway? It's not gonna be no freaky shit or nothin', is it?
+72930	~sl:0:1.58~Yeah-yeah-yeah, you're paid up, we're good to go.~sl:0.12:1.42~Come in and sign whenever you want,~sl:0~but when you do things are gonna move real fast.
+72931	Andrea, hey. Me and Lu are getting kinda ansty over here.
+72932	Yo, Lucia... we're planning something pretty big over in Ambrosia. Ever heard of it?
+72933	If it doesn't, you can always go back to bottling shit up until you explode.
+72934	Hey, it's Santino from guest services.
+72935	~sl:0:3.09~Nah, for real, listen man, get the fuck up out of there, man, if you need to.~sl:0.13:2.56~I'mma tell Boobie not to hit y'all up any more type business, feel me?
+72936	~t~~sl:0:2.77~In Spanish: Listen. Just calling to say good job with the jewelry.~sl:0~Profitable work, huh?
+72937	Cool, yeah I-
+72938	~sl:0.99~You're just giving life advice now?
+72939	J-Dog, J-Dog, come in. We got an emergency!
+72940	Makes sense. Like a subscription.
+72941	~sl:0:1.75~Yeah, okay.~sl:0.27:1.74~Let's give him a couple of days,~sl:0.07:2.34~then we can think about going up there and uh,~sl:0.07~teachin' him not to leave us on read.
+72942	No, uh... no! No it's a different kind of lawyer. He thinks he can help us.
+72943	~sl:0:1.21~Fuck, Lu.~sl:0.46:4.72~I hear you, I do. It's just a lot.~sl:0.36~But yeah... I don't know if I have that family life in me right now. I'm sorry.
+72944	~sl:0:2.42~Only thing is if we want more money in that savings account.~sl:0.36~Once we get this deal, there's gonna be a whole lot of eyes on us.
+72945	Jason... I didn't think I was gonna hear from you again.
+72946	That's one way to look at it.
+72947	Maybe Italian, or like, Eastern European looking?
+72948	Look, Lu, now's not a good time. That's what we said.
+72949	~sl:0:3.22~Yeah, yeah, just gotta do a couple more things for him then we're all good.~sl:0.38~Thanks for that too.
+72950	Turns out they ain't too far from here. Heard they got a lab set up right on Ninth Avenue.
+72951	~sl:0:1.98~I need you. I'm meeting Arnold,~sl:0:3.87~my contact for all those little runs Donnie's been making,~sl:0.42~the guy who brokered that Kingfisher deal.
+72952	Let's go there soon, then.
+72953	~sl:0:2.21~What? Wha-what do you mean “I'm right”, huh?~sl:0.23:1.46~What do you mean “You're sorry”?~sl:0~Are you fuckin' hallucinating having some sense, right now?
+72954	Sorry about that. Erm, so uh, did Cal talk to you?
+72955	Bilge Co! That's huge! It's like a worldwide shipping corporation, that must be worth billions.
+72956	This is the voicemail of Andrés de León. Andrés can't get to the phone right now.
+72957	Exec protection. Sure thing. Done it before.
+72958	Good news all around.
+72959	I got to handle a couple things, I'll let you know when I'm ready.
+72960	Anything you find you still bring to me for the usual finder's fee.
+72961	You know, a couple guys who made it out are swearing up and down that it was los Perros Malos guys that raided them.
+72962	Heh, I love that. Honestly, I haven't heard from KG in while, he's gone all absent father on me.
+72963	Thanks, love you.
+72964	Hey. I know, tía... I just needed to know, has anyone been in touch? Have they been asking about me?
+72965	I texted D. No place yet, but he's working on it.
+72966	Maybe they just have really good customer service.
+72967	Just have 'em mailed over to KGs house, but mentioning the US postal system triggered Raul.
+72968	I dunno, but something weird is going on. I hope she's okay.
+72969	You're Mr. Silver Fox! Oh my God, is this my invite to your yacht party?
+72970	~sl:0:2.53~Girl, listen, after we dropped that new track,~sl:0:1.66~we had to get the fuck up out of there.~sl:0.14~Ain't no way we was finna hang around, after all that drama with PLY.
+72971	~sl:0:3.91~No, it's not cool. Donnie didn't tell you what he's doin'? Huh?~sl:0.38:4.04~Get over here now. We got to deal with this shit once and for all,~sl:0:2.5~and... bring your sidearm.
+72972	Hey, this is Selina, remember me? Of course you do. You robbed the fuck outta those assholes... so sneaky!
+72973	Just remember to hit me on BuckMe for the labor.
+72974	When shit goes left, we know exactly where to go, and exactly what to do.
+72975	~sl:0:1.63~We just need to wait for the right night,~sl:0~but I'm telling you, this is our way out of Starlet.
+72976	~sl:0:0.78~Thanks, Cal.~sl:0.55~I hope we can see you again when this is over.
+72977	Yeah, it's in Watson Bay. It's a nice spot.
+72978	Uh, blow it up?
+72979	~sl:4.79~Dude.
+72980	You'll have the money soon.
+72981	There are nice spots in Vice City.
+72982	The standard approach. Shoving it all down and hoping it goes away.
+72983	~sl:0:1.0~I think we should do it.
+72984	Whoa. Really?
+72985	Alright, good shit, see ya round, man.
+72986	So much loot we got here. The more we can take to my appraiser, the better.
+72987	I don't even know who the fuck you is, ho!
+72988	You've reached Kenton at Island Dreams Charter,
+72989	~sl:0:4.63~Now, these guys I know got a whole heap of shit.~sl:0.18~Gonna text you the intel.
+72990	~sl:0:0.74~Same.~sl:0.02:2.07~Okay, so I just grabbed some stuff that should fit her~sl:0:1.01~and brought it to work with me.~sl:0~Can you come pick them up here?
+72991	Hey, give the people what they want.
+72992	He missed this.
+72993	Lu, oh my God. Guess what.
+72994	They're really valuable?
+72995	Uh. I think we're doing okay.
+72996	Valentia with Fuentes. Yeah, I saw that.
+72997	~sl:0:3.35~Gonna text you a few spots you might wanna check out...~sl:0~Y'know, just in case.
+72998	Yeah... we can try. I'll see you back at the hotel.
+72999	~sl:0:2.21~Nah, just checking in on you, man.~sl:0.43:1.71~Between Brian and the Kingfishers, you know,~sl:0~just wanted to know you were good.
+73000	Look at us, all responsible.
+73001	Uh, okay. That's great, Cal. Thanks.
+73002	He said you knew a guy...
+73003	~sl:0:1.42~Bah-bah-bah. Details.~sl:0:4.11~It's sitting in the parking lot of the Hathaway Apartments in Ocean Beach.~sl:0~On Shore Drive and Seaview Boulevard.
+73004	You bought a house?
+73005	He wants me to do something. He better not film me again.
+73006	I know. Me too.
+73007	I got both of you on the line? I wanna make sure I'm speaking to both of you.
+73008	~sl:0:0.9~Jason.
+73009	I'm waiting.
+73010	'Ey. 'Ey, look, all that info y'all found done paid off. This Kitty Litter shit?
+73011	~sl:1.23:0.82~You sure?~sl:0.77:3.1~Look, I know you'll say it ain't none of my business,~sl:0.06~and I love you both, but he's been kicking it solo
+73012	I hope we don't see any of those guys your buddy Dunk was talking about.
+73013	Okay, I'm definitely listening.
+73014	Okay, wait. How did you buy it? With that Cellerica shit?
+73015	Alright, darlin', how you doing? Good to see ya.
+73016	Yeah, yeah, all good. There was no one home, so I just left it in the yard.
+73017	~sl:0:2.69~Lu, tell me you didn't leave for Gellhorn without me.
+73018	Nope. Nothing...
+73019	Think they'll be worth something?
+73020	More surveillance? At least he's being cautious. When we go at these guys, we need to know exactly what we're doing.
+73021	Hey Nate, what's going on?
+73022	A nigga so famous, I can't even use the public toilet
+73023	What they doing with it again?
+73024	Okay, Ma. Okay.
+73025	Come on then! I'll whack that chin round the back of your nut!
+73026	It's on, baby.
+73027	You need me at the M-
+73028	I mean... how much could it be?
+73029	Ha. Sure...
+73030	Sure. This is a big step for you two.
+73031	Around where? Not here, I don't see you...
+73032	Oh. A new one?
+73033	You! You bastard!
+73034	Eh, no, no, no, no! Of course not. Arriverderci, Lucia, good luck.
+73035	Hm. That sucks.
+73036	Oh, you fucked up calling me back.
+73037	I swear to god I'll come find you and air that bitch all the way out!
+73038	Always. Roll through whenever you want. I'll be here.
+73039	Got it. Thanks.
+73040	~sl:0:1.66~Yeah, it's taken care of.~sl:0.68:1.71~Just I realized,~sl:0~we're out here busting our asses and you haven't told us our end yet.
+73041	~sl:0:4.4~Well, we've received reports of a location in Port Gellhorn~sl:0:2.56~that appears to be connected to the killings.~sl:0.25~An abandoned warehouse.
+73042	Yeah? Appreciate it. One less thing to worry about, y'know?
+73043	I'll see you soon, okay? Bye.
+73044	~t~In Spanish: Tommy's great. He drives everyone crazy, so naughty.
+73045	Sorry. Didn't mean to hang up on you.
+73046	Hey, I saw a pic of this insane looking spot, up on Mount Kalaga. Like... so peaceful. We should try and meditate together there.
+73047	Yeah. Crime-Max. 500 bucks and no ads.
+73048	Nah, I'm with you. Whatever they need.
+73049	Yup, he says it's kind of cop town, though, so... And there's this biker gang...
+73050	Girl power in this bitch!
+73051	Don't worry I'm out doing shit you will never do in your life. You can't even imagine it, so don't try. Ciao.
+73052	Don't call me that.
+73053	Thanks, Cal.
+73054	Now we got a plan at least.
+73055	~sl:0:2.24~When they're loaded up? Pssh...~sl:0.04:3.29~You might as well be robbing fucking corner stores, my friend.~sl:0.16:2.79~Small fry. That's not for you, right?
+73056	Yeah, okay, you're probably right.
+73057	~sl:0:2.87~Trust me, Lu, these con guys don't like getting found out.~sl:0.15~If he cuts and runs, we'll never find him... or the statue again.
+73058	~sl:0:1.86~Ay, Mami, I'm so busy.~sl:0:2.14~Uh, maybe I can come visit you in a bit?
+73059	~sl:0:3.23~In Italian: I thought I wanted peace, but Holy Madonna.~sl:0.14:4.35~This shit is drivin' me fucking crazy, I can't. I can't.~sl:0.05~We're all just staring at each other.
+73060	Look at this... we got a garage on Ocean Beach. Valentina hooked us up.
+73061	~sl:2.33:1.39~No way, what?~sl:0.31~Where- where'd you meet this fuckin' guy? Ajax?
+73062	~sl:0:2.14~Yeah, I don't remember saying any of that, but...~sl:0.43:0.81~you gotta admit...~sl:0.44:2.19~the two of us, what we've accomplished...~sl:0~it's not a small fucking feat.
+73063	What's up? You get the money?
+73064	You know we could always try and work on things, try and get back what we had. But that's where I'm at.
+73065	Hm... You would know, I guess. Who's Jordy?
+73066	~sl:0:5.78~Aw, yeah, nah. I'm working on it. Doctors, you know.~sl:0.23~It's all appointments, and schedules, and like official business stuff.
+73067	~sl:0:3.9~Uh, the plan's on a need-to-know-basis until I figure it out...~sl:0.71:3.63~There's some shit we gotta do in the meantime anyway, like find a ride.~sl:0.37~We need somethin' special for this one.
+73068	Andy, I'm sorry. Things got really bad. I'll explain everything when I can, I promise.
+73069	Or like, on airplane mode or some shit.
+73070	Swag?
+73071	Hey-hey-hey! I wanted to give you guys a little something, you know, as a thank you for all hard work.
+73072	~sl:3.32:6.91~Look, if you're not in it... all the way... then yeah, maybe we would be better off.~sl:0.14~But that's not... that's not what we want.
+73073	I knew you'd understand.
+73074	Fecal minutes?
+73075	This is Brian Heder. If you're gonna leave a message give me your name and number first and keep it short.
+73076	Thanks for everything.
+73077	Yeah. Some list of addresses. Maybe deliveries? Could be a lead.
+73078	Bye, Cal.
+73079	Any. Time. No crack round the baby, I promise.
+73080	Well, you've asked so politely, how can I say no?
+73081	~sl:0:4.26~If you'd like the room serviced, I can send Danny in right away.~sl:0.25~Take advantage of y'all being out.
+73082	Woah, hold on, shit, speak of devil! I got KG on the other line. Let's talk later!
+73083	Okay, what's this for? You need me to come over now?
+73084	No. He said if we wanna make more we should invest.
+73085	See ya, BB!
+73086	~sl:0:4.17~Yeah. Well. For some kinds of work, being hard to track down?~sl:0~This is a transferrable skill. Very good on the resume.
+73087	~sl:0:1.64~Yeah, that's... that's great, man.~sl:1.14:2.69~So, we finally met Raul. He's uh...~sl:0.32~we can trust him, right?
+73088	Hey, Wyman, how was that Transgressor I found for you?
+73089	Oh shit. Are you for real?
+73090	Nope, still breathing. Actually, things are pretty good.
+73091	And this is my problem because...
+73092	So he's still alive.
+73093	Whoa, is everything okay? Do you need money?
+73094	~sl:0:1.62~I mean, I'm happy to fish-fluence, but...~sl:0.41~you just calling me to tell me how great I am?
+73095	~sl:0:2.62~That was Dunk. There's some guys in town,~sl:0.2~sounds like they're looking for us.
+73096	~sl:0:3.77~Man, shut the fuck up about your anxiety, we all got anxiety, bitch!~sl:0~You don't see me fuckin' using a robot to rob old people.
+73097	They're still gonna be looking for us, aren't they?
+73098	I saw the stuff on the news with you and Jason... I don't wanna say I told you so, but... girl.
+73099	This is Selina by the way... you lit that shit up for real...
+73100	What, like less hookers? What are you talking about?
+73101	~sl:0:1.89~Hey, titi. Quick question.~sl:0.24:3.26~You haven't seen any strange men near the house, have you?
+73102	Listen, not right now, bro. I'm busy.

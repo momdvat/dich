@@ -1,0 +1,314 @@
+# GTA6 VIET HOA | phan story_p0545 | 306 dong | id 173036-173341
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 306 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0545_ban_dich.tsv
+# --- nhom 0xf5023e13dc43dfaa ---
+173036	~sl:0:1.51~What the fuck is a Sipster?~sl:0.65:1.91~And what the fuck is a matcha latte?~sl:0.26:1.72~Man, we used to sell crack here!~sl:0.59:0.79~Man...
+173037	Who doesn't like free Wi-Fi?
+173038	~sl:0:1.46~You did good, young blood.~sl:0.37:2.56~Real good. You alright with me.~sl:0.45~I'mma catch yo' ass on the motherfuckin' flip side.
+173039	~sl:0:3.22~Hello, bitches! Can I get a latte? Or a napkin?~sl:0.03~This a drive-by on foot. One mo' 'gen!
+173040	~sl:1.24:2.18~I can't stand these motherfuckin' Sipsters...~sl:0.33:1.43~Sipster this, Sipster that...~sl:0.14~Sip on this dick!
+173041	You hear me talking to you? Come here!
+173042	~sl:0:2.02~Them bitches over there at Sipster?~tone~ [laugh] ~tone~~sl:0.02:1.58~They really think shit ain't sweet over here,~sl:0.32~like I ain't in the land of the killers.
+173043	~sl:0:3.21~Yeah, we re-establishing this business to the natural order,~tone~ [laugh] ~tone~~sl:0.19~with the Hitman on top!
+173044	You better chill now. Don't get this fuckin' shit twisted out here.
+173045	Woo! Goddamn! Did you see they faces? I'm surprised we ain't smell no shit, 'cause I know they pants was full of it...
+173046	Ay! Put it up! We ain't come here to do all that!
+173047	Whoa! Young blood, put the piece away! We ain't doin' all that today!
+173048	Ooh shit, you scaring me! Hell yeah, we'll knock all this shit over, keep playing!
+173049	Free Wi-Fi, huh? You know the password?
+173050	~sl:0:2.24~I think it's time we slide up on them motherfucking Sipsters,~sl:0.01:0.92~you hear what I'm saying?~sl:0.13:2.22~Put them motherfuckers in a six pack.~tone~ [laugh] ~tone~
+173051	I don't care how good that motherfuckin' coffee is.
+173052	Young blood! Get over here!
+173053	~sl:0:3.22~But I don't never put in my real email or sign up to receive special offers,~sl:0.07~and weekly updates, and you know why? Because I'm a real nigga, G!
+173054	~sl:0:2.64~Yeah, alright. Time to regulate in this motherfucker.~sl:0.21:1.64~Yeah, and we slap 'em around a lil' bit.~sl:0.1~Show 'em how we do things around here.
+173055	Get yo' cave monkey ass off my block before you get swiss cheesed up!
+173056	What- hey. Hey!
+173057	Look, if I need back up again, I'mma holler at you. Go get you a ho or somethin'... cool down...
+173058	Fine, fine! But you either with us, or against us! Next time I see you, I'm slappin' you into a coma!
+173059	~sl:0:2.72~Shit... If I was in there I'd be like pow!~sl:0.44:2.3~None of you motherfuckers gonna make it. Quit, nigga!~sl:0.26:0.75~Shoot...~sl:0.38:1.39~I ain't going up in there...~sl:0.46~Nah...
+173060	~sl:0:4.09~Yeah, I be using the Wi-Fi sometimes. Bitch-ass nigga. ~tone~ [laugh] ~tone~~sl:0.64~You got that right!
+173061	Chill out, man... have a cortado...
+173062	Scram now... we can't be seen together 'til the heat dies down, damn! I gotta hold yo' hand through this shit?
+173063	Yeah, honk at me! Go ahead! I look like I give a fuck?
+173064	I said yeah, this is Hitman Gang!
+173065	~sl:0:2.66~Man, I thought I'd never have to up the score on a coffee shop,~sl:0.14~but Sipster? They gotta die.
+173066	Get yo' hardheaded ass over here right now!
+173067	Shit, come on, now... I ain't got all day!
+173068	~sl:0:2.95~Oh, you done lost yo' everloving mind, motherfucker...~sl:0.28~Listen here, young blood, you got this shit fucked up...
+173069	I said, I do not care where they source the bitch ass beans from or how free and fast the fucking Wi-Fi is.
+# --- nhom 0x005c165c7e36eb6d ---
+173070	Fuck no! How 'bout that?
+173071	Have some more.
+173072	Hey, this music sucks. Cut it off, will ya?
+173073	You need to move. I can't open the door.
+173074	Goddamn! Are your fuckin' eyes closed or what?
+173075	You're part of the fuckin' problem...
+173076	Hoo.... You good?
+173077	Goddamn junkies...
+173078	Could use a little help over here!
+173079	Time to embrace the suck, kid!
+173080	Fuckin' stop!
+173081	Hey! Whoa! Take it easy!
+173082	Oh, you'll get yours, asshole!
+173083	Hey, can we go?
+173084	Knock it off. You're gonna piss off the wrong person.
+173085	Ahh... anyone you hit round here's probably with the fuckin' Kolts anyway.
+173086	It's okay... I knew 'em... asshole...
+173087	Bravo zulu, kid!
+173088	You serious? This isn't gonna work, dumbass...
+173089	You gonna get some wheels or what?
+173090	Fuckin'... aw...
+173091	Here. You need this more than I do.
+173092	Get outta here before you piss me off...
+173093	Leave me the fuck alone, will ya?
+173094	Try that bullshit with someone else. I'm outta here.
+173095	What're you doin'? Get off the damn phone. Christ.
+173096	How am I gonna get outta this...
+173097	Just do whatever you're gonna fuckin' do...
+173098	Hm. Is that all you've got?
+173099	That's it! That's it! We got 'em!
+173100	Again? The fuck're you doin'? Let's go!
+173101	Hey! Wrong way! C'mon!
+173102	I'm pinned, goddamn it!
+173103	Hey! I said stop the car!
+173104	I'm hit! Fuck!
+173105	Get 'em kid!
+173106	Thanks for nothin'!
+173107	Go get the piece of shit!
+173108	I'll kill you! I'll fuckin' kill you!
+173109	Yeah, I guess we can walk from here.
+173110	The hell're you doin'?! Put the top back on! I'm soaked!
+173111	C'mon. Get us a ride or I'm doin this alone...
+173112	The hell're you firin' for?
+173113	What, huh? You got me! Now what?
+173114	Fuck... son of a bitch...
+173115	Nah. I'm not getting in that...
+173116	Don't get tired on me, kid!
+173117	Argh, motherfucker!
+173118	Jesus. How're you gettin' around in this thing?
+173119	Hey! Get back in the car! Let's go!
+173120	Fuckin' do it!
+173121	Uh-huh. I'll be sure to remember you...
+173122	Argh! Pussy.
+173123	I'm the wrong guy, motherfucker!
+173124	C'mon! Get back in the car!
+173125	You think I'm scared?
+173126	Recognize me?
+173127	Another asshole... keep driving...
+173128	My fuckin' luck.
+173129	You know we're goin' the wrong way, right?
+173130	You're not one of those MyWays assholes are you?
+173131	Where am I supposed to sit?
+173132	Like I was sayin'...
+173133	Real good. Real fuckin' good.
+173134	We're still in their sights!
+173135	Junkie asshole!
+173136	You're a real piece of shit, you know that?
+173137	Ooh! They brought the big guns!
+173138	Gonna have to hit me harder than that.
+173139	I look like I got all the time in the world?
+173140	Would you stay on the road?
+173141	What's goin' on? Let's go.
+173142	Let's get some music goin', huh? It's too quiet.
+173143	You do know how to drive, right?
+173144	This place is fallin' apart...
+173145	Fuckin' pillheads...
+173146	Let's go!!
+173147	Hey, the hell you doin'?
+173148	It's just up ahead.
+173149	Need this?
+173150	What're we stoppin' for? C'mon.
+173151	Ahh... son of a bitch...
+173152	Okay, slow down. Goddamn.
+173153	Can you drive like a normal fuckin' person?
+173154	Mngh... C'mon!
+173155	Didn't need that anyway...
+173156	Ugh. The last fuckin' thing we need.
+173157	Can you lay off the horn?!
+173158	Don't do that shit with me in the car!
+173159	C'mon! On me!
+173160	This fuckin' place...
+173161	Slow down. You tryin' to get us pulled over?
+173162	Mm. Felt that in my back.
+173163	Hey, you're gonna get us killed!
+173164	You better not be gettin' us into any more shit...
+173165	Gonna take one more of you with me!
+173166	Fuck it. I'm done. I can find another way there.
+173167	Fuck you, you piece of shit!
+173168	Fuck! I lost 'em!
+173169	Don't worry about the cops!
+173170	Aw... shit... c'mon...
+173171	Fuck! Hang on, kid!
+173172	You better hope I don't fuckin' see you again!
+173173	Whatever. You ain't worth another second.
+173174	Let's stop dancin' around. What's it gonna be, huh?
+173175	C'mon. Speed up, huh?
+173176	Err... get the fuck off!
+173177	Mm. Good song.
+173178	Fuck this. Go be someone else's problem.
+173179	Okay! You got me!
+173180	Wrong fuckin' guy!
+173181	You or me, and it's not me!
+173182	Runnin' outta ammo!
+173183	Back for more, asshole?
+173184	Guess who's fucking back!
+173185	Enough. I'm done! I'm done. Christ. And I thought I was crazy.
+173186	I need a pick me up if you got it!
+173187	I hate this station. How 'bout somethin' else?
+173188	Okay... Stay with me, kid!
+173189	Shit, we're takin' fire!
+173190	Yeah, you ain't gonna intimidate me. I'm out.
+173191	Alright! We lost 'em.
+173192	Oscar Mike!
+173193	Hey, the hell you doin'? Where are we?
+173194	Medic... Medic!
+173195	See you in... hell...
+173196	How 'bout crack a window if you're gonna smoke, huh?
+173197	Alright, kid. I'm done. Stop the car.
+173198	Mm... fuck! Guess this is it...
+173199	Well... guess that one'll do...
+173200	Would you stop already?
+173201	Mm, fine. Piece of shit...
+173202	Let's not do this again, huh?
+173203	That's someone's dinner...
+173204	What're you doin'? Get back in here?
+173205	Give it some gas. Let's go.
+173206	Shit, cops inbound!
+# --- nhom 0x9a090b77fa96400b ---
+173207	~tone~ [laughs] ~tone~Hey, man, don't yuck my yum...
+173208	Hey, my man Danny drives stick, and he drives stick, you know what I'm saying?
+173209	~tone~ [laughs] ~tone~Aww, shit. He gotcha.
+173210	Jason, Lucia. Y'all into cars, ain't ya? Like Wyman here...
+173211	Jason. I bet you're a car guy like Wyman here.
+173212	Guilty as charged, hey, the two ain't unrelated.
+173213	So, you not into cars?
+173214	Hey, good point. Do you have a license, Danny?
+173215	Ehh, I drive stick. Does that count?
+173216	Hey! We was just talking about cars! What the hell?
+173217	I mean, I like cars but... I dunno if I wanna join that club.
+173218	Yeah. I could see you on a racetrack. You got that look in your eye like pedestrians oughta be scared...
+173219	Fuck! The hell are you doing? We was just being friendly!
+173220	C'mon. Stop messin' around, we're just shooting the shit here.
+173221	~sl:0:5.75~Ooh, I got an old permit to captain an LPG supertanker in a heavy fog,~sl:0.17~I figure that's gotta have me covered.
+173222	~tone~ [laughs] ~tone~You're welcome!
+173223	Shit, sounds legit to me...
+173224	~sl:0:1.21~It's a gray area.~sl:0.15:2.66~The lady at the DMV had some kinda breakdown~sl:0:1.97~and ate my renewal application.~sl:0.18~Now the law says technically that means it's in progress.
+173225	So how many turbochargers does my car have now?
+173226	Like Wyman? God I hope not.
+173227	You're out? Alright.
+173228	Yo, you're crazy, man.
+173229	Hmm, I dunno... Maybe four?
+173230	And spoil the surprise? Nah.
+173231	~sl:0:2.58~~tone~ [laughs] ~tone~The surprise? The surprise?~sl:0.09:2.86~Brother, I only thought about touching the gas~sl:0:2.42~and I was four hundred feet down the road.
+173232	'Ey chill, we're just talking here.
+173233	Nah. I've seen the way he looks at a tailpipe.
+173234	Well, see ya later.
+173235	I mean, Wyman, brother... you know I love you, but... you coulda told me...
+173236	Honestly surprised either of you have a license.
+173237	Yeah, this kinda life's just for a dedicated few.
+173238	~tone~ [laughs] ~tone~Yeah. Think I'll leave y'all to it.
+173239	Preach. Ladies love a six-speed, man.
+# --- nhom 0xdb90094452546702 ---
+173240	Hm. Fair. Not much else to do out here.
+173241	~sl:0:3.33~No shit. Me too. Down at Tucker's.~sl:0~My wife thinks I still work there.
+173242	~sl:0.22~Who is this asshole? 'Ey, so- someone snuck in!
+173243	~sl:0:1.95~Ahh, you know. She's pretty.~sl:0~I watch her on the screens, pass the time.
+173244	~sl:0:3.27~Huh. When I saw him he was wearing a hoodie, dark shades.~sl:0.36~Couldn't see his face.
+173245	Shit! Get some guys to the grow room!
+173246	Shit... Well, he pays good.
+173247	Yeah. He's always dressed like that.
+173248	Hey! Shit! Someone's fucking with the safe!
+173249	~sl:0:2.78~Sure I do. They're fuckin' good is what they are.~sl:0~I have one to start every shift.
+173250	Uh-huh. Jimmy almost shot him.
+173251	~sl:0:2.33~Aw, cool your titties, sweet cheeks...
+173252	You got legs, go check yourself.
+173253	"Why not?" Do you know what those things are?
+173254	Yeah. He was here the other week. Left his car.
+173255	Y- Okay, you are an insane person. You know that?
+173256	Yeah... 'Cept try one...
+173257	These things kinda creep you out?
+173258	~sl:0.48~Yeah...
+173259	He went into the grow room!
+173260	Dude. Really?
+173261	~sl:0.55~Brother... Do you know much they're worth?
+173262	Check the grow room!
+173263	~sl:0:1.25~Yup...
+173264	~sl:0:1.91~I heard he doesn't even live in Leonida.~sl:0.2:2.36~He just bought the farm online or something.~sl:0.1:1.38~Paid for this whole thing.~sl:0.33~Only showed up to empty the safe.
+173265	~sl:0:3.44~Ooh, it's strong, brother. I'm trippin' balls right now.~sl:0~Oh, you got titties and everything. They're beautiful.
+173266	Oh shit! Some asshole's opening the safe!
+173267	~sl:0:2.08~Hm, your wife should meet my husband,~sl:0:1.49~they can know nothin' together.~sl:1.87~Gotta go where the money is...
+173268	Try one what?
+173269	Well, I'll be damned... What's it like?
+173270	Yep. He's, like, a nineteen year old fat kid or something.
+173271	Aw, what the fuck! Someone's here!
+173272	Huh. You ever heard him speak?
+173273	You know if we got any more gallon bags in the back?
+173274	Uh, yeah. Why?
+173275	~sl:0:2.21~Come on. Ain't gotta be pretty.~sl:0~You're not pickin' daisies here.
+173276	Is Shanice working today?
+173277	You ever see the owner of this place?
+173278	Mushroom.
+173279	Yeah. Sounded kinda weird too.
+173280	~sl:0:2.61~Yeah... Probably some trust fund kid.~sl:0~They're all into this shit.
+173281	Hustle, hustle.
+173282	He's weird, right?
+173283	Dude, I don't fuckin' know. I used to farm fuckin' oranges.
+173284	Yeah. Just a kid.
+173285	Hm. Yeah...
+173286	Get her outta the grow room!
+173287	~sl:0:3.63~Yeah... They're like tiny earth-dicks.~sl:0.1~I don't like lookin' at 'em.
+173288	Oh fuck! Hey! Don't touch that! Shit, we need help!
+# --- nhom 0x097a68ecff7c4fd7 ---
+173289	What are you mad at me for? He was the fucking problem.
+173290	Fuck you, man, I'm trying to fix the problem here!
+173291	My bad, just looking for a beer...
+173292	Shut the fuck up! Jesus Christ!
+173293	Dumb fuckin' idea, dicksneeze! Put that shit away!
+173294	Hey! Bar's closed, walk out and keep walking!
+173295	Alright, alright, fuck!
+173296	Hey, good work, now hand it over.
+173297	Yeah, how's that going?
+173298	Fuck... Fuck it! I'm not trying to explain this shit to the PD! Let's go!
+173299	I'll check it out, you get this thing open!
+173300	Keep moving, you fucking hear me? A guy fell, that's all you saw!
+173301	Calm down. Go handle your fuck up...
+173302	Well, this is messy as shit...
+173303	Thanks for getting that, guys, I'll take it from here.
+173304	Alright, you wanna get involved, let's get involved...
+173305	Fuck it, forget the civilian, man! We gotta get this safe open!
+173306	Hey! Get the fuck away from the bike, dickstain!
+173307	Hey, check it out, who needs a combination when you got a crowbar...
+173308	Hey, is somebody out there?
+173309	Oh well, when you put it like that, fuck you.
+173310	They been sellin Boomshine outta that gas station hand over fist... Surprised the whole place hasn't blown up...
+173311	Hey, back the way you came! Before you go out that window too.
+173312	I know! He wouldn't fucking tell me!
+173313	Hey! We told you! You shoulda fuckin' listened!
+173314	C'mon, you motherfu-!
+173315	I think I might give this place a bad review.
+173316	Okay, guess I gotta shove it up your fuckin' ass!
+173317	Lock the door and help me out.
+173318	Nah, how about fuck you!
+173319	Alright, just stopping in for a drink, jeez...
+173320	Dude, did you get fuckin' lost on your way up? Whoa, who the fuck are you?
+173321	There. Got it. Who needs a fuckin' combination?
+173322	What's it look like? I bet that fucker's got a whole fuckin' stack in here...
+173323	Terrible service in this place, huh?
+173324	It's fuckin' wedged, okay? What are you, a fuckin' safe expert?
+173325	Shit, did that motherfucker bail on me? Where the hell is he?
+173326	~sl:0:1.97~You think he's gonna tell you now?~sl:0.94~Fuck, I'm coming up there.
+173327	The fuck is going on out there?
+173328	Shit, I dunno... maybe we should ask that guy for the combination, where is he by the way?
+173329	Just so you know, I didn't see a thing...
+173330	You wanna fuckin' die, dicksneeze?
+173331	You gotta wedge it in there!
+173332	Oh fuck! That man was my fuckin' brother, asshole!
+173333	Nah, I'm not convinced. Wanna try again?
+173334	Jeez... How the fuck did you get a vest? We should do fuckin' IQ tests...
+173335	You were supposed to get the combination!
+173336	Not sure what I saw, but it wasn't that.
+173337	Relax. You got enough problems already...
+173338	For the record. Didn't see anything.
+173339	There. Got it. Easy.
+173340	Fucking shit for brains.
+173341	Ohh, you are one stupid bitch!

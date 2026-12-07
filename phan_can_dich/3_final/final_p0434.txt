@@ -1,0 +1,256 @@
+# GTA6 VIET HOA | phan final_p0434 | 252 dong | id 346314-346567
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 252 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0434_ban_dich.tsv
+# --- nhom 0x5cc2b01908233324 ---
+346314	The horizontal speed of the camera when returning behind your character while driving a land or water vehicle.
+346315	Narrates on-screen text for most menus and UI.~n~~n~Only available in ~b~English~b~.
+346316	How quickly your ~b~camera~b~ reaches the highest speed when using ~INPUTGROUP_LOOK~ while aiming.
+346317	The vertical speed of the camera when returning behind your character while on foot.
+346318	Collections
+346319	Near View
+346320	The volume of the screen narrator.
+346321	Horizontal Follow Speed
+346322	Player Status Effects Intensity
+346323	Requires adaptive trigger resistance to be on
+346324	Follow Roll Speed
+346325	The size of the subtitles and closed captions.
+346326	The size of blips on the minimap.
+346327	Displays an arc when you aim a ~b~throwable item~b~.~n~~n~~b~Always On:~b~ Arc will always display.
+346328	Shows a persistent dot in the center of the screen that may aid with motion sickness.
+346329	Choose when to display upcoming directions above the minimap.~n~~n~On: Turn indicator will display on all roads.~n~~n~Highways: Turn indicator will display for upcoming turns on highways.~n~~n~Off: Turn indicator will never display.
+346330	Rotate
+346331	Far View
+346332	Account
+346333	The visibility of prompts when they are hidden behind your character.
+346334	Movement Speed
+346335	Displays a notification when a new stunt is discovered.
+346336	Terms of Service
+346337	Displays additional prompts on the HUD, commonly used for ~b~interactions~b~ and ~b~menus~b~.~n~~n~~b~Warning:~b~ Turning this off may make parts of the game more difficult to play.
+346338	Player Only
+346339	Sharpness
+346340	Prompt Visibility
+346341	Threat Indicators (Cops & Guards)
+346342	The sensitivity of the vertical ~b~camera~b~ speed when using ~INPUTGROUP_LOOK~ while aiming.
+346343	Allows you to calibrate HDR.
+346344	Mutes any licensed music.~n~~n~Captions will still display for music when turned on and licensed music is muted.
+346345	Choose when to display closed captions.~n~~n~~b~Environment:~b~ Displays text detailing ~b~environmental~b~ sounds only.
+346346	Interactive Colors
+346347	Applies a high contrast shader to allies.
+346348	Aim / Interact
+346349	Throwable Path
+346350	Throttle Down
+346351	Follow Delay (Passenger)
+346352	Kilograms
+346353	Pounds
+346354	The visibility of the reticle when it is hidden behind your character.
+346355	Relationship
+346356	Jump / Climb
+346357	The unit of measurement used for weight.
+346358	Map Updates
+346359	Choose the background for subtitles and closed captions.~n~~n~~b~Off:~b~ No background.
+346360	Safe Zone
+346361	Heat Indicators
+346362	Run
+346363	Movement
+346364	SFX
+346365	The size of subtitles and closed captions.
+346366	The horizontal speed of the camera when returning behind your character while underwater.
+346367	The language of the UI.
+346368	Horizontal Look Sensitivity (Mouse)
+346369	Grand Theft Auto
+346370	Displays visual effects to highlight ~b~vulnerable areas~b~ on targets when using combat focus.
+346371	Narration
+346372	Swimming
+346373	Color Adjustments
+346374	Look Behind
+346375	Camera Bob
+346376	Show Minimap in Vehicles
+346377	Tinnitus Reduction
+346378	Choose how to perform D-pad hold actions, such as using quick navigation ~INPUT_REVEAL_HUD~ or the radio ~INPUT_VEH_OPEN_VEHICLE_MENU~
+346379	Preview
+346380	Rear Brake / Reverse
+346381	Size
+346382	Choose the ~b~reeling~b~ controls when fishing.~n~~n~~b~Rotate:~b~ Rotate ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~ to reel in a fish.
+346383	The size of text, icons, and button prompts.~n~~n~~b~Small~b~ will affect some of the HUD but not menus.
+346384	Always Off
+346385	Show Minimap with Destinations
+346386	Subtitles
+346388	Complex
+346389	Loadout
+346390	Age restriction requirement not met.
+346391	Camera Preferences
+346392	Cinematic Kill Shot Frequency
+346393	Partner Menu
+346394	Horizontal Follow Speed (Driver)
+346395	Shows hit markers around the reticle when damaging targets.
+346396	Become a GTA+ member and gain access to a range of content for use in Jason and Lucia's story, including a unique vehicle, in-game store discounts, free vehicle services, and exclusive gameplay boosts.
+346397	Subscription Terms
+346398	Navigation
+346399	Lock-On Target Switch
+346400	Door Markers
+346401	Combat
+346402	Near view is available when cycling through camera distances.
+346403	Lock-On Time
+346404	Quality (4k)
+346405	Displays ammo for your equipped weapon on the HUD.
+346406	Horizontal Mouse Aim Sensitivity
+346407	Drives you automatically to your set destination. Auto Drive can be accessed when in ~b~cinematic camera~b~.~n~~n~Restricted: Auto Drive is only available in safe scenarios.~n~~n~Unrestricted: Auto Drive is available at all times including situations that are less safe, such as off-road which may cause collisions.
+346408	Pause Preview
+346409	Displays a notification when a new location or task is added.
+346410	Vertical Follow Speed (Passenger)
+346411	The volume of the controller speaker.
+346412	Displays the street name on the HUD when you enter a different street.
+346413	Bunnyhop
+346414	Choose when to display closed captions.~n~~n~On: Displays text detailing ~b~tone~b~, ~b~emotion~b~, and ~b~environmental~b~ sounds.~n~~n~Emotion: Displays text detailing ~b~tone~b~ and ~b~emotion~b~ only.~n~~n~Environment: Displays text detailing environmental sounds only.~n~~n~Off: Closed captions will never display.
+346415	Focus
+346416	WAiNK App
+346417	Vertical Follow Speed
+346418	Choose when to display upcoming directions on the HUD when in a vehicle.~n~~n~~b~Off:~b~ Turn indicators will never display.
+346419	How the weapon reticle is displayed on screen.~n~~n~~b~Complex:~b~ The reticle is unique between different weapon types.
+346420	Reticle Hit Markers
+346421	Projectile Arc
+346422	Media
+346423	Aiming
+346424	The size of the weapon reticle displayed on screen.
+346425	Comfort
+346426	Pause
+346427	24 Hour
+346428	Units of Measurement
+346429	Music
+346430	Screen Edge Awareness Effect
+346431	Shakes the camera in situations such as ~b~running~b~ or ~b~crashing a car~b~.
+346432	Controller
+346433	Shows a center dot at all times when unarmed. Weapon reticles will replace the center dot when armed.
+346434	Tones
+346435	Displays incoming and outgoing ~b~calls~b~, ~b~texts~b~, and ~b~app notifications~b~ on the HUD.~n~~n~~b~Warning:~b~ Turning this off may make parts of the game more difficult to play.
+346436	Story Only
+346437	On Health State Transition Only
+346438	Switches to cinematic views when you've been inactive for a while.
+346439	The size of the deadzone applied to the aircraft's roll. The camera will align to the horizon inside this deadzone.
+346440	Audio Descriptions Volume
+346441	Drives you automatically to your set destination. Auto Drive can only be enabled when in ~b~cinematic camera~b~.~n~~n~~b~Restricted:~b~ Only available in safe scenarios.
+346442	Land & Water Vehicles
+346443	Show Minimap on HUD Reveal
+346444	Criminal Profile
+346445	The size of in-world markers and blips on the compass.
+346446	Displays a notification when a challenge is completed.
+346447	Street Names
+346448	Choose when to display upcoming directions on the HUD when in a vehicle.~n~~n~~b~On:~b~ Turn indicators will display on all roads.
+346449	Normal
+346450	Threat Indicators
+346451	Occluded Reticle Visibility
+346452	Screen Narration Volume
+346453	The camera will follow an aircraft if it rolls.
+346454	Tritan
+346455	Inverts the vertical movement of ~INPUT_VEH_PLANE_PITCH_UD~ when controlling an aircraft.
+346456	Slow 3
+346457	Choose the state of the radio when entering a vehicle.~n~~n~The radio will adopt its last state for each vehicle.
+346458	Bell
+346459	Displays a marker on any interior or exterior door that can be opened.~n~~n~~b~Off:~b~ Door markers will never appear.
+346460	Shooting Assist
+346461	The speed of the camera when following an aircraft's roll.
+346462	Hold Delay
+346463	Choose when to display closed captions.~n~~n~~b~Non-Speech:~b~ Displays text detailing ~b~non-speech~b~ sounds only.
+346464	Underwater
+346465	Provides audio descriptions for cutscenes.~n~~n~Only available in ~b~English~b~.
+346466	Open Parachute
+346467	Movement Only
+346468	Plays the cop radio, phone, GPS, and some mini game audio through your controller speaker.~n~~n~Unavailable when using headphones.
+346469	Accelerate
+346470	Adjusts audio latency to match visuals when the two are out of sync.
+346471	Player & Vehicle Status
+346472	Vehicle Menu
+346473	The way ~INPUTGROUP_LOOK~ responds while aiming.~n~~n~~b~Aggressive:~b~ Aim responsiveness is always fast when using ~INPUTGROUP_LOOK~ and has less precision when partially pushed.
+346474	Adjusting the sharpness filter can improve the quality of how the game looks and reduce any issues with blurring.
+346475	The visibility of the reticle when a weapon is equipped and not aiming.
+346476	Allies Color
+346477	The brightness of the game. Higher brightness makes it easier to see in the dark but can make brighter screens seem saturated.
+346478	No Devices Detected
+346479	Cinematic
+346480	The vertical speed of the camera when returning behind your character while driving a land or water vehicle.
+346481	The default movement speed when using ~INPUTGROUP_MOVE~
+346482	Accessibility
+346483	Displays onboarding and relevant information on the HUD. Help text can be viewed in the ~b~Brief~b~.~n~~n~~b~Warning:~b~ Turning this off may make parts of the game more difficult to play.
+346484	Choose when the compass displays on the HUD.~n~~n~The compass can be used to support the minimap or as an alternate method of navigation.~n~~n~~b~Off:~b~ Compass will never display.
+346485	Solid
+346486	Choose whether the radio is on or off when you enter a vehicle.~n~~n~~b~Off:~b~ Turns the radio off when entering a vehicle.
+346487	Default Communication Device
+346488	Hold & Release
+346489	Displays notifications that track updates in the Progress menu, such as for ~b~collectibles~b~ and ~b~challenges~b~, and for newly discovered map locations and tasks.
+346490	Choose the direction of the camera when using ~INPUTGROUP_LOOK~ to look around.~n~~n~~b~Vertical:~b~ Push up to look down, and down to look up.
+346491	Displays a notification when a new animal is discovered.
+346492	Quick Navigation
+346493	Impulse Triggers Vibration
+346494	The volume of the cop scanner.
+346495	Displays indicators for ~b~cops~b~, ~b~guards~b~, and ~b~security~b~ that fill with color if they suspect you're nearby.
+346496	Displays help and suggestions after failing, being busted, or wanted.
+346497	When in a vehicle, displays a GPS route to your set destination.
+346498	Delays holds to avoid accidental presses.
+346499	Adjust the safe zone to fit your screen.
+346500	The max movement speed when using ~INPUTGROUP_MOVE~~n~~n~~b~Walk:~b~ Your max speed will be a walk when ~INPUTGROUP_MOVE~ is fully pushed.
+346502	Choose when the minimap displays on the HUD.~n~~n~~b~Dynamic:~b~ Minimap will display ~b~dynamically~b~ for gameplay purposes or when pressing ~INPUT_REVEAL_HUD~
+346503	Indicate Left
+346504	Choose whether the radio is on or off when you enter a vehicle.~n~~n~~b~Default:~b~ If the previous driver was listening to the radio, it will resume automatically.
+346505	Large
+346506	The max movement speed when using ~INPUTGROUP_MOVE~~n~~n~~b~Jog:~b~ Your max speed will be a brisk jog when ~INPUTGROUP_MOVE~ is fully pushed. Ease off the stick to move at slower speeds.
+346507	Jog
+346508	Audio
+346509	Displays the area name on the HUD when you cross an area boundary.
+346510	Displays a notification when scoring a basketball hoop for the first time at a new location.
+346511	Plays the cop scanner audio on the controller speaker.
+346512	Simplified Mini Games
+346513	Very Fast
+346514	Choose the state of the radio when entering a vehicle.~n~~n~Turns the radio on when entering a vehicle.
+346515	In-World Markers
+346516	Follow Roll
+346517	Choose your preference for aiming lock-on.~n~~n~~b~On:~b~ Aiming will always attempt to lock on to the nearest target.~n~~n~~b~Partial:~b~ Aiming will lock on to a target if it's near the reticle.~n~~n~~b~Off:~b~ Free aim only.
+346518	Applies a filter to the world that softens the output of bright lights without impacting the HUD.~n~~n~~b~Warning:~b~ This will affect how the game and scenes are presented.
+346519	Vibration & Haptics
+346520	4x
+346521	Performance
+346522	The way ~INPUTGROUP_LOOK~ responds while aiming.~n~~n~~b~Standard:~b~ Aim responsiveness is balanced between speed and precision.
+346523	How the weapon reticle is displayed on screen.~n~~n~~b~Simple:~b~ A dot with a ring that varies with accuracy.
+346524	Disable On Foot Flex
+346525	Credits
+346526	Adjust the overall transparency of the overheads for your player and horse.
+346527	Displays the flight path when you aim ~b~any item~b~ that can be thrown.~n~~n~~b~Default~b~~n~Flight path can be turned off or on with ~INPUT_ACCURATE_AIM~ while aiming. Path disabled by default~n~~n~~b~Inverse~b~~n~Flight path can be turned off or on with ~INPUT_ACCURATE_AIM~ while aiming. Path enabled by default.~n~~n~~b~Always On~b~~n~Flight path will always display.~n~~n~~b~Always Off~b~~n~Flight path will never display.
+346528	Any
+346529	Brightness Calibration
+346530	Help Text
+346531	Imperial
+346532	Animals
+346533	The screen narrator's voice.
+346534	Switch Shoulder
+346535	Quality
+346536	Maintain certain prompts on the screen-edge while the prompt's object is off-screen.
+346537	Choose the movement direction when using ~INPUTGROUP_MOVE~ on foot and in a vehicle.~n~~n~~b~Both:~b~ Push up to move backwards, and down to move forwards. Push left to move right, and right to move left.
+346538	Always: Compass always displays after pressing ~INPUT_REVEAL_HUD~~n~~n~Vehicle Only: Only displays after pressing ~INPUT_REVEAL_HUD~ in vehicles.~n~~n~Never: Compass never displays after pressing ~INPUT_REVEAL_HUD~
+346539	Targeting
+346540	Mono Audio
+346541	Keeps your aim locked on to a target before reverting to free aim.~n~~n~A longer lock-on time makes it easier to track ~b~moving targets~b~.
+346542	Reduced Vehicle Damage
+346543	Choose when to display closed captions.~n~~n~~b~On:~b~ Displays text detailing ~b~non-speech~b~ and ~b~environmental~b~ sounds.
+346544	Choose how to move faster with ~INPUT_SPRINT~ when using ~b~classic controls~b~.~n~~n~~b~Press:~b~ Press ~INPUT_SPRINT~ to run and hold or tap repeatedly to sprint.
+346545	Displays score updates near the reticle during activities, such as at shooting ranges.
+346546	Holster in Vehicle
+346547	Gameplay
+346548	Incoming Damage Indicators
+346549	Deadzone (Left Stick)
+346550	The intensity of screen effects for your character status, such as being low on ~b~health~b~ or ~b~stamina~b~.
+346551	The movement speed when using ~INPUTGROUP_MOVE~ during combat.~n~~n~Your default movement speed will override this setting if it's faster.~n~~n~~b~Run:~b~ Your max speed will be a run when ~INPUTGROUP_MOVE~ is fully pushed. Ease off the stick to move at slower speeds.
+346552	The intensity of screen edge effects that warn of ~b~cops~b~ and ~b~off-screen threats~b~.
+346553	Health Warning
+346554	The opacity of high contrast shaders.
+346555	Weapon Preview
+346556	Extra Fast
+346557	Progress Notifications
+346558	Displays the name of the character in subtitles and closed captions.
+346559	Height (All Vehicles)
+346560	Always
+346561	Undercarriage
+346562	Choose the direction of the camera when using ~INPUTGROUP_LOOK~ to look around.~n~~n~~b~Both:~b~ Push up to look down, and down to look up. Push left to look right, and right to look left.
+346563	Choose how to access your loadout.~n~~n~~b~Hold & Release:~b~ Hold and release ~INPUT_OPEN_WHEEL_MENU~ to open your loadout and press ~INPUT_OPEN_WHEEL_MENU~ again to close it.
+346564	Very Slow
+346565	Choose the ~b~reeling~b~ controls when fishing.~n~~n~~b~Pull:~b~ Pull ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~ to reel in a fish.
+346566	Maintains the vehicle at a ~b~reasonable speed~b~ for the road you're on when you hold ~INPUT_VEH_CAR_ACCELERATE~ to the resistance point.
+346567	Weight

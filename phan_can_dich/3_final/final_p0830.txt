@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan final_p0830 | 350 dong | id 451368-451717
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0830_ban_dich.tsv
+# --- nhom 0xcf012b6c1e367257 ---
+451368	You know I could sue you for invasion of privacy?
+451369	Tell my assistant... to cancel... my meetings...
+451370	Lady, this is a really bad look.
+451371	Can you move? I can't get water on this.
+451372	Shouldn't you be at a doctor or something? Jesus!
+451373	We're late. Let's keep it fashionable, come on.
+451374	I know you can do better!
+451375	Get away from us. Now!
+451376	I bet you're going to stay in there. I bet you're too scared to come out and talk. Mmhm... I don't think you're going anywhere.
+# --- nhom 0x54ed931769395677 ---
+451377	Don't Trust Halifax
+451378	Turn on
+451379	Evelyn was alerted.
+451380	Let Jason in
+451381	Search the antique store
+451382	Get inside through the ~o~window~s~
+451383	Trust Halifax
+451384	Find the statue
+451385	You abandoned the search.
+451386	Turn off
+451387	Get into ~o~Evelyn Andrews Antiques~s~
+451388	~b~Focus ~INPUT_SPECIAL_ABILITY~~b~ to highlight items of interest.
+451389	Search for the statue in ~o~Evelyn Andrews Antiques~s~
+451390	Archie
+451391	Let Lucia in
+451392	Search for Halifax in the ~o~motel~s~
+451393	The law was alerted.
+451394	Go to ~o~Jason~s~
+# --- nhom 0xdb19b42a51cb7f1f ---
+451395	You ready, brother?
+451396	Unknown Language: Don't let me die, brothers!
+451397	Unknown Language: No... fuck you!
+451398	Okay you die!
+451399	Yes, run. Run!
+451400	You can't win, my friend!
+451401	Block the exits!
+451402	He knows what he's doing... don't take chances!
+451403	One's here too!
+451404	Unknown Language: I thought this would be over by now.
+451405	Fuck! I can't get there!
+451406	Unknown Language: Agh! Fuck you!
+451407	Concentrate on that one!
+451408	Have anyone seen her?
+451409	Unknown Language: Agh! Man down!
+451410	Did we lose them? Anyone have visual?
+451411	I can't see them! I can't see them!
+451412	They are wearing body armor!
+451413	Don't let him escape!
+451414	Can anyone get up high?
+451415	Come on, come on, come on... D-don't, don't!
+451416	No! Get it together! Go harder!
+451417	Keep her out of cover!
+451418	Follow your training!
+451419	Aim over there!
+451420	Unknown Language: Good! Yes!
+451421	Shout if you see them.
+451422	Unknown Language: Eat shit!
+451423	Unknown Language: Here for you!
+451424	They were right... you are crazy, lady!
+451425	I think mine escaped! Do you have the other one?
+451426	Keep her busy!
+451427	Pick one and run!
+451428	No! No! I must... I will kill whoever did that!
+451429	I will bury all of you!
+451430	Unknown Language: I'm not scared... I'm... mngh...
+451431	You are dead!
+451432	You are out of options!
+451433	Let's end this already!
+451434	Where did they go? Are they gone?
+451435	Ow, fuck.
+451436	Unknown Language: Pathetic... Fucking pathetic...
+451437	I'm going to hurt you!
+451438	Urgh... Fucker!
+451439	Is he alone?
+451440	Got this one! Get the other motherfucker!
+451441	You are just delaying the inevitable.
+451442	Mngh... You surrender?
+451443	You will not survive the night! You are fucked!
+451444	Unknown Language: They will regret this!
+451445	Tackle her!
+# --- nhom 0xcd19d6a2b20f0afb ---
+451446	Try that shit wit' me, bitch!
+451447	No! Please stop!
+451448	I'mma let the professionals handle your bitch ass.
+451449	Okay, well, fuck you too, then!
+451450	Whatever, I'm not 'bout to play with you.
+451451	Say it now!
+451452	Where you think you going?
+451453	Bruh, you better stop acting a damn fool.
+451454	We up, bitch, and what?
+451455	Whatever, miss me wit' all that.
+451456	This ain't even all that deep to me.
+451457	Okay. So, um...
+451458	Damn, this shit ain't even mine
+451459	Um, you ain't know?
+451460	Eat my ass, ho'.
+451461	Um, hello? This the police? Yeah, you might wanna make your way over here, it's getting active.
+451462	Bitch, what's wrong with you?
+451463	Uh-huh, but stay over that way, though.
+451464	Don't make me use this shit on you.
+451465	Nah, get lost, bum.
+451466	I'ma fuck this bitch up, y'all!
+451467	This shit is dead, let's go y'all.
+451468	Please, I just wanna make it home to my family.
+451469	Whoa, you seriously cuttin' in here right now?
+451470	You clearly on my dick, pathetic ass. Mad 'cause you ain't me, and never gonna be me, and can't see me. Dusty ho'!
+451471	You done lost your ever-loving mind, motherfucker? Move!
+451472	Ooh, my bad.
+451473	Now what, ho'?
+451474	Walk away, please.
+451475	'Ey, that's my fucking car, you piece of shit!
+451476	Oh, you packing. Good for you.
+451477	Dusty ho'!
+451478	Uh, what the fuck? Nasty ho'.
+451479	Nah, I ain't jacking you. Bye!
+451480	Oh, nah, this motherfucker tripping.
+451481	Ew, I don't do meet and greets.
+451482	Oh, nah. I don't play 'bout them. What's up?
+451483	Just my fucking luck! What's your problem?
+451484	Bitch on her period, wanna be aggy, and shit.
+451485	Hol' up! What that is?
+451486	Get that piece of shit out the way!
+451487	Can you move around? Ew.
+451488	Ooh, you need to take care of that.
+451489	Go ahead and do something so I can air this bitch.
+451490	Yeah, pussy! I bet' not see you lil' ugly ass again!
+451491	Mm-hmm, you think you cute.
+451492	Yeah, yeah, yeah, whatever. I'm done wit' you.
+451493	Told you I ain't the one!
+451494	Get away from me, dickhead!
+451495	Ooh, you looked fucked off. You good?
+451496	I wouldn't do that, this about to get bloody.
+451497	Ew, weirdo.
+451498	You ain't got nowhere to be? Bum ass.
+451499	Look, move around now, before I put these paws on you!
+451500	Motherfucker, pick my phone up!
+451501	You really wanna get fucked up?
+451502	I need to get up outta here, you heard me?
+451503	Bitch, you think I won't bitch the shit outta you? Try me!
+451504	You ain't important enough for this.
+451505	You got some nerve, bitch!
+451506	You keep following me you better be prepared for somethin', 'cause I ain't no sucka!
+451507	Touch me again, ho', and you goin' get the dog shit beat outta you!
+451508	Don't do this, bitch, I ain't the one.
+451509	Motherfucker tried it!
+451510	Oh, nah, not while I'm here. Back off.
+451511	Oh, you pussy!
+451512	You deaf? Move, bitch!
+451513	Okay, you maybe can't hear me, but you goin' feel me!
+451514	Okay! You fly.
+451515	Police? I need some help.
+451516	Look, you don't want these problems!
+451517	Excuse you, you ain't got no manners?
+451518	Don't make me blow this bitch, you heard me?
+451519	Better put those eyes back in your fucking head.
+451520	Whoa, come on, now.
+451521	I said go on, now!
+451522	Move, bitch, you don't see me filming?
+451523	Hol' up, sis, I got you.
+451524	Not today, no way.
+451525	Hey, babes.
+451526	Ya mind?
+451527	What you doing? Get off me!
+451528	Go on, I ain't on that no more.
+451529	Move far, far away from us, bitch.
+451530	Ah, no, look what you did!
+451531	Fuck, that was close.
+451532	You really 'bout to make me call the cops on you, and I ain't even no rat like that.
+451533	Open your fucking ears, I'm talking to you.
+451534	Dumb bum ho'.
+451535	Hell yeah, 'bout time they got some act right, too.
+451536	Get off that damn car!
+451537	Who you think you talking to?
+451538	Oh, you on one fo' real, huh?
+451539	You got some real issues, you following me again?
+451540	You think a bitch ain't strapped?
+451541	Um, you're dismissed.
+451542	Whoa, fuck is your problem? Better put that shit down!
+451543	You ain't shit, bitch.
+451544	I get it, sis, protect yourself at all times!
+451545	Nah, nah, I promise you don't want these problems, ho'!
+451546	Bitch, you crazy.
+451547	Ooh, I like what I see.
+451548	Damn you bored, or something? Go get a life.
+451549	Can you come get this fool?
+451550	I thought we did this already?
+451551	Damn, damn, damn! Good luck.
+451552	'Ey, stop all that.
+451553	Ew, what a dickhead.
+451554	Yeah okay, you must got a guardian angel with you today, 'cause i'mma let that slide.
+451555	Bunch of bullshit.
+451556	Go on, now. We ain't selling no ass over here.
+451557	You said something to me?
+451558	Okay, dickhead, never mind!
+451559	Okay, that ride getting me wet fo' real.
+451560	How's the lighting?
+451561	Give me some space, damn.
+451562	I will let this bitch off, I swear!
+451563	What y'all got going on over here?
+451564	Just let us go, okay?
+451565	Uh-huh, you on some goofy shit. I'm sliding.
+451566	It's weirdos around, let's move...
+451567	Suck my dick, ho'!
+451568	Ooh, you cute.
+451569	Chill, homie, just chill.
+451570	You too pussy to set it off.
+451571	You think this shit funny, 'till I punch you in that big mouth!
+451572	'Ey, I get it. Stay dangerous.
+451573	This ain't the move, let's slide.
+451574	Yuck, fucking dweeb.
+451575	No hable English.
+451576	Wait till somebody treat you like that!
+451577	Whatever, ho', whatever.
+451578	Oh, thank you, thank you!
+451579	I'm serious. You shouldn't be here.
+451580	I won't tell you again, ho'.
+451581	Love that whip, sis. Boss bitch!
+451582	Nah, nah, nah, I ain't finna play wit' you.
+451583	Don't make me hurt you, bitch!
+451584	Well excuse the fuck outta me.
+451585	Move, I don't play 'bout mine!
+451586	You better not be following me, or you gonna get yourself fucked up...
+451587	Please, don't do this.
+451588	Chill, y'all, chill. Come on now.
+451589	Thought so, ho'.
+451590	You washed, ho'!
+451591	I ain't got time for this!
+451592	Yo, I don't play like that, bitch. Watch out!
+451593	Ho' ass, trick ass.
+451594	I'm done with this, I'm done with you!
+451595	Can't speak all of a sudden?
+451596	Can you leave me alone, please? Damn.
+451597	I don't know, hon.
+451598	You know what? I'm not 'bout to let you give me no damn headache.
+451599	Okay, let's go, 'cause this ain't it.
+451600	Ugh! I can't deal with this right now.
+451601	You better not lay another finger on me!
+451602	If you feeling froggy, fly, motherfucker!
+451603	Keep staring, I'll pull them eyes out yo' fuckin head.
+451604	Bitch, you better pick that up!
+451605	Leave us alone, this ain't what you want.
+451606	Nah, get the fuck out here now, so I can drag your ass!
+451607	Oh, you a pussy for real. Lucky my dude ain't here, he'd pack yo' bitch ass out.
+451608	Looking good, girl. Love, love, love.
+451609	Cops gonna fuck your ass up!
+451610	You fucking crazy? You coulda killed me!
+451611	What's the problem? Let's talk about it, babe.
+451612	Why you all over sis? Move around!
+451613	You irking me, I'm out.
+451614	Ha! I really got your heart, stay quiet.
+451615	Oh, bitch you got me all the way fucked up? What was that?
+451616	Wha- Bougie bitch!
+451617	I ain't no ho', I'm leaving!
+451618	Can't talk, boo.
+451619	I ain't running no more. You got me fucked up.
+451620	Thought so. Pipe down, stupid bitch!
+451621	Better back off. Last chance.
+451622	I don't give a fuck if you a man, I'll still whoop your ass!
+451623	I hate you, bitch!
+451624	Ooh, babe you giving.
+451625	What a lame.
+451626	Whoa! What the fuck you doing here? Get out!
+451627	Don't fuck wit' us!
+451628	Damn, you okay, babe?
+451629	Um, hello? Never seen a bad bitch?
+451630	Huh? You got me bent, ho', say that shit again.
+451631	Oh, you know how it is.
+451632	Oh, nah, we're out for real now.
+451633	Told you, ho'!
+451634	I'mma pack yo' ass out, you keep talking!
+451635	Move, stupid motherfucker!
+451636	Move! Damn.
+451637	Bitch, you must wanna get dragged!
+451638	Um, you need something?
+451639	Ooh, that car fire!
+451640	Come on, yo, I ain't done nothing to nobody!
+451641	Let's go, ho'!
+451642	Better not even look this way.
+451643	I can't even do this with you.
+451644	Uh-huh we not even finna play with you!
+451645	I should whoop yo' ass, look what you did!
+451646	Oh, so you just gonna ignore me, huh?
+451647	Um, you can't see us talking here?
+451648	You wanna see my titties? Would that help?
+451649	Okay, now I got that fire on me, better be cool.
+451650	Come on, now, get on!
+451651	Weak ass ho'.
+451652	Hey! Keep after us and you goin' get jumped, ho'!
+451653	You really wanna do this again?
+451654	Oh, nah, ho'. You must be out your fucking mind!
+451655	What you just standing there for? Wanna fight or something?
+451656	I'mma call the fucking laws, you keep acting up.
+451657	Get up off that man!
+451658	Whoa, you stinky bitch, fuck you too!
+451659	Look, now, I done told you.
+451660	Oh... what's up, babe?
+451661	You a real fucking weirdo.
+451662	I'mma go, I- I'mma just go.
+451663	Pop off, bitch!
+451664	Um, bye.
+451665	I know your busted ass ain't talking.
+451666	Ah, hell nah, you can't fucking hear?
+451667	Let's get the fuck away from here, please.
+451668	If you wanna do something, then do it!
+451669	So.
+451670	Not shit.
+451671	'Ey, 'ey, yo! Watch it!
+451672	Boy must never had no pussy, huh.
+451673	Shut yo' ho' ass up. Fuck you!
+451674	Get the fuck out the car, ho'! I'mma teach you a lesson.
+451675	I warned you, ho', you done?
+451676	Let's slide, yo.
+451677	What you smoking on? Get down from there!
+451678	You just finna stand your goofy ass there?
+451679	If I can smell your breath, you too fucking close. Back up. Back up!
+451680	Stand down, woe, I got you.
+451681	Shut yo' big-back, fat-ankle ass up, bitch.
+451682	We're leaving now, don't mind us.
+451683	Keep running, ho'!
+451684	Let's go, bitch. I ain't going like nothing!
+451685	Oh, hey, thank you.
+451686	I ain't bullshitting, don't touch me!
+451687	Won't be happy till you bust your ass, huh?
+451688	Be careful over there, you hear?
+451689	Oh, fuck let's go!
+451690	Um, what you finna do with that?
+451691	Oh, okay, I see you got that stick on you.
+# --- nhom 0x0c3ec9a926d7d073 ---
+451692	One move and you're dead!
+451693	You need to listen to me, bro, I'm about to go psycho mode!
+451694	You don't want to involve me, trust...
+451695	Do you know what a suplex is? 'Cause you're gonna learn if you keep followin' me.
+451696	Let's go! Get out here! I wanna see you throw a punch!
+451697	I'm serious! I know how to grapple!
+451698	Uh, oh! Uh, oh! What now?
+451699	Alright, you're in the middle of something... pardon me...
+451700	A fucking minivan? Unreal!
+451701	Huh... did I hallucinate that? Stupid brain damage...
+451702	You even know who I am?
+451703	Don't play that shit! I know you can hear me! I'm loud!
+451704	Yeah... you're lucky we ain't in a wrestlin' ring...
+451705	Die, ass face!
+451706	I don't care! This is my beater, anyway!
+451707	Get outta here! I mean it!
+451708	Fuck this, I'm not the average person... and I'm not scared of you!
+451709	Keep talkin'! I will staple that mouth shut, baby! Woo!
+451710	Hey, I love problems! What's yours?
+451711	You wanna get outta here? This place is a little too safe for my taste.
+451712	Fuck this! It's boring! If you're not gonna choke me out, then shut up!
+451713	Good. You almost learned I'm somethin' else...
+451714	Oh, yeah, keep staring! Lightning will strike!
+451715	Ha! Hey, doucher!
+451716	Pfft! You don't got the guts!
+451717	Whoa, you again? So wild!

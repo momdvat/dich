@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan final_p0351 | 350 dong | id 320025-320374
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0351_ban_dich.tsv
+# --- nhom 0x464d680849abc702 ---
+320025	Faded Gray
+320026	High Waist Training Leggings
+320027	Walnut & Ivory
+320028	Ocean Beach Graphic Sweatshirt
+320029	Pink-Black & Purple
+320030	Mud Club Cap
+320031	Parachute Bag
+320032	Shodi Cropped Tank
+320033	Henley T-Shirt
+320034	Suede & Net Sneakers
+320035	Chestnut Distressed
+320036	White & Black Velvet
+320037	Sundown Beach Tank
+320038	Akedo Bucket Hat
+320039	Hoxxoh Long Sleeve Top
+320040	America T-Shirt
+320041	Backless Halterneck Top
+320042	Long Sleeve Bra Top
+320043	Bath Towel
+320044	Confetti Crew Neck
+320045	Complete Tools T-Shirt
+320046	Baggy Trucker Jacket
+320047	Storm Gray Canvas
+320048	U.S.A.M. Graphic T-Shirt
+320049	Lilac & Brown
+320050	White Gold & Emerald Pavé
+320051	Kerosene Tuesday Cropped Tank
+320052	Gray Camo
+320053	Multicolor Abstract
+320054	Cream Lettuce Edge
+320055	Baddie Athletics T-Shirt
+320056	Zenith Sports T-Shirt
+320057	Loose Fit Utility Cargos
+320058	Hotring Sabre Sweatshirt
+320059	Dark Gray Denim
+320060	Tan Leather & Brown
+320061	Gold & Sapphire
+320062	Heat Bike Shorts
+320063	White & Black Logo
+320064	Slinger Apparel
+320065	Tristan Eaton Bomber Jacket
+320066	Cream & Pink
+320067	ZIP Pullover Hoodie
+320068	Center Seam Sneakers
+320069	Chestnut
+320070	White & Navy Striped
+320071	Tie Front Shrug
+320072	Dark Coral Lettuce Edge
+320073	Crowex Octane 'Elite'
+320074	Classic Cuban Chain
+320075	Dark Gray
+320076	Double Cutout Bodysuit
+320077	Dark Olive Camo & White
+320078	Cone Castle T-Shirt
+320079	Slab Slides
+320080	Orson Keele Track Jacket
+320081	Shabby Cuffed Sweatpants
+320082	Always Late Cap
+320083	Knee High Pony Hair Boots
+320084	Tortoiseshell & Black
+320085	Eris Basics Windbreaker
+320086	Navy & Red Bands
+320087	Distressed Dark Brown
+320088	Light Yellow Floral
+320089	Green Brushstroke Camo
+320090	Ivory & Black Stripes
+320091	Silver & Brown
+320092	Violet & Black
+320093	Bunch of Pussies T-Shirt
+320094	Cienfuegos 21 Jersey
+320095	Stained Denim Cutoffs
+320096	Stained Shirt
+320097	Dusty Pink & Blue
+320098	Vibrant Red & Black Stripe
+320099	Crochet Tank
+320100	Jersey Mini Skirt
+320101	Iridescent Green & Gold
+320102	Gray Camo Ripstop
+320103	Multicolor
+320104	Cyan
+320105	Stacha Bucket Hat
+320106	Peyote Print Crop Top
+320107	Pre-Loved Baggy Cargos
+320108	Blue, Teal & Yellow
+320109	Snake Graphic
+320110	Weathered Utility Pants
+320111	Island Dreams T-Shirt
+320112	Scared Shit Coveralls
+320113	247 Emblem Tank
+320114	Burnt Orange & Blue Lens
+320115	Double Track Baseball Jacket
+320116	Holey Sweatshirt
+320117	Black Acid Wash
+320118	Romper, Fishnets & High Tops
+320119	Navy & Red Hula Girl
+320120	Dark Brown Floral
+320121	Dark Blue Leather
+320122	Cyan Tiki Skull
+320123	Black & Beige Plaid
+320124	Worn Lazer Force Tank
+320125	Aquamarine & Fuchsia
+320126	Killtelligence T-Shirt
+320127	Almond & White
+320128	Dark Blue Viscose
+320129	Eris Basics Racerback Top
+320130	Bucket Hat
+320131	Motocross Chest Guard
+320132	Yoke Detail Shirt
+320133	Eris Rise Low Elite
+320134	Taupe Suede
+320135	Couture Criminali Tank
+320136	Long Sleeve Trucker Jacket
+320137	Maroon & Black
+320138	Aquamarine-Orange Ombré
+320139	Quarter Zip Tactical Shirt
+320140	Black, Gray & White
+320141	Heat Fitted Tank
+320142	Olive Digital Camo
+320143	Dark Snakeskin
+320144	Green & Brown Camo
+320145	Pre-Loved Slim Fit Jeans
+320146	Stained Off-White
+320147	Strapless Mini Dress
+320148	Sandstone & Cream
+320149	Eris Elite Regular Tank
+320150	Cushioned Mesh Runners
+320151	Olive Paisley
+320152	White Criss-Cross & Lime
+320153	Oversized Plaid Shirt
+320154	Wrap Shades
+320155	Bigness Slouch Beanie
+320156	Quarters Sweatshirt
+320157	Hinterland Flat Pocket Cargos
+# --- nhom 0xcac0e919f1fc1ca6 ---
+320158	Keep it goin', alright...
+320159	Oh man, yes!
+320160	This ends now! Hands in the air!
+320161	She's got something in her hand!
+320162	Confirmed, dispatch! We got a furry on our hands! Moving to engage!
+320163	Hey, c'mere, gimme some back up...
+320164	Just crushin' it out here!
+320165	You better cut the crap. I've got the best chokehold in the force, don't push it.
+320166	Um, hello? I'm talking to you!
+320167	Hey, you mind chattin' with me for a sec? Just wanna ask you a couple questions...
+320168	Yo, you gotta clear outta here...
+320169	C'mon, gimme a little space here...
+320170	You really want this much police attention?
+320171	Police! Don't move a muscle!
+320172	Paws up high, c'mon!
+320173	Hey! You can't be up there!
+320174	You need to drop that knife!
+320175	What's goin' on up there?
+320176	Whoa, your friend black out? Pretty lame. Unless something's up here.
+320177	Do what I tell you! Stop!
+320178	Last chance... stop the vehicle or we'll stop it for you!
+320179	What the hell? Sarge is gonna be so pissed!
+320180	Oh, what, can dish it but you can't take it? I don't think so. We're gonna resolve this, right now.
+320181	Shit... they're running! They're running!
+320182	Hey, you gotta put that away. Can't be filmin' cops, it makes us look bad...
+320183	Nah, I'm busy, okay? Call 911 if you need something...
+320184	Hey, drop it!
+320185	What's with that mask? You honestly look pretty dumb...
+320186	Oh, you are gonna get messed up for this!
+320187	People are just attracted to me...
+320188	Hey, I know I look good, but you can't follow a cop. I'm trying to do my job here...
+320189	You think you're gonna intimidate me? Psh, whatever. I got better shit to do...
+320190	C'mon, just talk to me! What's the worst thing that's ever happened from someone talking to a cop, huh?
+320191	Outta the vehicle, let's go!
+320192	Just gonna take a quick look, make sure you're not haulin' somethin' crazy, you know?
+320193	Choke on one!
+320194	Yo, hey, what are you doing? Stop!
+320195	Hey... you, it's you!
+320196	Okay, you got me with that one.
+320197	Hey, last chance! Leave or shit's gonna get ugly!
+320198	We might be too hot for one picture, nah, let's do it, let's do it...
+320199	Whoa, hey, c'mon, put that away...
+320200	Shock 'em, shock 'em!
+320201	What are you doing? You gotta move!
+320202	I'm a cop, idiot! You're done!
+320203	You move again, I shoot! You got that?
+320204	Damn, my pecs are poppin' in that, you gotta post it! And tag me! You have to tag me!
+320205	We got an officer down over here!
+320206	Alright now, just gimme those hands...
+320207	I'm not wasting my valuable energy on you... just move along!
+320208	Turn around, face me!
+320209	What, huh? What're you gonna do?
+320210	What the... hey! You can't be over there! You gotta go!
+320211	Clear a path...
+320212	Perp just hopped on a boat!
+320213	Lost visual! Lost visual!
+320214	You trying to get choked out here? Then go ahead, keep talking...
+320215	Hey, you gotta go, right now! And quit filming!
+320216	Confirmed, that's our suspect! Gimme some backup, dispatch!
+320217	Someone help me out over here! C'mon, hurry!
+320218	Police! Just what the hell's going on here?
+320219	I've got no clue...
+320220	Get those steps in...
+320221	Dispatch, I got some dummies here I'm bringin' in...
+320222	Hold up... what's your problem? I'm trying to do my job here!
+320223	Hey, quit messin' around and get outta here!
+320224	Okay, you messed up! Out! C'mon, go!
+320225	What the hell? That's police property!
+320226	Careful, watch that gun!
+320227	Yup, that's our perp! Moving in now!
+320228	Under the limit! You crushed it!
+320229	Nope, you act that like, you get arrested. That's how this works.
+320230	Move along, guys, c'mon, let's go...
+320231	C'mon, control him!
+320232	Damn it... I can't get to 'em!
+320233	The longer you hide, the worse things are gonna get!
+320234	Hm, okay! That works for me. You can run along, now...
+320235	You gotta stop the vehicle!
+320236	Psh, you think I care?
+320237	This is your last chance! Don't make me drag you out here!
+320238	Do I gotta deal with you?
+320239	I got you, you damn furry!
+320240	I got eyes on 'em too, dispatch. Might be who we're lookin' for...
+320241	Whoa, who are you, you can't be here!
+320242	You think you get to just walk away? Nah, you stay. I'm in charge here, you got that?
+320243	Hey! Got ya!
+320244	You better not hit and run...
+320245	Nah, not our perp, dispatch. Just some random loser...
+320246	Keep it moving, let's go, people...
+320247	It's him! Moving on him now, dispatch!
+320248	Knife! Watch that knife!
+320249	Hey, back it up!
+320250	Let's see what we got here...
+320251	Uh, 574, I got someone here acting kinda nuts... could be our perp, I'm gonna check it out...
+320252	You're thinkin' about running. Trust me, that's a bad idea...
+320253	Get out, right now!
+320254	Perp's taking the train!
+320255	Hey, quit resisting!
+320256	Dispatch, I'm gettin' shot at, but I don't know where it's coming from!
+320257	I'm about to hit you with this stun gun!
+320258	Hey, stop! Don't come this way!
+320259	What the... they got a shocker!
+320260	Next time, you're getting a chokehold and handcuffs. You can count on that.
+320261	Come on! We can't be droppin' the ball like this!
+320262	Uh, got me...
+320263	Alright, you stay safe out there!
+320264	Wait, wait, you can't kill a cop! It's really illegal!
+320265	Just come out into the open and you might make it out of this!
+320266	Hey! It's you! Freeze!
+320267	Perp's riding a bike!
+320268	Alright, I'm gonna have you keep your hands at your sides and raise one leg, okay?
+320269	This is going to get really bad for all of you if you don't come out now!
+320270	Dispatch, I might have a situation heating up over here. Gonna check it out...
+320271	You heard me! Do it!
+320272	You need to step back, alright?
+320273	Yo! Yo! I'm pinned down over here!
+320274	I'm done with you. I should be doing pull-ups in uniform for a viral video right now.
+320275	Dispatch... I gotta fall back... This perp's like a marathon runner or something...
+320276	Wait, stop, stop! I'm done, okay?
+320277	Yup, that's a match! I'm moving in!
+320278	Hey! You picked the wrong cop to mess with, buddy!
+320279	Whoa, hey, gotta turn your ride around, can't come this way!
+320280	Dispatch, let's be real, we're not finding anyone, okay? I'm callin' it...
+320281	Either cool it, or I pull out the cuffs, you got that?
+320282	Gotta move this vehicle outta here, let's go...
+320283	Perp's got a vehicle!
+320284	Don't be stupid! Hands up, now!
+320285	Nope, negative.
+320286	I've never bodyslammed an animal before but I'm not afraid to start!
+320287	No! Not a chance!
+320288	Everything's cool. Just stay right where you are...
+320289	You gotta let me live! I'm the best looking cop on the force!
+320290	Police! You all look super guilty so someone better start talking!
+320291	Ah, scratch that, dispatch! Not a match...
+320292	Whoa, wait, dispatch, hold on that, I still think this is our perp...
+320293	Dispatch, can you hit me with that vehicle description one more time?
+320294	Get this vehicle outta here, right now!
+320295	Yeah whatever... just quit causin' problems, or I'll really ruin your day...
+320296	Are you stupid or something? Get back!
+320297	It's getting heated. Am I gonna need to step in here?
+320298	Yo, buddy, mind helpin' me out? You know what's going on here?
+320299	Wait, wait, wait... what did you just say to me?
+320300	Dispatch, I got a furry vehicle here! I'm moving in!
+320301	Alright, buddy, move it, let's go...
+320302	Stop or I'm gonna start shooting!
+320303	Dispatch! I've got that animal in sight!
+320304	Agh, shit, calves are crampin'... I'm not built for running...
+320305	574, we need backup!
+320306	'Scuse me, hey... wanna tell me what's goin' on here today?
+320307	Everyone wants a pic with Officer Swol, let's do it!
+320308	You can pay it, contest it, or use it to wipe your ass, I just gotta meet my quota, you know?
+320309	Whoa, damn... are you okay?
+320310	Just gimme those hands, stop resisting!
+320311	Who's this weirdo?
+320312	You got off easy!
+320313	I get you wanna show that thing off, but you gotta put the gun away...
+320314	Just shut up!
+320315	Just stay right there, don't try anything cute on me...
+320316	574, scratch that, dispatch. All good...
+320317	Psh, weak...
+320318	Hey! That was a red light!
+320319	Dispatch, get some backup down here!
+320320	Okay, screw it, I'm not dealin' with this...
+320321	Wait, wait, dispatch, I really think this is our perp!
+320322	Time to give yourself up and come out with your hands in the air!
+320323	We're on it, dispatch...
+320324	C'mon, that's it, hope you know how to ride a bike, because you're done driving for a while. Let's go.
+320325	Okay, I'm gonna have you walk in a straight line, one foot in front of the other, then turn around and do the same back towards me, alright? You got this...
+320326	Stop, don't, I'm chill! I'll let you go! I won't say shit!
+320327	Look, clear outta here or I'm throwin' you in the back of my squad car.
+320328	I'm a cop, are you stupid?
+320329	Hey! Get your hands off of her!
+320330	People who talk to cops like that get choked out, you know that, right?
+320331	Listen, I gotta bring you down to the station. We just wanna ask you some questions...
+320332	Oh definitely.
+320333	Here we go, closing in!
+320334	I don't like writing this up either. It's the job. You hear me complaining?
+320335	No way, you need to leave! Right now!
+320336	Dispatch, I lost sight of the suspects. Lookin' for 'em now...
+320337	Would you just go already, how many times do I gotta tell you?
+320338	Yo, calm down, you gotta calm down, I'm not done with you...
+320339	Dispatch, have 'em prep a holding cell, I'm bringin' someone in...
+320340	Dispatch, I'm pinned down! Send backup here now!
+320341	Oh shit... get away from the body! Step back!
+320342	Wait, shit, it's you!
+320343	Where the hell's that backup?
+320344	Don't go easy on this chick!
+320345	Look, don't make this a problem, just clear outta here...
+320346	Go ahead, be a problem for me. See how that goes.
+320347	You have to do what I tell you... stop it!
+320348	Cool, you can put your leg down...
+320349	No eyes on our suspect!
+320350	Back up, or you're gettin' shocked!
+320351	Can't these people just let us do our jobs?
+320352	Paws up! Get your paws up!
+320353	Just keep looking! They gotta be close!
+320354	Run along! Go!
+320355	Pulled someone over the other day, had a trunk full of turtles. You don't wanna know what they were planning to do. So yeah, we always gotta check...
+320356	Stop... or... or else!
+320357	Wait no, no, no... Not this again! Stop!
+320358	Hey, suspect is attacking people here, dispatch!
+320359	Got a weapon!
+320360	You're reckless, bro!
+320361	Get off me! Get off me!
+320362	Get back! Go, go!
+320363	Dispatch! We need that backup now!
+320364	Dispatch! My vehicle got jacked!
+320365	Okay, time to go. Gotta keep this area clear...
+320366	Yo, hey, hey!
+320367	They got a motorcycle!
+320368	Can't you see we're on duty? Keep moving.
+320369	Oh, real nice! Good luck bein' a smartass in jail after I crush your trachea...
+320370	Here! Stop!
+320371	You keep this up and I'm gonna have to bust out the cuffs...
+320372	You gonna listen or do we gotta knock you around a little?
+320373	I'm not gonna find anything dangerous back here? Anything fun? I'm a pretty fun guy, you get to know me...
+320374	Weapon! Watch that weapon!

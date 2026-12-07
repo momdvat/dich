@@ -1,0 +1,359 @@
+# GTA6 VIET HOA | phan story_p0458 | 350 dong | id 146349-146698
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0458_ban_dich.tsv
+# --- nhom 0x0d7e42c6766ee544 ---
+146349	It's kosher, padre. You're embarrassing me.
+146350	Worst comes to worst, blame it on a UFO.~tone~ [laughs] ~tone~
+146351	~sl:0:3.16~Buddy here's, uh... ex-private military.~sl:0.07~So he ain't quite used to civilian life yet.
+146352	~sl:0.53~Let's get the fuck outta here, Jason.
+146353	What's your problem now? You getting in or what?
+146354	Forget 'em, man! Get on a bike and get outta there!
+# --- nhom 0x1ad78722470d48ea ---
+146355	Hey... Hey!
+146356	On scene, dispatch.
+146357	Hey! You can't be here.
+146358	Let's go, move along!
+146359	Okay... let's not take this any further. Consider this a warning.
+146360	Final warning... do not move!
+146361	Done here, dispatch. Wrapping it up.
+146362	Confirmed, dispatch.
+146363	Final warning... stop your vehicle now!
+146364	This is your final warning: leave now!
+146365	Okay, I'm gonna let you go this time... Don't cause any trouble...
+146366	That's it... you're coming with me!
+146367	Ah... Shit...
+146368	Dispatch, en route.
+146369	Uh... ah...
+146370	Police... Freeze!
+146371	Saw something!
+146372	Hey... hey! Restricted area!
+146373	Officer down! Oh God! Officer down!
+146374	Gonna need everyone to clear the area!
+146375	Look, can't help you.
+146376	Hey, hey, whoa, whoa, whoa!
+146377	'Scuse me, this area is off-limits.
+146378	That's it... you need to leave!
+146379	Suspects running!
+146380	You... move along!
+146381	Shit... Here!
+# --- nhom 0xb1f04516d5c8ef83 ---
+146382	Looks like they left some stuff behind. I think I'll take it.
+146383	Oh my God! Oh my God, is that all of them?
+146384	Yo, yo, where's the fucking bike?
+146385	Whoa damn, lady!
+146386	Wait. Really? Oh, I guess it's just fuck me day, huh?
+146387	Shit, what the hell is that? The cops?
+146388	Okay. Whatever you say. Just... please go.
+146389	Fun's over! Let's go!
+146390	Wait, wait, wait, we out here doin' all this and y'all can't see shit? You was drivin the bike, bruh!
+146391	So... You guys must really like jewelry, huh?
+146392	Yo, smoke this tail, bruh!
+146393	Fuck, they killed Marcus!
+146394	Yeah... yeah. Just... freaking out a little. But yeah.
+146395	Well, yeah, I could do that, I just, you know, I don't like the masks is all...
+146396	Naw, naw, naw, the good shit! Get the good shit!
+146397	Bruh! What the fuck?
+146398	Drop her!
+146399	Hey. Drop the bag. Now.
+146400	Relax. We're all good.
+146401	It'll be all over when you leave. Please.
+146402	Will you shut your fucking mouth and back the fuck up!
+146403	Shut the fuck up and walk away!
+146404	Yeah, yeah, back the fuck up, bitch!
+146405	Oh, I know you ain't on your phone right now...
+146406	A'ight, let's go, let's go, hit it!
+146407	Check it out y'all! Bruh, you want some, take it!
+146408	What the fuck? Where are the bikes?
+146409	Damn, the fuck happened to you?
+146410	Man, we shut up, we ain't shit. Just some goofy motherfuckers in masks.
+146411	Okay. Okay. Thank you. Okay? Now please. Just leave.
+146412	Next time maybe try... doing something.
+146413	I'unno! Fuck it! Start running!
+146414	I always hated them masks, y'all. I can't see shit in mine.
+146415	Just... Fuck, this is insane... Just get out of here! Please?
+146416	Shit, I dunno but I ain't hanging around to look for it!
+146417	Hey! Why you waitin'. Smash that shit!
+146418	Let's go, y'all! Clean 'em out!
+146419	Are you fucking crazy, bruh?
+146420	Drop him!
+146421	Hey! The fuck is you doing? Get off!
+146422	Oh shit, this bitch want something, bruh!
+146423	Yeah no shit, bruh.
+146424	We ain't fucking around! Move it now!
+146425	Yeah sure, right after you suck my dick!
+146426	Hey, relax. It's all over.
+146427	Oh, this dude about to have a problem!
+146428	You're cool if I take whatever's left, right?
+146429	'Ey, 'ey, 'ey, you better quit textin' and listen up!
+146430	Just... Fuck, this insane... Just-just get out of here! Please?
+146431	Are they dead?
+146432	'Ey, we got this, y'all. We the Senators!
+146433	Thanks for bagging that up. I'll take it now.
+146434	I'm down to rob a limo store.
+146435	Don't be a problem! Move!
+146436	Nice, you guys are gonna look cute in those.
+146437	That shit sucked, y'all.
+146438	Yo! Time's up. Let's get to the spot!
+146439	What are you a cop? Cause we still got time to shoot your ass.
+146440	Ain't nothing to see here!
+146441	'Ey! Where'd the bike go?
+146442	Nah, we don't!
+146443	Yo, stay out the way!
+146444	Oh, you fucking stupid!
+146445	Yeah. At least until my boss makes this my fault...
+146446	Are you actually joking? Just... get out of here.
+146447	Aww, hell yeah, like my brother got in the donk?
+146448	Yo! You trying to get shot? Fuck outta here, bruh!
+146449	Sorry... were you about to handle that?
+146450	Yeah, well, I'm not dead, so... taking the win, thanks.
+146451	Yo, the fuck happened to you?
+146452	Let's go! Move! Move! Move!
+146453	Hell yeah! We could fit some subs up in that bitch!
+146454	Yo, somebody order a crazy person?
+146455	Shit, you're really hurt!
+146456	Who the fuck is this bitch, y'all?
+146457	Nah, just hurry the fuck up!
+146458	No. Not at all. And now you can just... go.
+146459	Nah, bruh, we steal it!
+146460	Fuck! Trey got hit!
+146461	What? You wanted me to just let 'em trash the place?
+146462	On the tour bus, y'all! Let's go!
+146463	This is so fucking crazy. I think I peed a little.
+146464	Hold up. I wanna see what you got.
+146465	Didn't I just tell you to shut up?
+146466	Those bags look a little heavy for you guys...
+146467	Oh come on! Seriously? This city fucking sucks...
+146468	Oh, I'm sorry... did I freak you out saving your ass?
+146469	'Ey, put your phone down, bruh!
+146470	No. Are we done here?
+146471	Are you a cop or something? Oh God, thank you.
+146472	Shit! Shit! Jay!
+146473	Shit, you all fucked up...
+146474	Get outta my fucking way!
+146475	Yeah, yeah... and we get one of them audio systems in the trunk!
+146476	Nah, you fucked up!
+146477	Uhhh... hello?
+146478	Believe me, not the time to be on your phone, bruh.
+146479	Hey, nah! Nah! Off the fucking bike!
+146480	With them little stars and stripes on the hood?
+146481	Yo! Y'all seein' this? We got a tail!
+146482	Senators out! Pay your taxes bitch!
+146483	Shit... we gotta move. Run.
+146484	Let's hustle, let's hustle!
+146485	Guys, if you're gonna do this, choose better music.
+146486	Look around, bruh. You ain't getting shit.
+146487	Goddamn, what the fuck?
+146488	Hey. Hand over the bag.
+146489	Shit! Just start fucking running!
+146490	Shit, what the fuck happened to the bikes?
+146491	Hell yeah, we got enough here for a limo!
+146492	This is a two-man job, tops. You guys barely fit in here.
+146493	Relax. It's probably all knock-offs anyway.
+146494	Uhhh, excuse me?
+146495	Fuck! Move this shit!
+146496	I'll take it from here. Drop the bags.
+146497	The Senators, baby! We in session!
+146498	Man, who tried to kill you?
+146499	What the fuck? The bike!
+146500	'Ey, 'ey, we should use a limo next time!
+146501	Shit! Fuck 'em! We gotta move!
+146502	Hey, hey, just offering to help...
+146503	You out here tryin' to get shot today, huh?
+146504	Shit, we gotta move now!
+146505	Yo, you better move!
+146506	Oh god, are you going to be okay?
+146507	Yeah, me neither.
+146508	Watch this!
+# --- nhom 0x6a5c553d93fb36e8 ---
+146509	Mm... that's hot.
+146510	Whew... I need a cigarette.
+146511	Oh my God what? What?
+146512	Do we have a medic on set?
+146513	Really not into the brat thing.
+146514	~sl:0:6.7~This is so unprofessional! Ugh! I'm calling my agent.~sl:0~I'm going to personally make sure you never sling dick in this town again!
+146515	Can I get around you?
+146516	The improv really isn't working...
+146517	Oh, and then...
+146518	Okay, that's enough!
+146519	Literally any time.
+146520	Not to kink shame but... no, actually I am gonna kink shame. This is so weird.
+146521	Don't rob the world of this ass... please! It still has so much to give!
+146522	Consent! Consent!
+146523	This is so not okay.
+146524	So like...
+146525	Oh no... oh God no...
+146526	Oh fuck this, I'm leaving! And you psychos are paying me for a full day!
+146527	Hey, what the actual fuck?
+146528	Wait, weren't you saying?
+146529	Oh, I don't know.
+146530	Girl, you did not get paid enough for that.
+146531	You jerk!
+146532	Hm... so many ads...
+146533	Why is everyone trying to kill me?
+146534	That's not in the script.
+146535	Um, this is a professional set?
+146536	Argh! What the fuck? Wrong kind of movie!
+146537	Oh my God... oh fuck... this hurts... in a bad way...
+146538	Um, anyway...
+146539	Argh! This is a hostile work environment!
+146540	Content violation? For what?
+146541	Ugh, someone please talk to casting.
+146542	Ugh, I don't have time for another dick today.
+146543	Um, what's up, babe?
+146544	Oh her! Did I fuck her... or did she fuck me?
+146545	Try fucking yourself.
+146546	This was not on the call sheet...
+146547	What's up, babe?
+146548	Hey! Ow!
+146549	This is so fucked up! Leave us alone!
+146550	Wait! Wait! Wait!
+146551	Hey! Calm down, calm down!
+146552	Did you see me? Did you see my ass?
+146553	Wow, okay.
+146554	Aw, I love a happy ending.
+146555	What an unbleached asshole.
+146556	No... no... this can't be happening!
+146557	You're such a dick!
+146558	Oh God! Oh God! Oh God!
+146559	Ugh, the only thing I've eaten today is banana flavored lube.
+146560	Suck a dick! Wait... hot...
+146561	Please... Do you like begging? I'll beg!
+146562	Need us to tag-team something, babe?
+146563	The check was supposed to deposit today...
+146564	On my last set, they only had anal friendly crafty. It was so considerate. Like, a busy bottom's gotta eat!
+146565	You can't touch me like that! It's in my contract! Read my contract!
+146566	Oh no, not the dog.
+146567	Might be my manager...
+146568	Not part of the scene, babe...
+146569	Um, what the fuck?
+146570	~sl:0:3.45~I actually worked with Rodney's brother on Hungry Hungry Whores Three.~sl:0:4.04~He's such a professional. Cleanest dick I've ever sucked. Well...~sl:0~other than Rodney's of course!
+# --- nhom 0x2db466f9c6ec8c6e ---
+146571	Vitello...
+146572	It's-it's in the garage right there!
+146573	Whose is that?
+146574	Oh God, thank you!
+146575	Garages, Lu.
+146576	Okay... Vitello...
+146577	Shit, shh-shh, hi, you're a good dog, aren't you?
+146578	Shit, I'm sorry. I must have the wrong house.
+146579	That's it! That's all you do! Fucking dog.
+146580	You! The Vitello thief! Where is she?
+146581	We should deal with the dog...
+146582	Yes, yes, I have some psycho woman on my property!
+146583	Oh, that's it right there.
+146584	I do not like trespassers! Get off of my property! It is gated for a reason, you know?
+146585	Oh my God! What the fuck! Leave my babies alone! C'mon!
+146586	Gotta be in one of these garages.
+146587	Got it! I got it!
+146588	Whoa, fuck, take whatever! I don't care! Just don't kill me!
+146589	Hey! I don't know how you got in here, but this is private property, you know?
+146590	Oh, oh shit, Cheeky! Oh no...
+146591	I wasn't here, you got it?
+146592	Waning Sands! Just off of Flamingo Parkway!
+146593	Hmm. I didn't leave this open.
+146594	Oh shit. Hey, buddy. Hey, buddy, shh... who's a good dog? You are, huh?
+146595	Hello! Yes! Yes! Some woman, she just stole my car!
+146596	People don't know how to close doors around here?
+146597	Has to be in one of these garages.
+146598	Hey! Hey! Hey! And who the fuck are you?
+146599	Shh, be quiet for me, buddy. It's okay.
+146600	I'm here for the Vitello. You gonna be a problem?
+146601	Hey! Hey! My car!
+146602	I don't know, I think she's here to rob me! Christ, this isn't supposed to happen in Waning Sands!
+146603	I think this is the villa Randy told us about. With the Vitello.
+146604	Hello! Yes! Yes! This guy, he just stole my car!
+146605	What the fuck is this thing doing here?
+146606	Hey! I already told you once! Get out of here!
+146607	You got two seconds. Where's the Vitello?
+146608	Where's my car, you motherfucker? Huh? What did you do with it?
+146609	Some tall white guy! Fuck no! He looked dangerous!
+146610	Owner's gonna hear the dog...
+146611	Shh, it's okay, little cutie.
+146612	We should shut that dog up.
+146613	Ah! What the fuck? My babies! Who would do this?
+146614	Ah, ah, latina! She looked fucking mean, man!
+146615	Yeah, okay. Time to go.
+146616	Whoa, sorry. My mistake. I got the wrong house.
+146617	You gotta ask? I'm obviously here to rob you.
+146618	Vitello... Vitello...
+146619	Yes, yes, I have some crazy man here on my property!
+146620	Bad. Bad dog. Shut the fuck up...
+146621	Jay. Garages.
+146622	My bad. Gate was open. Thought it was an open house.
+146623	God, would you shut the fuck up?
+146624	My Vitello! Pull yourself out of her right now!
+146625	You stupid? I'm the guy robbin' you.
+146626	This is that villa Randy was talking about. With the Vitello.
+146627	Ay, ay, ay Cheeky! Shut up.
+146628	Alright, I'm calling the cops now.
+146629	We gotta shut that dog up.
+146630	Okay... what is this?
+146631	Yeah. I know. Maybe you should go back inside.
+146632	Not my Vitello!
+146633	I don't know, I think he's here to rob me! Christ, this isn't supposed to happen in Waning Sands!
+146634	What is this? What is happening out here, huh?
+146635	You better tell me where the Vitello is.
+146636	I was never here, you got it?
+146637	You touch my cars? People have died for less!
+146638	I'm sorry. The gate was open. I thought it was an open house.
+146639	A Vitello...
+146640	Do I look like I give a fuck? Go back inside.
+146641	I'm taking the Vitello. Is that gonna be a problem?
+# --- nhom 0x369de8e1cdb4fcf1 ---
+146642	You want me to lay it all out for you or you just want to pay?
+146643	God did not give me the gift of patience,
+146644	You're thinking about it, I can tell.
+146645	You can get it when you hand over your rent?
+146646	Hm. Have a nice day...
+146647	It means a lot to me.
+146648	Oh, I am glad to hear that.
+146649	We will pay.
+146650	And I'll write you up for vandalizing the property. Again.
+146651	I'll have you know I am anything but puckered, honey.
+146652	Will you at least think about it?
+146653	I'll take good care of it.
+146654	Well? Is that what you want, hm?
+146655	Look, we're not going anywhere,
+146656	You have yourself a lovely day.~n~~m~Mm-hmm.
+146657	I'll leave the pineapple on the door for ya, Linda.
+146658	~sl:0:1.29~Oh-hoo,~sl:0.01~there she is!
+146659	~sl:0:2.79~That is a pretty necklace, isn't it?~sl:1.46~Why don't I hold onto that, and you can get it when you hand over your rent?
+146660	Sorry, not right now... What?
+146661	~sl:0:2.76~Chester, the world's not ending anytime soon,~sl:0~so if you two wanna keep havin' your little parties, buy a goddamn house!
+146662	Isn't that nice to hear?
+146663	I will get you the money,
+146664	You have yourself a good day, alright?
+146665	Is your “boyfriend” in there?
+146666	I assume you're here to drop off the rent?
+146667	You got a hearing problem, sweetheart? That hunting mishap must have been loud.
+146668	~sl:0:3.47~I would love to trust you, I really would,~sl:0.07~but I'm gonna need some collateral.
+146669	for the administration fee of a personal room visit.
+146670	~sl:0.82~Come on now, Linda. Look at yourself. You're all puckered up!
+146671	Humph. So?
+146672	I want rent, plus ten percent for the trouble. Like, right now.
+146673	just not now.
+146674	~sl:0:0.67~Here...~sl:0.35:3.4~I'm sorry we forgot to pay when we checked in... it was just a mix-up.~sl:0.35~We won't cause any more problems.
+146675	I was thinking about renting this room
+146676	Your boyfriend in there?
+146677	We won't cause any more problems.
+146678	~sl:0:1.8~I'm not telling you two again, Chester.~sl:0:4.26~I don't know what kinda place you and Shanese think this is,~sl:0.17~but believe it or not, we do have some standards around here.
+146679	Why don't I hold onto that for you, hmm?
+146680	Oh, of course, I completely understand.
+146681	Look can I, like, pay in installments or something?
+146682	Or would you rather I spoke to my friends at the sheriff's department?
+146683	Oh, good!
+146684	~sl:0:0.8~But...~sl:0.23:2.57~Danny doesn't have my nose for trash.
+146685	~sl:0:3.16~Trust me, Linda. Soon as my bunker's ready, we're out of here.~sl:0~Gotta live it up before everything goes to shit, right?
+146686	just a mix-up.
+146687	Well, isn't that nice to hear?
+146688	But you must understand my position here.
+146689	Thank you, you're excused.
+146690	And sweetheart,
+146691	I mean, we can't afford to let our rooms be occupied by trash.
+146692	I've had to increase the price.
+146693	I got two guests at my motel, avoiding me,
+146694	Sorry we forgot to pay when we checked in, it was...
+146695	We get all manner of scum in here, honey, they all pay upfront. That's the rule.
+146696	Hmph. Real five-star service here...
+146697	Just bring me the money.
+146698	Hmph. Real hospitable...

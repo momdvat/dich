@@ -1,0 +1,258 @@
+# GTA6 VIET HOA | phan final_p0209 | 250 dong | id 272914-273163
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 250 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0209_ban_dich.tsv
+# --- nhom 0xe136afd484f51cad ---
+272914	'Ey... I... I don't give a fuck... I'll call the cops!
+272915	What's up? You thought I wasn't strapped?
+272916	Pfft. Like it fuckin' matters...
+272917	Man... I... what the fuck was I doin'?...
+272918	A'ight... well, I gotta go see what's up with this septic tank.
+272919	That's my fuckin' phone bitch!
+272920	I'ma let it go! I will!
+272921	Ha... yeah...
+272922	'Ey... would you get the fuck down?
+272923	What is that?...
+272924	Oh... okay! Fuck you then! You ain't shit anyway!
+272925	C'mon! You wanted in my fuckin' business. Let's go!
+272926	'Ey... I was just fuckin' around, you ugly piece of shit!
+272927	Now that is a fuckin' gun!
+272928	Hey... whoa... mmmm... you okay? I... I got somethin' that'll make you feel better...
+272929	Dumbass bitch!
+272930	Pussy ass... bitch... ass bitch!
+272931	I'm serious, dog! You gonna die!
+272932	Okay... okay, okay, okay...
+272933	Mmmm... What?
+272934	Dude, seriously? If we were cell mates, you'd smash! What's the difference?
+272935	'Ey! The fuck... who are you?
+272936	Shut the fuck up 'fore I throw your dick in the air fryer, my dude.
+272937	The fuck you movin' so slow for?
+272938	For real... who the fuck are you anyway?
+272939	'Ey... fuck with me... I won't even feel it!
+272940	Tsk... 'ey... you know when I was locked up you'd get fucked up for interruptin' someone...
+272941	Oh... the fuck is wrong with you? Go fuck with someone else!
+272942	'Ey... mmmm... do your thing... I'm good.
+272943	God damn, I got more room in prison. The fuck's wrong with you?
+272944	Hey! I just stole that, cocksucker!
+272945	'Ey... send some cops down here! I got someone in my fuckin' house!
+272946	Fuck off, yo!
+272947	Nah... we done with the talkin', homie.
+272948	Pfft... go 'head. Bitch.
+272949	Bro, you fucked in the head, for real.
+272950	I won't tell you again! You got me fucked up!
+272951	God damn I bet you got a dick bigger than mine!
+272952	A'ight... I know someone as fine as you ain't from around here. What's up?
+272953	Uh, what's good?...
+272954	C'mon girl, I know you hear me.
+272955	Leave us alone! God!
+272956	Oh... I'ma pull your fuckin' teeth out!
+272957	Be careful. You don't... you don't know what set I claim...
+272958	You better... mmmm... call it right now 'fore you get slept, dog!
+272959	Hey! My car! Y'all need to chill out in the world, bruh... on God!
+272960	Yo, how you feelin'?
+272961	The fuck you say? The fuck you say?
+272962	Yo... figure your shit out! Stop fuckin' with me!
+272963	Keep followin' me. See what happens...
+272964	The fuck? You real? Whatever... Get the fuck out!
+272965	Stop! Leave me the fuck alone! Shit!
+272966	Nah... shit's weird. I'm out.
+272967	Mm-hmmm... okay...
+272968	Back up off him!
+272969	Oh... you want the smoke again?
+272970	'Ey... yo... c'mon... I... I'm not worth it... look at me...
+272971	Just... get the fuck outta my face!
+272972	Mmmm... uh... I know you?
+272973	Keep on! Keep talkin' that shit! I'll shove you in my septic tank!
+272974	Unless you got somethin' to huff we don't want you here .
+272975	Thanks...thanks, thanks...
+272976	C'mon pussy!
+272977	Now get the fuck outta here and keep your mouth shut!
+272978	Hey... hey... don't. talk. To me...
+272979	Yeah! Get on! You don't know who you're fuckin' with!
+# --- nhom 0x9f58384d28cd2e32 ---
+272980	The scooter can't be delivered. Return to Shirley to let her know.
+# --- nhom 0xcfc3803149eb100f ---
+272981	This area's restricted and you're trespassing, you have to leave!
+272982	You got nothing to say then?
+272983	Got eyes on our targets!
+272984	Get the hands, get the hands!
+272985	Weapon on the ground, now!
+272986	Engage targets!
+272987	Hey! You can't be over there! Authorized personnel only!
+272988	Don't let them leave with that!
+272989	That's enough! Get outta here!
+272990	I'm deciding you're not a threat. Try this again and I'll change my mind on that.
+272991	Close distance, let's move in!
+272992	Clear the area! Let's go!
+272993	Hey... What are you doing here?
+272994	Hey, you listening to me? Let me hear a “yes sir.”
+272995	Whoa, what's that about?
+272996	Can't be here! Move your vehicle!
+272997	Move! Let's go! What are you even doing here?
+272998	Don't be stupid, now!
+272999	Can't talk. I'm on duty...
+273000	Hands behind your back, that's an order!
+273001	Might've just spotted our target, stand by...
+273002	Do not move, that's an order!
+273003	Off the bike, right now!
+273004	I'd advise you to shut your mouth.
+273005	Hold on... You're not cleared to be part of this conversation.
+273006	Oh shit... Target's right here!
+273007	Loser's got nothing better to do...
+273008	Need you to back up.
+273009	We've got an additional threat!
+273010	Time for you to move, understood? Leave the area.
+273011	Hey! Stop now! I'm ordering you to turn around and leave!
+273012	Put that away. Right now.
+273013	Stop that right now. Got it?
+# --- nhom 0xf31e57d4b0bcea8f ---
+273014	~1b~ Knock
+# --- nhom 0x6818d9653e88f14b ---
+273015	~sl:0:3.27~I know why you act this way. It's because you hate yourself!~sl:0.33:3.23~Trust me, there's better ways to deal with that!~sl:0.3:3.18~Like, I look up my high school bully on LifeInvader~sl:0:3.05~to make sure he's doing worse than me. And he is!~sl:0.07~Barely, but he is!
+273016	Thanks, yeah, he's, he's, he's great...
+273017	Ugh, unbelievable!
+273018	That's enough! I'm, I'm leaving!
+273019	What, no, I don't wanna, no! I'm not doing that!
+273020	Oh God, what are you doing?
+273021	You can't be here! Why are you, ugh, just go, leave!
+273022	Hey, okay, listen, you can't be mean to dogs! You just can't! It's crazy, it's a crazy thing to do!
+273023	Um, yeah, okay...
+273024	Can we just leave?
+273025	Uh, yeah, hi?
+273026	Hey, uh, looks like my dog likes you more than me!
+273027	Oh great, ignore me, just like everyone else does!
+273028	Okay, you may not realize this, but I am a small business! So, you should be supporting me! Anything else is unamerican! And my online shop isn't just a small business! It's fucking tiny!
+273029	Okay, look, we get it, not all of us can just get drunk whenever we want! Some of us have jobs, and run failing online shops, and have to grind every day and can't afford to have fun!
+273030	Um. Hello...
+273031	Whoa, hey, what was that about?
+273032	We should probably... leave... right? Yeah...
+273033	Yeah, yeah, that's right!
+273034	Alright, well, have fun!
+273035	No, no, I do not need this today!
+273036	Whoa, hey, a little space, please?
+273037	~sl:0:4.98~Okay, well good job ruining my day, lady! I had high hopes for today!~sl:0:3.41~I thought it might just be a kick in the balls! But no!~sl:0:2.52~You followed up with a kick in the teeth!~sl:0~Now my mouth tastes of kicked balls! Congrats!
+273038	Okay, stop being all tough and go to the hospital!
+273039	Okay, look, if I said anything earlier that might have, um, upset you... I'm under a lot of stress right now, so sometimes I don't even know what I'm saying! You get that, right? Right?
+273040	Oh God, okay, we get it, you smoke, you're cool! Meh-meh-meh-meh-meh!
+273041	Uhh, do you need something from us, or?
+273042	Hey, I'm serious, you need to leave!
+273043	Whoa, what? Oh fuck! Oh fuck!
+273044	Whoa, shit, you look really bad, you should um, wow, uh, are you okay?
+273045	Alright, enjoy!
+273046	What? Do you have a problem with us, huh? Or maybe just one of us? Is there any chance it's not me? It would be really nice if it wasn't me for once, but I really doubt it! It's fucking me isn't it? Fuck!
+273047	You fucking... asshole!
+273048	~sl:0:1.83~I bet you're a troll, aren't you?~sl:0.19:2.4~I bet you're one of the people swatting me!~sl:0:3.01~Is this all because I sell those 3D phone cases?~sl:0:2.94~Because the resemblance to a penis was ruled to be a coincidence!~sl:0~I have the court records right here!
+273049	Come on, you really, really don't have to do this!
+273050	Hey, don't hurt him!
+273051	Oh God, first the kid at the convenience store beats the shit out of me and now you too? What is it about me that screams “beat me up,” huh?
+273052	Can you just stop, please?
+273053	Alright, boy, get 'em!
+273054	There! It's done! Cops are coming! And you could've avoided all of this too, you really could've, but no, you couldn't leave me to my already shitty day!
+273055	Just, fuck off!
+273056	You can't just go around treating people like this! There's like, a- a social code or whatever, you know? You're just, you're acting insane!
+273057	Okay now that's just, that's just wrong! You can't treat me like this! You're not the comment section of everything I post online! I know, because I'd be in hysterical tears having a massive breakdown right now!
+273058	Um, okay, but... just take it slow, okay?
+273059	Oh, you're just gonna ignore me? Fine! I get ignored all the time, doesn't bother me! You know how many people just scroll past my ads for my online shop every day? Thousands. Literally thousands. Yeah, jealous?
+273060	Alright, bye...
+273061	~sl:0:2.3~Please don't! I-I have a life!~sl:0:4.59~I have... orders from my online shop I have to fulfill!~sl:0.12:3.19~Well, I don't technically have any current orders,~sl:0~but maybe someone's ordered something in the past minute!
+273062	Don't pretend you didn't hear me, I know you heard me!
+273063	Get out of here! Right now, go!
+273064	Ow, fuck! What did I do?
+273065	Eh, a bit underwater. Drowning really. Bottom of the ocean, but I'm hustling!  Yeah...
+273066	Quit being such a bully!
+273067	Oh God, come on! What are you doing?
+273068	Come on, watch it!
+273069	Okay, you know what? No, no, I'm not even gonna, no, just no!
+273070	You can't be a rude to a dog, that's... that's crazy!
+273071	~sl:0:4.24~I think you knocked out one of my crowns! And I think I swallowed it!~sl:0:3.12~Great! Do you think I can afford dental work?~sl:0:3.35~I owe my dentist so much money he pointed a gun at me.~sl:0~And that crown is probably gonna rip up my asshole on the way out!
+273072	This was the last thing I needed, asshole!
+273073	This is a bad time, okay? Just go away!
+273074	Wait, I swear..., what was that?
+273075	You guys want the usual?
+273076	Ah gosh, I can't right now...
+273077	Just one sec, what is it? What do you want? Huh?
+273078	Let me know if I can get you anything...
+273079	Hey, uhh, no! That wasn't sincere! Take me seriously, I mean it!
+273080	Some people just, ugh, I swear to God!
+273081	I'm this close to calling the cops! I'll, I'll do it, I will!
+273082	This fucking jerk's a lost cause, just, don't...
+273083	Whoa, uh, no, I can't get wrapped up in this, I'm sorry...
+273084	You ruined our whole day, you jackass! I hope you get yours!
+273085	Oh god, wait, no, what did I do?
+273086	Hey, guys, how ya doin'?
+273087	Oh, and by the way, my life is definitely not pathetic! I don't remember if you said that or I said that or whatever but if anyone said it it's not true!
+273088	That's it, I just can't, I just, I'm leaving!
+273089	It's a bad time, okay?
+273090	Would you just stop!
+273091	Oh, hi! Yeah, hi!
+273092	Well. Anyway...
+273093	Fine then! I'm removing myself from the situation! Goddamn asshole!
+273094	Fine! Fine! Whatever!
+273095	Fuck, that's it, that's it, I'm calling the cops!
+273096	Ah god, could you just not carry that gun around, please? With my luck it's gonna go off and shoot me, and I won't even have a cool getting shot story, it will just be pathetic!
+273097	God, just move!
+273098	Okay, listen lady, newsflash, I have no idea how to talk to women when they're being nice. I once passed out when a girl on the train smiled at me! So yeah! Whatever the fuck this is? I am out!
+273099	Oh. Um. Hi?
+273100	Are you even listening to me? Why does no one listen to me?
+273101	Yeah, hope you're real embarrassed now!
+273102	Hey, are you gonna order, 'cause if not, you gotta um, you gotta clear out...
+273103	You know what, this is just, it's too much! Fuck this!
+273104	You have to listen to me, you know!
+273105	So, what'll it be?
+273106	No worries, no worries, take your time...
+273107	Uh, wait, are you talking to me? Sorry, I am just all over the place right now.
+273108	You know what, I've wasted way, way too much time on this, I, I, I don't need this! I don't! I'm late for my arraignment, which also wasn't my fault by the way.
+273109	This was just like the last Pester date I went on! Yeah! That bad!
+273110	See over there? Yeah, they can help you out...
+273111	Be safe out there!
+273112	Don't wanna make it awkward, but um, you don't have enough...
+273113	I don't ever, ever wanna see you again!
+273114	Can you actually not? My dog, he's just, really stressed out right now. Got a lot on his plate...
+273115	I am so fucking late, come on, move!
+273116	What is it, huh? What is it?
+273117	Argh, why would you, ugh, you goddamn psycho!
+273118	You think you're soo much better than me, don't you? Ugh, just, just get off your fucking high horse! Jerk!
+273119	Alright, what can I get you?
+273120	Oh God, let's go let's go!
+273121	Could you stop bothering people? I mean, God, you're not even trying to get them to buy any products or anything! You're just bothering them and it's not even as a hustle!
+273122	You know what, just do whatever you wanna do, we're done with it! No more!
+273123	No, sorry, look, I got a lot going on right now, okay?
+273124	~sl:0:2.87~You just think you're so much better than me.~sl:0:1.99~And maybe you are, I don't know!~sl:0.06:4.98~There's a good chance you are! But also, maybe I'm better than you!~sl:0.21~There's definitely like, some percent chance that that's true!
+273125	And you're not even gonna say anything? No comeback or, or apology? You know what, good! Good! Because I'm pretty much out of things to say too!
+273126	Hey. What the fuck, who are you?
+273127	Oh, you need more?
+273128	Shit! If that's broken I'm so fucked...
+273129	I think uh, I think my dog craves a female figure in his life
+273130	Would you just go away already, jeez!
+273131	Come on, come on, I gotta be somewhere, asshole!
+273132	So does that mean you're not leaving a tip?
+273133	Okay, yeah, kick me while I'm down, that's great!
+273134	Nothing? Okay yeah, bet you're pretty embarrassed, huh? Good! I'm embarrassed too! For you! Not for me! For once!
+273135	Do you need something or...
+273136	Um, I think I'm gonna... go....
+273137	Argh, fuck! What did I do to you?
+273138	What the-? This always happens...
+273139	What the fuck is wrong with you, how could you, oh fuck, oh fuck!
+273140	Okay, well I've got one too! Yeah! And, and I'm not afraid to use it!
+273141	Wow, I didn't you know you had it in you! Keep goin', boy!
+273142	Hey, hey, what do you think you're doing?
+273143	Oh, looks like you've already started, huh?
+273144	I can't do this! I can't, I am about to lose it! Ugh, just fuck off!
+273145	See ya next time?
+273146	~sl:0:1.71~And one more thing buddy,~sl:0:3.71~when my online shop takes off, and I'm this super successful,~sl:0:3.23~confident rich guy, and you wanna try to be friends with me,~sl:0:2.59~I'm really gonna have to think about it!~sl:0~And that's only because you're infuriatingly cool!
+273147	Can you slow down, Jesus!
+273148	Got it, I'll grab that for ya...
+273149	Wow, I'll tell you what, I needed that! I was in kind of a... pit of drop-shipping despair, I guess you could call it- I mean, uh, thanks!
+273150	Thought he closed out...
+273151	Yeah, yeah, whatever you want, I don't care!
+273152	Oh God... oh fuck...
+273153	Hey, buddy, you need a drink?
+273154	Can you like, go anywhere else? You're just, you're making me nervous! And I was already nervous!
+273155	Anything you need help with?
+273156	Uhh, you can't be here!
+273157	Whatever you want, I can't help you, okay?
+273158	Okay, okay, yeah, I get it, I'm an easy target...
+273159	So, um... how's it going?
+273160	Ugh, this is just too much, I can't...
+273161	I'll get the bouncer over here! I will!
+273162	~sl:0:2.6~Okay, you're really fucking stressing me out, what is this?~sl:0:3.07~Are you trying to make me have a mental breakdown?~sl:0:2.67~Because I'll do it! I'll do it right here!~sl:0:3.7~I'll get naked and yell at people to spank me!~sl:0.08~And it'll be your fault! Ahh!
+273163	I got no clue. Hey, story of my life!

@@ -1,0 +1,350 @@
+# GTA6 VIET HOA | phan story_p0488 | 340 dong | id 155919-156258
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 340 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0488_ban_dich.tsv
+# --- nhom 0x00c2af6d874747c7 ---
+155919	You don't like our methods, put in a complaint. Now leave before I get you for obstruction.
+155920	Oh shit! Shots fired, shots fired!
+155921	We gotta go! Kitty Litter lab!
+155922	Driver! Move to the side!
+155923	That's affirmative. Now leave before I charge you.
+155924	Yo, er... thank you? We gotta go though!
+155925	VCPD! Open the door! Then place your hands above your head!
+155926	Shit! The car! Someone's in the car!
+155927	Guess you're not gonna comply! Stay where you are!
+155928	Hey, call just came in, we gotta-
+155929	Fuck... You good?
+155930	Yo, what the fuck? This chick killed the cops!
+155931	Relax. It's inspiring.
+155932	You think that's one of the Kitty Litter labs Tyrone wants us to take care of?
+155933	Good work, officers. Another criminal operation successfully exploded.
+155934	Police! Pull over! Now!
+155935	I said stay back! Vacate the area, now!
+155936	So... was that the plan?
+155937	Alright. Set a perimeter. I'll call in the hazmat guys. Jeez...
+155938	Shit! Another one just showed up!
+155939	Ma'am, I need you to leave the area right now.
+155940	Uh-oh. Last time you had that look in your eye you blew up a city block...
+155941	Guess we can check off that lab.
+155942	Alright, this is it, this is it. Do we wait for backup?
+155943	Yeah... You? Fuck... Alright. Let's secure the area.
+155944	Could follow them and see.
+155945	Damn. Think they're focused on us now.
+155946	Correct. Now shut up and clear the area.
+155947	Is there less paperwork if you blow the suspects up?
+# --- nhom 0x45fb98a7167dce37 ---
+155948	Yeah, well time's up, boy!
+155949	Well, look at this shit and you in the middle of it!
+155950	Well, you fucked up bein' here, lady.
+# --- nhom 0x5bfb945cb74d1acd ---
+155951	What up, ho!
+155952	~sl:0:1.87~Yo, you think these dudes tell me shit?~sl:0.45~I ain't even know where we was going.
+155953	~sl:0:1.33~Yo, I barely know these dudes.~sl:0.06~They said they'd give some Kitty Litter if I drove 'em!
+155954	Fuck. Heads up, Jay.
+155955	~sl:0:2.25~I know a white trash pill dealer when I see one.~sl:0.06~The fuck you want with us?
+155956	Yo, get her, get her! Let's go!
+155957	Motherfuckers must have clocked my ride...
+155958	You didn't trust him?
+155959	Oh, these fucking guys.
+155960	Nah, nah, bruh. Don't shoot! I didn't even wanna do this shit!
+155961	~sl:0:2.04~Yo, hey, look... They don't tell me nothin'!~sl:0.57:1.63~I'm just a junkie-ass nobody, man.~sl:0.03~But even I know you been fuckin' with they business.
+155962	Yo, now, now, now!
+155963	What you think, Lu?
+155964	Just something about him... couldn't put my finger on it.
+155965	Let's go! Get him!
+155966	Didn't you hear him? He said he was innocent.
+155967	Oh shit, the ride! Yo, kill that bitch!
+155968	But look, I don't- I don't even give a fuck, bruh.
+155969	You with those pill dealers, huh? You guys still pissed?
+155970	You're with those pill dealers. You guys still butthurt, huh?
+155971	Ah, really?
+155972	What up, bruh!
+155973	~sl:0:2.59~Yo, hey, I-I don't even work for these dudes.~sl:0.45~They just hook me up sometimes. They said you took they shit, but-
+155974	~sl:0:1.6~I ain't even really part of this, bruh!~sl:0.39:2.38~They pissed about some pills and a- and a doctor...~sl:0.09~But I ain't know shit. I ain't know shit!
+155975	Get 'em! Make sure you got both their asses!
+155976	Stick to the Kitty Litter, bro!
+155977	They just told my ass to drive. I ain't tryin' to kill nobody, bruh.
+155978	I shot enough of you already. Now get the fuck out of here.
+155979	Motherfuckers must have clocked our ride...
+155980	Yeah, remember us?
+155981	They said somethin' about a deal at the docks? I ain't know shit about shit!
+155982	Nah, nah, nah! Please! Don't!
+155983	Yo, these other guys had it comin'. I'm out! I'm gone!
+155984	Hold up, don't fuckin' shoot! I ain't even got a gun or nothin'!
+155985	Well... I guess we're not getting a discount on Kitty Litter.
+155986	Stop his ass, stop him!
+155987	Guess we'll have to buy our Kitty Litter somewhere else.
+155988	~sl:0:2.48~I think they said you fucked with a hotel or something, I...~sl:0.23~I ain't even give a fuck!
+155989	Yo, don't let them bitches get away!
+155990	Fuck. Lu! Get down!
+155991	You and me, we ain't got no problems! Don't shoot!
+155992	What up, bitches!
+155993	Yeah, don't worry. I know a guy...
+155994	Yeah, dumb fuck.
+155995	Yo, she got the ride! Kill her now!
+155996	Relax, idiot. Now beat it.
+155997	Your call, Jay.
+155998	Yep. Full price for us...
+155999	See your dealer, tell him we say hi.
+156000	Not what I heard...
+156001	You those fucking pill dealers? The hell is this about?
+156002	Yo, she runnin'! Get her! Yo, get her!
+# --- nhom 0x8994894231bc48e0 ---
+156003	Weird... your register's empty. You must have missed it.
+156004	You sure you got what it takes to work in a dead-end, piece of shit store?
+156005	Argh! Fuck... Bro, what are you doing?
+156006	Ow! Fuck! I ask for help and you slap the shit out of me? I guess it worked, but damn.
+156007	Please! My vape, it's CBD... it'll fix me...
+156008	Go ahead and open it then.
+156009	I don't give a shit... give me my vape!
+156010	So open the register.
+156011	You need a vape before I can rob you?
+156012	Register was empty when I got here, right?
+156013	Okay if I finish robbing you now?
+156014	Dude! Get a grip! I'm done!
+156015	Glad you're okay. I'm gonna finish robbing you now, cool?
+156016	Get a grip, bro!
+156017	I won't tell nobody about you grabbing that money, neither.
+156018	Figure the money's a fair reward. Right?
+156019	Well, this is pathetic.
+156020	What is this, like an emergency vape or something?
+156021	Nah. Suck it up bro!
+156022	My vape... It's prescription... You gotta get it...
+156023	Cool. Get the register open.
+156024	Here, I'll film you, that'll help.
+156025	Don't... shoot... oh no...
+156026	I can't breathe... can't breathe...
+156027	Motherfucker! Shit ain't funny! My fucking vape!
+156028	Bruh! Still recovering over here!
+156029	Fucking... panic attack...
+156030	Yeah... I don't want no one knowing about this shit.
+156031	You... are the worst fucking person...
+156032	This guy said it was cool to take the money, just for the record.
+156033	I wish everyone made it this easy.
+156034	Whew... Oh God... I'm okay... That's what I needed... Grape-flavored CBD...
+156035	This happen every time you get robbed? Just checking in case I wanna come back.
+156036	Okay... you keep quiet about the robbery, I keep quiet about the fact you're a massive bitch.
+156037	Bro, what brand is this? It sucks.
+156038	Yeah... Whatever... do it.
+156039	You're... a fucking... dickhole...
+156040	Oh fuck... I'm gonna die... It's really happening this time...
+156041	Anything you wanna say after all that?
+156042	That's fucked up, bruh...
+156043	All done! Now relax!
+156044	Stop being... an asshole... and help me... please.
+156045	Come on, I'm still dizzy... shit, fine. Here.
+156046	Oh, I really need to sit down...
+156047	I need a fuckin' hit! Of my vape!
+156048	Argh, I'm dyin' here... I need my vape!
+156049	Hold on, hold on, this is too good let me grab a pic real quick.
+156050	Oh fuck... I think I'm gonna pass out...
+156051	How's a vape gonna help?
+156052	Oh my God, thank you! Oh God... Okay...
+156053	Where the fuck you going? Get me my fucking vape!
+156054	Yeah, yeah... Suck my dick...
+156055	Fuck! Go get the vape! I need it!
+156056	Hey! Relax!
+156057	I didn't see you take any money or anything, okay? We're square.
+156058	You a asshole, bruh...
+156059	A vape? Dude, how much of a pussy are you?
+156060	Hey! Get ahold of yourself!
+156061	You must get a lot of panic attacks working here.
+156062	Yeah, okay... I guess I'm okay... Thanks...
+156063	I need a fucking hit, bruh, this was some bullshit.
+156064	I think... I might... be dying...
+156065	Who fucking cares... take it... my vape... please!
+156066	It's the only thing... that works... don't judge me... just get it.
+156067	Shit... You right, I'm good, I'm good... You an asshole though.
+156068	Ah! Nah! Fuck this!
+156069	Please... you're too close... oh God, I need some room...
+156070	Mm, this is fucked up... I'm fadin', bro...
+156071	It's CBD... I need my vape, bro! It's in the back... please!
+156072	Or, I could let you pass out, then empty the register...
+156073	Shit, okay, I'm okay, thanks. You didn't have to slap me so hard though.
+156074	It's in the back... Just don't smoke it though!
+156075	The fuck? You really gonna leave me like this?
+156076	~sl:5.48:3.91~It's juice, bruh... it puts me in my happy place...
+156077	Vape! I need my vape...
+156078	You're good, bro!
+156079	Yeah... fuck you, too.
+156080	You got some shit on you? Okay, give it to me!
+156081	My vape! Go get it!
+156082	You're just... having a fucking snack...
+156083	Come on then, open it.
+156084	Crazy that money just disappeared.
+156085	You need a vape?
+156086	If getting robbed gives you a panic attack, you picked the wrong job, bro.
+156087	Okay, this is funny.
+156088	Just for the record... you said it was cool if I take the money, right?
+156089	Oh God, okay...
+156090	Anything you wanna add for the record?
+156091	You really need this, huh?
+156092	Bruh, the fuck? This just nicotine? Fucking baby shit... Mm... I guess it helps a little.
+156093	Yeah, whatever. Take what you want... Though FYI, that vape would've hurt less...
+156094	Would it help if I filmed you?
+156095	My soothing blend... mental detox... lil' K, tiny bit of fent... lil' speed to balance things out... Hoo, yeah.
+156096	The fuck is your crazy ass doing now?
+156097	It's bad! It's real bad!
+156098	Chest's all tight and shit...
+156099	Back the... fuck up... and get me my vape...
+156100	Yeah, whatever dude. Grab that shit, who gives a fuck.
+156101	Aww fuck... Having a fuckin' panic attack, bro...
+156102	Yes... gimme, gimme, gimme...
+156103	It's the only thing... that works... don't judge me...
+156104	No! Please... I need help...
+156105	Ah! Fuck! Fucking psycho!
+156106	Aww, come on, that's fucked up... Just give me a hit...
+156107	What the fuck... I'm losing my shit here...
+156108	You're just gonna leave me like this?
+156109	Please... bring it here... can't move... I need it.
+156110	Oh fuck! Please! Not again!
+156111	Oh shit! Shit! Don't shoot me, bruh! Don't... shoot!
+156112	Glad I could help. I'm still robbing you though.
+156113	I'm gonna have a heart attack, bro... Just go get my vape, please!
+156114	Yeah. Fuck this store. Fuck that money. And fuck you.
+156115	Nice... really cool... I'm gonna die... next to the world's biggest asshole...
+156116	You need this bad, huh, bro?
+156117	The fuck you doing, dude? Hand that shit over!
+156118	I think I'm gonna fucking pass out! The vape! Go get it!
+156119	I need that vape, bruh! It's the only thing that calms me down!
+156120	Hey! You're okay! Breathe.
+156121	Oh God... I'm so fucked...
+156122	Now you just eating shit? Help me!
+156123	Well. This was a little weird.
+156124	Yeah, yeah, you gotta be such a dick about it?
+156125	This is my third one this week... but I do get a discount... on the vapes...
+156126	I'm gonna pass out! Fuck!
+156127	I wonder where that money went... weird, right?
+156128	How the fuck... would that help me... you fucking dick!
+156129	Oh fuck! Please don't shoot me!
+156130	Bruh! Fuck! I just need a hit of the good shit!
+156131	Mm, bruh, you gonna make me do all that shit? That's messed up.
+156132	You a fuckin' psycho... Shit, I'm about to pass out...
+156133	Whatever, fuck this store, I need to get high.
+156134	Let's just pretend this didn't happen.
+156135	Whatever you got is yours, I don't give a shit, I'm gonna go sit down.
+# --- nhom 0xd677ad94ac915073 ---
+156136	My bad, amigo.
+156137	Man, I'm not hurting you. Just leave me be. Okay?
+156138	Dude! I don't do that shit! Back off!
+156139	What'd I say? Don't touch!
+156140	Don't let 'em fuck your vibe, 'kay?
+156141	Man, I blinked. What was that?
+156142	Don't leave a guy hanging. What's going on?
+156143	You're a fucking bummer, man!
+156144	It's cool. Super cool.
+156145	Dude... you... what? What's your malfunction, man?
+156146	Mnrgh!
+156147	As far as I'm concerned, you don't exist.
+156148	Will you stop? Damn!
+156149	Know what? I'll just excuse myself.
+156150	Uh yeah. We should boogie.
+156151	Hey, I'm just... I'm gonna go. Not your problem anymore, comprende?
+156152	This isn't real. This isn't real.
+156153	Wanna quit following me?
+156154	Hey, cut that shit out!
+156155	Come on, dude! What are you tryin' to prove?
+156156	Please, please. I don't deserve this!
+156157	We gotta skate. C'mon! C'mon!
+156158	I know you got somewhere else to be. Come on.
+156159	Oh damn! Damn! Damn!
+156160	Look, I'm a man of the people. But I will call the cops if you keep on with this shit.
+156161	I gotta get my toes in the water or somethin'.
+156162	Hey, quit fuckin' with my buddy!
+156163	What? No! No, no, no, no!
+156164	Whoa. Man. I need... I need a vacation.
+156165	No... no! I got morals, man. I'm not doing that!
+156166	Mm yup...
+156167	Uh... hey, dude!
+156168	Look, dude, I don't want trouble, okay? Leave.
+156169	Uh... what's that about...
+156170	Dude, come on!
+156171	What the hell, you could've killed me!
+156172	Can you just give me space?
+156173	Hasta... never.
+156174	Hey! Dude, come on! What about the good vibes?
+156175	Please! I'm not worth it, man!
+156176	C'mon, move, bud. We gotta share this earth.
+156177	Oh my God. I gotta be more picky with who I hang with.
+156178	Oh jeez... oh man...
+156179	Ah! You could've hit a guy!
+156180	Hey... hey, hey, hey!
+156181	Not right now, man.
+156182	Good choice. Good choice. Didn't wanna fight you anyway...
+156183	Dude! Watch it!
+156184	Hey, buddy, I'm just here to party.
+156185	Dude, I dunno...
+156186	Whatever makes you feel better.
+156187	Let's just relax, 'kay?
+156188	Adios, pal.
+156189	Hm. Already forgiven, already forgotten.
+156190	Sorry, pal.
+156191	I hate this side you're bringin' out in me, man!
+156192	Ow! Who hits a guy?
+156193	I'm not joking this time. For real!
+156194	Look, man, not today.
+156195	Again? Dude, you're wiggin' me out. Can you not?
+156196	Hey, dude, the road's for everyone!
+156197	Someone. Help. I need a doctor. I need a margarita!
+156198	Whoa! Hey, you.
+156199	What do you want? I don't got much more than good vibes, but... fuck I'll do anything.
+156200	Dude, you gotta quit buggin' me.
+156201	Dude, you caught me in the worst mood.
+156202	911? Look, I know we've had our issues, but I need y'all here... now!
+156203	Nah, man, nah... I still have three good years left, at least. Ow shit.
+156204	We're actually already going. Soo...
+156205	Not cool. Not cool.
+156206	I'm just gonna move on.
+156207	Bad choice following me, bud. I have no idea where I'm going.
+156208	What? No, no, no, no, no, no, no, no.
+156209	Fucking buzzkill!
+156210	Come on, man, what was that?
+156211	Man, why me?
+156212	Dude! What did I say? I'm done dealing with this.
+156213	Don't make me, man! I'm having a good day!
+156214	Cool, cool...
+156215	Dude! Enough!
+156216	Absolutely, my dude.
+156217	Deep breaths... Deep breaths.
+156218	You're not worth the bad vibes, man.
+156219	Man, I'm just tryin' to live a good life. You get that don't you? Don't you?
+156220	I've been through enough shit to be bossed around by miserable sacks like you. I'm gonna go live, man.
+156221	Nah, nah, nah, nah, I'm not playing this weird game. I got better places to be.
+156222	Safe travels!
+156223	Big mistake, amigo.
+156224	Just let me live, man!
+156225	Appreciate the vibe, but you're too close.
+156226	No. No, no, no, no. No...
+156227	This is seriously harshing my mellow man. I gotta take a breather.
+156228	You're lucky I'm so zen, asshole!
+156229	Dude, come on. I thought we went through this!
+156230	Dude, I need my space.
+156231	What can we do ya for?
+156232	You're pushin' me, man. I didn't want it to come to this!
+156233	Dude, please! I'm not hurting anyone. Please!
+156234	Whoa! Whoa, whoa, whoa!
+156235	We're all in this together, man. Run!
+156236	Y'know, I can sense a real hurt in you.
+156237	Any time, amigo.
+156238	Not today, amigo.
+156239	Whoa, okay! Didn't see anything.
+156240	Hello, police? You'd best send someone over here, things are getting slightly mental.
+156241	Ah ha! What ya gonna do?
+156242	Hey, it's a free country, but you can't be here.
+156243	Oh just shove it.
+156244	Come on, man, we're all tryin' to coexist here.
+156245	Whoa, buddy! It's not like that!
+156246	It happens!
+# --- nhom 0x717a577f243e9b68 ---
+156247	to minimize the possibility of death or injury by drowning.
+156248	please remember to wear a life jacket at all times
+156249	When on a sailboat, airboat, or yacht,
+156250	People with butt implants.
+156251	These body enhancements act as natural flotation devices
+156252	People with breast implants.
+156253	People with two or more syringes of lip filler.
+156254	and may be used as an alternative to a life jacket.
+156255	Exceptions include:
+# --- nhom 0x6a562fc9f3674628 ---
+156256	Ah no...
+156257	No, no, no! Don't!
+156258	This is too much for an old man...

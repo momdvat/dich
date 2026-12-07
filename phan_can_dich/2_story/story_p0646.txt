@@ -1,0 +1,272 @@
+# GTA6 VIET HOA | phan story_p0646 | 267 dong | id 203960-204226
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 267 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0646_ban_dich.tsv
+# --- nhom 0xe610d5fc3451456c ---
+203960	~sl:0:1.95~Hello, Hugh Janus?~sl:0.31~Hugh Janus, it's the police, open up! We'd like to come in!
+203961	If anybody comes asking, just pretend you don't know me.
+203962	~sl:0:0.87~Oh, God, where is it?
+203963	As you can see, the investigation is still ongoing.
+203964	~sl:0:1.5~What's that fucking guy done now?~sl:0~I told you a hundred times it was a bad idea!
+203965	~t~~sl:0:1.53~Unknown Language: Open your fucking eyes!
+203966	They're saying they already pulled a guy out, we don't know.
+203967	Seriously, the cops, Lucia?
+203968	Don't move! Stay on the fucking ground.
+203969	~sl:1.98:3.53~Okay. Thank you, sir. Thank you so much!
+203970	You crazy.
+203971	Hey, ma'am, stay where you are and do not move.
+203972	We ask that you please remain calm and return to your homes.
+203973	~sl:0.54~Jesus, Lu!
+203974	Jay's there.
+203975	Hey. Put this on.
+203976	Hey! You know Jason?
+203977	~sl:0:2.22~Dispatch, I'm responding to a disturbance~sl:0.03~at a construction site just north of the fire.
+203978	I need to get him out, they're already looking for him.~n~~m~They?
+203979	That's a fucking sign, man. That's a fucking sign right there.
+203980	~sl:0.59~Where is bag now?
+203981	~sl:0:1.08~Give me bag!
+203982	~sl:0:1.8~Sure, one sec.
+203983	Pst! Hey!
+203984	I'm doing my job. I suggest you do yours, too.
+203985	~sl:0.2:1.84~And if I know that girl's cervix...~tone~ [laughs] ~tone~
+203986	~sl:0.25:1.13~Shit, the cops.~sl:0.75:1.78~They're stopping everyone. Fuck.
+203987	Fuck you, ask Mattia!
+203988	~sl:0:3.96~We want to be able to sleep peacefully at night, knowing some manic~sl:0.04~isn't going to show up and burn down our houses one by one!
+203989	Dispatch! We've located a possible suspect. One Hispanic female...
+203990	Pst! You better keep your fuckin' mouth shut!
+203991	Copy that. We'll let them know on the east and west side.
+203992	Suspect sighted, westbound!
+203993	~sl:0:1.04~Where are you heading, miss?~sl:1.36:0.9~Mm-hmm.~sl:1.08~Okay.
+203994	~sl:0.71~Give me! Give me!
+203995	~tone~ [coughing] ~tone~Fuck! The money!
+203996	Smells like gas.
+203997	Okay. Can you maybe tell us where you were? When you got back?
+203998	You set us up.
+203999	Do it... fucking do it.
+204000	On the car?
+204001	Shh. It's okay. Down, boy.
+204002	~sl:0:2.85~Uh... I am sorry about that, ma'am.~sl:0.64~Maybe you might have to postpone teaching?
+204003	~sl:0.85~Where is the bag, you give me now.
+204004	~sl:0:1.6~Show your hands! Lemme see your hands!
+204005	~sl:0:1.7~It's better if you don't know.~sl:0.09~I don't wanna drag you into this.
+204006	Let's do a quick search around here until we got more units.
+204007	Love you.~n~~m~Love you.
+204008	Ma'am! Do not move! Stay exactly where you are!
+204009	~t~Unknown Language: Shit.
+204010	There's someone over here!
+204011	What's-  Oh, honey, were you in there?
+204012	Hide under that blanket. Stay the fuck down.
+204013	I can kill you, understand?
+204014	~sl:2.7:1~Fuck you!
+204015	We're still investigating the cause.
+204016	Ugh! Give me bag!
+204017	~sl:1.28:1.23~What's, uh... goin' on?
+204018	~sl:6.16:1.19~Burim?
+204019	Hmm. Do I have a legal obligation to answer that question?
+204020	Burim?
+204021	This place is bullshit! Fucking bullshit!
+204022	Oh my God, Lucia!
+204023	~sl:0:3.13~I hate to even bring it up, but is there any chance~sl:0.05~you could not use sirens, and turn off your emergency lights?
+204024	~sl:3.53~Get the fuck off me!
+204025	~sl:0:1.68~What kind of message do you think that sends~sl:0.04~about who we are as a country, huh?
+204026	I know. Trust me, okay?
+204027	~sl:0:1.96~Okay, then. You can go.~sl:0.94~Drive safely.
+204028	Just stay calm and smile.
+204029	Stop, stay down.
+204030	~t~Unknown Language: Screw this! Where's the fucking bag?
+204031	~sl:0:2.85~Hey... you all wanna just stand here screaming at me,~sl:0.03~you go right ahead, but I don't have to listen!
+204032	I know where I'm going, go.~n~~m~Okay, okay.
+204033	Stay the fuck away from Jason, you crazy bitch.
+204034	~sl:0.42~I can't find shit in here!
+204035	It's the prison wife!
+204036	~sl:0.45:0.86~Burim?
+204037	Please remain inside your homes.
+204038	Hold on, let me just... let's just think here for a second, huh?
+204039	~sl:0:3.16~Finds us doing what? Doing nothing? Exactly.~sl:0.39~Believe me. You have much learn, young grasshopper.
+204040	~sl:0:1.78~We got mixed up with some bad people.~sl:0.15~And now we have to disappear for a while.
+204041	If it turns out this was on purpose, I'd say that's a strong lead.
+204042	~sl:0:2.23~I'm sorry, I'm actually really in a hurry!
+204043	If you know something, sir, yes. Absolutely.
+204044	Again, you must return to your homes.
+204045	Thank you for your time, sir.
+204046	Suspect sighted, southbound!
+204047	~sl:0.71:0.97~Give me bag!
+204048	Did you do this? Girl! Oh, my God.
+204049	Alright, scooch over.~n~~m~Girl, what?
+204050	~sl:0:2.9~Oh, my little hero.~sl:0.68~Oh, Jason, honey. I always told him he should get a dog.
+204051	'Ey! Where's the bag? Tell me!
+204052	~sl:0:2.88~There is an ongoing investigation.~sl:0.48~We'll have an answer for you, when we have answers. Is that understood?
+204053	That's right! You work for us, we don't work for you!
+204054	Suspect sighted, eastbound!
+204055	Right, but you don't know if I know anything, correct?
+204056	Yes, yes, all of them. See, I work remotely from home,
+204057	They're putting out an APB on her, if they haven't already.
+204058	~sl:0:2.03~Dispatch, see if you can get me more additional units~sl:0.02~down here to close this area off, please.
+204059	~sl:0:2.48~Yeah, your complete lack of responsibility.~sl:0.22~What if somebody finds us?
+204060	~sl:0:0.76~To the hospital.~sl:0.82:1.31~My sister's in labor.
+204061	I'll keep that in mind, sir.
+204062	I wasn't.
+204063	~sl:0:1.47~Well, whatever we're dealing with,~sl:0.09~it's all in the house. It's not out here.
+204064	Stop resisting! Stop resisting!
+204065	Suspect sighted, northbound!
+204066	Hey! You didn't see me, okay?
+204067	You "wasn't" what?
+204068	~sl:0.71~Get off me!
+204069	I don't like the sound of "they."~n~~m~Go!
+204070	~t~Unknown Language: Just keep looking!
+204071	~sl:0:1.86~Sir, like I mentioned before,~sl:0.04~whatever you do know may help us with the ongoing investigation.
+204072	Assuming he meant to, of course. Which, yeah, seems very unlikely.
+204073	Lucia, what is wrong with you? Get in!
+204074	Alright, gameplan! See anyone suspicious, we take 'em in.
+204075	~t~Unknown Language: Fuck me, under the bed! I didn't look under the bed. Oh my God.
+204076	~t~Unknown Language: What's this? What's this? Garbage, garbage, garbage, everywhere?
+204077	Fits me better, anyway.~n~~m~Fuck you!
+204078	Huh? Who the hell are you?
+204079	Right, so my question is, where's she at?
+204080	~sl:0:1.8~Fuck you, ask Mattia!
+204081	~sl:0:3.72~Woah, woah. Let's slow it down here, professor, alright?~sl:0.61~Do I have to call my lawyer?
+204082	That doesn't seem off to you?
+204083	Who the- Oh, honey, were you in there?
+204084	This is nuts, I love you, I'm sorry I gotta go!
+204085	This connected to the visitor's center thing?
+204086	~sl:0:3.26~so you can imagine when I'm teaching, how alarming it is to my students~sl:0.04~to hear sirens and see blue and red lights flashing across my ceilings.
+204087	~sl:0:0.7~Really?~sl:0~Because I'm feeling fairly dragged into this right now.
+204088	A guy just doesn't walk into a house and blow himself up, right?
+204089	Put this on, but I want it back.
+204090	~sl:0:4.17~Officer! Officer, that's my neighbor's house!~sl:0.07~Oh, he's the sweetest young man. Please tell me he wasn't inside.
+204091	~sl:0.7~Tell me... tell me where's the bag.
+204092	Which incident do you mean, specifically?
+204093	~sl:1.02:1.75~Okay, who do I have to talk to?~sl:0.16~Because you're obviously not the one. This is ridiculous.
+204094	~tone~ [sigh] ~tone~Roadblock, up ahead. Keep your head down.
+204095	But he had a girlfriend, or maybe a roommate?
+204096	Potential suspect sighted north of the area.
+204097	~sl:0:2.58~She's already past five centimeters dilated.
+204098	Hey, hey, listen here, buddy.
+204099	~t~~sl:0.41~Unknown Language: Stupid slut.
+204100	Well, I guess people react differently under pressure.
+204101	No problem, my supervisor will be here shortly.
+204102	Like, were you home before the incident occurred?
+204103	I'm afraid we don't know yet, ma'am.
+204104	~sl:0:2.35~Mr Janus has been kind enough to offer a statement.~sl:0.29~One of the few people who actually saw something and wants to talk.
+204105	~sl:0:3.98~I understand you're just doing your jobs. I work in education,~sl:0.06:2.58~so I understand exactly what you guys are going through~sl:0.06~and dealing with right now, believe me, I do.
+204106	No, you listen. You don't tell me what to do, alright?
+204107	Big, big mistake!
+204108	~sl:0:5.42~Oh, I hope he didn't fall asleep with the stove on.~sl:0.09~You know, it's easier than you think after a couple Mai Tais.
+204109	Potential suspect sighted east of the perimeter.
+204110	~sl:1.36:2.77~I teach English as a foreign language.~sl:0.07~A lot of my students are Asian, based abroad.
+204111	Potential suspect sighted, south of the perimeter.
+204112	One of the rooms on the second floor, what's going on?
+204113	~sl:0:4.32~Lucia. Oh my God, there are cops everywhere. I can't get to the house!~sl:0.5~What am I supposed to do?
+204114	~t~Unknown Language: Stupid slut.
+204115	Like, this is the problem, you're always so secretive.
+204116	~sl:0:3.27~So, you're asking me if I was home before the incident?~sl:0.69:2.02~The incident in question being the fire~sl:0.04~that started over at that house, over there.
+204117	Stay where you are and text me your location, I'm coming to you!
+204118	~t~~sl:0:3.09~Unknown Language: More shit. Jesus Christ!~sl:0.3:2.74~In Serbian: Whether it's here or not. It will fucking burn, huh?
+204119	~t~Unknown Language: Fuck's sake. Give the bag!
+204120	~t~Unknown Language: Stop!
+204121	~sl:0:3.37~House is miles away from where the fire is but they saw something?~sl:0.03~What, with binoculars? Or they were there when it happened?
+204122	Go back inside!
+204123	Remain calm and return to your homes.
+204124	~sl:0:2.53~Mattia ask you to take for him, you take, yes?~sl:0~Don't make trouble for yourself.
+204125	~sl:0:1.7~What, you telling me you didn't hear that?~sl:0.49~I'm pretty sure there's something over here, man.
+204126	You're not in any danger at this present moment.
+204127	Why wait to make a statement now, why didn't he call earlier?
+204128	Hey Andy, I'm so sorry. I owe you one.~n~~m~Hey.
+204129	~sl:0:2.69~Mattia ask you to take for him, you take, yes?~sl:0~Don't make trouble for yourself.
+204130	Ma'am, I have to get back to work.
+204131	Potential suspect sighted west of the area.
+204132	Cal, where's Jay?
+204133	I understand, but you can also appreciate that this is an active crime scene.
+204134	Is there anybody out here?
+204135	~sl:0:2.8~I mean, look, someone had to have been, right?~sl:0.44~Whether it's the occupant, his girlfriend... or whatever.
+204136	Okay. We ask your boyfriend... in hospital.
+204137	Correct, sir.
+204138	Bitch, hurry up and get in!
+204139	Ma'am, just try to calm do-
+204140	Exciting, isn't it? It's all a mystery.
+204141	Go back inside your homes, people.
+204142	Please return to your homes and remain inside until further notice.
+204143	I mean, any bit of information would help us at this point, sir.
+204144	~sl:2.03~Get the fuck off me!
+204145	Now, get out of here.
+204146	Just text me where you are, I'll come to you.
+204147	Alright, come through!
+204148	~sl:0:0.99~Jesus, look at you.~sl:0:2.36~Get in the back, quick, there's cops all over the place.
+204149	You have bag, give me now!
+204150	Hey, do you want me to wait, or anything?
+204151	~sl:0:2.26~Once again, we ask that you return to your homes~sl:0.04~and remain inside for your own safety.
+204152	Lucia, c'mon, get inside.
+204153	You think she might be still around?
+204154	Uh-uh, bitch, I'm keepin' this.
+204155	Shit. Shit. Urgh.
+204156	~sl:0:3.04~Listen, officer, we got a rental in the neighborhood~sl:0.03~with all kinds of psychos comin' in and out.
+204157	Sir, excuse me, sir? Officer? Officer?
+204158	Best thing for everybody is to remain calm and remain inside.
+204159	~sl:0:5.75~I always thought I had time, you know, to change his mind.
+204160	Who the hell do you think you're talking to?
+204161	~sl:0:3.69~And all you've said is we're safe at this present moment?~sl:0.1~Those were your words, officer!
+204162	Dude, it's not a mystery, it's a fucking prank.
+204163	You tell me. It's a pretty strange coincidence.
+204164	But I want it back.
+204165	Give me the bag!
+204166	Gimme that.~n~~m~Who are they?
+204167	Nah, girl, you've done enough already.
+204168	But, like, are you gonna be okay?
+204169	Hey, ma'am. My supervisor will head over shortly.
+204170	~sl:0:3.05~At this present moment? What is that supposed to mean?~sl:0.31~You're being very vague, officer.
+204171	Lucia, there's police everywhere!
+204172	~sl:0:1.51~Look... look...
+204173	~sl:1.08:1~Ugh!
+204174	Ask her if she knows!
+204175	'Ey, easy partner, alright. How'd you come to that conclusion?
+204176	Gimme your hands!
+204177	~sl:0:3.96~Andy? I'll call...
+204178	~sl:2.68~Fuck you, ask Mattia!
+204179	Holy shit. What happened?
+204180	~sl:0:1.64~Get your fucking hands off of me!
+204181	~t~Unknown Language: Ah, bitch!
+204182	~sl:0:3.25~I wanted to light his house on fire so many times...~sl:0.56~but I couldn't. I loved him too much!
+204183	Look, fits me better anyway.~n~~m~Fuck you!
+204184	~sl:0:3.84~I just gotta say, if it wasn't for Arugula barking,~sl:0.09~it could've been my house we're lookin' at.
+204185	Hey. Stop talkin' to the fuckin' cops.
+204186	Call me, don't go and forget.
+204187	Go home, for your own safety.
+204188	I love your uniform.
+204189	~sl:0:2.28~Because we're stood outside like a couple toolbags,~sl:0.01~and nobody's come to the door.
+204190	~sl:0:1~License and registration, please.~sl:2.69:0.99~Mm-hmm, yep.
+# --- nhom 0x6ad72e3617be6b5f ---
+204191	Uh, what the fuck are you doing in my car?
+204192	Got good suspension. Critical. Okay, you know what I'm talking about. Mmm...
+204193	Get your ass out my shot, what the fuck?
+204194	Shut the fuck up, oh my God!
+204195	Hey, if you're not paying for parking, you gotta go.
+204196	My screen better not be fuckin' cracked...
+204197	If you broke my phone, I swear to God!
+204198	Now this is good content.
+204199	You on my Snapmatic page, huh? I'm that bitch, as you can see. Remember that. Don't fuck with me...
+204200	Ugh, now I'mma have to edit this shit together...
+204201	Umm, don't fucking come over here, I'm busy!
+204202	Don't worry, I'm gonna like and subscribe...
+204203	Head all the way up their funky fuckin' ass... and I can't help with that...
+204204	Mind if we get a few with me?
+204205	It's been real, but I really need you out my ride.
+204206	Wow, nice phone...
+204207	Car post tax. Let's go, hand it over.
+204208	Honestly, probably your selfies that cracked the screen...
+204209	Can I see that for second?
+204210	Now stay away from my shit.
+204211	Bright side, you got less screen time now...
+204212	What? Shit, fine, okay! Here! Broke ass bitch.
+204213	Okay, front seat feet pic time, let's get that bag...
+204214	Yeah, yeah, just give me a second... damn... best thing that ever happened to your ride...
+204215	Yeah, yeah, whatever, babe...
+204216	I mean, I can slap you out my car if you want...
+204217	I'm do what I do, boo, and ain't nothing you can do about it...
+204218	Ay, I got some heat up in here, okay?
+204219	I'm gonna call whatever 1-800 number there is to handle dumb bitches like you and go off! You don't deserve to be free!
+204220	Eww, what the fuck is wrong with you?
+204221	There it is! Little hint of the coochie cooch... They gonna eat this shit up!
+204222	Appreciate the love, but it's time for you to bounce.
+204223	Eat a bag of musty dicks, bitch!
+204224	Ow! What the fuck is wrong with these dumb fucking bitches out here?
+204225	~sl:0:1.27~Womp motherfuckin' womp...~sl:0.66:1.83~I'm not leaving till I finish, damn!~sl:0.19~Best thing that ever happened to your stiff-ass ride...
+204226	How the hell you get a whip this nice anyway...

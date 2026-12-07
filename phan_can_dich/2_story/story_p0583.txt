@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0583 | 350 dong | id 184374-184723
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0583_ban_dich.tsv
+# --- nhom 0xdf44a587f3e5b1e8 ---
+184374	Manniken Stills - Standard
+184375	Ornate Pocket Watch
+184376	ExeKKKutioner - Violet
+184377	Otis Adams - Silver
+184378	Harold Toye (Pink)
+184379	Capsule - Pink
+184380	An ancient gold container used for tobacco.
+184381	Jakob Markic (Silver)
+184382	Ancient Ceremonial Mask
+184383	B'ryan Barnett - Silver
+184384	Ratface - Maroon
+184385	Braelynn (Purple)
+184386	Todd (Blue)
+184387	Christel - Purple
+184388	Anthony Poke II - Silver
+184389	Gouwan Marcus
+184390	Lavinia - Deep Red
+184391	Dravy Mease - Yellow
+184392	Duke King (Silver)
+184393	President Blunt (Blue)
+184394	Benjamin Quintana - Standard
+184395	Thelma - Standard
+184396	Dravy Mease - Silver
+184397	Vanessa (Bronze)
+184398	Ian Harris (Gold)
+184399	Beverly (Bronze)
+184400	White Devil (Violet)
+184401	Jemila - Deep Red
+184402	Side Effect - Light Blue
+184403	Zaria “RI RI” Luckett (Silver)
+184404	Lexi Campbell - Bronze
+184405	Nikkander Orlov - Purple
+184406	Marquise Bernard - Standard
+184407	Louise (Bronze)
+184408	Anthony Poke II - Navy Blue
+184409	Capsule (Blue)
+184410	Santiago Lopez - Standard
+184411	Boris (Gold)
+184412	Marquise Bernard
+184413	Beverly - Bronze
+184414	Georgia - Deep Red
+184415	Foxy Ho - Bright Green
+184416	General Surgeon - Orange
+184417	Badge (Teal)
+184418	Blake Balls - Silver
+184419	Christian Yee - Navy Blue
+184420	Louise (Silver)
+184421	Georgie Macklerath - Bronze
+184422	The Ratster - Purple
+184423	White Devil (Red)
+184424	Remy Herbert (Orange)
+184425	Sione Apa - Deep Red
+184426	Thunder Lee - Standard
+184427	Disastrous Duo - Blue
+184428	Jakob Markic - Purple
+184429	Gerry Northgate - Standard
+184430	A stained gold piece.
+184431	Lucky - Standard
+184432	Nevaeh - Standard
+184433	Anthony Poke II (Red)
+184434	Mario Rugama - Silver
+184435	MR.I (Orange)
+184436	Chibuike Bello (Gold)
+184437	Ratface - Gold
+184438	Randolph Topolski (Bronze)
+184439	Maximus Goldbart (Yellow)
+184440	Capsule - Orange
+184441	A crude and roughly shaped bar of solid gold.
+184442	Golden Fish
+184443	Right Wing's Truck - Red
+184444	Kalvyn - Standard
+184445	A solid gold figurine of a llama.
+184446	Nicky McVee - Silver
+184447	Jakob Markic (Yellow)
+184448	Badge - Dusty Pink
+184449	Carl Camp - Standard
+184450	Ratface (Blue)
+184451	Anthony Poke II - Deep Red
+184452	Jonah Clemmons - Navy Blue
+184453	Dylan Ezequiel Mack Jr. - Silver
+184454	Aimie (Red)
+184455	Foxy Ho (Red)
+184456	Chrissie - Deep Red
+184457	Demario Richardson - Silver
+184458	Right Wing's Truck (Blue)
+184459	Gerry Northgate
+184460	Kadisha - Pink
+184461	Fornicator - Pink
+184462	Jada Watts (Gold)
+184463	Braelynn (Pink)
+184464	Oluwa Mohammed
+184465	Lev Volkov - Bronze
+184466	The Educated Woman (White)
+184467	Otis Adams - Orange
+184468	KKKlash - Bright Red
+184469	Atonga Alaalatoa - Standard
+184470	Demario Richardson (Silver)
+184471	Armando Ibarra JR. - Standard
+184472	Manniken Stills
+184473	Jakob Markic - Yellow
+184474	Wenyen Deng
+184475	Clarissa - Bronze
+184476	Maleek Rivers - Silver
+184477	Drake - Bronze
+184478	Ellie Burke - Dusty Pink
+184479	Lalo Velasco (Silver)
+184480	President Blunt (Red)
+184481	Damarion Carter (Silver)
+184482	Harold Toye - Silver
+184483	Axel Hughes - Standard
+184484	Oskar Wolff - Silver
+184485	MR.I (Blue)
+184486	Julia - Gold
+184487	Rider Butler (Gold)
+184488	Quinton Allen (Bronze)
+184489	Terrance Ericks (Gold)
+184490	The Educated Woman - Red
+184491	Lexi Campbell (Bronze)
+184492	KKKlash - Bright Green
+184493	Lavinia - Purple
+184494	Leroy Rook - Silver
+184495	Swallow - Blue
+184496	Great Uncle Sam & President Blunt - Blue
+184497	Katie K
+184498	Vaccerine - Pink
+184499	Demario Richardson - Bronze
+184500	Illuminaughty (Maroon)
+184501	Whitewash - Bright Green
+184502	Silver Age Betrayal - Purple
+184503	Quinton Allen - Gold
+184504	A large golden plate depicting a grinning face.
+184505	General Surgeon (Orange)
+184506	Renata Vasquez - Dusty Pink
+184507	Beverly - Silver
+184508	Bryson Powers
+184509	Maleek Rivers - Bronze
+184510	Badge - Silver
+184511	Dimitri Petrov
+184512	Alvin Orlowski - Standard
+184513	Duke King - Navy Blue
+184514	Snowbunny - Bright Green
+184515	Malena - Pink
+184516	White Devil (Green)
+184517	Chico Bonez
+184518	Ride or Die - Bright Green
+184519	Chibuike Bello - Bronze
+184520	Skyla - Standard
+184521	Flamer & Right Wing (Blue)
+184522	Brianna Blue - Pink
+184523	Renata Vasquez (Teal)
+184524	Ulysses Whitlock - Gold
+184525	Julian Cruz (Bronze)
+184526	Fornicator (Pink)
+184527	Laki Maivia (Gold)
+184528	Badge (Bronze)
+184529	Pricilla Pace - Silver
+184530	Alexander Avain (Orange)
+184531	Leroy Rook (Silver)
+184532	Branko Roncevic
+184533	Jemila (Purple)
+184534	Kyle Lewicki - Orange
+184535	Anthony Herndon - Silver
+184536	Immigrantasma - White
+184537	Ulysses Whitlock - Silver
+184538	Christian Delgado
+184539	Georgie Macklerath - Silver
+184540	Ali Zeidan
+184541	Badge (Gold)
+184542	Todd - Maroon
+184543	Demario Richardson (Bronze)
+184544	iFred (Maroon)
+184545	Georgie Macklerath (Bronze)
+184546	Jemila (Pink)
+184547	Aimie - Deep Red
+184548	Bryson Powers - Standard
+184549	Founding Fathers (Violet)
+184550	President Blunt - Blue
+184551	Iron Meteorite
+184552	Mario - Standard
+184553	Kelly (Purple)
+184554	Ichiro Yamada - Bronze
+184555	Disastrous Duo - Maroon
+184556	Jada Watts (Bronze)
+184557	Meghan (Gold)
+184558	Dartanyon Pearson
+184559	Georgia (Pink)
+184560	ExeKKKutioner (Violet)
+184561	Alexander Avain (Blue)
+184562	Ratface (Silver)
+184563	Chrissy Deangelo
+184564	Christian Yee - Deep Red
+184565	Kadisha (Pink)
+184566	Aoi Watanabe
+184567	The O.G. - Bright Red
+184568	Terrance Ericks - Bronze
+184569	Randolph Topolski (Gold)
+184570	Dylan Ezequiel Mack Jr. (Gold)
+184571	Fornicator (Orange)
+184572	President Blunt - White
+184573	Lexi Campbell (Silver)
+184574	Bruce Goosen
+184575	Chip
+184576	An antique pewter gauntlet.
+184577	J.D. Wild
+184578	Anthony Poke II (Blue)
+184579	Dr. Placebo - Pink
+184580	Chibuike Bello (Bronze)
+184581	Christian Freeman - Deep Red
+184582	Juan Carlos Garcia - Standard
+184583	Rion Yapa - Bright Orange
+184584	Funny Bones - Orange
+184585	Blake Balls (Silver)
+184586	L.Heavy
+184587	Carlos Larios - Bronze
+184588	Lalo Velasco (Gold)
+184589	The O.G. (Red)
+184590	Flamer & Right Wing - Blue
+184591	Lloyd Robinson
+184592	A shaped block of solid gold.
+184593	Jada Watts - Bronze
+184594	Mario Rugama (Silver)
+184595	Jude Flores - Standard
+184596	Maximus Goldbart - Deep Red
+184597	Victor Maravilla - Standard
+184598	Boris (Silver)
+184599	Harley - Standard
+184600	ExeKKKutioner - Bright Green
+184601	Emma Croydon - Gold
+184602	The Educated Woman (Red)
+184603	Right Wing's Truck (White)
+184604	Thien Trinh - Gold
+184605	Terrance Ericks - Gold
+184606	Cyrus - Standard
+184607	Immigrantasma - Red
+184608	Snowbunny - Violet
+184609	Silver Age Betrayal - Maroon
+184610	Clarissa - Gold
+184611	Fornicator - Orange
+184612	Malena (Red)
+184613	Mario Rugama - Deep Red
+184614	Vanessa - Silver
+184615	Captain Kreuks (Purple)
+184616	The Ratster - Maroon
+184617	A brass bell belonging to the sunken Santa Sierra ship.
+184618	Demario Richardson - Gold
+184619	Demario Richardson (Gold)
+184620	A battered gold piece.
+184621	Martian Meteorite
+184622	Carlos Larios (Gold)
+184623	Damarion Carter (Yellow)
+184624	A solid gold cup adorned with rubies.
+184625	President Quinn - White
+184626	Ratface - Purple
+184627	Right Wing vs Left Wing - Blue
+184628	Wokester (Purple)
+184629	Wokester - Blue
+184630	Whitewash (Violet)
+184631	Great Uncle Sam & President Blunt (Blue)
+184632	Femi-Nemesis - Silver
+184633	Dr. Placebo (Pink)
+184634	Right Wing's Truck - White
+184635	Emma Croydon (Silver)
+184636	Jonah Clemmons (Silver)
+184637	Aimie - Purple
+184638	Captain Kreuks - Maroon
+184639	MonaLi$a - Gold
+184640	Foxy Ho (Green)
+184641	Beverly - Gold
+184642	Sammy Woodsworth - Standard
+184643	Angel Cienfuegos (Pink)
+184644	Noah Marcus (Bronze)
+184645	James Bowery - Deep Red
+184646	Leroy Rook (Gold)
+184647	Clarissa - Silver
+184648	Samuel Buono - Navy Blue
+184649	The O.G. (Green)
+184650	Anthony Ross (Silver)
+184651	Asher Rodriguez
+184652	Officer Pig (Red)
+184653	Leon Correo (Pink)
+184654	Oskar Wolff - Teal
+184655	The Ratster (Purple)
+184656	Georgia - Purple
+184657	They (Blue)
+184658	Christel (Purple)
+184659	Mateo Caballero (Gold)
+184660	Xavier Gomez - Standard
+184661	Disastrous Duo (Blue)
+184662	Funny Bones (Blue)
+184663	Right Wing's Truck - Blue
+184664	KKKlash (Red)
+184665	A large serving spoon with a decorative handle.
+184666	Founding Fathers - Violet
+184667	James Bowery (Silver)
+184668	Ellie Burke (Pink)
+184669	Anne Florence - Teal
+184670	Louise - Gold
+184671	Terrence Jackson (Silver)
+184672	Georgia (Red)
+184673	Jakob Markic - Silver
+184674	Femi-Nemesis - Bronze
+184675	Garth Buxton - Standard
+184676	Lev Volkov (Silver)
+184677	Remy Herbert - Navy Blue
+184678	Ian Harris (Silver)
+184679	Harold Toye - Light Blue
+184680	Amber
+184681	Clarissa (Silver)
+184682	Lupin Juarez - Standard
+184683	Franklin Turner (Bronze)
+184684	Carlos Larios - Silver
+184685	Seo-Jun Kim
+184686	Blake Balls - Bronze
+184687	The O.G. - Bright Green
+184688	A rusted gold piece.
+184689	President Quinn (White)
+184690	Gold Doubloons
+184691	Malena (Pink)
+184692	Jackson Belton
+184693	Braelynn (Red)
+184694	Chastity
+184695	Dylan Ezequiel Mack Jr. - Bronze
+184696	Kadisha - Deep Red
+184697	Femi-Nemesis (Silver)
+184698	Terrence Jackson (Red)
+184699	Death of Swallow - Purple
+184700	Daisy
+184701	Luke X
+184702	Swallow - Purple
+184703	Ellie Burke - Teal
+184704	Quinton Allen (Silver)
+184705	Anne Florence (Pink)
+184706	A solid gold and intricately engraved pocket watch.
+184707	B'ryan Barnett - Bronze
+184708	Atonga Alaalatoa
+184709	Flamer & Right Wing - White
+184710	Christel (Red)
+184711	Flamer - Red
+184712	Ricardo Zamudio
+184713	Jackson Belton - Standard
+184714	Anne Florence - Silver
+184715	Kadisha - Purple
+184716	Jesus De Fuente - Standard
+184717	Astrolabe
+184718	Nikkander Orlov (Silver)
+184719	Julia - Silver
+184720	They (Red)
+184721	Shovel
+184722	Kelly - Purple
+184723	Duke King (Blue)

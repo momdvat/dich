@@ -1,0 +1,337 @@
+# GTA6 VIET HOA | phan story_p0080 | 329 dong | id 27406-27744
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 329 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0080_ban_dich.tsv
+# --- nhom 0x400ccb179fc1e976 ---
+27406	 Oh, hey. My sink's still broken, you know...
+27407	Hey! Get the fuck outta here, you bunch of skidmarks!
+27408	~sl:0:2.32~Not this sink, silly.~sl:0.62:1.53~~tone~ [seductively] ~tone~The kitchen sink...
+27409	Fixtures.
+27410	~sl:0:2.23~Honestly, the water won't go down at all.~sl:0~I've been doing all my dishes in the bathroom, so gross.
+27411	Wait, a bomb- what bomb?
+27412	~sl:0~~tone~ [groans] ~tone~Yeah... it's just, you know, been so crazy...
+# --- nhom 0xd2c23345bcb8c8d1 ---
+27413	Shitty Tattoos
+27414	We're Not Cool
+27415	Don't Worry About It
+27416	Yes, Hard Feelings
+27417	You a Nurse?
+27418	Thanks Anyway
+27419	Ask Him Later?
+27420	Dunk's an Idiot
+27421	We're Cool
+27422	Sold Me Zombix
+27423	No Thanks
+27424	Screw That
+# --- nhom 0xd4976a9dd44317cd ---
+27425	Hmph, right. Talk to me when you got one of these next-door.
+27426	Jason, what are you doing?
+27427	~sl:0:5.2~I know I can. "There is no right way..."
+27428	Are you fuckin' crazy, man?
+27429	W-w-w-wait, you too?
+27430	Wow... That, uh... sounds like a good time.
+27431	~tone~ [sighs] ~tone~Not your landlord, Mandy. And I was talking about your neighbors.
+27432	Holy shit, this guy's cracked!
+27433	Don't spook 'em! They'll leave a bad review!
+27434	Guess I'll see you around, Jason.
+27435	Know what? I feel bad for your prison wife.
+27436	You fuckin' with me? Move.
+27437	~sl:0:1.18~So, uh...~sl:0.86~How you been?
+27438	~tone~ [laughs] ~tone~That's the idea!
+27439	Just come in here for a sec!
+27440	Yeah, well, it's louder than a fuckin' warzone, man...
+27441	Yeah, this is what I'm dealing with.
+27442	Fine. Have it your way, Jason.
+27443	Ugh, I'm so sorry about your house, Jason. Where are you staying now?
+27444	Oh, and I won't be thinking about my friend Jason in there...
+27445	Think you're scaring people, man!
+27446	Matter of fact, I might start recording this shit soon...
+27447	Hey, this is my property, with my guests. And now I'm gonna have to kick your ass.
+27448	~sl:0:5.11~Too bad! I won't stop till these renters fuck off or leave a shit review!
+27449	~sl:0:1.1~Dumbasses.~sl:0.62:1.13~What the fuck...~sl:0.32~Aw, here we go...
+27450	Oh. You're alive.
+27451	Get used to this shit, baby! I'll be here all weekend! ~tone~ [laughs] ~tone~Take that!
+27452	Sure. I got five minutes.
+27453	Good thinkin', man.
+27454	You hearin' this shit? Sounds like a cracked out woodpecker's salsa rave in there!
+27455	Sounds way more fun than whatever you're doing.
+27456	Think you could put your clothes back on, now.
+27457	Say, man... You know what the fuck they're doing?
+27458	~sl:0:3.26~Woohoo! You like this shit, don't you?~sl:1.28:1.27~Ah shit.~sl:0.34~No one understands property value anymore.
+27459	Absolutely-fuckin'-yes, I am!
+27460	Yep, Hank will hear all about you people...
+27461	The hell's this guy doing?
+27462	Pretty sure I could sue you for this! It's traumatizing!
+27463	Hello, are you homeless or what?
+27464	Uh, yeah. Hey, Mandy.
+27465	~sl:0:1.89~"... Except for My Way."
+27466	I know, I know... This body's intimidatin'.
+27467	Fuck off! Fuck off! Fuck off! Yeah!
+27468	Hey! Are you the asshole who keeps scaring off my guests?
+27469	Knock it off before you blow this whole operation!
+27470	Oh, you don't wanna tell me?
+27471	~sl:0:0.56~Hey.~sl:0.88:1.1~Tell you what...~sl:0.56:1.9~You think you can keep an eye on 'em for me?~sl:0.64~I'll throw you a cut of the rental deposit every time somebody checks out.
+27472	Great, now you can stop acting nuts.
+27473	You gotta send me that, man.
+27474	Sure, Jason. We could be friends.
+27475	Uh... dancing, I think?
+27476	Hey, if you start dancing, that'll really freak 'em out!
+27477	Aw. Love that for them.
+27478	~sl:0:3.66~Great, actually. I've just been choosing me for once, you know?~sl:0.06~Like, just dating Mandy.
+27479	Don't park there! Bert's gonna lose his mind!
+27480	Little shits... I've got my eye on you.
+27481	Well, all I know is they're disturbing the peace. Hank better fine them up the ass for this.
+27482	Well, I guess that's that, then. I'm gonna go take a bath.
+27483	~sl:0:1.03~Uh...~sl:0.54~Not comfortable sharing that with you, Mandy.
+27484	Fuck, man, I'm just dancing!
+27485	~sl:1.2:5.7~Damn, man, brother, I am sorry. If I'd have known I wouldn't have just...~sl:0.32~Shit, I just never got a chance to meet you before you started renting the place out.
+27486	Good. And we could still be friends, right?
+27487	What took you so long?
+27488	Aww. I miss you, too.
+27489	Go ahead, take it. It'll remind you what you're missing.
+27490	~sl:0:4.06~As a matter of fact I did, asshole. And guess what?~sl:0.16~Now, I've just been dating Mandy.
+27491	Ugh. Whatever... Just happy you're okay, idiot.
+27492	Yeah. From the beginning.
+27493	We should probably talk. Wanna come inside?
+27494	Come on. Not like I'm gonna show up there.
+27495	Sure you were.
+27496	Well, thanks for making this easy for me, Jason. I dodged a bullet.
+27497	Oh. You too?
+27498	Well, well, well. Looks like you have something to get off your chest after all.
+27499	Fine. Guess I'll see you around, Jason.
+27500	Outta the way, man, I want 'em to see the goods!
+27501	That's dancing?~tone~ [sniggers] ~tone~
+27502	Relax, idiot... Just happy you're okay.
+27503	Hey, I can't see!
+27504	Small world, huh?
+27505	Well don't forget about me, okay?
+27506	You tryin' to get a better angle?
+27507	Oh, Hank's gotta ban this shit...
+27508	Ew, stop doing that.
+27509	~sl:0:2.3~Yeah, sorry, it's been a lot.~sl:0.7~You forgive me?
+27510	I know, who would've thought you'd end up being my landlord?
+27511	Mandy.
+27512	Go bang on somebody else's floors, ya fuckin' freaks...
+27513	S'no good, man. I already tried that!
+27514	~sl:0:4.42~Turns out I'm obsessed with myself, so I'm really happy.~sl:0.14~I guess that means I'm finally over you.
+27515	Oh, you know... Somewhere that makes me miss my old neighbors.
+27516	Oh brother, you have no idea. I live for this shit.
+27517	This whole time, after all the shit I talked...
+27518	What you got? Anything?
+27519	~sl:0:4.73~Turns out I'm obsessed with myself, so I'm really happy.~sl:0.08~Guess that means I'm finally over you.
+27520	Come into my country with this shit...
+27521	~sl:0:0.5~Really?~sl:0.65~You me- yeah, absolutely. You can trust me.
+27522	You wanna get in on this?
+27523	Duh. You know I can't stay mad at you.
+27524	Hmm... is that really your business, Mandy?
+27525	Guess I'll see you around, Jason. Bye.
+27526	~sl:0:1.28~Such an asshole...~sl:0.04:3.37~Can't even text me when your literal house burns down?~sl:0.14:2.01~I thought you died, for God's sake.~sl:0.41~Where are you staying now?
+27527	Looks like you found your purpose, man.
+27528	I'm gonna go take a bath.
+27529	Well, if you ever need a place to crash...
+27530	Quit blockin' the house!
+27531	Oh, yeah, yeah. Glad to hear you realized it was never gonna happen.
+27532	Those any better than mine? I can't see shit...
+27533	Let's just put this thing to bed, huh?
+27534	Renters won't get away with shit, now.
+27535	So, you're the owner, huh?
+27536	Um, do you mind? This video's gonna make Brian lower my rent.
+27537	There's nothing to talk about, Mandy.
+27538	Think you need a life, man.
+27539	The hell kinda ritual...
+27540	I never know what you're thinking...
+27541	What's your issue, brother?
+27542	Yessir. You live in the neighborhood?
+# --- nhom 0xbdff11e302260981 ---
+27543	Where's Your Angel?
+27544	I'm In
+27545	Guardian Angel?
+27546	Energies?
+27547	I Guess...
+27548	Refunds?
+27549	Pay ($10)
+27550	Waste of Money
+27552	Steal
+27553	Like Last Time?
+27554	Bullshit?
+27555	Chair
+27556	You Know Jason?
+27557	Hurry Up
+27558	You Know Lucia?
+27559	Keep It
+27560	Waste of Time
+27561	More Bullshit?
+27562	Absolutely Not
+27563	Guess Not
+27564	Sit on the ~o~chair~s~
+27565	I'm Sure
+27566	It Was Bullshit
+27567	Oh Well
+27569	No
+27570	Shut Up Already
+27571	Still Absolutely Not
+27572	What...?
+27575	Let's Do It
+27576	Busy?
+27577	Talk To My Angel
+27578	Get To The Point
+27579	Still No
+27580	What Do You Want?
+# --- nhom 0x3581b95fdebaa6d6 ---
+27581	Oh shit, damn it... no, please...
+27582	I'm 'bout to call out sick...
+27583	I love it when we can just chill, you know? Get away from the noise...
+27584	I'm holding an ass clapping seminar later for anybody who interested... learn how to triple ya tips!
+27585	I need that shit real bad...
+27586	Show 'em how we do, girl...
+27587	Damn, boo, you good?
+27588	Umm, you good or you need a second?
+27589	Jason, I will wile the fuck out on you, don't try me.
+27590	Please don't make me call the cops on yo' dumb ass...
+27591	So we need some shots after that shit, right? Like twelve?
+27592	Hey, boo...
+27593	You a whole bitch and you smell like soggy bitch too!
+27594	Damn, I might have to take both of y'all home...
+27595	You so sweet, baby...
+27596	Ay, what the hell is your problem?
+27597	~sl:0:3.16~Lex, quit letting these motherfuckers get rough with you on the floor...~sl:0~You be talkin' yo' shit to everybody else, talk yo' shit to them greasy fools too.
+27598	You got me out here repeating myself and I don't like that. Phone. Up.
+27599	A'ight... gotta get these cheeks clapping...
+27600	Ballin' outta control!
+27601	I know you 'bout it! Lemme see some raindrops!
+27602	Ooh, you want me bad, huh?
+27603	Try again tomorrow!
+27604	We need to get a Cardiaque fountain in this bitch for real like... let's just go up!
+27605	Uh... careful...
+27606	You see this shit? I'm leaving with something tonight, okay? I'm leaving with something!
+27607	~sl:0:3.95~I just learned how to do K-tips, girl. I need pics for my page.~sl:0~When you ready, lemme know 'cause I'mma give you a lil' discount... switch up ya look.
+27608	Can you cover me in a few? I gotta call and check on Mari...
+27609	Ay, don't be tryin' to hide! A bitch need some rain over here!
+27610	I know you see it's a movie in here... you gonna pay for your concessions or nah?
+27611	I'm waiting, boo, lemme see somethin'...
+27612	Yeah, y'all love this shit already...
+27613	Yo' ass need to be on medication!
+27614	Uh... get yourself together. I'll wait.
+27615	Don't be stingy, baby!
+27616	Ugh. Who asked for this...
+27618	Yo, who the hell? How you get in here?
+27619	Wow, that's crazy... tell me somethin' else...
+27620	Ha! You right...
+27621	~sl:0:4.01~You was on one last night, and by one I mean my last nerve.~sl:0:2.35~Don't you ever try to bend me over in the club.~sl:0~I'm Big Mama! I do the bending!
+27622	We lit! Thank God 'cause I 'bout to sell my damn kidney tryin' to pay for daycare...
+27623	So now all of a sudden you ain't got shit to say?
+27624	A'ight, you were 'bout to say something...
+27625	You warming up for a good night, huh?
+27626	Oh, is this ya mans, Lu? Jason?
+27627	Damn, now I gotta go over there...
+27628	~sl:0:2.05~This nigga wanna give me his chain!~sl:0:3.42~I said I'mma get it later 'cause I don't wanna scare off no other niggas,~sl:0~but I don't know... maybe I should get it now.
+27629	You got a type...
+27630	Always some shit...
+27632	And you still here giving me your rent money so who winning?
+27633	~sl:0:3.47~Hey, girl, look... y'all need better security in the building.~sl:0:2.6~You got us out here paying too much damn rent to be dealing with~sl:0~crackheads and shit tryin' to bust up in the crib!
+27634	Well damn, eat my ass then...
+27635	Okay! Go off then...
+27636	Okay, I see you, Jay. This ya girl, Lucia?
+27637	Just leave me alone...
+27638	Girl, what is you doing...
+27639	All natural, baby...
+27640	~sl:0:1.56~I'mma need you to learn how to fight...~sl:0:2.96~You know I'mma always jump in and slide a ho for you,~sl:0~but now I feel like you taking advantage. Nut up!
+27641	Hell yeah, keep that shit coming...
+27642	Oh... my... damn. Ain't no way, ain't no way...
+27643	Mmhmm... you got the right idea...
+27644	A'ight, Jay...
+27645	~sl:0:2.56~Don't do this shit, please! You can't!~sl:0:3.87~You see how fat this ass is? You wanna sit somethin' on it, don't you?~sl:0~I'll let you do it for real, anything, please, just don't kill me!
+27646	You better not be listening to this shit...
+27647	I ain't even 'bout to try to get up in yo' business...
+27648	Drink up... you gonna need it...
+27649	You gonna have to slide somewhere else...
+27650	~sl:0:4.95~Come on now, come on... what is it? What you want me to do?~sl:0~You ain't gotta chase a bitch, just pay a bitch!
+27651	Hey, girl...
+27652	Mm, what's up with you, baby?
+27653	Girl, if you don't sit down somewhere!
+27654	Mm, drink that shit, we lit!
+27655	Wake it up!
+27656	You see me?
+27657	You more of an observer, huh? Me too, I feel you...
+27658	Uh!
+27659	Come on, early bird!
+27660	You can't wait for me? You want me now?
+27661	Damn, look at you... was it worth it?
+27662	I mean, you know... puttin' in that work, grinding...
+27663	Mm... I could've been home playing with my pussy hairs for all this...
+27664	~sl:0:3.94~Why ya mans keep calling me? Girl, you better eat you a sandwich,~sl:0~get some meat on them bones before he get took by the thickness...
+27665	You good? 'Cause I feel like you wilin' right now...
+27666	Why don't you go home and not smoke since you hate it so bad...
+27667	I got you, boo.
+27668	Mm... take it.
+27669	What you don't understand? Out!
+27670	Let that shit go...
+27671	Will you just get the hell away from me?
+27672	Alright, I'mma see you later...
+27673	Shit tired for real...
+27674	Quinnie!
+27675	A'ight, lemme know then...
+27677	There my girls go...
+27678	Uh... well shit...
+27679	Oh hell yeah...
+27680	Okay, you might've did somethin' with that 'fit!
+27681	You tryin' to get bounced up outta here or what?
+27682	~sl:0:2.42~You be using ass wipes when you get off the toilet right?~sl:0~I keep smelling somethin' around you so I'm just tryin' to make sure you know I got some...
+27683	Leave all that wild shit out in the wild...
+27684	You 'bout to get that real good shit...
+27685	Ay, you know what I'm tryin' to hear...
+27686	Y'all made a good-ass decision today!
+27687	Can you handle this?
+27688	Mm, you know you got a sexy vibe...
+27689	You can't eat my ass, okay? No more begging, it's wack.
+27690	Oh you ain't come to play!
+27691	Uh... what was that?
+27692	~sl:0:4.37~I saw you with KB's drunk-ass homeboy... girl, abort.~sl:0:3.2~He ain't got shit. You know I be knowing.~sl:0~Everything he got on he taking back in the morning, trust me...
+27693	You gonna have some haters after this right here...
+27694	Mm-mm...
+27695	This ghetto shit.
+27696	You ain't seen Rod yet, huh?
+27697	This yo' kinda shit...
+27698	Uh, who said you could touch me?
+27699	My man, Big Jay, what's up, baby?
+27700	Aw shit...
+27701	Y'all tryin' to work me out, huh?
+27702	~sl:0:7.38~Nah, come on... come on! Who gonna take care of my girls at the club? At home?~sl:0~They need me! I'm they big mama! I'm everybody's big mama!
+27703	Bitch, get off me!
+27704	What's going on, Tip?
+27705	Yeah, I'm good, I'm breathing...
+27706	Had a good couple of weeks... might have enough to put down on a lil' salon space soon, ay!
+27707	Just dumb as hell, ugh...
+27708	~sl:0:4.56~Uh, I don't give a damn if he was washing the windows, flossing the windows...~sl:0~Now I got ingrowns 'cause he scared the shit outta me and I yanked my pussy hairs out crooked!
+27710	Well damn!
+27711	Oh, that's new.
+27712	I don't know 'bout that...
+27713	Oh damn... they good?
+27714	What's been going down with you, girl?
+27715	Ooh... mmhmm.
+27716	Nah, wait, hell nah! You better get off me!
+27717	Drown me, baby... and I'll give you a real show...
+27718	I ain't even in the mood...
+27719	A'ight, we leaving money on the floor...
+27720	Keep practicing, boo. You gonna be funny in no time!
+27721	Gimme one second, baby...
+27722	Get the fuck on...
+27723	Hey! I see you!
+27724	I'm 'bout to upgrade you, baby...
+27725	I can't...
+27726	What do these motherfuckers be on, for real...
+27727	Where you think you going over there? Toss that shit!
+27728	Please, if y'all ain't gonna' run fast, get the hell up out my way!
+27729	Damn, that's how you talk to a woman?
+27730	Y'all look so good together, goddamn...
+27732	You ladies are bad, okay? Damn...
+27733	Jason, baby, enough!
+27734	Yeah, you gonna love this shit...
+27735	I got what you need...
+27737	Nah, you gotta go!
+27738	What the hell you got going on today? What is it?
+27739	You been on some other kinda shit lately...
+27740	What's my name?
+27741	I think you need a nap, boo...
+27742	You need to get yo' shit together!
+27743	I ain't never seen you round here... you live in VC or you visiting?
+27744	Do anybody be ordering gin in here? That shit nasty as hell...

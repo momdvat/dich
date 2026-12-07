@@ -1,0 +1,338 @@
+# GTA6 VIET HOA | phan story_p0614 | 332 dong | id 194097-194428
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 332 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0614_ban_dich.tsv
+# --- nhom 0x4282e95b64723212 ---
+194097	~sl:0:1.49~No, shit, I'm okay.~sl:0.86~Wait, how long have I been gone for?
+194098	What... the fuck?
+194099	Jay? Hey...
+194100	~sl:0:5.25~You saw them, but... not like me. Not like I saw them.~sl:0.93:3.2~Not like they saw me. I...~sl:0.7~I- I have to go. I have to go!
+194101	Well, if it happens again... tell 'em I said what's up.
+194102	~sl:0:2.05~Oh no, I'm- I'm okay.~sl:0.3~I, uh... wait, how long have I been gone?
+194103	Yeah, sure. Just stay here.
+194104	~sl:0:1.19~There you are...~sl:0.61~Where'd you go, Lu? You've been gone for like, three days.
+194105	Yeah... you got probed.
+194106	Jay! Thank God... I thought...
+194107	My car! Ohh, what happened to my car?
+194108	~sl:0.93:3.91~My car... look what they did to my car...~sl:1.48~They must have really wanted me to stay...
+194109	Lady. Snap out of it.
+194110	~sl:0:3.51~Fine. I- I- I- I can walk. I can walk!~sl:0.45~Just... just leave me be...
+194111	~sl:0:3.9~I'm gonna get myself together. Then, when I see you, we'll get a drink.~sl:0.68~I'll tell you all about it, okay?
+# --- nhom 0x9af80ad538f49d9e ---
+194112	~sl:0:4.2~It's like my mentor says, nothing brings people together like tub drumming.~sl:0.04~Nothing. It's-it's like sage. The universal frequency.
+194113	Oh alright, that's cool! Peace! Be a journeyman! Don't let the man hold you down!
+194114	Good. You're smart. Still on the list, but you're smart.
+194115	You've been told before. This is a public nuisance.
+194116	I thought we told you to move along.
+194117	Are you an associate of that, man?
+194118	Damn, those cops really got a problem with that drummer.
+194119	~sl:0.3:1.2~Smart move!~sl:0.3~Keep walking!
+194120	Tub drummers, huh? Well, the people of Capri can rest easy today...
+194121	I wouldn't be surprised. I'll check it later.
+194122	Going after the tub drummer. My mind's at rest.
+194123	Ah! No...
+194124	Guess you're the only one.
+194125	You're more barbershop guys, right?
+194126	You wanna be on the business end of a police bicycle? Keep it up! Please!
+194127	Nope. No issue.
+194128	Oh yeah. Don't say we didn't warn you...
+194129	Uh-uh! This is material evidence. This is coming with us.
+194130	Hey! You hear us asshole?
+194131	Ohh, this guy.
+194132	Can we take 'em?
+194133	We're talking to you. Say something!
+194134	Think he's on the list?
+194135	Oh hey, dude!
+194136	And you don't normally see... trash or... vagrants or... low net worth individuals in an oasis do you? You see peace.
+194137	That's it! You will respect this uniform, and the spandex from which it's made! You're coming with me!
+194138	What? You're not allowed to... drum in Capri?
+194139	I think there's a guy humming down the street!
+194140	~sl:0:1.2~Play it now, asshole!~sl:3.39~~tone~ [frustrated groan] ~tone~
+194141	Hey, we have another one to add.
+194142	Nah, sis. Good or bad. The cops here are on a bad vibration.
+194143	I thought he was good!
+194144	Stay back, please. This is police business.
+194145	You guys are gonna love it, he's really good.
+194146	Is it really that big a deal?
+194147	Yes. Exactly. Now move along before I book you for unauthorized rhythmical disturbances.
+194148	Nah, bro. Whatever you play here. The cops here are on a bad vibration.
+194149	Where do they even find the cops in this town?
+194150	Are you going to be an issue?
+194151	Hey. You wanna go to jail?
+194152	Lucky you came by! People were almost having a good time!
+194153	Thanks for keeping us safe!
+194154	What are you doing? Are you on narcotics? I have no problem giving a sobriety test.
+194155	Hold on... we've been notified about you...
+194156	That was close! People were almost having fun there!
+194157	Think she's on the list?
+194158	Have you thought about a less annoying instrument?
+194159	You, you're on the list. You disturb the peace here again, you get to find out what that means...
+194160	Really? Drumming? That's illegal out here?
+194161	Fine police work. That's what it was about.
+194162	Wait, what's going on here? Are you an accomplice to this man?
+194163	Okay, maybe the cops have a point, bro...
+194164	We're done here! This is a nice town! And we don't need freaks like you on the streets!
+194165	So, what was that about?
+194166	You think it's cause you kinda suck?
+194167	Way ahead of you, bro...
+194168	You didn't know? I'm here to sing. He's the warmup.
+194169	Oh, am I dork? 'Cause that would mean you just got dunked on by a dork... Yeah. Major dork dunkage. How's that taste?
+194170	Hey! Alright out of towner, listen up.
+194171	Hey! When the Capri PD talk, you listen!
+194172	Now I suggest you and your boyfriend go find a nice cheap motel, far from here.
+194173	Me? No. Just gonna do some juggling.
+194174	Keep drumming, dude.
+194175	No no, I'm the headliner. He's just the warmup.
+194176	You keep drumming, man.
+194177	Me? What “list”?
+194178	Okay well, if you see him first, tell him he's in violation of city ordinance 312.14f!
+194179	So drumming is... against the law here?
+194180	~sl:0:1.2~C'mon, let's grab a bite.~sl:0.51~On him.~tone~ [laughs] ~tone~
+194181	~sl:0:2.67~Anyway, you should probably move on, man.~sl:0.48:1.49~Those cops are too much.~sl:0.11~They-they probably got it in for you too now.
+194182	Thank you for your service!
+194183	Ohh, we've got ya now!
+194184	Yeah... you're on the list!
+194185	Nope. All good here.
+194186	Okay well, if you see him first, tell him he's in violation of city ordinance 312.14e!
+194187	Kinda wish this was a crime, honestly...
+194188	An accomplice to... drumming?
+194189	Gotta love the Capri PD...
+194190	Hey, got another perp here disturbing the peace!
+194191	There you go! Only a matter of time before you made a mistake like that!
+194192	No... Wait you guys are cool with beatboxing though right?
+194193	Now, you put yourself in check or we'll mop you up too.
+194194	~sl:0:2.35~Drum for peace. Drum for love.~sl:0.16:4.17~But these cops ain't tuned into it, so I just move around, I just...~sl:0.6~just try to avoid 'em.
+194195	Quick, I think there's a guy whistling on the next block!
+194196	Wow. You guys are really cracking down on the noise complaints.
+194197	Yeah, wouldn't want him to drum anyone to death.
+194198	A... drumming accomplice?
+194199	Yeah, he's really terrorizing those buckets.
+194200	Now I suggest you and your girlfriend go find a nice cheap motel, far from here.
+194201	Hey, I thought your drumming was a vibe.
+194202	Yeah she juggles, I do the backing track.
+194203	It doesn't seem like a big deal, guys.
+194204	C'mon. You're gonna come with me.
+194205	Yeah, been there, done that...
+194206	Hey! Only we're allowed to do that to people! You're under arrest!
+194207	~sl:0:3.02~City ordinance 312.14c!~sl:0.12:3.66~And you are in violation of ordinance 159.6,~sl:0.25~failing to know all the city ordinances!
+194208	Man, you see what the cops are doing to that drummer?
+194209	Hey! My bike! That's taxpayer money!
+194210	~sl:0:1.93~You're not from here, right?~sl:0.76~This town is wound up hella tight, man. I'm-I'm just trying to set a vibe.
+194211	C'mon. Let's go. I feel a code seven coming on.
+194212	Let me tell you something. Capri... isn't like all the other towns in Leonida. It's... an oasis.
+194213	Thanks for trying back there.
+194214	I thought you were pretty good, dude.
+194215	~sl:0:1.98~Hey, you better not be recording us.~sl:0:1.54~We'll have our cybercrimes unit~sl:0~on you faster than you can pay your fucking phone bill.
+194216	What was that about?
+194217	Don't... no. Do not touch that drum.
+# --- nhom 0xd49d10388877a5fc ---
+194218	She locked the door when she left.
+194219	Isn't that delicious?
+194220	Where's the statue?
+194221	Nah, this place is haunted as fuck.
+194222	You know the window I mean, right?
+194223	Man, he has a lot of meetings booked with a lot of different antique dealers.
+194224	Stinks in here.
+194225	You take the lead.
+194226	Alright, let's do this fast. I don't wanna waste anymore time on this asshole.
+194227	Alright, keep looking.
+194228	Where the fuck is it?
+194229	~tone~ [awkward laugh] ~tone~
+194230	Okay, let's head up to Sweetbay Inn.
+194231	Yeah, it's creepy. Nowhere should be this clean.
+194232	And have that bitch call the cops on us?
+194233	~sl:3.82~I saw you admiring it.
+194234	You see a way up?
+194235	This shit's just all some fancy fuckin' junk.
+194236	~sl:0:1~I love it.
+194237	and things get fucked up and go wrong.
+194238	Like, who's even buying this stuff?
+194239	Come on. Come on. Come on!
+194240	So, you're gonna answer our questions,
+194241	Fuck this.~n~~m~Hurry up...
+194242	No someone else's. An English guy.
+194243	~sl:0:1.16~Oh, shut up!~sl:0.37~Ugh, you were right about the alarm, at least.
+194244	Thank you, daddy.~tone~ [laughs] ~tone~
+194245	~sl:0:1.26~Yeah, but it's for sale.~sl:0.53~I don't think our bronze lady is here, babe.
+194246	My ma would be really into some of this shit. She loves this crap.
+194247	You see the ones with their lights on? Let's try those first.
+194248	Yeah, yeah, you're a genius, I know.
+194249	I have appraised the piece, mm?
+194250	I think a thousand dollars would be cheap in here.
+194251	Lu! Hold up.
+194252	~sl:1.32~Yup.
+194253	Now, who are you, exactly?
+194254	Lu, you gotta get through the window, before someone sees us.
+194255	Over here, Jay!
+194256	Man, fuck Halifax.
+194257	Shit. How we gonna find our statue with the cops up our ass?
+194258	Yep. That is the smell of Old Money.
+194259	Sorry, wrong door.
+194260	Nah. Just, uh, this guy and his little...
+194261	There is, but it's for sale. I don't think our bronze lady is here, babe.
+194262	What're you doing? We're not done looking.
+194263	~sl:0:0.68~Is he dead?
+194264	Halifax's calendar.
+194265	This is a very complex sale, you see? You must understand.
+194266	Nice town, huh?
+194267	Motherfucker's tryin' to cut us out.
+194268	The sooner we find him, the sooner we get our statue back.
+194269	Sounds like some bullshit written by Halifax.
+194270	You making me do all the work?
+194271	Pull it out. I wanna see what I'm paying for.
+194272	You haven't seen him? He was with a woman-
+194273	Now, who are you exactly?
+194274	They're looking for... Benedict Halifax?
+194275	Then we'll all be fucked, won't we?
+194276	Are you looking for your room?
+194277	'Kay, let's just keep our eyes out and hope we bump into him.
+194278	Lewis Cooper, and Buck Carver.
+194279	Over there.~n~~m~Okay.
+194280	Who-whoa!
+194281	Archie, sit. Sit... Sit!
+194282	~sl:0:1.32~I know a scam when I see it.~sl:0.41:2.34~You saw the look in their eyes when we showed them the statue, right?~sl:0.32:2.32~That thing's probably worth more than this whole fucking store.
+194283	Hey, wrong way!
+194284	I know that cheap scent... you!
+194285	Okay, now we're good. Let's get our statue...
+194286	~sl:0.47~You think?
+194287	You're what, gonna bash the door down?
+194288	~sl:0:2.87~Well, you know what they say, if you have to ask,~sl:0.11:1.64~they know they can charge you more.
+194289	Can we have a sec?
+194290	You wanna pick another room?
+194291	~sl:0.37~Oh!
+194292	You see what I mean? Fuckin' nightmare.
+194293	Uh... I'm not here right now!
+194294	I will go, and I will reach out to my contact,
+194295	Yeah, even the alleys here are fancy.
+194296	She's leaving.
+194297	~sl:0.07:2.64~I hate to cut you off. But I really am bored with this.~sl:0~Have a great night. Bye-bye.
+194298	All it needs is a little more time.
+194299	Rich fucks who you can skim money off of without them noticing,
+194300	Welcome... to the museum.
+194301	or we're gonna fuck you the fuck up.
+194302	Benedict?
+194303	Fucking Halifax, trying to cut us out.
+194304	Maurice, you're too much.~n~~m~Shit.
+194305	Belonging to... Andrew Donaldson?
+194306	Archie! Archie.
+194307	I'll call...
+194308	Okay, last room's gotta be Halifax.
+194309	Evelyn and Halifax are fuckin' full of shit.
+194310	~tone~ [silenced grunting] ~tone~
+194311	Okay, okay, I mean, we could do that. Or we could find a quiet way inside.
+194312	Yes, I'll, eh...
+194313	Honestly, half of this stuff... I don't even know what I'm looking at.
+194314	You could totally get up there.
+194315	Oh. What's up, little guy?
+194316	~sl:0:1.29~I know a scam when I see it.~sl:0.41:2.37~You saw the look in their eyes when we showed 'em the statue, right?~sl:0.36~That thing's probably worth more than this whole fuckin' store.
+194317	Alright, he's here somewhere.
+194318	~sl:0:1.57~Excuse me, you can't have that out here.~sl:0~Maybe read the poolside policy, okay?
+194319	Too many irons in the fire.
+194320	~sl:1.9:3.19~What the fuck is this? Urgh.
+194321	Nice, unlock that door when you're in.
+194322	Some credit cards.
+194323	If you're there, open the door.
+194324	We're getting our statue back, now.~n~~m~But she's...
+194325	~tone~ [accent slipping] ~tone~We could all be very fuckin' rich here.
+194326	These deals happen quietly. And they take time.
+194327	Benny?
+194328	I think this is our way inside.
+194329	Hurry up...~n~~m~Ta-da!
+194330	Oh, Jesus.
+194331	~sl:0:2.33~Yes, I'll uh...~sl:0.81~One moment, my dear.
+194332	C'mon, keep looking.
+194333	Just a little more time.
+194334	~sl:0:4.13~Yeah, that candlestick's definitely been used as a murder weapon before.~sl:0.24~I can feel the energy.
+194335	Let's try a back door or window.
+194336	We've got what we need, babe.
+194337	That's him.
+194338	They say they're only looking for him.
+194339	Don't you wanna check around the back?
+194340	Just leave the delivery by the door. Thank you!
+194341	No sign of Halifax.
+194342	I'll call, tomorrow first thing, okay?
+194343	~sl:0.18~Darling, who is it?
+194344	Shh! Shh! Fuck.
+194345	Yo, Jay, there's an open window. I'm gonna climb in.
+194346	My apologies, okay. I've been busy.
+194347	Jay! Wait.
+194348	No statue?
+194349	Jay, look at this!
+194350	You think Halifax does all his shady business here?
+194351	Fuck, Capri cops are the worst.
+194352	I'll keep looking.
+194353	Ooh, check it out.
+194354	~sl:0.17~We're looking for Benedict Halifax.
+194355	Just, around...
+194356	C'mon, I don't want to miss him.
+194357	~sl:1.22~Good God!
+194358	No luck?
+194359	You understand me, okay?
+194360	but we don't fuck around.
+194361	Maybe there's a safe or something?
+194362	Then we shake him the fuck up.
+194363	Yo, Lu. Open window.
+194364	Hey, we aren't done here.
+194365	Not the time for a smash and grab.
+194366	There's been a break-in.
+194367	I promise I will.
+194368	~sl:0:0.82~Whoa.
+194369	~tone~ [shuddering] ~tone~
+194370	Room reservation.
+194371	There's windows at the back. Might be able to get in there.
+194372	Well let's get down to it, shall we?
+194373	See what else you can find.
+194374	Museum?
+194375	Hey, you giving up? We gotta find him.
+194376	Sorry, we thought you were... Wait, where's our statue?
+194377	Better have that fuckin' statue.
+194378	I am trying to sleep!
+194379	Well welcome back.
+194380	That motherfucker...
+194381	Hey, excuse me...
+194382	These people all 'customers' of yours, too?
+194383	Let's check everything.
+194384	But it ain't got no fuckin' provenance.
+194385	I think that's pretty fuckin' highly inappropriate.
+194386	You're really into that, huh?
+194387	We should check the rooms.
+194388	Bravo.~tone~ [laughs] ~tone~
+194389	So say we find him, then what?
+194390	Yes, yes, call the authorities!
+194391	You wanna climb? I'll wait here.
+194392	No, we're just looking for him.
+194393	Hey, c'mon back here!
+194394	C-clearly not on me.
+194395	I know. It's all so stunning. But we gotta hurry.
+194396	Maybe we can find something on Halifax. An address, maybe?
+194397	What?~n~~m~At some local motel.
+194398	Maybe if they didn't hoard so much junk...
+194399	Archie, huh?
+194400	Yeah, just let me bleach my eyes.
+194401	Jay. Where you going?
+194402	I have potential buyers lining up-
+194403	We're looking for Benedict Halifax.
+194404	Okay, let's keep searching.
+194405	Okay, in and out. Let's do this fast.
+194406	Lu, come back. We're gonna lose our chance!
+194407	One moment, my dear.
+194408	Look, I don't know who you deal with.
+194409	Lu, where you going? He's here somewhere.
+194410	but you should know, this is not how things are done.~n~~m~Yeah, go.
+194411	Hmm, so many lamps.
+194412	You haven't been answering your phone.
+194413	~tone~ [laughs] ~tone~Yeah, right.
+194414	Alright. Let's go get our statue.
+194415	~sl:0:2.69~No. Keep your eyes open for a safe.
+194416	I say we break in.
+194417	Archie?
+194418	He's comin', alright?
+194419	You gotta help me look.
+194420	I don't know. But he's not gonna like it.
+194421	Th-this bag?
+194422	~sl:0:1~Who is it-
+194423	~sl:0:2.13~Hey, I'm looking for an English guy.~sl:0.03:2.39~Glasses, suit. Kinda up his own ass.~sl:0.18~You seen anyone like that?
+194424	~sl:1.43~No alarm, huh? Here we go.
+194425	It's not that high, just find something to stand on.
+194426	Bullshit. Where's our fuckin' statue?
+194427	'Kay, what's next?
+194428	Hello? Jay?

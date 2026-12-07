@@ -1,0 +1,239 @@
+# GTA6 VIET HOA | phan final_p0733 | 235 dong | id 425840-426074
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 235 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0733_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+425840	View the HUD and current objective at any time by pressing ~INPUT_REVEAL_HUD~~n~~n~The HUD will display other important info, like health ~BLIP_STYLE_PSI_HEALTH~ stamina ~BLIP_STYLE_PSI_STAMINA~ focus ~BLIP_STYLE_PSI_SPECIAL_ABILITY~ and more.~n~~n~~b~Tip:~b~ The HUD will show relevant information in the moment, like your money before making a purchase. You can adjust what appears on the HUD in the ~b~Settings~b~ menu.
+425841	@hammerheadhal
+425842	VCPD officer guilty of really gross negligence
+425843	Stylish lowrider kept at an M7 weed operation near Millport. Built from a '65 Albany Buccaneer.
+425844	Dealt with that lab you guys told us about in Crosstown.
+425845	Remy Herbert
+425846	By Andrew Matoya~n~~n~With even the hardiest of clubgoers describing Vice City's current narcotics boom as "awesome but a little overwhelming", authorities are blaming the increased volume of cocaine on the streets on small planes making drug deliveries into Leonida.~n~~n~Critics claim that these aircraft have no real impact on the overall numbers, with much larger geopolitical factors at work. However, Vice City Mayor Donny Profanaldi has vowed there is "no line he will not cross" in his quest to stop these planes and the "snowstorm" they have inflicted on Vice City.~n~~n~Profanaldi's recently called for fighter jets from Mile Zero Airbase on Goose Key to be stationed on top of Vice City skyscrapers as a deterrent to smugglers. The mayor said the fighter jets could also intercept Leonida's second biggest aerial threat, namely seabirds who steal food from beachgoers. The Air Force has yet to respond to the request.
+425847	Owl
+425848	Circular street art on the roof of the Rockridge Blood Center.
+425849	Went for a workout. Getting back now.
+425850	@SasquatchHunter
+425851	Vineyard Drive East
+425852	Notable for the thick brown bands running from its flat head to its forked tail, the cobia can be found in the deep ocean surrounding Leonida.
+425853	National Park Trail
+425854	Dayami
+425855	@Chris-top-her
+425856	Search ~o~underwater~s~ for the cocaine
+425857	Collect Moses' Gift
+425858	Declasse Granger
+425859	Jason's
+425860	You gonna come join me?
+425861	Davey's Bait & Tackle
+425862	You feel stronger ~BLIP_EMOJI_FLEX~~BLIP_EMOJI_FIRE~
+425863	Find 85 underwater treasures.
+425864	Total Progress
+425865	CAMP Log Book
+425866	A local resident gave you a tip-off that ~b~M7~b~ operates out of this old junkyard.
+425867	NW 17th St - D
+425868	Tipsy Palms Beach Bar
+425869	Skirt
+425870	LMK!
+425871	~COLOR_METER_FILL_VEHICLE_LOW~Stunt Flight failed ~BLIP_PLANE|COLOR_METER_FILL_VEHICLE_LOW~
+425872	This thing worth picking up?
+425873	By Kent Morgan~n~~n~Bodybuilder Kordell Grant drew gasps from the crowd for his display at the Leonida Cup 2018 Bodybuilding Competition, but it wasn't of his toned abdominals. Known to his acquaintances as KG, the fitness fanatic was arrested for violently assaulting a judge, Jobe Richter, who is recovering in hospital.~n~~n~The suspect has a history of criminality, having spent time in prison for stalking, assault and conspiracy to murder. During his arrest, Grant is reported to have shouted at officers, "that mother*cker had it coming to him. I don't give a shit. I'm going to get even bigger in the pen."~n~~n~It's not the first time Grant has been arrested, and he was pretty vocal on that occasion too. Police had been tipped off that the power lifter was involved in a sophisticated raid on Vice City Arts Center. As officers led him away, he shouted, "it's that mother*ckin' spic! He set me up." Police were unable to find any trace of another suspect – and Kordell was eventually released with no further action taken.~n~~n~When asked about the motive for Grant's attack, Richter had this to say: "I don't understand why he attacked me. I was about to congratulate him on his effort. I put a friendly hand on his shoulder and he grabbed me around the neck, then he kneed me in my groin. It would have hurt a lot more but I used to be a bodybuilder myself – lost all feeling in my junk a long time ago thanks to steroids."
+425874	@MeMe718
+425875	@unassigned(_ph)
+425876	@hostess.witdamostest4
+425877	Seriously??? Been waiting for this for so long. Tommy's gonna have a good life babe.
+425878	Poolside bar at the Hotel Valetta serving beer, cocktails, and other drinks.
+425879	Get out of your vehicle
+425880	Jewelry Stores
+425881	Fancy.
+425882	Tell me that's not real! Look at the size of the dump it takes!
+425883	@tylerjonasss
+425884	ACCOUNT FROZEN
+425885	@BennettHogan4783
+425886	WAiNK IT
+425887	Superbike Races
+425888	Set Up Bank Account
+425889	Cash Flow
+425890	@auda_all_the_way
+425891	Tell Kat she owes me big time
+425892	Pick up ~1~
+425893	Invest money into your ~b~Family Savings~b~ account in the BuckMe app ~BLIP_APP_PAYMENT~
+425894	Hold and release ~INPUT_REVEAL_HUD~ to quickly view nearby tasks and locations.
+425895	LMB
+425896	Magma Cliffhanger
+425897	Body Count
+425898	Complete all Hook challenges
+425899	Dodo. Bring the asset to Pelican Valley Visitors Center. The watchtower.
+425900	Wow. We really picked some place to rest up huh.
+425901	F12
+425902	Following
+425903	Land the jump in the ~b~LPL parking lot~b~
+425904	Sorry bro. Changed my mind.
+425905	PRIMO~n~~n~WRATH~n~~n~THIEN TRINH
+425906	iFruit Glow
+425907	By Kira O'Conner~n~~n~Police have put out an all-points-bulletin following the theft of a dodo from Emerald Springs State Park. The thieves are believed to be part of the unwashed green radicals known as Dodos Rising. The organization has been causing mayhem across Leonida and beyond in the name of protecting the Earth, but definitely appears to be making an unholy mess in this small patch of it.~n~~n~The resurrection of the 400-year-old bird had been funded by drinks giant Sprunk and biotech firm Mutandis, who will no doubt be fighting beak and wing to get their precious dodo back. Anyone not on hallucinogenic drugs should contact the police if they think they've seen a 400-year-old resurrected bird.
+425908	@CatchMe
+425909	A fresh start for VYB
+425910	Rotate Character
+425911	Busy
+425912	@hustlekinguniquemale2509
+425913	Atlantic Ct
+425914	An industrial facility with criminal activity present.
+425915	International
+425916	Just so you can't say I had y'all out there working for free, why don't you go ahead and hold on to that Sultan I been working on. It's right next door. You wanna pay to register it, it's all yours.
+425917	This area looks familiar. Check your WhatUp messages and see if any of the creepy photos you found were taken around here.
+425918	Fathom FR36
+425919	Install the Key Cloner plugin
+425920	Vehicles at the Y Hotel can't be stolen.
+425921	Homeslice - Downtown
+425922	Coming, gimme a sec
+425923	LIVE ~1~k
+425924	Tidal Avenue
+425925	Yeah Im good. I saw Linda at the store and you wanna see the look on her face. Like she sucked on some brake fluid ~BLIP_EMOJI_JOY~
+425926	Galaxy Mall
+425927	@ozziscookin
+425928	Salt Fish
+425929	@hamsam
+425930	[crashing, tires screeching]
+425931	Motel shootout leaves many dead, décor ruined.
+425932	ONE MORE. ~BLIP_EMOJI_EYES~ Just 1 more mural to find...
+425933	If you show fear in a place like Westdyke Minimum Security Correctional Center for Non-Violent Offenders, you're going to get eaten alive. It wasn't my first time round the proverbial block, so I was twice as prepared for this circus than the other guys in my intake. But did I feel fear? Hell no, and anyone who says otherwise better say it to my face, or better yet, take it up with my talent management agency and legal representative.~n~~n~If you haven't done time — known the sound of canvas slip-ons slapping against the concrete floor, the smell of your bunkie's piss wafting up from the stainless steel bowl, the sight of a man getting shanked in the shower by a CO, the familiar taste of the pillow you're biting down on — you can never really know what doing time is like. So, I'll just say that, all in all, my second incarceration passed much like my first: minutes passed into hours, hours into multiple hours, multiple hours into groups of 24 hours, and then finally, after what felt like an eternity, my 3-day sentence was finally over.
+425934	@JamesMBphotos
+425935	Meet at the Planning Room
+425936	Buy a membership ~BLIP_AMBIENT_ACTIVITY_GYM~ to gain access to the equipment.
+425937	Spent on Zombix
+425938	@EdgarBetter
+425939	There she is! Check out Ambrosia too. Northeast side of town around the gas station. Don't forget to check the alleys.
+425940	Vapid Rumpo
+425941	Fast Food Joints
+425942	@dannyboy325
+425943	Powderhouse Rd
+425944	@BluegillRiot
+425945	Find and read the magazines, books, and comics scattered around Leonida.
+425946	Dunk just called. Someone's been asking questions about us in Gellhorn. Said they sounded European. You think we should get outta here?
+425947	Manny
+425948	Target Right
+425949	Morning
+425950	By Bea Jackson~n~~n~Rocco, the most successful drug-sniffing police dog of all time, has been given an extra special treat: the keys to Vice City.~n~~n~Man's best friend and a drug trafficker's worst, Rocco has helped seize over 10 billion dollars-worth of cocaine over the course of his career and is officially the first ever dog to be given the honor. The award was presented by Mayor Donny Profanaldi at a star-studded ceremony in front of Vice City Hall.~n~~n~"Maybe I'll borrow the keys from Rocco and then they'll have to let me into those stuck-up hotel bars and restaurants on Ocean Beach," said police handler Tim Galton, speaking at the ceremony.~n~~n~After receiving the award, Rocco ran over to one of the mayor's aides, where he started energetically barking and sniffing the aide's pants. "He must have dog treats in his pocket or something," said a smiling Profanaldi while Galton tried to stop Rocco from tearing the mayoral aide's pants off.
+425951	Relationship status: Red heart with fire inside
+425952	MacAlister River Central
+425953	Ascot Paragon. At a house in Chateau Cellerica in Bellville. Near the runway. Watch out for those culty Cellerica fucks.
+425954	Linda wants more money. Fuck that.
+425955	High pressure
+425956	[spitting]
+425957	H. R. Plastic Surgery
+425958	Brian: Lab Fees
+425959	[knocking on door]
+425960	Kyle I can't with these chemicals. Come get the van if you want them.
+425961	You've discovered new ~b~hunting spots ~1b~~b~
+425962	Kevin died.
+425963	Sophisticated rooftop bar with ocean views at the High Tide Hotel.
+425964	A criminal with a hardened profile uses force to achieve their goals and doesn't hesitate to kill enemies, even if it means being detected.~n~~n~To move your profile from hardened to ~b~professional~b~, find ways to avoid violence and keep the destruction you cause to a minimum.~n~~n~Harming civilians or killing cops may turn your profile from hardened to ~b~violent~b~.~n~~n~~b~Tip:~b~ If your criminal profile is hardened, thoughtful actions and non-lethal incapacitations will increase your focus ~BLIP_STYLE_PSI_SPECIAL_ABILITY~
+425965	Scarlet Macaw
+425966	Me and Mattia are comingggggggg!!! I CANT WAIT TO SEE YOU!!! xoxoxo
+425967	Bring smoothie.
+425968	Use ~INPUTGROUP_LOOK~ to choose a radio station
+425969	Rob the ~o~cash registers (~1~/~2~)~s~
+425970	Chihuahua Hotdogs - Grassrivers
+425971	Help Jason at the Old Hotel
+425972	Oct
+425973	@smackw33d3veryday
+425974	Search another ship from the sunken armada carrying Incan gold treasures.
+425975	Waterfall Meditation Spot
+425976	Vice-Dale Billboard
+425977	New listing
+425978	Enhanced Nagasaki Carbon RS with a unique livery. Found at a construction site in Port Gellhorn.
+425979	Studying Animals
+425980	US-82 - B
+425981	Frightening skunk ape filmed by equally disturbing couple
+425982	ZOOM (X~1~.0)
+425983	@flameonsully
+425984	Cool, wanted to check youre okay.
+425985	Thanks for the drop. Let me look it over. If it's worth anything I'll drop some cash in your mailbox.
+425986	Small-time dealer who buys narcotics at his trailer in Port Gellhorn.
+425987	Dalton Island Statue
+425988	Robbery Tip TBD
+425989	Unique '78 Osprey Journey with a lot of miles on the clock. Found at the residence of Antigone Robertson in Watson Bay.
+425990	[scratching]
+425991	Gallery 84
+425992	Pollo Diablo - Ocean Beach
+425993	North Vice Ave - E
+425994	I'll stick around for a bit then I'm out.
+425995	Races
+425996	SW 19th St
+425997	Fernanda
+425998	SMOKING GAS AND GRILLIN' BASS~n~Dare you take your fish dish to a higher plane? Off The Hook special report by our guest editor, Lee Flett.
+425999	A short race with some big jumps and sweeping turns.
+426000	@hogrose
+426001	I dunno. Maybe.
+426002	And tell them they're cowards.
+426003	@nelly4bato
+426004	NARCOS~n~VICE CITY~n~~n~LOB DUNKS~n~~n~BRANKO RONCEVIC
+426005	Todd Lang
+426006	~BLIP_PICKER_MULTI~ Select Floor
+426007	Blake Balls
+426008	You can adjust any settings options later in the game.
+426009	All Ammo (~1$~)
+426010	Woman with XL BBL gets wedged in tunnel
+426011	Peacock Bay Condos
+426012	First Lady
+426013	Versatile pistol purchased at Black Eagle in Balsero, with a custom wrap displaying their own branding.
+426014	Get in Bus
+426015	Hold ~INPUT_VEH_FLY_THROTTLE_UP~ to take off and climb
+426016	You can't equip a weapon while in your neighborhood.
+426017	YOU'RE AN ANTIQUE
+426018	Puff Puff Pass
+426019	@Britt_xoxox_2015
+426020	@feet4u
+426021	Peyton's Scrapyard
+426022	[case unlocks]
+426023	One-off bicycles with unique paintjobs and customizations.
+426024	@Wixxxar
+426025	[rummaging]
+426026	Ocean Beach Plus Parking
+426027	Residential House
+426028	@RichardsonHuntingSupplies
+426029	Catalan Blvd - H
+426030	DZY
+426031	Use the ~b~adrenaline~b~ from your loadout ~INPUT_OPEN_WHEEL_MENU~ to overpower your health ~BLIP_STYLE_PSI_HEALTH_ADRENALINE~ stamina ~BLIP_STYLE_PSI_STAMINA_ADRENALINE~ and focus ~BLIP_STYLE_PSI_SPECIAL_ABILITY_ADRENALINE~ for a short time.
+426032	Lake Leonida Locks
+426033	Yeah. 30s hit different haha
+426034	Find Sharktooth Island
+426035	Getting signals for more "packages" in pelican valley. I'll send you the deetz. Maybe drop them off to Brian instead of Donnie too if ya know what I mean.
+426036	~s~Loading content
+426037	SW 3rd Ave - B
+426038	@jizabeljessica
+426039	Schlott Construction Key Lento
+426040	Colorful outdoor bar known for its tiled courtyard, architecture, and cocktails.
+426041	Bean Machine
+426042	Preset
+426043	Crystal Beach Club Champagne Bar
+426044	Workout complete.~n~Rest and recover.
+426045	~b~Tip:~b~ Hold and release ~INPUT_SHOW_SWITCH_CHARACTER~ to check your ~b~criminal profile~b~.
+426046	The Eternal March
+426047	The Emerald Rooftop Bar
+426048	The cops have impounded this vehicle. Steal it back and deliver it to Moses.
+426049	An American herring gull suffering from unnatural mutations.
+426050	A special pink card featuring Kelly, one of the dancers at the Jack of Hearts.
+426051	Woodland Whisper
+426052	House repairs complete.
+426053	Don't get cold feet on me now. I got you in, but if you don't show up, I can't be adding you. Come back when the next party starts.
+426054	[letter lands]
+426055	CAUTION LEONIDA DRIVERS
+426056	@healthy_beast666
+426057	Alpha Convenience Store - Gellhorn
+426058	[glass shatters]
+426059	Drive-By Kills
+426060	Del Rio Blvd - J
+426061	STAKS~n~~n~SAMUEL BUONO~n~LOS SANTOS CORKERS
+426062	Ooo my friend's cousin's daughter is studying to be a beautician. You should try that.
+426063	@Here_we_go_bro_
+426064	Treasure Chest
+426065	stand by mamacita and stay hungry. all in the mindset.
+426066	THIS SIGN HAS BEEN HACKED BY MYWAYS!! IGNORE ALL OTHER SIGNS!
+426067	Shit. RIP. Guess he can suck at driving in heaven now.
+426068	100% smooth from butt to tip.~n~~n~Warning: Doctors have claimed that smoking cigarettes is dangerous to your health.
+426069	Wanna come see me?
+426070	Base Jump Par Times
+426071	Hostile
+426072	Thanks for the package. Dropped your payment off.
+426073	You're Eager
+426074	Urca de Cinco Torres

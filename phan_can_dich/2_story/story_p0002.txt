@@ -1,0 +1,350 @@
+# GTA6 VIET HOA | phan story_p0002 | 338 dong | id 2065-2412
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 338 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0002_ban_dich.tsv
+# --- nhom 0x05b74b0924933204 ---
+2065	You know what's even more fun than watching a race? Racing in one.
+2066	Sign up for a high-performance race?
+2067	We don't move like that over here. Get lost.
+2068	I've never met a racer who doesn't fuck with that route.
+2069	You can sign up for a race with me.
+2070	Hey? The fuck are you doing?
+2071	You drive? You ever been to a real race before?
+2072	Back up. I have a thing about personal space.
+2073	Okay, I see you. That whip will do you just fine.
+2074	You just gonna stand around? Or you gonna race?
+2075	I get it. It's scary for some people.
+2076	Whoa! Watch the vehicles!
+2077	We race high performance vehicles around here. The kind of races you can hear from Key Lento.
+2078	I remember you. Let's get you in a race.
+2079	Think about it. I think you'd do great.
+2080	Go with whatever feels right to you.
+2081	Come. Sign up for a race. You'll love it.
+2082	Talk to me if you wanna race.
+2083	Okay I get it you're excited, but I don't like being crowded.
+2084	I can't wait for this!
+# --- nhom 0xbaa56d1f79ae226d ---
+2085	You forget why we're doing this? Go get the bag!
+2086	~sl:0:3.45~Armored car. Simple smash and grab.~sl:0.39:2.51~Easy money. Should be a good payday, bro.
+2087	Alright. Later.
+2088	Yeah, I noticed. Cops still on you?
+2089	And that one's for me. Alright, we're good, cops'll be here soon, let's move!
+2090	He was reaching.
+2091	Uh, he's not picking up.
+2092	Nah, ~rp~usually it's coke and molly. But, they were passing around K... and y'know it's rude to say no.
+2093	Fucking figures.
+2094	Stoner fuckin' dicks.
+2095	~sl:0.44:1.66~One sec...~sl:0.9~Rest of the crew's already in place.
+2096	Good as fuck, Ian!
+2097	Just park on the other side of that billboard!
+2098	~tone~ [laughs] ~tone~You get it. ~rp~It's cool, shit worked out. ~rp~Can't argue with the results.
+2099	This usually how you work?
+2100	So, what we doing, Billy?
+2102	Of course we are.
+2103	Woo! C'mon now!
+2104	~sl:0:1.33~Alright, well stay sharp!
+2105	You guys keep it simple, huh?
+2106	Hey, EJ, you set down there?
+2107	Damn, dude must really like his job. What's the play, Billy?
+2108	Okay. We should get outta here.
+2109	Okay. Later.
+2110	Not sure we're convincing him, Billy!
+2111	You always work like this?
+2112	Nah, ~rp~usually it's coke and molly. But they were passing around K.... and y'know it's rude to say no.
+2113	No loose ends.
+2114	Nah, ~rp~usually it's coke and molly. But, they were passing around K... and, y'know, it's rude to say no.
+2115	~sl:0:2.04~Sleep is for pussies.~sl:0.12~You know me, day two of a bender, I'm just like... flow state, bro.
+2116	Fuck. Can't wait around. Gotta blow it.
+2117	Yeah, for a dude that was doing bumps of ket a few hours ago. ~rp~Let's get to the spot.
+2118	~sl:0:0.79~Fuck...
+2119	You got his number? Call him.
+2120	~sl:0:2.71~Alright, well ditch those motherfuckers, and then come to the spot.~sl:0.41:3.06~It's the cliff above the tunnel on Highway 70, near the railroad.~sl:0.15:0.7~And hurry up.
+2121	Don't try anything, this bullshit job's not worth it.
+2122	Oh. Good.
+2123	Yeah. How's your hangover?
+2124	Yeah, waiting.
+2125	~sl:0:3.28~Armored car. Simple smash and grab.~sl:0.64:2.45~Easy money. Should be a good payday, bro.
+2126	See you there! I got the shit we can smoke!
+2127	Nah, it ain't that serious. Just keep up with me. If I can handle it, should be easy for you.
+2128	~sl:3.42:3.02~Aww, fuck this, it's taking too long.
+2129	Thanks for noticing. You did alright, too.
+2130	You guys got any ideas?
+2131	Head down there. Under the bridge.
+2132	Yo, get on your shit! We need to be gone!
+2133	Here now, though.
+2134	~sl:0:0.74~Hey, hey.~sl:0.49:1.28~Have a nice trip, big boy?
+2135	Gotta keep movin'. Come on.
+2136	Hey! Shift's over early today! Stop the truck!
+2137	Hey, Ricky'll grab that.
+2138	This is getting good, bro, that shit is hittin' right now! Let's go!
+2139	Just a little.
+2140	How we feelin', new guys?
+2141	That's EJ's bike, but where the fuck's he at?
+2142	You guys don't overthink it, do you?
+2143	Oh, fuck! Shit, no... No, fuck this!
+2144	~sl:0:1.2~Alright, then head over here.~sl:0.31:3.16~It's the cliff above the tunnel on Highway 70, near the railroad.~sl:0.42~And hurry up! We got places to be, and shit to smoke.
+2145	~tone~ [coughing] ~tone~
+2146	Okay. Let me know what grade I get.
+2147	~sl:0:3.27~Gotta do everything myself. Everybody get back! Get back!
+2148	~sl:0:0.8~Yo...~sl:0.88:0.89~You ready?
+2149	~sl:0:0.73~A'ight, come on.~sl:0.38~Let's get these doors open.
+2150	Congratulations. Keep it up.
+2151	True. ~rp~Let's get to the spot. ~rp~You did alright. ~rp~Almost as good as the dude that was doing bumps of ket a few hours ago.
+2152	Keep it pinned, goin' over the road!
+2153	I try. You did alright, too.
+2154	Alright. Easy.
+2155	Keep your gun on him, and make sure he doesn't move a fucking muscle. I'll get the bills.
+2156	Well, at least you're polite.
+2157	Hey, Billy, things got a little fucked up, and I lost the bag.
+2158	Just seeing if you can ride.
+2159	Yeah, I think so. I don't know for what, but...
+2160	~sl:0:2.42~Yeah, fuck, I know. Come on, come on.~sl:1.17~Thank you, take that... This way.
+2161	Hey. Come on. Let's get there.
+2162	Yo, Billy. I lost you.
+2163	Alright, let's do it.~n~~m~On it.
+2164	Still with me?
+2165	~tone~ [laughing] ~tone~Shit was crazy, man.
+2166	Why's that?
+2167	That's why you're the smart one, Ricky! Hit 'em!
+2168	~sl:0:3.9~True. ~rp~Let's get to the spot. ~rp~You did alright.~sl:0.34~Almost as good as the dude that was doing bumps of ket a few hours ago.
+2169	So, what are we doing?
+2170	Yeah, of course.
+2171	Oh, you know.
+2172	Oh, motherfucker!
+2173	Yeah, I got one! Set some shit on fire!
+2174	Grab that bag! We gotta fuckin' move!
+2175	Cool. You handled that alright.
+2176	Alright, there she is... You ready?
+2177	You lost it? Damn. The bag was kind of the whole point.
+2178	You cool?
+2179	You try anything, and you go out in that dumb ass uniform.
+2180	Sure. Why not?
+2181	So, why'd you bring me if this job's easy money?
+2182	Two.
+2183	Yo, Billy, we got split up while I was losing the cops. Where you at?
+2184	~sl:0:0.8~Yo...~sl:0.89:0.88~You ready?
+2185	Sounds like I didn't pass.
+2186	Didn't know I was being graded.
+2187	Yeah, so what's good?
+2188	Haven't puked yet, so, pretty good.
+2189	Yeah, you scared of fireworks?
+2190	Thought we'd take the fucking scenic route.
+2191	That checks out.
+2192	I'm gonna try asking this guy nicely.
+2193	We know our standoff on this charge? Might wanna back up.
+2194	How big's this explosion gonna be? Or is not knowing part of the fun?
+2195	Come on. Let's get this done.
+2196	Just stand there and think about how little they pay you, alright?
+2197	Alright. We're movin'. Stay with me.
+2198	Took you a minute.
+2199	Oh. Cool.
+2200	So, if this job is easy money, why'd you bring me?
+2201	And you can't be rude.
+2202	One.
+2203	Damn. Shit's a little messy. We gotta move.
+2204	Need me to slow down?
+2205	Great, 'cause I dont know how.
+2206	Through the tunnel. Keep moving.
+2208	We got places to be, and shit to smoke.
+2209	I'm sure.
+2210	Yup. Give it here, boss.
+2211	We good?~n~~m~Yeah, we're good.
+2212	Alright, keep up.
+2213	'Cause I'm still kinda fucked up from last night.
+2214	He should be here by now.
+2215	We're at the meeting spot. Sure you lost the cops?
+2216	Yeah, been on some good shit. Let's keep the momentum up.
+2217	Let's go! Stay with us!
+2218	Everything going to plan?
+2219	~sl:0:2.68~Alright, well, ditch those motherfuckers, and then come to the spot.~sl:0.41~It's the cliff above the tunnel on highway 70, near the railroad.
+2220	Yeah! We shootin' and ridin'? I been practicin', bro!
+2222	Right after the tunnel, take a right up the hill!
+2224	We're at the meet spot. Sure you lost the cops?
+2225	Nah. I'm good.
+2226	And here you go.
+2227	~sl:0:3.73~Uhh, come on. Shit happens. You're not dead. That's something.~sl:0.1:2.1~Yo, we don't even know what happened to EJ.~sl:0.42~Just get your shit together for the next one.
+2228	Shit. Someone's in a hurry.
+2229	The cops are already coming, you guys are done.
+2230	Shit, Billy, you were wearing those clothes, like, forever ago.
+2231	Must be at least two stacks in this bag.~n~~m~Nice.
+2232	Let's get off the road. Going right, here.
+2233	Want me to ask for a time out?
+2234	Over here. Got a job for you.
+2235	Keep the speed up! We're jumping the river!
+2236	Right, right.~tone~ [laughs] ~tone~
+2237	We're goin'. Get on.
+2238	Stay with me. Let's go.
+2239	Okay, let's hang here for a second.
+2240	Come on, bring it in.
+2241	You can hang onto that bike, too.
+2242	Alright. All here. Good to go.
+2243	Hey, Billy, shit got a little crazy. I lost the bag.
+2244	Good job. I'm proud of you.
+2245	~tone~ [laughs] ~tone~Ahh, hell yeah.
+2246	Bad day, huh? Could still get worse.
+2247	Should we ask them to give us a minute?
+2248	EJ? ~tone~[scoff] ~tone~Fuck knows.
+2249	Hop on. Let's move.
+2250	You fucking idiots.
+2251	Cops ain't following us through this.
+2252	Yeah, I'm sure.
+2253	Only if you need a break.
+2254	This is all part of the plan, right?
+2255	Hey, man, what took you so long?
+2256	Brittney and the new guys, you're with me. Rest of you, get to the spot! One of you better have something I can smoke.
+2257	On. Our. Way.
+2258	Haven't puked yet, so, pretty good..
+2259	So yeah, doors, when you're ready.
+2260	Alright, you grab that one.
+2261	~sl:0:0.79~~tone~ [laughs] ~tone~~sl:0~No breaks, man, never stop.
+2262	You lost it? Damn. The money was kinda what this whole thing was all about.
+2263	~sl:0:2.81~Alright, that's yours. Let's do it.
+2264	Nice. Thanks.
+2265	Yeah, man. How's the hangover treating you?
+2266	Right! Now!
+2267	~sl:0:2.82~Alright, that's yours. Let's do it.
+2268	Shit! Hey! Stay in your lane, bro!
+2269	~sl:0.46~One sec... Rest of the crew's already in place.
+2270	Shit. Cops got here fast!
+2271	Hey, Billy, lost you and had to ditch the cops. Where are you?
+2272	Yeah, let's see what you got.
+2273	I'm not as good as him, but I'm ready.
+2274	~sl:0:1.68~Woo, jackpot!
+2275	Wait, wait, w-w- where's the other guy?
+2276	That mean I didn't pass?
+2277	Nice! Thanks.
+2278	We got this. Keep moving!
+2279	Okay. Let's hit it.
+2280	Billy! Shit, bro, you still going? Did you even sleep?
+2281	Hey. Move!
+2282	Damn, lotta cops out here. Let's get in the dirt.
+2283	Yeah, think so. I mean, you haven't said much so far...
+2284	Hey, Billy. Where are you, man? I lost you.
+2285	What's his name, Woody's friend?
+2286	Let's get off the asphalt. Stay close.
+2287	You did good. Anything?
+2288	You should step back.
+2289	We tried nice. Let's try loud. Light him up!
+2290	Yo! The bag! Go back and get it!
+2291	I'm not as good as that guy, but I'm set.
+2292	Fuck. Can't wait around. Call me if you get it together.
+2293	At least you're polite.
+2294	You get lost?
+2295	Hey, doorman, go!
+2296	Cool. ~rp~You handled that alright.
+# --- nhom 0xf94083a57a277787 ---
+2297	Car Service
+2298	Tip (~1$~)
+2299	My Ride
+2300	Tip
+2301	Our Ride
+2302	Guest Services
+# --- nhom 0x70a5bdfdea4b7b13 ---
+2303	Give Excavator
+2304	Who's Behind It?
+2305	Nice Setup
+2306	Why Are You Digging?
+2307	I Got It
+2309	Buy ($30)
+2311	Heard all I need
+2312	So What's Inside?
+2313	I Get It
+2314	This Is Crazy
+2315	Get Help
+2316	You're Crazy
+2317	Hey
+2318	Donate ($20)
+2319	That's Enough
+2320	Quite The Operation
+2321	And we're done
+# --- nhom 0xb82409536424230d ---
+2322	No, fuck off! They're mine!
+2323	Lick my puss!
+2324	~sl:0:4.55~Yeah, just saved a Cellerica van from a bunch of junkie losers.~sl:0.14~And now I'm dropping it off.
+2325	Do you want your Pillar to hear about this?
+2326	Yo! Put that shit back and get the fuck out of here!
+2327	Huh? Nothing.
+2328	Hey. Hey! Whatchu got?
+2329	Sorry. I don't. Good luck.
+2330	Suck my toes!
+2331	Oh, fuck. Fuck! Lucia, I gotta go!
+2332	I'll check on her later...
+2333	~sl:0:2.72~So, you're guarding skincare, huh?~sl:0.2:3.18~What happened? Wasn't good enough for the Navy ORCAs?
+2334	Liar, look at your hat! I know you have them!
+2335	Get out, fucker, this is our van!
+2336	Idiot! Stupid! I'll kill you!
+2337	Cellerica makes much more than skincare.
+2338	Well, get 'em outta there!
+2339	Fuckhead!
+2340	Oh, hey, not in there. Manufacturing's off-limits.
+2341	Hey! Just park it over here.
+2342	Yeah, yeah... yeah, yeah, yeah, I'm good, yeah, yeah, why?
+2343	Lucia? Where are you?
+2344	~sl:0:1.17~'Cause you don't sound good.~sl:0.44~Listen, I think something weird is going on. Those junkies-
+2345	Hey! I called the blue ones!
+2346	~sl:0:2.87~Hey, I'm in the middle of that job for Cecilia...~sl:0~Why, what's up?
+2347	That sucks. Well, good luck.
+2348	Hey, hey, hey! Somebody's inside!
+2349	~sl:2.76~Hey! I can't have one box?
+2350	C'mon, what's so special about those?
+2351	Wait, Andy!
+2352	I'm gonna break your fuckin' legs.
+2353	They took all the vapes... Fuck... I just need one...
+2354	No, motherfucker, that's what fucking 'dibs' means!
+2355	No. Just an employee.
+2356	~sl:0:1.83~Don't even think about it, missy.~sl:0.23~We ain't givin' up one single box.
+2357	~sl:0:1.98~Oh, I wanna try the blue!
+2358	Ain't happenin', asshole! We stole this shit fair and square.
+2359	Let's go, I'm all juiced up now!
+2360	Save the vapes!
+2361	I'll let Cecilia know everything went well. Thanks, Lucia.
+2362	Eat a dick, dick-breath!
+2363	We'll take it from here, Lucia. You can go.
+2364	W-w-wait a van? Like, they stole it? Shit, that's so bad...
+2365	~sl:0:3.73~Says "calm... butterfly pea." I don't know what the fuck that means, but,~sl:0.4~I could flip a fuckin' school bus right now!
+2366	~sl:0:2.07~No, no, no, it's okay, I have it now.~sl:0.37~Wait... Andy, are- are you good?
+2367	These vapes shit on the ones at 24-7.
+2368	So, what's your story? You a member?
+2369	Oh no you don't! We found this.
+2370	~sl:0:2.46~Oh, right, the job-job, I forgot about the job.~sl:0.05~Wh-wh-what was it? You're driving? Where?
+2371	They had this shit pretty torn up when I got there, but I did what I could.
+# --- nhom 0x00ff6f9a75a5812a ---
+2372	Drink Sprunk, drink Sprunk, drink Sprunk,
+2373	♪ Stay woke! ♪~n~~m~Sprunk!
+2374	♪ Stay woke! ♪
+2375	drink Sprunk, drink Sprunk, drink Sprunk...
+2377	♪ Ooo... stay tonight! ♪
+2378	♪ Fight the power! Of goin' to sleep. ♪
+2379	♪ Beat the system! With some fuel in hand! ♪
+2380	♪ Talk about breaking the can! ♪
+2381	♪ When twenty four hours ain't enough... ♪
+2382	I need a Sprunk to drink!
+# --- nhom 0xc7e422bb9d71ef1d ---
+2383	Guest
+# --- nhom 0x5f25a3279da153d4 ---
+2384	Ohh shit, hello, big block! Good to see this thing again...
+# --- nhom 0x98c98d6af952abda ---
+2385	Here we go! Ha!
+2386	Feels like every time I come back here it gets more unsanitary. And I live in a scrapyard, you feel me?
+2387	Hang on, hang on. I'll be right with ya.
+2388	~sl:0:3.37~Hire some of those uh, uh... scare actors.~sl:0.02:1.29~That's what they're called, right?~sl:0.21:4.3~And some of the mud club boys would love to kick the hell outta city folk,~sl:0:1.59~shit, they'd do it for free.~sl:0:3.6~Hell, I know a few people from the motel I could hire.
+2389	RIP.
+2390	Gimme back my fuckin' truck!
+2391	Seriously? There are much more attractive things to get on camera.
+2392	Whoa... Okay, let 'em know!
+2393	Please tell me you ain't on that synthetic shit.
+2395	Okay. Here we are.
+2396	Let's see what's hurtin' ya, baby...
+2397	Oh fuckin' anyways...
+2398	Well someone's chill. That must be some good shit.
+2399	Man, that is some piss-poor parking...
+2400	Austin! That was the fella with the trombone!
+2401	~sl:0:3.63~Like, whenever somethin' gets misplaced or goes missin' in the shop,~sl:0:1.69~all you gotta do is ask him.~sl:0:2.58~Y'say, “Hey Tom, where's the crescent wrench?”~sl:0:3.67~And sure enough, couple minutes later, he be right next to it, like,~sl:0~“Here it is!”
+2402	You need me to poke that lil creeper in the eye, you just say the word...
+2403	Goddamn, gimme a day and I can fix you up somethin' better than that.
+2404	~sl:0:4.06~What happened to that fella... room 13... trombone?~sl:0:3.96~Oh, I liked him! That boy could play!~sl:2.63~Man, I miss that dude. What was his name?
+2405	Hey, man, looks like you're healin' up nice.
+2406	Yeah. Yeah, this definitely ain't the right way.
+2408	Yo, what's goin' on, Jason?
+2409	Hey, hey! What's up? You need some help?
+2410	Hey! I'm serious! I wanna get out!
+2412	Shit, don't mind me. Anyone comes askin', I ain't seen you all day.

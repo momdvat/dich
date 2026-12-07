@@ -1,0 +1,360 @@
+# GTA6 VIET HOA | phan story_p0059 | 350 dong | id 20415-20781
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0059_ban_dich.tsv
+# --- nhom 0x49d946725aee50a5 ---
+20415	It's all good. Just wanna talk to you.
+20416	Again? What's wrong with you?
+20419	Ah, you gotta be kidding me!
+20420	Leave me alone already!
+20421	You? Again?
+20422	Know what? I don't need this!
+20423	No way. We're not doing this.
+20425	Okay, you're done here.
+20426	Come on. Keep going.
+20427	Just walk away. Don't do this.
+20429	Okay, okay! You win!
+20430	Okay, I'm done. Not worth it.
+20431	Just shut up...
+20432	Possible situation here, checking it out.
+20433	Ahh! Shit!
+20434	No, don't do it!
+20435	Woo, shit...
+20436	Shit... shit...
+20437	I told you to stop.
+20438	Assholes!
+20439	Hey, weapon!
+20443	Oh, damn...
+20445	I'm out....
+20446	I'm just gonna ignore you now.
+20448	I'm taking you down!
+20450	Sure, no problem.
+20451	Uh, everything okay here?
+20452	You fuck! Ahh....
+20453	What now? Well?
+20454	No, fuck no!
+20455	Last chance! Drop the weapon!
+20457	Hey, knock it off.
+20458	I need a hand here!
+20459	Someone call the police!
+20460	This is your last warning!
+20461	Need more support here!
+20462	You're making a big mistake!
+20464	Whew! Shit...
+20465	Requesting backup at my location.
+# --- nhom 0x692226f9f64c8ab8 ---
+20466	ORCA - A Whole Different Animal
+20467	ScaredShit! Show Card
+20468	Dancer's Notepad
+20469	The Johnsons (Issue 1)
+20470	Cellerica Starter Membership
+20471	Poster
+20472	Note
+20473	Pilot Wanted
+20474	Homeowner's Notepad
+20475	Remote Strike: A Modern Military Memoir
+20476	Violation Note
+20477	Journal
+20478	Donnie's Flight Schedule
+20479	Intelligence Photo
+20480	Map
+20481	Wyman Tow Service Card
+20482	Whiteboard
+20483	Shipping Clipboard
+20484	Rare Shoes San4San Safe Code
+20485	Noticeboard
+20486	Research Clipboard
+20487	Law & Litigation In Leonida
+20488	Donatello's WIFA Award
+20489	Lovers Logbook
+20490	Badlands Revenge
+20491	Fishing Hotspots
+20492	Real Estate Notepad
+20493	Business Card
+20494	Lights, Camera, Affirmative Action
+20495	Watch Guard Logbook
+20496	In Memoriam Plaque
+20497	Kolt Brooks Boatworks Note
+20498	Passion B.C.
+20499	Old Photo
+20500	Memorial
+20501	Stash House Safe Code
+20502	Missing Tourist Posters
+20503	Photos
+20504	Cellerica Advanced Membership
+20505	Bottled Note
+20506	The Wizard's Ruin
+20507	Old Document
+20508	Tomás' Drawing
+20509	Lethal By Design
+20510	Club VIP Pass
+20511	Ashes Of Glory
+20512	Kolt Shipping Manifest Bowling Alley
+20513	Kingfishers Breeding Camp
+20514	Killer Prom
+20515	Notepad
+20516	Plaque
+20517	Goodnight, Dollface, Goodnight
+20518	Cowboy's Prayer
+20519	Shop Notepad
+20520	Photo
+20521	Frame
+20522	Ferry Ticket
+20523	Pilot's Notepad
+20524	Old Scrapbook
+20525	Have You Seen Skunk Ape?
+20526	La Costa Hotel Card
+20527	Rodgers Ranch & Shooting Range
+20528	Kolt Shipping Manifest Cascara Motel
+20529	Status Auto Imports Leaflet
+20530	Old Notepad
+20531	No Flusher's Note
+20532	Ratface (Issue 1)
+20533	Frontier Adventure Golf
+20534	Old Logbook
+20535	Black Eagle Clipboard
+20536	Dr Placebo (Issue 1)
+20537	Martha's Letter
+20538	Violation Notepad
+20539	Uses for Poop Pamphlet
+20540	Old Dossier
+20541	The Hollow Earth Society Manifesto
+20542	Highlanded
+20543	Special Friends Force (Issue 1)
+20544	Menu - Effluvia
+20545	Wrestler's Photo
+20546	Statue
+20547	10 Steps to Wine Wisdom
+20548	Outback Gas Junkie
+20549	Old Note
+20550	Dicked Down in Deep Space: An Alien Love Saga
+20551	Framed Pet Photograph
+20552	Humanity vs Space
+20553	Drawing by Tomás
+20554	Framed Photograph
+20555	Final Chapter Meth Facility
+20556	The Steel Drop Card
+20557	Help Me Help You Help Me: The Pyramid of Success
+20558	House Rules Board
+20559	Thrift Store Receipt
+# --- nhom 0xb20d1b21497a639d ---
+20560	Now, uh... now you gotta gimme the rest.
+20561	'Ey listen, just gimme all yo' cash! Real shit!
+20562	C'mon, man. This isn't for you.
+20563	Was you takin' money out that ATM back there? You think you could, uh... lemme hold, like, fifty of that?
+20564	Nah, what the fuck? Ain't no takebacks, bruh!
+20565	Shit, I'm out here trippin', for real. I ain't cut out for this, my stomach hurt...
+20566	For real. This mine now. Quit followin' me.
+20567	Swear to God, bruh... Can't even rob a motherfucker without getting robbed... Even the marks got their hands in my pockets, shit...
+20568	I was gonna blow it on something dumb anyway.
+20569	Yeah, I can do that.
+20570	A'ight, shawty, damn. Y'all mean as hell out here.
+20571	I'm not carrying cash right now.
+20572	Here. I don't have too much on me.
+20574	'Ey. Why you tryin' to play me like that?
+20575	Wait, you thought I was serious? Gimme my shit back.
+20576	What you doin'? I worked hard for this shit.
+20577	Yeah, I don't think so. You can give me your money though.
+20578	I don't think so, man.
+20579	Okay... 'preciate that.
+20580	Nah, but I'm down to switch this up. How about you give me your money?
+20581	I ain't askin' for a rack or nothin', I just need a lil' somethin' to hold me.
+20582	How come a guy like you needs fifty bucks?
+20583	Come on, bruh! Give the cash up!
+20584	What you doin'? Lemme talk to you real quick.
+20585	I don't have anything on me.
+20586	And if I don't?
+20587	Here. All you.
+20588	Fuck! Hell with you, bruh, I'm out!
+20589	Oh. I mean my bitch actin' up, so I gotta take that ho on a date, know what I'm sayin'? Help a nigga out.
+20590	Coulda just asked for it, man.
+20591	Nah, look, we don't need to find that out, I'm just tryin' to get paid, a'ight? Now gimme that cash!
+20592	I saw you was usin' that, uh, ATM back there. You-you, uh... think I could hold like fifty real quick?
+20593	Or what?
+20594	Sorry, man.
+20595	Listen, I just need the bread, ya heard? Then we can be on our way.
+20596	Fuck... You know what, you right. My fault, twin.
+20597	Give it up, man.
+20598	Dude. This isn't for you.
+20599	Sure, why not?
+20600	And now I'm takin' it back. Hand it over.
+20601	Here. Don't really have too much on me.
+20602	Shit... Samesies. A'ight then, I'mma let you rock.
+20603	C'mon, bruh, fifty dollars? You trippin' off fifty dollars?
+20604	'Ey, nah chill, I'm out! You ain't even gotta worry 'bout me!
+20605	Yo! I'm talkin' to you...
+20606	'Ey, I ain't ask for feedback! I asked for your fuckin' money!
+20607	'Ey, I really 'preciate that. Gotta play the game, know what I'm sayin'?
+20608	Tighten up next time, man. Kinda sound like a bitch.
+20609	What's a guy like you need fifty bucks for?
+20610	'Ey, chill, don't even be like that! Let's just go our separate ways!
+20611	Bro. You're doing too much.
+20612	This your first time or something? Relax.
+20613	Bro, are you deaf?
+20614	Not changing my mind.
+20615	A'ight, man, that's how you gonna play it? Whatever...
+20616	What? But I was gonna-! Motherfucker, that ain't how it supposed to go! Fuck it...
+20617	Get outta here, man.
+20618	Next time don't be such a pussy about it.
+20619	'Ey. 'Ey, can I talk to you real quick?
+20620	I already told you no.
+# --- nhom 0xb8541ad18266c2e0 ---
+20621	In Spanish: No, please!
+20622	~sl:0:2.36~In Spanish: Goddamn it, shit's fucked, fuck it.~sl:0:2.02~Oh fuck it's fucked.~sl:0~In Spanish: Fuck.
+20623	In Spanish: Oh my God!
+20624	Let me go please...
+20625	'Ey! Watch out for the talent!
+20626	In Spanish: Help me!
+20627	In Spanish: Do something, goddamn it!
+20628	¡Salud!
+20630	¡Imbécil!
+20631	Oh my God, oh my God, oh my God.
+20632	What do we do?
+20633	No! I mean no!
+20635	In Spanish: Ay no... don't look at me.
+20636	In Spanish: A drink, please.
+20637	In Spanish: Ow... Goddamn it, it hurts.
+20638	In Spanish: Ah... what time is it?
+20640	Si, si.
+20641	~sl:0:1.96~In Spanish: I'll get back to Mexico tomorrow.~sl:0~Fuck Vice City.
+20642	In Spanish: Fuck.
+20644	In Spanish: Goddamn it!
+20645	Okay, thank you...
+20646	~sl:0:1.06~In Spanish: That's it.~sl:0~Enough is enough.
+20647	In Spanish: Oh my God.
+20648	~sl:0:2~In Spanish: Please, take it easy with the champagne.~sl:0:3.04~In Spanish: I don't want to be on Bombazo Magazine again because of you.~sl:0~They edit my boobs to make them bigger and I look fat.
+20649	You want an autograph? A weird pic of me? What?
+20650	In Spanish: I didn't even want to come!
+20651	We're not staying one more second...
+20652	'Ey, 'ey! I'm not fighting, I'm not fighting.
+20653	Agh, no, please!
+20654	In Spanish: My God!
+20655	In Spanish: Ah! Let go of me!
+20656	~sl:0:1.88~I'm good, I'm good, I'm good.~sl:0~In Spanish: I'm good, I'm good, I'm good, I'm good.
+20657	~sl:0:0.64~In Spanish: Screw you.~sl:0~I'm leaving!
+20658	Don't leave me here, I'm famous!
+20659	~sl:0:1.91~I'm just the weather girl...~sl:0:2.68~In Spanish: “It's sunny, there's a hurricane...”~sl:0~That's me!
+20660	~sl:0:3.9~Yeah the new studio is alright... Omnivisto was bigger, but whatever.~sl:0:3.58~At least here I don't have to sleep with anybody to talk about hurricanes on primetime.~sl:0~So, cheers to that...
+20661	~sl:0:1.23~Help!~sl:0:1.74~In Spanish: Oh God...~sl:0:2.56~Anybody, help me!
+20662	In Spanish: Please! I haven't done anything.
+20663	In Spanish: Okay, thanks...
+20664	I'm a TV star, idiota!
+# --- nhom 0xe3f6e0a6460d95af ---
+20665	Yeah, I got a plate for you a'ight...
+20666	A'ight. Make sure it stay that way.
+20667	Ay, go on somewhere. Real shit.
+20668	They gonna just have to wait.
+20669	Ay, calm down motherfucker, damn, I'll save you a plate next time.
+20670	I ain't trippin' off him. I got money to get. I'll holler at y'all later.
+20671	Ay look, I don't give a fuck what's goin' on. If it's one thing we finna do it's get paid.
+20672	So, those bags are full of... laundry. Right?
+20673	Oh them crackheads out here fiendin' for it, huh?
+20674	Who the fuck you talkin' to? Get the fuck on.
+20675	Nigga fuck the alfredo. Shit goin' down and you out here grubbin' n' shit.
+20676	Ay, don't let that ho touch the safe!
+20677	See that's what I'm talkin' 'bout. Out here gettin' shit handled.
+20678	I was at my girl crib. She made chicken alfredo, you know I had to get me some of that.
+20679	How we lookin'?
+20680	Drop the act, tough guy.
+20681	~sl:0:1.51~Catch.~sl:0.11~Now let's get this shit in there, tell them girls we on the clock.
+20682	Sound like a normal crackhead to me. We givin' 'em regular crack.
+20683	Keep that nigga away from the safe!
+20684	Hey! How you think this finna go?
+20685	Who the fuck? Need to get yo' ass on.
+20686	~sl:0:2.87~Oh... yeah, yeah, yeah, that nigga Celo pulled up again.~sl:0.2~Said he was tryin' to hook us up with somethin'.
+20687	What you mean you heard about it? Where was you at?
+20688	Long as you ain't even have no trouble.
+20689	Oh yeah, that nigga was out here bold with it. But shit, you know how that turned out...
+20690	Yeah, a'ight. Hurry up then.
+20691	Facts...
+20692	Yeah, I heard about that shit.
+20693	Ay, lock it down!
+20694	Seems all good over here, baby, shit was smooth.
+20695	A'ight, so wassup, how everything lookin'?
+20696	On God. I'm out here takin' a piss wit a choppa in the other hand. I mean, when the last time we had to be on point like this?
+20697	~sl:0.43:2.88~What I tell you 'bout that nigga, bruh? He say anything for a discount.~sl:0.12~He come through again tell him take his ass on.
+20698	Shoot this bitch!
+20699	Finna be a lil' packed in here for a hot minute. With everything that's goin' on.
+20700	Learnin' what? How to be a better crackhead?
+20701	Aw hell naw...
+20702	I don't even know, man, prolly like... shit prolly when we had that lil' thing with Tay and them.
+20703	Bitch, I don't say shit twice...
+20704	Fuck you think you doin'?
+20705	~sl:0:1.49~'Ey, we change the cut or somethin', bruh?~sl:0.44:1.65~These crackheads out here movin' different.~sl:0.31:2.1~Settin' fires and flippin' cars over and shit.
+20706	On God. I dare a motherfucker try to roll up in here though.
+20707	Ay, kill this ho!
+20708	Shit, it ain't been like this in a minute. Nigga head on a swivel n' shit.
+20709	Ay, he here, let's go!
+20710	What's up? Trying to look busy?
+20711	I don't know man, they startin' to cooperate and shit. I think they learnin'.
+20712	Lock this shit down!
+20713	Méndez, man. Can't put shit past nobody, know what I'm sayin'? Not a damn one.
+20714	~sl:0:3.05~I mean... yeah, bruh. A few crackheads one thing,~sl:0:2.7~but when you got a bunch of professional crackheads runnin' around,~sl:0.1~coordinatin' and shit?
+20715	So, what are you guys up to?
+20716	That's a whole different story.
+20717	I guess we finna be movin' different for a minute. After what happened over at Venture.
+20718	Ay. Word came through, we back in business now. Got the chicos on standby when we ready get a move on.
+20719	Too much been goin' on, bruh.
+20720	We straight.
+20721	Nigga we need to check what you been smokin' on.
+20722	Pussy-ahh police tryin' to run up in our shit...
+20723	Ay, look, lemme tell you what... bet you he ain't finna try that shit again. Bring the hammer down on that motherfucker.
+20724	Let me guess, you're unloading bags of uh... stationary.
+20725	Ay, lock our shit up!
+20726	Hey, we're cool. I'm leavin'.
+20727	Relax. I'm just passing through.
+20728	Oh. Real scary.
+20729	Ay, twelve, bruh, shut it down!
+# --- nhom 0x38de0027139254e3 ---
+20730	Are these popsicles being held a little more tightly?
+20731	so I'm grateful for the additional funds that the task force has received.
+20732	and are asking anyone with any information on these individuals to contact them.
+20733	It's hard to say.
+20734	the police have now released this image of the suspects taken at the hospital,
+20735	Is that unease in this flamingo's eye?
+20736	Hannah Garcia there with a fascinating development.
+20737	that we will not rest until we bring those responsible to justice.
+20738	Hannah Garcia, the Grassrivers.
+20739	And there's also been developments in the police investigation.
+20740	and while visitors seem happy the treasured wilderness has reopened,
+20741	we are delighted to report that the Visitors Center has been reopened,
+20742	With the latest, here's Hannah Garcia.
+20743	Y'know what? I prefer cops that don't get shot!
+20744	And as the police encourage people to move on,
+20745	bringing some comfort to the victims.
+20746	And some much needed fun back to the Grassrivers!
+20747	Life is starting to return to normal here at the Grassrivers Visitors Center,
+20748	Oh, c'mon, Galetski would have loved that.
+20749	which tore through the much-loved nature reserve.
+20750	Honk, honk!
+20751	And Weazel's happy to bring you that glimmer of hope:
+20752	Since I spoke to Detective Méndez,
+20753	the hunt to find these suspects intensifies.
+20754	have got their eye on capturing the perpetrators.
+20755	And will any of those funds go to Officer Galecki's family?
+20756	There is a ray of hope following the shoot out in the Grassrivers
+20757	are potentially linked to the shootout in Vice City Hospital.
+20758	Now, get down and enjoy yourself at the Grassrivers, guys.
+20759	There is a lot of police work still to do,
+20760	One thing's for sure, Vice City Police Department
+20761	Captain Aldo Méndez of the Special Investigations Division
+20762	We do now believe that the fugitives in the Grassrivers tragedy
+20763	had this to say earlier:
+20764	I'm Marissa Tercio, Weazel News.
+20765	there's no mistaking the nervousness in the air.
+20766	We know people are scared and I just want to reassure you
+20767	And I don't know about you, but I'm getting myself down to the Grassrivers.
+# --- nhom 0x188b2121350a008a ---
+20768	Look at you. You're lucky I only care about what's on the inside. Otherwise, I'd destroy you.
+20769	AI couldn't write that...
+20770	What is wrong?
+20771	~sl:0:4.05~You are giving off a lot of aggressive currents right now. And honestly,~sl:0:4.65~undulating the emotional metric of this space is an insult to humanity.~sl:0~Not an exaggeration.
+20772	Is that? No way! Thank you for the update!
+20773	Huh? Oh, what's happening?
+20774	I'm serious, don't touch me!
+20775	Concentrate your mental subfunctions and those wounds will heal themselves, trust me. You don't need a hospital.
+20776	I'm honestly not surprised...
+20777	C'mon, I'm trying to reach you, mentally, spiritually, physically maybe, let's get to know each other first.
+20778	See, your little automated brain doesn't even know when to talk. Troubling times...
+20779	What's the matter?
+20780	You think I can't walk when I'm free flowing? You're wrong. Walking strengthens my flow.
+20781	I just need to ground myself...

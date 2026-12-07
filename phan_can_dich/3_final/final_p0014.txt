@@ -1,0 +1,296 @@
+# GTA6 VIET HOA | phan final_p0014 | 289 dong | id 208817-209108
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 289 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0014_ban_dich.tsv
+# --- nhom 0x0be6c8a39b41f7aa ---
+208817	In Spanish: Did everyone leave already?
+208818	What do you know about us, brother? You know who we are?
+208819	Alright, friend.
+208820	In Spanish: 'Ey! Shut up!
+208821	Coño. Take a look at this druggie.
+208822	Gah! Shithead!
+208823	Think you can just lie to my face? Get outta here.
+208824	This won't take a second...
+208825	In Spanish: Think I saw something.
+208826	Watch yourself...
+208827	Why you here, huh? You just out on a fucking walk?
+208828	She's got a mouth, she can talk.
+208829	Nice choice.
+208830	In Spanish: Oh, they're new around here...
+208831	Why you messing with a woman, huh?
+208832	You heard right, motherfucker!
+208833	In Spanish: Fuck your mom and your grandmother!
+208834	Where is this girl?
+208835	Are you supposed to be here?
+208836	In Spanish: Pay attention, asshole.
+208837	No. Shh. Just... go.
+208838	Let's see what's in those pockets! Now!
+208839	I've been doing things, you know...
+208840	I don't care what you think.
+208841	Yes, yes...
+208842	In Spanish: Don't lose her!
+208843	In Spanish: 'Ey! Here! Right here!
+208844	What, pussy?
+208845	Sweetheart... You trying to prove something? You're a real woman? That what this is?
+208846	In Spanish: Ah shit, I don't see him.
+208847	In Spanish: They're taking it, they're taking it!
+208848	This could be the start of something beautiful...
+208849	Now why steal from us, eh?
+208850	Keep that fucked up face away from here! Makes me sick!
+208851	I have a nice, clean record for a reason...
+208852	In Spanish: Shit, backup! Hurry!
+208853	We're going again, eh?
+208854	You stupid? Go!
+208855	In Spanish: What the fuck is wrong with this clown?
+208856	Fuck it. I'll do the time.
+208857	Or we do it like this?
+208858	In Spanish: Use those teeth!
+208859	This isn't your concern, brother.
+208860	Mm. I'm keeping my record clean...
+208861	Start walking!
+208862	If you're gonna be doing that, then fuck off.
+208863	How do you get her to stay quiet?
+208864	In Spanish: Someone's over here!
+208865	Why're you causing problems? Huh?
+208866	Go, or I'll make this quick.
+208867	What did you think was gonna happen?
+208868	In Spanish: I'm not losing this asshole...
+208869	Are you going to come out anytime soon?
+208870	In Spanish: I want this place locked down! Let's go!
+208871	In Spanish: Find out where they live, just in case...
+208872	¡Niña! You'd rather have a bologna sandwich than a Cubano?
+208873	I don't feel like killing someone today! C'mon!
+208874	What're you guys trying to get into round here?
+# --- nhom 0xd59e82cb1ce474db ---
+208875	Plant the explosive
+208876	Wait for the helicopter to arrive
+208877	Take out the ~e~helicopter~s~
+208878	Get in the ~o~van~s~
+208879	Helicopter
+208880	Container
+208881	Hide from the coast guard
+208882	Clear the cargo ship
+208883	Find the ~o~cargo~s~
+208884	Detonate
+208886	Detonate the explosives
+208887	Follow ~o~Rocco~s~
+208888	The coast guard were alerted.
+208889	Plant explosives on the ~o~pillar~s~
+208890	Plant
+208891	Use ~INPUTGROUP_MOVE~ to align the shape charge.~n~Press ~INPUT_ATTACK~ to place the shape charge once aligned.
+208892	Go to the ~o~bridge~s~
+208893	Board the ~o~helicopter~s~
+208894	Rocco
+208895	Break into the ~o~container~s~
+208896	Arm Explosive
+208898	Align
+208899	Plant explosives on the ~o~container~s~
+208900	Cargobob
+208901	Plant Explosive
+208902	Meet the ORCAs on the ~o~bridge~s~
+208903	Get back on the ship
+208904	The explosives were destroyed.
+208905	Break Free
+208906	Get on the ~o~bridge pier~s~
+208907	Meet up with ~o~Vinny~s~
+# --- nhom 0xcc2c860b4eb0a4a7 ---
+208908	Hospital?
+208909	Guys...
+# --- nhom 0x2e67163a857e5cba ---
+208910	Wait, wait, wait, wait, what?
+208911	Yes, hello. This is crazy, but I think you should send police over here.
+208912	Why? Is it because I'm a tourist? Because I'm rich? Because I'm so much cooler than American guys? Explain yourself!
+208913	This coke is crazy.
+208914	Blegh. A troll. So gross. Go away, troll.
+208915	Not now, I am late for the strip club!
+208916	Wow. A woman where I'm from could never pull off that outfit.
+208917	No, no, no, no! You will not treat my friend that way, you shit fucker!
+208918	Look, this is crazy, huh? I have done nothing to you...
+208919	That's it! You are not getting any more of my time! Time is money and I'm giving it to some strippers!
+208920	Hello! Can I have one more?
+208921	Oh, I love this! The American way! Hey, fuck you too!
+208922	~sl:0:2.54~Look! Look, you're embarrassing everyone.~sl:0.3:2.26~Everyone's looking at you... like,~sl:0~"how did this massive loser even get in here?"
+208923	Ah, forget it. Go show someone else what a big, strong American man you are. It doesn't impress me.
+208924	Oh, yes for sure.
+208925	Fine! I guess this is all part of being in America, huh?
+208926	Fuck you, harder.
+208927	That is right! Look at you going crazy!
+208928	I love this girl!
+208929	Aww! You're mad that I am so much younger than you...
+208930	~sl:0:1.41~This is what you like, huh?~sl:1.07:3.03~You like messing with the tourists who come here for a good time?~sl:0.34:3.02~You just wake up and drink a crate of your completely mediocre beer~sl:0~and then come and do this all day?
+208931	Stop! Are you crazy?
+208932	Get off my car! Are you crazy?
+208933	I'm going to the water. If you see a shark let me know.
+208934	Okay! Thank you for the authentic American experience, but I am going to go now, okay?
+208935	Suck my ass! I'm leaving!
+208936	I can't hear you!
+208937	Okay... please don't try anything. I may be a tourist, but I know how to handle myself...
+208938	Ew, why are you walking around like a wet rat?
+208939	Ah! Ah! What the fuck are you doing?
+208940	Uhh, cool!
+208941	Wow... no thank you, I'm going to leave this to the Americans...
+208942	I'm leaving. I do not want to be around when the cops start shooting.
+208943	You better back off before I lose my shit!
+208944	Get off, get off, get off!
+208945	Anyway, that was fucking weird, bro.
+208946	Yeah, we don't want you here, we don't like basic people.
+208947	Blitzkrieg! Run!
+208948	Enough, I came to Vice City to get laid! And this is not getting me laid!
+208949	Look, is there a problem?
+208950	Wow! If you want my attention, just ask!
+208951	I will run you over and snap a pic, I swear to god!
+208952	I know I am pale. I'm working on it.
+208953	Why am I wasting my time with you when all the strippers are waiting for me in the club? Auf Weidersehen!
+208954	Yo, what's good, man?
+208955	Shit, what are you a wet dog? Get away from me.
+208956	Get away from me you fucking pussy!
+208957	I'll kill you and get the next flight home! No extradition!
+208958	Hey, look, I don't know what you're expecting here, like, piss off the tourists or whatever, but like, we will fucking bukkake you, bro.
+208959	Can we just fucking leave this place and never come back?
+208960	Wow, what the fuck kind of swimsuit is that?
+208961	Hey! Come in the water! I don't see any sharks!
+208962	Okay, and you say we don't have a sense of humor? Ugh...
+208963	Thank you for showing me a good time!
+208964	Okay, let's go back to my penthouse where people can't bother us.
+208965	Ay! My friend!
+208966	Hello? Can you stop what you're doing, please?
+208967	That's my fucking phone!
+208968	Oh, yes, hi.
+208969	Hello? You okay?
+208970	Why? Why are you doing this to me? Can't we just be friends?
+208971	Oh... umm, please... I did not see anything...
+208972	Get out of here, you look like you're homeless!
+208973	Uh... what are you doing here?
+208974	Hey, please can you help me? I don't know why they are being so mean to me.
+208975	Get out I said!
+208976	Okay, whatever you want, you can have it. I'm done here.
+208977	Wow! That was so cool but also kind of scary so I'm leaving now. Bye!
+208978	Why? Why can't you just leave me alone?
+208979	I hope the next person you act like this with has a gun so they can blow your head all over your ass!
+208980	I don't need this! Please leave me alone!
+208981	What? I can see you following me!
+208982	Hey! Is this how you act on the roads in America?
+208983	I hate you! You are so awful, you fucking asshole!
+208984	I actually don't even care. I don't have time for your little redneck games.
+208985	You losers cannot hold your liquor!
+208986	Today is good. If I can get someone on my dick in the next hour or so, it's basically perfect.
+208987	Wait, oh... wait, fuck!
+208988	Woo, I love it here!
+208989	You are making me do this!
+208990	Actually... we are running late to meet those super hot girls, so... let's go...
+208991	Hey, hey! I will not let you do this!
+208992	What? Don't talk to me like that! Do you know who I am, bro?
+208993	Whoa! Hey! I'm-I'm not a problem! What the hell?
+208994	~sl:0:1.84~Look, I don't know what your problem is, bro. Like,~sl:0:1.3~I'm just here for a good time.~sl:0.36:2.75~I just wanna go to a strip club, and bury my face in some~sl:0:1.83~fucking hot Latina BBL.~sl:0.2~That's literally this place's whole economy, so, what's the problem?
+208995	Thank you. I know.
+208996	Wow, the beaches here are so perfect... I think I'm getting better at telling the Latina women apart too...
+208997	~sl:0:3.02~No! No, we are done! I am not doing this again with you.~sl:0.03~Go bother someone else, you little shit!
+208998	I hope you get hit by a car, by the way!
+208999	See! American women have good taste in cars!
+209000	Uh, hello? Can we do something for you?
+209001	~sl:0:2.84~I think it's so crazy you come out here with the natural body.~sl:0.35:3.36~It's different for me because I'm a guy, but if I was woman~sl:0~I would have the biggest BBL...
+209002	~sl:0:1.95~Listen to me! I will call the police!~sl:0.09:1.75~And every documentary I've ever watched~sl:0~tells me they will kill you basically straight away!
+209003	Argh! What did I do? Why are you doing this to me?
+209004	Omg, a literal troll
+209005	Classic American...
+209006	You need to get out of my face before I get very angry...
+209007	Uh, why are you following me?
+209008	Excuse me? Why are you listening to us? Are you impressed with my accent or something?
+209009	Hey, hey! Get off me! Lifeguard!
+209010	Oh, that's it! You're going to walk away without saying goodbye? Fuck you too you fuck shit!
+209011	Oh, ass, I need to go.
+209012	Ah, excuse me, you're in my way.
+209013	You Americans are such cowboys I love it!
+209014	Wow, are you okay?
+209015	They really need to do something about the poor people in this city...
+209016	Please, I'm so boring! Find someone else!
+209017	I'm just glad it was her and not me... have fun!
+209018	Wait! I-I have a gun too! Don't do anything crazy...
+209019	Remember my face! Remember my perfect fucking face!
+209020	We will remember you! We won't forget someone so ugly!
+209021	~sl:0:2.91~Oh my God, you think you look classy, don't you?~sl:1.01:2.85~Aw, it's so sad when Americans dress themselves.~sl:0.58:1.45~So unrealistic. Like,~sl:0~you need to be way hotter than you are to pull that off.
+209022	Oh, I will call the police and I will laugh when they fuck you sideways!
+209023	Oh! You have words for me? Okay! Yeah sure, let me show you my favorite words in English. Suck. My. Fucking. Massive. Eurotrash. Dick.
+209024	Yeah, I could live on this beach. I just need a lot of sunblock.
+209025	What? Why? What the fuck?
+209026	Okay, why are you eavesdropping? Super rude.
+209027	Yeah... so weird...
+209028	Okay... you people can be so rude, honestly...
+209029	I hate you! I hope you shit yourself!
+209030	Ah, you again? Just fucking kill me already!
+209031	If you think you are following us to go somewhere special, you are not invited,
+209032	Excuse me! What the fuck is wrong with you? You know I've seen people like you on TV shows, but I always thought it was a joke.
+209033	Ass sucker.
+209034	Okay, I am done entertaining you. Fucker.
+209035	Wow. Love the drip, bro.
+209036	Wow! My god, bro! Are you okay?
+209037	Dude, what the fuck do you think you're doing?
+209038	Oh my god, that is a big gun! Do I have to be a citizen to get that?
+209039	~sl:0:0.81~Okay, look...~sl:0.47:2.38~Maybe... maybe the words you're looking for are~sl:0:3.42~“I'm super sorry to have bothered you and by the way~sl:0.05~who is your tailor because you look fucking awesome.”
+209040	Yes! How do you get a gun like that if you are not a citizen?
+209041	Could you get my back? If I miss a spot, my skin will never forgive me.
+209042	Hey! That was my first friend I made here! Back off!
+209043	Oh! Is that how you talk to tourists? I can't wait for you to come to Germany so I can tell you to fuck off back to America!
+209044	What's up? How are you?
+209045	~sl:0:3.96~Hello? Hi! I have one of your citizens here behaving like an animal~sl:0:1.52~so could you please come out here~sl:0~do some of the disproportionate response I've heard so much about?
+209046	Okay, I am not into this...
+209047	Hey! I am not joking here! You need to leave!
+209048	Oh, what the fuck? You again? You are so sus!
+209049	Okay, well some people like pasty skin!
+209050	Okay... I didn't feel like talking to you either...
+209051	Hey, you weirdo! You are making everyone uncomfortable! Fuck you!
+209052	Ugh, you are so annoying! I don't get it! Don't they have a place where I can just leave you with the other crazy people!
+209053	You think I care about this rental? I will just get another one!
+209054	Don't ignore me you fat piece of shit!
+209056	Kiss my ass and I'll stop!
+209057	Oh yeah, I don't care! I have more money than you in America and in Germany!
+209058	Hello, baby.
+209059	Excuse me... I'm trying to tan...
+209060	Excuse me! Just because they are poor and ugly does not mean you should treat them terribly! They are a person too!
+209061	Uh... the pool has plenty of room.
+209062	Whoa, oh fuck, please don't shoot me...
+209063	No, no, no, no, no, would you shut up and let me talk?
+209064	Wow, hey, what the fuck?
+209065	Just don't let it happen again.
+209066	Not today! I will not let you do this!
+209067	What? Did I break your fragile little ego? Good.
+209068	You are very sexy but what the fuck are you doing?
+209069	Okay, stare at my ass all you like but, like, being a stalker to do it crosses the line, okay? Like, be discreet!
+209070	Anyway... where was I?
+209071	AH! Are you crazy?
+209072	Hey! I said don't! What the fuck?
+209073	Shit! What the fuck are you doing?
+209074	Okay, is this what you want? You want to see how we fight in Germany?
+209075	Yes! Can I help you?
+209076	Ah, indeed.
+209077	What the frick was that?
+209078	Ohh, hello sexy. You like very pale men?
+209079	What the fuck? I'm actually super weak boned for how buff I am, you could have really hurt me.
+209080	Okay, that's it! Enough!
+209081	Hey! That's my car you ass fuck!
+209082	Rude fucking Americans!
+209083	Ugh, some of these Americans...
+209084	What's up? Did you need something else?
+209085	Oh! Don't shoot!
+209086	Oh... oh... Scheisse... I need to book a plane...
+209087	Ah! Motherfucker, I hate you!
+209088	This is so crazy! What the fuck?
+209089	Where I'm from you'd already be in jail!
+209090	~sl:0:2.13~Look at you. Trying to look good.~sl:0.55:2.96~So pathetic. I bet you have a job, don't you? Ugh...~sl:0.52:1.41~Jobs are so gross.~sl:0:2.94~I bet you saved up all your money from your gross little job~sl:0~to buy those clothes you can't pull off.
+209091	I swear... you Americans can be so weird...
+209092	Okay, dude. Sorry, guess I'll never talk to you again.
+209093	Have we met? I don't know, all you Americans kinda look the same.
+209094	Wow... that was so fucking crazy... I can't wait to tell my friends back home...
+209095	Oh... thank you...
+209096	Oh, fuck! Fuck no!
+209097	What are you doing? Are you stupid? Move!
+209098	Why are you following me? Do you see everything I have and you want it? Too bad, you will never get it!
+209099	What now? Excuse me?
+209100	That's right! Show them how the rich people fight!
+209101	Oh fuck! Leave me alone! Please!
+209102	~sl:0:0.73~You see this?~sl:0.44:1.97~You have all these people looking at me yell at you like~sl:0:1.82~I'm some crazy tourist when really~sl:0.05:0.95~you are the asshole!~sl:0.13:0.68~You are!
+209103	I hope you're ready!
+209104	That's right! Go back to your mommy! Maybe she can teach you some manners!
+209105	This would not fly back home...
+209106	Fuck off, I am ignoring you now.
+209107	Leave me alone! Now!
+209108	Ah! Why are you doing this to me?

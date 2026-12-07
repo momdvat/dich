@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0472 | 350 dong | id 357761-358110
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0472_ban_dich.tsv
+# --- nhom 0x1c8487336351c763 ---
+357761	Aww, man.
+357762	This shit, man...
+357763	Hey, you're kinda close.
+357764	Back off, okay?
+357765	You gon' have to try again!
+357766	Oh nah, I don't wanna bring you into this.
+357767	Hey, well...
+357768	No touchin'!
+357769	No... no, hey, hey, hey!
+357770	See, you know what... I ain't even gonna bother!
+357771	Oh, she means business...
+357772	We're leavin'! Swear to God, okay?
+357773	Uh, y'all might wanna get a cop down here, pronto.
+357774	Jeez, they don't look too good.
+357775	Oh, hold up... you need somethin'?
+357776	Come on, you can't just leave us alone?
+357777	Agh! Hey come on!
+357778	Aww, that hurt!
+357779	Damn! And I thought I looked bad!
+357780	Oh, I was just passin' through, y'know?
+357781	Stop! You can't just...!
+357782	Somethin' we can do for you?
+357783	Holy hell! Why'd you do that?
+357784	Agh! Stop!
+357785	God, what a dick, right? Yeah, nah, I'm gonna go...
+357786	Don't you think it's about time to go?
+357787	I'm leavin', I'm leavin'!
+357788	So you're just wastin' my time now? I'm out, dude.
+357789	Guess you're goin' through it, huh...
+357790	What are you messin' with us for?
+357791	Sorry, I gotta keep this buzz goin'.
+357792	Come on, man, I can't do that!
+357793	I'm in a rush, okay?
+357794	Know what, I'm just gonna go somewhere else...
+357795	You done yet? Huh?
+357796	Aww, to hell with this! I'm leavin'!
+357797	Yeah well... Shut up! You're 'bout as ugly as my nutsack!
+357798	Hey, you ain't... you ain't followin' me, are you?
+357799	Guess you scared 'em off...
+357800	Wait... You said somethin'?
+357801	Aww, my stomach's... droppin' outta my ass!
+357802	Fuckin' dummy!
+357803	Hey, you need some crank or something?
+357804	Uh, I gotta be somewhere that ain't here...
+357805	Uh, hey, my bad, you said somethin'?
+357806	Some other time.
+357807	Hey, I think we should head out...
+357808	What are you doin' on my car? Get down!
+357809	Can you watch it?
+357810	Just fuckin'... alright, man!
+357811	C'mon, leave me alone, okay?
+357812	We don't need to push this, alright?
+357813	Hey, I wouldn't do that, he's kinda whacked out right now.
+357814	Uh, sorry!
+357815	You see what you made me do?
+357816	Hey! Let's, let's... let's work this out!
+357817	Oh, whoops.
+357818	You can still walk away from this!
+357819	Ain't even that cute...
+357820	Hey, we're beggin' you here, just leave!
+357821	I ain't stayin' here if you're gonna be creepy!
+357822	Where do they get these people?
+357823	And stay gone, alright?
+357824	Do that some other time, c'mon!
+357825	Whoa whoa whoa just be cool, okay?
+357826	Aww, whatever...
+357827	Hey, you're right, thousand percent!
+357828	Hey, he might be kinda dumb and funny lookin' but he's twice the dog you'll ever be.
+357829	Just... move! Come on!
+357830	Aw, what? Come on!
+357831	I'm a pretty good shot, y'know!
+357832	You know what, I ain't lettin' you kill my buzz.
+# --- nhom 0x0a3f3d02ba0ca848 ---
+357833	Go to Cecilia's ~o~mansion~s~
+357834	Mansion
+357835	Take out ~e~Cecilia~s~
+357836	Cellerica Guard
+357837	Find Cecilia
+357838	Escape the warehouse
+357839	You abandoned Felix.
+357840	Protect ~o~Andy~s~
+357841	Enter the ~o~room~s~
+357842	Follow ~o~Felix~s~
+357843	You abandoned Andy.
+# --- nhom 0x9be56992974295bc ---
+357844	Yup, I have eyes! Send a car my way.
+357845	Dispatch, 221's no longer in pursuit... I'm calling it...
+357846	Nope! Get out!
+357847	You are not supposed to be here, leave.
+357848	I need all of you to come out here! It's the best chance y'all got!
+357849	Port Gellhorn Police, need a word with you.
+357850	221 on scene.
+357851	Stay sharp! Eyes open.
+357852	Nowhere to go! Keep it up!
+357853	'Scuse me, miss, y-you think you can tell me what's going on?
+357854	You just chat with me and we'll get this sorted out.
+357855	Ah! Don't try nothing! Got that?
+357856	Everyone leave! Get back!
+357857	Hey! Need you to relocate, police business.
+357858	I don't wanna hear you!
+357859	Enough! Enough, put your hands in the air!
+357860	221, Ugly incident here, tell 'em to prepare themselves.
+357861	221's now on scene, dispatch.
+357862	Okay. Don't give me a reason, let's just get this done.
+357863	Hey, who's got a visual?
+357864	Anybody have eyes?
+357865	Turn around, go another way!
+357866	I'm gonna take out those tires!
+357867	We need back up now! Right now!
+357868	Move the vehicle, c'mon!
+357869	Got a positive ID on suspect!
+357870	Don't make this any worse.
+357871	Put it down right now, this is your final warning!
+357872	221. Ready to do it!
+357873	Lummox County Sheriff's Office, need to talk to you.
+357874	You can't have your gun out here. Put it away.
+357875	221 responding.
+357876	Turn! Around!
+357877	Wow. Very funny...
+357878	Police! You need to start talking now!
+357879	Uh-uh. Quiet!
+357880	They're all in cover!
+357881	Turn that engine off!
+357882	Hey, who's got eyes?
+357883	Drop the knife! I said drop it!
+357884	Hey, can you hear that?
+357885	Got eyes out for our perp.
+357886	Suspect's fleeing on a motorcycle!
+357887	Dispatch, we got wounded, we need fire-rescue over here.
+357888	I'm telling you now not to push your luck.
+357889	Keep your mouth closed, like I said!
+357890	Okay! Don't go anywhere!
+357891	Yeah, yeah, yeah, I-I don't like you that much either.
+357892	Dispatch, 221 inbound on location.
+357893	Hey, you stupid or somethin'?
+357894	~sl:0:2.29~You're just treating that like an accessory, huh?~sl:0.78~Don't-don't point it at anything.
+357895	Wait! They have a shocker!
+357896	All set! In position!
+357897	Ah, hell no. Hell no!
+357898	221, we got a body here.
+357899	Damn! We got an officer hit here!
+357900	Get this place surrounded!
+357901	Come on! Up, up, up!
+357902	Do not follow a cop. It really pisses us off...
+357903	Gotta move this thing, c'mon.
+357904	Where's my backup? Fuck!
+357905	Move out of the way! Let's go!
+357906	No sign of him yet, I'll look around.
+357907	Oh God, no. No, I am not doing this.
+357908	Dispatch, someone's been riding our tail for a while...
+357909	221, send backup! Now!
+357910	221, shots fired, shots fired!
+357911	I don't know where she went!
+357912	Okay, you know what? You get my special “I don't give a fuck” warning.
+357913	Got eyes on our perps!
+357914	Enough with the attention-seeking, 'kay?
+357915	PIT failed, suspect's still moving!
+357916	Looks like I found you!
+357917	Hold on, this area's off-limits.
+357918	Right now! Drop it! Drop it!
+357919	Uhm, excuse you?
+357920	Back to piss me off more?
+357921	221 on scene!
+357922	I will use the shocker! I will!
+357923	Mm negative dispatch.
+357924	Cut that out or I'll have to deal with you.
+357925	How long are we gonna keep this up... Find this asshole!
+357926	Goddamn. Truck's dead. We're stranded here, dispatch.
+357927	Jesus Christ, you're doing this again?
+357928	Setting up for another PIT! I got it this time!
+357929	Hey! Gun, gun, gun!
+357930	Mm, not a match, never mind.
+357931	Stop it! Stop the vehicle!
+357932	Okay. New idea. Everyone just... goes home. Sounds good to you?
+357933	Might have something!
+357934	Multiple bodies at location.
+357935	Hey, got a visual!
+357936	You know what? I'm not putting my ass on the line here. Nu-uh.
+357937	You move again, and I'm taking you down!
+357938	Hey. Hey, hey. I-I think you and I should have a talk.
+357939	Stop, the vehicle!
+357940	No eyes!
+357941	Get down now! Now!
+357942	Come out now with your hands up!
+357943	Push up! Keep the pressure on!
+357944	No eyes on him!
+357945	Police! Lemme see your hands!
+357946	Huh, how charming. You can go.
+357947	Need help! I'm pinned down! They're all over me!
+357948	Alright. Just like that.
+357949	I said get out! Go!
+357950	They're not gonna stop... they're not gonna stop!
+357951	Hey, hey, big man. Know what's been going on?
+357952	Police! Gun down! Now!
+357953	Alright! Stay right there!
+357954	You keep your hands where I can see 'em.
+357955	Bingo. Got a match here.
+357956	Dispatch, be advised we have additional wounded.
+357957	PIT successful! Look at 'em go!
+357958	Hey they're in here! I saw them go in!
+357959	Keep pushin' up.
+357960	Uh 221, gotta traffic incident, nothing big.
+357961	Don't see them anywhere!
+357962	Stop the vehicle or you will be taken down!
+357963	Eyes open, we got a body here.
+357964	You! You! Leave the area. Now!
+357965	Aw, shit. Got an officer down here!
+357966	Better listen!
+357967	Can't do that in here. Take it outside.
+357968	Keep an eye out! Can't be far...
+357969	Stop the vehicle! That means now!
+357970	Oh God, I'm-I'm pinned down!
+357971	Just stay where you are.
+357972	Damn it, searching for them now, dispatch!
+357973	Be ready for anything!
+357974	All out of chances, c'mon now!
+357975	Hey dispatch, got some wounded here.
+357976	Alright, alright, move along.
+357977	Set a perimeter!
+357978	Suspects are here!
+357979	You're gonna get shocked if you don't listen.
+357980	Going to PIT! Give me some room!
+357981	Okay, yeah fine... Go ahead and leave now.
+357982	Hey you! Get outta there!
+357983	Any of y'all know the situation we got here?
+357984	Head on outta here.
+357985	Watson Bay PD, let's talk.
+357986	Ah, one sec... Are you trying to piss me off?
+357987	No filming, no filming... just go!
+357988	This is your last chance! You really wanna get dragged outta there?
+357989	221's in position!
+357990	'Scuse me! Can you and I have a little word...
+357991	Stop it! I'll shoot! I will!
+357992	No need to get worked up. We're gonna go work this out.
+357993	No! Do not move!
+357994	This is the last time I'm telling you. Leave or you're getting arrested.
+357995	This is Watson Bay PD, you need to give up and come out here!
+357996	This is gonna go bad quick if you don't come out!
+357997	Checking something out, stand by!
+357998	Leave, let's go.
+357999	Clear out! All y'all need to go!
+358000	If you can hear me you're too close, let's go!
+358001	No sign of our suspects, 221...
+358002	Hey, can we just arrest everybody?
+358003	Just face it! You've got nowhere to run!
+358004	Yeah, yeah, I think you're done driving. Let's go.
+358005	Dispatch, can you run that description by me again?
+358006	I can PIT them, dispatch, am I clear?
+358007	Got yourself a good hiding spot?
+358008	Keep it moving, c'mon!
+358009	It only takes one of them to squeal...
+358010	C'mon! Do it now!
+358011	Hey, no you don't!
+358012	C'mon, why'd you come back? Now I gotta take you in...
+358013	Dispatch, I gotta give this up. No use.
+358014	They're still around here! Come on!
+358015	221, might have a visual on our suspect.
+358016	We only need to find one.
+358017	Hop off the bike.
+358018	Ah-ah, don't be like that. Do I gotta arrest you to get a straight answer?
+358019	Dispatch, lost visual on both perps...
+358020	Shock this asshole!
+358021	You stay on him!
+358022	Port Gellhorn PD, come out with your hands up!
+358023	Perps are running for it!
+358024	221, need backup! Now!
+358025	Perp is approaching!
+358026	Suspects approaching now!
+358027	221, we need air support, ASAP.
+358028	Hey! That was really illegal!
+358029	What kind of shit are these people on...
+358030	221, suspect took off on foot!
+358031	221 arriving on scene!
+358032	He's around here somewhere...
+358033	Hey, hey you. Y-you think you can tell me what happened here?
+358034	Yeah, I'm turning up empty.
+358035	Hey! Get outta here, right now!
+358036	Oh, jeez, dispatch we got a situation here...
+358037	Back, get back.
+358038	Ugh, what's going on now?
+358039	Dispatch, got eyes on a possible disorderly. Wanna bet it's our suspect...
+358040	If you don't wanna listen, that's on you.
+358041	I-I don't know where I'm getting shot from!
+358042	Hey, step back, please. Thank you.
+358043	That's it, I'll do it myself, show me your hands!
+358044	Shock 'em! Hurry!
+358045	Okay, move up!
+358046	Someone better have something!
+358047	Ma'am. Ma'am. Move along.
+358048	I'm speaking to you. Now you have to answer. That's how this works.
+358049	Okay, I'm giving you a warning this time. Don't push it...
+358050	Hey! No! Don't you dare try to run!
+358051	You need to get back! Go! Get outta here!
+358052	Keep it moving, c'mon.
+358053	Don't fuss, just do it.
+358054	Do not make us come get you! Give up now!
+358055	Uh-uh, don't test me...
+358056	Shit, shit, they're takin' off!
+358057	Dispatch, I think I have eyes on our suspect, standby.
+358058	221, confirming that's them, engaging now.
+358059	Cut that out.
+358060	Mm, not sure, sorry.
+358061	No, no, no! Can't go this way!
+358062	Hey! Hey, hey, right-right here!
+358063	Dispatch, I don't see 'em... shit.
+358064	They got in!
+358065	Lummox County Sheriff! Come out nice and slow!
+358066	You're looking kinda goofy in that mask...
+358067	You need to drop the body!
+358068	That's them, moving in!
+358069	Confirmed dispatch, these are our perps. Approaching.
+358070	Oh, to hell with this, I'm taking you in!
+358071	Uh-huh, that's what I thought...
+358072	Suspect's got cover!
+358073	I've already had enough, let's get this wrapped up.
+358074	Dispatch, might have eyes on a known suspect.
+358075	Don't move! Stay still!
+358076	Stop running! Stop!
+358077	Off the scooter, let's go!
+358078	221, cancel that. Not our suspect.
+358079	You know what? I just decided not to care about this. Someone else will handle you.
+358080	You don't move, you stay right there!
+358081	Put the weapon down! Put it down!
+358082	Uh, you high or you just really stupid?
+358083	221, might have a vehicle of interest here.
+358084	Hey! Hey, look, look, look, look, I... I give up! I give up!
+358085	Look, look, look, that way! That way!
+358086	Don't let up! She's pinned!
+358087	Police! Get out here right now!
+358088	Hey, we got an issue here?
+358089	That's our suspect, no doubt about it. Moving to arrest.
+358090	Hey, hey, hey! Stop running. What is wrong with you?
+358091	No, do- Do not move! Do not move!
+358092	You, you, you! Hey!
+358093	Suspect out of my reach!
+358094	Police! Stay where you are, do not move!
+358095	Don't...  do that. Put it away.
+358096	Stop! No, no, no, no, no, no, no, no, no!
+358097	Stop, stop where you are! Get back!
+358098	Negative, dispatch, not our perp.
+358099	Hey, hey! Hey, you gotta go! Leave now!
+358100	Hey, hey! You can't be there!
+358101	I kinda expected somethin' insane there...
+358102	Hey, get away from that body!
+358103	Aw shit, 221, they took the truck!
+358104	Hey, don't make me repeat myself.
+358105	Don't let her try anything.
+358106	Oh, you're clever. You're gonna be real popular in jail...
+358107	~sl:0:2.64~Ugh God. The hell happened?~sl:0~Ugh, uh, Jesus. Do- 'Ey, do not move!
+358108	Look down! There!
+358109	Just stop pissing me off and let me do my job.
+358110	Do as you're told or you will get shocked!

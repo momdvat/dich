@@ -1,0 +1,321 @@
+# GTA6 VIET HOA | phan story_p0310 | 315 dong | id 100752-101066
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 315 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0310_ban_dich.tsv
+# --- nhom 0xf655351e76973a27 ---
+100752	Come on, man! Come on!
+100753	In Spanish: 'Ey we're here! Who are they?
+100754	Keep searching!
+100755	In Spanish: Fuck that!
+100756	Roosters are fucking assholes. Thank God they hate each other.
+100757	In Spanish: Do you not think?
+100758	You're done.
+100759	In Spanish: Find them!
+100760	In Spanish: This piece of shit...
+100761	In Spanish: Forget this shit...
+100762	In Spanish: They aren't here. Fuck!
+100763	Get back in there, you bitch!
+100764	In Spanish: End this shit!
+100765	In Spanish: Fuck, bro!
+100766	In Spanish: That's them! That's them!
+100767	In Spanish: You don't get to talk shit...
+100768	You like it back there huh?
+100769	In Spanish: Nobody leaves!
+100770	In Spanish: Fuck you...
+100771	In Spanish: Nah... fuck you!
+100772	In Spanish: Go fuck some dick!
+100773	In Spanish: You wanna get crazy?
+100774	In Spanish: Get in there!
+100775	In Spanish: Fuck... I'll fucking... kill you...
+100776	In Spanish: Eat shit!
+100777	In Spanish: You can't handle it?
+100778	In Spanish: Coward!
+100779	In Spanish: You see anything?
+100780	In Spanish: I can't fucking get to them!
+100781	Lady... where are you?
+100782	In Spanish: What? No! You're dead!
+100783	In Spanish: I'm not fucking going!
+100784	In Spanish: That's your fuck toy?
+100785	In Spanish: Shut up and shoot that one... there!
+100786	In Spanish: Eh, I expected more...
+100787	In Spanish: Let's go then!
+100788	Too late to run, coño!
+100789	You're mine now!
+100790	In Spanish: On your feet, c'mon...
+100791	You want it? C'mon!
+100792	In Spanish: You come to the wrong place!
+100793	In Spanish: There... look there!
+100794	In Spanish: What the fuck do they want?
+100795	In Spanish: Calm down!
+100796	Be smart... c'mon...
+100797	In Spanish: Ay ay, make room!
+100798	In Spanish: I need to get patched up! C'mon!
+100799	You want to end up dead?
+100800	In Spanish: Shit, man... Shit...
+100801	In Spanish: Don't play hard to get, lady!
+100802	In Spanish: Catch them!
+100803	In Spanish: I'm gonna find you!
+100804	'Ey... come out now and we make it quick!
+100805	In Spanish: These motherfuckers are crazy...
+100806	In Spanish: We need more bodies down here!
+100807	In Spanish: You like that?
+100808	In Spanish: You're giving her too much room!
+100809	In Spanish: ¡Oye! The brakes! The brakes!
+100810	In Spanish: Hurry up!
+100811	In Spanish: Gah! I'm hit!
+100812	In Spanish: This shit...
+100813	You can die right now?
+100814	In Spanish: There... now... get her now!
+100815	Kill me, and you're killing your mother, father your brother, your sister... everyone!
+100816	In Spanish: Get them! Now!
+100817	In Spanish: Go fuck your mother!
+100818	Hasta luego, coño!
+100819	In Spanish: I got you now!
+100820	C'mere! In Spanish: I got something for you!
+100821	In Spanish: Well, okay...
+100822	In Spanish: Put it in my mouth...
+# --- nhom 0xf67e4f638cfd15f1 ---
+100823	~sl:0:1.4~You hear what I said?~sl:0.66:3.87~Your rate just went up, and the new amount is payable as of now,~sl:0~and I suggest you pay it before I hit you with a late fee...
+100824	Here. Now gimme my necklace.
+100825	~sl:0:2.03~Want to report me? Do it.~sl:0.28~I'm sure the cops will have plenty of questions for you...
+100826	Just chill out, okay? Rent's coming, I promise.
+100827	The fuck? You can't do that.
+100828	~sl:0:0.97~Is that a joke?~sl:0.73~You want to hear another one? Your rent just went up.
+100829	~sl:0:1.73~Sticks and stones sweetie,~sl:0~I don't have time to change your diaper right now...
+100830	Oh... there you are.
+100831	Look, Linda, if you're in some kind of trouble...
+100832	Look, can't I just pay in installments or something?
+100833	~sl:0:3.27~Sweetheart... I'm the manager, okay?~sl:0~The rates are what I say they are.
+100834	Then go... get it...
+100835	~sl:0:4.33~Oh, good. It's been quite a circus in here, lately.~sl:0.21:2.99~I'm not accustomed to visits from the police...
+100836	~sl:0:0.9~Oop...~sl:0.13:1.36~Would you look at that?~sl:0.43~Too late. It just did...
+100837	~sl:0.26~If you aren't here to pay the rent, I don't care.
+100838	Can you stop wasting my time?
+100839	~sl:0:3.05~Hmm. You got nothing to say about that?~sl:0.97:1.22~Okay, well...~sl:0.53:2.67~While you think it over, I've been meaning to tell you,~sl:0.06:3.4~your rent just went up. You have a nice day.
+100840	~sl:0:1.4~If you're looking for Zombix,~sl:0:2.51~there's an Eager Beaver in Port Gellhorn.~sl:0.68:1.87~If you're looking for somethin' stronger...~sl:0.6~then let me remind you, I do not rent rooms to junkies.
+100841	Until next time, huh?
+100842	~sl:0:2.24~What're you wearing that getup for, huh?~sl:0.3:1.54~You tryin' to scare the guests?~sl:0~'Cause I am telling you now, it'll take more than that.
+100843	~sl:0:1.45~Ambulance, huh?~sl:0.83~I've always wanted to drive one of those.
+100844	Listen, do you know where I can get some painkillers?
+100845	~sl:0:2.31~Yeah, well, you know with this kind of delay,~sl:0~the interest is gonna stack up... Tick-tock...
+100846	Wait, are you serious? You can't do that.
+100847	What're you taking pics for?
+100848	Mm-hmm. We'll see.
+100849	~sl:0:1.8~Urgh, what now?~sl:0.68:1.94~If you get blood on the upholstery,~sl:0~I am charging you for cleaning.
+100850	~sl:0:1.13~Oh good.~sl:1.01:2.54~It's been a real circus in here, lately.~sl:0.51~There were police officers... asking questions...
+100851	~sl:0:2.89~You know, they found a stolen ambulance~sl:0:2.94~not too far from here, isn't that bizarre?~sl:0.86~It's a real shame you missed 'em...
+100852	Look, I did say I was gonna get it to you.
+100853	Yeah, we're leaving this shithole as soon as he's back on his feet.
+100854	~sl:0:5.9~Now, I do hope you have a good stay with us...~sl:0.73:2.01~Enjoy the peace and quiet.~sl:0.57~Just... get away from it all...
+100855	~sl:0:0.9~Oh?~sl:0.73~Good luck with that.
+100856	Good for you, honey.
+100857	The fuck? You can't just change what we owe.
+100858	If you got it, hand it over.
+100859	~sl:0:0.9~Ah.~sl:0.98~Here to pay your rent?
+100860	~sl:0:1.62~Unless you're paying your rent,~sl:0.02~I don't think we have anything to discuss...
+100861	~sl:0:2.79~You want to report me? Do it.~sl:0.5~I'm sure the cops will have plenty of questions for you...
+100862	~sl:0:0.97~You again?~sl:0.26~I hope you have your rent in your pocket this time...
+100863	You forget somethin'? Or are you paying up?
+100864	I'll be waiting...
+100865	~sl:0.55~Yes, we will.
+100866	Uhh, excuse me? What do you think you're doing?
+100867	What's your problem? I said I'd get it.
+100868	~sl:0:1.69~Oh my- Ugh!~sl:0.72:3.27~Look, I don't know what Chester and Shanese have told you,~sl:0.07:1.92~but this office has a dress code!~sl:0.33~And the code is go get dressed!
+100869	~sl:0:1.77~I was just saying to myself,~sl:0:3.58~I do hope that young lady comes by soon,~sl:0.21~I must encourage her to pay her rent before the rate goes up, and...
+100870	~sl:0:2~Is that so? Hmm.~sl:0.29~You could use a job, 'cause your rent just went up.
+100871	~sl:0:1.88~Y'know, they found a stolen ambulance~sl:0:2.74~not too far from here, isn't that bizarre?~sl:0.44~It's a real shame you weren't here to answer their questions...
+100872	No refunds.
+# --- nhom 0xafe89f5178ca835f ---
+100873	Yeah, it's like a Boomer graveyard.
+100874	You deaf, Jason?
+100875	Half way through.
+100876	Yeah, I'm doing it.
+100877	How's the ankle monitor?
+100878	Ooh, the situation has escalated... long lost love Dolores just DM'ed.
+100879	Get us out of here!
+100880	Stay focused.
+100881	Oh fuck, is that us?
+100882	Yeah, I feel like coordinates are pretty useful.
+100883	Just tell me what to do and I'll do it, please.
+100884	It's Lucia. She wants to come, and I just wanted to...
+100885	Jason, what you still doing here? Get a move on.
+100886	That's all of 'em. Man's in the clear.
+100887	Have Cal hack his address, go there at night, you know?
+100888	That's got to be them. I'm gonna land.
+100889	Fishing boat?
+100890	Come on, I'm takin' you to bed.
+100891	~sl:0:0.7~Huh?
+100892	~sl:0.73~Someone connected to connected people?
+100893	You been hearing anything about drops Donnie's doing outside of work hours?
+100894	Yo, you gotta shoot, I'm not packing.
+100895	~t~In Spanish: Drop the money!
+100896	Hey, hey, I didn't drop the brick yet.
+100897	Hello, we're talking.
+100898	Think again. I can put in a good word, I can put in a bad word.
+100899	Don't think walking away from the plane's gonna change my mind... I'm coming.
+100900	I just wanted to say about Donnie...
+100901	Don't be sorry, just get it right this time, how 'bout that?
+100902	Damn, you always have the right thing to say.
+100903	You want one, Jay?
+100904	Thanks, Cal.~n~~m~Welcome.
+100905	~sl:0:2.29~Uh, I had to clear my head.~sl:0.21:2.05~It's one thing to eat shit every day,~sl:0.04~but to pretend you like it? ~tone~ [laughs] ~tone~That takes work.
+100906	See that? Just went right in!
+100907	Yeah, up in the office.
+100908	Sticky thing?
+100909	~sl:0:2.27~Slow down. Brian handles all that.~sl:0.65:1.63~Our job is just to get the shit,~sl:0:1.96~deliver it and keep an eye out for the coast guard.~sl:0.59~We're basically strapped delivery men, you got it?
+100910	Yo, you got a spare piece?
+100911	~t~In Spanish: They're leaving without paying!
+100912	Just... enjoy the ride, okay?
+100913	Oh yeah? You want me to come over there?
+100914	Yeah, that's him.
+100915	I'm doing you a favor, bro. Get out of here.
+100916	He'll be a distant memory, soon.~n~~m~I know.
+100917	Hey, easy, big guy, I surrender!
+100918	But, my word carries a lot of weight.
+100919	This is workplace harassment, y'all know that, right?
+100920	Quiet. No one's blowing up my phone, either.
+100921	~sl:0:1.33~I got a report...~sl:0.67~you were a mile out to sea.
+100922	Okay, and what was Brian saying about “coast guard meeting quotas”?
+100923	~t~In Spanish: “No money!” What you mean “no money,” asshole?~n~~m~Oh, shit, Jay!
+100924	Yeah, we better get a little closer.
+100925	Wha- what the?
+100926	Yup, hold on.
+100927	That the coast guard?
+100928	and yes, he can be back by bedtime.~n~~m~Yup.
+100929	Uh, plane's this way, right?
+100930	Gently! You know, maybe I should do it.
+100931	We were fucking!
+100932	C'mon. Quit dragging your heels.
+100933	See that boat flying in? That's our dude.
+100934	~sl:0:0.68~~tone~ [laughs] ~tone~~sl:0.05~Check it out.
+100935	~t~In Spanish: Don't let 'em take off, shit!
+100936	Donnie went out with his, he never got caught.~n~~m~See?
+100937	Okay. Looks like all the rest of the boats to me.
+100938	Yo, pull up to the dock.
+100939	Okay, plane's down by the end of the dock. Be fast, it's the end of the month.
+100940	Alright, there it is.
+100941	You better not leave all the work for me.
+100942	A little off target, huh?
+100943	Wait, where you going? Don't we gotta give them the brick?
+100944	Maybe?
+100945	Throw it!
+100946	I wanna see my reflection in it when you're done.
+100947	~sl:0:2.84~Lucia! Was worried about you.~sl:0.26~You weren't picking up your phone.
+100948	Why you messing with that dog, Jay?
+100949	Okay... I'll keep an eye out for the shrimp. Always easy to spot.
+100950	~t~In Spanish: We'll find you sons of bitches!
+100951	Bri...
+100952	I am so confused right now, what are we doing?
+100953	See, this is why I didn't wanna-
+100954	Shit... I'll take care of this.
+100955	Nope. No thank you!
+100956	Yeah, you're getting there.
+100957	~sl:0:1.43~He's just telling me to stay sharp,~sl:0.17~it's my first solo run without Donnie.
+100958	Seem a little out of breath, there.
+100959	~t~We gotta go.~n~~m~In Spanish: Pay us right now.
+100960	Well, I guess that's me, then.
+100961	Are you gonna clean this thing or are you in your diva phase?
+100962	Yeah, you should try out for the Narcos.
+100963	Looks good to me. Let's order pizza or something, yeah?
+100964	And if I say do nothing, you do nothing.
+100965	~tone~ [laughs] ~tone~Flamingo Six?
+100966	Good, I think this is right.
+100967	~sl:0.2:1.04~Is that Dolores?
+100968	You know the deal with the Kingfishers, by the time I showed up...
+100969	Okay, we're coming up on it.
+100970	Don't fuck with that.
+100971	~sl:0:0.86~~tone~ [laughs] ~tone~~sl:0~Bri, Bri, Bri!
+100972	Are you fuckin' with me?
+100973	Comin' up.
+100974	This looks right.
+100975	Is there a fuckin' problem?
+100976	Shit, Lu, I gotta head out for a bit.
+100977	He might come up here.
+100978	Oh, look at all these dials and shit.
+100979	Oh, Duval! You're gonna regret that. It's gonna come later, you won't know when.
+100980	Oh, shit. Okay, big shot. Well, get it done.
+100981	It's cool, this is a new broker, fresh start, right?
+100982	What? I can't be curious?
+100983	Get it as close to the boat as you can.
+100984	Your handsome sperm donor awaits.
+100985	Yeah, yeah, yeah, I know, I know.
+100986	Yeah, yeah, they'll fish it out.
+100987	I don't wanna know.
+100988	~t~In Spanish: Die, motherfuckers!
+100989	It's a fishing boat.
+100990	Thought he looked thirsty.
+100991	No, you earned it after that fiasco with the Kingfishers.
+100992	Uh-huh, sure.
+100993	Get back in the car, she's not puttin' on the cuffs.
+100994	Hold on, I'm gettin' there.
+100995	No, no, we're way too high.
+100996	Yeah, I, uh...
+100997	You sure you're good?
+100998	~sl:0:3.54~Well, I didn't have a plane. Donnie taught me, and...~sl:0.07~I still technically don't have a license, so...
+100999	~tone~ [thinking grumble] ~tone~
+101000	No, no, no, don't even think about it.
+101001	Yeah, yeah, yeah. You said that.
+101002	~sl:0:0.7~Whoa...
+101003	Yo, you gotta line it up, man. Get closer.
+101004	~sl:0:1.13~Welcome back, Jay.
+101005	You done already, son?
+101006	Damn, that's so cold!
+101007	This doesn't look right. Where you heading?
+101008	There can be.
+101009	~t~In Spanish: The money, motherfucker!
+101010	Uh-huh, Jason's gonna run a little errand for me
+101011	~t~In Spanish: Kill them for being thieves!
+101012	Ooh, big day, huh?
+101013	What you waitin' on?
+101014	What is it with not knowing the difference between a post and a DM? This is suicide, Bri.
+101015	Oh, please, you're gonna love it.
+101016	~sl:0:1.92~~tone~ [heavy breathing] ~tone~
+101017	Should be mostly smaller dealers from VC. Mostly a Mom and Pop operation, don't deal with any of the big fish.
+101018	Welcome back, I left it all for you.
+101019	Coming up on the first drop. Get one of those packages ready, okay?
+101020	Swing back around, let's go again!
+101021	It's been taken care of. You understand? No money!
+101022	Uh, Lu...~n~~m~-Cia.
+101023	It's what I'm doing today. This life's not all glamour, Lu.
+101024	~t~In Spanish: Dead, you're fuckin' dead!
+101025	Ooh, it's a little windy, huh?
+101026	Oh, really? Okay.
+101027	Get 'em on.
+101028	~tone~ [laughs] ~tone~Well...
+101029	Jay, c'mon, let me talk to the man. Put that bag away, huh?
+101030	~sl:0:2.93~You kidding? I'm fucking amazing. You see that?~sl:0.33~~tone~ [laughs] ~tone~
+101031	And that's what I need from you, Lucia.
+101032	How'd this shit get so stuck on there.
+101033	Boss man's late-night scrolling habits.
+101034	I'm working here, Jason.
+101035	Yeah, yeah. I'll be right back.
+101036	Damn, sorry 'bout that.
+101037	~sl:0:3.14~Grab the hose, man. Plenty of deep-sea skidmarks to go around.
+101038	Y-yes, I do- we do! Thanks so much.
+101039	Uh-uh, be smart.
+101040	Cool, cool. Go get 'em.
+101041	Shit, hold on.
+101042	~sl:0.39~Here you go!
+101043	Package ready to go.
+101044	~sl:0:1.77~It's part of the terms of your release,~sl:0.18~you pick up the phone when I call.
+101045	~t~In Spanish: Sink the plane!
+101046	Yeah, like a shrimper. Probably.
+101047	~sl:0:3.49~Hey... the "pushy sticky thing" is the throttle, got it?~sl:0.25~Accelerator. Keep your hands off it.
+101048	Ooh, what's this pushy sticky thing?
+101049	What we waitin' on?
+101050	Did you clean any of this?
+101051	~sl:0.22:0.75~~tone~ [laughs] ~tone~~sl:0~Okay.
+101052	I don't fuckin' know. Just go.
+101053	~sl:0:2.69~Okay, I'll just watch and learn.~sl:0.8~Yeah.
+101054	That explains the heavy breathing.
+101055	~sl:0:1.07~Uhh...~sl:0.39~It's a little far off.
+101056	Yeah, she's checking in, she's asking how he's doing, she cares!
+101057	Yeah, actually heard the man whistling, you know, like happy people do?
+101058	Do not touch those.
+101059	Shut down the engine!
+101060	Hang on tight.
+101061	~sl:0:2.18~Hello, officer, she was with me the whole time.~sl:0.37~We were both here.
+101062	~sl:0:2.77~Huh? Oh... yeah.~sl:4.49~B- Yeah.
+101063	~sl:0:2.2~So how do you land this thing?~sl:0.42:1.16~You gonna let me try?
+101064	All done. Nice one, my man.
+101065	That's great, I'm here to speak to my supervisee.
+101066	Where we going?~n~~m~No way.

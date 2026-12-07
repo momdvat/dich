@@ -1,0 +1,312 @@
+# GTA6 VIET HOA | phan final_p0602 | 307 dong | id 395290-395596
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 307 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0602_ban_dich.tsv
+# --- nhom 0xeaeaa7f6e52101bb ---
+395290	Suspect is on a boat... repeat, suspect is on a boat!
+395291	No hanging around here, 'kay? You gotta go...
+395292	Just comply, and we won't have to use force...
+395293	One of you guys want to catch me up to speed on what's going on here?
+395294	Keep an eye on her, she's got a weapon!
+395295	Need you to put that weapon away...
+395296	Dispatch, additional wounded on scene!
+395297	Shit... damn it...
+395298	He can't hide forever!
+395299	Visual on furry! Dispatch, visual on furry!
+395300	Requesting police backup to my location!
+395301	Stop resisting! Give me your hands!
+395302	I need you to stop causing problems, and leave! Do you understand that?
+395303	Stop! Stop or I will shoot!
+395304	415, arrival! Commencing walkthrough!
+395305	I'm gonna have to write you a ticket today, do you understand?
+395306	Never mind, dispatch, vehicle's not a match.
+395307	The suspect is in cover!
+395308	I've got visual on him!
+395309	Whatever, I got bigger things to deal with...
+395310	Excuse me, ma'am, wanna tell me what's going on today?
+395311	415, lost visual. Damn it, we look like idiots right now!
+395312	Suspect changed vehicles, suspect changed vehicles!
+395313	Hey! You're not allowed here, you need to leave!
+395314	Ah, damn it, not again! Stop!
+395315	Just shut your mouth!
+395316	Dispatch, I've lost visual. Continuing to search...
+395317	Stop the vehicle! You are required to stop!
+395318	Dispatch, we've got a situation here!
+395319	I said stop! Police order!
+395320	How'd you end up there, huh? Something going on?
+395321	This is the police! Exit the building immediately!
+395322	Open fire on her!
+395323	You can't have that gun out here...
+395324	Found you, asshole!
+395325	Attempted vehicular assault on an officer!
+395326	Might want to show some respect.
+395327	Anyone have eyes on him?
+395328	You are obstructing police business! Move, immediately!
+395329	Shit! Dispatch, I have an officer down at the scene!
+395330	That's an order! Drop the weapon!
+395331	415, requesting SWAT support!
+395332	You can't hide forever, you know!
+395333	Yeah, part of the job...
+395334	Okay you know what, I'm gonna let you off with a warning this time. But you pull this shit again, it's gonna be a different story!
+395335	Stop the vehicle! It's not optional!
+395336	415, requesting immediate backup!
+395337	Alright, just remain calm, don't get any ideas, keep that head empty.
+395338	Dispatch... body confirmed.
+395339	Suspect's on a bike... a bicycle!
+395340	Watch it, he's got a weapon!
+395341	Off the bike, please!
+395342	Ugh, dispatch, I lost visual!
+395343	Drop the run, right now!
+395344	I'm gonna need you to back up...
+395345	Hey, uh-uh, not allowed over there! I need you to leave!
+395346	Motherfuck- Hey! Hey!
+395347	Weapon on the ground, right now!
+395348	Dispatch, they're gone. They got past me, we're dealing with a professional here.
+395349	Police! Tell me what's going on here, now!
+395350	Nope, uh-uh, not here. Take it somewhere else...
+395351	Dispatch, we need air support down here!
+395352	415, I have no visual on our suspects. Sweeping the area now...
+395353	Surrender now! Approach us with your hands up! It's your only option!
+395354	That's it, I'm not gonna have you kill someone out here driving like that! I'm taking you in!
+395355	Hey. I'm trying to do this the easy way, but if you want to do it the hard way, I'm happy to oblige...
+395356	415, ready! In control!
+395357	415, suspect is fleeing on foot!
+395358	Dispatch, we have wounded on the scene!
+395359	I'm gonna take a quick look, anything I should know about in here?
+395360	Hey! Keep running your mouth and things are gonna get a lot worse for you!
+395361	Hold on... you realize you're interrupting official police business right now?
+395362	Oh shit, get down! Get down!
+395363	Dispatch, we need backup down here!
+395364	Uh, wait, what's going on here?
+395365	Does anyone see 'em?
+395366	Suspect's out of the vehicle now!
+395367	They got on the train! Can we get some units at the next stop?
+395368	Keep your eyes open, they could've split up!
+395369	Just give me those hands, okay?
+395370	Okay, enough of this! You're coming with me!
+395371	Stop right there! I need you to step away from the body!
+395372	415, I might have eyes on that vehicle of interest...
+395373	Dispatch, possible visual on our suspect!
+395374	You need to clear from the area, immediately!
+395375	Dispatch, where's that fucking backup?
+395376	Okay, stay right there! Do not move! I'm in control!
+395377	What, hoping to get arrested this time?
+395378	Leave right now, or you will be detained!
+395379	We got her, keep up the pressure!
+395380	Alright, you're all good. Just stay out of trouble, okay?
+395381	I got a problem over here, need some backup!
+395382	~sl:0:1.06~You think that's funny?~sl:0:3.18~To disrespect a rising star of the police department?~sl:0~No, uh-uh, you're coming with me!
+395383	Whoa, hey, hey, look, this doesn't have to be an issue, okay? I'm just... I'm just gonna walk away...
+395384	Hey, hey... think I got something here...
+395385	Okay then. Appreciate the help. Better move along...
+395386	You are interfering with police business right now, do you realize that?
+395387	Confirmed ID, that's her! Moving in now!
+395388	Look around! There's nowhere to go! We are in complete control! Come out now!
+395389	Might be testing us, stay sharp...
+395390	415, arrival!
+395391	~sl:0:1.76~It's a fucking manhunt now, got it?~sl:0:2.34~We are not letting this asshole outsmart us!~sl:0~Step it up! Be smarter!
+395392	Damn it! PIT unsuccessful, suspect still on the move...
+395393	Don't point! Don't point the gun!
+395394	Alright everyone, time to clear the area, let's go...
+395395	~sl:0:2.22~Okay, I need your hands at your sides,~sl:0:1.92~and can you raise one leg for me?~sl:0.1:1.2~Like a flamingo.~sl:0.05~A sober flamingo.
+395396	Don't lose this, alright?
+395397	Just stay right there, we can do this real easy, okay?
+395398	Set a box people, come on!
+395399	Okay, good, good, stay still, I'm in control here...
+395400	Easy now...
+395401	Shit, shit! I'm pinned down over here!
+395402	Alright, you can stop, thank you.
+395403	Dispatch, I need a break... falling back!
+395404	Sir? Sir, I need you to move along...
+395405	You can answer my questions here or at the station, you choose...
+395406	Dispatch, we've got multiple wounded on the scene, we need medical out here.
+395407	~sl:0:1.41~I don't care whose fault it is,~sl:0~but it wasn't mine! Let's just find this asshole!
+395408	I need everyone to please disperse!
+395409	Confirmed ID on our suspects, moving in now...
+395410	Dispatch, I don't have eyes on the shooter!
+395411	415, ID confirmed! Requesting additional units, I'm engaging!
+395412	Just slowly come out into the open with your hands up! If you want to live you need to cooperate!
+395413	Whoa, you need to watch where you're going.
+395414	Hey! I need some help over here!
+395415	Just do as you're told okay, it doesn't have to be difficult...
+395416	Excuse me, this area is off-limits...
+395417	That's affirmative, dispatch.
+395418	Hey! Whatever you're doing, you need to move!
+395419	That's enough! You need to give it up!
+395420	Alright, good, good...
+395421	You're tailing an officer of the law right now, I could take you in for this.
+395422	I'm serious. Stop it, now!
+395423	Move it, c'mon, gotta clear the area...
+395424	Fuckin' civilians, everyone thinks they're a goddamn detective these days...
+395425	I will not hesitate to use lethal force!
+395426	Uh, Hey! Everything good?
+395427	Dispatch, I'm looking at furry vehicle right now, send additional units! We need to move!
+395428	Act like an adult.
+395429	Suspect's spinning out!
+395430	They're pinned, don't let 'em move!
+395431	Hey! Stop! Stay away from here!
+395432	This is the police! It's over for you! You need to surrender, and approach with your hands up!
+395433	You all need to come out now! There are more of us than there are of you!
+395434	Breached! We're breached!
+395435	Positive ID on our suspect, dispatch, I'm moving in...
+395436	You need to stop, or we're gonna have a problem.
+395437	Keep those hands visible, I need to see those hands...
+395438	No sign of suspect, dispatch. This is a waste of my time. Wrapping up.
+395439	Final warning, leave! Now!
+395440	Stop or we will stop you by force!
+395441	Shit, dispatch! They commandeered our vehicle!
+395442	Shut up, that's enough.
+395443	She's gotta be close. Keep looking!
+395444	Dispatch, think we might have a tail on us...
+395445	Police! I need all of you to tell me what's going on, right now!
+395446	Nothing to see here, just keep moving...
+395447	Jesus... what kind of a psycho are you?
+395448	It's them! Moving to engage!
+395449	Look, this is just procedure, you're not in trouble yet, alright? Alright?
+395450	Oh shit, suspect's running!
+395451	Don't pull this silent treatment crap!
+395452	Psh... I don't deserve this...
+395453	Okay, someone else can deal with you...
+395454	Just gotta check, it's procedure. Never know who is part of a bigger criminal ring.
+395455	Stop! The Vehicle! Asshole!
+395456	Relax, you don't need to use your right to remain silent yet.
+395457	415, let's get this piece of shit and get promoted!
+395458	Hey, hey, you can't come this way! You need to back up outta here!
+395459	Looks like a traffic incident...
+395460	415 to dispatch, we got a serious wreck here, multiple vehicles involved.
+395461	That wasn't a suggestion, it was an order! Leave. Right now...
+395462	Running! Perp is running!
+395463	Moving to PIT, dispatch!
+395464	It's a little inconvenient, but better safe than sorry, you know? You could be a drug trafficker. Not saying you are...
+395465	Hey, I told you not to come back here! If you can't listen then I'm taking you in!
+395466	Paws! Let me see those paws!
+395467	You have no options! Nowhere to run!
+395468	That's it, out! You're done!
+395469	Damn it, we've been robbed!
+395470	Dispatch, we've got multiple bodies! Feels like we're walking into something big here...
+395471	~sl:0:2.22~Alrighty, I'll need you to walk in a straight line,~sl:0:1.61~one foot in front of the other,~sl:0:2.83~then turn, and do the same back towards me.~sl:0.16:1.53~Too many big words?~sl:0.19~Go there and come back.
+395472	Dispatch, moving to attempt another PIT...
+395473	You need to knock it off.
+395474	Last chance! Put the weapon down, right now!
+395475	Scratch that, dispatch. Not our suspect...
+395476	Are you done? Why don't you get the hell outta here...
+395477	Surrender now or we come in! You don't want that!
+395478	Hey, 'scuse me... why don't you and I have a little talk?
+395479	Suspect's got a knife!
+395480	You're going away for a long time when I find you, you goddamn animal...
+395481	Got a few people I'm bringing in, dispatch...
+395482	Don't go easy on her!
+395483	415, requesting backup!
+395484	415, also on scene!
+395485	Excuse me, sir, can I ask you what's going on here?
+395486	Stop right there! I will shock you!
+395487	If you do not drop the gun, I will be forced to open fire!
+395488	415, got an individual, uh, acting suspicious. My instincts say check it out...
+395489	~sl:0:1.7~I know what you're thinking, and no,~sl:0.01:2.33~we don't have a “ticket quota,” okay?~sl:0.03~We just have a certain number of tickets we have to write each month...
+395490	At least one of 'em will turn up! Just keep looking!
+395491	All clear...
+395492	Confirmed ID, he's our suspect! Moving in!
+395493	Sorry, can't be distracted right now...
+395494	Hey, you can't be here! Leave now!
+395495	Wounded officer!
+395496	I need you to clear the area.
+395497	Got a visual on her!
+395498	Go, go, push up!
+395499	Sorry, can't help right now...
+395500	Visual ID confirmed, it's a furry, repeat, dispatch, we got a furry! Likely extremely dangerous! Need additional units!
+395501	Leave now! I won't tell you again!
+395502	Alright, you try anything, and I will use force! Lethal force!
+395503	Hey there, mind if we have a quick chat?
+395504	C'mon, keep it moving, people!
+395505	415, on scene!
+395506	You need to move along, okay?
+395507	Look, we have laws for a reason...
+395508	Agh, hey! Stop!
+395509	That's enough! You're under arrest, I'll take you in myself!
+395510	No sign of him yet, continuing to search!
+395511	Get your vehicle out of here!
+395512	Comply or you get the stun gun!
+395513	No way we're getting this thing outta here! We're stuck!
+395514	Dispatch, potential furry sighting, standby...
+395515	Flanking! I'm flanking!
+395516	Dispatch, I've lost visual on both suspects. Moving to search...
+395517	Oh, you? I'm not letting you outta my sight again, stay right there!
+395518	Hey, you need to stop it!
+395519	I'm not letting you pull that shit!
+395520	Fine, fine... whatever.
+395521	Alright, you can put your leg down.
+395522	Come on, hands behind your back!
+395523	Just stay right there, okay? Don't try anything...
+395524	I can't think of a good reason why you'd be wearing a mask.
+395525	Focus up, keep those eyes open!
+395526	'Kay, your lucky day. Under the limit.
+395527	You can't film here! Delete that video and move along!
+395528	Stop the vehicle right now! Stop being stupid!
+395529	Shit! Furry in sight!
+395530	Lock it down, lock it down!
+395531	Dispatch, looks like another crime scene here! This is bigger than we thought...
+395532	Okay, you know what, I've got much bigger shit to deal with than this...
+395533	You've been given an order, you understand?
+395534	Whoa, hey! Stop right now, and turn around!
+395535	Who has a visual on her?
+395536	I've done all I can here. Scene's gone cold.
+395537	Do I have to repeat myself? I can detain you if you don't listen to me, you realize that, right?
+395538	Uh, you really gonna talk to a cop like that?
+395539	Hey, hey, I surrender! Okay, I'm done!
+395540	Yeah, that's right. Consequences are about to catch up to you!
+# --- nhom 0x41067c53f4e00151 ---
+395541	Whole world gone to shit...
+395542	Bro thinks this is one of those stupid Snapmatic skits or something?
+395543	I gave you a warning now it's too late.
+395544	You all need to get lost.
+395545	In Spanish: We got a problem...
+395546	In Spanish: Let's go. We got moves to make.
+395547	Oh you can't hear now?
+395548	So slow, bro...
+395549	Fuck you tryin' to prove, bro? You don't even know who you talkin' to right now...
+395550	Oye, gringo! What's she doing with you? You must eat pussy like it's ice cream, bro!
+395551	Fuck you, bro. Haven't you done enough?
+395552	Yo! You know who I am?
+395553	Comepingas always friends with other comepingas.
+395554	In Spanish: Mimi, where you from? You look like my cousin. You Puerto Rican?
+395555	I know so many cops, bro!
+395556	In Spanish: So nice to see you, mami.
+395557	In Spanish: It's the gringo again.
+395558	So, you get it now? You're dead if you keep fuckin' around.
+395559	You not from around here or from Cuba. I can tell.
+395560	Ay, you way too fucking close, bro.
+395561	Go home, girl, you in the wrong part of town and I'm tryin' to protect you...
+395562	Okay, so what's up? You tryin' to fight or somethin'? I don't usually fight women.
+395563	They teach you that in self-defense class?
+395564	Ay, ay, ay, how'd you get in here?
+395565	'Ey what he do?
+395566	Dock's closed, my friend.
+395567	In Spanish: Hide it! Fuck you doin'?
+395568	I'm done... okay?
+395569	In Spanish: 'Ey, 'ey... killing me is not good for you.
+395570	Okay, bro, wherever you came from, go back there.
+395571	Boring, bro... Just come out...
+395572	Whatever, I got shit to do...
+395573	I'm gonna give you a moment to get her under control.
+395574	Ay... what the fuck?
+395575	Get out your car, fool!
+395576	In Spanish: Ask Carlos if he called somebody.
+395577	I don't know what happened but they're gone.
+395578	That was your chance to say something smart. Now walk...
+395579	Should've thought this through...
+395580	Yeah, this for you, fool.
+395581	Shh, shh, men are talking, baby girl.
+395582	Motherfucker, walk away for good.
+395583	Fuck ass...
+395584	In Spanish: Fucking shit, they killed the dog!
+395585	In Spanish: They tryin' to leave!
+395586	Ay come over here! Fucker needs to learn a lesson...
+395587	Fuck off, I got this.
+395588	You got lucky it was us and not my cousins.
+395589	In Spanish: Those are not your relatives right?
+395590	In Spanish: Where's my backup?
+395591	Okay. Okay. Let's see what we got here...
+395592	Do somethin', stop playin' around.
+395593	Yeah. You worked out who the fuck I am...
+395594	Oh, you think you funny, bro.
+395595	Yeah, now chill the fuck out, weirdo.
+395596	Yo... you listenin' to us? Who you work for?

@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan final_p0001 | 350 dong | id 204465-204814
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0001_ban_dich.tsv
+# --- nhom 0xd302bf1fe4b654d6 ---
+204465	Retrieve the package from the ~o~vehicle~s~
+204466	Recover the ~o~package~s~
+204467	Place
+204468	The homeowner was spooked.
+204469	Get in the ~o~vehicle~s~
+204470	Answer the ~o~stranger~s~
+204471	The homeowner was killed.
+204472	Pick up the ~o~package~s~
+204473	Knock on the ~o~door~s~
+204474	Place the package in the ~o~garage~s~
+204475	Wait for the homeowner
+204476	Deliver the package to the ~o~homeowner~s~
+204477	The package has been destroyed.
+204478	Porch Pirate
+204479	Cellerica Package
+204480	Give
+204481	Homeowner
+204482	Knock
+204483	You stole the package.
+# --- nhom 0xfe1d58328cefbffb ---
+204484	Weak! Weak bitch!
+204485	Back down! Go on!
+204486	Time's ticking, bitch!
+204487	Psh... fuck you too...
+204488	You in it now. In deep.
+204489	Jesus Christ, go away.
+204490	Yeah, bye, bitch!
+204491	You sick in the head?
+204492	Trained 'em myself!
+204493	Try me! C'mon!
+204494	Pfft... like I ain't never seen no piece before. Bro.
+204495	You don't even know where you are, bro. You in over your head.
+204496	Yeah uh, got some shit over here.
+204497	See this? Well get the fuck out.
+204498	Another day, another fuckin' dickhead.
+204499	Cut the shit, yo!
+204500	Where the fuck he go?
+204501	You got something on your mind?
+204502	Dude, you think you're hard... pfft... you don't know “hard.”
+204503	Bitch! You know I ain't talking to myself!
+204504	Pfft... look what crawled out the storm drain.
+204505	Man, c'mon, walk away.
+204506	Hormones going psycho-mode.
+204507	I ain't got all day! Hit me!
+204508	Ah screw it... what? What you gonna do to me?
+204509	Hard to miss.
+204510	You can tell this dude's a loser.
+204511	Something don't smell right... ya'll keep an eye out.
+204512	The hell he get up to?
+204513	C'mon! We in it now, so what's up?
+204514	Chill yo, it's probably nothing.
+204515	Man, you stupid as all get out, fuck it.
+204516	Suck on this!
+204517	Next time there aint gonna be no warning shot.
+204518	Shit, Ronnie, how long is this smoke break?
+204519	Asshat.
+204520	Get going. Go on now.
+204521	Who is this dickwad anyway?
+204522	Damn, quit it!
+204523	Pick up the pace!
+204524	Go on, get gone before it's too late.
+204525	Think they got a ringleader? Fucking dumbass.
+204526	Aw man, the bitch is bitching out! Is that it?
+204527	I've shot better people for less!
+204528	Out, bitch! Out!
+204529	Go time?
+204530	You got about maybe three seconds... can you count that high?
+204531	Ahh! Crazy motherfucker!
+204532	Pfft... man, you're small-time, I ain't pressed.
+204533	Heyo I got a free punchin' bag right here, want a spin?
+204534	Don't play!
+204535	Heyo! Put your shit in gear and go!
+204536	Yo, yo, got a body!
+204537	Yo, I'm talking to you!
+204538	Damn, you back? You a dumb motherfucker right here.
+204539	Her ass is hiding!
+204540	You're in the shit, lady. You don't even know.
+204541	This is it, y'know...
+204542	Oh! Oh! Get the fuck off!
+204543	Nah, get your ho ass back to the city.
+204544	Y'all have no idea how things work out here. No fucking clue.
+204545	Hell nah, you need to leave!
+204546	Kill 'em! Go for the throat!
+204547	No more, Jesus fuck!
+204548	Come the fuck out, bitch!
+204549	Mamasita's confused.
+204550	Make room!
+204551	For real, let's call it.
+204552	You gonna pussy out?
+204553	Dude, bitch tryin' to own you!
+204554	I don't remember sayin' you could stop.
+204555	You see this too?
+204556	Heard! What's up?
+204557	Jesus! Fuck... fuck you, motherfucker!
+204558	Get off your ass and help me find this son of a bitch.
+204559	You lost? Got that confused, blank look to ya.
+204560	Out here ain't nobody cares if you live or die. You ain't ready.
+204561	Bro, you don't want none of me, go on.
+204562	'Ey, y'all see 'em?
+204563	The hell kinda fucked up shit you on, huh?
+204564	Yo, keep this shit stain out!
+204565	C'mon... Where you at?
+204566	He took our shit!
+204567	Yo, yo, hey, are you snoopin'?
+204568	The hell is your deal?
+204569	Dipshit!
+204570	You don't look like no ranch hand...
+204571	Here we go, here we go.
+204572	The fuck you think you doing?
+204573	C'mon, quit dragging your feet.
+204574	You dead for real!
+204575	Got 'em! Yeah, boy!
+204576	I'm fucking busy, bro, fuck off.
+204577	Psh... if you don't get your ass on down...
+204578	Yo, final warning.
+204579	Hey, hey, fuck, stop!
+204580	Now you know you ain't supposed to be here.
+204581	What do y'all call your crew? The Taint Lickers?
+204582	What'd you barking at?
+204583	Bitch, what? What the fuck game you playing?
+204584	Hell nah, that was real fuckin' stupid.
+204585	Run that motherfucker down!
+204586	Oh you got a real problem, don't you?
+204587	Hold up, which one of you's the mother hen and who're the chicky-dicks?
+204588	Man, you need to go before shit heats up again.
+204589	Quit hiding.
+204590	C'mon and waste 'em, we ain't got all day.
+204591	They're all gone? Really, yo?
+204592	Aw c'mon... don't get all butt hurt!
+204593	'Ey I got eyes on a fuckin' trespasser.
+204594	Good thinking... now get your ass out of here.
+204595	Don't let 'em drive off!
+204596	Girl, I liked you better quiet.
+204597	The fuck they on?
+204598	Turn your ass around, boy. We done.
+204599	Yo, fuck... fucking... you asked for it.
+204600	You dumb? Get the fuck out of here.
+204601	Nah, yo, I'm done.
+204602	Oh, oh, you think you can just dick me around?
+204603	Hold up, where they go off to?
+204604	Hol' up... the fuck?
+204605	Oh okay... we're getting somewhere.
+204606	Hey, hey, hey, I need backup!
+204607	Shit! Get on down!
+204608	You feel me now? Go!
+204609	False alarm.
+204610	Whoa... okay, okay.
+204611	Fuck off. We good.
+204612	Oh! The fuck you doing?
+204613	You gonna check me or what?
+204614	Shut your hole already!
+204615	Heyo! Someone's coming! Fucker's carrying!
+204616	Yo, we got company!
+204617	Come the fuck on.
+204618	They're gone... They're fucking gone, man!
+204619	Huh, okay, okay, I'mma let you slide. This time.
+204620	Come out, bitch!
+204621	'Sup? What's this?
+204622	Uh okay? Nice mouth you got.
+204623	I better not see your ugly ass again!
+204624	Bro, you in too deep!
+204625	Man, move the fuck along before you get hurt.
+204626	Hold it down, I'm grabbing backup.
+204627	Sic 'em! Go on!
+204628	Don't let that bitch drive off in our shit!
+204629	You acting real fucking dumb!
+204630	C'mon man, end this.
+204631	You pussy-ass ho!
+204632	They're here... I know it.
+204633	Ugly motherfucker... why don't you crawl back to wherever you come from.
+204634	The hell y'all doing in here?
+204635	Oh wait a minute, shit... 'sup, bro?
+204636	Yeah, uh huh, ya feel me?
+204637	You dead, boy. Dead.
+204638	Check it, bruh.
+204639	Pfft okay, bitch.
+204640	Eh, fuck it
+204641	Ah c'mon, bro!
+204642	Time to go, lady. Now get lost.
+204643	You got to go.
+204644	For real, bro... Get your ass on out of here!
+204645	Yo! Look at that! We match!
+204646	This bitch...
+204647	Yo, lock this shit down!
+204648	Nah, beat it.
+204649	Christ... ow...
+204650	Grabbin' whatever you can get your hands on?
+204651	Pfft... Go on and cry about it.
+204652	Pfft! Girl thinks she gangster!
+204653	My guy, we built different out here. You feel me?
+204654	Pay attention now.
+204655	Jerk off.
+204656	You hear me? Drive. The Fuck. Away.
+204657	Nah, nah... turn your ass right around.
+204658	Jesus fucking Christ, you are one huge bitch. Go on, get out of here.
+204659	I need backup!
+204660	Long way from home.
+204661	Fuck it... ain't no one here.
+204662	Oh y'all real dumb, huh?
+204663	This your dealer?
+204664	Good. Keep quiet and start walking.
+204665	I don't got the time or energy to beat your ass, bro, now get out of here.
+204666	The fuck? The shit stains disappeared on me!
+204667	Nah, that's not what I'm about!
+204668	Y'all wanna take bets on how many shots it takes?
+204669	Baby girl, this ain't no place for your fine ass.
+204670	Yeah, uh huh.
+204671	Bro, she still thinks she's getting the princess treatment.
+204672	You a snitch?
+204673	Admit it! You're done!
+204674	Fucking joke... stupid-ass...
+204675	Hell nah, fuck this.
+204676	Where'd she fuck off to?
+204677	You ain't slick! Fuck!
+204678	Hey, hey, hey... back off!
+204679	Boy thinks he hard!
+204680	Man, you gonna stop her mouth? You should put something in it. I'll watch.
+204681	Bitch, this ain't no open mic. Fuck off.
+204682	Ya'll taking a snack break without me?
+204683	Move in, yo!
+204684	Where's this ugly asshole come from?
+204685	Pfft... Lost your tour group?
+204686	C'mon, enough scratching our asses.
+204687	Hey shut up!
+204688	Y'all a long way from wherever you supposed to be.
+204689	Man, shut that yap... I got shit on my mind don't concern your dumb ass.
+204690	Yo! I see you!
+204691	Get over here, y'all.
+204692	Mm... let's go!
+204693	Shit! We got a break in!
+204694	Bro, c'mon, move along. We done.
+204695	Talk your shit, bro... I'm right here.
+204696	The other one! Get 'em!
+204697	Quit breathin' in my mouth.
+204698	You hear me now?
+204699	C'mon, lady, who told you to come sniffing around here?
+204700	Fuck off for real, bro.
+204701	Let me have this.
+204702	Man, fuck off.
+204703	Man, fuck it. I got shit to do anyhow.
+204704	Get on out of here.
+204705	Got another one!
+204706	Buh bye, asshole!
+204707	And we ain't repeating ourselves.
+204708	Last chance... I don't miss from this range.
+204709	Nah, bro, out of the car!
+204710	Yeah, keep on moving.
+204711	Ugly bastard.
+204712	Woo! Got 'em!
+204713	Faster, yo!
+204714	Wait... You see that?
+204715	Fuck it, I'm done with this bullshit...
+204716	This motherfucker looking like they got a rod up they ass.
+204717	I wasn't joking, yo!
+204718	Next time I won't be so sweet.
+204719	You setting up camp back there? Pussy.
+204720	Nah man, fuck this and fuck you, waste of time loser bitch.
+204721	Bro... fuck all the way off.
+204722	Enough! Enough, you butt-ugly shit stain!
+204723	Argh! Nah, fuck this.
+204724	Ahh okay, bitch, round two, let's go...
+204725	Hey, dumb fuck, you know who we are?
+204726	Nah, nah, turn your ass around before something happens.
+204727	Hey, back off a bit!
+204728	Got em! Yeah boy.
+204729	Pfft... small fry.
+204730	Yo, we got a break in.
+204731	Ugh, I'm sick of you, bro, get the fuck away.
+204732	C'mon, lady... What you trying to prove?
+204733	You speaky English? Hablo English-o?
+204734	Bro, I'll end ya! Bet! Hand it over.
+204735	Who're you and what d'you want?
+204736	You know I see your ass, right?
+204737	Yo, yo, yo, yo, bitch!
+204738	Ah hell... motherfucker killed the dog!
+204739	Yo, get over here!
+204740	Yo chill, chill, take it easy.
+204741	You... you suck, man!
+204742	'Ey 'ey! They took our shit!
+204743	Nah, bro, you better lock your shit down.
+204744	Uh huh, smart.
+204745	Step to 'em, yeah show these fools.
+204746	Uh? Fuck you too, bro!
+204747	Tell your lap dog to stop yappin'.
+204748	Heyo she's back!
+204749	Bitch, I ain't got the time for sissy fights.
+204750	'Ey, turn your tight little ass right around.
+204751	Man, let's just drop the dumbass.
+204752	Yeah I wouldn't want to fight me either!
+204753	Yo, boy's tweakin'.
+204754	High-tech weaponry. You steal that off a bum?
+204755	Yo, lend me an extra pair of hands to beat this ass.
+204756	Fuck off, motherfucker.
+204757	Huh... Where'd everyone go?
+204758	Ah! Fuck it!
+204759	Yeah, yeah, I see 'em.
+204760	Bro, the hell was that?
+204761	This fucking life.
+204762	I'm tired of this shit, man.
+204763	You want to be next? Fuck off!
+204764	Go, dick-wipe.
+204765	Pfft... like you know me.
+204766	Dumb motherfucker. Go!
+204767	For real, bro? For real?
+204768	Shit! He gone!
+204769	What you smell?
+204770	Bitch-ass...
+204771	She's getting away with it!
+204772	Hey now.
+204773	Uh hold up... the fuck?
+204774	I guess shit stains travel in packs.
+204775	Yo! Got a bogey!
+204776	Ya'll fuckin' done!
+204777	Y'all should already be running.
+204778	Already sick of these bitches.
+204779	You know what this is... gimme your shit.
+204780	Ain't no way out.
+204781	You want to go? That it?
+204782	Get his ass! Go on!
+204783	She's a long way from the kitchen.
+204784	Yo! C'mere!
+204785	Track 'em down!
+204786	You follow your little GPS here? What, you type in “place where I can get shot?” You need to fuck off.
+204787	C'mon, let's run this asshole down.
+204788	Man, the fuck I'm still doing here? I'm out, yo.
+204789	Know us, bro?
+204790	Boy, who asked you?
+204791	Oh fuck! Tell 'em!
+204792	You ain't fooling no one, I'm watching.
+204793	Sleep with one eye open, bitch!
+204794	Out! Out the car, pussy!
+204795	Boy, this ain't a titty bar! You ain't welcome here.
+204796	Feel me now?
+204797	Oh... you in it now!
+204798	How'd she get away?
+204799	Oh shit! How'd you get in here?
+204800	You fucking feel me, bro?
+204801	Get those fuckin' shit stains!
+204802	Fuck this, I got a hangover and the runs, you a lucky bitch.
+204803	Shit! I can't see 'em!
+204804	Not one more step, shit stain.
+204805	Psh... Fuck it.
+204806	Wait, wait... wait... what?
+204807	Gargle these nuts!
+204808	You're lucky today we were feeling friendly.
+204809	Uh huh, bitch gonna bitch.
+204810	Boy's tweakin'.
+204811	Get her! Let's go!
+204812	Huh? What the?
+204813	I need to spell it out? You ain't our homie, bro.
+204814	Miss you already!

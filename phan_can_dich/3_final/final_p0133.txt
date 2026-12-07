@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0133 | 350 dong | id 248039-248388
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0133_ban_dich.tsv
+# --- nhom 0xfaf1745ba4938c36 ---
+248039	Leave me alone, you fuckin' shitstain!
+248040	Not a good time to stare at my ass, motherfucker! Walk away!
+248041	This is how the unsung heroes of this city get treated.
+248042	Dude, I will let this thing off. I know tons of places to hide your body too...
+248043	I'll call security!
+248044	Ha... you wish.
+248045	About time! It's that asshole right there!
+248046	You keep following me and I'll take you to the dumpster I'm gonna leave you in!
+248047	Shouldn't have fucked with her! Now I gotta stomp some teeth out!
+248048	Try someone else.
+248049	Fuck this shit! I'm done! Good luck gettin' another rise outta me.
+248050	Cops are on their way, shitstain!
+248051	Bye-bye then...
+248052	Let's go, smartass! Think you can outsmart a bullet?
+248053	You're 'bout to be fuckin' roadkill!
+248054	Go after someone else, you sicko!
+248055	Waste of time. Assholes like you end up in trashcans, just so you know.
+248056	Ah, tsk... I didn't deserve that!
+248057	Whoa... I think we may have gotten off on the wrong foot...
+248058	Motherfucker, like I don't carry a fuckin' gun.
+248059	Ah... Motherfucker!
+248060	Um, what the fuck do you think you're doin'?
+248061	That means get the fuck out!
+248062	Hey, I can tell you're listenin' in. You're not slick.
+248063	Holy shit... holy fuckin' shit...
+248064	Stinky wet garbage...
+248065	Listen... are... are you just gonna be a fuckin' idiot?
+248066	Hey! Does your fucking brain work?
+248067	Move, motherfucker! Some of us got jobs!
+248068	Go get a new car, bitch.
+248069	What's up? You lost, high, or stupid? Or all three?
+248070	Hey, you ain't gonna be nice to them, I ain't gonna be nice to you!
+248071	Get outta the road, you dumb shit!
+248072	Swear to God. You are like toilet paper stuck to my shoe, you know that?
+248073	Shit... Oh shit!
+248074	Late for work.
+248075	Oh... now you wanna apologize? Go to hell!
+248076	Whoa! What the fuck do you think you're doin'?
+248077	Call your insurance! Tel l'em I did it!
+248078	Get down! I'm not tryin' to be the one to scrape you up!
+248079	No, you wanna talk shit, say it again.
+248080	'Scuse me? Say that again.
+248081	This one's kinda fucked in the head, careful.
+248082	Motherfucker, do you want me to call the cops?
+248083	Hey... I... I get it... the city's tough... but you don't gotta do this...
+248084	My turn, bitch!
+248085	Fuck this job! I quit!
+248086	Whoa... hang on there!
+248087	Hey, you trying to smell me? Get all horned up? You gotta ask permission, freak...
+248088	You're a fuckin' mess.
+248089	Tsk, man, I ain't dealin' with this shit...
+248090	Huh? You talkin' to me?
+248091	It's your turn, motherfucker! C'mere!
+248092	Let's go! I wanna see how far I can throw you!
+248093	You want me to whoop your ass in front of all my followers?
+248094	The fuck's wrong with you, dude? Gator get your sack?
+248095	How 'bout you step behind my ATV so I can dirty you up real good?
+248096	I'm gonna break your fuckin' hands!
+248097	God... I'm just... I'm fuckin' so over you!
+248098	Shut the fuck up! This doesn't involve you!
+248099	I work for the city! I'm gonna find you!
+248100	Nu-uh, my streamers only want me recordin' shit not doin' shit, sorry.
+248101	What're you, some kinda fuckin' creep? Fuck off!
+248102	Hey! You can't be in there!
+248103	Shit, bro. I'll do it for you.
+248104	God, fuck this. Supposed to be my day off. I'm outta here.
+248105	Ugh, I'm done. I deal with enough trash in this fuckin' city!
+248106	'Scuse me! The fuck's got you so sour?
+248107	That's fine. They looked too clean for me anyway.
+248108	Okay, I'm the problem now! What's up?
+248109	Oh... fuckin'... not you again!
+248110	Yeah. Anytime.
+248111	Fuck... fuck you... I'm done...
+248112	Do you wanna listen to me or deal with the cops?
+248113	Ah! You... fuckin'... what now?
+248114	Leave us the fuck alone! Get outta here!
+248115	Let's go. You got some moves? I wanna see 'em!
+248116	Uh... what the fuck was that?
+248117	Fuck! Just... just leave... When I want trouble, I'll come find you!
+248118	Son of a bitch! You better make enough money to buy me a new ATV!
+248119	No, that's my car you piece of shit!
+248120	Hey! You fuckin' bitch! What the fuck?
+248121	That's it. You're trash and you need to be taken out!
+248122	You better back up before I do something about it.
+# --- nhom 0x2e19f9feb23075d6 ---
+248123	Ask around the ~o~motel~s~ about painkillers for Jason
+248124	Approach anyone at the motel and hold ~INPUT_INTERACT_LOCKON~ to ask them about painkillers.
+# --- nhom 0x62b24b8b52c0f341 ---
+248125	You wanna touch me again? Bitch...
+248126	Oh my God, fucking stop.
+248127	Hey, get off! No one fucks with my people.
+248128	What'chu got? Huh?
+248129	Go on! Fuck 'em up!
+248130	So... girl...
+248131	Hey, can't stop my hustle, sorry.
+248132	You got problems!! Get mental help!
+248133	Hey, hey. Drama and me don't mix.
+248134	Hey. Buy me a fucking new one, now.
+248135	You're just jealous cause you ain't it.
+248136	Look at this sad bitch. What'chu want from us?
+248137	Pfft, punk ass.
+248138	VC's gonna kill me...
+248139	Nah, lemme take 'em. Lowkey, you bad at fighting.
+248140	Hey, hey. Don't go over there.
+248141	Bad bitch, back for part two! Who wants to see me slap this ho?
+248142	'Ey! No one slaps me.
+248143	This some pussy shit...
+248144	Uh, what'chu playing at?
+248145	We ain't afraid to slap a bitch!
+248146	Break this shit up! Or are you gonna make me use this?
+248147	Didn't hear you, baby.
+248148	We're not interested, 'kay?
+248149	Hm? What d'you say?
+248150	You got three seconds to get out my fucking face.
+248151	Why me? What'd I do?
+248152	I'm nothing okay? I talk big talk but... come on, I'm not worth shit.
+248153	Yeah, nah, how about you finish what you started.
+248154	You get off on wasting everyone's time, you freak?
+248155	What'chu doing?
+248156	Oh shit, this would be fire on Snapmatic!
+248157	Hello? Get the fuck out!
+248158	Ugh! Hell fucking no!
+248159	This fuckin dude...
+248160	Yo, speak up! I can't hear you!
+248161	Uh... You're rude. What?
+248162	Oh you just out here giving me reasons, huh?
+248163	You don't mean this. I'm no one, right? No one!
+248164	This ain't cute. I'm out.
+248165	Ow! Bruh, that hurt!
+248166	C'mon! Don't miss now!
+248167	Ugh! You sweet.
+248168	You hear me! Move!
+248169	You look cute, but your fighting ain't it. Let me.
+248170	You gotta go right now!
+248171	Oh my God... That's right. That's right!
+248172	Anything. Anything! We good, okay?
+248173	Peep this fool! Hah!
+248174	Bitch, I'm fucking done.
+248175	Yeah, fuck around and face the consequences, bitch!
+248176	Um, the fuck?
+248177	Yo, we got a problem, babe?
+248178	You don't think I'm capable?
+248179	Sure, baby.
+248180	We all strapped, asshole.
+248181	Yeah tell another joke, bitch! See how far it gets you!
+248182	Nah, fuck you, bro. I'm over it.
+248183	Don't be fucking crazy!
+248184	Uhh, what are you trying?
+248185	Damn! You okay?
+248186	Okay, but who even are you? 'Cause I don't fuck with nobodies.
+248187	Oh my God, I can't afford this shit! What the hell?
+248188	I'm out. I ain't wasting my time watching your sorry ass get put in cuffs.
+248189	Bro, you gotta relax, you gonna strain something.
+248190	Hey! What the hell? Now come on, now...
+248191	Look, you ain't ready for me. I'mma save you the trouble and walk away.
+248192	Hey, I'mma need someone to come over and deal with this shit like, now.
+248193	Pfft, whatever. I'm above this shit.
+248194	No! No! Oh my God.
+248195	I didn't see shit, 'kay? Nothing at all.
+248196	Try me again, bitch.
+248197	The fuckin' people round here...
+248198	Watch your ass! Straight to jail!
+248199	Y'all wanna just go?
+248200	Get your jaw off the ground. Quit starin'.
+248201	Damn, what the hell happened...
+248202	Um... what'chu say?
+248203	Hah! Run along home to mommy!
+248204	No one fucks with my bitches!
+248205	Don't think I won't call the police!
+248206	What'd she do to you??
+248207	Y'all, I can't with this shit. C'mon.
+248208	Nah, not to-fucking-day.
+248209	What, you got nothing to say? Say something!
+248210	Kay, bye.
+248211	You boring. I'm not playing this game.
+248212	Nah, I'm done. This shit's bad for my brand.
+248213	You listening to me? Out!
+248214	Say it again. Say it!
+248215	Y'all, we gotta go.
+248216	You duckling-ass bitch, I see you following me. Cut that shit out!
+248217	Oh hey. Again. What's up?
+248218	Whatever, bro. I'm above your shit.
+248219	Shit... Mm'kay.
+248220	What's your fucking problem, bro?
+248221	Stay the hell away from me. We ain't doing this again.
+248222	No! Nuh-uh. Not this shit again.
+248223	Look, if you ain't VIP, stop fucking with us.
+248224	Step back, I got a three-foot rule.
+248225	Pussy-ass!
+248226	This what you want? I will slap a bitch.
+248227	Just making that money, y'know.
+248228	I'm out! No more of this. Just walking... away...
+248229	You not even gonna say something? Okay, fuck off, quiet-ass creep.
+248230	You wish you never fucked with me!
+248231	That's... that's right!
+248232	You ain't tough, you look dumb as shit standing there.
+248233	You bitch! You psycho bitch!
+248234	Oh, okay. You're too pussy to get out here, huh?
+248235	Please. Please. Don't!
+248236	Whatever ratchet lil club you're tryna promote, we're not interested, 'kay?
+248237	'Ey, what the fuck, why you listening, that shit's rude.
+248238	Bro, what is happening here?
+248239	Mm'kay, well...
+248240	Bro, I dunno.
+248241	You really don't know when to quit.
+248242	Get the fuck out my face!
+248243	Hey! What the fuck? My car!
+248244	Who you think you are, huh? You ain't shit!
+248245	I'm going. I don't care, 'kay? I'm fucking gone.
+248246	Oh no, bro, I'mma deal with this...
+248247	Hey, get down! No one's filming!
+248248	Hey! Stop that shit!
+248249	I said not interested.
+248250	Why you hanging around like that? You look tacky as hell.
+248251	Pfft, I don't need this.
+248252	Just disappear your ass.
+248253	Okay, okay, no more. We good!
+248254	I said, we good. Come on!
+248255	You look tacky as hell, get down!
+248256	Whatever, you can't do shit for me anyway.
+248257	Hey! Either turn on a camera or cut that shit out! Nobody got time for a boring-ass fight.
+248258	Whatever. Barely even scratched the finish. Stay mad.
+248259	That's right! Can't handle the bad bitch of VC!
+248260	I know I'm cute but I ain't playin'... 'kay?
+248261	N-No! Not that shit!
+248262	Bitch, bye!
+248263	Yo, don't start no shit without me here!
+248264	Look around, look who I got with me.
+248265	You so weird.
+248266	I'm fucking done! Your sorry shit's beneath me.
+248267	You're makin' this weird, not me.
+248268	Hey! Wanna step in? This bitch just won't quit!
+248269	Bruh! What are you even doing?
+248270	My fucking nose! I make money with this face, you bitch!
+248271	Shit! Leave me alone!
+248272	Whoa, whoa, whoa. The fuck?
+248273	Fuck it, I don't have time for this.
+248274	Hey don't touch me! Know better!
+248275	Um, VIPs only. You need to go.
+248276	You try'na be scary or something? I ain't the bitch you wanna follow...
+248277	You like that? Bestie learned it from me!
+248278	You know I can smack a bitch. I just don't want to right now, kay?
+248279	You think I won't fight back? I'll slap your shit to pieces, on God.
+248280	Ready for more?
+248281	Nuh-uh, quit that!
+248282	You gonna lose a leg, bitch! Probably gonna lose a lot more!
+248283	What, you think I'm out here with no gun?
+248284	Girl....
+248285	You in over your head now!
+248286	Your move! What's it gonna fucking be?
+248287	Looks like you dropped something!
+248288	I said get the hell off!
+248289	Okay, bruh, you don't wanna fuck with the queen... don't start with her...
+248290	I don't need you wasting my damn time. I'm out!
+248291	I mean it! Touch me again this ain't goin' well for you.
+248292	Yes, you know me from Snapmatic. No, I don't do pictures.
+248293	Yeah, we're done with your sorry ass.
+248294	Bitch, stop! We're done.
+248295	Uh huh, that's right. Can't handle my shit.
+248296	You serious? Cut that shit out. I'm not asking again.
+248297	'Ey! Move your car!
+248298	What, you think you all that 'cause you got a gun, bitch please...
+248299	Haven't you seen me on Snapmatic? I know how to hold my own.
+248300	Okay...Wanna bounce?
+248301	What the fuck? You picked a bad day to start some shit!
+248302	Hey, whoa, we good. Now don't do anything crazy.
+248303	Bruh, you try'na die? Move!
+248304	Am I s'posed to be scared of all this?
+248305	You got issues! You're fucking sick!
+248306	Aww, oops!
+248307	Nah, buy me a drink first...
+248308	Pfft, whatever. Lame-ass.
+248309	Hey, babe, you good?
+248310	Yo, some of us got places to be!
+248311	Take one step closer, see what I do.
+248312	Right. Uh... thanks.
+248313	Yeah, whatever, I let God deal with bitches...
+248314	Oh my God... did anyone film that?
+248315	Yo, I don't got time for this shit. Be my guest.
+248316	No thanks. Move along.
+248317	Hey! Nobody ignores me!
+248318	Do you know who I am? Have you seen my video?
+248319	Let me help you out! 'Cause I'm fucking nice.
+248320	Uh... you one of my followers or something?
+248321	Wait, wait, hold up. What'chu trying?
+248322	I will light your ass up! I swear to God...
+248323	I dunno what you're on, but okay.
+248324	Nah... none of that!
+248325	Bitch, I'm famous. Don't ignore me.
+248326	I knew you couldn't take my shit!
+248327	Hah! Try me, bitch!
+248328	We'll fuck your ass up... we will!
+248329	You a real creep, you know that?
+248330	You about to get murked, I swear to god!
+248331	Bro, you're making this shit look hard. Let me.
+248332	Hey, bitch. Somebody get the camera...
+248333	Quit staring, I ain't gonna fuck you.
+248334	Yo, what was that?
+248335	You got something to do, do it, I don't give a fuck.
+248336	No problem. I like giving back and shit.
+248337	That's right. Don't test it.
+248338	What'chu want?
+248339	Get out! Get out here! I bet you won't, lil' pussy ass.
+248340	I'm about to hand you your ass, see if I'm lyin'...
+248341	You want me to call the cops, tell 'em to beat your sorry ass?
+248342	Okay, when I turn round you better not still be on my ass...
+248343	Bro, I know you didn't just do that.
+248344	Pfft... I'mma let you off, babe. Next time, think twice.
+248345	We're just fucking around, we ain't a problem. Right?
+248346	There ain't time for this bullshit!
+248347	Pfft. You ain't funny.
+248348	Hah! What'd I say?
+248349	Okay, I just bought this.
+248350	Y'all, the randos out here...
+248351	Back up, bitch!
+248352	Now you done it!
+248353	Hey, hun.
+248354	We doin' this or what?
+248355	Nah, nah, nah, nah, I'm out!
+248356	You wanna go? I don't give a fuck, bitch.
+248357	You just don't know how to listen, huh?
+248358	We good. Right? We're just... gonna... go.
+248359	Say that shit again, bitch. I dare you. Say it again.
+248360	I will sleep you! Try me!
+248361	Okay, fuck off. You're toxic as shit!
+248362	C'mon, c'mon, c'mon... let's bounce.
+248363	Fuck... I can't... What do you want from me?
+248364	Hey, hey... I'm low-key famous. You don't wanna do this.
+248365	Yeah, I know!
+248366	Uh, vibe's off, right?
+248367	My phone! That's my goddamn job, bitch!
+248368	Fuck this... I'm not ruining my reputation for a bitch like you.
+248369	You fuck around, you better be ready to step up.
+248370	Hello? You gonna be sorry if you keep that up.
+248371	Quit playing and act!
+248372	Bitch, do you see me? What you even trying?
+248373	'Kay, I don't fuck with no quiet bitches. Serial killer vibes, y'all give me the ick.
+248374	Whatever. Fuck this. Fuck your ass.
+248375	Oh, you ignoring me now?
+248376	Oh my God. Oh my God... Where's my phone?
+248377	This bitch right here!
+248378	You like that? Bitch?
+248379	Fuck you! I'm sick of your shit!
+248380	Girl, sit the fuck down.
+248381	A'ight, we in this!
+# --- nhom 0x93aabff0ab6a7775 ---
+248382	In Spanish: Hello, my queen.
+248383	Nah, fuck that, no!
+248384	Viral!
+248385	Oh, fuck! She wasn't giving up no pussy, anyway!
+248386	Nah, I got it, I'm good!
+248387	Let's see you do all that when the cops pull up...
+248388	So you just gonna stand there like a fucking statue?

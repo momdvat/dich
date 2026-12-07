@@ -1,0 +1,218 @@
+# GTA6 VIET HOA | phan final_p0774 | 214 dong | id 433439-433652
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 214 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0774_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+433439	Raul is dead, and the whole city is after you. Keep a low profile and get back your valuables.
+433440	Hey. Got us a way to move a little weight out here. Guy named Tyrone. He's over at Imperial Plaza in La Perle.
+433441	@ZincFinx
+433442	[explosion]
+433443	The large, silky ragdoll cat is named for its tendency to go limp when picked up, and can be spotted in Leonida wherever there are people.
+433444	Find and destroy white-beaked lawn flamingos filled with cocaine.
+433445	Use ~INPUT_SHOW_SWITCH_CHARACTER~ to switch to Jason. Each character may have different tasks and opportunities.
+433446	Hey sorry I had to bounce for a minute. Let me know when you're done and we can meet back up.
+433447	Indra
+433448	Alright. Seems like the truth is gonna be pretty gross though.
+433449	One-off Übermacht Cypher with a vibrant, pop art-inspired design. Found in a parking garage in Bayside.
+433450	Stages Completed
+433451	Dona Lucrecia
+433452	Alpha Deli - Belville
+433453	Left some stuff in your ride.
+433454	Gang activity and violence uptick in Port Gellhorn
+433455	Unique tactical rifle with a tire tread design. Discovered in a makeshift dwelling in some wrecked rail carriages in Moreau.
+433456	@OfficialDripDrop
+433457	Albany Cavalcade XL
+433458	Hook - Beginner
+433459	Sorry bro. I got a lot going on right now.
+433460	Rusted custom assault rifle, discovered by a wrecked smuggler boat on the ocean floor in Riquezas Keys.
+433461	Fee Paid ~BLIP_ITEM_PURCHASED~
+433462	@basil_seedz
+433463	Snack Store
+433464	At the bank wya??
+433465	@CerlaPonds3478
+433466	Drive to every city and town in Leonida in a day without exiting your vehicle except to refuel.
+433467	This vehicle could be lost unless you register it at a Pay 'n' Spray ~BLIP_STYLE_STORE_PAYNSPRAY~
+433468	~b~Tip:~b~ Hold ~INPUT_SHOW_SWITCH_CHARACTER~ to switch characters or interact with your partner. Interaction choices change depending on your situation.
+433469	A card featuring Lance, a dancer who performs at Delights on ladies night.
+433470	Lucia's current personal vehicle
+433471	Regional Hunting Special
+433472	West Kalaga Overpass North
+433473	NW 4th Ave - D
+433474	Dude where'd you go?! You don't think I'm finishing this dirtyass boat do you?!
+433475	Abel's Pawn Shop
+433476	~BLIP_EMOJI_RELATIONSHIP_FLAMING_ANIMATED~ Hot Together
+433477	I had my suspicions, but after what you did, I am now certain you are a clone. You probably don't even know who's controlling you. It's tragic. Never speak to me or anyone in the movement again.
+433478	GENERAL SURGEON~n~~n~RX-MEN~n~SUPERHERO~n~~n~ED COMICS
+433479	HOME
+433480	You can manage your loadout in your trunk ~1b~ or any Ammu-Nation ~2b~ ahead of a job.
+433481	Floor 12
+433482	[cat meows]
+433483	@FizzChronoUFO
+433484	STAKS~n~~n~Swingers~n~~n~SEO-JUN KIM (P)~n~LIBERTY CITY SWINGERS
+433485	@GoodGuy66
+433486	Wyman's scrapyard in Capri.
+433487	Frosty
+433488	Fly your aircraft through tight gaps under bridges and emerge unscathed on the other side.
+433489	This is perfect. The placement is consistent with his warp patterns. Might have everything I need now. I'll be in touch.
+433490	Billy - Job Offer
+433491	A card featuring Cleo, one of the dancers at Delights.
+433492	 Brew Coffee
+433493	Brilliant Cuts
+433494	247 - West Vice-Dale County
+433495	If you break into a locked vehicle ~BLIP_STYLE_VEH_STAT_KEY_OFF~ you'll need to hotwire it to start the engine.~n~~n~To hotwire a vehicle, use ~INPUTGROUP_LOCKPICK_SINGLE_STICK_ALL~ to fill the semi-circle and start the engine.~n~~n~~b~Tip:~b~ Keyless vehicles ~BLIP_STYLE_VEH_STAT_KEYLESS_ON~ can't be physically hotwired and you'll need the right tools to steal one.
+433496	Yasmani is after a buffalo skull chain that's stored in a safe here.
+433497	Annabelle Hotel Champagne Bar
+433498	Thanks for the Thrax!
+433499	Get the ~o~pills~s~
+433500	Ball Cap
+433501	Linked Account
+433502	Strength Workout
+433503	~BLIP_STYLE_ACTIVITY_GOLF~ Mini Golf
+433504	The hell is wrong with you? Those guys'll kill her dude!!
+433505	Goods Bag
+433506	Chapter 5~n~Probe-ation
+433507	German
+433508	Further to Mr. Gonzalez's communications, I can confirm your Family Savings Account will be transferred to our Offshore Investments when you come in to sign the paperwork.
+433509	Vice City hails the return of the real-world bank robber
+433510	A gold legacy card featuring Demario Richardson, a basketball player for the Liberty City Penetrators.
+433511	Holy
+433512	NE 1st Ave - D
+433513	Dept. Of State
+433514	Diamond Ring (With Partner)
+433515	Turn Signals
+433516	~COLOR_GREY~Min~s~
+433517	Openly carrying a weapon can draw more attention from cops or civilians. You can quickly holster it by pressing ~INPUT_VEH_TOGGLE_HOLSTER~~n~~n~~b~Tip:~b~ Sidearms can be concealed, but longarms can't. Drop them or stow them in a vehicle's trunk to hide them from the cops.
+433518	View Video
+433519	Eternity Apts
+433520	Mission Blip: Shanese
+433521	B.A.M~n~BACKYARD AMERICAN MANIA~n~~n~JUDAS STERLING
+433522	[metallic grinding]
+433523	 ~BLIP_PAYMENT_APP_OFFSHORE_TIER_2_ANIMATED~~1$~
+433524	@impracticalsnacker
+433525	Makeup
+433526	You disappera NOw?? Im LITERARLLY RUNNIG JAY WHERE THE FUCJ ARE YOYU
+433527	Baby Bonnet Cat
+433528	The workshop on the lower floor has a weapon locker ~BLIP_STYLE_PERSON_WEAPON_LOCKER~ you can use to manage your loadout.
+433529	@fobgobblin
+433530	Locates metallic objects at close range and functions underwater. An indispensable tool when hunting treasure for Kenton.
+433531	[clank]
+433532	Continental Beauty
+433533	Photo Ops, Jason, Lucia
+433534	Doubloons x~1~
+433535	Spawns an Inflatable Flamingo at a nearby body of water.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_DOWN~
+433536	Use Immobilizer Bypass
+433537	Leonida Emergency Alerts
+433538	- 7-Foot bipedal hairy musky swapmy homini~n~- Rancid stench (like skunk but worse)~n~- Grassrivers nest debris~n~- Hayfever (unexplained)~n~- Cattle mutilations~n~- Deafening roar (primate like)~n~- Hallucinations (no drugs)
+433539	@mami_tootime
+433540	108~n~~n~OH NO.~n~You are the only one smart enough to travel back in time to rationalize the multiverse — but doing so undoes the very paradox on which every timeline depends! The only one capable of teaching you to be accomplished and attractive enough to save the universe... was you. The closed temporal loop you detected was your own life: you were the author of your own magnificence, each version of yourself finally traveling back in time to mentor your younger self in the ways of rational argument, savage violence and sensational lovemaking. Your grandeur had no origin outside itself; nothing and no one else was capable of raising a human being to such perfection. Now the temporal loop is broken, and the universe is doomed never to produce someone of your quality. You cease to exist across every timeline. Infinity grows dim and cold. The heat death of the cosmos hastens on, with no one capable of preventing it. The extinction of all reality inexorably follows. As time itself ceases to be, one last sob of anguish is heard across the pitiless night, as the last many-breasted alien queen laments the non-existence of your incomparable dong.~n~And then... there is silence.
+433541	Had to run. Sorry, Rosebud. Good luck with your whale sister though.
+433542	Key Valuables
+433543	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~This 13-foot-tall T. rex sculpture appears to be made entirely out of hubcaps and miscellaneous automobile parts. Reviews on Ranter show that visitors to this Kalaga junkyard think that it's either 1) an imaginative feat of upcycling, or 2) a misuse of time that should have been spent on customer service skills training. Based on the scale of the artwork, the materials needed, the labor required and the median work ethic of the average Leonidan mechanic, this would have taken approximately 7000 hours—or 9.5 months—to construct.
+433544	You know what. Ima gonna head back. Xoxo. See you in a few. ~BLIP_EMOJI_KISS~
+433545	Life's been coming at us fast. You too?
+433546	Haven't seen her yet. Will ask when I go see her
+433547	Share a Selfie ~BLIP_APP_CAMERA~
+433548	Nah u too far out. We dont got gas money like that
+433549	@HeadGiver367
+433550	Just a dead animal
+433551	Fresh Mexican Food
+433552	Faye
+433553	@p3leon_alejandrito
+433554	@lachachocha
+433555	@AndyIsAmazing74
+433556	Andrea's Chavos XS
+433557	YOUR HANDS ARE MELTING...
+433558	Monk Parakeet
+433559	Land the jump going over ~b~112kph~b~ using a ~b~motorcycle~b~
+433560	Barbershop Weed Front
+433561	@ReignNorth
+433562	Rotates the camera.
+433563	Leonida Point Champagne Bar
+433564	Photo Ops
+433565	Mar
+433566	Awwww
+433567	Mission Blip: Tyrone
+433568	Are you sure you want to delete ~1~ items?
+433569	@crazyNscared111
+433570	Search Blanc & Giroux
+433571	Rob the electronics shop
+433572	@Mami220
+433573	Battle-tested KZ-59 variant with multiple unique parts. Found in Pete's hangar in Waning Sands.
+433574	longarm
+433575	Time Jackers
+433576	Harmony Drive
+433577	SW 5th Ave - F
+433578	@ViceSnitch
+433579	Stolen goods can now be left at your garage ~BLIP_STYLE_GARAGE~ for pick-up, but Yasmani will take a larger cut.
+433580	Fly above the ~o~clouds~s~
+433581	Nice Lu. Whatever we can do.
+433582	Wait there, Ima come out.
+433583	Heading home
+433584	~BLIP_OBJECTIVE|COLOR_MISSION_STORY~ Buffalo Skull Chain
+433585	Open the map from the Pause menu ~INPUT_FRONTEND_PAUSE~ or hold ~INPUT_REVEAL_HUD~ to check what's nearby.
+433586	@ChesterKing
+433587	Brian's lockup code: 7700
+433588	Garages can be purchased with the Vice City Real Estate app ~BLIP_APP_PROPERTY~~n~~n~Each garage comes with a limited number of ~b~parking spots~b~ to store your extra vehicles.~n~~n~~b~Tip:~b~ Unowned vehicles can be parked in your garage to be kept safe, but can still be permanently lost or destroyed when taken out.
+433589	Back at his penthouse, Giorgio explains he was using the hard drive's contents to blackmail Senator Camila Fuentes into letting him run a giant cocaine smuggling operation. Now he has the hard drive back, he can continue - but needs to steal his seized cocaine back from the National Coast Guard or he will be killed by the Albanian mob. Giorgio, Jason, Lucia, and three Navy ORCAS called Vinny, Kevin, and Liz scope out the coast guard HQ and steal a helicopter from Mile Zero Air Station.
+433590	Low Beam
+433591	nm, just workin.
+433592	Gentrifier
+433593	Classic barbershop favored by bikers and renegades.
+433594	Lockboxes Robbed
+433595	Wyman said to check near Vice City Firearms in Salton.
+433596	Hey I'm back at our spot. Saying goodnight!
+433597	125~n~~n~Growing impatient, you check your watch one last time. Something doesn't add up. Ms. Mahoney said she was just going to freshen up, but that was almost three hours ago. You knock on the bathroom door. "I'm coming in, Miss," you say. "You better be decent." You enter, appearing to cover your eyes out of respect. You see Ms. Mahoney's body on the floor, her throat slit wide open. In only a few seconds, you deduce that she has been murdered. A few moments more, and you are sure the killer used a knife.~n~~n~Do you:~n~Say something cynical yet profound to her corpse~n~Turn to 182~n~Ask if she's okay~n~Turn to 139~n~Light another cigarette~n~Turn to 166
+433598	A time trial at Ambrosia Raceway. Cross the finish line as fast as possible.
+433599	Leith River South
+433600	Rob the ~o~cabinets (~1~/~2~)~s~
+433601	Use ~INPUT_PARACHUTE_BRAKE_LEFT~ ~INPUT_PARACHUTE_BRAKE_RIGHT~ to control the left and right steering lines.
+433602	Just OMW to Ajax.
+433603	Cone 163 - Salton
+433604	Harmony Dr
+433605	NP brutha
+433606	Unique Buckingham Volatus with a pearlescent finish, found atop New Quay Plaza in Downtown.
+433607	Cubalaya Rooster
+433608	We're already most the way to greatness, Duval, this is the last push we need. Hustle Parrot's killer was last seen around the Howe Dairy farm close to Emerald Springs, east of 183. We get this fox, and Killtelligence will be bigger than all the plastic infused meat companies combined.
+433609	Be smart about it.
+433610	Just saw Billy. Went for a little ride through Ocean Beach. Hit the mall together, made some cash. He's still doing his thing.
+433611	I guess you better source us another!
+433612	Hold ~INPUT_VEH_BRAKE~ to reduce your speed
+433613	Stunt Flights
+433614	Benefactor Schutzen
+433615	Your Opportunity Starts NOW!~n~~n~Join Cellerica and Fulfill your WHY~n~~n~Manifest your best self.~n~Wealth is wellness.~n~Wellness is wealth.
+433616	Total Vehicles Registered
+433617	Lacy Reid
+433618	Kowaachobee Hotel
+433619	So, you want to join the AudaCity promotional team? Anyone that believes in onchain investment and tokenized existence can spread the word about AudaCity, but if you really want to become an AudaCity founder and promote the blockchain revolution, you'll need to prove yourself. Meet at the parking structure on the west side of La Perle, and get ready for the Trials of Audacity.
+433620	[beeping intensifies]
+433621	A red base card featuring They, a villain from Right Wing: America's Hero.
+433622	Roadside food truck serving burgers and beer in Port Gellhorn.
+433623	Repaired
+433624	[gun clatters]
+433625	Comprende.
+433626	Dead officer to be commemorated
+433627	@RapStanManDan
+433628	You ever hear about a crypto guy called Papa Audacity? I think I just watched him die.
+433629	Combat & Movement
+433630	Tricked-out Maibatsu Caddy with raised suspension and XL wheels. Found at Dwindle Wood Retirement Community.
+433631	At Megamundo. Where you at?
+433632	Sdpionttt ;llikrwe stwbeeeetry
+433633	West Mariana Ave
+433634	@ONLY_RAW_DQ
+433635	You can only carry up to $10,000 in your wallet.
+433636	Admiral Cswy - A
+433637	Rob the security van ~1b~ or tail it to a bank to hit the vault.
+433638	Well hope you're ok
+433639	'98 Declasse Burrito owned by a conspiracy theorist with suspicions about the true intentions of SERA. Parked by a home in Millport.
+433640	@SkunkApe_is_real
+433641	Catalan Blvd - K
+433642	MIGUEL AYALA~n~~n~LOS SANTOS CORKERS~n~AVG | .317~n~HR | 13~n~RBI | 43~n~SB | 16~n~~n~SS 24~n~OFFICIAL PARTNERS OF PBL | STAKS
+433643	All Cargo Secured ~BLIP_EMOJI_TEMPERAMENT_POSITIVE~
+433644	~BLIP_OBJECTIVE|COLOR_MISSION_STORY~ Main Missions
+433645	@BankMake
+433646	Break into Dante's mansion and steal his private tapes.
+433647	Shit I knew it! Batt bros recognize their own! I pretty much went through the training. Anyway, I owe you one. You need anything come on down and I'll hook you up. HOOAH!
+433648	Highest
+433649	[door squeaks]
+433650	A set of collectible sports cards picturing wrestlers from Backyard American Mania.
+433651	@terrybear
+433652	Choices and actions may impact your relationship with your partner for better ~BLIP_EMOJI_HEART~ or for worse ~BLIP_EMOJI_HEART_BROKEN_STATIC~

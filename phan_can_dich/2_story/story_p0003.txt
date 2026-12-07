@@ -1,0 +1,223 @@
+# GTA6 VIET HOA | phan story_p0003 | 219 dong | id 2413-2640
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 219 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0003_ban_dich.tsv
+# --- nhom 0x98c98d6af952abda ---
+2413	Oh! Alright, anyway...
+2414	Damn, the way you're glued to that thing, I'd have thought we'd have crashed by now...
+2415	I went down to Fupo earlier to drop off that oil... guess who was workin'.
+2416	Yeah, some people just weren't raised right.
+2417	Woo. Linda's gonna be pissed.
+2418	Goddamn... swear to God. “Japanese cars are faster than American!” That's what he said!
+2419	Be careful! If you don't take care of your car it ain't gonna take care of you.
+2420	You're a regular fuckin' hurricane, ain't ya?
+2421	~sl:0:5.13~Albert? Alan? Abel? Hm...~sl:0~Or what about... aw... you know. The lady with the monkeys. Squirrel monkeys?
+2422	Can you get back in here?
+2423	~sl:0:3.13~No, no, no, Macaques! Rhesus Macaques.~sl:0:4.25~No! I tell a lie. Crab eating macaques.~sl:0:2.72~Whole room full of crab eating macaques.~sl:0~Sally, was it? Yeah, she was good people.
+2424	Jay! The hell're you doin', man?
+2425	Not this time, huh?
+2426	Oh, hey. What's up?
+2427	'Sup, Jay? Just you today, huh?
+2428	~sl:0:2.29~Then I start spirallin' again.~sl:0:1.8~And does that happen to all of us?~sl:0:4.03~Am I gonna be a mechanic cat in my next life?~sl:0~This shit's wild, man.
+2429	Shit, what do you want?
+2430	Nah. I don't think so.
+2431	~sl:0:3.95~Yeah, rent! I seen 'em in there. Lining up at the desk.~sl:0:3.84~Shit, even the bedbugs are scared of Linda. Extorting them.~sl:0~Just a big ol' can of Invade on the desk.
+2432	You stayin' outta trouble?
+2433	Aw, shit, I'm just here to check in on things, shit-shower-shave, just the basics.
+2434	Danny. What's up, muchacho?
+2435	Hey, makin' friends?
+2436	Oh, you good?
+2437	Damn. Glad it happened to you and not me.
+2438	That water in the washer smells weird right? I'm tellin' you... it's pool water.
+2440	~sl:0.04:3.19~Oh yeah! There's this fella, I seen him on the news.~sl:0:2.39~He's been abducted 'bout forty-two times,~sl:0:3.22~and his right hand is no longer under his control.~sl:0:1.74~The aliens control it for him,~sl:0~and the government says that qualifies as a handicap. Legally.
+2441	~sl:0:4.64~Well shit, seein' this place at night is like bein' naked in the dark.~sl:0~Once the lights come on you do not like what you see.
+2442	Did I fuckin' do somethin' wrong? Jeez.
+2443	Goddamn. You are one crazy motherfucker, you know that?
+2444	Whoo, that thing is fine!
+2445	You're really makin' Danny work for it, huh?
+2446	~sl:0:2.1~But whatever it is, I don't care.~sl:0:4.22~I'm just lowkey psyched I got a furry little apprentice that showed up one day~sl:0~and I only gotta pay him in food.
+2447	~sl:0:3.17~Fuck, even the monkeys was good people too!~sl:0:4.78~You know they don't actually eat crabs? But she was training them though.~sl:0:3.49~Used to come back with a bucket full of soft shells and a quart of liquor.~sl:0~Room 5. Shit...
+2448	Can we get movin'?
+2449	Zach.
+2450	Aw, c'mon. Throw that shit in the trash.
+2451	~sl:0:3.97~You know what? It ain't just that this place has bed bugs... uh-uh-uh-uh-uh...~sl:0~it's that there's so many goddam bedbugs Linda's charging them rent!
+2452	I'll see ya!
+2453	~sl:0:2.46~Like, I ain't ever had it before.~sl:0:2.82~See I get butterflies like a son of a bitch.~sl:0:1.79~Don't even know what to say to her.~sl:0:2.48~It's like every time I get the chance to talk~sl:0~I freeze up like a fuckin' idiot.
+2454	Whoa... watch out, now.
+2455	Huh. That's... interesting.
+2456	~sl:0:3.18~Yep, I reckon with a little bit of ingenuity,~sl:0~and a pair of jumper cables, we got everything we need.
+2457	Yo! That's some mud club driving right there!
+2458	What can I get ya?
+2459	How 'bout the radio, huh?
+2460	Oh, you know how it is at Casa Linda.
+2461	Okay. I like this.
+2462	Now that's a fuckin' car right there.
+2463	See that? Don't take care of your car it won't take care of you.
+2464	Lucia! The fuck's your problem today?
+2465	You know this place is haunted... Ghost of a pool maintenance man... Mm-hm... Hell of a way to die...
+2466	Don't be a dick, Jay. C'mon.
+2467	Oh, look who's nice all of a sudden.
+2469	You're gonna bring a lot of unwanted attention round here...
+2470	C'mon! Stop messin' around!
+2471	Yo! Where you goin'?
+2472	~sl:0:4.77~Stacey. Oh man, she was lookin' cute too.~sl:0:2.66~Had her hair all done up and hands all dirty~sl:0:2.82~'cause she was helpin' someone switch out their air filter.~sl:0~Ooh boy, I'm tellin' you, I got it bad for her!
+2473	Oh shit. We'll just say it was a gator.
+2474	Yeah, don't even get me started.
+2475	Seein' all the cats runnin' around here actually makes me kinda miss the little guy.
+2476	Hey, ain't this place trashed enough?
+2477	Hey, motel treatin' you alright?
+2478	Okay. Gonna have to address that...
+2479	What's goin' on, Lucia?
+2480	What're you doin'? Why we all the way out here?
+2481	~sl:0:3.76~Hey, if you didn't smoke before, you will around here.~sl:0~It just blocks out the smell.
+2482	~sl:0:4.25~I need to take an Angstipan or some shit whenever I'm gonna be around her~sl:0~otherwise I ain't ever gonna have the courage to ask her out to the mud club.
+2483	Yeah! The horn works!
+2484	What's up, Jay?
+2485	~sl:0:2.58~Like, the human race. In the future?~sl:0:1.61~That's somethin' to think about.~sl:0:3.55~My other conclusion was reincarnation.~sl:0:3.98~I was thinkin' what if in a past life, he was a mechanic?~sl:0~But now, in this life, he's a cat?
+2486	Okay. You know what? I think I'll just get there another way.
+2487	What? You gonna do me like that?
+2488	~sl:0:3.63~You know, I was up last night and I was thinkin' and thinkin',~sl:0:2.44~you know how I be spiralin' before bed.~sl:0:4.58~So, I took a big ol' ripper off my bong just to try and calm me down...~sl:0.04:3.05~and right before I fell asleep, it came to me.
+2489	Uh shit. Gotta source these fuckin' car parts...
+2490	Yeah, well, that's that anyway. I can never speak to him again...
+2491	Big truck! Ha!
+2492	Oh, alright. Well, I'll be here.
+2493	~sl:0:5.24~For Halloween, we turn the scrapyard into one of them extreme haunted houses...~sl:0.17:2.44~Like those hell houses or whatever, you know?~sl:0.04:3.4~Where the people come to get scared and tortured and whatever.~sl:0.07:2.22~There's some money to be had here!
+2494	Hoo... shit... fuckin' people, man.
+2495	Vicki, hey.
+2496	Hey, Linda.
+2497	Hey! C'mon! Go!
+2498	Well shit. I guess that's what we're doing now.
+2499	Oh, you like the bikes huh? Well, you never said that.
+2500	Yeah, I like this. This is gonna be a good side hustle.
+2501	Jay, how you feelin'?
+2502	Yo, what's goin' on, y'all?
+2503	~sl:0:5.72~Man, I brought in that oil, and she goes “Hey, Wyman. Lot of oil today.”~sl:0:1.58~And you know what I said?~sl:0:4.15~“Oil me up!” Oil me up? Oil me up?~sl:0~Who the fuck am I? Jesus Christ!
+2504	Hey, how's the stay been?
+2505	Well, look at you two! Must be date night.
+2506	Fuckin' get 'em!
+2507	Ay... whoa... I thought we were buds?
+2508	Goddamn. I'd love to get under that hood.
+2509	Aw, come on! We seriously stuck?
+2510	Damn, Lucia. The hell did I do?
+2511	God. What was up her ass?
+2512	Well shit...
+2513	~sl:0:3.07~Some city folk love getting the shit kicked out of 'em.~sl:0:3.59~We push a bunch of these cars together. Those school buses!~sl:0:2.86~We could do a whole section with just the school buses,~sl:0:2.77~we set 'em on fire, make you run through 'em.~sl:0:2.2~And we got all these tires lyin' around.
+2514	Heya, Vicki. What's up?
+2515	Shit, like goin' fast huh?
+2516	Ain't that a fuckin' way to make a living?
+2517	Okay, c'mon. Cut it out.
+2518	Danny.
+2519	You ever gonna do anything about that pool?
+2520	Well, well, well, if it ain't the wildest couple I know.
+2521	What. The fuck. Man.
+2523	There it goes! There it goes!
+2524	Comin' up ahead.
+2525	Can we change this?
+2526	Hell of a night, huh?
+2527	Hey, look, round here, it's always somethin'. Well shit, if it wasn't you'd be bored, you know that.
+2528	~sl:0:2.94~Yeah, she's just frustrated and frustrating.~sl:0:1.57~Backfired on her anyway.~sl:0~Turns out, lots of ladies find motor oil to be an aphrodisiac...
+2530	Oh, careful now.
+2531	Yeah, get yourself in the zone, ha!
+2532	Whoa, whoa, whoa... you gotta go. I fuckin' hate dealin' with cops.
+2533	~sl:0:3.83~Shit, whatever ones I don't sell to the mud club, we could carve up,~sl:0:2.92~set them on fire, make people crawl under 'em.~sl:0:2.28~Turn the whole thing into a burning maze.~sl:0~Get real lost in that sucker.
+2534	Shit, I'm gettin' outta here before someone thinks I was part of this.
+2535	I hope these motherfuckers are here for Zach.
+2536	Wonder when they're gonna be done with that construction out there.
+2537	Hey! I knew you'd pull through. Good shit.
+2538	~sl:0:2.04~There's a lotta cats out there, man.~sl:0:3.67~You know I got a cat? Little shop cat named Tom.~sl:0:1.4~He's a funny man.~sl:0:4.71~One day he just showed up and goddamn I didn't consider myself a cat person,~sl:0~but he kinda just became one of the crew.
+2539	Shit, you like to keep it old school, huh? Hell yeah.
+2540	Hey! That's my goddamn truck!
+2541	Nope, sorry.
+2542	Damn, you just gonna snake the handicapped spot like that?
+2543	Okay you wanna take your right foot and... push it down.
+2544	Hey, y'all must be new here.
+2545	Ay, what's up, y'all?
+2546	Again? Alright, I guess.
+2547	~sl:0:3.3~A mud clubber. Which, I mean, at his weight...~sl:0:2.63~hell of a splash, I'll just say that.~sl:0~This is when Late Night Bingo was still open.
+2548	Mm, that smells good.
+2549	Linda.
+2550	Yeah, and she posted it online!
+2551	Aw, c'mon! Not my truck!
+2552	Man, if that was a joke it ain't funny. I need this truck.
+2553	That's old school. Reliable too.
+2554	~sl:0:3.73~And you know, I had no idea how smart cats can be.~sl:0:2.31~Little fucker's got an IQ and a half.~sl:0~Like, well-well one thing I know for sure is, he knows what tools are.
+2555	Oh, this baby's gonna need some work after this!
+2556	Hey, Lucia. You ditched Jay, huh?
+2557	Damn, go dry off, shit.
+2558	Hey, why're we stoppin'?
+2559	Hey, Shanese, how you doin'?
+2560	Hey, look. I don't... want to get involved with you and the cops.
+2561	Mm-mm. Love me a classic.
+2562	Hey, you guys, what's up with ya?
+2563	I just said “man... it's an electric vehicle. Where'd you put the oil?”
+2564	Oil me up... oh my God...
+2565	You're drivin' like my grandma, and she's dead...
+2566	He's gonna fuck around and find out one of these days.
+2567	The hell were we talkin' about?
+2568	Mngh! Got 'em!
+2570	That turbo charger I put on your car... goes like hell now, right, Linda?
+2571	Take all the time you need.
+2572	~sl:0:2.78~Room 5's had some good people!~sl:0:3.67~Like Dylan... Dylan was the best of room 5, man.~sl:0:2.67~And, you know, that's up against some strong competition~sl:0~from the crab eating macaques. Real straight arrow.
+2573	Shit, I gotta start vapin'...
+2574	~sl:0:4.62~Made the meanest potato cannon in Leonida. A tap dancer.~sl:0:4.71~That pothole in the road over there... that was him just doing an Irish jig!~sl:0~A beautiful soul. And told us to the minute when he was gonna be abducted.
+2575	Goddamn, you okay?
+2576	Fuck it. You can take this up with Linda.
+2577	~sl:0:4.34~That fuckin' creep, Zach. Man, he'd be great at scarin' people.~sl:0:3.37~He wouldn't even have to dress up! It's right up his alley.~sl:0.02~And Vicki. Ooh, she'd be good. She's flexible.
+2578	Drive it like you stole it!
+2579	Yeah. Bye.
+2580	You wanna listen to the radio? I wanna listen to the radio.
+2581	Oh shit... unreal.
+2582	Aw, it's a scooter. That's cute.
+2583	Damn, Jay. You're just about back at 100 percent, huh?
+2584	That gonna be all?
+2585	Come get knocked the fuck out with me in a foot of mud. Forget all about it.
+2586	Oh shit, you need to take that thing out to the mud club.
+2587	Goddamn. You okay?
+2588	Tsk... fuckin'...
+2589	Yeah! Get it!
+2590	Yeah, man. I'm done. See I'm used to crazy drivin' but I'm not tryin' to die.
+2591	Now what was I goin' on about?
+2592	We just gonna sit around or what?
+2593	Oh, man. Not a dog.
+2594	~sl:0:4.68~He used to take Linda down there! Oh yeah. Well the rumor was...~sl:0:3.77~Oh shit, I ain't gonna say no more. But yeah.~sl:0:3.67~There was bumping uglies, and then there was that...~sl:0~But look, that dude was a force of nature.
+2595	~sl:0:2.75~We just gotta have 'em sign some waivers in case they get~sl:0:3.72~tetanus or toxoplasmosis or some shit.~sl:0.17:3.38~But people'll pay for it! It's the damnedest thing!
+2598	~sl:0:2.22~She can do that thing where she bends over backwards~sl:0:3.13~and chases you on her hands and feet, like a spider.~sl:0:3.39~Scare the fuck outta people. Ooh... ooh!~sl:0:3.14~She could probably get a bunch of girls from Delights in on it,~sl:0.04~and we could have a whole dead stripper section!
+2600	Chester, what's up, buddy?
+2601	We need to set up some fuckin' mosquito traps or some shit. Get one of them citrus candles.
+2603	~sl:0:2.22~Oh yeah, big facts!~sl:0:4.31~This fucker goes from town to town, seein' if you got a handicap spot,~sl:0:3.51~and if you don't he just sues the titties offa ya.~sl:0:2.03~Says the aliens are making him do it.~sl:0~Or, you know, making his hand do it.
+2604	~sl:0:3.1~While we're workin', he's just sittin' there watchin' us,~sl:0:2.55~he's like... actually learnin'.~sl:0:3.7~He's like, doin' computations in his little cat brain, you know?~sl:0:3.21~Then I start spirallin'. Are all cats that smart?~sl:0.12~And if they are, what does that mean for us?
+2605	No, he didn't! No, he fuckin' didn't!
+2606	Okay, multitasking there, mm-hm...
+2607	Hey, c'mon. That's my spot.
+2608	You know what I love about it in here? The smell. Fuckin' cars, metal, grease. Healthy-ass smell.
+2609	You serious? The fuck is with her?
+2610	What're you lookin' for?
+2611	What're we stoppin' for?
+2612	Shanese. Hey darlin'.
+2613	Jay, what's up, man?
+2614	Look at you two. Lookin' like a couple of locals.
+2615	Hey, Lucia, how you been?
+2616	Hey, good mornin'!
+2617	Hey, buddy!
+2618	You are nothin' but trouble...
+2619	~sl:0:2.23~Ohh, can you imagine?~sl:0.12:2.21~Gettin' bum rushed and lap danced on~sl:0:3.91~and choked the fuck out and beaten with chains by a bunch of zombie strippers!~sl:0~You tellin' me that won't make money? Huh-hoo, man!
+2620	Damn. Look at you all dressed up.
+2621	What's goin' on, Chester?
+2622	Ha. This fuckin' place, man.
+2623	Yeah. Damn, that's funny.
+2624	You have a good night.
+2625	Oh goddamn. Back is killin' me already.
+2626	~sl:0:2.83~Okay so, I don't know if you saw...~sl:0:4.1~but it is officially raining like a cow pissing on flat rock out here.~sl:0~Maybe put the top back up?
+2627	Yeah. Close enough.
+2628	Man, leave me alone. My body, my choice and shit.
+2629	Learn to drive!
+2630	Don't you move anything. Or tidy up. I know exactly where everything is...
+2631	~sl:0:3.89~You know the souls in purgatory don't know how long they been there?~sl:0~I think about that sometimes while I'm here...
+2632	Well, man, hey, opposites attract.
+2633	Alright, I appreciate ya.
+2634	Oh, come on!
+2635	Hey, nice do!
+2636	~sl:0:3.81~Shit, man, I hear ya. And what the hell is in the vents?~sl:0:4.27~Something up there, I swear to God. Big as a man.~sl:0.07~Well, it might just be Zach, but, I dunno...
+2637	'Sup, Lucia?
+2638	Well, what the hell was that?
+2639	Oh shit. Someone's gonna be mad.
+2640	Guess what? That handicapped spot saved this place from a lawsuit.

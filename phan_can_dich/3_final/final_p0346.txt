@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan final_p0346 | 350 dong | id 318275-318624
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0346_ban_dich.tsv
+# --- nhom 0x464d680849abc702 ---
+318275	247 Graphic Tank
+318276	Crash Out Cartel Crop Top
+318277	Diamond Stripe Shirt
+318278	White & Gray
+318279	Ranch Cap
+318280	Bernard 54 Jersey
+318281	Eris Origins Cap
+318282	Forest Camo
+318283	Sheer White
+318284	B&G Ark Royal Ashore
+318285	White & Hot Pink
+318286	Red-Green Stripes & Marbled
+318287	Modern Classic High Tops
+318288	Brown Retro Bullets
+318289	Block Heel Ankle Boots
+318290	Hurricane Slogan T-Shirt
+318291	Thong Bikini Bottoms
+318292	Yellow-Blue & Black
+318293	Tie Dye Cropped Tank
+318294	Monochrome Geometric
+318295	Long Sleeve Crop Top
+318296	Black & Black Logo
+318297	Sun Bleached Black
+318298	Red & White Paisley
+318299	White, Light Teal & Orange
+318300	B&G Ark Royal Quantum
+318301	Nifty Threads Ensemble
+318302	Two-Tone Indigo
+318303	Stained White, Pink & Blue
+318304	Tiger Eyes T-Shirt
+318305	Brown Distressed Leather
+318306	LC Penetrators Sweatpants
+318307	Heat Cushioned Runners
+318308	Ivory Suede & Gum
+318309	Gray Leather
+318310	Sponsor Racer Jacket
+318311	Classic Running Shoes
+318312	Wingtip Brogues
+318313	Eris Rise Low Origins
+318314	Eris Basics Cutout Top
+318315	Side Stripe Mini Dress
+318316	Cream Bunny Print
+318317	Sun Bleached Gray Melange
+318318	Scarlet Crochet
+318319	Ringer Tank
+318320	Bargain Cap
+318321	Cushioned Buckle Sandals
+318322	Black Camo
+318323	Stained Slim Fit Jeans
+318324	Clear Teal & Brown
+318325	Black, Lime & Blue
+318326	Lilac Glitter
+318327	Tatiana Suarez Ski Mask
+318328	Mink Knife Graphic
+318329	Classic Blue & White
+318330	Thick Square Shades
+318331	LC Swingers Visor
+318332	Gray Gradient Mesh & Red Logo
+318333	Vibrant Red
+318334	Cinnamon Gothic Script
+318335	Dark Taupe Suede
+318336	Track Marks Tank
+318337	Drawstring Shorts
+318338	Larios 1 Jersey
+318339	Thrillbilly Life T-Shirt
+318340	Tailored Pencil Skirt
+318341	Crew Neck T-Shirt
+318342	Green Palms Print
+318343	LS Panic Cap
+318344	White Broderie
+318345	Crowex Octane 'Bobby Ambrose'
+318346	Black & Olive Marbled
+318347	Black & Red Camo Mesh
+318348	Stained Faded Black
+318349	Eris Strife 360 Elite
+318350	Pale Blue Tie Dye
+318351	Silver & Iridescent Acrylic
+318352	LC Penetrators Cap
+318353	Cherry Popper T-Shirt
+318354	Patch Detail Faded Indigo
+318355	Gray Bleach Wash
+318356	Navy, Blue & Red
+318357	Off-White & Gray-Blue
+318358	Walnut Patterned
+318359	Slinger Cropped Mom Jeans
+318360	Dark Olive Camo
+318361	Eris Strife 90
+318362	Light Beige
+318363	Taco Bomb Cap
+318364	Atomic Racing T-Shirt
+318365	I Don't Call The Cops T-Shirt
+318366	String Thong Bikini Bottoms
+318367	Black Suede & Gum
+318368	Anthracite
+318369	Rust Red
+318370	Camel
+318371	Slinger Sweatshirt
+318372	Slim Fit Cargos
+318373	Drip Drops Script Crop Top
+318374	Eris Basics Thin Strap Bra
+318375	MID High Roller T-Shirt
+318376	Blue Checkered
+318377	Denim Cutoffs
+318378	Ahol Zip Cropped Bustier
+318379	Leonida Windsurf Tank
+318380	Green Glass
+318381	Storm Gray, Black & White
+318382	Muted Green
+318383	Off-White & Black
+318384	Mint
+318385	Off-White
+318386	Crowex Submerge
+318387	Pewter Camo Canvas
+318388	LSP Track Team Cap
+318389	Face Wrap
+318390	Alpha Gas Beanie
+318391	White & Magenta
+318392	Knit Mini Dress
+318393	Almond, Green & Pink
+318394	Ribbon Tie Bikini Top
+318395	Dusty Pink Leather
+318396	Cuffed Utility Cargos
+318397	Twin Pocket Denim Shirt
+318398	Lime Yellow
+318399	Tiger Graphic High Tops
+318400	Bowery 72 Jersey
+318401	Regular Ringer Tank
+318402	Almond Snakeskin
+318403	Almond Leather
+318404	White Diamanté
+318405	Peep Toe Stilettos
+318406	VC Narcos Cap
+318407	Brian's Marina Cap
+318408	Leafy Camo & Black
+318409	Red Paisley Leather
+318410	Turquoise & White
+318411	Vice City Ocean Beach T-Shirt
+318412	Long Buttoned Beach Shirt
+318413	Clear Gray & Blue
+318414	Black & Red Logo
+318415	Olive & Black
+318416	White & Red Striped
+318417	Split Hem Swim Shorts
+318418	Deep Gray & White Stripe
+318419	White & Black Stripe
+318420	Faded Black Overdye
+318421	Army Sweatshirt
+318422	Rounded Square Shades
+318423	Almond & Orange Striped
+318424	Brown & Amber
+318425	Retro Crevis Track Shorts
+318426	Sand with Brown Band
+318427	Platinum & Lacquered Green
+318428	Rose Gold
+318429	Navy & White Stars
+318430	Fishbone Choker
+318431	Burgundy & Blue
+318432	Stud Outline Cropped T-Shirt
+318433	Leonida Sunset Palm T-Shirt
+318434	Black & White Snakeskin
+318435	King Gator Cap
+318436	Army Cap
+318437	Silver & Chartreuse
+318438	Loose Fit Cuffed Jeans
+318439	White & Green 420 Print
+318440	247 Logo Tank
+318441	White & Gray Blue
+318442	Midnight Blue & Camo
+318443	Twist Halter Top
+318444	Silicone Wristband
+318445	Burgundy
+318446	Big Shots Workwear
+318447	Black & White Floral
+318448	Scorpio Cap
+318449	White & Iridescent Heel Tab
+318450	Gray & Beige
+318451	Vintage Hinterland T-Shirt
+318452	Gray Space Dye & White Stripe
+318453	Yellow Plaid
+318454	Side Zip Ankle Boots
+318455	Black & Light Brown
+318456	Bigness Bomber Jacket
+318457	No. 26 T-Shirt
+318458	Weathered Canvas High Tops
+318459	Blue & White Plaid
+318460	White & Blue Leaves
+318461	Black Silk
+318462	Ranch Graphic T-Shirt
+318463	Hinterland Tee & Cargos
+318464	Drab Camo
+318465	Mud Club Swim Shorts
+318466	One Shoulder Sweatshirt
+318467	Sun Bleached Navy
+318468	Gold Stars & Stripes
+318469	Forest Print
+318470	Chocolate Brown
+318471	Polo Sweatshirt
+318472	Vice City Narcos T-Shirt
+318473	777 Shorts
+318474	Navy & White Heather Melange
+318475	Ripped White
+318476	Black & Black
+318477	Satin Slip Dress
+318478	Black & Cream Mesh
+318479	Cheetah Print
+318480	Green & Blue
+318481	Maibatsu Sanchez T-Shirt
+318482	Faded White Heather Melange
+318483	Green Digital Camo
+318484	Worn White
+318485	Pre-Faded Brown Leather
+318486	Cream & Gray
+318487	Yellow & Brown Stripe
+318488	Light Cross Trainers
+318489	Rich Olive Rhinestone
+318490	Denim Jacket, Bra Top & Jeans
+318491	Black Floral Diamanté
+318492	Eris Rook 1 High Basics
+318493	Crosstown Cap
+318494	Baldur Tires Tank
+318495	VC Real Estate Cap
+318496	Turquoise
+318497	Lure & Reel Shark T-Shirt
+318498	Loose Fit
+318499	Thick Strap Cropped Tank
+318500	Fuchsia
+318501	Cracked Earth
+318502	Forest Green Tiger Camo
+318503	Brown Leather
+318504	Map of Leonida T-Shirt Dress
+318505	Lion Signet Ring
+318506	Sage Green & White
+318507	Ripley Cap
+318508	Multicolor Eyes
+318509	Moth Graphic Harrington Jacket
+318510	Heart Brakes Denim Jacket
+318511	White Leather & Gum
+318512	Baller 68 Jersey
+318513	Green Duck Camo
+318514	Walnut & Blue
+318515	Terracotta Striped
+318516	Disheveled Ranch Logo Tank
+318517	COC Snake T-Shirt
+318518	Ripped Leaf Denim Cutoffs
+318519	Cat Print
+318520	Stained Tangerine
+318521	Midnight Blue & Red
+318522	Strapz Crime City Hoodie
+318523	Queen Andrea T-Shirt
+318524	Walnut, Ivory & Pearl
+318525	Crowex Ambassador 'Sprunk'
+318526	Black Leather Studded
+318527	Chartreuse
+318528	Cork, Red & Black
+318529	White, Orange & Blue
+318530	Medium Stonewash
+318531	Redneck Cap
+318532	Matte Green Star
+318533	Sports Wrap Shades
+318534	Brown Windowpane Plaid
+318535	Black Fiberglass
+318536	CMD+CTRL Tank
+318537	SC Octagonal Shades
+318538	Violet & Yellow
+318539	Icy Blue Broderie
+318540	Silver & Clear Acrylic
+318541	One Shoulder Ruched Top
+318542	Worn Harrington Jacket
+318543	Dark Brown Suede
+318544	MID Canvas Slip-Ons
+318545	Dirty White
+318546	Watson Bay Cap
+318547	Brave The Wave T-Shirt
+318548	Gray & Lime Green
+318549	Ruched Drawstring Skirt
+318550	Leonida Marine Center T-Shirt
+318551	Faded Red & Black
+318552	White & Tortoiseshell Heel Tab
+318553	Utility Pants
+318554	Dusty Blue Lace
+318555	LMAO Graffiti
+318556	Red, White & Blue
+318557	Black, Booty Club Lover
+318558	Zip Cropped Bustier
+318559	Brown Plaid
+318560	Santo Capra Zipped Sweatshirt
+318561	Old Person Mask
+318562	Almond & Dark Red
+318563	Body Armor
+318564	Eris Basics Long Sleeve Top
+318565	Unitard & Slides
+318566	Black Crochet
+318567	Tanned Tushy Tank
+318568	Beige Snakeskin
+318569	Magenta Satin
+318570	Eris Elite Ringer Tank
+318571	Oyster Satin
+318572	Leafy Camo & Orange
+318573	Faded Slate Gray
+318574	Cruz 11 Jersey
+318575	Bigness Ski Mask
+318576	Drip Drops Card T-Shirt
+318577	Cream, Purple & Gold
+318578	Distressed Denim Shirt
+318579	Los Santos Pounders Pants
+318580	FUDO Baseball Cap
+318581	Straight Jeans
+318582	Black Straw
+318583	Tan Camo, Blue & White
+318584	White, Black & Magenta
+318585	Brown Gator & Smoky
+318586	Blue Striped
+318587	Lavender
+318588	Oxblood, Sandstone & Pink
+318589	Large Hoop Earrings
+318590	Le Chien High Tops
+318591	Circles of Hell Top
+318592	Tortoiseshell & Blue
+318593	Leather Low Tops
+318594	Deep Gray Marquee
+318595	White, Pink & Teal Retro
+318596	Faded Black Fluro
+318597	Track Shorts
+318598	Ivory & Black
+318599	Black Suede
+318600	Ferruccio Tucci Satin Shirt
+318601	Blue Horizontal Stripes
+318602	Forest Green Tiled
+318603	Ferruccio Tucci Car T-Shirt
+318604	Stained Faded Red
+318605	Sandstone, Pink & Red
+318606	Redwood Racing Cap
+318607	Eris Elite Track Pants
+318608	Faded Black Fluoro
+318609	Cocoa, Off-White & Camo
+318610	White Desert Island
+318611	Olive & Blue
+318612	Dark Blue & White
+318613	Indigo Pinstripe
+318614	Meat Shield Briefs
+318615	Los Santos Saints T-Shirt
+318616	Crowex Submerge 'Ratface'
+318617	Denim Racerback Bra Top
+318618	Blue & White Grid Checked
+318619	Adorn Mini Dress
+318620	Tan
+318621	Stained Icy Blue
+318622	Red & Navy
+318623	Dollar Bills Print
+318624	Daiquiri Republic T-Shirt

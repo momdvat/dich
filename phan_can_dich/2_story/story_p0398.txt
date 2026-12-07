@@ -1,0 +1,347 @@
+# GTA6 VIET HOA | phan story_p0398 | 342 dong | id 128414-128755
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 342 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0398_ban_dich.tsv
+# --- nhom 0x35a28a94ebf9777f ---
+128414	How is she this good at hiding?
+128415	~t~~sl:4.1:1.34~In Spanish: There was only one.
+128416	I'm not talking. I'm not saying shit!
+128417	Yeah, I know. We'll tell him soon.
+128418	Okay, I got your six.
+128419	~tone~ [sigh] ~tone~Mm-hmm...
+128420	Surprised they didn't hear her scream.
+128421	Let her know we're there for her safety, but she doesn't have a say in it.
+128422	Get me out? Wh-Who are you?
+128423	Watch the guards. This way, over here.
+128424	Okay. This is fun and all but, uh... I wanna get there.
+128425	Nah, it's a bar. He'll be fine for a while, but get to it soon, yeah?
+128426	~t~In Spanish: Kill him, he can't take her!
+128427	Great,. Let's get her back to Raul.
+128428	Oh, yeah? Nah, man. She's not available. Move along.
+128429	We're moving.
+128430	Where you running off to?
+128431	Look, you're not safe here. You walkin' or am I carrying you?
+128432	~sl:0:0.82~~tone~ [whimpering] ~tone~
+128433	Andrea? Monterossa.
+128434	Open one door, and you'll be set for life.
+128435	Get me out? Who are you?
+128436	Someone's gonna call that in, let's go.
+128437	We'll explain it back at our spot, c'mon we gotta go.
+128438	Yeah... not so quiet, eh?
+128439	~sl:0:2.14~Look, I don't think she wanted saving.~sl:0.34:1.51~The girl acted like she was coming,~sl:0.06~then made a break for it when my back was turned.
+128440	They knew about it.
+128441	Let's go, before backup shows.
+128442	Lucky I was there.
+128443	Watch it, gringo.
+128444	~t~In Spanish: Backup! Protect the engineer!
+128445	~t~In Spanish: Hey! Intruders in the backyard!
+128446	Go! Watch where you're shooting!
+128447	Agh, where the fuck is she at?
+128448	I'll lead.
+128449	Just be chill.
+128450	C'mon, help me find her.
+128451	Yo! Do a little looking, Jay.
+128452	We've been monitoring their communications,
+128453	~sl:0:2.86~Okay, listen, whatever "op" you've got going here...~sl:0~it's not gonna work out for you.
+128454	~t~In Spanish: They're in the office!
+128455	~t~In Spanish: Don't let her put a finger on the engineer.
+128456	Just... don't rat me out, man. Okay?
+128457	Help! Fuck! Help me!
+128458	~sl:0:1.93~Oh, shit... oh, shit.
+128459	~t~In Spanish: Get her back, dead or alive!
+128460	C'mon, let's find her. Someone had to have heard all that.
+128461	Where you going? We're not following you!
+128462	Take it easy with that thing.
+128463	In the car, let's go.
+128464	Where you going? Let's get the girl.
+128465	Andrea, wake her up.
+128466	~t~In Spanish: Which one, the blonde? You can tell she's a little freak.
+128467	~tone~ [frustrated grunt] ~tone~
+128468	Something wrong? I can stay here, you know.
+128469	~t~In Spanish: She came to take the lady!
+128470	Okay, I'm right behind you.
+128471	Okay, I'll follow you.
+128472	Now are you gonna walk, or do I have to carry you?
+128473	I don't know what they put in them, so...
+128474	~t~In Spanish: She got one more project to finish up.
+128475	~sl:0:2.41~I just don't wanna get it wrong, you know?~sl:0.28:2.45~I don't wanna trust the wrong person again.~sl:0.14~We paid the price to get this drive, now it's gotta come good.
+128476	~t~In Spanish: Shoot, don't let him take the lady.
+128477	I'm calling in a favor, I need you to meet our mutual friend Brian
+128478	So much for doing this quiet!
+128479	Yeah, that could work. Gotta be fast, though.
+128480	Watch your fire!
+128481	What's up? Why we stopped?
+128482	~t~~sl:0:7.35~In Spanish: I don't think I'm gonna put my money on him tonight.~sl:0.13:4.36~In Spanish: 'Cause he only fought last week. Last week we thought he was dead.~sl:0.17~In Spanish: Give him some time off... What?
+128483	Yeah, "if" we can pull this off.
+128484	Leave the guard, they haven't seen you.
+128485	So what happened back there? Your charms didn't work, huh?
+128486	~t~In Spanish: All quiet. You're hearing things dumbass!
+128487	I'm almost fucking there, I just need a couple more K,
+128488	~t~In Spanish: Bro, beers tonight or what?
+128489	Chucho, Santos, help!~n~~m~Oh, shit. Hey, wait!
+128490	She's loud is what she is.
+128491	Oh, please. She weighs about a buck-oh-five, I got her.
+128492	Can't believe that worked...
+128493	In case you were wondering, they do plan on killing you
+128494	'Kay, let's move.
+128495	Fuck! Put 'em down!
+128496	~t~In Spanish: Kill them, this could be a plan of hers.
+128497	should've known better than to pull this cowboy shit with them.
+128498	This is insane.
+128499	~t~In Spanish: Crush this motherfucker.
+128500	You just standing around? Help me out.
+128501	You get her. I'll look out.
+128502	So... you just getting paid to stand there?
+128503	~t~~sl:0:2.34~In Spanish: How long we gonna be on this girl?~sl:0.27~In Spanish: I thought they were done with her.
+128504	Okay. Raul's gonna be pissed if we don't show up with her, though.
+128505	~sl:0:0.99~You with me?~sl:0.49~Watch the guards out front.
+128506	Hurry it up, they know she's gone!
+128507	Someone that jumpy, on this job?
+128508	I- I... I don't do- I don't do that.
+128509	C'mon, we should get out of here.
+128510	Whoa, I said he's smart, not that I trust his ass.
+128511	You just leaving us here?
+128512	~t~~sl:0:2.07~In Spanish: She had a little friend, too.~sl:0.14:2.81~In Spanish: My two hands weren't enough for all that meat.
+128513	and I'll have enough. Yeah...
+128514	They're putting up a fight.
+128515	~sl:0:1.86~Whoa, whatever happened to knocking?~sl:0.21~Ah! Who are you?
+128516	You're good, keep moving.
+128517	You want out.
+128518	What are you, a fed?
+128519	I'm here to get you out. Grab your shit, we gotta go.
+128520	They're gonna be on our ass, c'mon!
+128521	~t~~sl:0:3.55~In Spanish: I'm still waiting on the call, might be making them sweat a little...~sl:0.25~In Spanish: They've been fuckin' up pretty bad, bro.
+128522	I think it's our ticket.
+128523	You getting her? Let's go!
+128524	Guards out front.
+128525	~t~In Spanish: Stop her, she's after the engineer!
+128526	Bedroom's clear.
+128527	~tone~ [laughs] ~tone~You're real loyal, aren't you, huh?
+128528	You seen her? I haven't even seen her.
+128529	All clear, c'mon.
+128530	~sl:2.84:1.4~~tone~ [whimpering] ~tone~
+128531	Oh, how did you?
+128532	We know the package wants out, so we just gotta be firm and direct.
+128533	~t~In Spanish: Fucking shoot! The lady can't leave this place.
+128534	No time. Gotta move.
+128535	Yeah, yeah, okay... Lemme just grab a few things...
+128536	Yup. We're getting out of here.
+128537	Yeah, you'll get filled in once we get to the spot. Just sit tight.
+128538	~tone~ [laughs] ~tone~You know, you had the right idea, Nicole.
+128539	~sl:0.52:1.3~Come on.
+128540	~t~In Spanish: They got in the office!
+128541	We going? Let's go!
+128542	Count the seats, Jay. This is too small.
+128543	She works for Polilla Negra.
+128544	~sl:0:2.57~Fuck. Do you know who you just shot up?~sl:0.2~You have any conception of what you just did?
+128545	~t~In Spanish: The car! The car! He's taking her!
+128546	~sl:0:2.28~Ah, this is a nice neighborhood...~sl:0.49~What you doing in it?
+128547	~t~In Spanish: Don't let them take her!
+128548	Hey, we shouldn't be hanging around.
+128549	Don't worry. Andrea said she wants out, right?
+128550	~t~~sl:0:3.23~ In Spanish: And this shit better be figured out by the time I get there,~sl:0.27:4.03~ In Spanish: or else I'm gonna figure it out and you ain't gonna like it.~sl:0.39~ In Spanish: Yeah? Okay.
+128551	~t~In Spanish: Don't fuck it up!
+128552	Yeah... we know all about the cartel, Nicole.
+128553	~t~In Spanish: She's smart if she is.
+128554	If you wanna leave, I mean...
+128555	~sl:0.02:3.18~My bosses, they're friends with anyone who matters.~sl:0.17:2.61~They stay in the background and contribute generously,~sl:0.12~know what I'm saying?
+128556	Yeah, that sounds great.
+128557	Look out! More of these guys coming in!
+128558	~t~In Spanish: Motherfucker, the engineer can't leave this place!
+128559	Ugh, this is a fuckin' mess!
+128560	Okay, pull up here.
+128561	Okay. Let's go see where little miss safe designer's at, huh?
+128562	~t~In Spanish: She has the engineer!
+128563	I can't find her.
+128564	~t~In Spanish: Everybody alert! The engineer doesn't leave this place.
+128565	~t~In Spanish: Is she dead?
+128566	We were sent to pick your ass up, okay?
+128567	Where is she? Let's find her.
+128568	Uh, hang on. Fuck.
+128569	C'mon, you getting her? We gotta go.
+128570	Hey, relax.
+128571	Wanna find out?
+128572	Yeah, we got lucky.
+128573	Ah, she's fine...
+128574	What's going on? We got to get the package.
+128575	Eh, I'm sure he's got it figured out.
+128576	What's happening? Why are we stopping?
+128577	C'mon, I don't see anyone.
+128578	Yo, c'mere. Let's go.
+128579	She's not a fighter.
+128580	Yo, someone's gonna see us, let's go!
+128581	Almost clear.
+128582	You were just...
+128583	~sl:0:2.89~All their cash, held up in one spot?~sl:0.8~They've been putting it all in a nice big pile for us.
+128584	Don't be fuckin' jinxing shit, Lu.
+128585	~t~In Spanish: Fucking shoot, he's taking her!
+128586	~t~~sl:0:1.9~In Spanish: Hear they got another delay on site.~sl:0.13~In Spanish: Think she's doing it on purpose?
+128587	"Package?" You done this before, huh?
+128588	that's how we know.
+128589	You fuck with them, you're fucked!
+128590	Yeah, why's that?
+128591	~sl:0:2.63~I think the smart thing for him to do right now,~sl:0.05:2.66~is to stitch us up, sell that drive himself,~sl:0.17~and find himself two fresh operators.
+128592	~t~In Spanish: Goddammit, shoot to kill!
+128593	Only one thing to do...
+128594	C'mon, stop messin' around.
+128595	Okay, to Raul's. Let's go.
+128596	~t~In Spanish: The lady can't leave, no matter what.
+128597	Wh- What, wait, hold on. What is this?
+128598	Not in here.
+128599	Look, you're not safe here.
+128600	Slow down.
+128601	~sl:0:1.62~Okay, and what?~sl:0.14~Just say, "Hey girl, nice to meet you. Now let's get the fuck out of here!"
+128602	Shit... someone made the call! They got back up!
+128603	Pick it up a little, they're gonna see us.
+128604	You just standing there?
+128605	I'm here to get you out, so, we gotta go. Come on.
+128606	Ah, shit. Go time! They know what's up.
+128607	~t~In Spanish: The poor thing.
+128608	Not enough seats, Lu.
+128609	Keep going, let's roll past her house.
+128610	W-what the fuck is this? You change your mind?
+128611	She's in the house, right? Let's go.
+128612	Hey... slow down.
+128613	Not enough seats! There's three of us!
+128614	Drive past the house real slow, let's see what we're dealing with.
+128615	What up? What's the hold up?
+128616	Yo, where this girl go?
+128617	Okay... let's check the house?
+128618	~t~In Spanish: Hey! We got company!
+128619	~t~In Spanish: Shoot everything that moves.
+128620	~t~In Spanish: Backup, to the office, run!
+128621	You got her?
+128622	You think you're real tough, huh?
+128623	~sl:0:1.54~Alright, I'm with you.~sl:0.65~She gotta be in that house, though.
+128624	Almost there. You doing alright?
+128625	C'mon, let's find her quick. We made a lot of noise back there.
+128626	~t~In Spanish: The bitch is taking her, fucking kill her!
+128627	Well, so much for doing this quiet!
+128628	Huh, a couple of guards out front.
+128629	Nicole, Lucia. Lucia, Nicole.
+128630	Think you should go in. She might react better to a woman.
+128631	Yo! Relax, girl.
+128632	~t~In Spanish: This bitch came to take the other bitch!
+128633	~t~In Spanish: Okay, but if the boss comes by, you jump up.
+128634	once you're done with your last job for them.
+128635	~sl:0:2.94~We just got make ourselves indispensable. Easy as that.~sl:0.54~I don't wanna sit on this forever, Lu.
+128636	Yo, pick one!
+128637	Hard day's work... standing around, doing absolutely fuckin' nothing.
+128638	Just hurry up.
+128639	~tone~ [nervous laugh] ~tone~I can leave, right? Is that? Yeah.
+128640	Alright. Let's go, Lu.
+128641	I like breathing.
+128642	Get that outta your system?
+128643	Oh, shit! What the hell, Lu?
+128644	You've been skimming money from Sinfrontera,
+128645	What? Who the fuck are you?
+128646	Run along, before you find yourself some trouble.
+128647	~t~In Spanish: Looks nice. You think it's real?
+128648	Nice, we're not looking for a firefight.
+128649	~t~In Spanish: He has her in the trunk!
+128650	Shit... they got eyes on our ride. We gotta find something else.
+128651	She too heavy for you?
+128652	I'll watch the door. Go get her.
+128653	~t~In Spanish: When's that meeting with Monterossa and the Guardia?
+128654	Hey. I'm a friend of Nicole's, she in?
+128655	~t~In Spanish: Shoot to kill, she can't leave the house!
+128656	Keep moving, cruise right past her house.
+128657	Alright, on you.
+128658	So what happened in there? You scare her?
+128659	Watch the windows.
+128660	Ah, shit. Is that-
+128661	Alright, let's check the house.
+128662	Yo, we shouldn't be hanging out.
+128663	~sl:0:1.27~Fuck!
+128664	Okay, can we just get to the place?
+128665	and stashing it in a dummy account.
+128666	Alright. Almost out of here.
+128667	Great! Then you're stupid.
+128668	~t~In Spanish: Shit, he can't take her!
+128669	Guess we're blown.
+128670	Lu, got a ride right here.
+128671	Alright. Alright, I'm following you.
+128672	~t~In Spanish: They're taking the engineer!
+128673	Okay, let's get there.
+128674	You were in danger, we got you out. Simple as that.
+128675	Besides, even if I wanted to help you,
+128676	~t~In Spanish: Goddammit. She passed out?
+128677	~t~In Spanish: Backups in the office. Now!
+128678	~t~In Spanish: Girl's so funny.
+128679	Might be a long wait.
+128680	~t~In Spanish: Intruder! He's after the engineer!
+128681	~t~In Spanish: Nah, nah, we can't both sit down. It's a bad look.
+128682	Thanks, but, uh...
+128683	Just take a seat.
+128684	Sinfrontera National Bank vault.
+128685	We gonna recon the house? C'mon.
+128686	~t~In Spanish: They have her in the trunk!
+128687	~t~~sl:0:2.23~In Spanish: I think it's my turn to sit in a minute.~sl:1.11~In Spanish: I get that stiff lower back.
+128688	Hardware.~n~~m~Okay.
+128689	~t~~sl:4.97~In Spanish: What you doing?
+128690	Where you going? We gotta find her!
+128691	Yup, they know what's up. Alright, let's get the fuck out of here.
+128692	C'mon, in the car.
+128693	Yeah, better get out of here before someone comes lookin' though.
+128694	~t~In Spanish: Shoot, goddammit.
+128695	Not enough seats.
+128696	~t~In Spanish: Shit, he's taking her in his trunk!
+128697	This girl's real loud. Surprised no one heard her.
+128698	I count one more!
+128699	Don't fuck with the guard. C'mon.
+128700	I got this. Don't worry.
+128701	Let's go, in the car!
+128702	Can't imagine it'll be quick, but...
+128703	Okay, you earned this.
+128704	I don't see her.
+128705	You're okay, you're okay. Eyes on package.
+128706	Do it quiet.
+128707	Yo, easy, Nicole! I'm here to fuckin' help you, okay?
+128708	I thought we were going?
+128709	~t~In Spanish: That's it, time to learn.
+128710	Yeah, a couple times.
+128711	Sure, yeah, yeah. You wait for that lawyer.
+128712	you can hide real fuckin' good.
+128713	Oh, there she is.
+128714	Why'd you drop her like that?
+128715	okay, I just design the safes.
+128716	~t~In Spanish: Fast, don't let them take her!
+128717	Yeah... this is definitely the wrong way...
+128718	Yo, hurry up. They're gonna be patrolling soon.
+128719	C'mon. We'll try the back.
+128720	Hey, we should get out of here.
+128721	~t~In Spanish: Watch out!
+128722	Hey! Careful with that thing.
+128723	~t~In Spanish: Goddammit, the engineer!
+128724	~t~In Spanish: Eyes on the engineer. This asshole came for her!
+128725	Get in, we're going.
+128726	Jason, Lucia?~n~~m~Yep.
+128727	~t~~sl:3.86:1.54~In Spanish: I'm going to look for something to sit on.
+128728	Look, mami. We can't give you no details, move along.
+128729	Lu, get back here.
+128730	~sl:0:1.91~I'm here to help! Just hang on a sec.~sl:0.32~Let me take care of these guys.
+128731	I'm not saying shit!
+128732	You designed it.
+128733	~t~In Spanish: H-he's putting her in the trunk!
+128734	Round here.
+128735	What you doing? Go get her.
+128736	What's the hold up? Move!
+128737	~t~In Spanish: These Americans are such gossips, man.
+128738	Yeah, I don't know what Raul's thinking.
+128739	I'll text Karim, let him know we're on the way.
+128740	~t~In Spanish: Shoot the tires, the engineer is in the trunk!
+# --- nhom 0xb6bb752c84424fd1 ---
+128741	Oh shit. Don't play a G like that. Come on!
+128742	The joint is empty! C'mon, bruh!
+128743	Platinum tier crash out, bruh, I am done.
+128744	Sorry, bro, I ain't no, uh, informational depository.
+128745	Oh it's like that? Thought you were big money but that ain't no problem.
+128746	On God, bruh! Leave me alone!
+128747	For real type shit.
+128748	I'm invisible... I'm invisible...
+128749	Fuck. Major flop.
+128750	Bruh, I-I get minimum wage, do whatever!
+128751	Y'all need somethin'?
+128752	Oh, damn. Look at this badass.
+128753	We got no cash! We in the 21st century, bruh!
+128754	Be so for real right now, bruh! On God?
+128755	Let a pimp slide?

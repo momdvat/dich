@@ -1,0 +1,235 @@
+# GTA6 VIET HOA | phan final_p0757 | 231 dong | id 430400-430630
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 231 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0757_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+430400	Retrieve the Cellerica Van
+430401	Griffin - Villa Range - Master Challenge
+430402	'68 Classique Stallion modded for the roughest demolition races. Discovered in a garage near Mount Kalaga.
+430403	Basketball Pro
+430404	Hunt this famous animal. Bret mentioned it can be spotted somewhere deep inside Buckskin Swamp.
+430405	Yeah you got it
+430406	JANIYA~n~~n~SERENITY~n~~n~PENELOPE~n~~n~SADIE-MAY~n~~n~DESTINIE~n~~n~VERONICA~n~~n~ANA~n~~n~JEANIE
+430407	V. C. Metro Station
+430408	@Stinkyilliam
+430409	Increase Amount
+430410	Chemicals?
+430411	Common in wetlands across Leonida, the softshell turtle can be recognized by the long nose it uses to breathe underwater. A low-power rifle will put it down clean.
+430412	[blade stabs]
+430413	[♪ uneasy music ♪]
+430414	@Carolina.Duchovny01
+430415	A retro card featuring retired basketball legend Taylor Blanc, a former player for the Liberty City Penetrators.
+430416	~1~ Races
+430417	Control Bridge
+430418	Please refer to your code of conduct agreement before your next shift.
+430419	Charleston Hotel
+430420	Game data cache was invalidated. Affected files will be reinstalled now.
+430421	they were a clone anyway, I could smell it
+430422	Blend Coffee House
+430423	Heat Areas Cleared
+430424	Interstate 97 East
+430425	Facility 4~n~~n~F1 seem erratic. I heard they brought an extraction inside?? Do we not bother with contamination protocol anymore?????~n~~n~Direct order from Burg...~n~~n~ffs~n~This is fucked. Career suicide. No one is working again after this.~n~~n~FIB too busy with Burg, keep quiet and comply. You'll be okay.~n~~n~Idk
+430426	Kinda craving some Pollo Diablo. You down?
+430427	You can carry and access up to two sidearms and two longarms from your loadout ~INPUT_OPEN_WHEEL_MENU~
+430428	Fence
+430429	@NickiKnotts
+430430	La Polilla Negra is Colombia's largest and most dangerous drug cartel. Made up of ex-paramilitaries, they act as major distributors and enforcers in the global drug trafficking network. Leonida is one of their key entry points into the United States.
+430431	Delete image
+430432	Parker and Sons
+430433	Land a ~b~backflip~b~ over Gellhorn International Raceway
+430434	Help the Real Dimez shoot their new music video, starring DWNPLY's car.
+430435	Small, casual restaurant serving Japanese meals and drinks.
+430436	'74 Bravado Youga with a mind-bending custom paint job, found abandoned in Mount Kalaga National Park.
+430437	Buckets 171 - Salton
+430438	Just wanted to say good job getting the Thrax off the island! Now I have to give her a makeover and ship her! Talk soon!
+430439	@LosSantosPounders
+430440	[trunk opens, thuds]
+430441	Kiosk at the Vice Civic Center, good for a cheap bite to eat.
+430442	Pine St
+430443	@Littlemouse39
+430444	Clonin' Keys, Makin' Gs
+430445	Monster
+430446	A silver card featuring Maleek Rivers, a football player for the Vice City Manatees.
+430447	VCIA S. Terminal
+430448	Time Flown
+430449	Grocery List~n~- Concha granulated feed~n~- Frozen Shrimp~n~- Dehydroepiandrosterone~n~- bottle of Gros Poulet (to celebrate success!!!!)~n~- Zombix~n~- Abyzmol~n~- Toilet roll~n~~n~SAFE CODE = DOUBLE SUCCESS
+430450	@BigBootyGroupie
+430451	VC Baby
+430452	You really have no one else to help you, huh?
+430453	ARE YOU FUCKING KIDDING ME DUDE?! YOURE AT THE BUSTY SPANKER WITHOUT ME?!
+430454	[car departs]
+430455	SW 11th St
+430456	The Toss Spot - Decor District
+430457	Pelican Valley Hunting Spot
+430458	The monk parakeet is a small green parrot whose coloration serves as camouflage in leafy environments. Those found in Leonida's southern urban centers are escaped pets, and are highly intelligent.
+430459	DUDE!
+430460	This crumbling radar base houses a sophisticated underground drug lab producing pills.
+430461	Indiscriminate violence will contribute toward a ~b~violent ~BLIP_EMOJI_TEMPERAMENT_02~~b~ criminal profile.
+430462	I'll be at the Frank's Waffles in Vice City. If you are asked for the code, it's 00-00-02. Don't share it with anyone. Node's agents are everywhere.
+430463	Yasmani will only buy these items in person.
+430464	@hollyholidate
+430465	A red base card featuring President Quinn, a villain from Right Wing: America's Hero.
+430466	An abandoned bowling alley at the center of Kolt & Associates' drug dealing operation, where shipments are pressed into pills for distribution. Drugs, cash, and pharmaceuticals are kept on site.
+430467	Mod shop offering a range of custom parts and old-school cosmetics.
+430468	Ever Free
+430469	Mandy's APOC
+430470	Go Home and Sleep
+430471	106~n~~n~You lean back in your extra plush captain's chair and look out onto the vastness of space, the intricate beauty of the universe, the infinite splendor of the unknown, and ask yourself:~n~~n~Which species shall you eradicate next?~n~The Terronytes~n~Turn to 237~n~The Splanids~n~Turn to 245~n~The XXzords~n~Turn to 262
+430472	Oh that's ~BLIP_EMOJI_FIRE~
+430473	[nearby alarm blaring]
+430474	A special pink card featuring Oskar Wolff, a soccer player for Vice City Club de Fútbol.
+430475	Custom Lapwing Mallard with a gleaming silver finish. Found in a hangar at Wild Hog Point.
+430476	Arched street art on the side of a parking garage in Vice Beach.
+430477	Commission
+430478	Pegassi Vitello. Waning Sands in one of the villas off Flamingo Parkway. By Dwindle Wood. Easy pickings ~BLIP_EMOJI_MISCHIEVOUS~
+430479	Currently closed. Search the area for Shirley's rum
+430480	Waxman Island Ferry
+430481	CONVERT
+430482	Attach the ~o~trailer~s~
+430483	Idk man, maybe she's the one
+430484	A small monkey native to Southeast Asia, the rhesus macaque is highly gregarious, and is recognizable by its bright pink face. A few can be found in captivity.
+430485	OK ~BLIP_EMOJI_FACE_KISS~ dont keep ur favorit neighbor waiting ~BLIP_EMOJI_WINK~ XOXO
+430486	@23Puppet32
+430487	Custom Motorcycle
+430488	Blue Hamlet
+430489	Hortigro Hydroponics
+430490	[both exhale]
+430491	Stocky and powerful with a smooth, bullet-like head, pit bulls are found around Leonida, both as domestic pets and employed as guard dogs.
+430492	Mission Blip: Halifax
+430493	@fineshytshow
+430494	~BLIP_AMBIENT_ELECTRIC_SCOOTER~ Rent (~1$~)
+430495	Selfie Circle
+430496	@HatinAssJoe
+430497	You could def be the next Manty. You got the body for it.
+430498	@GhostsandGlory
+430499	NW 17th St - B
+430500	Mission Blip: Vinny
+430501	Micro beauty salon specializing in braids and waves.
+430502	Mount Kalaga Lookout Point
+430503	Follow Donnie's tip and investigate the fishing shacks.
+430504	Unowned vehicles ~BLIP_STYLE_TEMPORARY_VEHICLE~ parked at Jason's house won't be saved.
+430505	Nah that spadefish was cooked and it was gooooood. Got it around here.
+430506	Independent Banks
+430507	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~This viscous brown sludge could be toxic waste threatening the entire ecosystem of the Leonida peninsula. However, it is also possible that the waste is non-toxic, and that the acrid smell is a coincidence. Equally plausible is the theory that the substance is indeed toxic, but not wasteful. Finally, it could be non-toxic and non-wasteful. By the time this entry has finished generating, the Leonida speckled darter—a rare species of ray-finned freshwater fish that only resides in this part of the Grassrivers—will have gone extinct.
+430508	Intimidate staff to get them to back down, or reach the vault undetected for a stealthier approach.
+430509	Lose the cops before regrouping with your partner.
+430510	I'll be frank with you Lucia: if any thieves get a taste of our products, more will come. This is a delicate situation. The van must be returned to our warehouse in Belville ASAP. Do you think you can find it?
+430511	Look out for illegal operations run by Leonida's criminals and gangs. They usually have a lot of valuables for the taking, but locations will be heavily guarded.~n~~n~Plan your approach and come properly equipped. Focus ~INPUT_SPECIAL_ABILITY~ to scope out a location and find opportunities to distract enemies or gain an advantage.~n~~n~Check the ~b~Robberies ~BLIP_INDEX_OPPORTUNITIES~~b~ section of the map index for a list of known operations.~n~~n~~b~Tip:~b~ After you hit an illegal operation, the criminals will disperse for a while before returning.
+430512	You can use the ~b~RydeMe~b~ app ~BLIP_APP_TAXI~ to order a ride.
+430513	Denise
+430514	What's up? You all good? I'm at the Marina.
+430515	@stockyardspeedshop
+430516	Submarine
+430517	A special blue card featuring Ratface, Swallow, and the Diddler in a scene from The Legends of Ratface.
+430518	Food truck near Lake Leonida serving classic Cuban staples.
+430519	@harley_tin
+430520	Play Recording
+430521	@LuisBaton
+430522	Date: 3/11~n~Company: Quickscope~n~Ammo Units: 100~n~Gun Units: 20~n~Status: PAID~n~~n~~n~Date: 4/6~n~Company: Jackson's Firearms~n~Ammo Units: 200~n~Gun Units: 40-~n~Status: PENDING~n~~n~Date: 4/24~n~Company: Blind Moms Against Violence~n~Ammo Units: 100~n~Gun Units: 10~n~Status: PAID~n~~n~Date: 5/13~n~Company: Vice City Gun & Pawn~n~Ammo Units: 200~n~Gun Units: 15~n~Status: PAID~n~~n~~n~Date: 6/2~n~Company: Richardson Hunting Supplies~n~Ammo Units: 240~n~Gun Units: 10~n~Status: PENDING~n~~n~Date: 6/21~n~Company: Quickscope~n~Ammo Units: 200~n~Gun Units: 15~n~Status: PAID~n~~n~~n~Date: ---~n~Company: "VIP"~n~Ammo Units: 500~n~Gun Units: 1~n~Status: PROCESSING
+430523	Mod shops won't service vehicles with advanced trackers ~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~
+430524	Eberstark Inn & Eatery
+430525	Cops really stacking up out here
+430526	Detective desperate for validation from crime boss
+430527	[drill whirring]
+430528	Fire Style
+430529	Laurie's Lounge
+430530	@Powder_Princess73
+430531	AXIS LRX
+430532	Top Fun Drones - Hamlet
+430533	Find the meditation spot by the bank of the Emerald River at Camp Moonflower.
+430534	Slow Down ~1b~
+430535	Ambrosia Grain
+430536	A large wading bird common to coastal regions to the north and wetlands, the wood stork can be recognized by its bald head, and uses its long beak to sweep for prey in shallow waters.
+430537	THE LEGENDS OF RATFACE~n~~n~STAKS~n~~n~DEATH OF SWALLOW
+430538	What you up to? This you rn?
+430539	Easily recognizable by its black stripes and beard-like barbels, the black drum can be found in coastal waters to the north and west.
+430540	Foiled Magazine Newsletter~n~~n~TUNE IN TO OUR MT. CHILIAD LIVESTREAM~n~Live from Mount Chiliad, reporter Stefan Haggard swears he "won't stop livestreaming until something happens".~n~~n~WE ASKED AI TO SOLVE THE RUSSO ASSASSINATION~n~... and the conclusion is MUCH more confusing than you'd think.
+430541	A card featuring Dimitri Petrov, a basketball player for the Liberty City Penetrators.
+430542	~b~Guardia Brothers~b~ trucks are making regular deliveries to this industrial facility in Balsero.
+430543	Griffin - Loop Range - Intermediate Challenge
+430544	Show ~1~ (~2~/~3~)
+430545	Heading out.
+430546	Just got to Moses, see you soon.
+430547	Race around the speedway and cross the finish line as fast as possible.
+430548	[engine turning over]
+430549	Tropical storm
+430550	Rainbow Poodle
+430551	Find the drug stash.
+430552	One Step at a Time...
+430553	Navigation Experience
+430554	A circuit race around the oval's edge.
+430555	US-82 - A
+430556	Golden Data Harvesting~n~~n~Dear Nancy,~n~~n~We are very sorry to tell you that we cannot accept your request for greater financial assistance than your contract.~n~~n~Your work in Leonida is very valuable and provides much wisdom for us in our future market, but your current salary is also very important, and your output has been decreasing.~n~~n~That is why we are directing all our efforts towards this work, and all future payments will be terminated.~n~~n~Can our agents discuss this further? Are you still in Moreau?
+430557	You got some cleanin to do
+430558	[music continues on stereo]
+430559	@0sc4r
+430560	You discovered a ~2~ location.
+430561	[vans approach]
+430562	The Grain of Truth
+430563	Bear Hollow Dr
+430564	Got news. Hit the 1 mil mark. All saved up.
+430565	Pull down ~INPUT_MINIGAME_FISHING_RIGHT_AXIS_DOWN_ONLY~ to reel in the fish while it's tired.
+430566	Check your spot in Ambrosia.
+430567	Nothing ~BLIP_EMOJI_SILLY~
+430568	I'm ok, won't be long. Keep resting.
+430569	Spawns a Lapwing Mallard.~n~~n~~b~To unlock:~b~ Complete 5 vehicle challenges.
+430570	Peter
+430571	I should've known you were up to something stupid. Give me what you took. Erjon turned on the emergency locks. You two aren't going anywhere.
+430572	@popammollyy_lc
+430573	Adjusts the weather conditions.~n~~n~~b~To unlock:~b~ Reveal the entire map.
+430574	Just tried. No answer. Left a message asking for a call back.
+430575	Call Nate
+430576	Wait for the bus to arrive. Your ticket is valid for 24 hours.
+430577	Pitcher Rd
+430578	@RainbowRipple
+430579	Strange Noises
+430580	@LeonidaCryptids
+430581	Complete Without Using Uplink Chambers
+430582	Empty Battery
+430583	I shook 'em haha. What's the plan now? We meetin up?
+430584	Scope out the airport while posing as a worker and help Karim access the network.
+430585	Effigy Search Area
+430586	Mutated Mottled Duck
+430587	@RadicalRelief
+430588	How about an old school Mamba?
+430589	Wanted to look into something. Will head back after
+430590	A red base card featuring Immigrantasma, a villain from Right Wing: America's Hero.
+430591	Rustic convenience store at a gas station, selling snacks, drinks, and smokes.
+430592	Famed for its bizarre appearance and potentially lethal sting, the Portuguese man o' war can be spotted floating on the ocean surface from the southeast to the northwest. To be avoided.
+430593	Mute
+430594	@LemmeTouch342
+430595	An abandoned research outpost in Pelican Valley. Explore the area.
+430596	Deep Roots
+430597	@eliz_beliz_44
+430598	Victor's Autocare
+430599	Randy wants the Invetero Coquette D10 stolen from the Venezuelans operating on Waxman Island.
+430600	Gang temporarily disbanded
+430601	Jupiter Rd
+430602	Feet Thirst~n~~n~PREMIUM SUBSCRIPTION NEWSLETTER~n~~n~Top Content Creators this Week~n~Toeanna (1)~n~Pattys_pedis (2)~n~Lilys_piggies_xoxo (3)~n~Any_soles_a_goal (4)
+430603	Mamacita ~BLIP_EMOJI_GRIMACING~
+430604	Brute Police Riot
+430605	Get changed at the apartment, then catch up with Brian and Lori at the Effluvia rooftop bar.
+430606	Griffin - 3-Point Range - Beginner Challenge
+430607	Pelican Ln
+430608	A purple base card featuring Illuminaughty, a villain from The Legends of Ratface.
+430609	@User0382353259702357023
+430610	Rimini Mall
+430611	Children of Wizard Wang
+430612	Finnley
+430613	@LeftyBell068
+430614	you got some balls parking your car round here
+430615	Debbie
+430616	Tides Bar
+430617	Larger than many other duck species in Leonida, the American Pekin duck can be identified by its robust build, white feathers, and long bill. It can be sighted on farms around the region.
+430618	RON Stop'N'Snack - Salton
+430619	Tallaloko Amphitheater
+430620	Vetiver Minimarket Deli
+430621	Use ~INPUT_MINIGAME_FISHING_LEFT_AXIS_X~ to control the fish while it's struggling.
+430622	3-Point - Intermediate
+430623	South Ambrosia Broken Bridge
+430624	Seagull
+430625	@Mariia_27
+430626	A silver legacy card featuring Vanessa, one of the dancers at the Jack of Hearts.
+430627	@BraverThanUrDad
+430628	Hole 16
+430629	Buckingham Maverick with a one-off livery, awarded for completing under the bridge stunts.
+430630	Leonida Customs has a Futo locked up in a storage unit on the south side of Draper Island, right by the train tracks. Gotta be something special about it if they got customs interested. That kind of heat ain't nothing I can get close to though. That's all you.

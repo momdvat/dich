@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan final_p0394 | 350 dong | id 333004-333353
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0394_ban_dich.tsv
+# --- nhom 0x78e15e94a3da6455 ---
+333004	Tamarro Racer
+333005	K.G Speed Chonki-Dori Rims
+333006	Street 3 Spoke
+333007	Track Wing
+333008	Rounded Muscle Rims
+333009	Floszen Long
+333010	Einstück 19 1
+333011	V Stripe
+333012	Drum Seats
+333013	Slammed Lowrider Setup
+333014	Speedlane 2
+333015	Speedlane
+333016	Gloriana State Motto
+333017	Roll Cage
+333018	Generic Diffuser
+333019	Mesa Mountaineer 1
+333020	Street Raider
+333021	Neon Custom 1
+333022	JS Retro Racer
+333023	Armory Green Inverted
+333024	Leonida State College White
+333025	Two-Tone Basic 2
+333026	Retro 10~case_lower~s~case_end~ Rims
+333027	Roadlines
+333028	Grease
+333029	Two Tone Lines 2
+333030	Tempodrache
+333031	Prototype 9 Lives 1
+333032	Kyle's Mallard
+333033	Off-Road Skid Plate
+333034	Zig Zag Outline 1
+333035	USAce Custom Wheels
+333036	Biker Flames 3
+333037	Marker Pen
+333038	Donk Skinny Spokes
+333039	Forgbilt Domed Turbofan Rims
+333040	Kapow! 3
+333041	Bolted Uni Spoke Wheel
+333042	Strictly Half Tone 1
+333043	90~case_lower~s~case_end~ Snowflake Rims
+333044	Dice Shifter Head
+333045	Data-Miner
+333046	Sliders Special
+333047	Declasse High Voltage Scruffy 3
+333048	A winch with a steel hook and cable used for ATM jobs.
+333049	Small Pushout Rims
+333050	Vectre Street Racer 1
+333051	Retro Steelies
+333052	Sizing: 10
+333053	Bolted Roof Rack
+333054	Square Exhaust
+333055	Forgbilt Deep Snowflake Rims
+333056	Pro Track Racer 28
+333057	Large Profile Skirts
+333058	Rear Lick
+333059	Off-Road Build - Standard
+333060	Slick Reinhart Drag Tires
+333061	60% Black
+333062	White LEDs
+333063	Laced Up Tri-Wing
+333064	Blue flame
+333065	Full Black, Body Color Head and Bolts
+333066	Sakiyama Dished Eights
+333067	Roadline Panel 2
+333068	Doodles 'N' Doodles
+333069	Minimal Stripe
+333070	Ornate Gothique 3
+333071	Binja Sponsor Race Track Pro
+333072	Space Disco
+333073	SOB Bolted Track Turbofan Rims
+333074	Light Smoke
+333075	Stuntsman 2
+333076	Domed Rims
+333077	Retro build with a custom paint job and interior, and a modded engine.
+333078	Dinka Sports Racer 2
+333079	Dr Sheehan's Airboat
+333080	Trail Skid Plate
+333081	CSI Anime Special Edition 1
+333082	Muscle 3 Spoke
+333083	Bareback Cypher
+333084	Hot Rod Flames
+333085	Celebration Caddy
+333086	Crème Brûlée
+333087	Cosmo 2
+333088	Custom Lowrider 3 Spoke
+333089	Spikes Red
+333090	Spacecraft
+333091	Yesteryear Boomazoom
+333092	Muddy Skull Yard
+333093	Starstruck 1
+333094	Violet
+333095	Painted
+333096	Rugged Bush Trekker 1
+333097	Single Wheelie Bar
+333098	Two Tone Flame 1
+333099	Shocker
+333100	Track Marks Small Spoke Fives
+333101	Queen Bee Paragon
+333102	Two-Faced 1
+333103	A/C Stripe White
+333104	Crocodile
+333105	Simple Stripe 1
+333106	Heath Alpha Racer
+333107	Purple Haze Fade Reverse
+333108	Hot Rod Flames Purple
+333109	Royal Ribbons 1
+333110	Track racing build with a custom paint job and performance tuning.
+333111	Truck Bed with Storage Enabled
+333112	Vapid 90~case_lower~s~case_end~ Sport Rims
+333113	Stadium Exit Pipes
+333114	Single Curved Winged Skirts
+333115	Retro Racer 1
+333116	Retro Stripes Dark Orange
+333117	Front 40%  Back 70%
+333118	Rideout Customs Small
+333119	Cutout Split Fives
+333120	Memento Mori
+333121	Experimental 2
+333122	Hawx Dirt Racer 2
+333123	Seaspray Emerus
+333124	Rhino
+333125	Multi-Dimensional 2
+333126	Double Square Side Exhausts
+333127	Split Spoke Rims
+333128	Body Splitter
+333129	Custom Off-Road Plate Position
+333130	Curved Retro Roof Rack
+333131	Dynamic Fill
+333132	Extended Flat Spoiler
+333133	Beer Monster Marshall
+333134	Gloss Black
+333135	Biker's Stripe
+333136	Zeitgeist Racer 2
+333137	Ziggy Lines Purple 1
+333138	Verus Sports
+333139	Flagship Stripe
+333140	Aztec
+333141	Forgbilt Racer 2
+333142	OG Chicano 1
+333143	Vintage Flames Purple
+333144	90% Black Tint
+333145	18K Turned Gold
+333146	Rugged Windshield
+333147	Savage
+333148	Aero 10~case_lower~s~case_end~ Sport Rims
+333149	Jagged Tracks
+333150	Capped Roof Bars
+333151	Orange Sunstrip
+333152	Trunk Mounted Wing
+333153	5% Black
+333154	Lead
+333155	Lucky Clover 2
+333156	Raptorade Sponsorship
+333157	Retro Stripe Gray
+333158	Rimd Super Racer 2
+333159	OilU Racer 1
+333160	Rebel Rims Telephone Steelie
+333161	Trimlines 2
+333162	Winch
+333163	Dynamic Twist 2
+333164	Turbo Lines 3
+333165	Winged Double Canards
+333166	Half Fill Inverted Chrome
+333167	Transmission Upgrade Level 3
+333168	Twin Silencers
+333169	Declasse High Voltage 2
+333170	Zenshin Blade
+333171	Titani Italiani
+333172	Chavos XS Sports Racer
+333173	Smoothed Forks
+333174	Cross-Dyed Striped Tiger
+333175	Sunshine
+333176	Shift Lines 5
+333177	Vectre Street Racer 3
+333178	Lava
+333179	Concave Double the Spokes'
+333180	Aquamarine Fade
+333181	Chicano Nouveau 2
+333182	Intense
+333183	Racing Build - Advanced
+333184	Retro Lines
+333185	Cycle Chain Plate Frame
+333186	Dual Exit Oval Exhausts
+333187	Classic Panniers
+333188	Futurist Stripes 4
+333189	Astron Sports Edition 1
+333190	Fractal 10~case_lower~s~case_end~ Sport Rims
+333191	American Explorer
+333192	Terrain Trekker Bergkante Edition
+333193	Cross Spoke Rims
+333194	RS Sports
+333195	Gellhorn Raceway Pro Italia
+333196	Lava Flames
+333197	Rugged Classics
+333198	NEDS Road Monster
+333199	Bogskimmer Sea Sparrow
+333200	Retro Outline Gray
+333201	Lozspeed Deep Fangs
+333202	Stripped Hood
+333203	Flame Lick
+333204	Lucky Clover
+333205	Tri-Stripes 1
+333206	Black, Rim Color Accent
+333207	Redline IV
+333208	Penaud
+333209	Streamlines 1
+333210	Aggressive Drag Wing
+333211	Retro Top Fill Blue
+333212	Dazzle Vortex
+333213	Low Plate Mount
+333214	Dirty Devil 2
+333215	Turbo Drafter 3
+333216	Alternate Donk Snowflake Spokes
+333217	Dual Extra Small Lightbars
+333218	Cultist Nightblade
+333219	Hellraiser Avarus
+333220	Cellerica Shamal
+333221	Inset Twisted Donk Rims
+333222	Mystery Paint Job
+333223	Ball-Tipped Aerial
+333224	Carbon Wrapped Infinity Exhaust
+333225	Crossed Muscle 4 Spoke
+333226	Paragon Dual 1
+333227	Rear Stripe
+333228	Lowrider Classic Violet
+333229	Modern Bumper
+333230	Gasoline
+333231	Pink flame
+333232	Lowrider Classic
+333233	Cosmo 1
+333234	Capped Cutout Classics
+333235	Lady Sheriff
+333236	Modern Piped Roof Rack
+333237	Sixties Classic Stripes
+333238	TORQ Hairpin Rims
+333239	Hadlow Palmer Racer
+333240	Curved Winged Splitter
+333241	Claw-Marked Rimmers Sponsor 1
+333242	Cyberlines 4
+333243	Piped Roof Rack
+333244	Classic Chopper Forks
+333245	Weight Savers
+333246	Sakiyama Endo V1 Rims
+333247	Sakiyama Split Spoke Rims
+333248	Mandarin
+333249	Muscle Build - Advanced
+333250	Showstar Mono
+333251	Trippin' Picador
+333252	Arrow Stripe Blue
+333253	Warm Halogen bulbs
+333254	Etched Multispoke Donk Rims
+333255	Gloriana Dolphin White
+333256	Adjustable Diffuser
+333257	Atomic Retro Racer 1
+333258	Classic Two Tone Lower
+333259	Mesa Mountaineer 2
+333260	Retro Stripe Yellow
+333261	Large Twill Weave Gloss Carbon
+333262	Carbon Inset Hood
+333263	Muscle build with a custom paint job and interior, and general tuning.
+333264	Eddaje Racer Sponsor
+333265	Tangy
+333266	Artist D*Face
+333267	Top Fill Classic
+333268	Lectro Bolts 2
+333269	Tribal Flames Hot Inverted
+333270	Dolla' Plate Frame
+333271	Extended Blast Pipes
+333272	Aphid Panel
+333273	Coquette Striker 3
+333274	Freetrail Geographic 1
+333275	Modern Side Steps
+333276	Velocitec Two Tone 1
+333277	Survivor Riata
+333278	Pink Tint
+333279	Takio Sponsorship
+333280	Fukaru Standard Tires
+333281	Armory Green
+333282	Comic Book 2
+333283	Principe Flagship 1
+333284	Oblique Muffler Exhaust
+333285	Bright Bulb Foglights X2
+333286	Candy Apple
+333287	CPR Anime Super-Racer 1
+333288	Contender Mono 3
+333289	Kapow! 2
+333290	Red Baldur
+333291	Einstück 19 2
+333292	Chrome
+333293	Maibatsu 90~case_lower~s~case_end~ Sport Rims
+333294	Coal Roll
+333295	Zenshin Pro Racer 3
+333296	Galvanized Black
+333297	Ice
+333298	Pill Shaped Filter
+333299	K.G Speed
+333300	Contender Splash
+333301	X-Strokes 2
+333302	Turbine Classics
+333303	Contemporary Print 1
+333304	Piped Side Steps
+333305	Speed Demon Fill 1
+333306	Crown Tank Cap
+333307	Burnished Alvino
+333308	Speedlines 2
+333309	Half Fill 3
+333310	Sakiyama Multispoke Race Rims
+333311	Phoenix Flagship Blue Inverted
+333312	Small Swivel Spotlights X3
+333313	Classic Muscle Fives
+333314	Dinka Racer
+333315	Rust
+333316	Sill Mounted Roof bars
+333317	Lava Flames Pink
+333318	Street Splatter
+333319	Asymmetric Fill
+333320	Torpedo Shark 2
+333321	Full Black, Body Color Head
+333322	Moire FX
+333323	Inset 10~case_lower~s~case_end~ Classic Five Rims
+333324	Neptune
+333325	TORQ Track Master Rims
+333326	Custom Black and Gold Fins
+333327	Flamer 1
+333328	Tourist Luggage
+333329	Splitter w/ Bolted Winglets
+333330	Small Swivel Spotlights X2
+333331	Dash Lines
+333332	Serpent Sponsorship
+333333	Fukaru Rally Tires
+333334	Vapid Modern Plate Frame
+333335	70% Black
+333336	NVSpeed Staggered Tires
+333337	Declasse High Voltage 1
+333338	Ruff-Weld 4
+333339	Wolfen Sponsor Racer White
+333340	Bolted Steelies
+333341	Futurist Stripes
+333342	True Blue Fade
+333343	Royal Ruby Emerus
+333344	Sultry Red Fade
+333345	Stepped Piped Side Steps
+333346	Prototype 9 Lives 2
+333347	Neon Custom
+333348	Simple Stripe 2
+333349	SOB Multispoke Rims
+333350	Trumpets
+333351	Pincer 10~case_lower~s~case_end~ Sport Rims
+333352	Medium Stub Silencer
+333353	Red Hawx

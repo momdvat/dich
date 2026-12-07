@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0123 | 350 dong | id 41721-42070
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0123_ban_dich.tsv
+# --- nhom 0x99bdfc7339dbed5e ---
+41721	Uh. You see this place, right?
+41722	It's gonna be okay. I got a good feeling about this.
+41723	Come and fucking get me!
+41724	You wanna drive?
+41725	You ever race that thing?
+41726	I get it. I don't like small talk either. I'll settle for all your money.
+41727	Hey. We're trying to keep a low profile here.
+41728	Hey, all good, okay?
+41729	That not go how you thought?
+41730	~sl:0:0.73~Okay.~sl:1.02~I'm out of here.
+41731	Shit, tac team's on site.
+41732	That a menthol?
+41733	Let it go, chief.
+41734	Gonna give you one chance, what's the code?
+41735	Yeah, I look bad. But you're about to look a whole lot worse...
+41736	You need more than coffee.
+41737	My bad, just being friendly.
+41738	What are you talking about?
+41739	Straight ahead!
+41740	You're good. Just, just follow through.
+41741	Could go for some chips actually.
+41742	Hey. Kinda smells off around here, right?
+41743	Gonna go stretch my legs...
+41744	I want cash, valuables, whatever you got.
+41745	Shit, look at you.
+41746	Better be worth something. Guess we'll find out.
+41747	Ah just fuck off.
+41748	Ready to go? C'mon.
+41749	Plenty more where that came from...
+41750	Well maybe stay at home if you don't like talking to people.
+41751	Always, babe. Always.
+41752	Oh come on. That's it?
+41753	Loving this down time...
+41754	Okay. 'Scuse me while I have nothing to do with you.
+41755	We're good. We're chill.
+41756	Digging the sunburn. Vey red.
+41757	This takes forever, huh?
+41758	Look at you, that should be illegal.
+41759	She's gonna be givin' him pep talks all night.
+41760	They're not ready, bro!
+41761	They make a good cup of coffee, right?
+41762	Okay, okay, take it easy.
+41763	Yeah, you should break up.
+41764	Hey, I'm usually a chill guy.
+41765	Other building, go!
+41766	It was just a "hi", you don't have to get weird.
+41767	Oh hey, tough guy.
+41768	You call that a run?
+41769	You wanna fuck off? Then fuck off!
+41770	Shit even your trunks look expensive...
+41771	Come on, what the fuck?
+41772	Lu, we gotta get her back to Raul's.
+41773	Whoa, what's all that?
+41774	Hm. Wanna check that out?
+41775	No more chances.
+41776	I'll be right there!
+41777	Time you were somewhere else, bro.
+41778	Hey, most guys would shoot you for that!
+41779	You pussies look like you wanna give it another shot.
+41780	I'm leaving, put it away.
+41781	Sup, guys?
+41782	Got a spike strip up there!
+41783	Was doin pretty good before you showed up.
+41784	Okay, yeah, me too.
+41785	Whatever, just leave.
+41786	Ship shape.
+41787	Hey, you do you, but I'm gonna go...
+41788	Yo. Can you turn around for me?
+41789	Eh, sue me.
+41790	Oof. Thanks.
+41791	My bad, forgot.
+41792	Lu, let's head inside. Now.
+41793	Just fuck off already!
+41794	Find us something nice. I got the door.
+41795	Yeah that ride home's gonna suck.
+41796	Was gonna say the same thing. See you later on.
+41797	Grab the good shit.
+41798	Glad to hear it, see you around.
+41799	My guy, doin' the grandkids proud?
+41800	Sorry, what?
+41801	You got time for us?
+41802	They're gone.
+41803	Mow 'em down, Lu!
+41804	Yeah, go home. Take a nap or something.
+41805	You missed your cue to fuck off.
+41806	Can I buy you a drink? Been a while.
+41807	You hear a train?
+41808	Get that gun out of my face!
+41809	Don't move a muscle.
+41810	Okay, I'll see you back at the apartment.
+41811	Well, you just put a smile on my face.
+41812	Hey, those are pretty cool sneakers.
+41813	You read my mind!
+41814	Sure. What you thinkin'?
+41815	Cops, right? Eh, nothin' to worry about...
+41816	Whoa, you look badass, Lu.
+41817	Oh, hot in here!
+41818	Hey. I think we did the world a favor.
+41819	That's not gonna fly.
+41820	Yeah, sooner the better.
+41821	We gotta lose that chopper, now!
+41822	Hey well, keep doin' what you do, bro.
+41823	Okay. I deserve that.
+41824	Great job of deescalating this, guys!
+41825	Hey, hell of a story, guys.
+41826	You should change your hat, babe...
+41827	What? You need a reality check too?
+41828	Roof's gotta be down today, right?
+41829	What's wrong? Do you need medical attention?
+41830	Sure I can.
+41831	You don't gotta go, I'm good with you.
+41832	Park here!
+41833	It's cool, I like playing from behind.
+41834	Yo, what's goin' on.
+41835	We're good yeah. Been havin' fun.
+41836	Nah it's easy.
+41837	Yeah, I just wanted you to shut up.
+41838	Okay, we're going back for that shit right?
+41839	Hey, which way?
+41840	What's the code? Spit it out!
+41841	Okay, don't let the fuckers keep you down.
+41842	Eesh.
+41843	Nice to meet you! I'm Jason.
+41844	Oh hell yeah. After you.
+41845	Now that, I like....
+41846	Hand over the money, I got plenty more where that came from!
+41847	Okay, okay. I'm goin'.
+41848	C'mon, put the phone away.
+41849	Yeah that was great.
+41850	Down! On the floor! Now!
+41851	Same place next time?
+41852	Sound a lot like a little bitch, man.
+41853	You guys are cooked.
+41854	Hope they can swim!
+41855	Hey, look at you, letting it go...
+41856	Ah fuck em.
+41857	Yeah, I saw that.
+41858	Later, assholes!
+41859	You want a turn?
+41860	Okay... Now you fucked up.
+41861	Shit, I'm out.
+41862	All I was gonna say was... give me your shit.
+41863	Yeah, guess we're paying Boobie back one way or another.
+41864	'Ey, just walk it off, bro.
+41865	What d'you say?
+41866	Did you miss the part where this is mine now?
+41867	Faster or we kill you too!
+41868	C'mon, lose the camera.
+41869	Why're we sittin here?
+41870	Hey, Hector said I could get in here. That cool?
+41871	Can I get some painkillers?
+41872	Planning something?
+41873	I'm still goin'!
+41874	Ooh, I'm scared now...
+41875	Lookin' good, lookin' good!
+41876	Yo! 'Sup, guys?
+41877	Get out of the truck!
+41878	You guys good?
+41879	Did I not say please?
+41880	You standin' on your tippie toes, bro?
+41881	See I'm not so bad, right?
+41882	Turn out those pockets for me, big dog.
+41883	It's okay... It really did.
+41884	We gonna go or what?
+41885	Think I wanna take it easy. Relax a little, you know?
+41886	This thing haul's ass.
+41887	That go over your heads?
+41888	Yeah, okay. Let's not...
+41889	Like, really awful.
+41890	Why the fuck are you in my way?
+41891	Just keep walking, okay?
+41892	Hey, you gave it your best shot.
+41893	I enjoyed that.
+41894	I bet you always got picked first in PE, huh?
+41895	I got it all fuckin over me...
+41896	Alright, we got a little heated, let's just step back, okay?
+41897	Haven't thought about it...
+41898	Yeah, you got it!
+41899	Nice little chunk of change.
+41900	I'll drive!
+41901	You hearin' me here? Fuck off.
+41902	Hey. Careful with her.
+41903	Yeah, I'm going now. Cover me.
+41904	Lady. Go back to the sorority.
+41905	Woops...
+41906	Sup, asshole!
+41907	Fuckin' piece of shit.
+41908	Hey! We're not done here!
+41909	Really blowing this case wide open, aren't you?
+41910	Hey, we're not paying for it.
+41911	It's almost like you don't trust me or something...
+41912	Yeah, maybe next time.
+41913	Yeah! I'm your biggest fan...
+41914	Sorry, bud!
+41915	Yeah! Throw it all!
+41916	You're def channeling the old driver of this thing.
+41917	Yeah, I can handle these guys.
+41918	Oh, sorry, thought you were someone else.
+41919	Runnin' on fumes here, babe...
+41920	This'll be quick if you pay attention.
+41921	Kinda like it out here...
+41922	Sorry you two, can I interrupt?
+41923	Out here not giving a fuck, aren't you?
+41924	Turn around, Lu. Other way.
+41925	They get ya?
+41926	The fuck crawled up your ass, lady?
+41927	Ask somebody to buy you drink.
+41928	Damn, we got into some shit back there.
+41929	Grab the drugs! Hurry up!
+41930	Yo. I'm looking for some Kitty Litter. Know someone?
+41931	Oh my God, dude. Enough.
+41932	This way!
+41933	open the register and you guys can get back to looking busy.
+41934	Dude, enough. She's got it.
+41935	Well she's not wrong.
+41936	Ah fuck off, guys!
+41937	A fanny pack. Are you actively trying not to get laid?
+41938	My bad, just zoned out there for a second.
+41939	Oh, we're putting up numbers today!
+41940	Choke.
+41941	Wow. That was quite a ride.
+41942	Hey. That's a stupid hat.
+41943	You too! Move.
+41944	Heard they use bison meat.
+41945	Roadblock, Lu!
+41946	~sl:0:0.99~Shit...
+41947	Door's gonna blow.
+41948	Fuckin' move! Over there!
+41949	Worth it every time.
+41950	That's it, huh?
+41951	Lady, you think people really wanna see this shit?
+41952	You see DWNPLY's car? There's a lot of money in being a dipshit.
+41953	Hey, you two, lookin' good.
+41954	Come on I didn't mean it!
+41955	I think you're looking for me.
+41956	Right here, asshole!
+41957	~sl:0:2.03~Hey, you from around here?~sl:0~I heard there were some new faces on this block. Weird graffiti popping up, nasty smells.
+41958	Your turn now, right?
+41959	Hey. We're not doin' that.
+41960	Hey, it had a good run, right?
+41961	Think again.
+41962	At least now we know why he was dickin' us around.
+41963	What about our ride?
+41964	Whoa, that dog kinda sucks.
+41965	You two got a sec?
+41966	Can I get an energy shot?
+41967	I could use a drink...
+41968	Yeah probably everyday, babe.
+41969	Hey, fucking move it!
+41970	You think ignoring me will work? You're wrong.
+41971	Yeah, body might get seen there...
+41972	Let's get some clothes.
+41973	What you got?! Hand it over!
+41974	What are you doin', Lu?
+41975	Might wanna talk to your friend.
+41976	Cops did not like that!
+41977	Hey can you two slow down?
+41978	Hold on, lay low for a sec.
+41979	Hey get the ride, Lu.
+41980	How 'bout a private show?
+41981	Lock it up, chicken shit.
+41982	Just don't give a fuck, huh, bro?
+41983	The hell you been? C'mon!
+41984	Pick it up or pull over, asshole!
+41985	Yeah, yeah, you gonna leave or what?
+41986	Chill out, Lu, you're already on thin ice.
+41987	I swear, you've almost gone like purple right now.
+41988	Pissed me off...
+41989	The hell are you wearing, there's no way you work out.
+41990	Still think I'm playin around?
+41991	Careful what you wish for, asshole...
+41992	Go get 'em, brother!
+41993	Probably an easy shift, huh?
+41994	Yeah, they look good, huh?
+41995	~sl:0:0.99~Hey, Lu.
+41996	So. What's the next move?
+41997	Just beat it, lady!
+41998	Ah come on, lady!
+41999	Duck, Lu!
+42000	Don't work yourself up, c'mon...
+42001	Why, what are you gonna do about it?
+42002	All good, man?
+42003	Hey, dickheads.
+42004	Stretch those legs, bro.
+42005	Maybe one day you'll look like a nice piece of leather.
+42006	Nice day to mind your business, don't you think?
+42007	Wanna go somewhere?
+42008	Huh, faster than I thought.
+42009	Okay, you got it.
+42010	I think this is over, lady.
+42011	What's the problem, officer?
+42012	Ah, forgot your keys again?
+42013	Welp, that's sore...
+42014	Sorry, Leonida right-of-passage: give me your shit.
+42015	You take our ride and I'll deal with this one.
+42016	Any second now I'm gonna be done talking.
+42017	Wanna tell your boy this is between us?
+42018	This is why everyone around here hates tourists...
+42019	Hm. Couple goals.
+42020	You got a Sprunk?
+42021	Ugh... Hey don't open the fridge, Lu.
+42022	Pretty sure the cartel runs a spot out this way... Could be worth looking at.
+42023	Let's get it done.
+42024	What are you confused?
+42025	Maybe I don't wanna go, huh?
+42026	You gonna switch off the body cam now, or?
+42027	Ah never mind...
+42028	Hey! The bag!
+42029	You okay? That was pretty hard.
+42030	There's always something in the back.
+42031	Pretty crazy.
+42032	Swap seats with me.
+42033	It's kinda sad.
+42034	Yeah. It's been pretty chill.
+42035	Must be my lucky day...
+42036	Eat shit, guys.
+42037	Nope, watch out. She's serious.
+42038	Whoa, lotta blood. The hell happened to you?
+42039	Alright, you got this.
+42040	Let's go keep it goin!
+42041	Uh you suck. I can tell.
+42042	How's tricks?
+42043	I don't even... Whatever, keep going.
+42044	Hey, I'm not finished with you!
+42045	Yeah, they showed us...
+42046	Sure. I like it.
+42047	Let's get the cops off our ass.
+42048	Hey. Take it easy.
+42049	Yeah, fuck yeah.
+42050	Watch the roof!
+42051	Yeah that was pretty fucked.
+42052	You don't like it, stay home!
+42053	Light her up, Lu!
+42054	Back up, asshole.
+42055	Yeah break's never long enough, right?
+42056	Okay, I'm intrigued.
+42057	Yeah maybe, I'm still settlin' in.
+42058	Whoa... Easy there...
+42059	That's it? Oh you must be runnin' a charity here.
+42060	Your face looks like your neck threw up.
+42061	What's up, stupid?
+42062	Hey, that's a real whack-ass look, you know that?
+42063	Place is locked down.
+42064	Eh. This place is a mess anyway.
+42065	You're getting robbed. Empty your register.
+42066	Wow. You really went all out...
+42067	That's a real fucking job you got there.
+42068	Oh yeah, shaking in my shorts.
+42069	There's always that one friend...
+42070	Could you move that thing?

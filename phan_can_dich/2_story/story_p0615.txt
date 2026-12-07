@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan story_p0615 | 350 dong | id 194429-194778
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0615_ban_dich.tsv
+# --- nhom 0xd49d10388877a5fc ---
+194429	Plea- you must understand how these things proceed! I-
+194430	What are we waitin' for?
+194431	Change of plan. You head up, I'll watch for Evelyn.
+194432	Wait. We gotta find the statue.
+194433	Finders keepers.
+194434	Your piece is very valuable.
+194435	You? What are you doing here? Get out!
+194436	All clear. Let's find our statue.
+194437	~sl:0:3.29~Oh, says this is the desk Napoleon sat at.
+194438	Think I've found our entry point.
+194439	~sl:0:1.52~Seriously, right?~sl:0.72~No statue?
+194440	Anything on the agenda for today?
+194441	Word gets back to the previous owner.
+194442	If not, we know where to find him.
+194443	Just a moment.
+194444	~sl:0:1~Yes?~sl:0.56~Yes?
+194445	Clearly not on me.
+194446	Even the alleys here are fancy.
+194447	Climb up, c'mon!
+194448	~sl:0.58~No alarm? Okay. Here we go.
+194449	~sl:0:3.44~Benedict Halifax? Remember Cathy with that terrible poodle?~sl:0~She had a Benedict Halifax. What, is he dead?
+194450	~sl:0:3.4~Benedict Halifax? Remember Cathy with that terrible poodle?~sl:0~She had a Benedict Halifax. What, is he dead?
+194451	This shit's all just some fancy fuckin' junk.
+194452	I'm holdin' up my end of the deal. Are you?
+194453	~sl:0:1.55~I don't fuckin' know.
+194454	You can get in there, right?
+194455	Lu, are you in?
+194456	Show us what's in the bag.
+194457	You check out the windows. I'll watch for Evelyn.
+194458	That was close.~n~~m~That fucking bitch, talkin' 'bout a "cheap scent".
+194459	This bag, there's no bronze, just my gift from Annabelle.
+194460	Lemme guess, more fake watches.
+194461	You feeling weird vibes in here?
+194462	Hey, Jay. Could you get through that window?
+194463	No late-night snacks, huh?
+194464	What's he doing with these?
+194465	Tell me, when'd you swipe these credit cards?
+194466	~sl:0:3.63~Y'know, I saw this stuffed squirrel at a yard sale, years ago...~sl:0.5~He had a hat and everything...
+194467	Ah, Jesus.
+194468	~sl:0.86~Come back tomorrow, Ruby. I'm not in the mood.
+194469	With his sugar granny.
+194470	If they're Halifax's collection, zero.
+194471	It's that good, huh?
+194472	It is with an associate of mine, alright?
+194473	Hey, look at this!
+194474	Later, not now.
+194475	Lu, come over here!
+194476	Know what? You'll get up there easier than me. You go.
+194477	Where is our statue?
+194478	You think he's running these?
+194479	We gonna go or...?
+194480	Oh, real helpful.
+194481	Man, even the dead birds look judgy.
+194482	Alright, go.
+194483	~sl:0:4.68~This bag, there's no bronze. Just my gift from Annabelle.~sl:0~Oh my, Darling, it is too much.
+194484	Oh! My darling, it is too much.
+194485	~sl:0:2.82~There's only one safe, but it's for sale.
+194486	I'll look out for Evelyn if you wanna check the windows.
+194487	You just thinking hard, or...
+194488	Let's try another room.
+194489	You wanna pick a door?
+194490	Okay. Efficient. Let's move fast.
+194491	Eh... I don't think I can fit through that window. You wanna try?
+194492	So, what happens when we find him?
+194493	It's right there. We don't need a car.
+194494	Uh, you know we can walk, right? It's right there.
+194495	You wanna try this one?
+194496	Jay, the window. C'mon.
+194497	Fingers crossed...
+194498	~sl:0:0.91~Excuse me.~sl:0.08~Archie, sit.
+194499	Wow. Cute dog.
+194500	I think so. Seemed like he worked here, too.
+194501	Hey, open up.
+194502	~sl:0:3.55~What's that, honey? No it was a knock at the door.~sl:0.38:3.63~Oh, always with the accusations.~sl:0.2~I go to Las Venturas one time...
+194503	It's nightmare material.
+194504	This is all highly inappropriate!
+194505	Let's get outta here.~n~~m~My, you are a demanding client, Annabelle.
+194506	~sl:0:1.21~Exactly.~sl:0.27:3.24~Look, if I'm gonna spend a thousand dollars on a fucking chair,~sl:0.01~that shit better be new.
+194507	C'mon. We already got what we need.
+194508	~sl:0.32~I don't fuckin' know. No price tag.
+194509	Meh. I've seen better.
+194510	Yeah, yeah. Let's move on.
+194511	Wait. We should check round back, first.
+194512	Let's wait. He's gonna show up eventually, right?
+194513	~tone~ [snorts] ~tone~What a haircut...
+194514	We good? Okay. Let's find our statue.
+194515	Trust me, I could not be further from “into” it.
+194516	Oh! Ah, fuck it.
+194517	But we're watching you.
+194518	Oh, wow. Look at this place.
+194519	Seems like it.
+194520	There's gotta be a quiet way to do this.
+194521	No, Lu, right. The window's to your right.
+194522	On second thought, I'll keep watch.
+194523	I saw you admiring it.
+194524	Alright. Sweetbay Inn. Let's go.
+194525	He's gotta be here.
+194526	"A very important piece from the Empire period". Right.
+194527	Nice, unlock the door when you're in.
+194528	Hey, I'm going to the hotel. Where are you going?
+194529	We gotta move, c'mon.
+194530	Sorry, we thought you were...
+194531	Process of elimination. We'll find our bronze lady eventually.
+194532	We don't have time to trust you.
+194533	And our statue isn't here?
+194534	Yeah, mint juleps and sex trafficking.
+194535	Halifax must be in that last room.
+194536	~sl:0.44~Ah fuck! Oh, shit. Damn.
+194537	This bag?
+194538	Yeah, and handsome.
+194539	Oh, it's right next door.
+194540	~sl:0.35~Hello, can I-
+194541	This is like, Napoleon's desk?
+194542	You wanna keep looking around?
+194543	Oh! Shit.
+194544	Huh. Nice haircut.
+194545	You fuckin' amateurs, Jesus Christ!
+194546	Yep, I got it.
+194547	Okay, which room next?
+194548	Alright, let's keep going.
+194549	~sl:0:2.69~Well, they need other rich people to know how rich they are~sl:0.01~when they come over for mint juleps.
+194550	Let's try the rooms with lights on first. At least we know someone's home.
+194551	Lu, come back. We're not done.
+194552	We're going the wrong way.
+194553	Mm, think they got hotdogs?
+194554	This is definitely not the way.
+194555	~sl:0.32~Sit, boy, sit! Archie, come now, sit!
+194556	~sl:1.17~“Good” is not the word.
+194557	If we wait too long, she's gonna come back.
+194558	Wait, where's our statue?
+194559	Don't talk to me. I'm lost in this painting.
+194560	Hey, we can sightsee another time.
+194561	~sl:0.72~If it gets me away from this, yes.
+194562	~sl:0.34~Hello, can I-
+194563	He's a fancy dude with an older lady-
+194564	We've gotta back-channel this shit.
+194565	That slippery motherfucker.
+194566	No, I'm looking for a man who's staying here, English guy.
+194567	Whoa. Who buys this shit?
+194568	~sl:0.19~Well, he's not here. Come back to bed!
+194569	This? Oh, this was real big when you were inside.
+194570	We could go in and check?
+194571	Your name isn't Benedict Halifax, is it?
+194572	~sl:0.31~Sit, boy, sit! Archie, come now, sit!
+194573	~sl:0.74:1.1~What?~sl:1.87~Come on.
+194574	Shit, this is not gonna help us find our statue.
+194575	Okay, let's keep looking.
+194576	Statue's gotta be somewhere.
+194577	~sl:2.9~Maybe there's a safe or something?
+194578	These people. They just buy this stuff to show off, huh?
+194579	Great. Big help.
+194580	C'mon, we gotta get to the hotel before he leaves.
+194581	~sl:0.08~What is this?
+194582	What's your plan? Just kick the door in?
+194583	I'll call!
+194584	I don't know. Like this place is haunted as fuck.
+194585	You realize how suspicious we look, right?
+194586	It's safe. Everything is moving swimmingly.
+194587	Hey, come over here.
+194588	~sl:0.07:2.63~I hate to cut you off. But I really am bored with this.~sl:0~Have a great night. Bye-bye.
+194589	'Ey, you think you can fit through that window?
+194590	Pretty sure there were windows around back. Should be able to get in there.
+194591	~sl:0:2.27~Nothing.~tone~ [laughs] ~tone~~sl:0.7~Oh, shit!
+194592	Jay, stop. The window's to your right.
+194593	Oh, yes, I've heard of him. He's staying on the opposite side, thank God.
+194594	Yeah, lot of rich people shit here. Hey, but no alarm.
+194595	~sl:0.83~How Capri of you.
+194596	Well, my little Gloriana plum!
+194597	Just keep your eyes open for our lady.
+194598	There's a lot of money at stake,
+194599	~sl:0.71~Nope. Nothin'. You?
+194600	Yes, it is. Don't question my truth.
+194601	~sl:0:2.84~“Oh, hey, Officer, we're just trying to find a stolen statue.~sl:0.22:4.03~Stolen by us, then stolen by another fucked up English guy.”~sl:0~I don't think they're gonna buy it, Lu.
+194602	When I find that motherfucker...
+194603	~sl:0:1.36~Hey, you seen an English guy?~sl:0.29:2.17~Brown hair, glasses, kinda scrawny.~sl:0.53~Bad teeth. Y'know, English.
+194604	Hey! C'mon. We gotta search the rooms!
+194605	You do the honors.
+194606	Oh! Got it.
+194607	You into this?
+194608	~sl:0.82~It's just not my style.
+194609	~sl:0:2.23~Yeah, it is. Kinda love it.
+194610	Let's not waste time.
+194611	How many of these watches do you think are real?
+194612	You gonna tell me where?
+194613	Talk about shitting where you eat, right?
+194614	but not if we rush things,
+194615	You gonna keep looking for the statue?
+194616	You know, now's not the time for the full tour.
+194617	Hey, come back! There's gotta be a lead on our statue.
+194618	I mean, you do you, but we can do this quietly.
+194619	Benny! I'm getting awful chilly all alone!
+194620	Come on, let's try another door.
+194621	You looking for our statue?
+194622	What room do you wanna check?
+194623	Up those stairs, over the roof, through the window. Easy.
+194624	Wait, we gotta keep looking.
+194625	Haven't seen our lady yet.
+194626	Go on. You got this.
+194627	It's gotta be this one.
+194628	~sl:0:2.24~Yeah it is. Kinda love it.
+194629	You saw her lock the door, right?
+194630	~sl:0.96:2.08~You, uh... you rang?
+# --- nhom 0x4f22e2f1060cefe7 ---
+194631	Huh. We got this one before...
+194632	Nah, Benny told me pranks can't be crimes. It's free speech as long as it slaps.
+194633	Aww yeah. With the elevator and the clown, right?
+194634	Fuck you, you're on scared shit!
+194635	Bro, is this, like, a crime?
+194636	I pack it right every time, the last dude just didn't know what cord to pull! He woke up from the coma anyway, though, it's chill.
+194637	Woohoo! Yeah!
+194638	Pull the fucking cord! We can't get sued again!
+194639	Hm? Oh fuck!
+194640	Don't forget to pull the cord!
+194641	Shit! Shit!!
+194642	Like and subscribe, bitches!
+194643	Did you pack it right this time?
+194644	Man, they got some shit luck.
+194645	No seriously, pull the cord.
+# --- nhom 0x75027a2e1cdd0018 ---
+194646	Umm, 'kay...
+194647	How have you both been?
+194648	You are why I work late...
+194649	Okay, I won't take that personally...
+194650	Can you back up?
+194651	Trust me, Abe's said way worse.
+194652	Hmm, so...
+194653	You good? Can I... help you with anything?
+194654	Hmm, maybe I should report that...
+194655	Wow. Okay...
+194656	Ugh, stop...
+194657	See you soon, I'm sure.
+194658	It's literally my job...
+194659	Idiots everywhere...
+194660	Mr. Gonzales will call you back.
+194661	I hope you're doing well?
+194662	That kills me...
+194663	Listen, if that accountant comes by, you know the drill.
+194664	Hello, you've reached the Lucretia Law Group. How can I help you today?
+194665	Mm, okay, I see why you need an adult to represent you.
+194666	Well, someone's in a bad mood, clearly...
+194667	Before anyone asks anything of me today... No.
+194668	Um, sorry, what were you saying?
+194669	Someone's in trouble...
+194670	How are you today, sir?
+194671	Meetings, more meetings...
+194672	~sl:0:2.13~I don't care how pissy you wanna be about it.~sl:0.03:1.88~Don't crop dust my desk just because~sl:0~I called out your bullshit to management, okay?
+194673	Great, another colorful client...
+194674	Umm, what did you just say to me?
+194675	Ugh, God...
+194676	Okay, I wouldn't do that in front of Abe, though...
+194677	Uh, are you serious?
+194678	It's like talking to my boss...
+194679	Don't ask me again.
+194680	Wow. Excuse you.
+194681	Ugh, not again...
+194682	Ugh. You're in my way...
+194683	Trust me, I've... seen it all...
+194684	I'm not doing that.
+194685	Excuse me, one moment.
+194686	And are the police aware?
+194687	Hello, you've reached- You need to stop calling.
+194688	Oh, gross, no...
+194689	Yes, I-I see.
+194690	Oh, nothing exists outside of these walls, so...
+194691	I wouldn't know.
+194692	Ugh, you'll scuff my shoes...
+194693	Wait. What was I even talking about?
+194694	Sorry, I'm actually not at liberty to share personal details...
+194695	Abe's not gonna like this...
+194696	No, it's just not possible.
+194697	Oh my God, don't...
+# --- nhom 0xc1d5710a0a97d2cb ---
+194698	Hey, babe? I'll pick up your laundry after work, just BuckMe later!
+194699	We're ready!
+194700	Oh! I though you said cu-
+194701	BuckMe. Pay family and friends for anything.
+# --- nhom 0x5c5e4067ea3e38c6 ---
+194702	We're bringing it all down now.
+194703	Joe?
+194704	You guys must be disappointed. Didn't even get to shoot anybody.
+194705	Go ahead. Be a smartass. See where it gets you.
+194706	Negative. We didn't find any cash.
+194707	Dude. Eat a fuckin' donut. Take a nap.
+194708	Wait. What? Here?
+194709	Nothing in there?
+194710	So... you guys get to just stand here for the rest of the night?
+194711	Hey, stop her!
+194712	Maybe we'd have more luck...
+194713	If you're not a resident here, please vacate the area.
+194714	Okay... Search the room!
+194715	The SWAT team don't let you do the fun bit, huh?
+194716	Yup. This fucking building. Tiger. Cage is still up there. One of them Cash City guys. Had it for a fucking pet.
+194717	C'mon. I need to get outta this damn weather...
+194718	Then leave.
+194719	Just a friendly check-in with one of the residents.
+194720	They're Méndez's guys right?
+194721	Hey. When we're done here, you wanna go check out that Status Auto place?
+194722	Yeah. We're better at it than they are.
+194723	It's the job.
+194724	Well, what a let down, huh?
+194725	No stash, I guess...
+194726	Suspect's gone.
+194727	You hear that? They couldn't find the cash...
+194728	Hey, we found what we were looking for. Must have left in a hurry.
+194729	Someone lost their cat. Now mind your business and move along.
+194730	Ma'am, I need you to stay back.
+194731	Shit! He's got the bags!
+194732	Damn... I thought the cops might've missed something...
+194733	Just a house call. Nothing to see here.
+194734	Take it easy, we just wanted a look.
+194735	You know some dude used to keep a tiger on the roof here?
+194736	Yeah I think so.
+194737	Alright, we're set, let's go.
+194738	Funny... Now keep walking.
+194739	Huh. Hear that? They couldn't find the cash up there...
+194740	Yeah they took the money.
+194741	Wait, so it was nothing?
+194742	Back up there, ma'am.
+194743	They're not here!
+194744	Nah man, no need. That's Joe's place.
+194745	Standing around is a core duty of the VCPD. Not that I expect you to understand that.
+194746	Area's secure. SWAT team's in position.
+194747	They're not here.
+194748	The Joe Laurino. You never seen the commercials?
+194749	All units! Trespasser on scene Caledonia Boulevard!
+194750	Community work. It's routine.
+194751	Ma'am, I'm gonna need you to back up.
+194752	Alright, second unit's here!
+194753	This is a warning. Okay? A warning. Do not push it.
+194754	Gonna be a long shift for you guys, huh?
+194755	Quiet comms, quiet comms.
+194756	Back up there, sir.
+194757	Hey, I'm not here to cause trouble.
+194758	Leave the area.
+194759	Relax, we were just curious, that's all.
+194760	Keep talking. I'll shoot you and make it all worth my while.
+194761	Alright, we've got the go-ahead!
+194762	Just move along.
+194763	You didn't make it onto the SWAT team, huh?
+194764	Maybe we shoulda been cops...
+194765	Yeah. Don't ask a cop.
+194766	Alright, clear! Let's move out! Nothing more to see here.
+194767	Okay. What about the money? You get that too?
+194768	We are not clear until I say we're clear.
+194769	Shit! She's got the bags!
+194770	They're in position. Standby for breach.
+194771	Never know. Maybe I'll get to book you...
+194772	Joe? Yeah. Joe'd give his nutsack to bribe someone again. Makes him feel alive.
+194773	I guess not... I thought he was still in federal?
+194774	Hey, you wanna find something at a crime scene...
+194775	C'mon, dude. Aren't you late for your fuckin' nap?
+194776	If you interfere with this crime scene, that's a felony, please give a me a reason...
+194777	Back up, sir.
+194778	Sir, I need you to stay back.

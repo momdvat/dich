@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0594 | 350 dong | id 392594-392943
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0594_ban_dich.tsv
+# --- nhom 0x47c58f17f1788ad0 ---
+392594	Yo, 911? Yeah, I've been assaulted!
+392595	I ain't stunting 'bout you, I'm out...
+392596	You ain't hear me the first time? Don't touch me!
+392597	Yo, fuck this, let's leave...
+392598	Yo, wanna fight or something?
+392599	What're you doing, man, we ain't on that type of time...
+392600	AHH FUCK ARE YOU DOING HERE?
+392601	Shit, where you going, I'm going, too, until you give me the proper apology. You fucked up my day, so I'mma fuck up yours...
+392602	Damn, let's roll, y'all.
+392603	This shit awkward, I'm out...
+392604	A'ight, homie, I'm done with you...
+392605	Ah, my mama gave me that! Pick it up!
+392606	Yeah, okay. Whatever...
+392607	Yeah, thought so, hoe...
+392608	Man, fuck you. 'Bout to cop a new phone, anyway!
+392609	What you just standing there for, weirdo?
+392610	You better leave us alone!
+# --- nhom 0x8502a3c75156c896 ---
+392611	Croaked
+392612	Hold ~INPUT_JUMP~ to charge your hop. Release to jump.
+392613	Find flies to eat
+392614	Return to ~o~Kirk~s~
+392615	~BLIP_STYLE_OBJECTIVE~ Pick Up
+392616	~BLIP_STYLE_OBJECTIVE~ Eat Fly
+392617	Find more flies to eat
+392618	Pick up ~o~Mr. Mangrove~s~
+392619	Find ~o~Kirk~s~
+392620	Search the ~o~area~s~ for Mr. Mangrove
+392621	Tattoo?
+# --- nhom 0x0c74b5c54e5ca771 ---
+392622	You really don't how it works down here, do ya?
+392623	Go find someplace else to moor up...
+392624	'Ey don't be rude, now... C'mere.
+392625	Coo-ee...
+392626	Y'all hear that? Got some tourist tryin' to be sneaky!
+392627	This just sad, man. Go home.
+392628	Get on, 'fore you make me care.
+392629	See, I'm starting to think you don't leave here at all...
+392630	She need breakin' in? Look like she need breakin' in to me...
+392631	'Ey! Up your fuckin' hole!
+392632	Pff, yeah.
+392633	Y'all ain't dressed for here.
+392634	If you ain't gonna listen, you better know how to fuckin' swim.
+392635	Get outta here while I let you.
+392636	Been on 'em for a minute now...
+392637	See, miss, what happens to you out here, that's between you and me...
+392638	Wrong place, cupcake...
+392639	There you go! Scurry on!
+392640	Quit drivin' with your booty!
+392641	Aw, hell, no you don't!
+392642	Oh, now I know you ain't right.
+392643	Man, for real? Turn that thing around.
+392644	How'd y'all lose all of them? Fuck.
+392645	Squeaky clean! Look at 'em!
+392646	Fuck this. We got bigger shit to fry...
+392647	Nah, this is over. I'm saying it's over.
+392648	You smell like shit... Go on wit' ya.
+392649	You, there!
+392650	Y'all came a long way out here to get fucked, huh?
+392651	Stop. Now.
+392652	Lucky I don't eat you for that...
+392653	Uh-uh-uh! Back you go...
+392654	Here you go... right here.
+392655	You just happen to be standin' there! Good a place as any to stand, am I right?
+392656	C'mon, get on with it. We got shit to do.
+392657	Now, this... this is plain disrespectful...
+392658	Well, hello....
+392659	Pff, so?
+392660	Hey! Lock this bitch down!
+392661	Been practicing?
+392662	Y'all! Get the fuck down here!
+392663	Not this time, fucker!
+392664	Moron. Go.
+392665	What, you think you're the shit?
+392666	That's the right answer...
+392667	Y'all! We got a visitor!
+392668	You know, you can still run along if you want...
+392669	Yeah... Maybe I'll see you 'round...
+392670	Ooh, I got her...
+392671	What? Come on, spit it out...
+392672	Hmm. Nah. You're confused... Go on...
+392673	Been better. Been worse.
+392674	But you ain't that smart, huh?
+392675	Hot damn, this a lot of wet pussy, brother.
+392676	Man, put that shit down.
+392677	You know where to find me next time.
+392678	I'm telling you, go.
+392679	Yeah, alright, fuck yourself.
+392680	Well, look at y'all...
+392681	Heh, alright!
+392682	This boy real pretty...
+392683	You ain't ready!
+392684	Fuckin'... where are they?
+392685	Mmm, slower. Your lil' tongue, in your lil' mouth...
+392686	If this is to wipe your booty, do it your damn self.
+392687	Shh... Reckon I hear 'em...
+392688	Y-you know what you askin' for?
+392689	Got enough shit today...
+392690	Woman, I'll get to you.
+392691	Hey. Tourist.
+392692	Hear that, brother? That's the sound of no one knowing where the fuck you are...
+392693	Ain't you bored? Come out!
+392694	Yeah. Shh. On you go.
+392695	Man... Got dumbass brain all over the floor.
+392696	How long you think you gonna last down here?
+392697	Wide open...
+392698	Mmm. This lil' thing is makin' my day...
+392699	I'm not playing this game, fucker...
+392700	What you think? One-seventy? One-seventy five?
+392701	Smart girl. Knew there was a reason I liked ya....
+392702	Ah, jeez, c'mon, just let me...
+392703	Ugh. Go fuck yourself, man!
+392704	Shh, now. Breathe. You're getting all flustered.
+392705	Okay, okay, I know what you're tryin' to do.
+392706	Nah, there's something. There's something...
+392707	Fuck's that about?
+392708	Right here! Got 'em here!
+392709	How's their booty look from there?
+392710	See, I don't see you runnin'. Why is that?
+392711	Please don't listen...
+392712	The hell's this, and what's it doin' here?
+392713	You're in my wilds now, little lady...
+392714	You think I'mma just go away if you shut your eyes?
+392715	Just doing what I said, man! You don't listen!
+392716	Hey. I don't give a shit.
+392717	Cover ground! We'll find 'em...
+392718	On ya go.
+392719	That's it! Oh, you fucked up now!
+392720	Hey, baby! You like smart guys? Right here!
+392721	Look at me good, pussy. Look in these eyes.
+392722	Hey! Yo! New blood!
+392723	You want 'em? Go get!
+392724	Mm-hmm... yeah.
+392725	Huh? You getting me?
+392726	Gonna sink in any second...
+392727	You lookin' for the bachelorette party? Right over here...
+392728	Oh, the cops are gonna fuck you up.
+392729	Next one don't miss!
+392730	Fuck, man, they can't all be stupid.
+392731	You fucked up! You fucked up!
+392732	Yeah, uh, course.
+392733	Man, where you been?
+392734	See, miss, I got an itch down you-know-where. You wanna help me with that?
+392735	Well, now...
+392736	Next time, ain't gon' be a next time!
+392737	Now, you, you're just a bad lil' penny, ain't ya?
+392738	Hey! Turn the fuck around.
+392739	What you think? Weird ass tour group...
+392740	Hey! Shut up, dog, I get it.
+392741	Alright, I'm bored as shit.
+392742	Make you fuckin' puke...
+392743	Shotgun mine if they come back. I need to bust a nut, bad...
+392744	C'mon, get in here, boys!
+392745	Okay, okay, you wanna do something here?
+392746	Heh. Sure wish I thought of that one.
+392747	Ah, fuck, we got a body!
+392748	Man, get that booty over here! You got what you owe me?
+392749	Beg to daddy, bitch! C'mon!
+392750	Welp, I'm already limber. You good to go?
+392751	Get out, we doin this...
+392752	You see the way her lip's twitching? Mmm!
+392753	You wanna keep at this?
+392754	Mmm, you smell like something, boy...
+392755	Uh-huh, yeah? We know your type...
+392756	Hoo! Yeah. Alright.
+392757	Aw, fuck, who ordered the variety pack?
+392758	We ain't doing this.
+392759	Y'all, we talked about this. I can't keep picking up your slack. Get back here!
+392760	The fuck you think this is? Go run along...
+392761	Mmm, looks like you got something to say...
+392762	Okay! Okay... Start steppin'.
+392763	Hey! Hey! Whoa! Hey!
+392764	Anytime you wanna start running, girlie...
+392765	Uh, better be fuckin' good.
+392766	Oh, you just fucked up!
+392767	Turn that booty around, moron.
+392768	Go ahead...
+392769	Fuck! Where is he?
+392770	Now, get outta here.
+392771	Where? Fuckers better bring me back something to eat...
+392772	Got someone comin' in heavy, y'all!
+392773	Psst! Hey! You lookin' for this?
+392774	Ooh, you got some big balls in those lil' pants, don't you?
+392775	Fuck, he got it! He got it!
+392776	Watch your step there...
+392777	You got me, man.
+392778	Tough weather for bein' on the water. Makes me think you're after something...
+392779	Hey, just leave the keys on the dash, we'll take good care of her...
+392780	Now, what d'you think?
+392781	Ah, just havin' some fun, baby. Don't take it personal.
+392782	Oughta skin you! Move!
+392783	Fuck, man! Enough!
+392784	Pff, alright. I see you, baby. I get it.
+392785	Well, looks like we're in the presence of a fuckin' genius.
+392786	Hmm, I don't think I told you to stop...
+392787	She a real problem for you, huh?
+392788	Hey, didn't pin you to be this stupid.
+392789	Ooh, I got you all flustered, don't I?
+392790	Pick that up! An' suck my dick while you're down there...
+392791	Y'all he's gone! No fuckin' point...
+392792	You come down here to prove something, boy?
+392793	You need that?
+392794	You think I give a fuck? Why you even still here?
+392795	Try it. Try... it...
+392796	Uh-uh. If she wanted me to shut up, she'd have said it by now.
+392797	Mmm... I can see what you're thinking here...
+392798	On your mark, compadre....
+392799	Hey this pup learned good!
+392800	Hmm... 'bout to make me change my mind, over here...
+392801	Got a lil' problem here, y'all.
+392802	Oh! Wrong one!
+392803	Oh, yeah, we can do that...
+392804	Brother, this is sad. Get the fuck on home...
+392805	See? My dick look good in your mouth...
+392806	You can see him thinking...
+392807	Man, fuck this. You ain't worth it.
+392808	You too. You too.
+392809	E-co-tourists...
+392810	Y'all! Come look over here!
+392811	Oh, you like 'em thick, you dog! Awoo!
+392812	Hey, you buyin'?
+392813	Where'd the other one go?
+392814	Aw, shit, you brought everyone!
+392815	Get your booties over here, come on!
+392816	I'm done. You?
+392817	How you think this gon' go?
+392818	That what you're doin'? Invitin' me?
+392819	What? What? You gonna try me, or you gonna be a good lil' girl?
+392820	Speak up, now. With ya chest...
+392821	Mami, now this is a white boy, c'mon! You oughta shop around!
+392822	Go ahead. Call 911. Try and tell 'em where you're at...
+392823	Where... the fuck... are they?
+392824	Hey! This your suicide note?
+392825	Wait, you think I'd forget you so soon?
+392826	Heh, lil' lady's tryin' to stay cool...
+392827	Pff, yeah. Fuckin' moron.
+392828	Hey! I thought we were friends! Pff.
+392829	Y'all gon' turn right the fuck around.
+392830	Fuck! This shouldn't happen.
+392831	Ha! Fuck y'all!
+392832	Quit stalling! Fuck 'em up!
+392833	Keep steppin'. That's it...
+392834	Hey! Better fuckin' walk!
+392835	Y'all gonna form a orderly line to get fucked, or what?
+392836	Close your fucking mouth.
+392837	What's that fuckin' toothpick?
+392838	Hey, cut it off!
+392839	You're lucky we just ate! Don't count on that twice!
+392840	He ain't even standin' up for you, baby! Why the fuck d'you live like this?
+392841	Alright, then, I'll fuck you while you're still warm...
+392842	You may think you want this, sweetheart, but you don't...
+392843	Heh, okay. See, was that so hard? Now, run along...
+392844	Swampy lil' cunt...
+392845	You got lucky, fucker! Lucky!
+392846	Lady, lady, lady...
+392847	Ah-ah-ah! Don't you fucking move....
+392848	Breach! Fuckin' breach!
+392849	I'll get you, fucker!
+392850	Choppy tonight, ain't it?
+392851	Get your asses over here, come on!
+392852	See, you stick around, I'mma take that as an invitation...
+392853	Better scurry home, now.
+392854	Just do it, man!
+392855	Heh. Think you better get that GPS checked...
+392856	'Bout as subtle as a goddamn hippo out there!
+392857	Wait, they travel in herds now?
+392858	Yeah. Yeah! What?
+392859	Be seein' you!
+392860	Oh, lady, you gotta be stupid.
+392861	Oh, fuck! Fuck! Watch it!
+392862	What's it now?
+392863	His mouth 'bout to be your problem...
+392864	I'll pull this trigger and get started. Don't even doubt it...
+392865	Fuck, man, yeah.
+392866	Out. Out here! Now!
+392867	Okay, so... the fuck you trying here?
+392868	Get that fuckin' fanboat outta here!
+392869	Just caught some fucker!
+392870	Oh, ho, ho, you hit the wrong vehicle!
+392871	'Ey, wanna get in here?
+392872	That fuckin'- She's gone!
+392873	Yeah, I got something for ya!
+392874	Man, wait your fucking turn.
+392875	Yeah, I'm about done talkin...
+392876	Man, shut your fucking mouth.
+392877	Heh, check in's closed. Beat it.
+392878	Mmm! Jiggle-jiggle, look at that thing! Thank the good lord for Latinas!
+392879	Hey! Don't let that fucker drive off!
+392880	Nah, wasn't a damn thing.
+392881	Alright, come on...
+392882	'Ey! You just fucked up!
+392883	Yo! Who the fuck is all these?
+392884	Pff. Moron.
+392885	Man, shut the fuck up!
+392886	I'm watching you!
+392887	Can I take 'em?
+392888	Quit hangin' around, come on.
+392889	Get her, get her!
+392890	The fuck you doing? Run along home.
+392891	Y'all, wanna give me a fucking hand, here?
+392892	Think faster.
+392893	Aw, you'll come back. I got the good pheromones.
+392894	Did I fuckin' st-st-stutter?
+392895	Tie it all down! If they touch our shit, I swear...
+392896	Okay... Just keep walking. An' don't fuck that up...
+392897	C'mon, let her talk. I wanna see that pretty mouth move.
+392898	Hey! What'd you hear? The fuck'd you hear?
+392899	Take 'em! You want a hand?
+392900	C'mon. You and me. That shit's too hard to watch.
+392901	The fuck'd you get here?
+392902	Not gonna happen this time!
+392903	Where's he always going, man? Shit...
+392904	Brother, you are one lucky son of a bitch. You get to go back where you came from...
+392905	Oh, we could have some fun with you...
+392906	Jesus, fuck! The dog! They got fucking dog!
+392907	She woulda eaten you alive, anyway.
+392908	Oh, y'all gonna wanna see this!
+392909	Wrong place for prey behavior, tellin' ya...
+392910	You stay here, you get fuckin' skinned....
+392911	Hey, dumbass. Shh.
+392912	Nah, see, you got the wrong idea about this. You don't want none of it.
+392913	Hey! Fuck you goin'?
+392914	Fuck, man, I dunno.
+392915	Your face! The look on your face! Shit.
+392916	You drank the swamp water, didn't you?
+392917	Hey, hey... I see it.
+392918	You want this? Here it is!
+392919	One... bitch... at... a time!
+392920	Shit's exhausting, man.
+392921	Yeah! Hey!
+392922	C'mon! I fuckin' hate roads...
+392923	'Ey, what? C'mon...
+392924	Yeah? What's that?
+392925	Go for number two! This one's done.
+392926	Would you shut the fuck up? You was gonna do something you'd have done it...
+392927	The fuck you tryin' to pull?
+392928	Now wait a minute, say that again. I'mma watch you say it.
+392929	Real subtle, amigo.
+392930	Didn't think I'd see you again...
+392931	Yeah. Think I don't give a shit after all...
+392932	Hey, you and me. Let me talk to you real quick...
+392933	Hey, look at that.
+392934	Alright. I'm callin' this for jack shit.
+392935	Y'all gonna help me look, or what?
+392936	Cool down, girl. When I wanna get under that skin for real I'll let you know for real...
+392937	You ain't shit, is ya? You ain't shit...
+392938	Aw, shit she's got it!
+392939	Clean up. You stink like pussy.
+392940	Oh, you're mean. Keep goin', baby. What else?
+392941	Mmm, okay, let's go....
+392942	Pissin' me off.  Where is she?
+392943	Just get them!

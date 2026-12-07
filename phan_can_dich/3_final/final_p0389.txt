@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan final_p0389 | 350 dong | id 331254-331603
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0389_ban_dich.tsv
+# --- nhom 0x136bbe98c03fe9f0 ---
+331254	Uh-uh, watch out...
+331255	Wow, I guess I'm your girl, huh?
+331256	Lu you are eating, okay?
+331257	'Ey, I need some help!
+331258	Throw somethin' for me, boo! Where that rain at?
+331259	Ouu I like that.
+331260	You so sexy, babe.
+331261	I think we go together now, huh?
+331262	You wanna spend a lil' extra time with me?
+331263	I might have to steal you away...
+331264	Y'all my favorites for real...
+331265	I could stay here with you all night.
+331266	Do I need to call the cops?
+331267	Do y'all see this clown right now?
+331268	I feel like you a real good time...
+331269	You got a good eye, baby, thank you...
+331270	Oh my God... no way... no fuckin' way...
+331271	Uh... watch out...
+331272	Whose turn is it next?
+331273	I'mma call the bouncer in a second.
+331274	Oh my God, you so sweet!
+331275	Okay! Yes! You see me?
+331276	Mm, lemme show you my appreciation, baby...
+331277	You big mad, huh?
+331278	I love you, girl!
+331279	Some real creeps in here...
+331280	Yeah, you!
+331281	You muttin' it for real, I'm off you!
+331282	Ou I love a baddie.
+331283	I promise I'm worth the wait, love.
+331284	I need it bad!
+331285	Hey, y'all... lookin' like two three-course meals...
+331286	This just a lil' inspiration for the bedroom later...
+331287	Pressed.
+331288	Mm, I like to watch too...
+331289	Get into it, baby.
+331290	I don't wanna die like this, please! Who gonna take care of my fuckin' cat? Shit!
+331291	Ouu give it to me.
+331292	Better get that liquid courage... you gonna need it...
+331293	None of that...
+331294	You want your special, boo? I've been waiting all night for you...
+331295	Why you acting up right now, boo?
+331296	You never seen a goddess before?
+331297	Look at y'all back for seconds... I love it...
+331298	Look at you tryin' to hide with that big ol' stack! Can I have some rain?
+331299	Thank you, love...
+331300	Mm, I'm not sure.
+331301	I'm 'bout to be on break, babe, sorry.
+331302	Yeah, you really doin' too much...
+331303	Ouu I get two boos today...
+331304	Bye! Love you... not!
+331305	The bathroom is the other way, boo!
+331306	Nah you need to get out... now!
+# --- nhom 0x28b02d8c5cb5603f ---
+331307	'Scuse me, sir, need you to tell me what's going on here...
+331308	Do yourself a favor and get out here!
+331309	Cooperate, or you're getting the stun gun.
+331310	Stop, or we'll stop you with force!
+331311	This is Belville PD! You need to come out now, hands above your head, no funny business! That's an order!
+331312	Cease fire! You win! Okay?
+331313	Blowing the tires!
+331314	Hey! Zip it!
+331315	Yup, those are our suspects, dispatch. Approaching now...
+331316	Blow into the mouthpiece, please...
+331317	Saw the perp go in there!
+331318	Damn it, truck can't move! We're stuck here! Need assistance!
+331319	Hey, don't be stupid!
+331320	Final warning, you're in danger!
+331321	871 on location.
+331322	Keep 'em where I see 'em.
+331323	Hey, you know what? You make a good point. See ya.
+331324	Hey! You need to do what I tell you!
+331325	Hey, don't move! I've been looking for you!
+331326	Careful! Perp has some sort of weapon!
+331327	Alright idiot, that's enough, you need to move along!
+331328	Hey, Belville Police. Mind chatting with me for a sec?
+331329	Look, I'm gonna have to write you a ticket...
+331330	C'mon guys. We're moving.
+331331	Someone help me out over here, I'm pinned down!
+331332	Nothing here, Dispatch... I'm heading back.
+331333	All units around the building!
+331334	Get off the scooter, c'mon!
+331335	This is your last chance, come out!
+331336	How'd all these idiots slip us? Keep looking!
+331337	Freeze, police! I got you for this!
+331338	Down or I'll shoot!
+331339	Hands... Thank you, kid.
+331340	Okay... I'm going to let this go....
+331341	Police! Stay right there! Do not move!
+331342	¡Oye! Stop right there!
+331343	In Spanish: Up! Motherfucker!
+331344	Yeah, okay, keep walking...
+331345	Police! Drop the gun, motherfucker!
+331346	Freeze! Show me your hands.
+331347	Are you trying to kill a cop?
+331348	Dispatch, might need backup soon.
+331349	Down, c'mon.
+331350	Hey, you can't do that in here. Go outside.
+331351	Back up for me please...
+331352	You're in the way, move!
+331353	Alright, guess that checks out. Now move along...
+331354	Hey you! Over here!
+331355	Dispatch, dispatch, I've got our furry here! Pursuing!
+331356	Yes! Moving to PIT suspect now!
+331357	Yeah, it's no problem...
+331358	Stop playing cowboys, put the gun away.
+331359	What? You need something?
+331360	Eyes on perp! Fucker's armed and dangerous.
+331361	Alright. Looks fine. I guess...
+331362	Just give me those hands...
+331363	Dispatch, gonna try another PIT maneuver here...
+331364	Do yourself a favor and get your ass out here!
+331365	Shit, they're making a run for it!
+331366	Come out here, you furry little freak!
+331367	Oh God, what do you want this time, huh?
+331368	Hands up! And mouth shut, or I'll shoot.
+331369	You guys see her?
+331370	Uh. Hi.
+331371	What's with you? You need something from us?
+331372	There! Perp's in there!
+331373	Alright, you can put your leg down. You weren't very good at that.
+331374	Get back, don't get shocked!
+331375	Well, you're free to go. I know, I'm surprised too.
+331376	Hey! You're obstructing traffic! Outta the way!
+331377	Hey, got ya!
+331378	Gun! Watch out!
+331379	Stop recording and keep walking.
+331380	Oh shit, freeze! Do not move! What did you do?
+331381	~sl:0:1.92~Anything in there that'll surprise me?~sl:0.31~When I get surprised I reach for my gun. It's instinct.
+331382	Zip it, motherfucker!
+331383	~sl:0:3.45~You know the drill here, right? You probably drive drunk a lot.~sl:0.14:3.73~Gonna have you walk in a straight line, one foot in front of the other,~sl:0:2.49~then turn around and head back towards me.~sl:0.22~Got it? Alright...
+331384	Just come out where we can see you and give it up. Right now!
+331385	This is your last chance, motherfucker! Come out!
+331386	Shoot if he moves!
+331387	Please, stop your vehicle.
+331388	You guys see him?
+331389	871 under fire... Can't spot the fucking shooter!
+331390	This is 871... Get me SWAT officers! ASAP!
+331391	Let's go now, keep it moving...
+331392	Don't be part of the problem, okay?
+331393	HPD, come out nice and easy, with your hands above your head!
+331394	Time go, c'mon, move along...
+331395	Looking for suspect. Finger on the trigger.
+331396	Hey, you! Hands where I can see'em.
+331397	Calm your ass!
+331398	Move away... we're clearing the area.
+331399	Where'd you go? I know you're here!
+331400	Don't know, can't help ya...
+331401	Our guy can't be too far.
+331402	Wow, you passed. Maybe you're just always kind of dumb?
+331403	Drop that knife!
+331404	871, just arrived.
+331405	Police! One of you idiots better start talking, now!
+331406	Paw above your furry little head!
+331407	Outta here!
+331408	Fuck! Suspect keeps coming!
+331409	I need detail on suspect's vehicle.
+331410	Hey. You wanna tell me what's been going on here?
+331411	Stay still, let me see your hands.
+331412	Oh, I will shock your ass.
+331413	Be cool! I said Cool, motherfucker!
+331414	You really just say that to me? You better have a brain disorder or something...
+331415	Stop that thing now, let's go
+331416	Are you following a cop? How stupid are you?
+331417	I'm a little busy, here...
+331418	Lock the area now! Vamos!
+331419	Motherfucker's in a car now!
+331420	What the – this's off limits, you can't be here!
+331421	Just embarrassing...
+331422	871, Nothing weird over here.
+331423	~sl:0:2.08~Ugh, you're not worth my time,~sl:0.14:1.86~so let's just call this a warning.~sl:0.4~Don't push it.
+331424	Put that away
+331425	Hold on, what? My job's hard enough without idiots interrupting!
+331426	That vehicle belongs to a furry, we need to move on it now!
+331427	Good. Don't try anything...
+331428	Paws up! Paws up!
+331429	Keep that motherfucker there!
+331430	Area's off-limits, just move along...
+331431	Don't try anything funny.
+331432	Get me that motherfucker now!
+331433	Won't say it again... let go of the gun!
+331434	871, on arrival...
+331435	Right now! Comply!
+331436	Shots fired! Fuck!
+331437	No more chasing, I'm shooting!
+331438	Eyes on our suspect. 871 I'm confirming.
+331439	¡Oye! Police!
+331440	We got another injured.
+331441	Okay... stay like that.
+331442	Move, let's go.
+331443	Yeah... you can be someone else's problem...
+331444	I deserve some goddamn respect...
+331445	First day driving, idiot? Well now it's your last, let's go!
+331446	Fuck! Officer down! Officer down!
+331447	Huh? Possible contact... Checkin' it out...
+331448	That's it, gimme those hands, you're under arrest!
+331449	Got 'em... Proceeding to arrest.
+331450	Not in my area!
+331451	Okay that's enough...
+331452	Whoa, you! Stop!
+331453	VCPD! You're gonna come out, with your hands up!
+331454	Get it together, let's find 'em already!
+331455	Can you bother someone else?
+331456	I need some backup! Police backup here!
+331457	No visual here.
+331458	Stop running! I'll open fire!
+331459	~sl:0:2.45~I'm just trying to get some information here.~sl:0.16~Are you gonna make me force it outta you?
+331460	Stop! In Spanish: Don't run!
+331461	Lock it down, now!
+331462	Nice. That stupidity just earned you a night in jail, c'mon! Let's go!
+331463	Whatever clown, now fuck off.
+331464	Dispatch... shit, It's a murder, I got a body.
+331465	What's with that mask? You look stupid...
+331466	You're cornered, idiot! Nowhere to go!
+331467	Fucker's out of reach!
+331468	Show your hands!
+331469	871, I'm bringing some idiots down to the station...
+331470	Hey, do not resist!
+331471	Better watch that mouth...
+331472	Wanna get shocked? Then calm down!
+331473	In Spanish: Fuck! We got a runner!
+331474	~sl:0:4.41~Okay, hands at your sides for me, gonna have you lift one leg up.~sl:0.2:1.25~Need me to repeat that?~sl:0.33~Because that would be a sign of inebriation.
+331475	There you go, don't lose that, 'kay? We can arrest you for losing it.
+331476	I think I'm getting closer...
+331477	Fuck! Suspect chose violence.
+331478	I can see her!
+331479	Let me see your face.
+331480	If you see something, you shoot!
+331481	Are they recording us?
+331482	Surrender now, or we go in there, full force.
+331483	Watch it, suspect's in cover!
+331484	Bitch, I won a marathon... I'll get your ass.
+331485	Mind telling me what's going on here today, ma'am?
+331486	You gotta leave! In Spanish: Go! Now!
+331487	Woah, the hell was that about?
+331488	871, we got multiple wounded here, gonna need EMS...
+331489	I've had enough of you, out! Now!
+331490	~sl:0:3.25~Hey! Talk to me like that and I'll introduce your face to the curb.~sl:0.26~Is that how you want this to go?
+331491	Dispatch! Suspect's running.
+331492	871, I might have one of those furries over here! Stand by...
+331493	Okay! Now stay like that, got it?
+331494	Whatever, I got actual work to do...
+331495	Hey, knock it off, or we're gonna have a problem here.
+331496	Ugh, they're outta reach!
+331497	Hands... C'mon, stay still.
+331498	You're cornered, bitch!
+331499	Wanna get shocked? Then calm the fuck down!
+331500	She's still around, that little rat.
+331501	Oh, fuck this.
+331502	Move, or we'll move you.
+331503	These dummies...
+331504	Hate these distractions, bro. Trying to work here.
+331505	Drive the other way! It's not safe here.
+331506	Go get a coffee or something.
+331507	No, no! Cargo's gone! They got it!
+331508	Back! Go back. No traffic through here.
+331509	Good... we're all friends here.
+331510	Shit, dispatch, lost visual on our suspects. Searching the area now...
+331511	Mm-hmm, keep it coming...
+331512	Use the fucking shocker! Now!
+331513	I think I see something...
+331514	Let's crack some skulls!
+331515	Hands behind your back, you piece of shit.
+331516	Damn it, we got an injured officer here!
+331517	Don't take another step.
+331518	Yeah screw this... how about we teach you manners.
+331519	I need you gone! C'mon, go!
+331520	In Spanish: Up! C'mon!
+331521	This is 871, where's my backup?
+331522	Stop! Police, stop now!
+331523	Stop! Fucking now!
+331524	You deaf or something? C'mon!
+331525	Turn around! Toward me now!
+331526	~sl:0:1.52~I can tell you're annoyed,~sl:0.05:2.57~and annoyance can be interpreted as aggression,~sl:0.05~so calm down before I feel threatened.
+331527	Big mistake! These guys are gonna mess you up!
+331528	Step out now. Now!
+331529	She's gonna do something stupid, I just know.
+331530	Do as you're fucking told!
+331531	Hey, hey! Get away from that body!
+331532	Confirmed, dispatch, that's them! I'm moving in!
+331533	Okay, you... stay calm, we're gonna talk.
+331534	Confirmed, confirmed, that's a furry, dispatch!
+331535	Good, keep 'em up.
+331536	Dispatch, we've got a whole new crime scene here!
+331537	Nobody in, nobody out! You know the drill!
+331538	There you are, you freakin' furry!
+331539	In Spanish: Hey, you, I need to talk to you.
+331540	Good, don't try any shit.
+331541	Careful! I saw a gun!
+331542	Push up! In Spanish: Go, go!
+331543	Flash flash flash!
+331544	~sl:0:2.63~Dispatch, looks like somebody might be tailing us.~sl:0.2~I think we're being targeted...
+331545	This is 871, I got someone... interesting.
+331546	~sl:1.2:2.11~Dispatch, gotta fall back...~sl:0.2~This perp's a freak of nature or something...
+331547	Forget it, it's not this one.
+331548	Dispatch, looks like we got a little fender bender...
+331549	871, ready!
+331550	Lost sight of suspect. I'll check the area.
+331551	Hey, you do as I say!
+331552	I need everyone to clear outta here!
+331553	Move! You wanna go to the station?
+331554	Oye! You deaf? Quit it!
+331555	Hey, how you doing? A word?
+331556	Damn it. Hey! Stop!
+331557	Suspect left their ride behind!
+331558	Out of the vehicle! In Spanish: Go!
+331559	I'm outta patience for this, just move along!
+331560	In Spanish: Come here... we just gotta work out make sure you're not a suspect.
+331561	What, you can't speak? Something wrong with you?
+331562	Looking for our girl.
+331563	Dispatch, this is 871. Multiple bodies, I repeat, Multiple bodies.
+331564	Anyone have a visual on 'em?
+331565	871. Think I got our vehicle. Gonna inspect.
+331566	If you're gonna be a problem then I'm gonna have to deal with you, got that?
+331567	This is the Vice City Police Department! You need to exit with your hands where we can see them!
+331568	Wounded subject! Need paramedics ASAP...
+331569	Hey! Out of there!
+331570	Dispatch, get me some backup out here!
+331571	You almost look sober...
+331572	Why're you fighting?
+331573	Stop the vehicle! Right now!
+331574	Hey, no running. Come on...
+331575	Shit, shit, officer down!
+331576	Eyes on him! He's about to attack.
+331577	Don't let him move!
+331578	Don't go pointing that around, you got that?
+331579	Either you stop or we stop you!
+331580	Step out, motherfucker!
+331581	Whoa-stop. Stop!
+331582	You piece of shit! Stop!
+331583	Knife! Take distance!
+331584	Let's have a quick chat at the station... No need to freak out.
+331585	In Spanish: People! Clear the area.
+331586	Got our suspect! I'm gonna need extra hands for this psycho.
+331587	Shit, we're breached!
+331588	You guys are starting to piss me off, just come out and surrender!
+331589	Hey, Hamlet PD. Just wanna ask you a few questions, alright?
+331590	The bitch went in there!
+331591	Do it! In Spanish: Let go, now!
+331592	~sl:0:1.75~We always gotta check.~sl:0.18~We find some weird stuff sometimes, I'll tell ya what...
+331593	Can't have you here, kid. Move!
+331594	Ugh, damn it, dispatch, PIT didn't work, suspect's still on the move...
+331595	You need something, what's goin' on?
+331596	Oh damn, dispatch, we got a bad wreck out here...
+331597	Engine off, now!
+331598	Freeze! I got ya now!
+331599	Move! Fucking move!
+331600	Freeze, motherfucker!
+331601	Oh, oh, hey! Here!
+331602	~sl:0:1.67~Hey, stop running.~sl:0.17:2.14~You see anyone else running around like an idiot?~sl:0.09~Yeah. Didn't think so.
+331603	Never mind, dispatch. That's not our perp...

@@ -1,0 +1,342 @@
+# GTA6 VIET HOA | phan final_p0269 | 333 dong | id 293133-293465
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 333 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0269_ban_dich.tsv
+# --- nhom 0x93492bae8554faf7 ---
+293133	You see this? I stole this from a doctor's office!
+293134	I hate you! Hate you!
+293135	In Spanish: 'Ey! 'Ey! 'Ey! What's your deal? We're not done!
+293136	I'm snapping! I feel it. I am snapping in half.
+293137	Fix your face! It's all... swirly...
+293138	Fuck, man, I don't do light like that.
+293139	Run. Run! Walk. Go!
+293140	You don't know, okay? You don't know shit.
+293141	Uh... hey! What?
+293142	I don't need your problems... I got my own. My own... uh... uh... What's the word... problems. Problems? Problems. Problemas.
+293143	Ah! Wha... who did that?
+293144	Get away! Away! I told you before! Stop! Stop! Stop, stop, stop!
+293145	Uh... What? Sorry, huh?
+293146	Wait! 'Ey, weren't we talking? Were we... We were! Coño. That's cold.
+293147	Just stop...
+293148	You're touching me! Don't... No touching! No!
+293149	Stop! Stop! Stop, stop, stop, stop!
+293150	Yeah, well, I have this!
+293151	No, not doing this. Never. Never doing this.
+293152	Whoa, do you look like that all the time? That's fucked up!
+293153	I see you. Yeah? Don't try nothing. 'Cause I'll see it.
+293154	You see something? What is it? What? What?
+293155	Okay. What's that even mean? You don't make sense. ¡No te entiendo! Explícate.
+293156	Yeah, why would I be scared of a big pussy on fucked up bendy legs?
+293157	Oh, you're sorry? You're sorry?
+293158	What you looking at me for? You want this?
+293159	I gotta go! I gotta go!
+293160	I should hit you right now. I wanna, I won't, no, no, no. No. But I wanna. People like you deserve to get hit by people like me... but I'm nice. How 'bout that?
+293161	You gonna move? This is just like how my dumbass cousin Rodrigo lost his legs!
+293162	Someone always wants something...
+293163	Bullshit little devil shit dogs...
+293164	Pff.
+293165	Ooh, you gonna die! Can I have just a few of your teeth?
+293166	Whassit look like here? Huh? I never need your help. Never.
+293167	Move... Move.
+293168	We don't... Who... Go away!
+293169	Okay? So? So? Fuck, this ain't even funny. Fuckin'... rude.
+293170	What? What? What do you mean?
+293171	Leave me... Us... us! Leave us alone!
+293172	Who are... you can't... Go! Get out! Go!
+293173	Get out! Out! Get out, get out, get out!
+293174	You don't wanna know. No... really.
+293175	'Ey. 'Ey, mami. You know what else? You know what else? Do you know? Tell me what you know. Tell me! Fuck you. Keep your secrets!
+293176	No. No, no, no, no. I don't want to talk to you.
+293177	I dunno. Do I look like I know? I don't.
+293178	There a party? Haven't been drunk since an hour ago...
+293179	No. No. You get it. You get it... I'm done with you. You can go now.
+293180	Okay, then leave me alone first next time.
+293181	Hey. Hey guy... know... know what? Your dick smells funny. Yeah, I can smell it. Smells like a joke. And I'm not laughing.
+293182	What? We don't care. We don't.
+293183	Hey, you get up there yourself?
+293184	Go. Go! And don't look at me! Don't! Motherfucking... fuckers... I don't want to be looked at, okay? Cocksuckers don't... what? Who said that? Who said cocksuckers?
+293185	'Ey, they look like a dog walking on two legs. They do that, by the way. I've seen it.
+293186	She's tired! Stop! Stop!
+293187	Pfft, I'm done. I'm bored. I'm done.
+293188	No, no, no, no, no! Didn't happen. Never happened. You can't touch me. Thought you did, but you can't. No. No!
+293189	We're walking, so move.
+293190	You a ghost, or what?
+293191	Pff... Okay. Okay. Fuckin'... okay...
+293192	What? Who? What is this? What you up to? Did the dogs send you?
+293193	Mm? Oh, uh, bye bye.
+293194	I can't... I can't be here.
+293195	Who are you? Who are these people? Why'd... why'd you bring them here? Huh? Well, joke's on you, I actually brought these people, they're my friends, they all know my birthday.
+293196	Mami, who are you? Are you the queen? Cut that shit out unless you the queen.
+293197	Okay, okay... You do, I do.
+293198	No. No. You don't wanna do this again. I know your moves now.
+293199	Mm... uh-huh...
+293200	I'll call someone... the police. Uh-huh. Police. You want that? Bet you don't. No.
+293201	Shit happens every day. Every day. Why you think you're special? You ain't special. None of this is special!
+293202	Hello? Hello? ¿Hola? Hey! Hey! Oh, you gone, huh? Been there. Kinda there right now... Hey! Boo! Damn... you really not gonna say anything?
+293203	Hey! Hey, hey! What? No!
+293204	Oh, look at you. Looking all nice and good with all those teeth you probably stole. You don't even need all that. Hey... gimme some of those clothes you got. C'mon. Gimme 'em. C'mon. Help me out.
+# --- nhom 0x135e6da4d6363fac ---
+293205	Glass Top
+293206	Pick up the ~o~glass top~s~
+293207	Help build the ~o~coffee table~s~
+293208	Use Hex Key
+# --- nhom 0xf4a01c5995d16432 ---
+293209	Thrax
+293210	Follow ~o~Randy~s~ to Millport
+293211	Deliver the car to ~o~Millport~s~
+293212	Randy died.
+293213	Help deliver the cars to ~o~Millport~s~
+293214	The Mamba GT was destroyed.
+293215	Get in one of the ~o~cars~s~
+293216	Return to the ~o~showroom~s~
+293217	You led the cops to Randy.
+293218	Mamba GT
+293219	Defend the cars
+293220	The Thrax was destroyed.
+293221	Escort Randy to Millport
+293222	Millport
+293223	The car got stuck.
+# --- nhom 0x4e38f6d282e0e3b0 ---
+293224	Don't Mind Me
+293225	Threaten Again
+293226	Shhh
+# --- nhom 0x1869fab1636751cd ---
+293227	C'mon, none of this crap is worth our lives!
+293228	Pretty chill. Just chillaxing. Yeah...
+293229	Psychopath.
+293230	I mean it, bro! Get out!
+293231	What's your plan?
+293232	Check out the back! My manager leaves nice stuff out all the time to try to catch us stealing! Take whatever!
+293233	Hey I need some cops here! Well there's this... this trespassing asshole who won't leave... That's a crime, right?
+293234	Wait, wait, what was that?
+293235	Yeah uh, I think I'm going to bitch out.
+293236	No, absolutely not, I saw what you just did!
+293237	Hey... huh?
+293238	No, no, no, no, no... outside! Now!
+293239	Are you even listening to her?
+293240	You're making me uncomfortable.
+293241	Wait, wait, wait, hold up!
+293242	I'll... I'll still call the cops, bro.
+293243	Real nice. You know you're a bad person, right?
+293244	Well... bye.
+293245	Shit... yup, yup, take it all, bro... no questions asked.
+293246	Please take this jerk off my hands.
+293247	Yes, yes... of course!
+293248	Sorry, can't talk, I don't have time and I don't want to.
+293249	Ugh, go to hell!
+293250	Stop doom scrolling and read a book!
+293251	No! No! How could you?
+293252	Who talks to strangers like that? What is even happening?
+293253	So uh... how's life these days? You killing it?
+293254	I need personal space!
+293255	How is this job worth it? I don't even get health insurance.
+293256	I really need some breathing room or I might freak out, please and thank you.
+293257	Can I assist you with anything?
+293258	I don't get it. Do you just pick people at random to be a dick to?
+293259	Hold up, you can't be here. Off limits.
+293260	The cash is in the register! Take it!
+293261	Nah uh... screw you!
+293262	Shit! What do you want?
+293263	You got it all! I'm dead serious!
+293264	Oh no... for real? I can't with you!
+293265	Um okay?
+293266	Oh good, it really is bulletproof!
+293267	Bro, you're tweaking.
+293268	Are you crazy? You can't bring that in here.
+293269	Hey wait... you're not allowed back here!
+293270	Stop right now before I call the cops!
+293271	Ugh here comes my migraine.
+293272	Hey, hey, hey, you can't be there!
+293273	No, you're on mute, I can't hear you.
+293274	Oh huh? I actually don't know.
+293275	Ow! My eyes hurt just looking at that paint job
+293276	You aren't like, up to something over there?
+293277	Spare me, bro! I'm like a contributing member of society or something! I have a shitty job that no one else wants! I'm like a hero!
+293278	Fuck... don't! My mom told me this would happen!
+293279	Just comply, bro.
+293280	Yeah, no, no, no, no, sorry, bro.
+293281	I'm surrounded by assholes.
+293282	We don't have any cash, I'm sorry! Don't shoot the messenger!
+293283	I'm done, okay? Okay? Yeah.
+293284	You... you little shit!
+293285	I'm lowkey having a panic attack...
+293286	The cops are gonna fuck up your shit for real.
+293287	Wait, are you messing with me?
+293288	What? Do I have a cancerous mole or something? Do I need to panic?
+293289	Whoa hey! Stop!
+293290	Oh no, why? You just ruined my day!
+293291	Bro, I'm going!
+293292	You took it all! What more do you want?
+293293	Hey, hey, hey, you don't have permission to be there.
+293294	So I uh, I can't... I can't, bro! I'm out of here.
+293295	My nerves are totally shot.
+293296	Hey um... all good here?
+293297	Uh huh, sure.
+293298	Hey! Yeah you! A little help? I'm freaking out!
+293299	No, screw this. This sucks.
+293300	Bro... not into this.
+293301	You need to slow down and wait your turn, there's only one of me.
+293302	I know you're here! I know it!
+293303	Ugh fine! But I'm not the crazy one.
+293304	It's bulletproof glass, bro. At least that's what my boss said it is.
+293305	You can't start shit and then just ignore me! You're messing with my head and I hate it!
+293306	So long as you're not bothering anyone.
+293307	Nah, bro... I'm out! Take it all, just leave me out of it!
+293308	So uh... I'm leaving, okay?
+293309	Shit... shit... no good.
+293310	Cool, so, you're not a nice person.
+293311	Ugh whatever. I feel sorry for you!
+293312	Just don't, okay?
+293313	It's time for you to go! Go now please!
+293314	Uhh... I'm confused?
+293315	How am I still single?
+293316	Oh, by the way, bro, don't freak out but we got CCTV up in here.
+293317	I'm serious! This is my profession so I'd know!
+293318	Hi... I got a robbery here, I need some cops...
+293319	Okay well... see ya.
+293320	That's it, I quit! For real this time!
+293321	Do you really not understand how a store works? Money in exchange for goods and services.
+293322	Wait... what was that?
+293323	Oh okay, so many of you.
+293324	Please stay away... I can't handle you, bro.
+293325	Yeah hi is this 911? I'm being robbed... well the store I work at is being robbed... what's the difference?
+293326	Show some mercy, bro.
+293327	Hey! Hey I'm serious here!
+293328	Um okay... what do you want?
+293329	Can you just go away?
+293330	Definitely no.
+293331	Seriously, stop! Just stop!
+293332	I can't... yeah I can't, this is too stressful.
+293333	Aw come on, please don't! Like, why?
+293334	Okay, you're kinda freaking me out, but it's fine I guess.
+293335	Bro, just... just leave me alone!
+293336	I'll call the cops! Bet on it!
+293337	Stop right there, hold up!
+293338	Guess it's my turn!
+293339	Please, please, please just leave me alone.
+293340	Oh no... shit...
+293341	Guys please, c'mon chill.
+293342	Security! I need security ASAP!
+293343	Maybe tomorrow I'll wake up dead... a guy can dream.
+293344	Hey, hey, hey, what was that?
+293345	No, no, no, you so can't come in here.
+293346	Ugh whatever, bro.
+293347	Nuh uh, I saw that!
+293348	Heads up, cops are coming...
+293349	But why?
+293350	Cut the crap!
+293351	Thanks for supporting local business.
+293352	Ahh! What was that?
+293353	Yeah no sorry but no, sorry.
+293354	Wait, wait, wait, where did that come from?
+293355	Maybe it's time I called security.
+293356	Sure, fine.
+293357	Oh no, oh my God... what happened?
+293358	Bro, I'm self-medicating! Ever heard of it?
+293359	Shit! Am I next?
+293360	Uh, not cool?
+293361	Um please... yeah please move.
+293362	Pfft... idiot.
+293363	So I guess I should call the cops... how about that?
+293364	Sorry, bro... sorry I'm really sorry, it wasn't me who said it and if it was I didn't mean it and am so sorry.
+293365	Hey, hey, what're you up to over there? It's bad isn't it?
+293366	Screw you, bro!
+293367	Yup, all good.
+293368	Uh okay, hi again?
+293369	You... you really scared me!
+293370	Like okay, just... what is wrong with you? Really!
+293371	Put this fuckup in solitary... trust me.
+293372	Okay, that's actually a good one.
+293373	Ahh! Why? It's all dirty now!
+293374	My mom bought me that phone and she's making me pay her back for it!
+293375	But... you like already paid, so why even be dick now?
+293376	Hey... I just work here, y'know...
+293377	What is this, bro? What do you even want from me?
+293378	C'mon, we better get back to it.
+293379	Okay, asshole!
+293380	Shit... shit... heart's about to explode... shit, bro... so stressful.
+293381	Seriously, bro... you don't have, like the clearance or whatever.
+293382	Wait uh, I don't think I know you.
+293383	Yo, yo, yo... get out of there.
+293384	Ready to order?
+293385	Everything good with you?
+293386	Wow so that sucked... you okay?
+293387	Oh okay... sure I guess.
+293388	You're hurting me! Stop!
+293389	C'mon, bro... stop... stop.
+293390	I'm opening it! Give me a sec.
+293391	Leave us alone, okay? My customers are good people... mostly.
+293392	Yeah, go rob some bougie-ass place!
+293393	Yeah so actually... actually I'm done here. Yeah, you're not a good person.
+293394	Someone's been robbing places around here. I don't know how I'd handle that. Just talking to people makes me feel like I'm gonna throw up.
+293395	Ow, ow, ow! Get off me!
+293396	Argh! Shit! Ow!
+293397	You think I like working here and living in my mom's She Shed? I share a bed with an industrial strength vibrator. Do you think I'm happy?
+293398	One sec, one sec, I'm stressing out here.
+293399	Hold up. Bro, you left the house like that?
+293400	So uh, do you know me or something?
+293401	So uh, don't hate me but we're cash only. There's the ATM.
+293402	Uh okay... thanks?
+293403	Yes, yes sure, whatever you want, just don't blow anyone's head off.
+293404	Bro! Huff and puff your way to a doctor!
+293405	Yeah, bro, take it all.
+293406	Who are you? What's your fucking deal?
+293407	You make life worse for everyone!
+293408	Ugh look at you guys, just passing STDs back and forth.
+293409	Isn't this like rule one? Don't return to the scene of the crime!
+293410	Congrats, bro... you've reached my breaking point. I've snapped!
+293411	I rate your humor two out of ten stars.
+293412	Busted!
+293413	Get down! If you fall and break your neck I'll never recover from seeing that!
+293414	Sorry, bro, you still need to get the fuck out.
+293415	Hey, you need to listen to me! I'm making good points!
+293416	Wait, wait, wait, yeah that's staff only.
+293417	Uh, yeah, no, you can't come in. Sorry, but you look exactly like this person that's been robbing places around here. Really sorry if that's just a coincidence!
+293418	Look this really isn't the kind of place you're supposed to hang out! You're supposed to leave eventually!
+293419	Yup, that's the one right there.
+293420	I'm dead serious! Get out of there!
+293421	Okay last chance... put it away.
+293422	Oh God, you know I can't do that!
+293423	Ow! Why? I don't get you!
+293424	Uh sorry... uh, what do you want?
+293425	I'm fine! I'm thinking positive thoughts.
+293426	What now? Just go!
+293427	Bro... bro, please... I can't do that again. I might die...
+293428	Uh one sec, sorry...
+293429	Don't just roll over!
+293430	Um, could you please stop?
+293431	Don't hurt me! There's a safe in the back... that's where the good stuff is!
+# --- nhom 0x056056350ab42d33 ---
+293432	~sl:0:1.97~this guy's actually kinda sweet.~sl:0.12~And then you gave me your last bump and I was like aww. So anyway,
+293433	~sl:0:2.98~No! I won't let you make me feel insecure.~sl:0:2.47~That's what social media, advertising campaigns,~sl:0~and every boyfriend I've ever had are for!
+293434	Fucking freak...
+293435	W-what? What's going on?
+293436	Agh! What the fuck? Learn how to take a compliment!
+293437	Oh my God, how about no...
+293438	Oh, I don't know. Sorry!
+293439	Stop! I look so cute!
+293440	I dunno, I think there's something seriously wrong with them.
+293441	Hi, shrimp dick!
+293442	Shut up, slut! My baby does not deserve any of this!
+293443	Go eat them!
+293444	Well this was nice, but... are we done?
+293445	Hey! No! Not happening.
+293446	Okay. Literally ignoring you now...
+293447	Come on, let's go! It won't be the first time I bury someone in the sand!
+293448	Sorry, who the fuck are you? We're in the middle or something!
+293449	Ow! Why? I'm cute!
+293450	Soon you'll be dead, and my dog will be pissing on your gravestone!
+293451	I think you'd be better off trying lipo.
+293452	I feel like now you're like a solid backup option for me on this trip, you know?
+293453	Hey, have we met?
+293454	Whoa, okay. I didn't see anything.
+293455	One sec, one sec... Can I help you?
+293456	Are you crazy? Get out the road!
+293457	Come on. You'll never see us again, okay?
+293458	Don't touch her, you creepy fuck!
+293459	Hey, what's going on guys?
+293460	Okay, I'm out. This is making me uncomfortable.
+293461	You guys are lucky! Two uglies usually make a cute baby! You must have some very hot parents...
+293462	Nope! Not my monkeys not my circus, bitch!
+293463	Okay, this is totally pathetic.
+293464	She's like a truffle pig but for bisexual baddies!
+293465	Walk away, loser!

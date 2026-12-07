@@ -1,0 +1,271 @@
+# GTA6 VIET HOA | phan final_p0827 | 264 dong | id 450561-450824
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 264 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0827_ban_dich.tsv
+# --- nhom 0xffb025336c2f8aec ---
+450561	Take it from me... love fades!
+450562	Fine, I'll see myself out, thank you very much!
+450563	Leave us alone, Godammit!
+450564	Now, just what do you want?
+450565	~sl:0:2.83~I'm sick of this wimpy vulgarity!~sl:0.12~Your generation, cowering behind quips and digs!
+450566	You people! No respect for beautiful mature women!
+450567	This is fruitless. I shan't be speaking to you any further.
+450568	Alright, spit it out! What do you want?
+450569	Gee whiz! I'm in the presence of a great wit!
+450570	Get going before I fetch my tennis racquet and spank you raw!
+450571	You're most welcome.
+450572	Good heavens!
+450573	Rude, rude, rude! Grow up!
+450574	Oh! Skeet shooting?
+450575	You leave that young lady alone!
+450576	Is this your attempt at courtship? I've been married six times, dearie. I'm beyond all that.
+450577	Oh, dear... I hope your personal physician is on call...
+450578	I'll shoot! I know how to do it!
+# --- nhom 0x34ef1fa0409a3729 ---
+450579	Exotic Vehicle
+# --- nhom 0x7411930f6f30ae79 ---
+450580	Hey! Fuck this!
+450581	Don't push it okay, I'm not in the mood!
+450582	Out of all the assholes I've encountered on this vacation, I've gotta say, you take the cake!
+450583	Yeah, that's for sure...
+450584	Whoa, okay, what did you just say to me?
+450585	Oh God, what did I do? Leave me alone!
+450586	Hey! All my trip photos are on that!
+450587	You all done? Please say you're all done...
+450588	Oh come on, seriously?
+450589	What's your problem, you hate tourists, is that it? Well, I hate being a tourist, how 'bout that? My wife dragged me here, I'm hating every second of it, especially the seconds I'm talking to people like you!
+450590	You want me to call the cops? I'll do it!
+450591	Whoa, watch out...
+450592	Are you kidding me? No, we're not doing this again! No way!
+450593	You trying to spook me, now? Come on, just go!
+450594	Trust me, it'd be a waste of your time...
+450595	What's with the aggression? What'd I do to you, huh?
+450596	Come on, can't you leave me alone, please?
+450597	Oh, real nice, jackass...
+450598	Oops, sorry, uh... can I help you?
+450599	What's wrong with you, stop! Please!
+450600	You've made your point, okay, I'm sorry for whatever I did, but we can just walk away from this! Please!
+450601	You are pathetic! Why don't you get a life instead of trying to ruin everyone else's!
+450602	Whoa, don't mind me, I don't want any part of this...
+450603	Agh! Why would you do that? Fuck you!
+450604	Ugh, fuck you! I'm leaving!
+450605	Ugh, people here are the worst!
+450606	Uh... how about you just let us enjoy our vacation, okay?
+450607	Why am I even still talking to you, I don't need to be here! I'm on vacation, I should be doing literally anything else!
+450608	Jesus, is everyone down here this rude? Goddamn...
+450609	You know what, I don't need to be here! I'm just gonna walk away...
+450610	Uh, what are you doing here?
+450611	Oh God, are you okay? I don't think you're okay!
+450612	Okay, well... have a good one.
+450613	Wow, it's no wonder this state has a bad reputation with assholes like you!
+450614	I know you hate me because I'm a tourist but maybe you should try traveling! Broaden your horizons! Find an island in the middle of nowhere where you can be an asshole all by yourself.
+450615	Nine-one-one? This jackass won't leave me alone, can you send someone?
+450616	Hey that's my friend! You crossed a line...
+450617	Seriously, off the road!
+450618	I'll follow you all day, I don't care! My wife's taking a “self-care” day, which means she's probably fucking that scuba instructor, so I got nothing better to do!
+450619	Get your life in order, Jesus!
+450620	Hey, let's just... really think about this, okay?
+450621	Got you, now!
+450622	Seriously, why are you being like this?
+450623	I'm not gonna let you treat people like that, okay?
+450624	Hope I never see you again!
+450625	Hey, what gives? You can't just knock into me like that!
+450626	Agh, what are you doing, get off me!
+450627	I don't want to do this!! Don't fucking make me!
+450628	Oh God... I'm fucked. I'm so fucked...
+450629	I don't know what crap you're trying to pull, but I'm done with it...
+450630	Does anyone down here know how to drive? Move!
+450631	Ugh, jackass...
+450632	Of fucking course... this is a rental, you know?
+450633	Okay, you know what? I'm leaving...
+450634	Hey! What do you think you're doing back there?
+450635	Hey, let's not... sound good?
+450636	I don't know what game you're trying to play, following me and all, but I'm gonna need you to cut this shit out!
+450637	Does no one here know how to drive, come on!
+450638	Um, sorry, are you talking to me?
+450639	Ha, my wife feels the same way...
+450640	I'm really not in the mood, okay?
+450641	Can you just let me be?
+450642	Screw you, jackass!
+450643	Leave us alone, goddamn!
+450644	I'll call the fucking cops! I'll do it, right now!
+450645	Ugh, I know you just love the attention, so I'm not giving you any more of mine...
+450646	Oh come on, what did I do?
+450647	Hey! What the hell, get out of here!
+450648	Look, I'm already having a bad day, so can we just not?
+450649	Can't help ya, sorry...
+450650	Ah, no! You're fucking crazy! What the hell?
+450651	Cops are coming, so... that'll be it for you.
+450652	You... you wanna deal with this!
+450653	How about I pull a page out of my wife's playbook and just ignore you. How do you like that?
+450654	Do you mind? We're having a conversation here...
+450655	Um, I'm gonna... go now.
+450656	You know, where I'm from, people actually have a little bit of decency. They don't start their day wondering, “Hmm, how can I be a huge jackass today?”.
+450657	No, you know what? My day's been shit enough, I'm not sticking around here. Fuck you, I'm leaving!
+450658	Why are you all such assholes down here, is there something in the water? I mean I know there is, I drank the water and had crazy diarrhea. But that's no excuse.
+450659	Um, okay...?
+450660	Get out of there, come on now!
+450661	Come on, just leave us alone...
+450662	Get a life, jackass!
+450663	You picked on the wrong guy! This fucking place has been wearing me down for two goddam weeks and this is the last straw!
+450664	Hey, buddy, cool it!
+450665	I'm not in the mood, okay? Bye.
+450666	Hi there, ma'am!
+450667	Okay, lady, cool it!
+450668	Is this the silent treatment? What are you, my wife? Well, I'm used to it jackass, doesn't even phase me!
+450669	Hey! That's a rental, stop!
+450670	You could have avoided all of this, you know... but now you gotta deal with the police.
+450671	I'm not gonna let you keep pushing me around, you hear me?
+450672	Ugh, fine... Probably for the best, I was pretty addicted to that farming game...
+450673	No... I can't, no!
+450674	You are such a piece of shit, I'm embarrassed to have even visited your state. You're that bad...
+450675	Hey, pal!
+450676	Oh shit, don't shoot, don't shoot!
+450677	Do you realize what an asshole you are? I mean, goddamn!
+450678	Are you trying to convince us to never visit this state again? Because you're doing a bang-up job!
+450679	Mmhmm, yep.
+450680	Okay, I have had enough! I'm not gonna let you walk all over me, you understand?
+450681	Come on, you don't really want to do this, it's not going to make you feel better!
+450682	Now I know why this place gets such a bad reputation, Jesus...
+450683	Oh God, we gotta go!
+450684	Argh, fuck! Just... leave me alone, please!
+450685	Fine, you know what, screw you, I'm leaving!
+450686	You do whatever the hell you want to do, but we're done dealing with your crap...
+450687	Okay, good, just... don't let it happen again.
+450688	Are you seriously just going to stand there? Not even gonna speak up for yourself? It's pathetic! And I would know!
+450689	Hey, hey, whoa, hey!
+450690	Hold that thought... okay, you got my attention, what is it?
+450691	Ugh, nothing to say? Unbelievable!
+450692	Ah, what in the world?
+450693	Good luck dealing with the cops!
+450694	Whoa, shit! Don't...
+450695	Yeah, you wanna take over with this jackass?
+450696	Nine-one-one? I've been attacked and I need some help!
+450697	Oops, uh, 'scuse you...
+450698	I'm trying to get through, can you move?
+450699	Seriously, get your hands off me!
+450700	Go to hell, I'm done!
+450701	Oh, you again, really? Okay...
+450702	Oh come on... again? No, no...
+450703	Oh yeah. This is a real Leonida souvenir. One for the folks back home. This is what this fucking place is like.
+450704	I hope the rest of your day sucks!
+450705	I mean it, get the hell out!
+450706	Leave us alone, goddamn it!
+450707	We're just gonna... go, now.
+450708	Hey, I've already had a bad day, so don't push it...
+450709	God, people just walk around here looking like that, huh? Disgusting...
+450710	Jesus Christ, watch it!
+450711	Can you stop staring?
+450712	Hey! What the hell, I needed that to get outta here!
+450713	What are you doing, I read on Ranter that this was a safe part of town! Stop it!
+450714	Oh God, check this one out...
+450715	Can you back up, Jesus!
+450716	Okay, fine, I don't need any more shit on my plate today...
+450717	No, no, I've had enough, okay, I swear! Leave me alone!
+450718	Yeah, knock it off!
+450719	Welp... I should probably... y'know...
+450720	Do you not see me here or what?
+450721	No, I am not in the mood, okay?
+450722	Wait, this is just a video of me... ah, there we go! I got you on video now, jackass!
+450723	You're clearly hopeless, so I'm done wasting my time...
+450724	What, you wanna follow me back to my two-star hotel with no AC? Go for it...
+450725	Are you messing with me or something or...?
+450726	Um, I gotta get back to uh, the hotel! Yeah, gotta get back...
+450727	I hope you choke and die you piece of shit!
+450728	Oh come on, no need for that!
+450729	Do you not hear me? I'm speaking, right?
+450730	And you have nothing to say to that, really? Ugh, what a waste of time...
+450731	What do you want, what are you doing?
+450732	You running away? Seriously?
+450733	Hey, hey, no need for that!
+450734	That's it? Nothing? Ugh whatever, it doesn't matter, I'm gone...
+450735	We should probably get going, huh?
+450736	I had a heart attack last month, you know? I'm supposed to take it easy, this could kill me!
+450737	I just can't deal with this right now!
+450738	I'm definitely putting this in the family group chat... you're gonna get ripped to shreds in there! My grandma is gonna have some choice words for you!
+450739	Is there something I can help you with or what?
+450740	You know what, this vacation's already shitty, I'm not gonna stick around here and let you make it even worse...
+450741	Well, alright, then.
+450742	Please, just leave me alone, I'll go on my way, please!
+450743	Welp, 'bout that time...
+450744	Whoa, let's just take it easy, okay?
+450745	What... is that?
+450746	How about we just move on with our vacation like this never happened, how does that sound, huh?
+450747	I'm done, I'm done, okay?
+450748	Honestly just tryin' to survive my vacation.
+450749	Hey! No! I'm talking!
+450750	Okay, well I've got one too! And I watched something on how to use it!
+450751	Oh, is this how you settle your issues down here, huh? 'cause where I'm from we talk through our problems! And when that doesn't work we take it out on our family! Like adults.
+450752	Hey, a little help here?
+450753	Holy fuck, I thought that was it...
+450754	Hey, we don't know you, and frankly, we don't really want to, so you can just stop with whatever this is...
+450755	Hey, don't go! I was just getting started!
+450756	Yeah, screw you, jackass!
+450757	I get it, okay, your life clearly sucks! Well, guess what, mine does too! I relate! But you know what I do, I bottle it all up inside like a normal person, I don't go around treating everyone like shit!
+450758	Um, somethin' on your mind, or...
+450759	Hey, hey! Can you back up a little?
+450760	I wasn't gonna post anything from this God awful trip, but this I will post. Gotta let everyone see the real Leonida!
+450761	What the hell, stop following me!
+450762	If you need something, we can't help... not from here...
+450763	Don't do this! It doesn't have to be like this, okay?
+450764	I don't know if that's what passes for a “classy” look down here, but where I'm from being classy is about what's on the inside, and on the inside, you are huge dick.
+450765	The people here, I swear to God...
+450766	Oh again, great... hi.
+450767	Okay, where I'm from, looking like that means you just escaped from somewhere. Clearly this place has different standards...
+450768	There's clearly no point in trying to deal with you, so I'm done...
+450769	Whoever raised you sure did a bang up job...
+450770	Are you seriously listening to us? Knock it off!
+450771	Ugh, seriously? Nothing? Are you trying to give me another heart attack? Well, it won't work! I'm done!
+450772	Come on, we're leaving! Now!
+450773	Hey. You always have something to say, huh? Well, me too.
+450774	I didn't want to do this!
+450775	What's your problem, you don't like tourists? You don't want me here? Guess what, I don't wanna be here either, this place sucks!
+450776	Yeah, hi!
+450777	You know what, no, I don't need this...
+450778	Can you just stop!
+450779	You can't treat people like that! It's just not okay!
+450780	You think you can treat me however you want, don't you? Just because you're all rich and attractive you think you can treat some bozo tourist like shit! Well... I don't have to like it!
+450781	Huh, one more time?
+450782	I hope I never see you again in my life!
+450783	You ruined our vacation asshole, we'll remember you!
+450784	We should probably... get goin'.
+450785	Wow, okay, really?
+450786	Okay, come on now, there's no need for that!
+450787	You know what, this is actually insane. This is not how today's gonna go, I'm out of here!
+450788	Yes, please walk away! The quicker you're gone the quicker I can get back to trying to actually enjoy this vacation...
+450789	I'm gonna assume your silence is an apology. Well, I don't accept it! But I am done! So there!
+450790	My wife told me to try to “immerse myself in the culture and the people.” Well, here I am, talking to “the people” and you suck! No more! No more immersion for me, fuck this!
+450791	Yeah, teach this asshole a lesson!
+450792	Yeah, well, not... accepted... here... you asshole.
+450793	Yeah, you messed up now! The cops are coming for you!
+450794	What the hell, don't touch me!
+450795	Okay, good... I'm just glad you learned your lesson...
+450796	You know what, I don't need this! I'm on fucking vacation for Christ's sake, ugh!
+450797	Literally everyone here thinks you're being a jackass, you know that?
+450798	Oh God, uh... are you okay?
+450799	Oh, good! Look at that! It's not enough to spend two weeks with my wife doing nothing but shit on me, now I get random assholes joining in, too! Lucky me.
+450800	You're just gonna stand there? What is wrong with you?
+450801	I'm just gonna leave here... and continue on with the rest of my vacation, okay? Sound good?
+450802	Yeah, I think we're done here...
+450803	Are you seriously following me again? Come on!
+450804	Oh God, again? Just leave me alone!
+450805	You better leave her alone!
+450806	Yeah, sure, I don't give a shit I'll do whatever!
+450807	Is this what you wanted, to be the center of attention? Because you're embarrassing yourself in front of everybody!
+# --- nhom 0x0822d4586ca2e8e7 ---
+450808	God, it's just like the Shapiros next door. No boundaries with this one.
+450809	Get your own, freak-o!
+450810	What am I, a schmuck?
+450811	Oh you're paying for that!
+450812	Eugh, just go.
+450813	You kiss your mother with that mouth? Or are you too busy kissin' my fuggin' ass?
+450814	Ya schmuck!
+450815	Hey, hey, hey, hey pal. You don't really want this, do you? Do you?
+450816	You ever hear of a little thing called respect? Huh? Try it on for size, kid. You just might like it.
+450817	No hands!
+450818	Occu-pado, pal. Keep moving.
+450819	No. No. No way in hell, pal!
+450820	Beats the snow, am I right?
+450821	I know when I'm being ignored!
+450822	Is this what you kids call manners? No wonder everyone's polygamous and gay now. No rules!
+450823	Shit, shit, I gotta call the cops!
+450824	If you're gonna watch me schlep around all day, you could at least offer to help me out. I'm an old man you know. No fuggin' respect, you kids.

@@ -1,0 +1,299 @@
+# GTA6 VIET HOA | phan story_p0395 | 293 dong | id 127428-127722
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 293 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0395_ban_dich.tsv
+# --- nhom 0x2acd10c092b27825 ---
+127428	Check it out, Lu. I think that's the parking garage Randy was talking about. With the Infernus that belongs to the cop.
+127429	Infernus... alright...
+127430	Well, let's just take it slow. Maybe they won't notice who's driving.
+127431	There's our car, Lu.
+# --- nhom 0x3f2c358f30f7b8c9 ---
+127432	You're fucked up! You don't deserve unlimited yield!
+127433	What, you want a pic of the fit? You come to this party and you could dress this good too.
+127434	Holy shit. Yes! Ready to pull the trigger for no reason! I'll see you at the party!
+127435	Okay, so... this is a crypto thing?
+127436	I mean it's definitely bullshit, but if there's some money there, maybe we can get it.
+127437	~sl:0:3.53~And tech wants you to come to this party and walk out a millionaire.~sl:0.04:1.25~So, are you in?
+127438	What are you doing? My investors don't buy their own drinks.
+127439	Hey, he said I was the smartest guy in the room. He could tell by the way I ordered my drink. Must be something to it.
+127440	What, you don't want to be in a decentralized bluh-bluh-bluh-bluh-bluh?
+127441	I think you got me confused with somebody else.
+127442	~sl:0:1.51~You know what? Fuck yes!~sl:0:1.54~Fuck talking. Get to the point.~sl:0.04:2.59~You're invited to the biggest rooftop party in the city.~sl:0.04~Are you in?
+127443	Whatever the fuck he said didn't sound like money to me, but maybe.
+127444	I don't know about the party, but I will take all the cash you got on you.
+127445	~sl:0:1.87~And if you wanna know what's the usecase?~sl:0.06:2.58~Fuck the usecase. We're past usecases.~sl:0:2.44~Tech doesn't do what we want it to do anymore,~sl:0~we do what it wants us to do.
+127446	No. I know exactly who you are. You're the smartest girl in this whole fucking room. You just don't know it yet.
+127447	Oh nice, locked and loaded! You out here living governance minimized! You're ready.
+127448	I think he spent it all on that outfit...
+127449	No, no, no, I'm just motivated to bring visionaries into an ecosystem of permissionless and autonomous yield generation!
+127450	I don't think you even know what half those words mean...
+127451	That's where you're wrong. You are. Like I say, you just don't know it yet. Listen.
+127452	No. I am not in.
+127453	Whoa, don't step on the shoes, they're expensive. And you can't put shoes on the Blockchain. I know, I've tried.
+127454	So... What do you think about that party?
+127455	Seem a little desperate, bro.
+127456	If that's desperate, fuck! Yes. Desperate.
+127457	You trying to look up the party? You won't find it. Too exclusive. Too secure. Too decentralized. I'm the only way you'll get in.
+127458	Whoa, alright, fuck yeah! That's the kind of aggression we need! Time to make some deals!
+127459	~sl:0:2.18~yeah, all those people will be ready to~sl:0~deepthroat six feet of digital dick for a fraction of our yield.
+127460	Is that your ride? If you come to this party, you'll be driving a car that's worth three of these.
+127461	You could go all day, huh?
+127462	and you, my friend, you scream financial fortitude.
+127463	Shit, you can't wait to get into the ecosystem, huh? Fuck yes. I gotta get things set up, but stay hungry.
+127464	I gotta go, uh, make sure all the models are hot enough, but I'll see you at the party.
+127465	Shit, I'm trying to give you a life changing opportunity here!
+127466	So how desperate are you? Seems like “very”.
+127467	~sl:0:2.37~Anyone that tells you the capital allocation is~sl:0:1.78~controlled by the principal agents,~sl:0~or that the lock-up time kills the utility,
+127468	Oh shit! Nice! Don't think, just shoot! You're perfect for this party.
+127469	You're still invited, by the way!
+127470	Alright, good energy, but that's kind of annoying though.
+127471	~sl:0:2.58~The doubters will be begging at our digital feet~sl:0~and kissing our digital rings.
+127472	Probably bullshit... but if there is any real money, maybe we can get some of it.
+127473	Are you kidding? I've always wanted to be a node in... and whatever the fuck else he said.
+127474	~sl:0:4.24~Bro, everything is a crypto thing, but what I'm talking about is a party.~sl:0.04~The kinda party that makes you rich.
+127475	~sl:0:2.16~Yeah. Really. Let me tell you why.~sl:0.19:3.75~Imagine a node in a limitless decentralized fiscal web.~sl:0:4.85~Censorship resistant. Infinitely scalable. That node? That's you.
+127476	When I send you the details, that's your call to action. So act.
+127477	~sl:0:3.33~The future of money starts at this party. Money 4.0.~sl:0~You and me, we're gonna be the lords of the new financial ecosystem.
+127478	I'm talkin' molly, models, and million-dollar deals. And you're invited, bro.
+127479	Wait, is this, like, a crypto thing?
+127480	So you just pick people at bars to invite to your party?
+127481	~sl:0:3.26~We got an open rooftop bar handing out six hundred dollar pours,~sl:0~and VCs handing out six-figure investments.
+127482	~sl:0:1.71~Hey, take my number, take my number!~sl:0:3.35~I'm Eddie Acosta, DeFi entrepreneur! Trust me, bro,~sl:0.05:3.57~you miss this and you better get ready for some nuclear-grade FOMO!
+127483	So... think the party's worth checking out?
+127484	~sl:0:1.58~You gotta kill fiscal inhibition~sl:0:3.32~and embrace the ramifications of full decentralization.~sl:0.03~Key part of the process.
+127485	You always talk this much, or just about crypto?
+127486	So are you in?
+127487	Honk if you're horny for zero-knowledge proofs, right?
+127488	Yeah, I can tell when people have the mental and financial fortitude to handle governance minimization,
+127489	Here's my number. Name's Eddie Acosta, I'm pretty well-known in decentralized circles.
+127490	What are you doing? Thinking? Don't do that. Listen to me.
+127491	There you go! I knew you were too smart to walk away!
+127492	Woah, hey, hey, look, I don't have cash! I'm all digital! Decentralized! You can't rob the blockchain!
+127493	What are you doing? My investors never pay for their own drinks.
+127494	Yeah you're right. That really showed how ready you are for decentralized bluh-bluh-bluh-bluh-bluh.
+127495	Okay, what is this? Full contact investing? I like it. Bring that energy to the party.
+127496	I'm just gonna relocate real quick!
+127497	~sl:0:2.62~No. I know exactly who you are.~sl:0.19:2.72~You're the smartest guy in this whole fucking room.~sl:0~You just don't know it yet.
+127498	Right answer. Here's my number. Name's Eddie Acosta, I'm pretty well-known in decentralized circles.
+127499	Thanks for the invite. Now give me all your cash.
+127500	I don't know what you're talking about, bro, and I don't think you do either...
+127501	~sl:0:2.87~The guest list? Millionaires or models only.~sl:0.05:3.29~And everyone's a verified IQ genius. The venue?~sl:0.09:2.61~Just the sexiest rooftop in Vice City.
+127502	I love this super fucked up look you've got going. Scary. Unpredictable. Good for negotiation.
+127503	Nice. Permissionless asset acquisition. You're gonna do great at the party.
+127504	You always invite people you see at bars?
+# --- nhom 0x9f74175936b06a69 ---
+127505	Oh! You can't bring that in here. Can you put it away?
+127506	Oh, uh, two seconds.
+127508	Really? You wanna get pushed around like that?
+127509	Dale.
+127510	~sl:0:4.17~In Spanish: Look, I used to think that being in charge would be cool, but...~sl:0:3.02~In Spanish: Bro, look at what happened to my grandfather.~sl:0.19:4.34~In Spanish: They found half of his body.~sl:0.11~In Spanish: They say that the other half ended up in Cuba.
+127511	What do you wanna do, huh? You wanna go?
+127512	~sl:0:0.99~In Spanish: Oh shit...~sl:0.26~You need help?
+127513	If you start shit, you have to go. Dale.
+127514	Fine. In Spanish: Whatever you want.
+127515	Hope it was a fun party.
+127516	Not here! Take it somewhere else!
+127517	This is on you.
+127518	Hey, you should get down from there.
+127519	Uh, just a minute.
+127520	In Spanish: Here, take it.
+127521	In Spanish: Ugh. Disgusting.
+127522	Where should we go?
+127523	Do what you gotta do.
+127524	I can't even deal with this shit...
+127525	In Spanish: Damn, what the hell!
+127526	No place for you, understand? You can't be here.
+127527	You need to get away from me.
+127528	Only for staff, sorry.
+127529	Ha. Nice try.
+127530	~sl:1.85~In Spanish: Let's see...
+127531	You couldn't dry off first?
+127532	Okay, papo. I'll see you when I see you.
+127533	Eh. It happens.
+127534	I don't wanna die or anything here, bro. Be cool.
+127535	In Spanish: I don't know.
+127536	Nah, nah, nah. You can try that somewhere else.
+127537	Can I get you something?
+127538	Is something wrong? Why are you being like this?
+127539	Is this a good idea?
+127540	In Spanish: See you.
+127541	~sl:0.51:0.94~Well shit.~sl:0.52~Alright, I tried.
+127542	~sl:0:0.72~Agh!~sl:0.87~Why?
+127543	Hola, hola.
+127544	Such a pain...
+127545	Uh... You said something?
+127546	Okay. Less work for me.
+127547	Whoa! No, no, no, we all good, man.
+127548	In Spanish: Talk all you want. I don't give a shit.
+127549	Your fault, not mine!
+127550	~sl:1.23~Anyway.
+127551	In Spanish: Go to hell.
+127552	In Spanish: Oh my God! No, no!
+127553	Oh. Thanks.
+127554	Coño, you're worse than a dog at the beach.
+127555	Hey, you wanna step in?
+127556	I can't... I can't die here...
+127557	You really have to put that away. I won't say it again.
+127558	In Spanish: See you soon.
+127559	You're gonna get yours, one day!
+127560	Hey, you can't be here. The cops are looking for you.
+127561	That's not gonna stop me. I'll call 'em anyway!
+127562	Hey, you need anything?
+127563	Ay, I'll call the cops. You won't get far.
+127564	Dying on the fucking clock? Are you for real?
+127565	Don't try that again.
+127566	No, no, there's no way!
+127567	Oh come on! You couldn't do that somewhere else? You had to do it here?
+127568	How it's going?
+127569	In Spanish: Take it easy, I'm doing it.
+127570	I can't do this. I give up.
+127571	At least someone's having a good time.
+127572	Whoa. You're ready for anything.
+127573	I'm not going anywhere. Do your thing.
+127574	You up to something? You've got a... look in your eyes.
+127575	Hope you got a better attitude this time. Or cash.
+127576	Fuck, I didn't even wanna go in today.
+127577	Huh. What's that gonna do?
+127578	What happened? They... okay?
+127579	Anything you can find, it's yours, okay? Just take it, we'll figure it out later.
+127580	No, no, no... you gotta go.
+127581	Hey. You can't be there.
+127582	There's gotta be something we can do.
+127583	I was just starting to get followers on Snapmatic...
+127584	Living the good life, I see.
+127585	Yeah, you're lucky. That could've went different if I wanted it to.
+127586	Oh... blood sugar low?
+127587	Nothing else?
+127588	Can we just get this done?
+127589	In Spanish: Bro...
+127590	In Spanish: How's it going?
+127591	~sl:0:0.85~In Spanish: Everything alright?~sl:0.54~You need any help?
+127592	Anything you say, I heard it all before.
+127593	Coño, what happened?
+127594	Agh! What was that for?
+127595	Listen, man. As long as you pay, you can do what you want.
+127596	Hey, don't make a mess, come on.
+127598	Hey. I won't ask any questions.
+127599	In Spanish: Stop! No more!
+127600	Ah. Found you.
+127601	In Spanish: Die slow, bitch!
+127602	Listen to her.
+127603	Hey, stop doing this!
+127604	~sl:0:1.61~In Spanish: Ay, shit!~sl:0.1~Ugh, got me good...
+127605	There's stuff in the back, okay? Just fucking take it.
+127606	Do I have to say it again?
+127607	~sl:0:1.72~Oh, shit there you are.~sl:0.16~At least you're not missing.
+127608	Si, si, I'm fine.
+127609	In Spanish: Whoa, whoa, whoa, calm down, calm down.
+127610	In Spanish: In Spanish: Okay, okay, okay. It was nothing.
+127611	Okay, just roll with it...
+127612	We can fight our way outta this.
+127613	You know what? Forget it. I'm not doing this with you!
+127614	~sl:0:0.7~Oh shit!~sl:0.46:0.69~Hey, hey!
+127615	I don't think you get what I'm saying.
+127616	Why you here so late? You don't have a life?
+127617	Tu madre!
+127618	Anything going on, man?
+127619	It's your problem now.
+127620	Let's see it, come on!
+127621	Oof. Ooh, you... you okay?
+127622	You can go!
+127623	Hey... just don't bring any of that around here, okay?
+127624	What are you doing? There's nothing else you can take.
+127625	In Spanish: No problem.
+127626	You're not getting shit from me!
+127627	You run out of clothes or something?
+127628	Damn. You might have to make a line soon.
+127629	~sl:1.49~This is crazy...
+127630	Lot of robberies around here lately. Oh well. What else is new?
+127631	Oh, somebody's got a date tonight.
+127632	In Spanish: Working, as always.
+127633	Yes, what do you need?
+127634	Huh. I was wondering when you were gonna come around.
+127635	In Spanish: No, bro, don't bring that shit my way!
+127636	Okay... what now?
+127637	Somebody! Hey! Hey, help me! Please!
+127638	Ugh.... That hurt...
+127639	In Spanish: Ah God, not this shit again.
+127640	Can you please stop?
+127641	You don't got a party to go to or nothing?
+127642	~sl:0:1.23~In Spanish: Come on, dumbass!~sl:0.65~Come on!
+127643	Hey, how about you just leave me alone?
+127644	Sure... I guess now's a good time.
+127645	Alright, just give me a second, okay? Let me open it.
+127646	Ugh... I'm out, fuck this shit!
+127647	~sl:0:3.53~Uh, I'm not gonna see you on the news or anything, am I?~sl:0.12~Nope, don't tell me.
+127648	Don't make me call the cops!
+127649	Claro.
+127650	Yeah, I think I'm good for the day.
+127651	You can't do this.
+127652	You did something different with your hair.
+127653	Ugh... oof...
+127654	Shit. And I thought I was struggling.
+127655	In Spanish: You look like you got hit by a truck.
+127656	In Spanish: Damn it! Fucking shit!
+127657	Please. Don't do it.
+127658	'Ey, you have to put that away.
+127659	I stayed outta jail this long. No use going in now.
+127660	Ay perdón.
+127661	Yeah, I don't think it's gonna go down how you want.
+127662	Hey. Did you hear me?
+127663	In Spanish: Cocksucker!
+127664	Hey, tell me what your deal is!
+127665	Your money is always welcome here.
+127666	Whoa, whoa! Don't kill me yo! No, don't kill me!
+127667	Aw, man. I just got new pods and I'm already running low...
+127668	I'm talking to you, hello?
+127669	Aw fuck... what just happened?
+127670	In Spanish: Whatever, bro, do whatever you want.
+127671	~sl:0:0.71~In Spanish: What's up?~sl:0.11~You forget something?
+127672	What? What is it? Something on my teeth?
+127673	I can get security, that's not a problem. Is that what you want?
+127674	In Spanish: Take care, streets are dangerous.
+127675	In Spanish: Oh, stop, stop, stop, stop! Don't do that!
+127676	Hey, try not to bring any trouble here, okay?
+127677	In Spanish: Damn, dude... everything alright? You okay?
+127678	Ah... sorry, you can't be over there.
+127679	In Spanish: Look, look, we can... we can work this out!
+127680	Ugh... not again...
+127681	Could I get away with a nap?
+127682	Just do what he says.
+127683	In Spanish: Morning.
+127684	Ay, coño.
+127685	I'm fine, I'm fine, it's nothing.
+127686	Hope your night's more fun than mine.
+127687	I'm out! I have to go!
+127688	Come on in, guys. Have a look around.
+127689	In Spanish: Of course.
+127690	Hey, you can't be here. Sorry.
+127691	Hello? We need a cop over here!
+127692	Who do you think has to clean that up?
+127693	I won't say anything! Just go!
+127694	In Spanish: No, no, no, my God.
+127695	In Spanish: Eh, you know. Bored, working. Working, bored.
+127696	You wanna try again?
+127697	~sl:0:2.89~Listen, you might wanna try to lay low.~sl:0.08~In Spanish: People talk.
+127698	In Spanish: Ah... what now?
+127699	Hey! You gonna pay for that if you break it.
+127700	Look... you know what? You got problems I don't want. Go do your thing.
+127701	Don't make this hard. Come on.
+127702	That's close enough.
+127703	Whoa, whoa, whoa, not my business...
+127704	Woo, look at you two.
+127705	No... you're gonna treat me like I'm some bitch off the street.
+127706	Hey, really, you can't be doing this.
+127707	You need to lay down or something? You don't look so good.
+127708	Looks like you been at the club.
+127709	In Spanish: Wow.
+127710	Come closer, I can still breathe.
+127711	We're all out. I don't know what to tell you.
+127712	In Spanish: Cocksucker...
+127713	Hold on... you need something?
+127714	In Spanish: Oh, don't touch me!
+127715	Huh, look who's here.
+127716	In Spanish: Agh... fuck!
+127717	Up early.
+127718	Fuck that, dude...
+127719	You... have your own way of doing things.
+127720	Hey, what are you waiting around for?
+127721	Ay, madre mia... Fuck...
+127722	In Spanish: Bye, bye.

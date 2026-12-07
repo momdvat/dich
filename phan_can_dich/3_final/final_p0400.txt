@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan final_p0400 | 350 dong | id 335105-335454
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0400_ban_dich.tsv
+# --- nhom 0x78e15e94a3da6455 ---
+335105	Leonida Flamingo
+335106	Dynamic Fill 3
+335107	Dash VIP Rims
+335108	Phoenix Reborn
+335109	Eight Spoke 10~case_lower~s~case_end~ SUV Rims
+335110	Classic Streak 1
+335111	Simple Sump Guard
+335112	Ultimate Rogue 2
+335113	Heavy Metal 2
+335114	Flat Designed Rims
+335115	Pro Champion Racer 2
+335116	Vapid Eagle 1
+335117	Squiggly 2
+335118	Chavos XS Sports Racer 1
+335119	Breakfast
+335120	Champion Racer Sponsor
+335121	Anarchist Dominator
+335122	Welded Side Steps
+335123	Full Donk Setup
+335124	Street Racer 1
+335125	Flame Rider 1
+335126	Thick Wing
+335127	Gearhead Hot Rod Wheel
+335128	Two Tone 1
+335129	Aphid Stripe 1
+335130	CSI Anime Special Edition
+335131	Hot Rod Flames 1
+335132	Burning Flag 3
+335133	SFW Endo V2 Rims
+335134	Lower Fill 4
+335135	Armory 2
+335136	Red Terada
+335137	Raptorade Sponsorship 2
+335138	Growler Stripe 3
+335139	Extended Windshield
+335140	Pro-Racer 2
+335141	Dirty Player
+335142	Simple Windshield
+335143	Yellow Fukaru
+335144	Torq Wheels Special 1
+335145	Dirt Track Racer
+335146	Gellhorn Raceway Pro 4
+335147	Split Five Muscle Rims
+335148	Leather
+335149	Accent
+335150	Dual Tone 2
+335151	Benefactor
+335152	Satin Chrome
+335153	Turbo Drafter 2
+335154	Color fill with accent
+335155	Classic Flames 1
+335156	Houndstooth Suede
+335157	Two Tone Fill 2
+335158	Torq Racer
+335159	U.S. Army Edition 3
+335160	Rectangular Exhaust
+335161	Mer-Can Edition 2
+335162	Off-Road Nerf Bars
+335163	Speedy Boomazoom
+335164	Manga Panel
+335165	Retro Flames
+335166	Lowrider Uni Bottom Spoke
+335167	Seaweed
+335168	Drag Chute
+335169	Vinyl Roof
+335170	Padded Lowrider 3 Spoke
+335171	Camo Woodland
+335172	Two-Faced 2
+335173	Alternate Laced Up Eight-sided Nut
+335174	Sunrise Emperor
+335175	Contender Splash 3
+335176	Infernal
+335177	Upgraded Air Filter
+335178	Race Stripe
+335179	Fractal Twisted Donk Rims
+335180	Revolutionary Azure
+335181	Roadside Romeo 2
+335182	Cifer
+335183	Cyberlines 11
+335184	Street Seat
+335185	Tekspeed Racing
+335186	Comic Book Dash 3
+335187	Buzzin'
+335188	Highend
+335189	Low Profile Wing
+335190	Extended Handguards
+335191	Cadet
+335192	Gellhorn Raceway Edition
+335193	Turbo Upgrade
+335194	Moto-Racer 2
+335195	Declasse High Voltage Scruffy
+335196	Time Machine Red Inverted
+335197	Razor Lines 2
+335198	Square Winged Skirts
+335199	Two Tone Bottom Fill 3
+335200	MyWays Fanatic
+335201	GILF Windsor
+335202	Radar Mono
+335203	Dynamic 3
+335204	Retro 2 Spoke With Plastic Lip
+335205	Westbound Azure
+335206	TORQ Deep Five Rims
+335207	Minimal 00~case_lower~s~case_end~ Rims
+335208	Finish Line
+335209	Jetrider
+335210	Choku-Zuki
+335211	Alternating Street Rims
+335212	Naughty Boy Airboat
+335213	Blood Fever Sovereign
+335214	Traditional Flames 3
+335215	Includes mounts for up to six spotlights and a large lightbar.
+335216	Sizing: 25
+335217	Inset Spoke 10~case_lower~s~case_end~ SUV Rims
+335218	Purple Flames 1
+335219	Gellhorn Raceway Globe Oil
+335220	Serpent Sponsorship Scruffy 1
+335221	Concave Rims
+335222	Upper Fill
+335223	Victory Season
+335224	NEDS Ultra 2
+335225	Retro build with a custom paint job and interior.
+335226	Vapid
+335227	Rippa Race Track 3
+335228	Galvanized Steel
+335229	Spacer 1
+335230	Star Rider 3
+335231	Knuckle Duster Shifter Head
+335232	Bolt Razzle Racer
+335233	Large Ball-Tipped Aerial
+335234	Rounded Snorkel
+335235	Standard Hot Rod Wheel
+335236	Factory Black and Chrome
+335237	Mucky Flames
+335238	Hawx Tires
+335239	Fukaru Drift Tires
+335240	Retro Rider
+335241	Antrax Speed Demon 4
+335242	Manor X Antrax Pro Racer 2
+335243	Custom Blast Pipes
+335244	500 Vintage Style 2
+335245	Lowrider 3 Spoke
+335246	Performance Hood
+335247	Orion
+335248	Redwood Cigarettes Racer
+335249	Tribal Graphite
+335250	Peacock Sovereign
+335251	Machina
+335252	Sessanta Nove Graffiti
+335253	Jagged Layered 2
+335254	Graphite
+335255	Chicano Deluxe 1
+335256	Sizing: 2
+335257	Scarred 3
+335258	Hairpin Hunters
+335259	Pincer 10~case_lower~s~case_end~ Rims
+335260	Sanchez Signature 2
+335261	Tri-Stripes 3
+335262	Flame Lick Blue Inverted
+335263	Mesa Trekker 2
+335264	Tow Charm
+335265	Gothic Tank Cap
+335266	Two Tone Lick 2
+335267	Grotti Monster 3
+335268	Pixel Overdose
+335269	Color fill
+335270	Tall Trumpets
+335271	Color fill with gold lip
+335272	Race Wing
+335273	Street Small Bore Exhaust
+335274	Rugged Retro Rims
+335275	Big Joe Speed Shop
+335276	Terada Spray
+335277	Yellow Rimbalzo
+335278	Pointed Forks
+335279	Contender Splash 2
+335280	Splatter Guard
+335281	Street 3 Spoke With Full Metal Spokes II
+335282	Mudlife
+335283	Sixties Lines 1
+335284	Driftline
+335285	Street Rear Mudguard
+335286	Whiteline VII
+335287	3 Spoke High-end With Horn Pad
+335288	Premium Seats
+335289	Biker Flames 1
+335290	Sizing: 17
+335291	Viper Fangs 2
+335292	Steel
+335293	Stanier Steelies
+335294	Dirty Rebel 3
+335295	Dual Square Exit Exhausts
+335296	Lowrider Seats
+335297	Bravado 90~case_lower~s~case_end~ Aero Rims
+335298	Forgbilt 10 Spoke Rims
+335299	Chrome Lowrider Uni Spoke
+335300	Anodized Green
+335301	Notched Cross Rims
+335302	Laced Up Snowflake Wire Eight-sided Nut
+335303	Outlaw Destruction 1
+335304	Carbon Wrapped Double Exit Exhausts
+335305	Shaped Mesh Trumpets
+335306	Canary Fade
+335307	Lowrider Build - Elite
+335308	Rebel Rims Classic 5 Rims
+335309	Stock Truck Bed
+335310	Davis Flipped Wires Eight-sided Nut
+335311	Beechwood
+335312	Giraffe
+335313	Reaper
+335314	Flat Drag Spoiler
+335315	Retro Brown
+335316	Redi Racer 3
+335317	Retro Build - Ultimate Edition
+335318	Classic Streak 2
+335319	Thick Muscle Fives
+335320	Stockyard Edit 4
+335321	Gloss Red
+335322	Panel Tone
+335323	No Panniers
+335324	Bollokan 10~case_lower~s~case_end~ Rims
+335325	Nevis Off-Road Rims
+335326	Street Racer 4
+335327	Onyx
+335328	Floszen Heavy Fractal Rims
+335329	Bonehead 1
+335330	Chameleon Elegy
+335331	Sport Hood
+335332	Speedlines
+335333	Top Mounted Race Wing
+335334	Modernist 2
+335335	Bitstream
+335336	Asymmetrical Rear Mudguard
+335337	Cybernetik 1
+335338	Comic Book Dash 4
+335339	Retro Outline Sky Blue
+335340	Ultra Buggy 49
+335341	Cooling Bump Hood
+335342	Rally Stripe 3
+335343	Periscope Snorkel
+335344	Moto-Racer Sponsored 3
+335345	Artist 777
+335346	Terada Tires Sponsorship 2
+335347	Royal
+335348	Houndstooth Leather
+335349	Nerto
+335350	Bull Bars
+335351	Leonida Bass
+335352	Off-Road Roof Rails
+335353	Premium Exhaust
+335354	Vapid Eagle 2
+335355	Hawx Paddle Tires
+335356	Karin
+335357	Bitstream 1
+335358	Brand Collection 1
+335359	Aphid Stripe 2
+335360	Flame Rider 2
+335361	Street Spoiler Package
+335362	Split 3 Spoke Donk Rims
+335363	Redwood Cigarettes Racer Inverted
+335364	Freetrail Abstract
+335365	Artist Ahol 'Geographies of Trash'
+335366	Raptorade Sponsorship 1
+335367	Popovič Racer
+335368	Drifter Elegy
+335369	Short Skid Plate
+335370	Chicano Circular 3
+335371	Vapid Sport Classic Rims
+335372	Forgbilt Fractal Rims
+335373	Ornate Gothique 1
+335374	Pro-Racer 3
+335375	Red Litebeam
+335376	Third Eye Youga
+335377	Venomous Marshall
+335378	Vapid Oblivion
+335379	Street Rims
+335380	Plain Velvet
+335381	Red Atomic
+335382	Razor Finish
+335383	10~case_lower~s~case_end~ Tear Spoke Rims
+335384	Brush Strokes 2
+335385	Side Facing Exhausts
+335386	Engraved Davis Spoked Tri-Wing
+335387	SFW Endo Predecessors
+335388	Twin Stripe Layered
+335389	Sanchez Signature
+335390	Simplified High-end Race Wheel
+335391	Tracer 2
+335392	High-end Race Wheel
+335393	Vapid Police Issue
+335394	Antrax Speed Demon 1
+335395	Cartright
+335396	U.S. Army Edition 2
+335397	Jackals
+335398	Cutout Uni Spoke Wheel
+335399	Keep Leonida Pollinated
+335400	Nugget Boomazoom
+335401	Sportsman 3
+335402	Welded Off-Road Bumper
+335403	Medium Donk Setup
+335404	Shuriken Striker 1
+335405	U.S. Army Edition
+335406	Rimbalzo Off-Road Paddle Tires
+335407	Cross-Dyed Leopard
+335408	Rallydriver
+335409	Nemesis 2
+335410	Knife Hilt Shifter Head
+335411	Flat Sixes
+335412	Engine Upgrade Stage 3
+335413	Double Butterfly Blower
+335414	Pro Champion Racer 1
+335415	Twin Rugged Aerials
+335416	Dynamic Fill 2
+335417	Chrome Lowrider 3 Spoke
+335418	Grid Lines 2
+335419	Incinerator
+335420	Classic Chopper Setup
+335421	Flamingo Bobcat
+335422	Stadium Exhaust
+335423	Lowrider Caddy
+335424	Grotti
+335425	Side Stripe 3
+335426	This will restore any worn wheel parts to their base condition.
+335427	Hawx Racer 3
+335428	Floszen Classic Race Rims
+335429	Hawx Sponsor Racer
+335430	Brushed Streaks 1
+335431	Green Sunstrip
+335432	Chicano Snakeskin 1
+335433	Big Bad Monster
+335434	Retro Build - Advanced
+335435	Artists PichiAvo
+335436	Baldur Lowrider Tires
+335437	Growler Stripe 2
+335438	Aerofoil Filter
+335439	Matte Metallic
+335440	Perforated Off-Road Exhausts
+335441	Ripped Up
+335442	Redline I
+335443	Sandblasted Cliffhanger
+335444	Cryptkeeper
+335445	Baldur Off-Road Tires
+335446	30% Black
+335447	Ink Dash
+335448	Radar
+335449	Blue Silk Walton
+335450	Barb Wire Slash Edgeline Edition
+335451	Bionic Skin 1
+335452	Black with color accent
+335453	Gellhorn Raceway Pro 1
+335454	Flip Tank Cap

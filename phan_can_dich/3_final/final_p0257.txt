@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan final_p0257 | 350 dong | id 289195-289544
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0257_ban_dich.tsv
+# --- nhom 0x76c8641a0612ed3d ---
+289195	Kamacho
+289196	Choose a ~o~car~s~ for Lucia
+289197	Jason's car was disabled.
+289198	Carbonizzare
+289199	Speak to the ~o~salesman~s~
+289200	Choose Kamacho
+289201	Choose a ~o~car~s~ for Jason
+289202	Chase ~o~Jason~s~
+289203	Comet Retro
+289204	Choose Comet S2
+289205	Lucia's car was destroyed.
+289206	Choose Baller ST-D
+# --- nhom 0xa94282f6c40c932a ---
+289207	Ay, I'll pay ya to just start swinging on each other right now. Five bands to the last one standing.
+289208	Ay nah, you see buddy?
+289209	Get the hell on!
+289210	You gonna step?
+289211	Stop all that ho shit!
+289212	Shawty filled her pockets!
+289213	I see you! I can see broke from a mile away!
+289214	Nah, that's my family them.
+289215	Fuck you is you doin'!
+289216	Ay, talk to this jitterbug for me?
+289217	I ate that shit. You ain't even in my weight class.
+289218	The pole has been upped! You ain't got long!
+289219	Shit, I'll buy that fit off ya right now, bruh.
+289220	Woah! We ain't doin' that now!
+289221	The fuck is you not getting?
+289222	With yo' broke ass.
+289223	Yeah, that's a lick I wouldn't hit if I was you.
+289224	I ain't even goin' back and forth with ya.
+289225	Shawty a loop.
+289226	Green-ass bitch!
+289227	Crash out on shawty, she ain't on shit!
+289228	If you don't take yo' ass somewhere!
+289229	Not much too now.
+289230	I said slide, ho!
+289231	Woof, my trigger finger was itchy...
+289232	Scary ass!
+289233	Take yo' bitch ass back to Capri!
+289234	I bet you won't go band-for-band, bruh. We can let the money talk!
+289235	Bow!
+289236	Keep yo' junkie ass on that side!
+289237	Ay, ay! Stop playing with us!
+289238	They sliding in the whip!
+289239	They letting anybody pop out now.
+289240	Time ticking!
+289241	A'ight, we even!
+289242	I ain't playing with yo' stupid ass!
+289243	Nah, it wasn't shit!
+289244	Ay! You got the right one!
+289245	You ain't seen nothing!
+289246	I ain't goin' back and forth with yo' lame ass.
+289247	Nah, y'all brought all them folks!
+289248	'Ey, I need eyes on this!
+289249	Get ya partner in check.
+289250	We crashing?
+289251	Nah, fool me once... I'm gonna kill yo' ass.
+289252	We ain't no hoes!
+289253	Beat my ass about it!
+289254	Enough with all this shit!
+289255	'Ey! Hello? Where the hell y'all at?
+289256	Get on that bike.
+289257	Ay, don't get camera shy now!
+289258	Been focusing on my investments, know what I'm sayin'?
+289259	It ain't that deep, shawty.
+289260	Shawty a stepper...
+289261	They think they sneaky. They ain't sneaky!
+289262	Stop playing with me before I buy your ho ass. Wholesale purchase, nigga.
+289263	You dying behind that next time!
+289264	I ain't seen not one of y'all in the slums. Y'all wouldn't survive.
+289265	Argue with a wall, fuck nigga. I'm out this ho.
+289266	You ain't gonna get far. We packed in this bitch like sardines.
+289267	Ay! Them people here!
+289268	Nah, you ain't drill nothing with that.
+289269	Nah, she got some speed!
+289270	Nah, you hear that shit?
+289271	Nah, if you don't slide.
+289272	The hell he go?
+289273	C'mon, stand on business!
+289274	I don't even care about all this.
+289275	Get to it, bitch.
+289276	Don't get scary now!
+289277	They getting off with the product!
+289278	'Ey! Fuck away from me!
+289279	Fuck this, I gotta talk to a nigga about renting a private jet.
+289280	Nah, it's up for your ass!
+289281	I ain't afraid to step!
+289282	You ain't getting comfortable here. Take yo' ass on!
+289283	I'd rather drill shit, this is me being nice.
+289284	You pulling the jugg, huh?
+289285	Are you zooted?
+289286	We can go for it!
+289287	I can't do that with you, bruh.
+289288	Shut ya broke ass up before I buy your house and evict you!
+289289	A'ight, move slowly.
+289290	You can ride in my coupe, shawty. No stolo, I'm riding clean these days.
+289291	Shut the fuck up with all that green shit. I'm sliding.
+289292	I'll fly you out, shawty. Where we goin'?
+289293	If you don't take yo' ass somewhere.
+289294	I could have yo' ass doin' tricks for me tonight if I wanted to.
+289295	You gonna get yourself hurt, shawty!
+289296	Wait, I don't recognize that one.
+289297	If you don't take yo' ass back to that nasty-ass apartment you call a home!
+289298	If you don't get those pincers off me!
+289299	I ain't wasting my time on this ho shit!
+289300	Ay, we be putting folks on T-shirts round here. We some shirt salesmen.
+289301	Ay, who you checked in with?
+289302	What the hell you got goin', dog?
+289303	We ain't playing with you!
+289304	I'll let this bitch off! Stop playing with me!
+289305	You seeing what I see?
+289306	I need mine back in blood!
+289307	You here to gentrify shit, bruh? I already done bought half the block!
+289308	All that joking is for hoes!
+289309	She ain't on nothing!
+289310	Dirt-ass unc.
+289311	Make me set shit off!
+289312	Nah you pay for that shit!
+289313	I'm gonna let you go, shawty. I made a promise to my momma them.
+289314	What the fuck? Move!
+289315	Let me know something!
+289316	You don't got no stripes round here, bruh.
+289317	Everything straight?
+289318	You thought I was gonna let you steal Becky?
+289319	I ain't stressin' on not one of these jits.
+289320	Pocket that, bitch.
+289321	A'ight, I got you!
+289322	Nah, I ain't goin' for that.
+289323	You sure we good?
+289324	Ya boyfriend stay here, shawty?
+289325	They ain't on shit!
+289326	Damn, shawty, ya boyfriend must be broke as hell if he got you out here in the trenches.
+289327	This what you want!
+289328	Nah, buddy! Watch out!
+289329	I sized buddy before you.
+289330	Shit, I guess we open to anybody.
+289331	You see how she staying quiet? That's how you know I'm speaking to her soul!
+289332	Ay, I got twenty dollars right now if you run headfirst into that wall.
+289333	Get yo' junkie ass out my face!
+289334	You getting put on a T-shirt or what?
+289335	Who let them in the trenches?
+289336	Fuck you! Pussy-ass ho!
+289337	He was finna kill yo' ass.
+289338	Ah, here go your bitch ass.
+289339	Ay, I got drunk and bought me a tow truck. Don't make me go get that bitch.
+289340	What you acting dumb for?
+289341	I don't wanna hear not one apology from yo' bitch ass. Stand on ten!
+289342	You done crossed that threshold. Shit gonna get ugly for you.
+289343	This bitch'll sing like a gospel choir!
+289344	'Ey, we got a block for junkies. Take that shit down there!
+289345	You better ask them folks about us.
+289346	And you see? That's all it needed to be right there.
+289347	I knew I should've bought that drone. Would've been found they ass.
+289348	She zooted than a bitch.
+289349	Come out, come out, bitch! We need you for the shot!
+289350	Nah, this bitch a dead-end street!
+289351	I know you ain't juggin' shit!
+289352	Help me look! C'mon!
+289353	Show me somethin'!
+289354	Ay, gimme room!
+289355	I ain't even dealing with yo' ho ass. It's money I could be spending.
+289356	You playing me way too close.
+289357	You ain't got the qualifications to even talk to my ass.
+289358	This why y'all be getting fucked up! Too scary to talk to a nigga!
+289359	This some fuck shit.
+289360	You ain't know what I keep on me, huh?
+289361	I know she got you paying for all types of surgery. Probably got BBLs I ain't never heard of. Shit you can only get in the fucked up part of Europe.
+289362	It be like that.
+289363	You ain't gotta support me, shawty. I come with my own money. You babysitting that man.
+289364	Turn that bitch up!
+289365	Lemme talk to you right fast.
+289366	Fuck all that ho shit!
+289367	Let them old niggas know what we on!
+289368	Do something before I put some money on your head.
+289369	Lemme know if you need to hold somethin'.
+289370	Them folks here.
+289371	A'ight, I'm tapping in!
+289372	You cozy in the trap now! Bars slammed shut, bitch!
+289373	Ya mouth gonna make an issue for you.
+289374	You still owe me from the last pack. I'm too rich to worry 'bout it, but just know that I know.
+289375	Run your ho ass along before I up this bitch on you!
+289376	Get you a headstart.
+289377	Who said you can crash like that?
+289378	Stop playing with me.
+289379	We can take it there.
+289380	Ay, they broke in!
+289381	Nah, I saw something. You know my vision like 20/15. Shit can't even buy alcohol.
+289382	I ain't wasting no more time on this!
+289383	Don't slime me out!
+289384	This bitch been closed years! You know ain't nobody paying taxes for this shit.
+289385	'Ey, we good!
+289386	They be thinking shit sweet. Drill shit. You scared to catch a charge?
+289387	Ay, what? The fuck?
+289388	Bruh think he really one of them, huh?
+289389	Now you just being hard-headed. I hate an obstinate motherfucker.
+289390	Crash out on them people. You know I'll put some money on your books!
+289391	You can get blown down!
+289392	You green as fuck. Take yo' ass somewhere.
+289393	Goddamn, you had that shit built up huh? Auntie been goin' through. Listen to some R&B and let them feelings go, shawty.
+289394	You really gonna run my fade off this shit? I can't believe this shit. Bitch, you are beyond belief!
+289395	Ay! Ay, we got a body here!
+289396	Goddamn, you finally learned, huh? I know ya classes must've been small.
+289397	Ain't no exit for ya bitch ass!
+289398	Don't let me see your ho ass again.
+289399	Keep our shit on lock!
+289400	Nah, don't freeze up now.
+289401	I don't give not one fuck about this shit.
+289402	Know what I'm saying?
+289403	You learning the hard way, huh?
+289404	Is we gridding up or not?
+289405	I'll get up with ya.
+289406	Nah get to it!
+289407	Nah I ain't buying that shit.
+289408	Ay, we got a crashout.
+289409	Ay, Bear! Shut that shit up!
+289410	What you barking 'bout now!
+289411	How the fuck they get away?
+289412	Nah, they wasn't in class with the rest of us.
+289413	Ay, my partner them!
+289414	A'ight I'mma send you shit on BuckMe. Check ya phone.
+289415	I'm too rich to tussle!
+289416	Broke ass...
+289417	Stop with all that barking, I got this shit.
+289418	Get shawty in check.
+289419	Fuck you thought!
+289420	Walk yo' broke ass back to where you came from.
+289421	You working my nerves now! Get from round me.
+289422	Ay, you walking away from the money!
+289423	I'm talking to shawty, broke boy!
+289424	Nah, nah, it was definitely something. My intuition is like... next level.
+289425	Ay, I got a jitterbug for y'all to step on.
+289426	I see someone outside. And yes, they do look broke!
+289427	You ain't gonna be doing all that!
+289428	Ay, what is you doin'?
+289429	Get out of the car and run my fade!
+289430	I need some steppers down here!
+289431	Nah, so you zooted, zooted?
+289432	He running off with the work!
+289433	Shawty spinning back around.
+289434	You lame for even asking me that.
+289435	Shut up talking to me.
+289436	Shawty done mixed me up!
+289437	So what y'all got goin' here?
+289438	I don't wanna hear that soft shit, bruh.
+289439	You ain't supposed to be listening like that.
+289440	What I look like crashing out on you, shawty?
+289441	You back, jit?
+289442	Ay, get yo' ho ass out the shot!
+289443	Weed man, weed man here.
+289444	Not too much on shawty!
+289445	You ain't even serious!
+289446	You thought this shit was friendly?
+289447	See? The shit they do for money.
+289448	You ain't talking your way outta this one, you gonna have to stand on ten toes behind this shit or run the fuck off!
+289449	PTT shit!
+289450	Should've drilled 'em out!
+289451	Y'all know good and well you ain't supposed to be here.
+289452	Why I am still looking at you?
+289453	Keep from round us.
+289454	I'll add that bitch to my collection. I'm scratching the serial off.
+289455	Shit, I oughta up one, too!
+289456	They all got some wheels on 'em!
+289457	They gonna have to send a search party after y'all!
+289458	You got the worst of both worlds, shawty. He old and he don't got no money.
+289459	I don't care about this shit whatsoever.
+289460	What y'all waiting on? Crash!
+289461	They mixed my ass up!
+289462	Nah, nah, the fuck you got goin' on?
+289463	Yesterday's price is, ugh, shit it's actually the same as today's price.
+289464	Get that loop shit from round us!
+289465	They upping the pole!
+289466	Come look that this shit!
+289467	Not too much on them orders, sergeant.
+289468	I don't like how slow you thinking!
+289469	I don't know nothing of that sort.
+289470	Ay that's the motherfucker I was talkin' 'bout.
+289471	I ain't tellin' yo' pussy ass again.
+289472	You better not OD off that shit.
+289473	That's supposed to do something?
+289474	This shit a made-for-TV movie right here!
+289475	They must've got in that wind.
+289476	The house full, partner. Fire Marshall said, “no more hoes.”
+289477	You should pay a fee to even say somethin' to me. I'mma start weeding out you brokies.
+289478	Oh nah, that shit cost money!
+289479	You crashing with the first thing you pulled out the garage, huh?
+289480	Yeah that's my fucking dog right there. Expensive-ass breed.
+289481	I'mma slide.
+289482	Whoopty fucking whoop.
+289483	I can pay somebody to do something to yo' ass. You know that, right? This what I get for being nice.
+289484	I had to protect the investment.
+289485	What y'all folks on?
+289486	Tell lil bruh to play that bitch cool.
+289487	You gonna end up on the news in a minute!
+289488	Ay, they back here!
+289489	Nah, that's my brother them.
+289490	So what we doin'? 'Cause I ain't with the bullshit.
+289491	Speed it up, damn!
+289492	I'm too rich for this peasant talk.
+289493	Ain't no need to be scary. Ay, ay, we just talking.
+289494	Nah, you ain't talking about shit!
+289495	Yo' bitch ass lost hearing?
+289496	Hop back in that piece of shit you rode in on, buddy.
+289497	I'll buy yo' pussy ass right now! Straight cash!
+289498	Ay, who got him?
+289499	We ain't even dealing with each other for you to be talking that crazy.
+289500	This shit'll blam!
+289501	He ain't on shit!
+289502	They fast as fuck, boy!
+289503	What the fuck you on?
+289504	Bruh ain't never doin' his job.
+289505	Up the pole on lil bruh. I'll put money on ya books.
+289506	Don't let me see yo' ass again. Find you a hobby!
+289507	You value ya life? 'Cause I don't.
+289508	You pissed me off! I was just gonna smack you with my money... now I'm upping pole!
+289509	Nah this takin too long let's crash!
+289510	I swear to God, she don't put in no work.
+289511	Nah, they done killed Bear!
+289512	Nah we tied even!
+289513	You ain't learned how to mind ya business?
+289514	I told you I was him.
+289515	You trippin'!
+289516	This broke nigga.
+289517	Let me talk to the man, damn!
+289518	I see what it is. He don't make enough money to even speak publicly. You pay the bills, you pay for his silence. I overstand, shawty.
+289519	'Ey, bruh, this ain't where you stay.
+289520	Don't make me up this bitch!
+289521	Ay, what you see?
+289522	Ay, I can pay someone to get rid of the body.
+289523	Save ya money, bruh, you don't look like you got a lot.
+289524	Tap in with me, we gonna find 'em.
+289525	Buddy done spun the block.
+289526	Nah, I'm not doin' this shit again!
+289527	Crash out, partner. You know I'll pay for ya bail.
+289528	Search this bitch top to bottom. They in here!
+289529	Ay! Them folks here upping the pole!
+289530	Get up out that bitch!
+289531	I don't wanna hear that ho shit!
+289532	Bruh wonder why he broke. He ain't never working!
+289533	I know you ain't comfortable round here, shawty. I see it in your posture.
+289534	Ay! Oh, you a goner.
+289535	Where my brother them? I need y'all!
+289536	I'm putting a bag on ya head!
+289537	She was fried!
+289538	Hurry this shit up so I can catch me a body.
+289539	I'll shoot a money gun at y'all and watch you hoes pick up my stack...
+289540	Who sent for yo' ass?
+289541	Ay, what was that?
+289542	Pop out.
+289543	A'ight, we straight.
+289544	I got this shit...

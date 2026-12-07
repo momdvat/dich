@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0624 | 350 dong | id 402635-402984
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0624_ban_dich.tsv
+# --- nhom 0xfdebcfc5928c4448 ---
+402635	I'm just gonna take your silence as a long, grovelling apology.
+402636	Have fun with the cops, bitch, bye
+402637	Jesus! What's your problem?
+402638	Oh, you're walking away? You're literally just walking away? Wow, such a fucking bitch!
+402639	Hey, I get it, your life clearly sucks, but you don't get to take it out on everyone else!
+402640	I got a thing to get to, so, yeah...
+402641	Stop it! This is supposed to be a safe neighborhood, and you are terrorizing everyone!
+402642	We gotta, um... get going...
+402643	You're just sad. But not in a way where I have sympathy for you. You're sad in a way that I hope you die.
+402644	Alright girl, I'm out!
+402645	Uhh, are they okay?
+402646	Oh God, you look so gross. It's people like you who are tanking the property value in this neighborhood, you know that, right?
+402647	Oh ew.... are you okay?
+402648	This shit is definitely not worth it, I am so done!
+402649	I'm on my way to my next showing, so if you keep following me, you can see a house you'll literally never be able to afford in your sad fucking life!
+402650	You know this is supposed to be a good neighborhood? Not one with assholes like you running around!
+402651	Oh my God, for real, stop!
+402652	What? Who are you, get out of here!
+402653	Umm, what did you just say?
+402654	Ow, shit, what is wrong with you? Fuck...
+402655	Ugh, you are one messed up freak, you know that?
+402656	Nothing else to say? Ugh, of course!
+402657	Ugh! Asshole!
+402658	What the fuck, rude! There is no reason to talk to me like that, you understand?
+402659	Ugh, I am literally done with you! I'm done!
+402660	Get the police down here, I was attacked!
+402661	We're just gonna get out of here now...
+402662	Again? Really? Uh-uh, there is not enough time in the day for me to deal with your bullshit again!
+402663	I'll use this if I have to!
+402664	Ugh, freak...
+402665	Don't ignore me, I am speaking to you, asshole!
+402666	Yeah, you can't treat us like that!
+402667	Hey! Stop listening to us!
+402668	Umm, did you need something or what?
+402669	Oh my God, you're a literal child...
+402670	~sl:0:1.29~Fuck, fuck!~sl:0:3.45~I was literally about to close on a four million dollar condo for my client!~sl:0.04:2.14~The deal's probably falling through as we speak,~sl:0.02:2.17~you know how much commission you just lost me?~sl:0.04~More money than you'll probably ever make in your life, you fucking loser!
+402671	That's it, you do whatever the hell you want, I don't care, I'm done giving you my attention...
+402672	Yeah, of course, anything!
+402673	Umm, hello, do you see what's happening here? Could use some help!
+402674	Girl, no, what is wrong with you?
+402675	Okay, so you admit I'm right and you're wrong? Good, I can accept that.
+402676	Ugh you are such a fucking creep!
+402677	Wow, really? Gonna run away? How embarrassing for you!
+402678	Please, seriously, just don't!
+402679	Literal trash...
+402680	Ooh, get it, girl!
+402681	Okay, uh where was I...
+402682	What, I didn't do anything!
+402683	Ow! What the hell was that?
+402684	I bet you think you look like hot shit, huh? Because, honestly, you might as well have a tag saying “I shop at Tisha Wocka”. So pathetic...
+# --- nhom 0xfb3ebeb2810a92cc ---
+402685	Vehicles with attachments can't enter Moses' auto shop.
+402686	Sell your vehicle or drive it out of Moses' auto shop.
+402687	Futo?
+402688	Moses isn't interested in this vehicle. Use ~b~WAiNK ~BLIP_APP_AI_ASSISTANT~~b~ to check if it's a model he'll buy ~1b~
+402689	You already have a vehicle inside Moses' auto shop.
+402690	Moses has locked up due to a disturbance. Come back when things cool down.
+402691	These vehicles belong to Moses and can't be stolen.
+402692	Sultan?
+402693	Crawler?
+402694	Moses only provides vehicle services while you are wanted. Return in a vehicle.
+402695	Moses won't take in any vehicles stolen close by.
+402696	Hold ~INPUT_INTERACT_LOCKON~ then press ~INPUT_INTERACT_LOCKON_A~ to sell a vehicle to Moses.
+402697	Moses' daily budget for buying vehicles has increased.
+402698	Moses hasn't dealt with the last vehicle you brought him yet. Come back later.
+402699	You can't visit Moses while the cops are nearby or in pursuit.
+402700	This vehicle is not accepted at Moses' auto shop.
+402701	Moses won't buy vehicles with ~b~trackers ~BLIP_STYLE_VEHICLE_STAT_TRK_INT~~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~~b~ Use WAiNK ~BLIP_APP_AI_ASSISTANT~ to check a vehicle's specs.
+402702	Moses has hit his maximum budget for today.
+# --- nhom 0x703ac533d0cf8742 ---
+402703	In Spanish: There's more, there's more!
+402704	I'm walking...
+402705	I got a spot for you at my place...
+402706	In Spanish: Fucking come already.
+402707	In Spanish: Now where are these sons of bitches...
+402708	Got business to handle...
+402709	In Spanish: C'mon...
+402710	Nice hair, chica.
+402711	I don't know your face... I don't know your fucking face...
+402712	I'm ready. You ready?
+402713	In Spanish: The Beast will bring you back to me...
+402714	In Spanish: Blood from my blood...
+402715	This your whip?
+402716	In Spanish: Let's go, fast!
+402717	Handsome guy like you... The world just open ass cheeks for you, huh? Well not here, bro.
+402718	He didn't do shit.
+402719	Lay down... lay down, bitch!
+402720	In Spanish: Someone's coming, bro, and has guns.
+402721	In Spanish: See you later, dumb bitch...
+402722	In Spanish: The Beast will guide me...
+402723	Be patient, baby...
+402724	Okay, I see you...
+402725	In Spanish: Yo! A son of a bitch broke in!
+402726	In Spanish: Don't see them anywhere.
+402727	Come back later...
+402728	What? Wanna see what we do here?
+402729	You're lost. Walk away.
+402730	In Spanish: Fuck away!
+402731	You're fucking pushing me, fool...
+402732	One more time. C'mon.
+402733	In Spanish: Is there someone out here?
+402734	In Spanish: 'Ey, get me a beer.
+402735	In Spanish: Get their ass!
+402736	In Spanish: The Beast will get you.
+402737	In Spanish: I'm more than ready!
+402738	There's my friend!
+402739	This asshole is lost, man...
+402740	I've been about this for fifteen years, bitch!
+402741	This fool's a bitch!
+402742	In Spanish: You tired already?
+402743	You're a lil bitch!
+402744	In Spanish: I hear you breathing...
+402745	Think you can just drive that shit around?
+402746	C'mon, keep up.
+402747	We using guns now?
+402748	Don't make me drag you...
+402749	You tryin' to get high?
+402750	In Spanish: Bah, I'm not gonna waste bullets in this bullshit.
+402751	You would beg. You can always tell the ones who beg.
+402752	In Spanish: M7 until death, remember that!
+402753	You need to get out my face!
+402754	In Spanish: Go after her!
+402755	Run away! Run away!
+402756	In Spanish: We betting on that girl or what? I wanna hit that shit too.
+402757	In Spanish: You know what the Beast wants!
+402758	You were just talking... so talk!
+402759	Eat the shit out of my ass!
+402760	Got some shit against me?
+402761	In Spanish: I'll remember that sweet little ass.
+402762	Don't slow down!
+402763	In Spanish: C'mon, brother! Fight!
+402764	Is now good?
+402765	In Spanish: Guys, are you here?
+402766	You're leaving. Now.
+402767	In Spanish: Don't let 'em take it away!
+402768	See your ass in jail, bitch!
+402769	In Spanish: Nothing's here.
+402770	If you wanna go, then you go first.
+402771	C'mon, right in my face! I'm right here!
+402772	Oh you are brave.
+402773	In Spanish: You wanna be in the Seven? Then shoot!
+402774	Open wide...
+402775	Get back to your lil biker gang!
+402776	I'll be calling for you...
+402777	In Spanish: Fast! Let's go!
+402778	In Spanish: You're stupid! What's wrong with you?
+402779	C'mon, we don't bite.
+402780	Back so soon, huh?
+402781	In Spanish: End them here! Do it!
+402782	You think you're safe if you stay quiet? Okay... For now...
+402783	I know he's not fucking you good, mami.
+402784	Welcome back, brother...
+402785	In Spanish: The Beast is here!
+402786	In Spanish: Neither me nor the Beast wants you...
+402787	We're ready to die, do it.
+402788	In Spanish: There you go...
+402789	You got a gun. Shoot me then.
+402790	Mm! Finally!
+402791	In Spanish: Don't push it!
+402792	In Spanish: No way out!
+402793	In Spanish: Oh fuck! Careful!
+402794	Fuck all this...
+402795	Tweakers...
+402796	In Spanish: Shit, they're taking the transport.
+402797	In Spanish: Go hard!
+402798	You need to rest? C'mon, I got you!
+402799	You got a weapon already. Perfect. C'mon.
+402800	Put a bullet through your heart!
+402801	In Spanish: What did the Beast send today...
+402802	Put us in the ground! C'mon!
+402803	In Spanish: Look at that piece of shit.
+402804	Nah! You can't be here!
+402805	You mad now? Be mad, come on!
+402806	What? No... you were begging for this!
+402807	Who the... You a fucking narc or what?
+402808	In Spanish: She looks like you know who...
+402809	We dying today!
+402810	In Spanish: You guys should see this!
+402811	Yo! We see your face! We see your face, homie!
+402812	Mm... It's nice...
+402813	In Spanish: Again? Again?
+402814	In Spanish: Check it...
+402815	In Spanish: Try this.
+402816	Did you mean to come here?
+402817	She didn't do anything...
+402818	In Spanish: That's the kinda guy you want, no?
+402819	You guys gonna stick around?
+402820	You know about this hood? You fucked up!
+402821	Want me to drive through you?
+402822	Don't look at me like that.
+402823	In Spanish: What's going on with you?
+402824	This will satisfy him...
+402825	In Spanish: Outsiders...
+402826	In Spanish: You don't deserve the Beast!
+402827	Say something. Say something smart...
+402828	They don't touch our shit!
+402829	In Spanish: Dude! Come, come here.
+402830	We're talking, not you!
+402831	Oye, little lady, come over and make me scream, c'mon...
+402832	Fuck off! ¡Adiós!
+402833	In Spanish: I can handle all these fuckers!
+402834	In Spanish: What's up, how's it going?
+402835	Your friend talks, huh? You wanna eat his dick?
+402836	In Spanish: What the hell are you doing here?
+402837	In Spanish: Get his head, dude.
+402838	In Spanish: Don't ask me.
+402839	Hide that shit, stupid!
+402840	In Spanish: The Seven runs this shit, motherfucker!
+402841	In Spanish: Chucho didn't survive...
+402842	¡Pal centro y pa dentro!
+402843	Don't forget about us!
+402844	Come here, come here, 'sup with you?
+402845	In Spanish: Get closer. No fear.
+402846	In Spanish: You're missing out, dude.
+402847	In Spanish: Look at this... fresh meat...
+402848	In Spanish: Who sees them?
+402849	You got family down here, baby? Maybe I know them...
+402850	In Spanish: Let the Beast's will be done...
+402851	What a stupid-ass question...
+402852	Let's be serious...
+402853	In Spanish: The Beast can't wait anymore!
+402854	Pfft... Here.
+402855	In Spanish: Come fast, I got something!
+402856	Out the way, carepija!
+402857	Get your shit away from us.
+402858	He doesn't bite!
+402859	In Spanish: Where's Jerry with that pizza?
+402860	In Spanish: Don't do nothing stupid...
+402861	I got shit to do, but maybe later.
+402862	In Spanish: What's up, dog?
+402863	So, you wanna stay?
+402864	In Spanish: Turn this shit up!
+402865	In Spanish: You owe the Seven blood, don't forget!
+402866	You're up next!
+402867	You gonna fight?
+402868	In Spanish: Why are you back?
+402869	I can make you talk...
+402870	In Spanish: Get her head, dude.
+402871	See you again. But don't keep me waiting, homie...
+402872	In Spanish: Suck it.
+402873	You guys want me to show you the barrio? Is that why you here?
+402874	This is for you! For you!
+402875	In Spanish: The Beast is hungry, you understand?
+402876	Do the smart thing...
+402877	In Spanish: They're leaving us without transport!
+402878	I'm talking to you, to you! You!
+402879	I like you, bitch!
+402880	You come down here for what? See the sights? Buy a fucking dragon fruit smoothie?
+402881	In Spanish: Mngh... If you want to fight, I'll match you.
+402882	In Spanish: That dude's taking forever...
+402883	In Spanish: You don't have to hide, my friend...
+402884	You stay here, you gotta do something...
+402885	I wanna see what's inside you...
+402886	Get out... I said get out!
+402887	In Spanish: Motherfucker, where are they?
+402888	It's on you. It's fucking on you. It's on you!
+402889	I'm not gonna fucking stop you. Go!
+402890	You come here, we own you, we own you, you know that?
+402891	You don't want to make some babies, mami?
+402892	You got this fool on check like that?
+402893	Walk away. Go ahead. No one's stopping you.
+402894	In Spanish: Shoot!
+402895	In Spanish: Hey! When the fuck are you coming?
+402896	In Spanish: Nah, watch your backs...
+402897	You just moved here? You paid your bills yet?
+402898	No talking! You run!
+402899	In Spanish: You're late on payment, fucker!
+402900	In Spanish: Everyone get over here, goddamn it!
+402901	In Spanish: Don't forget that face...
+402902	You need someone with a real dick.
+402903	Welcome back, baby...
+402904	I got shit to do... Real shit... Business shit...
+402905	Hey... sneaky, sneaky!
+402906	Didn't wanna get your heart broken, huh?
+402907	In Spanish: This is serious, I need people here!
+402908	'Ey, hook me up.
+402909	In Spanish: You gotta choose... Fight or flight, man...
+402910	I can't wait to fuck you...
+402911	I should take your heart.
+402912	I'll make you sing... You wanna sing?
+402913	In Spanish: Stop barking!
+402914	You're cute. fucking cute....
+402915	Heh, okay, mami...
+402916	We can both die!
+402917	Show some backbone!
+402918	In Spanish: If they don't understand the easy way, we go the hard way.
+402919	In Spanish: Yo, dickface, come get fucked up too!
+402920	In Spanish: What, bro.
+402921	'Ey... bro... she like your hostage or what?
+402922	Man up. Stay or go.
+402923	Oye! Climb down!
+402924	In Spanish: The Beast wants you gone!
+402925	I can take a joke, haha, see? Haha...
+402926	In Spanish: Calm down, bitch...
+402927	Who wants to run first?
+402928	In Spanish: Gotta be close.
+402929	In Spanish: We'll come see you soon...
+402930	You're lost... you want the other junkyard...
+402931	In Spanish: The Beast doesn't want you, neither do we.
+402932	In Spanish: I'mma hit this first, you guys can have my scraps...
+402933	Got some shit to say?
+402934	In Spanish: Now I go!
+402935	You got a sister? I hope there's more than one of you...
+402936	Stop stalling!
+402937	Run along home, mama's worried...
+402938	Lost, my friend?
+402939	Take it. Go ahead. It's yours.
+402940	Fuck outta here, tweaker...
+402941	You guys hungry?
+402942	In Spanish: He stole it!
+402943	In Spanish: You guys here for the Beast?
+402944	Get out of here with that shit!
+402945	'Ey, fucker?
+402946	Just do it! I want it!
+402947	Really? Fuck you!
+402948	You! How fast can you run?
+402949	Open my face, c'mon, open it!
+402950	Get out that shit!
+402951	Road's back that way...
+402952	In Spanish: You know who's that?
+402953	Fuck this bullshit, what's up?
+402954	Hold on, brother...
+402955	In Spanish: Okay, false alarm.
+402956	You taste?
+402957	In Spanish: That asshole is mine, mine!
+402958	Lemme come with you!
+402959	In Spanish: Mami, why are you with that dickface?
+402960	In Spanish: Goddamn it, what's wrong with you.
+402961	Come and eat this dick!
+402962	In Spanish: Yeah, bite hard!
+402963	Yo! You step on this block, you owe me!
+402964	In Spanish: You're my bro, bro.
+402965	In Spanish: I called dibs on this bitch!
+402966	In Spanish: Don't slip up, mami...
+402967	C'mere. I think you owe me money. Right?
+402968	Speak up. Speak up!
+402969	In Spanish: Agh! I'll catch you another day!
+402970	What you fucking thinking? Huh? What's on your mind?
+402971	Gonna have some fun?
+402972	Still alive? Then suck it the fuck up!
+402973	Let's find out! Go!
+402974	I'll leave your jaw hanging next time...
+402975	In Spanish: Enough okay?
+402976	You fucking cheater!
+402977	In Spanish: The Beast likes you...
+402978	In Spanish: Make him bleed!
+402979	In Spanish: We die for this shit! Got it?
+402980	She not one of yours, white boy.
+402981	All this shit you see round here? It's fucking mine!
+402982	You with the bikers? Motherfucker!
+402983	Nice to see you again...
+402984	Or I kill you first?

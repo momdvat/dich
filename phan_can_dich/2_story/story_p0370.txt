@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan story_p0370 | 350 dong | id 119699-120052
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0370_ban_dich.tsv
+# --- nhom 0xbecf4e385f15008a ---
+119699	No, no, I still have to do the speech!
+119700	Our sister, the orca, is trapped inside this aquarium, and we're gonna bring her back to the great Mother.
+119701	and we're gonna bring her back to the great Mother.
+119702	Yes, but only for now! Soon they will feel the pain they've inflicted on our siblings in those tanks!
+119703	Do you guys usually end up being chased off by security guards?
+119704	If it's annoying to force everyone to see the pain of the orca, then I will be annoying until I take my last breath!
+119705	I'll take any punishment, if it helps the orca! Just wait until we turn the tables on these guards!
+119706	Hey, watch it. I may not be a cop anymore, but I still got some excessive force left in me.
+119707	You alright after that fall, bro?
+119708	~sl:0:3.74~You have to stay up there until our siblings in those tanks hear your cries~sl:0~and know they are not alone!
+119709	We have to disperse, but we will return! Listen for our call!
+119710	Sorry, I don't have time for any charity projects right now.
+119711	~tone~ [pained] ~tone~Ugh, my skin is starting to hurt!
+119712	Oh, Noah... yes, he is. A little maiming, and his resolve was completely shattered.
+119713	Okay, did you get it?
+119714	Yeah, actually sounds kinda fun.
+119715	Ow, I think my butt cheeks are glued together.
+119716	That's right. Give me your number, and you can help. You'll help, right?
+119717	We gotta finish up here, okay?
+119718	Rosebud! How long do I have to stay up here?
+119719	More!
+119720	Oh, my God, yes. That's perfect.
+119721	Hey, is it a job requirement that security guards are assholes?
+119722	It's tragic, honestly, but I'm not Noah.
+119723	Sure, I've done crazier.
+119724	Whoa, what the hell? You with them? I'll call the cops!
+119725	~sl:0:2.85~Get down from there now, or I'm calling the cops!
+119726	~tone~ [straining] ~tone~
+119727	~sl:0.24:5.24~Cullen! Stop thinking about yourself! Think about the trapped manatees!~sl:0.14~Think about the enslaved sea lions forced to dance for fish!
+119728	Oh yeah. I know about the Dodos. Who's a dodo here?
+119729	~sl:0:1.81~Those idiots are always causing problems.~sl:0.24:1.78~I mean, the hell they even protesting?~sl:0.09~The fish here get treated better than I do!
+119730	Oh, God! Run! Get out of here!
+119731	Nope, not a narc, just watching.
+119732	As in... back to the ocean?
+119733	~sl:0:1.55~What the hell did you idiots do?
+119734	Look at his face. Look at the pain. The creatures inside the Oceanarium feel exactly like Cullen.
+119735	Uncomfortable, naked... and-and trapped!
+119736	Wow, can I watch?
+119737	So, are you a Dodo Rising? Or part of the annihilation?
+119738	Wait, those are fake?
+119739	Hmm, I'll think about it.
+119740	I... I'm not sure. How much glue do I need to make sure I don't fall off this thing and die?
+119741	Cullen, we'd be done already if your heart was in this!
+119742	Disperse. Wait for the call!
+119743	~sl:3.4~Oh, goddamnit!
+119744	Tell their story, Cullen.
+119745	Okay, you done?
+119746	~sl:0:2.14~Uh, okay...~sl:1.43:6.76~~tone~ [whale impression] ~tone~
+119747	Gonna narc on us?
+119748	Come on, now. Let's see the energy. I want big, sad energy for our siblings inside this prison.
+119749	~sl:0:1.82~God... ow...
+119750	Ugh. This sucks!
+119751	~sl:0:2.14~Us... Me... You!~sl:0.19:3.26~Anyone who will join the fight for our Mother Earth and all her children,~sl:0~despite the near-certainty of failure.
+119752	Actually, I know your buddy, Noah. Is he “part of the annihilation” these days?
+119753	Look, I don't have time for any charity projects right now.
+119754	Does it look heartbreaking? Are we changing the world yet?
+119755	~sl:0:1.28~What the hell?
+119756	~sl:0.47:2.66~Great! And don't worry,~sl:0:2.74~we have a special fund just for these kinds of emergencies,~sl:0~so you'll get paid for this.
+119757	Actually, I know your buddy, Noah. Think he's “part of the annihilation” these days?
+119758	Is it a job requirement for security guards to be assholes?
+119759	Be strong for Mother, Dodo!
+119760	Stay tuned for the deets.
+119761	Ew, this is all grosser than I thought it would be, Rosebud.
+119762	Well, the world has enough "watchers", what we need is action, so get involved, or get lost.
+119763	~sl:0.89~I can't! I'm stuck here!
+119764	Oh, damn! We should've got some behind-the-scenes stuff, too... Can you act like you're still gluing yourself?
+119765	No! I'm sorry! I'm not orca racist! Don't say I'm orca racist on camera!
+119766	You see how we're persecuted!
+# --- nhom 0xc4ad164f732c8c64 ---
+119767	No, no touch, no touch, Señor Hank.
+119768	They just can't get enough of my...
+119769	Uh, my name's Denise.
+119770	Hello there, I'm Hank Wright, owner of Hanks Waffles,
+119771	and we've been serving up a warm welcome in Port Gellhorn since 1984.
+119772	I sometimes forget that Javier here is not my son.
+119773	So come on down to Hank's Waffles for family and friendship in every bite.
+119774	Remember to wash your hands!
+119775	What the- what the hell, Hank?
+119776	unlike some other perverted waffle houses...
+119777	Kinda like Consuela. C'mon, get up and dance for Hank, c'mon.
+119778	Just breathing in the smell of the American Dream.
+119779	Look at our customers having such a good time, it's borderline illegal!
+119780	waffles. Our waffles are square.
+119781	Daddy's here...
+119782	Hygiene is at the heart of everything we do here at Hank's.
+119783	Which means we never cut corners,
+119784	Now, because we're all just one big, happy family here at Hank's Waffles,
+119785	Mm, look at those pretty little things.
+# --- nhom 0x829174dfc89a869e ---
+119786	Make it fast.
+119787	Oh what was that?
+119788	You ain't gonna come out and say hi?
+119789	~sl:0.99~You stink...
+119790	I gotta stay put.
+119791	Look for 'em!
+119792	Uh-uh... wrong back, back ya go.
+119793	In the trees!
+119794	Oh take out that one!
+119795	I got your ass now!
+119796	And fuck you...
+119797	~sl:0.92~Well...
+119798	We'll track you down!
+119799	Can't get to 'em!
+119800	I can't find 'em!
+119801	I do everything around here...
+119802	The water! Don't let 'em get in the water!
+119803	Man up.
+119804	Enough! If you're gonna do it, do it!
+119805	Oh, I'm done looking.
+119806	Hey, hey! Fuckin' relax!
+119807	I got someone here!
+119808	~sl:0.51~You see that?
+119809	That them?
+119810	Someone's shooting!
+119811	I need some bodies here!
+119812	Lock this place down...
+119813	Nah... not good enough...
+119814	I don't remember asking you!
+119815	Haha, I got you.
+119816	You sweating in there?
+119817	Yeah go to hell!
+119818	~sl:0.54~Get a grip!
+119819	Hey! Hey, get over here!
+119820	Hey! Hey, hot happening!
+119821	Back! Shit!
+119822	That one look familiar?
+119823	Oh they got our shit!
+119824	What about this?
+119825	What in the...
+119826	Take his fucking legs, I don't give a shit!
+119827	To hell with this.
+119829	How the hell they lose us?
+119830	Well... that-that was something.
+119831	Get the hell out of here!
+119832	Tick-tock...
+119833	I had enough...
+119834	~sl:0.72:1.35~I'm hurt here!
+119835	No more running!
+119836	Two more days...
+119837	Oh... the hell?
+119838	~sl:0:1.97~Ah shit...~sl:0.58~Oh goddamn...
+119839	A'ight, get in there!
+119840	O-oh, they're going, there!
+119841	Oh we're on now!
+119842	Aw! Fuck this!
+119843	Shoot first, then talk!
+119844	Come look at this.
+119845	Oh we got a break-in!
+119846	Ah they're not coming out. Move in!
+119847	Smoke 'em out!
+119848	Pissing me off.
+119849	Hey, hey, hey! Whoa!
+119850	Who is this asshole?
+119851	'Ey, protect our shit!
+119852	Stupid way to die!
+119853	Where the hell they'd go?
+119854	Oh shit, okay!
+119855	~sl:0.76~Gonna die here...
+119856	Oh where you going?
+119857	Spread out, ya fucking morons!
+119858	Do it! C'mon!
+119859	Oh shit, oh, we got a body here!
+119860	Oh how long you got back there?
+119861	You seem 'em?
+119862	And who do we have here...
+119863	Fuck, I'm down...
+119864	This look like a yard sale?
+119865	We got time, just wait 'em out.
+119866	Came a long way to die, boy!
+119867	A'ight, finish 'em up!
+119868	~sl:0.65:0.56~The hell?
+119869	The hell...
+119870	Don't... just... fuck you!
+119871	Get after 'em.
+119872	Ah! Fucker!
+119873	Help me look for 'em!
+119874	Look around.
+119875	Uh, what the hell?
+119876	Oh, goddamn it...
+119877	Pick 'em off!
+119878	Chase 'em down!
+119879	Oh what the... God...
+119880	Well who the hell is it?
+119881	Move round, move round!
+119882	Probably gone by now...
+119883	Somebody's down here!
+119884	~sl:0.58~Die!
+119885	We can take this there right now.
+119886	~sl:0.57:0.65~Shit!
+119887	Yeah, I seen something...
+119888	Hey, come look.
+119889	~sl:0.88~Enough! This is bullshit!
+# --- nhom 0xad1a151246e2b70e ---
+119890	Uh, oh...
+119891	I can't believe they outran us
+119892	Hey! You wanna apologize?
+119893	We got someone over here!
+119894	Come on, man! What ya got?
+119895	Hey! Who let you in?
+119896	Come out, come out.
+119897	Agh! You got a deathwish?
+119898	Whoa! You got a death wish?
+119899	Don't let him get away!
+119900	Don't let no one steal from us!
+119901	Come! Let's find 'em!
+119902	Fuck is up?
+119903	No, no, no, no, back the hell up there, this is private property...
+119904	That's all good now. Keep a hand on your gun...
+119905	I got a bad feeling about this...
+119906	Guys give up. They're gone.
+119907	Back the fuck off! I'm serious!
+119908	I'll find you, motherfucker!
+119909	Go, go, go! We got 'em right where we want 'em!
+119910	Show us how it's done, c'mon!
+119911	Fight me for real!
+119912	I don't see 'em, I don't see 'em!
+119913	Anyone see that?
+119914	Y'all come check this out!
+119915	I bet I look real scrumptious to you right now, don't I?
+119916	Ah, come on!
+119917	Come outside. We got something for you.
+119918	How you like this?
+119919	Come on... Where the fuck are you...
+119920	Stop hiding! Ya pussy!
+119921	Find 'em and bring 'em to me!
+119922	I'm ready if you are...
+119923	Huh!
+119924	What? Oh!
+119925	Get the fuck out of here! Now!
+119927	Chase that fucker!
+119928	Cover me, fuck!
+119929	Alright. Sit tight. What goes in must come out...
+119930	Yellow belly bitch!
+119931	I know you're here!
+119932	This change your mind?
+119933	You'll regret this!
+119934	~sl:3.59~Agh!
+119935	What was I...
+119936	Get the goddamn exits!
+119937	Agh! I ain't in the fucking mood.
+119938	Down here! I need help!
+119939	We good? What's happening?
+119940	Hey get a grip!
+119941	I'll get the big one!
+119942	Ugh... What the fuck?
+119943	Urgh... Did I win?
+119944	Heh. Okay...
+119945	Good shit, boys!
+119946	Looks like you're outta luck.
+119947	Let me at 'em!
+119948	Fuckin' thieves!
+119949	Shit... is Lee fuckin' dead?
+119950	Was that...
+119951	Hey, hey, hey, hey, hey, hey!
+119952	Don't let them drive off!
+119953	Fuck! Body!
+119954	Stupid fucking way to go...
+119955	Hold still!
+119956	I need bodies over here! Come on!
+119957	You're out of options.
+119958	We need to end this already!
+119959	Ease up, ease up!
+119961	Oh... what?
+119962	Look over here!
+119963	What they coming for?
+119964	Think about this!
+119965	Go blow your fuckin brains out!
+119966	Don't get pushed back from there goddamn it!
+119967	Don't let 'em get in the water!
+119968	Hot damn I'm still kinda buzzed, ya know?
+119969	Wake up! Someone's here!
+119970	Watch them fuckin' bushes!
+119971	No. No!
+119972	Any minute now, big guy!
+119973	My bad, I'm seeing things.
+119974	Push! Push!
+119975	Fucking scrub...
+119976	Show 'em who's boss!
+119977	In the water! Look!
+119978	Shit! I can't reach 'em!
+119979	He's gone. We're done here.
+119980	~sl:0.63~What the fuck are you doing?
+119981	I'm fucking stuck!
+119982	You're out of fuckin' road!
+119983	Has he got back up with him?
+119984	Fuck! Man down! Man down!
+119985	Shit, there! That's them, ain't it?
+119986	Must be nothing. I'm going back to work.
+119987	The fuck did he go?
+119988	Hey... over here now!
+119989	You fucking dumbass.
+119990	Who is that? Someone's here!
+119991	Can you just shut up?
+119992	Post up there... wait for him!
+# --- nhom 0x0c83490966986c93 ---
+119993	Fuckin' civilians.
+119994	Push up! Push!
+119995	Medic! Where's the medic?
+119996	Hey! Quit doin' that!
+119997	We have multiple targets running!
+119999	Lost visual on threat!
+120000	Excuse me. This is classified.
+120001	I said stop! Don't make me tell you again!
+120002	Watch your six, people! We're close!
+120003	Stop! Stop right now!
+120004	You need to listen to me!
+120005	You're boxed in! Surrender, now!
+120006	Weapon! Got a weapon!
+120007	Can I get some backup over here?
+120008	When I address you, you respond! Understood?
+120009	Oh fuck... we've got a man down here!
+120010	Ready to position!
+120011	Find cover, now!
+120012	Damn it, I can't reach 'em!
+120013	Shots free!
+120014	Hey! What do you think you're doin' here?
+120015	Might've spotted our target, stand by...
+120016	You good? Focus up!
+120017	I got you! I got you!
+120018	You there! Hey!
+120019	Fine, just don't try that again...
+120020	Leave now, I'm authorized to use force!
+120021	Got an unknown armed individual approaching the perimeter...
+120022	Lock it down! Lock it down!
+120023	Pinned over here!
+120024	Get out of here, leave, right now!
+120025	Hey, hey... hold it right there!
+120026	What're you doin' back here?
+120027	We're done here. Move along.
+120028	Whoa, hey, stop!
+120029	Hey! You there! Restricted area! Leave now!
+120030	Target's pinned down!
+120031	Don't let me hear you say that again.
+120032	Watch your angles, people!
+120033	Target has entered a vehicle!
+120034	Oh shit... I've got visual!
+120035	Get the flank!
+120036	Why're you following me? That's a bad idea.
+120037	Am I gonna have to deal with you?
+120038	Just send me overseas, man...
+120039	Clear the area, civilians can't be here!
+120040	Target is changing vehicles!
+120041	Hey! Hey! You do not touch me!
+120042	Keep looking! Target's still in the area!
+120043	You need to stop that! Now!
+120044	Hold up, stop!
+120045	Target is wounded!
+120046	Real nice. Now get out of my sight...
+120047	I have eyes on the threat!
+120048	Goddamn it... we gotta lock it down 'til we find them!
+120049	I'm not gonna say it again... vacate the area, now!
+120050	This is gonna be bad for you. You ever been detained by the military? It's not as cushy as jail.
+120051	Got a hit!
+120052	Man down! Man down!

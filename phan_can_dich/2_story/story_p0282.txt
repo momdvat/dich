@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan story_p0282 | 350 dong | id 91777-92126
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0282_ban_dich.tsv
+# --- nhom 0xdec80135cf0d47d7 ---
+91777	~sl:0:1.38~Shit! Shit!~sl:1.05~Got to pick him up at the next stop.
+91778	Aw, fuck, they wanna fight.
+91779	Why you two leave a nice thing with Brian in the Keys, huh?
+91780	Yep, hold it steady. I'll drop 'em.
+91781	Dude, you gotta get after those boats.
+91782	~sl:0.37~How you doing, Lu?
+91783	Okay, finally! Diache. Now get in the boat and put the throttle down.
+91784	What you doing? Shoot!
+91785	Leave them, get to me!
+91786	Yo! There's more coming.
+91787	Well, we know the Guardias are using it as a temp repository. Can't be far.
+91788	Heave to and prepare to be boarded!
+91789	Make the fucking call.
+91790	Yeah, great.
+91791	Yeah, we got it babe.
+91792	~t~In Spanish: Down! Put her down!
+91793	Okay! Now get on that train!
+91794	For real? Don't let the cops blow this thing.
+91795	Get at them, don't lose that boat!
+91796	~t~In Spanish: And for you?
+91797	~t~In Spanish: Hard, goddamnit!
+91798	Oh my... come on!
+91799	Karim?
+91800	Let's go, Lucia.
+91801	You ain't going nowhere.
+91802	Pick up the pace.
+91803	You ain't taking nothing, motherfucker!
+91804	Look alive, we got more on our ass.
+91805	Just grab the cash, Jay!
+91806	Stay cool. Take 'em out. You got this.
+91807	You need a ride?
+91808	~t~In Spanish: Ha. you'll see now.
+91809	she was working, or... trying to find work,
+# --- nhom 0x337e6883c6551093 ---
+91810	~t~~sl:0:5.87~In Spanish: Okay. One of yours? That right? That's our bad, man...~sl:0~In Spanish: You want us to send some fucking flowers or what?
+91811	~t~In Spanish: You're going upstairs, right? We still need to finish up.
+91812	~t~In Spanish: You're bullshitting me.
+91813	~t~In Spanish: And look, those pussies are getting those booty lifts too. Lifting their ass.
+91814	~t~In Spanish: You want me to tell you what you can do?
+91815	~t~In Spanish: She's right below us.
+91816	~t~In Spanish: Come on up, motherfucker!
+91817	~t~In Spanish: Shh. You been here too long man... All that soybean picadillo you ate in your country fucked with your head.
+91818	~sl:0:1.58~My friends!~sl:3.35~Okay.
+91819	~t~In Spanish: What's the matter, dude? This is not your first day...
+91820	~t~In Spanish: You miss your little pet cop maricon so much – no problem.
+91821	~t~In Spanish: Hurry motherfucker, we gotta move this shit fast!
+91822	~t~In Spanish: You come to our guy's funeral in a little black skirt! Your bitches here can wear pants!
+91823	~t~In Spanish: Huh? What the fuck is this guy talking about?
+91824	~t~In Spanish: But look, there' something I can do for you.
+91825	~t~In Spanish: Dammit... Take care of this!
+91826	~t~In Spanish: That cop you killed was one of ours.
+91827	~t~In Spanish: We send you to suck him in the afterlife...
+91828	~t~In Spanish: So everything good? Okay...
+91829	We gotta talk. Hate to say it, but uhh... you fucked up...
+91830	~t~In Spanish: Hey, hey, hey, hey! Fucking calm down. No need for that... Nobody even liked that cop, man... Huh? Remember?
+91831	~t~In Spanish: She one of yours?
+91832	~t~In Spanish: I don't know. You guys go.
+91833	~t~In Spanish: Ay, Colombia, I fucking miss you...
+91834	~t~In Spanish: I think he's right below us!
+91835	~t~In Spanish: Whatever you say, dumbass.
+91836	~t~In Spanish: It's just bullshit, man...
+91837	~t~In Spanish: Go! Now!
+91838	~t~In Spanish: But I was hungry, dude, I didn't want to fuck anybody...That's when issues started. Every time we ask for food they send hookers.
+91839	Habla Español.
+91840	~t~In Spanish: We'll call when we're ready.
+91841	~t~In Spanish: Nobody can understand what they're saying.
+91842	~t~In Spanish: What a fucking asshole...
+91843	~t~In Spanish: Come here, little lady!
+91844	~t~In Spanish: Those two guys had it.
+91845	~t~In Spanish: It's so annoying to work with them...
+91846	~t~In Spanish: Cubans, man...
+91847	~t~In Spanish: It's like another language. I told one of these guys to get us clean corn bun to eat. And the idiot was like, clean bun?
+91848	~t~In Spanish: No. Get out of here. Hurry.
+91849	Sí, sí.
+91850	~t~In Spanish: Where'd the gringo come from?
+91851	~t~In Spanish: Okay. And sent three or four hookers. Later I told him, listen get us some papaya or something... and they sent more hookers.
+91852	~t~In Spanish: Yeah. It's a CBL. Cuban Booty Lift.
+91853	~t~In Spanish: You can send some flowers. You can bake a fucking cake.
+# --- nhom 0xdbe27a4dbb3f88b7 ---
+91854	Ah. Very funny.
+91855	Pardon me... if you are not ordering right now, would you mind stepping aside?
+91856	What are you guys in the mood for?
+91857	For me? Thank you.
+91858	I'm sorry... what?
+91859	Perhaps a drink?
+91860	Can I get you anything, sir?
+91861	This place...
+91862	Something special perhaps? Are we celebrating today?
+91863	Enjoy the rest of your day.
+91864	Fantastic. Let me get that for you.
+91865	Goodbye, Mr. Walker.
+91866	Get off! Get off!
+91867	Enjoying your stay?
+91868	Look... you don't really want to offend the guy behind the bar, do you?
+91869	I'm sorry, I can't right now.
+91870	You have got to be kidding me...
+91871	Is that everything for you?
+91872	I hate you all!
+91873	Excuse me for just a moment.
+91874	I'm sorry, I don't know.
+91875	Ah, Mr. Walker.
+91876	I look forward to seeing you again!
+91877	Just... forget it.
+91878	Where are the cleaners...
+91879	Can I interest you in another?
+91880	Keeping busy. Some guests, y'know, they are very... particular.
+91881	My friends, how are we?
+91882	Er, what?
+91883	Please, speak to my colleague if you need anything.
+91884	Here you are.
+91885	My God!
+91886	Not the mood, hm?
+91887	I must have misheard you...
+91888	Oh, I'm sorry, this is for staff only.
+91889	To your beauty and your health, Miss Celine.
+91890	What would you like, miss?
+91891	Do you need any assistance?
+91892	Huh, crazy...
+91893	Need anything?
+91894	Take care, okay? Treat yourself.
+91895	How have you been?
+91896	How has your stay been so far?
+91897	Um... excuse me?
+91898	I will see you both soon, I hope.
+91899	Can I get something for you?
+91900	Listen, if Mr. Ye invites you to a party... say no.
+91901	Don't forget your drink.
+91902	This is fucked up...
+91903	You're all the fucking same!
+91904	Ah, I'm afraid that's not possible.
+91905	Mr. Ye, I hope everything is well?
+91906	I don't believe it...
+91907	Ah, we are both on the nightshift, huh?
+91908	Hey, if Miss Celine gives you any trouble, send her to me, okay? I know how to handle her.
+91909	Ah! What the hell are you doing?
+91910	Ah, fuck, fuck, fuck, fuck, fuck...
+91911	~sl:0:2.39~Oh, I love working here, really.~sl:0:1.91~The-the guests, they are such wonderful people.~sl:0~So rich, y'know... in personality.
+91912	Ah yes...
+91913	I'll pretend I didn't hear that.
+91914	Urgh, don't... just don't...
+91915	Is there something we can help you with?
+91916	No! Get off me!
+91917	So, how naughty are we feeling? A martini maybe?
+91918	Fake.
+91919	How are we both today?
+91920	I'm afraid you'll have to leave.
+91921	Unbelievable!
+91922	So, what can I do for you, hm?
+91923	Ah, bar hopping I see.
+91924	Aw... shit...
+91925	Shots, Mr. Ye?
+91926	Whatever your taste, I'm sure we'll have it.
+91927	Now, what would you all like?
+91928	Whatever amuses you.
+91929	Please, enjoy.
+91930	Please, relax, take a seat, and we'll bring it to you.
+91931	Anything else, Mr. Ye, just let me know.
+91932	Now, what would you like?
+91933	Tell me, how have you been?
+91934	Can you believe this idiot?
+91935	Ah hello!
+91936	I'm sorry, what were you saying?
+91937	Okay, I'm gonna have to ask you to leave now. You understand?
+91938	Security? Can I get security here please?
+91939	Oh! What the?
+91940	If you change your mind, I'll be right here.
+91941	Do you... need something?
+91942	Ah I was wondering when you'd appear...
+91943	No, I'm sorry.
+91944	Take care, sir.
+91945	Pardon me, would you mind taking a step back?
+91946	~sl:0:3.7~I remember when they trialed Karaoke Night out by the pool.~sl:0.09~Urgh, my God, why Love Fist? Always Love Fist...
+91947	Just one moment, please.
+91948	You'll need to leave.
+91949	~sl:0:2.96~Ay, y'know, I used to man the bar on the beach.~sl:0.08:3.08~Well, they moved me in here I think, between me and you,~sl:0.1~because they couldn't handle Swimwear Pablo.
+91950	Am I going to have to call security?
+91951	Mr. and Mrs. Walker!
+91952	Wait what?
+91953	Well... moving on...
+91954	To penthouse living, hm, Mr. Ye?
+91955	Is that real?
+91956	Oh of course.
+91957	Okay, speak soon.
+91958	Welcome, both of you.
+91959	Miss Celine, a pleasure as always, how are you?
+91960	Ah, you must have forgotten your wallet, hm?
+91961	Perhaps you left your money in your room, hm?
+91962	Excellent choice.
+91963	Hello, Mrs. Walker.
+91964	Oh you know me... No complaints.
+91965	Should I get you the usual or?
+91966	Sleep well.
+91967	Another, Mr. Ye?
+91968	Well... you're a valued guest, so... I won't reply.
+91969	Yes, hi?
+91970	Can I tempt you with another, Miss Celine?
+91971	You have good taste.
+91972	Urgh, my God...
+91973	Ah, same old, y'know? Make drinks, look handsome...
+91974	Please, take your time.
+91975	See you soon, Miss Celine. Don't break too many hearts, huh?
+91976	Mr. Walker, good to see you.
+91977	Stop it right now!
+91978	Oh, you're too kind.
+91979	Ah, good morning!
+91980	Ha, nice...
+91981	Excuse me, that area is off-limits to guests!
+91982	How very good to see you both...
+91983	I'll get that now for you!
+91984	Oh is that so? Yeah, okay...
+91985	What would you all like?
+91986	See you soon, Mrs. Walker.
+91987	Okay but uh... if you need help back to your room, just let me know.
+91988	Two glasses of something for you?
+# --- nhom 0x54af35a90bbab5db ---
+91989	After you, then.
+91990	Yeah, I had a friend, Donnie, it didn't end up too well for him,~n~~m~Mm-hmm.
+91991	Shit, on the right!
+91992	Yeah, let's try.
+91993	You good?~n~~m~Yeah, I'm good.
+91994	Other way! Go!
+91995	I'll see you on the street sometime.
+91996	Our amico from the government will explain.
+91997	Okay. You ready for that?
+91998	~sl:0:1~Huh?~sl:1.33:1~Who the-
+91999	Should we give it another shot?
+92000	I, uh, hear that all day long.~n~~m~Jason's in jail.
+92001	Don't shoot, I'm one of you.
+92002	~t~In Italian: Excuse me.
+92003	I don't know, okay? Everything was goin' good with the state department,
+92004	Let's just get in there!
+92005	Yeah. We had our chance.
+92006	~sl:0:1.34~The last thing we want is any of this~sl:0~biting us in the ass once we have Tommy back.
+92007	Where's Giorgio?
+92008	You step up there in court, get all teary eyed and point your finger at him.
+92009	I need eyes on that hallway, now!
+92010	~sl:0:3.29~Oh, now you want a say, huh?
+92011	The statewide prosecutor would've cut us a deal
+92012	Attention all units, be advised we have a signal six.
+92013	There's an exit right over there!
+92014	You got the stairs?
+92015	~sl:0:1.56~Oh! You got lucky.~sl:0.61~Okay, another game while we wait.
+92016	Oh, don't tell me. Méndez?~n~~m~Yeah.
+92017	~sl:0:3.48~Captain Aldo Méndez, serious crime taskforce.~sl:0.23~You looking after this piece of shit?
+92018	He'll just have a good life with everything he needs, that's all.
+92019	What to do, what to do...
+92020	You good?~n~~m~Yeah.
+92021	~sl:0:2.45~I don't like being played, is what's wrong with me.~sl:1.45:3.3~A piece of trash like you couldn't do half the things they got pinned on you.~sl:0.18~It's a fuckin' joke.
+92022	You sure there isn't anything else we gotta do?
+92023	Yeah, there is, actually.
+92024	Maybe we should give it a shot.
+92025	Yeah. You think it's enough?
+92026	~t~~sl:1.04~In Spanish: Wait till Méndez hears about this.
+92027	Ah, what a shame.
+92028	Giorgio!
+92029	They'll thin out. Just keep on 'em.
+92030	'Ey! Don't fuckin' push me, bitch.
+92031	I can help you.
+92032	Is your Wi-Fi working?
+92033	We signed the pardon, and now Jason's in jail. Giorgio said-
+92034	Hey! Cover that hallway!
+92035	Just you, I want to talk to Lucia about this deal you guys made with me.
+92036	That was the last exit. We're gonna have to hold them off.
+92037	You got this, Jay.~n~~m~Yep.
+92038	Abe's gonna kill us.
+92039	Oh, don't be one of those dads.
+92040	Turn around. Nice and slow.
+92041	Those cops are just... standing back and letting M7 come at us.
+92042	Yeah. But look, we know where they work,
+92043	We can't just leave him out there!
+92044	One of us?~n~~m~Mm-hmm.
+92045	Step right up and die, honey!
+92046	Now it's up to Abe.
+92047	Ah! There they are.
+92048	Hey, look. If we get this pardon...
+92049	You okay?~n~~m~Yeah, you?
+92050	~sl:0:1.35~Put bag beside you.~sl:3.63~Wait.
+92051	Okay, copy that.
+92052	So, we doing this? For real this time?~n~~m~Yeah.
+92053	put it all in.
+92054	Come on, jump!
+92055	~sl:1.4~~tone~ [laughs] ~tone~Get in.
+92056	Fuck, RPG!~n~~m~Get away from the-
+92057	And as your former attorney, I advise you to turn yourself in.
+92058	We got some asshole trying to pass on the left.
+92059	What statewide?
+92060	That way, go!
+92061	You guys need to go. Now.
+92062	We got it. Aim small, hit small.
+92063	Put down your weapon.
+92064	~sl:0:1.06~You got this, Lu.~sl:0.7:2.13~Just get him back and whatever comes next,~sl:0.51:1.3~I know you can handle it.
+92065	Dardan will go with you.
+92066	You two made a lot of noise, they're gonna want a scalp.
+92067	Hmm, pretty good.
+92068	Is something fucking funny?
+92069	I don't know, just laying it all out like that feels kinda crazy, no?
+92070	You're gonna have to be more specific, sweetheart.
+92071	Where is the hard drive?
+92072	Somewhere else.
+92073	Hey! Watch it, you fucking gorilla!
+92074	I'll get you a house, cars. Whatever the fuck you want.~tone~ [groans] ~tone~
+92075	Uncuff me.
+92076	I know it is, but-
+92077	Honestly, I don't know.
+92078	Just tell me what happened.
+92079	Should we talk before we go in there?
+92080	I want a perimeter set up, all the intersections shut down.
+92081	and voila!
+92082	Shit, shit! Landlines are down!
+92083	Over here, we gotta jump down!
+92084	Come outta there.
+92085	~sl:0.69~Good work.
+92086	Your initials where we've made the amendments,
+92087	Well, we could make sure.
+92088	We used to go down there a lot during the summer.
+92089	Go to bench. Sit down.
+92090	~sl:0:2.4~Come on, motherfucker...
+92091	~sl:0:2.1~I'm not, it's just, you know...~sl:0.75~he's gotta be good, too.
+92092	Least we got a decent amount in our Family Savings...
+92093	We gotta get to the exit, now!
+92094	~sl:0.76~That is what got you into this mess.
+92095	Hey! We gotta climb down from here.
+92096	How many guys you got on tonight?
+92097	I gotta make a call.
+92098	Thank fuck.~n~~m~Hey, don't move!
+92099	We are finally going to give that bitch what she wants.
+92100	I think we both know what the deal is.
+92101	I think so. That boy's gonna be spoiled as hell.
+92102	~t~In Italian: One moment.
+92103	if you wanna turn around, we can go clean up those guys, easy.
+92104	Well, here we are. For real this time.~n~~m~Yeah.
+92105	Jay!~n~~m~Lu.
+92106	Just get us there.
+92107	That's how we roll.
+92108	~sl:0.29~Yeah, it's way too good to be true.
+92109	So... what are we gonna do about money? We barely put anything in the Family Savings account.
+92110	~sl:1.43~~tone~ [laughs] ~tone~Ooh, I've been waiting for this!
+92111	Hey, I'm proud of us, Lu.
+92112	Well, this is it. For real this time.
+92113	~sl:5.54:2.14~~tone~ [heavy breathing] ~tone~Oh, shit.~sl:0.56:1.95~Fuck.~sl:0.27:1.48~Fuck!
+92114	You're gonna have to be more specific sweetheart, I hear that all day long.
+92115	What, so that's it?
+92116	Jay.~n~~m~Lu.
+92117	Do it before more show up!
+92118	So are we going in there, or?
+92119	I'm fine, who's this?~n~~m~Don't worry, she's cool.
+92120	You mean Jason would have to take the heat?
+92121	Y'know, we could spend some time together, see how we feel and, uh...
+92122	No, not that way.
+92123	Easy, too.~n~~m~Easy.
+92124	Come on out, you piece of shit! Let's get this done!
+92125	Yeah, hello?~n~~m~Abe, what the hell happened?
+92126	No, no, no, you got it.

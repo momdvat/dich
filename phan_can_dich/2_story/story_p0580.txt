@@ -1,0 +1,317 @@
+# GTA6 VIET HOA | phan story_p0580 | 311 dong | id 183398-183708
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 311 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0580_ban_dich.tsv
+# --- nhom 0x21e89b7ecc0c672b ---
+183398	Ahh, I shoulda seen that coming honestly. Big stunt a couple days back. Big stunt. Over at Mount Hailes Country Club.
+183399	Ahh, it'll buff out!
+183400	Yeah! There you go! You couldn't stop thinking what's that freak up to! Let's find out then.
+183401	Fuck you, Sweat Juicy!
+183402	Bingo! I like you Lucy, you're smart.
+183403	The fuck you honking at? Get over here!
+183404	Hey, that was some good ass Apple Shot! A friend of Beefie's is a friend of mine.
+183405	Shit this how you always drive or are you high as fuck? Either speed up or gimme some of what you're on.
+183406	Hey, fuckin' stop, dude, I want out!
+183407	All about having a strategy. So you won?
+183408	Yeah, why not? Besides the obvious.
+183409	Come on, get it together! Line it up and bruise my fruits!
+183410	~sl:0:2.83~getting girls in bikinis to hit him with two by fours.~sl:0.16~Scheming son of a bitch went out there early.
+183411	~tone~[sighs] ~tone~I'm gonna regret this, but... sure, get in.
+183412	~sl:0:2.27~But that means, it's your lucky day.~sl:0.44~You get to give ol' Beefslap a ride! In the flesh.
+183413	If that's how you wanna play, we playing for keeps!
+183414	I don't know, let's see if my kicking leg still works!
+183415	~sl:0.14:3.62~Hey, I- I'll ride in some crazy shit for a stunt.~sl:0.24:1.94~One time I got in the back of a garbage truck.~sl:0.58~But can we just take a car or somethin'?
+183416	Mud park, let's go!
+183417	~sl:0:2.29~Come on now! Scramble these eggs!
+183418	Fuck no! You were doing your job!
+183419	~sl:0:3.12~Pretty sure my boyfriend showed me one of your Snapmatic videos...~sl:0.1:1.7~Were you the guy who caught your head on fire and~sl:0:1.51~put it out on a portable toilet?
+183420	Shit, no fucking breaks for Beefslap today...
+183421	Oh fuckin' shit! Thought I needed some more, huh?
+183422	Whoa, damn, dude, I was just asking for a ride!
+183423	Oh, oh shit! C'mon, you already got me! Sweat Juicy's balls are standin' right over there.
+183424	Oh shit, Sweaty Jay!
+183425	Oh Apple Shot? Oh, nah, I already played Apple Shot today, I'm good.
+183426	Woo! Okay, seriously though this thing is fucked.
+183427	You fuckin no-scoped me with that one!
+183428	Hell yeah! Let me slide on in there and let's go!
+183429	Hey! You need me to show you my balls, so you know where to aim?
+183430	Hey, if it's a bitchin' crash, it's a bitchin crash, bring it on!
+183431	Shit, dude, this sucks, let me out!
+183432	Tempting offer, but no thanks.
+183433	Nice shot, amigo!
+183434	Quit stalling in the car and knock these nuts!
+183435	What the fuck is that? That ain't gonna get us there.
+183436	Welp, congrats compadre. You fucked up my situation worse than when I was by the side of the road. Gotta admire that, but I'm out.
+183437	Sure... what exactly am I doing though?
+183438	Oh, you wanna go gloves off? Fuck it I'm in! First one unconscious is a pussy!
+183439	Hell yeah, you drive just like I do!
+183440	Hell yeah! Let's go!
+183441	Now, who wants to see me get fucked up in this race?
+183442	Come on, get the ball, crack some nuts, let's go!
+183443	Damn, thrower's out! Guess they just wanted to hit you, Sweaty J! You doin' alright?
+183444	~sl:1.8~Oh, you fuck!
+183445	Whoa, whoa, whoa, wait, wait, wait, now there is just one way to settle this now isn't there?
+183446	Yeah! Pretty good arm!
+183447	You better win after all that!
+183448	You should see our car! It's a real mean Injection. Thing eats mud like I eat ass.
+183449	Well, that shit ain't fair, they fucked up my junk!
+183450	Woo! Airtime!
+183451	Oh holy fucking shit... fucker that was a good one. That was a good one!
+183452	Yeah, film this shit! Beefslap's got hard balls and fast cars! What's up Leonida!
+183453	You wanna challenge me for it, you're gonna have to put your balls where your mouth is!
+183454	Nah, me and Sweat Juicy were playing a game of “How many millionaires can you touch with your bare ass?”
+183455	You got some wheels, right?
+183456	Yeah. You think they'll be like that forever...
+183457	Alright, mud park ain't too far. Just out west of Ambrosia.
+183458	Ow, shit! That ain't where my balls are.
+183459	Sounds like you had a gameplan. Did you win?
+183460	Whoa shit, nice piece.
+183461	Damn, your shit's more fucked than mine was.
+# --- nhom 0x706dcdff5847aa8f ---
+183462	Apologies, I'm afraid I can't help with that right now.
+183463	I'm so sorry. I don't think we have a vehicle on record for you.
+183464	Um... perhaps I could remind you of our dress code?
+183465	Can we get our ride out front?
+183466	Can you get our bike for us?
+183467	Pull my car around.
+183468	Ah, I believe we already brought your vehicle around for you.
+183469	Yo, can someone pull my ride out front?
+183470	Of course. I'll have it brought out for you.
+183471	Hello there, Mrs. Walker.
+183472	Could I get my ride?
+183473	Ah, the Walkers.
+183474	We need our ride now.
+183475	I need my car.
+183476	Sure thing. On the way.
+183477	Mr. Walker.
+183478	Could you get my car for me?
+183479	Hey, don't make me call the cops!
+183480	Anything I can help you with?
+183481	Think someone could get my ride for me?
+183482	I'm going to have to ask you to stop that.
+183483	We gotta go. Could we get our ride?
+183484	I think your driver's already on the way.
+183485	I'll get them to bring it around now.
+183486	~sl:0:2.97~You know, I'll check if I can throw in a laundry service for you.~sl:0.23~Free of charge...
+183487	I'm sorry, that's not something I can help with.
+183488	Oh, Mr. Walker! What can I help you with?
+183489	Oh, there you are. I hope you're feeling better now...
+183490	Think someone could get our ride for us?
+183491	Oh, Mr. Walker! Enjoying your stay, I hope.
+183492	My apologies, I'm unable to do that at the moment.
+183493	Any good shops I could stop by?
+183494	~sl:0:2.26~Just to let you know, a package arrived for you.~sl:0.2~We've put it in your room.
+183495	Hey, Santino...
+183496	'Til next time, Mr. Walker.
+183497	Looking real busy there...
+183498	Do you need any assistance with your vehicle?
+183499	Could I get my bike out front?
+183500	Can I use the driver service?
+183501	Could someone bring our car around for us?
+183502	It'll be out front in just a minute.
+183503	Can I get my ride out front?
+183504	I'm so sorry, I'm afraid all of our valets are tied up right now.
+183505	Can we use the driver service?
+183506	Your vehicle should be ready to go, right outside.
+183507	Hard at work?
+183508	Hey, can you call to get my ride brought around?
+183509	Hey. Can we get our car out front?
+183510	Yeah, I need my bike.
+183511	Think we could get our car?
+183512	We need someone to drive us.
+183513	Could you call us a car?
+183514	Oh hey, Mrs. Walker!
+183515	I need my bike.
+183516	~sl:0:2.17~Oh, you heading to the dealership after all?~sl:0.29~Well, whatever you need, the driver will pick you up outside.
+183517	Can somebody bring our bike around for us?
+183518	I need a driver.
+183519	Ah, Mrs. Walker, good to see you! What can I help you with?
+183520	Mrs. Walker, good to see you.
+183521	Hey, could someone bring my bike around?
+183522	Hey, I need my ride.
+183523	Your driver should be waiting outside now.
+183524	Could you call me a car?
+183525	You think you can get our bike?
+183526	~sl:1.17~Maybe you'd be more comfortable doing that in your suite?
+183527	Are there any cute shops nearby?
+183528	Of course. The driver will pick you up outside.
+183529	Yo, can someone pull our ride out front?
+183530	~sl:1.15~Right back at ya. You need anything else?
+183531	Hey, can you get my bike for me?
+183532	Could we get our bike out front?
+183533	Just need our car.
+183534	I am so sorry. All of our drivers are busy at the moment.
+183535	Apologies, you can't smoke in here.
+183536	Hm... You sure you don't need help with anything?
+183537	Sure, I'll let the driver know. They'll be waiting outside for you.
+183538	~sl:0.93~Whoa there, you almost got me.
+183539	Hey, think you could bring our car around?
+183540	Can we get a driver?
+183541	You know any good spots for shopping around here?
+183542	Think you could get my bike?
+183543	Ah, Mrs. Walker. You need anything?
+183544	You take care, Mrs. Walker.
+183545	Hey, can I get my car out front?
+183546	I need to use the driver service.
+183547	You know where I could do some shopping around here?
+183548	Is this my "employee of the month" photo?
+183549	There's my guy. How can I help you, Mr. Walker?
+183550	Hey, think you could call me a car?
+183551	Hey, we need to use the car service.
+183552	Could you get our car for us?
+183553	Can I get a driver?
+183554	Hey. Think you could get our ride brought around for us?
+183555	You guys have a good rest of your day.
+183556	Think you could call us a car?
+183557	Hey, we need our bike, if you could get it brought out for us...
+183558	I need some retail therapy. Any good boutiques around here?
+183559	Great to see you both.
+183560	Hey, think someone could bring my car around?
+183561	For sure, the driver will be right outside in just a minute.
+183562	Any cool shops around here?
+183563	How's it going, Mr. Walker?
+183564	Hey, could you have our bike brought out front?
+183565	Can you get my car?
+# --- nhom 0x16d4c971e3e03a69 ---
+183566	Thank you, thank you! Get moving! Good luck!
+183567	Aw, shit... aw fuck! Where the hell?
+183568	Shit. Yeah, I owe you big time.
+183569	I said what the fuck is going on?
+183570	Wait, keep going! I think it's gonna go!
+183571	Wait and see.
+183572	Holy shit, what the fuck are you doing, you psycho?
+183573	I'm the best thing to ever happen to this bougie-ass, fuck shit town!
+183574	The hell is going on out there?
+183575	Careful... I don't wanna see you move...
+183576	Oh I am...
+183577	God's work, brother. Doing God's work.
+183578	You gotta be fucking kidding me... Piece of shit...
+183579	Alright, who's next? Let's see...
+183580	Hey! You gotta find a way to get me out! Okay?
+183581	Yeah man, I know.
+183582	Ohh, you are fucking done.
+183583	This definitely him?
+183584	I thought that was you. I never forget an asshole. Well, guess you made up for it.
+183585	~sl:0:3.46~Hey, we've all done our time on the front line, okay, Sackrider?~sl:0.11~I don't need a lecture from you.
+183586	Do it. You'll never look back.
+183587	Cleaning up the streets of Capri? You bet your ass we do.
+183588	Damn... alright, I'll see you soon.
+183589	~sl:0:1.23~Eh, shut up...~sl:1.19~You do, actually. You do need a lecture from me. A few.
+183590	Are they dead? Please tell me they're fucking dead.
+183591	This definitely her?
+183592	~sl:1.06:1.51~Dibs on being next!
+183593	Shut up, Beaverson.
+183594	Honestly no. I bet it was lame as shit though...
+183595	You're never getting out of here!
+183596	Oh shit! Ohh shit! Thank you! Thank you! Oh God, what do we do now?
+183597	Sure. Glass half full kinda guy.
+183598	Shit, did you kill them? Ohh, bro, you totally killed them, I can tell...
+183599	Yeah... I'm okay. I'll tell you about it later.
+183600	Whoa, whoa, c'mon, man! I'm in here too!
+183601	You don't season the patties?
+183602	Real tough guy, huh?
+183603	That's right brother... Mhm... Mhm... Yep... Uhh...
+183604	You serious? A taillight?
+183605	Man... I just wanted to drum, you know? It's in my heart.
+183606	Hello? Come on!
+183607	Loving your optimism...
+183608	~sl:0:0.9~Pose.
+183609	Shit, 10-74! 10-74! We've got a jail break!
+183610	Okay, what the fuck is going on? Where'd they get to?
+183611	Ohh yeah, you had no idea...
+183612	~sl:0.23:1.26~Skin flora?
+183613	Okay, you know what? Let's go, asshole.
+183614	I thought I was dead!
+183615	I dunno.... I guess we pissed 'em off...
+183616	Shit... Officer down! Officer down over here!
+183617	You were given a warning. Told never to come back. Do you remember?
+183618	Hey, you guys want yours well done?
+183619	Get the last one done, then burgers up!
+183620	Yeah well. Nothing they didn't deserve and more.
+183621	Piece of shit! Fucking come on!
+183622	Okay. I forgot. This time I'm gonna remember though.
+183623	Yeah and that's all I could think to say...
+183624	Eh, shut up... You do, actually. You do need a lecture from me. A few.
+183625	Okay... okay, look... You made your point. I'll go. Okay? You'll never see me again. I promise!
+183626	Hey! You're gonna take this serious!
+183627	I say we proceed, sir.
+183628	What if-what if you break the lock? There's gotta be something you can use to break it.
+183629	Yeah, just open it!
+183630	Yea. See you later, babe.
+183631	I knew that was you. I remember that.
+183632	I can't take bein' in here much longer, dude...
+183633	Did you get them? Yes! Fuck yeah! Now unlock the cage!
+183634	This is bullshit! Y'all hear me out there?
+183635	No she didn't, like hell...
+183636	Huh... You don't season them either do you?
+183637	Ah shit, I forgot. This time I'm gonna remember. Promise.
+183638	Hey, one of them got out! 10-74! 10-74!
+183639	~sl:0:2.31~Yeah... I-I even sent them all tape measures~sl:0~with the maximum height marked at the start of the year, but... yeah...
+183640	They kidnapped you?
+183641	~sl:0.13:0.99~Hey, Captain.
+183642	~sl:0:2.1~Yeah. I only bathe every other week.~sl:0:2.17~Give the microbiome time to really build up.~sl:0.33:1.79~Nature's insect repellent.
+183643	Fuckin' mouthy bitch...
+183644	Okay, throw him in the back.
+183645	Are we gonna be done soon? I kinda had plans.
+183646	Fine. Go.
+183647	Me too, man.
+183648	We shoulda killed you in that fucking cage!
+183649	I'm figuring it out.
+183650	Aww. You her knight in shining armor?
+183651	Yeah, holey moley you got 'em all! Watch out for you, man. You're bad.
+183652	Is it the drumming? Are you worried if you let me out, I'm gonna keep drumming? I swear, I'll never drum again. Okay?
+183653	Ugh... Jeez... God... Yeah that guy was heavy, I don't know.
+183654	The emancipatory power of a tub getting drummed. Snatched me right off the street.
+183655	Oh God, thank you! I'm outta here!
+183656	~sl:0:1.83~No... no we don't.~sl:3.09:1.33~Mmm.~sl:1.22:1.71~Pfft, yeah right.
+183657	C'mon! You gotta do something! My head...
+183658	Hey. Wait your turn.
+183659	What the hell's the hold up here?
+183660	They're out! Shit, 10-74! Repeat, 10-74!
+183661	Hey! Hey, let me out. C'mon, man. C'mon.
+183662	Excuse me? Are you done fucking around?
+183663	~sl:1.27:1.66~Now, now... you're a statue.~sl:0.42:1.79~Remember, you can't make any noise.
+183664	Dude, I don't understand! Just let me out!
+183665	You for real? A taillight?
+183666	~sl:0:1.0~Looking good!
+183667	Mngh.... These fuckin' mosquitos are suckin' me dry.
+183668	~sl:0:3.43~Listen Beaverson. The price of shit-free public monuments~sl:0.02~is eternal vigilance. Sergeant Stank is a goddamn hero.
+183669	Huh. I guess that makes sense.
+183670	I'm new, I'm-I'm a rookie! They-they just told me to come over for a barbeque!
+183671	Oh, fuck! What's going on?
+183672	Okay, man. I'm ready to go when you are...
+183673	Hey! One of them escaped!
+183674	What? I won't! Come on!
+183675	Oh! Oh God! Stop, no, don't hurt me!
+183676	~sl:0:2.83~I mean, they tried. I'll tell you about it later.~sl:0.25:1~See you soon.
+183677	Man! I am hungry!
+183678	See ya! Oh and Capri fucking sucks!
+183679	I'll stay here. Burger duty!
+183680	No... No way, come back!
+183681	Oh right! You were there! You were that dickhead! Huh! But hey, after this? Totally not a dickhead anymore.
+183682	Hey, you're coming back, right? Right?
+183683	Hey. Freaking out's not gonna help.
+183684	Hey, c'mon! You gotta help me get outta here!
+183685	C'mon, man... C'mon! Shit!
+183686	Shit! You guys! One of them got out!!
+183687	Stick to the bicycle, bro.
+183688	Dude, I was just in a cage. I don't have anything.
+183689	Yeah, yeah. I'm fine. Bike cops are the fucking worst though.
+183690	What the hell, man? What's going on?
+183691	How are those burgers looking? Huh?
+183692	Hey, Dickover, go get him.
+183693	Hello! Is anyone out there?
+183694	You hear that? Gunshot. Shit...
+183695	And then there were two...
+183696	Shit, I thought that was you. I remember that.
+183697	Yup. That's what we want...
+183698	Yeah I see what you mean. This guy is annoying.
+183699	It's a waste of seasoning. You don't even taste it over the toppings.
+183700	You're dead, cop killer!
+183701	Hey! Fucking get off her!
+183702	I'm good. My head still kinda hurts and I stubbed my toe back there, but I'm good.
+183703	Hey! What the fuck is going on?
+183704	Oh, I'm sorry, am I not dealing with this to your liking? What the hell you want me to do, stroke my fucking chin?
+183705	Not so tough now, you crooked piece of shit!
+183706	Alright, you may have a point there...
+183707	~sl:0:6.39~Honestly? No. But, I bet it's super fucking lame though, so...
+183708	Hey! BBQ's over! They got out!

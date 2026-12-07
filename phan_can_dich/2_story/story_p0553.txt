@@ -1,0 +1,351 @@
+# GTA6 VIET HOA | phan story_p0553 | 342 dong | id 175612-175953
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 342 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0553_ban_dich.tsv
+# --- nhom 0x937d4cfd7cd886e2 ---
+175612	Oh, relax, Jay!
+175613	Alright. I take one tower, you take the other.
+175614	It's not a race, Lu.
+175615	You got a hotdog, huh?
+175616	Karim said at the base of the cell tower, there's like a little red box, just put it in there.
+175617	On the roof. High up you know. Cell signal.
+175618	Alright, yeah thanks.
+175619	Wow, Karim is not stingy on the C4.
+175620	Yeah, yeah. I got it.
+175621	Now this just immature. Lose the damn heat before you blow this job.
+175622	Okay... loser.
+175623	Catch you after.
+175624	What? How? You know, I don't wanna know. I'll just plant mine and we'll go.
+175625	Wow, Jay, really putting in the hours.
+175626	Hey, thanks for that.
+175627	Sleep good, boy. I'll text you when I'm done.
+175628	You go. I'll follow.
+175629	Hey, Jay, just planted mine.
+175630	Looks okay. Like, I don't really know what I'm looking at, though.
+175631	Which you want?
+175632	Don't wait for me. Better we do this solo.
+175633	Later guys.
+175634	Wow, Karim knows what he's doing. Real craftsmanship.
+175635	I asked if you needed help.
+175636	Uh, still figuring a way up.
+175637	Hey, Jason. You're on with me and Karim.
+175638	~sl:0.77:0.98~Just one.~sl:0~Got this?
+175639	Wanna see who finishes first?
+175640	Just don't fuckin' drop it.
+175641	Jesus, careful with that.
+175642	I was real hungry.
+175643	Only one. Probably a solo job, right?
+175644	You go first. I'll follow in a minute.
+175645	Yeah, yeah. I'll do it quick.
+175646	Fucking Kordell, I know it.
+175647	The roof. You know, high up... cell signal.
+175648	I got it. Take a break.
+175649	Whoa. What the fuck, Jay?
+175650	You go first. I'll follow.
+175651	Girl didn't even race.
+175652	Go on, go ahead of me.
+175653	Hey, Lu, you seeing this?
+175654	You got to be that ADHD? With a bomb in your hand? Cool it.
+175655	We'll be okay. We're almost there. Just got to get it done. Dale, Jason.
+175656	Cool, hit me up when you're done.
+175657	Life is full of surprises.
+175658	Okay, now you're just stalling. Don't worry. These aren't gonna blow up on you. Just don't drop it.
+175659	Just one.
+175660	Okay. Be good.
+175661	Yeah, I'm not gonna be running with a bomb.
+175662	Only one here to plant. Probably better to go solo.
+175663	Looks like someone's hitting an armored truck. That's not us, right?
+175664	Cool, no problem.
+175665	And, uh, where are the cell towers?
+175666	Oh! It's kinda pretty.
+# --- nhom 0x5e1333843f23a87f ---
+175667	~t~~sl:0:5.62~In Spanish: Was Ana, bro. Probably the driver looked at her wrong...~sl:0.47~And well, the bus ended up here and the driver in Lake Tallalolo.
+175668	~t~In Spanish: Okay, put that shit in the office with the rest.
+175669	~t~~sl:0:2~In Spanish: Shit, dude! The farm?~sl:0.08:1.84~In Spanish: Jose says it's so boring.~sl:0.14:2.31~In Spanish: Where even is Millport anyway?~sl:0.08~In Spanish: Besides, erm... I need to be here for my cooking class, dude.
+175670	Nah. Fuck this. We're done here.
+175671	~t~In Spanish: That one?
+175672	I thought they were with you.
+175673	Hey! Get your asses out here!
+175674	You push that shit around here. Don't sell in no decent neighborhoods. You understand?
+175675	Good. You better get to it, clock's ticking... Go make our fucking money.
+175676	Hey, I got a bad feelin'. Let's get outta here.
+175677	No, we're visiting this shithole for fun. Toss it over.
+175678	You bring it?
+175679	~t~In Spanish: Fuck it, we should just shoot her.
+175680	~t~In Spanish: Yeah.
+175681	~t~~sl:0:1.49~Ay, I love you,~sl:0.18:2.94~In Spanish: but when the hood speaks, is just one voice.~sl:0.25:1.25~In Spanish: Get it together.~sl:0.1~In Spanish: Either you shut your trap or I send you up to the farm, understand?
+175682	~t~In Spanish: Shit, this bitch won't shut up?
+175683	'Bout fuckin' time. One of you better speak English.
+175684	~t~In Spanish: Dude, where'd that school bus came from?
+175685	~t~In Spanish: Go fuck yourself.
+175686	~t~~sl:0:2.42~In Spanish: Fuckin' Jose... I miss that son of a bitch.~sl:0.08~In Spanish: You remember when he put homeboy's face on his own face?
+175687	Hurry up! I don't like waiting around!
+175688	~t~In Spanish: I'll catch you later. I'mma head inside and check the thing.
+175689	~t~In Spanish: We gotta take him out of that farm.
+175690	~t~In Spanish: Tsk... it's too far, dude. Might as well drive to fuckin' Liberty City.
+175691	~t~In Spanish: You better bow your fucking head man, you feel me?
+175692	~t~In Spanish: Dumbass. It's Tallaloko.
+175693	~t~In Spanish: Haven't been there in a minute, but I heard the farm's going good.
+175694	~t~In Spanish: Ohh... Shit, I been saying it wrong all my life.
+175695	Ay, get the fuck outta here.
+175696	~t~In Spanish: Haven't been there in a minute, but I heard someone fucked with the farm.
+175697	~t~In Spanish: Yeah, yeah, yeah. Lot of dead homeboys. Emiliano was pissed.
+175698	Well... You're nosey, ain't ya?
+175699	~t~In Spanish: Dude, where'd that school bus come from?
+# --- nhom 0xe69092ae8457f7cd ---
+175700	~sl:0:2.15~Okay, well, thanks for letting me look around.~sl:0.15~As soon as he pops the question, I'll have him right back here to pick up one of those.
+175701	~sl:0.32~I'll try that!
+175702	You can always tell him you got a baby on the way!
+# --- nhom 0x9e42f6303887f0aa ---
+175703	You, er... you dropped your phone there, bud.
+175704	Your phone. It's on the floor.
+175705	You took too much, bro.
+175706	Dude, you are gone.... Hey, look, are your hands melting?
+175707	~sl:1.39~Two four, two four, two f... four two, four two...
+175708	~sl:0:4.67~Two twos and two fours, like two four twos...~sl:0.19~Two fours and two twos...
+175709	~sl:0:4.75~Four is four is four too. Two-four-two, four-two's,~sl:0.11~like two twos and two fours. No, two fours and two fours.
+175710	~sl:0.9~Hey...
+175711	Bro, real talk? You are gone.
+175712	Bro, you went deep. I think your brain's turned inside out.
+175713	Bro... The fuck are you saying?
+175714	Yeah, so, your phone? You dropped it, buddy.
+175715	Sweet dreams, asshole.
+175716	Lookin' good, bro...
+175717	~sl:0.94~Having a good time there?
+175718	Your phone, bro.
+175719	I love you, mommy...
+175720	Yeah, sleep if off, bro...
+175721	~sl:0:3.21~No wait, shh... she just texted back.~sl:1.74~No, no no no no. Ohh yeah, yeah, yeah I see. I see.
+175722	~sl:0:1.52~Mmhmm...~sl:0.1~Wait, what?
+175723	Damn, bro. You gotta hydrate.
+175724	Wakey wakey, trashbag...
+175725	~sl:0:1.78~Yeah... what is this?~sl:1.16~Oh yeah, yeah, yeah, this is it. Yeah, yeah, this is it.
+175726	Next time, stick to the Pisswasser.
+175727	~sl:2.5~Yeah...
+175728	Aww, hey...
+175729	~sl:0:1.78~My... what?~sl:3.15~I just had it. I mean what... oh, yeah...
+175730	Jeez, look at you...
+175731	It all got a bit too much for you, huh?
+175732	~sl:1.57:4.26~They literally can't get it open. See?~sl:0.44~Two four twos and four two fours...
+175733	~sl:0:2.03~Four two-fours, two...~sl:0.14~four-two, four-two, four-two, four-two... four for four.
+175734	Drink some water, man.
+175735	~sl:0:5.64~Two four two, four two four, is two,~sl:0.07~two two two two... four four four and two.
+175736	Twos and twos and twos and two fours, and, and four-two fours...
+175737	~sl:0.8~Sleep tight, buddy.
+175738	~sl:0:3.14~Two twos, two fours, and twice...~sl:0.1~and twice, then twice, twice the twos and fours...
+175739	Go into the light... fuckin' idiot.
+175740	~sl:0:4.22~Four, two, two... Nope. Nope...~sl:0.41~No, don't even worry about it. I'm the only one who knows. The only one.
+175741	Dude... what?
+175742	Nuh-uh...
+175743	~sl:0:7.07~Is four-two, two four-twos, two fours and twos...~sl:0.15~Four of twos and fours...
+175744	~sl:0:5.61~No, no! La-la-la-la-la! Four-two, four-two, I'm not listening...~sl:0.11~Four-two, four-two... four two! Four two! Four...
+175745	~sl:0:7.55~Fours and twos and fours and twos and fours and twos and fours and twos and...~sl:0.71~Two four-twos , two two-fours.
+175746	Pride of fuckin' Ambrosia right here...
+175747	~sl:0:2.83~Four for four and the twos, too.~sl:0.23:4.89~Two twos, and two fours, and two fours and two four.~sl:0.1:3.78~Two fours is two-four and four before...~sl:0.21~Two fours.
+175748	Okay, say it with me. One, two, three, four...
+175749	~sl:0:4.35~Four twos and fours for two fours too.~sl:1.24~Two four two, two twos, two fours, four two, four two...
+175750	Okay. What about seven? Or five? Your nine's pretty good too.
+# --- nhom 0x74d24c4ab0ac82c1 ---
+175751	Back it up a bit.
+175752	Look, just don't get all fuckin' stupid in there, okay?
+175753	Hey! Everyone's gonna get in. Just relax!
+175754	Like this... not fuckin'... like this...
+175755	Please don't make me come in there and throw you out.
+175756	Whatever, jerkoff. I'm done with you.
+175757	Alright. I'm done.
+175758	Hey! Don't.
+175759	I wanna let you in but... just come back when you're feelin' better.
+175760	'Kay. Didn't need to see that.
+175761	Dumb shit!
+175762	Ay... the hell?
+175763	Hey, have fun, man.
+175764	Well, hell no.
+175765	Fuckin' pray!
+175766	Fuck it. You're outta here!
+175767	Whoa... uh... the fuck was that about?
+175768	Hey darlin'. Head on in.
+175769	I know you, don't I? Welcome back, man.
+175770	Yeah, I'm gonna need a raise for this...
+175771	Go ahead. Club's all yours.
+175772	Hey, you listenin'? That means get out!
+175773	Hey! Don't be rude!
+175774	Hey, gotta get by.
+175775	Hey! Hey! Get down! Come on!
+175776	Hey... hey... c'mon...
+175777	Fucker went that way!
+175778	What? Fucking what, huh?
+175779	Just make sure you keep that weapon tucked away.
+175780	Whoa... hey... hey!
+175781	Love you too. Bye.
+175782	Why you makin' this hard, huh? Just come out!
+175783	Hey! You better show our dancers some respect!
+175784	Head on in. Don't do anything stupid.
+175785	Hey, what the fuck? Get the fuck outta here! Dancers only!
+175786	Hm. Yeah right.
+175787	Ah! Fuckin' bitch!
+175788	Hey! The fuck is this?
+175789	Yeah, man. It's gonna cost you if you wanna get in.
+175790	Hey! Off the stage!
+175791	Shit... wait 'til the guys hear about this...
+175792	Lucky you. No cover charge today.
+175793	Aw... man...
+175794	You still want some?
+175795	Oh... yo! What's up with you?
+175796	Fuck it! Frankie can fire me!
+175797	Ha... unreal.
+175798	You gotta clear out. Can't be here.
+175799	Whoa... careful.
+175800	Nah. Keep it movin'.
+175801	Actually, I'm gonna take my break...
+175802	Keep fuckin' around. I'll get the cops right down here.
+175803	You're good. Ladies are free.
+175804	Shit, you know, stayin' afloat.
+175805	Hey guys, have fun. Be good for me.
+175806	Finally. You deal with 'em.
+175807	You thought I wouldn't catch you? C'mon. Outta here. VIPs only.
+175808	You know what? I'll be sure to be extra rough with you if they decide to throw you out.
+175809	Hey, do I need to call the cops?
+175810	Hey, there you go.
+175811	Now that's pretty crazy.
+175812	Whoa... the hell was that?
+175813	Uh, no. What the fuck? After you just got kicked out.
+175814	You hear me? Start movin'.
+175815	You're done, limp dick!
+175816	It's gonna hurt!
+175817	Yeah, no. Get lost.
+175818	You can't even act right outside. No way I'm lettin' you in.
+175819	Well, you ain't gettin' in for free.
+175820	Shit, gimme a sec.
+175821	Yeah, that shit ain't goin' inside.
+175822	Fuckin' psycho bitch!
+175823	Ha! Bull.
+175824	You're good. I ain't chargin' you.
+175825	You look just like a dancer we had. Come in and don't cause trouble.
+175826	There's gonna be a cover charge.
+175827	Excuse the fuck outta me!
+175828	Hey! Can someone give me a hand over here?
+175829	Hey! I'm not fuckin' around! Stop!
+175830	Yo... surroundings. C'mon.
+175831	You better not fuckin' throw up in there.
+175832	Tsk... you fuck!
+175833	Uh? Hey, pretty sure you ain't supposed to be here.
+175834	Hey! Outta the club right now!
+175835	Pay up or leave. Pick one.
+175836	Aw... c'mon, I'm not chargin' you guys.
+175837	I'm not tellin' you a-fuckin'-gain!
+175838	You want this to get worse? Get the fuck outta here. I won't tell you again.
+175839	Don't make me fuckin' shock you, okay?
+175840	Stick around. Cops are on their way.
+175841	Hey! Whoa!
+175842	Well... fuck...
+175843	Hey, how are ya?
+175844	Would you knock that shit off?
+175845	And don't fuckin' come back!
+175846	You fuck! Let's go! C'mon!
+175847	Mother fuck me...
+175848	Find someone else to deal with your bullshit.
+175849	Have fun. Be good.
+175850	Ay, get ahold of yourself. I don't wanna have to throw you out.
+175851	Sorry. I don't need you in there creepin' everyone out.
+175852	Your funeral!
+175853	Don't make me get security.
+175854	You're Vicki's friend... get in here, quick.
+175855	Christ. Just... try not to fuck anything up.
+175856	Hm. That's wild.
+175857	Let's see how this goes!
+175858	Pfft. C'mon.
+175859	Right there. All yours.
+175860	Yo! It's off-limits over there!
+175861	Haha, shit looks like you're bringin' the party to them. Have fun.
+175862	Fuckin'... really?
+175863	Fuck! Fuckin'... someone help! Ah fuck!
+175864	You better fuckin' run!
+175865	Hey, It's Martin at Delights. Yeah, can you send a squad car?
+175866	I really don't wanna fuckin' shoot you!
+175867	You're not gettin' in. Go somewhere else.
+175868	They gotta fix this fuckin' alarm.
+175869	Okay. Alright.
+175870	I knew you'd be back.
+175871	Jerkoff.
+175872	Yo! Hang on!
+175873	Y'all get in there. Have fun.
+175874	This better be real. I can spot a fake from a mile away...
+175875	Welp. Cops are comin'.
+175876	Hey, I told you. I'm not lettin' you in with any weapons.
+175877	Shit, you know it.
+175878	Ugh... fuckin' why?
+175879	Let's get this pat down out the way.
+175880	Hey! Not in here! Knock that shit off!
+175881	Fuck no. Come back when you're sober.
+175882	You think I'm fuckin' with you? Get out before I make you.
+175883	Shit... fuckin' got me...
+175884	Watch out for this nutjob.
+# --- nhom 0xda412f9f920173bc ---
+175885	Oh shit, we're taking fire!
+175886	Whoa, watch out, you good?
+175887	This'll do. Nice.
+175888	I make a lot of coyote fur underwear. Anybody could be wearing a pair.
+175889	This is the place.
+175890	Whoa, what are we about to get into?
+175891	We're not out here to hit people. At least I'm not.
+175892	Alright, yeah, just do whatever I guess.
+175893	Nice truck. That's a get-shit-done machine right there.
+175894	You don't even wanna know all the requests I get for duck dick stuff, dude.
+175895	Shit, man, the fuck did I do to you?
+175896	Do not fucking touch me.
+175897	Shit. That's why you do a press check...
+175898	No really, turn around, it's back that way.
+175899	You were a greedy one, huh?
+175900	Shit, dude, this is the kinda thing you only dream of getting. Fuck yeah.
+175901	Nice. Lost those assholes.
+175902	How's my wishlist coming?
+175903	What's wrong with you, huh?
+175904	Oh you know, just cutting things up and shipping them out.
+175905	Hey, you're not trying to make any friends out here, are ya?
+175906	Hey, where you think you're going?
+175907	Oh fuck. Bad day to be them.
+175908	You two getting up to anything?
+175909	Cool yeah, do your thing.
+175910	Yeah, I got a few bottles left.
+175911	Shit, I dunno.
+175912	Hey... Wha?
+175913	Oh we ain't done?
+175914	Yeah, I can already tell there's some good steaks in this guy.
+175915	Look at this. Put down clean. Real nice.
+175916	Mm. Already thinking of the venison ribs I can pull out of this.
+175917	Hey, the fuck you think you're doing here?
+175918	You're good. Just let me know...
+175919	Shit, ah well fu- this is fucked...
+175920	What is this shit?
+175921	Ay, you wanna stop that?
+175922	Whatever, Lucia...
+175923	I can't pay you for this. This is fuckin' roadkill quality.
+175924	Shit, whoops.
+175925	I can handle custom orders. I can handle whatever.
+175926	Gonna get a good batch outta this.
+175927	You had a few already, huh? Guess you're ready to go shooting.
+175928	Yeah, hey again.
+175929	Nah, fuck that bullshit.
+175930	~sl:0:2.94~This is a strong buck, you can tell from the pheromones.~sl:0.49:1.22~Can you smell the pheromones yet?~sl:0.5~Eh, you'll get there.
+175931	Ay, that's enough stopping, let's go.
+175932	Fuck it, you're good.
+175933	Damn, are they good?
+175934	Hey, why are we stopped?
+175935	Cool. What else you need?
+175936	Damn, you got more already?
+175937	There's the motherfucker that put Killtelligence on the map.
+175938	Really, Duval?
+175939	Shit, hate to see good animal parts go to waste.
+175940	Just get down! Come on!
+175941	Hey, that's kinda private, alright?
+175942	She's a good shot. Should send her some Kill Salt.
+175943	Hey, don't fuck up my shit. I'm trying to make this look nice!
+175944	So what's been happening, dude?
+175945	Oh come the fuck on!
+175946	Shit, where the fuck are we goin'?
+175947	Yeah, a deer like this can make a whole case of Kill Salt.
+175948	Ooh, watch yourself.
+175949	Damn, phone got you sucked in, huh? Put it down and drive.
+175950	Shit, hey, take that somewhere else. I-I'm gonna act like I didn't see it.
+175951	So, you got some stuff for me?
+175952	The fuck are you saying?
+175953	Ugh, corporate fuckin' food products. Ugh...

@@ -1,0 +1,270 @@
+# GTA6 VIET HOA | phan story_p0387 | 264 dong | id 125169-125432
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 264 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0387_ban_dich.tsv
+# --- nhom 0x8ea6fa351ea13cf6 ---
+125169	Hey! I don't think you wanna do this!
+125170	Thanks. If I'd'a died in this goddamn store I'da been pissed.
+125171	Hey, you take whatever you want from the store, I'm done giving a shit today.
+125172	Oh shit. You okay?
+125173	Hey, whatever you came in for just take it. Save my life you at least earned some snacks.
+125174	You better go now, unless you wanna deal with them the hard way.
+125175	He didn't used to be so bad. One time the voices told him to tattoo horns on his dick. Now that was funny.
+125176	Oh God, what the fuck you gonna do with that?
+125177	Leave me the fuck alone. I won't do it. I just want snacks.
+125178	Nah I had some help... bit of first aid. Still gonna need an ambulance though. Probably the cops, too.
+125179	So are you in line, or...
+125180	Tell me you found it.
+125181	Okay.... Getting' kinda light-headed here... You just gonna let me bleed out, asshole?
+125182	Mmm! Well, that stung! I think it's working, though.
+125183	Through the door to the right!
+125184	Yeah, I'm alright. I'm alright.
+125185	Should be fine. Not the first time he's been shot. Not even the first time this year.
+125186	Snacks! Don't come near me! I said snacks, stay the fuck back!
+125187	Hurry, hurry!
+125188	Guess I should call the cops.
+125189	Don't you fucking do it! Ahh, shit!
+125190	Well you still gotta come over, I need the police report or my manager is gonna say I staged it... Yeah, I'm not going anywhere...
+125191	Really? You're gonna rob the place right now? Goddamnit, I need a new job...
+125192	Aww, come on! You're just gonna empty the fuckin' register? Goddamnit, I hate this town...
+125193	Well. Looks like you're real busy on your phone, so we'll just handle the gunshot victim.
+125194	Don't worry. This isn't my first time.
+125195	Ah, Jesus, I just meant, like, a bag of chips or something.
+125196	No, no phone. Voices... don't listen. Listen to me!
+125197	Any chance you could move a little faster? Don't mean to hurry you, but it's kind of an emergency...
+125198	Fast work. He'd almost healed up on his own.
+125199	Get them down here! Now goddamn it!
+125200	Come on now!
+125201	~sl:5.86:2.04~~tone~ [pained grunting] ~tone~
+125202	I'm gonna get some air...
+125203	He's gonna be okay, right?
+125204	Hey, hey, fuck! Don't shoot!
+125205	Oh yeah, you better take that, since you been shot... Oh no, wait, that's me, asshole...
+125206	Who the hell sold him a gun? Last time he tried to rob the store he used a pickle. I just threw soda cans at him until he ran off.
+125207	Ooh, that's not good. Come on, please. What're you waiting for?
+125208	Hey! You're high as shit! Stop!
+# --- nhom 0xa492c511051b382d ---
+125209	What's up with all these fucking brokies out here?
+125210	Ew, yuck!
+125211	Eh, nasty.
+125212	My God! Shut up.
+125213	Ok, homie, damn, enough!
+125214	Ugh, I can't stand rude people.
+125215	Fucking brokie.
+125216	Um... did you not see me?
+125217	Um, I am not with this.
+125218	You're a little close, do you mind?
+125219	Uh... I know you saw me standing here, right?
+125220	Stank bitch.
+125221	I'm dead.
+125222	Sorry they bite, back off would ya?
+# --- nhom 0x43d38207982a62a0 ---
+125223	Did he look like a fuckin' Jayden?
+125224	~sl:0:4.06~These assholes run a car wash up on Ash Lane, by the car place showroom?
+125225	Go be somewhere else. These assholes got a whole operation right by there.
+125226	Oh, thank fuck! I don't know who the hell you are, but you showed up just in time.
+125227	~sl:2.09~You son of a bitch! You son of a bitch!
+125228	~sl:0:1.73~Hey, seriously?~sl:0.65~Kinda fucked up here...
+125229	Jesus... fuckin' stop! Untie me!
+125230	I think you made your point.
+125231	Oh. School reunion?
+125232	~t~~sl:0:5.18~In Spanish: Yo, what's up with that little Dominican girl you were seeing?~sl:0.08~She was fine, bro... pocket sized, handy as shit.
+125233	We're all good. You go your way, I'll go mine.
+125234	Are you gonna help me, or what?
+125235	Shit. What's going on here?
+125236	In Spanish: The hell's going on?
+125237	~t~In Spanish: Shit, shit!
+125238	~sl:0:3.28~I already told you, if someone took it, I wasn't involved...~sl:0.06:2.01~So what the fuck do you want?
+125239	Oh, pipe the fuck down before I finish you off...
+125240	If you're ever around that Cellerica place, out towards Belville on Chastity Avenue?
+125241	Huh... you guys hear a gunshot, just now?
+125242	Yes! Kill 'em! Fucking kill 'em!
+125243	You're all good now, man.
+125244	John... Jayden?
+125245	~sl:0:0.73~And, hey!~sl:0~Listen... now you got a fuckin' target on your back...
+125246	Agh... where the hell did you come from?
+125247	~t~In Spanish: Here? I dunno, Callus? But they cost an arm and a leg.
+125248	~t~In Spanish: Tsk, fuck this. I'm done.
+125249	Damn... that was brutal.
+125250	~sl:0:1.78~"To protect and serve the Guardia Brothers."~sl:0.05~That's the VCPD's motto, right?
+125251	Hey... I wasn't even here.
+125252	~sl:0:3.23~What? Well, whatever it is, you better get out of it.~sl:0.58~First rule of the chapter... you do your share of the publicity.
+125253	~sl:0:1.93~Oh, I saw shit...~sl:0.75~I'm lookin' at shit right now...
+125254	~sl:0:2.68~Oh, fuck! Holy shit!~sl:0.22~Ay! Hello? Over here! Come untie me!
+125255	Nowhere. How did you get on their shit list?
+125256	Just passing by. You okay?
+125257	Hm? Speak up.
+125258	Look at that, two assholes appear...
+125259	~sl:0:0.9~Hey!~sl:0.37~Over here, help me out!
+125260	Okay... Watch your back out there...
+125261	~sl:0.52~I'm out. Thanks.
+125262	~sl:0:0.9~Yup.~sl:0.07:2.62~And now, you're gonna put your big boy boots~sl:0.06:3.22~and your vest on... and you're gonna do your~sl:0.03:4.1~"Anti-Globalism Sponsored Small Town Mechanical Bull Ride."~sl:0.41~We got a reputation to uphold.
+125263	Hey. Get outta here.
+125264	Come on. Help me out.
+125265	~sl:0:1.32~Fuck, Josh!~sl:0.39~Motherfucker! I'll kill you!
+125266	~sl:0:3.43~Oh, thank fuck! I don't know who the hell you are,~sl:0.24~but you showed up just in time. Here, untie me.
+125267	Mhm. Are you boys not getting along?
+125268	Uh-huh... good.
+125269	~t~In Spanish: Okay, let's go.
+125270	~t~In Spanish: Hold on...
+125271	Hey! This is serious! The fuck are you doing?
+125272	~t~In Spanish: Dude, I found her!
+125273	~sl:0:1.25~You said you were a cop.~sl:0.62~You, er, gonna call this in?
+125274	In Spanish: Wait, wait. Who's ride is that?
+125275	In Spanish: The fuck? Where'd she come from?
+125276	~sl:0:3.34~Yeah, thanks. But listen, you just did somethin' real fuckin' stupid.~sl:0.16~We gotta get the hell outta here.
+125277	Hey! You! Help me, please!
+125278	~sl:0:3.3~What? Hey, you can't just leave me here!~sl:0.52~I'm a cop, goddamn it!
+125279	~sl:0:1.71~I'm a cop, I'll let you do the math.~sl:0.02~Listen, thanks and everything, but I'm done here, alright?
+125280	Oh, shit. I thought you were just gonna leave me here...
+125281	The hell makes you think I'm here to save you?
+125282	~sl:0:1.52~You can't just leave.~sl:0.07:2.22~You wear that vest for life.
+125283	Hey! No, no, no, wrong place, wrong time, buddy!
+125284	Don't be scared...
+125285	~sl:1.78:0.98~Fine...~sl:1.11~C'mon... c'mon... c'mon...
+125286	Over here! I got her!
+125287	Where the hell did you come from?
+125288	~sl:0.76:0.94~I'll kill you!~sl:0.36~I'll fuckin' kill you!
+125289	~sl:0:1.54~~tone~ [laughs] ~tone~~sl:0.64:1.18~No more talking.~sl:0.14:2.27~You give us back what you took from us.
+125290	~sl:0:2.13~Hey! Don't fuck with me!~sl:0.47~Unless you want the whole VCPD down on your ass!
+125291	Hey! You! Help me! Please!
+125292	~sl:1.38~Shit... you really saved my ass...
+125293	You guys wouldn't have heard some gunshots, would you?
+125294	There's this bar, up on Highway 27? The Thirsty Wolf.
+125295	~t~~sl:0:3.01~In Spanish: Eh, bro, take it easy, burn the shoes.~sl:0.27~In Spanish: I'm just saying they're pricey.
+125296	In Spanish: I don't know. C'mon, let's look around.
+125297	~sl:0:0.95~Uh...~sl:0.63~Where's my fuckin' bike?
+125298	Fuck! Argh!
+125299	It's okay. You're all good, they're dead.
+125300	You recognize that ride?
+125301	~sl:0:0.9~In Spanish: Oh, hun.~sl:0.07~Now we gotta kill you.
+125302	~t~~sl:0:1.4~I was like, chill, mami!~sl:0.03~Tell him I'm like a really rich doctor or some shit, I don't know.
+125303	Who said I was gonna untie you?
+125304	~sl:0:1.98~Hey! What the fuck are you doing?~sl:0.46~I'm a cop, you idiot!
+125305	Very funny. Keep talkin'. Maybe I'll shoot you in self-defense...
+125306	~t~In Spanish: Yeah, yeah, but just in case...
+125307	Shit... I can't make it.
+125308	~sl:0:1.04~Fuck you.
+125309	You guys hear a gunshot?
+125310	~t~In Spanish: No witnesses! Kill her!
+125311	~t~In Spanish: What do you wanna do with the body?
+125312	Get over here and untie me.
+125313	Ya fuckin' think?
+125314	Hey, someone as ugly as you, kinda hard to forget.
+125315	What're you just standing around for? Help me out!
+125316	Nah. See, I never got the hang of that.
+125317	Well... guess you got it from here.
+125318	You guys really showed him.
+125319	~t~~sl:0:3.92~In Spanish: Really? This is the only pair that won't hurt my bunions.~sl:0.6~In Spanish: Where do you get shoes when you're in town?
+125320	Shoot this fuckin' guy!
+125321	Relax. I don't care what you got goin' on.
+125322	~t~~sl:0:3.87~In Spanish: I dunno. Y'know how the Dominicans are, man. Don't let you speak.~sl:0.26~In Spanish: She was all “shit, fucker, he gonna kill you”.
+125323	~t~In Spanish: What the fuck?
+125324	Shit... Who the hell are you?
+125325	You made your point.
+125326	Fine.... I'll see what I can do.
+125327	No witnesses! Kill her!
+125328	Hey. You've never seen us, you got that, my friend?
+125329	~sl:1.07:1.54~How fucked we are?~sl:0.31:1.07~Look around.~sl:0.43:2.16~No one is coming for you.~sl:0.18~Entender?
+125330	~sl:0:1.78~~tone~ [groaning] ~tone~
+125331	Oh fuck, am I lucky you showed up...
+125332	~sl:0:1.67~I'm a cop, I'll let you do the math.~sl:0.14~Listen, thanks and everything, but I'm done here, alright?
+125333	You guys don't mess around.
+125334	~t~~sl:0:1.21~~tone~ [laughs] ~tone~~sl:0:1.32~In Spanish: And he said something?
+125335	~sl:0:2.58~Who are you, my fuckin' supervisor?~sl:0.24~Do me a favor, just forget you ever saw this.
+125336	You really gonna just leave me hanging here?
+125337	~sl:1.68:3.58~~tone~ [screaming] ~tone~
+125338	Hey! Stop fucking around, alright?
+125339	~sl:0:1.69~I'm a cop, you piece of shit!~sl:0.13:1.52~I'm a fucking cop!~sl:0.09:1.83~Do you have any idea how fucked you are?
+125340	~sl:0:0.83~Hey, lady!~sl:0.39:2.51~You know how to shut your mouth and walk the other way?~sl:0.29~Why don't you show us?
+125341	~t~In Spanish: Kill this motherfucker!
+125342	~t~In Spanish: Fuck, where's my car?
+125343	~sl:0:0.89~Hey, brother!~sl:0.08:2.69~You know how to shut your mouth and walk the other way?~sl:0.37~Why don't you show us?
+125344	Shit! She's over here!
+125345	Fuckin' idiot... c'mon. Let's go...
+125346	Well... you got it from here, bro.
+125347	~t~In Spanish: You find anything?
+125348	~sl:0:3.05~Yeah... uh... I don't think that's somethin' you gotta worry about...~sl:0.52~Thanks, though...
+125349	~sl:0:2.16~You fucking- argh!
+125350	~t~In Spanish: Come on, find this motherfucker.
+125351	And, hey! Listen... now you got a fuckin' target on your back...
+125352	On me! He's over here!
+125353	~sl:0:1.84~Hey. Hey! Hey, man...~sl:0.73~You can't just leave me here!
+125354	~sl:2.86~Motherfuckers... you motherfuckers!
+125355	~sl:0:2.23~Shit! Holy shit!~sl:1.18~I dunno who you are, fuck I don't care. Just- just... untie me!
+125356	And what makes you think I'm gonna let you go?
+125357	~sl:0:0.98~You a cop, huh?~sl:0.2~You gonna call this in?
+125358	You two idiots don't know anything about that gunshot, right?
+125359	Oh, but when I kill cops it's a big deal.
+125360	~sl:0:2.33~Hey I did the orphans' ride-along.~sl:0.2~And the "Belt-Fed Machine Guns For The Disabled" day.
+125361	~sl:0:1.4~So, you're a cop?~sl:0.27~You gonna call this in?
+125362	Always great to work in a little male bonding. Right, guys?
+125363	Sorry “brother”, no one leaves the chapter.
+125364	~t~In Spanish: We gotta kill whoever this is.
+125365	Don't piss your pants, alright? I got 'em.
+125366	Lady! You just gonna stand there?
+125367	~sl:0:1.5~Hey! Hey, lady?~sl:0.39~You can't just leave me here!
+125368	~t~~sl:0:2.48~In Spanish: So what? You want me walking around~sl:0.11:2.03~In Spanish: with some cop's brain on my feet~sl:0.07~In Spanish: because I'm too cheap to buy American shoes?
+125369	Everything alright, my friend?
+125370	~sl:0:2.14~Oh, very fucking funny!~sl:0.14~Just... get on with it, okay? Quit jerking me around.
+125371	~sl:0:1.02~Hey!~sl:0.41~Shit... get over here and help me!
+125372	Oh, ha! Okay, I thought you left.
+125373	~sl:0:2.14~Oh, very fuckin' funny.~sl:0.71~Just untie me, huh?
+125374	Little more.
+125375	~sl:0:2.26~You ain't our brother anymore.
+125376	~t~In Spanish: No witnesses! Kill him!
+125377	~sl:0:1.16~Hey, what the fuck?~sl:0.59~I'm outta here!
+125378	~t~In Spanish: I found him!
+125379	~sl:0:1.81~Hey... what the fuck?~sl:0.48~Where's my truck?
+125380	Just passing by. What got you on their bad side?
+125381	~sl:0:1.7~Argh, fuck you.~sl:0.16:1.72~Don't make me fucking beg.
+125382	You guys wouldn't happen to be doing any crime here, would you?
+125383	Then go.
+125384	Cojones, where's my fuckin' car?
+125385	~sl:0.86:3.35~I'm a cop. You heard of the fuckin' Guardia Brothers?~sl:0.54~'Cause that's all you gotta know.
+125386	Just... untie me.
+125387	Lady! You gonna help me out, or what?
+125388	~sl:0:4.4~You really think Méndez isn't gonna come for you when he finds out about this?
+125389	~t~In Spanish: Fuck! I'm gonna kill you!
+125390	Alright, man. You better get out of town.
+125391	This isn't a fucking nail salon, baby. Go.
+125392	Way ahead of you.
+125393	~t~In Spanish: Where the fuck is my car?
+125394	~t~In Spanish: Who gives a fuck? Kill him!
+125395	Okay, well... you better disappear.
+125396	~t~In Spanish: Just in case...
+125397	~sl:0:3.84~Hey! Anyone hangin' around out there... come on out.~sl:0.84~We just wanna make sure you're okay...
+125398	~sl:0:1.52~C'mon, it's me!~sl:0.45:1.76~You really gonna do this to your brother?
+125399	Fuck this, I'll do it myself...
+125400	Not even gonna clean up your mess?
+125401	~sl:0:1.21~Agh, got it...~sl:0.86~I'm outta here. Gotta do everything myself...
+125402	Hey. You hang out with assholes, you're gonna get shit on...
+125403	~sl:0:1.14~Are you crazy?~sl:0.34~You know what kind of shitstorm I could send your way?
+125404	~sl:3.56:0.99~Fuck you.
+125405	I was just passing by. How d'you piss them off?
+125406	Come on out!
+125407	~t~In Spanish: Nah. But we need to go.
+125408	I think desk duty's a little more your speed, man.
+125409	~t~In Spanish: Who gives a fuck? Kill her!
+125410	Yeah, not gonna happen, bro.
+125411	Hey, you lost? What the fuck are you doing?
+125412	Oh shit! Over here!
+125413	~sl:0:1.51~Not gonna happen.~sl:0.28:2.37~We know where our loyalties are.
+125414	~sl:0:2.2~We still doing that Weazel News thing tomorrow?~sl:0.11~With the mechanical bull?
+125415	~sl:0:0.9~You say you were a cop?~sl:0.22~You gonna, uh, call this in, or?
+125416	Eh... I think he's had enough.
+125417	Got her! She's over here!
+125418	Come on out, eh? We just wanna talk!
+125419	Hey, easy, I'm leaving... I didn't see shit.
+125420	You're really gonna be an asshole about this?
+125421	~sl:0:2.61~Oh, damn fuckin' straight.~sl:0.72~Now, here. Untie me.
+125422	~t~In Spanish: Shit. I got a piece of that motherfucker on my shoe.
+125423	~sl:0:2.21~We don't want you stranded out here...~sl:0.34:2.89~Just come out, so we can make sure you're good,~sl:0.14~and we can all be on our way...
+125424	~sl:0:2.41~I gotta get outta here.
+125425	~t~In Spanish: Over here!
+125426	~t~In Spanish: Who the hell is this bitch?
+125427	~sl:0:4.17~Bueno cobio when she leaves you, send her my way.~sl:0.34:2.12~I don't even have a Snapmatic account.
+125428	Hey, don't worry about me. I wasn't even here.
+125429	Yo, if your ride broke down I can fix it! Come and talk!
+125430	Yeah. Made a big ol' batch of my chili, too.
+125431	~sl:2.66:1.8~Fuckin' bullshit.~sl:0.53:3.19~This is gonna be you on your fucking knees one day... watch.
+125432	~sl:0:0.5~Nah.~sl:0.61~Leave him for his friends.

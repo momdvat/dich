@@ -1,0 +1,261 @@
+# GTA6 VIET HOA | phan story_p0547 | 256 dong | id 173606-173861
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 256 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0547_ban_dich.tsv
+# --- nhom 0xde4b6c15aaf2b416 ---
+173606	Man, it's gonna be weird doing this without the Doc.
+173607	Man, they're not givin' up...
+173608	Down her first, then we find that dipshit junkie!
+173609	Fuck, dude, they're still there!
+173610	~sl:0:4.35~Stop trying to confuse me! You ran the pill mill, man.~sl:0:3.44~She was there. She's an accomplice.~sl:0~Now, let's stay on topic, Doc.
+173611	Just shoot this junkie bitch!
+173612	~sl:0:2.38~Oh fuck! You little shit.
+173613	I-I-I- I don't know you, man.
+173614	Go easy on those.
+173615	What the fuck? Shit, shit.
+173616	Yeah. You changed your hair, I like it.
+173617	~sl:0:4.27~Wait, wait... what about my dog? What about Peaches? Please, please.~sl:0~She's got doggie IBS! Please.
+173618	Girl can't make a wrong turn?
+173619	This is inhumane!
+173620	Duck, Peaches!
+173621	Close the gate! Don't let 'em leave!
+173622	We don't need your cash, it's pills we're after. Sixties, thirties, fifteens.
+173623	Five seconds, and you're gonna be retired...
+173624	~sl:0:1.56~You're right about one thing though...~sl:0.18~I can't go back there. You know, I got too much to live for!
+173625	The fuck you doing here?
+173626	You changed your hair, I like it.
+173627	~sl:1.35~I'm free! No! Ooh! Ooh!
+173628	Are... are we... are we there? What's going on?
+173629	~sl:0:3.09~Everyone knows, you want the good stuff,~sl:0.08:3.17~the stuff that'll get you high, not make you die,~sl:0.09:3.28~you go to Doctor Bill. Bill with the pill.~sl:0.35~How long you been using?
+173630	Try not to hit the doc!
+173631	That bastard had it coming.
+173632	~sl:1.57~Whatever you say, gangster girl. Whatever you say.
+173633	~sl:0:1.99~Alright, alright.~sl:0.42:2.63~Just end this madness.
+173634	~sl:0:1.52~Hey, you guys can't be here.~sl:0.03~Go through the front if you're here to see somebody.
+173635	I... I won't jump out again, you guys! I promise!
+173636	The cops are probably on their way
+173637	Where'd that asshole with the mullet go?
+173638	Yo, what the fuck is this? You tryin' to jump us or something?
+173639	Hey. Wait a minute, what's going on?
+173640	~sl:0:1.69~This how you hook people up, Dunk?~sl:0.25~Make 'em do all the work while you shit your fuckin' pants?
+173641	Yo, come back, we're good now. Dr. Bill's in the trunk.
+173642	~sl:0:0.94~Okay.~sl:2.15~He's in the trunk.
+173643	Hey, they're gone. You did it!
+173644	~sl:0:3.06~Shit, shit I lost the doctor! Aww...~sl:0.37~Just punched me in the face and took off with the dog!
+173645	You want those pills, right?
+173646	Warning labels are bullshit.
+173647	~sl:0:3.57~Anyway, a bunch of 'em are holed up in the old bowling alley...~sl:0.07:2.79~I'm sure they got all kinds of shit in there...~sl:0.05:4.86~Cash, pills... but you'd need like three of you to hit it.
+173648	I'm not! You've got a gun pointed at Peaches' head. I'm doing the best I can.
+173649	~sl:3.08~Those are 80s... very nice....
+173650	Close the goddamn gate already!
+173651	Wait, what? We are not fucking going in here, are we?
+173652	I told you, I can't get them anymore. I'm retired.
+173653	~sl:0:3.25~Fuck, man. I can't get locked up again!~sl:0.27~Just shake 'em off, okay? I'll wait here.
+173654	You fucking deaf or something?
+173655	Hundred rounds 'bout to rain on your fuckin' junkie head!
+173656	Hang a right here.
+173657	Just give us the fucking pills!
+173658	~sl:0:3.24~Come on, man, he died? Shit...~sl:0.59~I guess we're doing this without him then. Come on.
+173659	You gonna cut me in when you sell those, right?
+173660	Take out the tires!
+173661	Where are you, dumbass?
+173662	~sl:0:1~~tone~[scoffs] ~tone~~sl:0.02~That sucks.
+173663	Alright, come on, get driving.
+173664	I know, it's fuckin' stuck!
+173665	Doc, I ain't kidding, man. Make a fucking call!
+173666	Let's go, girl, come on!
+173667	Hey, uh, I- I forgot my wallet, I'll- I'll be right back.
+173668	Oh thank God, it's the police. Help me! Officers, in here.
+173669	Yeah! Showed those fuckers!
+173670	Hell yeah, I think that's all of 'em!
+173671	~sl:0.59:1.06~Peaches...~sl:1.8~Peaches, call the doctor... Peaches... Peaches!
+173672	~sl:0:2.72~Nah, Bill. ~rp~Says he's got a meet arranged with Declan.~lr:0.27~I'm bringing 'em up to the office.
+173673	~sl:0.98:1.21~It's right this way.
+173674	but for right now, yeah.~n~~m~Yeah, yeah,
+173675	~sl:0:3.31~It's me... Dr. Bill.~tone~ [nervous laugh]~tone~~sl:0~I'm-I'm-I'm here to see Declan... uh, just a quick pick-up.
+173676	We're gonna miss him!
+173677	Yeah? Okay, alright!
+173678	And your dog!
+173679	Yo, the gate's still open!
+173680	~sl:0:1.27~You already...~sl:0.98~filled your prescription.
+173681	That's how I fuckin'-
+173682	Lucky boy. I got you some pills.
+173683	Alright, fuck it, let's go.
+173684	Dunk! Let's go!
+173685	~tone~[whispers] ~tone~Yo, Dr. Bill!
+173686	Hey, you can't bail! That wasn't even ten minutes!
+173687	Inside.
+173688	Where are you, Mr. "It'll Only Take 10 Fucking Minutes"?
+173689	It's a left up here before the bridge. Then a hard right.
+173690	~sl:0.32:3.26~Man, fuck that fat, retired loser anyway.~sl:0.24~We can just go straight to the source now, right?
+173691	Yo! You can't just walk in here. Yo! We got a fuckin problem, guys!
+173692	And, Dr. Bill...
+173693	I- I think I can help.
+173694	It's right through here...
+173695	Hold on. I fuckin' remember you!
+173696	The dog stays in the back with me.
+173697	Yo, fuck you! Stop fuckin' with our shit!
+173698	Dang, girl, you are ice cold.
+173699	Over here. I bet this is where they got the pills.
+173700	Yo, this bitch is tough!
+173701	Jesus...~n~~m~It's me, remember?
+173702	So get him out of the car then... we're all waitin' here.
+173703	~sl:0:2.11~Go, go, go! Keep driving!
+173704	Hey, didn't you say the cops were comin'? Get us a car, gangster girl!
+173705	~sl:0:1.02~Cool.~sl:0.28:1.08~~tone~ [relieved sigh]~tone~ ~sl:0~You know, you and me, we make a pretty good team.
+173706	~sl:0:2.69~Using? No, it's for a friend.~sl:0.27~He got hurt pretty bad, and they won't give him shit.
+173707	~sl:0:4.02~And that's the place. Wonder if he's already here...~sl:0.37~You see a sweaty fat guy anywhere?
+173708	Seriously, lady, chill! You guys fucked this shit!
+173709	I gotta go for the pills!
+173710	Okay, slow down. This is the spot.
+173711	Text me if you need anything.
+173712	Ten minutes, and that's it.
+173713	~sl:0:3.01~You're supposed to be helping me, remember?
+173714	Yeah? What do you want?
+173715	Hope your man feels better. Be good.
+173716	Reflect. Silence notifications. You, uh, you journal?
+173717	~sl:0:1.3~~tone~ [clears throat] ~tone~~sl:1.02~Can you, uh... go grab him?
+173718	So... we're just gonna stand here?
+173719	Yo, ~rp~Declan ain't here and nobody knows shit about a deal.
+173720	Help! I... I think there's some more guys in here!
+173721	~sl:0:3.6~Wow, real great thinking back there, Dr. Bill!~sl:0.1:3.17~I thought you had to be smart to be a doctor, but no!~sl:0.16:2.03~I guess that's why you're retired!
+173722	~sl:0:2.39~Yeah, let's get this done.
+173723	Okay, maybe you do need some oxy's!
+173724	~sl:0.97~What the fuck is going on up there?
+173725	I, uh, I don't have any change.
+173726	Wait... No, no, no, no, wait, no, wait, let me out!
+173727	Can we get this over with, please?
+173728	You're gonna gimme some meds or I'm gonna blast you!
+173729	Don't know... driver's pretty hot, though.
+173730	~tone~[under breath] ~tone~Keep your voice down.
+173731	Alright, I guess I'll get back to it.
+173732	Oh man, they shot Dr. Bill!
+173733	Yo, would you shut the fuck up? Seriously.
+173734	Come on! This is fucked, man!
+173735	Hey. ~rp~That doctor's here.
+# --- nhom 0x105b012c5621c79a ---
+173736	NakedWizard, quit spamming chat! I-I told you guys, it wasn't fake. The fire wouldn't look so good if it was fake, hmm?
+173737	Just once, I wanna hear “Oh, Manny, you look so good.” “Oh, Manny, here's my number”, just once.
+173738	Well, see ya, dumbass.
+173739	Ay, Chat...
+173740	I'm back, assholes!
+173741	'Kay, listen, my concentration... it's broke. I'm done for today.
+173742	There's only so much a bro can take.
+173743	Yo, look, we got a No Guns on the Beach policy, y'know?
+173744	Nah, I'm not even looking at what you typing.
+173745	See, you got it all wrong about me. I didn't get famous for the fame, y'know what I'm saying?
+173746	Nope. Spam all you want. I don't give a shit.
+173747	Okay, well see ya, man.
+173748	We out here working, huh? Ask me anything!
+173749	~sl:0:4.65~Ay, KeilighHolla5, that ass though!~tone~ [laughs] ~tone~~sl:0.31~Girl, you are blessed with that heavyload. Mm-mm!
+173750	Or like, "Manny, you ain't shit", no, fuck you, you ain't shit! Huh, MegaDegenGameGuy?
+173751	Okay what the fuck, Janazzy5, that- that's just cruel. Bitch.
+173752	Ay! Who the fuck sent that? You nasty!
+173753	You streaming this?
+173754	Nah... Dickygainz69, I know you ain't ready for this.
+173755	Right back at ya, bro!
+173756	Like, "oh, Manny, th-that shit's so fake." Or like, "hey, Manny, why you lying?"
+173757	Hey! That girl will be my queen.
+173758	Why you gotta bring a Manny down, y'know what I'm saying?
+173759	Nah I've had enough of this. Fake news, bro.
+173760	Wow, every day's a fight, huh?
+173761	Alright, guys, I lost my thread. That's gonna have to be it for today!
+173762	Hell of a performance...
+173763	What's good, Manny?
+173764	~sl:0:4.02~Thi- this beach needs me. You think some legality is gonna keep me down?~sl:0~Nah, bro, fuck you! Nothing keeps Manny Muscles from being the hero!
+173765	Get it together, bro.
+173766	Phew okay... fuck... Nah I'm good, I good.
+173767	RustyTackle299. Bro, don't hate me cos you ain't me.
+173768	~sl:0:3.4~ZazaCaptain, keep it up, 'cause there's a dragon in me, bro.~sl:0.29:1.89~A beast most formidable.~sl:0.22~You gonna wake the monster up with your bullshit.
+173769	Hey, fuck the haters, man.
+173770	Yo, chat, this is my deputy right here!
+173771	Alright, you fuckers...
+173772	~tone~ [sobs] ~tone~Oh...
+173773	~sl:0:0.85~Fuck!~sl:1.24~Fuck you hurting me... fuck...
+173774	Ay, Chat, where was I...
+173775	Like, I'll take anything. ~tone~[laughs] ~tone~Like, I'd take anything! Like, 'cause I...
+173776	Huh... shit...
+173777	~sl:0:2.15~Hey, hey, what up, chat!~sl:0.36:3.71~Manny Muscles coming at ya live from the sands huh,~sl:0:2.39~coming at ya with the real time talk.~sl:0.39~Like, okay...
+173778	You know what? Fuck you all! We done! Done!
+173779	~sl:0:3.2~I don't wanna see your nastyass armpits when I'm out here saving lives,~sl:0.08~that's disrespect.
+173780	Fuck you, I went viral! Okay? I did it, okay... bro?
+173781	Hey, you'll find a date. Just gotta find the right psych ward...
+173782	~sl:0:1.97~my integrity and my heart, huh?~sl:0~Nobody questions my heart. Nobody questions my heart but me, bro.
+173783	Nah. I'm one mean comment away from losing my shit, y'know? These bitches...
+173784	You all think I'd lie to you? Me? To you? The fuck you on?
+173785	Hey, hey! Timeout. That was too close. I need this body, yo. This my money maker.
+173786	~sl:0:5.46~Ah, it hurts... when, ah, haters, Dominator1847...~sl:0.95:5.58~or, ah, liars, 24CapPopper... and hateful people like that be like, ah,~sl:0~leaving comments in the chat, huh?
+173787	~sl:0:2.47~We can talk about like our, our childhoods like,~sl:0~whatever you want just pow-pow! Just DM me, huh?
+173788	Ay! You ain't supposed to drive that here!
+173789	Just giving the fans what they want!
+173790	I'mma leave you all with this. If you hurt a man, are you hurting yourself, bro?
+173791	Hey, take it easy, okay? Put the gun away, relax, smoke something, hm?
+173792	~sl:0:3.93~I get a lot of creeps and crazies though, okay, so if you're crazy,~sl:0.41:1.56~I don't want you, alright?
+173793	Yo, this a public beach. You can't pull shit like that here.
+173794	I need a- I need a minute...
+173795	You sad, big guy?
+173796	Fuck it. I can't cope with these interruptions. Screw it, I'm done for today.
+173797	"Am I fired?" Nah, bro, the man ain't come after me yet. 'Cause he knows he needs me, know what I'm saying? Huh?
+173798	Hey, you're killing my vibe here, yo.
+173799	Get tanned with me, baby.
+173800	~sl:0:2.81~And like, this ain't even about me, you know?~sl:0.4:4.79~It's about saving lives... but like, yeah...~sl:0.71:1.9~I'm open to interviews if you're asking, bro,~sl:0~I'll just tell my boss I'm sick.
+173801	Keep your head up, Manny.
+173802	~sl:0:3.83~You all have been asking if I'm single and ready to mingle, yes!~sl:0.87~Like I'm serious though, guys, like
+173803	~sl:0:3.02~TwinkleTasty, I'm calling you out. Hmm?~sl:0.14:1.9~Delete that shit. Stop sending me that shit.~sl:0.31~Huh, this my workplace. Huh, this i- this is workplace harassment!
+173804	Okay, I'm back...
+173805	Getting kinda worked up there...
+173806	'Cause we all connected. Man to man to man. Mankind, not man-unkind. Yeah, reflect on that shit...
+173807	Ah... I wanna address something that's, like, ah... hurtful, y'know? To me, yknow?
+173808	They okay? They need CPR or something. 'Cause I failed my test...
+173809	Yeah, so what? When Manny Muscles feels shit, he feels it big.
+173810	Okay, well, so long, loser.
+173811	You gonna cry, bro?
+173812	You live right now?
+173813	A'ight we done. I gotta do my job or whatever. Manny out!
+173814	Ahh shit! Yo? Yo?
+173815	Pssh! They just jealous!
+173816	Whoa, shit. The fuck are you shooting for?
+173817	Ay! Manny Muscles XOX!
+173818	Nah fuck this...
+173819	Okay... serious. This is a serious take....
+173820	Chat, you gotta check yourself, that shit's unhinged.
+173821	That's... that's funny... that's funny...
+173822	Now that was content.
+173823	Hey, my truth's my truth. No bullshit here. If I believe it in my heart, that's some real shit.
+173824	Hey, look at that, another streamer...
+173825	Where y'all at, huh?
+173826	It ain't weak to show strength. Y'know who said that? Manny Fucking Muscles.
+173827	~sl:0:1.96~So, bro, why you gotta do that?~sl:0.08~Huh? Why you-why you gotta question me and my...
+173828	Wasting your time, tryin' to bring a king down, that's what you doing!
+173829	Alright, take it easy, man.
+173830	Don't let 'em bring you down, man.
+173831	Man, tough life...
+173832	Bam4Chedda, nothing's wrong with my face, the fuck you talkin' 'bout?
+173833	Run, yo!
+173834	Whoa... You err... You might wanna take a swim, wash that shit off...
+173835	Nah, you wouldn't say that to my face! You wouldn't have the balls, little man.
+173836	Ay Deputy! Just giving my fans what they want!
+173837	You good? You happy? You hydrated?
+173838	Hey! No vandalism! Beach rules say: Not cool!
+173839	Manny Muscles on your screen, in your ears, let's go.
+173840	~sl:0:1.18~seriously, huh?~sl:0:3.23~If-if-if there are any 10's out there who want a piece of this, huh?~sl:0~DM me, okay? We can flirt, we can-we can-we can chat, huh?
+173841	Bro. What the fuck?
+173842	~sl:0:1.67~Like I don't- I don't wanna see that shit.~sl:0~DMing me the- the weird shit. Nah, nah.
+173843	'Ey, nah, that's easy. That's nothin'. Hate me 'cause you ain't me. Yeah...
+173844	Manny, how's it going?
+173845	Dude, breathe.
+173846	No honking! No honking on stream!
+173847	Nah, y'all are cruel, this is cruelty right here.
+173848	Hey listen, my love language is physical touch, but this? Is a lot. Can you back up?
+173849	~tone~[laughs] ~tone~Nah, Schlonger5000, you gonna make me blush.
+173850	"Was the rescue a se-"... "Was the rescue a setup?"~tone~ [gasps]~tone~ Know what?
+173851	Hey, bro, you okay?
+173852	Yeah, yeah, I'm back!
+173853	Nah yall are making me mad today, huh? Well I don't buy that shit. I'm not a mad kinda man. I'm above it.
+173854	You can't just smack my fans away from me. They need me.
+173855	Be good, man.
+173856	You're all just dots and lines, bro. I am actions, I am deeds.
+173857	I'm like... pretty famous, y'know? And I just... Nah, bros, you can't ever understand the struggle.
+173858	Hey, what th-? What the fuck is this?
+173859	That's just rumors and-and playground shit. I'm a grownass man, you think that hurts me?
+173860	~sl:1.03:4.82~That's some fuckin' audacity right there, man, we're done, we're done, huh?~sl:0~I'm out. W-w-w-we're not talking about this.
+173861	Ay what's happening, what's good, chat?

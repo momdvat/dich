@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan final_p0175 | 350 dong | id 261657-262006
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0175_ban_dich.tsv
+# --- nhom 0x253a5232b518630f ---
+261657	Enough with the yapping. I need to get back on river anyhow.
+261658	I bet people where you're from think you're something, don't they?
+261659	Hey! That was dumb luck before! Don't you try it again!
+261660	Get a load of this swamp rat!
+261661	Quit cowering in there and get out!
+261662	Alright, fuck it!
+261663	What in the holy hell has gotten into you?
+261664	This had better be urgent.
+261665	I will gut you like a fuckin hog.
+261666	Now, what did we learn today?
+261667	Hmm... You're a camouflaging bugger, aint ya?
+261668	Dangnabbit, more of you?
+261669	Okay... You ran me down... Now what?
+261670	Wait hold on a sec I didn't hear ya...
+261671	Good. You keep shuttin' up you'll do fine...
+261672	Whoa, whoa, whoa there.
+261673	Heh, alright. You pissed yourself enough for one day. Get on outta here...
+261674	Hmm... sure.
+261675	Enough pussyfooting. Square up.
+261676	Hey, hey, hey! Alright! I'm done!
+261677	Oh man, so I got to teach all y'all how to dogfight?
+261678	You fucking hemorrhoid...
+261679	Enough! You deal with me from now on.
+261680	Goddammit I said I'm done!!
+261681	Stop me! C'mon!
+261682	If I can smell your swamp ass then you're too close.
+261683	I don't know what they call this where you're from, but here it's called being a bitch.
+261684	No... saving my battling for the wilderness.
+261685	Hold up now...
+261686	Moving right along...
+261687	I'm crazy as shit, you ain't got no clue!
+261688	Easy there, I'm just moseyin' on by...
+261689	Guns are cheap, my friend...
+261690	C'mon, you were lookin' for something, you found it!
+261691	Hoo, hoo, let's go!
+261692	Let go, asshole!
+261693	'Bout time you beat a hasty retreat...
+261694	Hoo, never a dull day.
+261695	Stand down there, miss... I got this one.
+261696	Well, lookyhere, ain't that a coincidence...
+261697	Kids these days...
+261698	Let me go in peace we'll call it quits!
+261699	Yeah uh, I need the police...
+261700	Easy... You leave us be we'll leave you be, how's that?
+261701	Hey. Dude. Take a look around, no one gives a shit...
+261702	Argh, quit it!
+261703	Man, peace out.
+261704	Now I think you know you're in the way...
+261705	Whoa! You're still the top dog, no argument on that.
+261706	Ow! Motherfu... There goes my modeling career!
+261707	Yeah, you picked the wrong neck of the woods for this shit...
+261708	You sure got me quaking in my boots.
+261709	You're about to get yourself bit.
+261710	Hey. I'm in no mood to look at your face.
+261711	Well then...Time to roll.
+261712	Not my style, no siree.
+261713	Howdy-do!
+261714	Get out before I remove you my own damn self.
+261715	I smell fear. It's got that cat-piss stink.
+261716	The hell you think you're doing, mister?
+261717	Quit it, ya hear?
+261718	Hey! I don't like repeatin' myself!
+261719	Back! Fucking stay back!
+261720	Y'all got trouble here?
+261721	Aww hell, c'mon! That's enough!
+261722	Damn it! Ya fuckin coward!
+261723	Take a breath now. You ain't made for this.
+261724	No can do, friend-o.
+261725	Was I not clear? When I say quit following me I mean it!
+261726	That's good!! That's good...
+261727	Pissant.
+261728	You got a gun, too, that's cute for you.
+261729	You still waitin' on something?
+# --- nhom 0x1478f756bb63e35c ---
+261730	Pull up at Cal's ~o~dock~s~
+261731	Return to your ~o~house~s~ with Lucia
+261732	Return to ~o~Cal's~s~
+261733	Enter the ~o~liquor store~s~
+261734	Cal was spooked.
+261735	Grill the fish
+261736	Return to the ~o~liquor store~s~
+261737	Wait for Cal
+261738	Fishing Spot
+261739	Open the ~o~grill~s~
+261740	Go to the ~o~fishing spot~s~
+261741	Speak to Cal
+261742	Cal's Boat
+261743	Press
+261744	Buy a 6-pack for Cal
+261745	Lucia violated her probation.
+261746	Catch some fish for dinner
+261747	Keep
+261748	You abandoned Lucia and Cal.
+261749	Cal's House
+261750	Return to Cal's ~o~house~s~
+261751	Cal's boat was destroyed.
+261752	Find a new vehicle
+261753	Wait for ~o~Cal~s~ and ~o~Lucia~s~
+261754	Go to the ~o~liquor store~s~
+261755	Find ~o~Cal~s~
+261756	Return to the ~o~boat~s~
+261757	Go to ~o~Cal's~s~
+261758	Serve
+261759	Flip
+261760	Find a suitable vehicle
+# --- nhom 0x6bd7ba4358ef83bd ---
+261761	You OK?
+261762	You're alive...
+261763	Still streaming?
+261764	View count
+# --- nhom 0x214ddd4677923a1f ---
+261765	Nice Guys...
+261766	Swamp Party...?
+261767	Try Sahara
+261768	Ripped You Off...
+261769	Groceries...
+261770	Nice Night
+# --- nhom 0x9bf9b9000ea59fda ---
+261771	Nah, I got this!
+261772	And you can go to hell.
+261773	You ain't gonna act like that around me!
+261774	I ain't even gonna try with yo' dumbass!
+261775	Boy, what's wrong with you?
+261776	I'm gonnna talk to God about you!
+261777	Oh, you goin' learn if you don't leave me the fuck alone!
+261778	What's goin' on, girl?
+261779	I handle problems so wassup?
+261780	Aw, hell no! We out!
+261781	Walk! Away!
+261782	He needs an ass whoopin'...
+261783	Uh-uh! You dealin' with me now!
+261784	Go after someone else!
+261785	If I see you again, it's goin' be the last time!
+261786	I got your plates!
+261787	I won't take shit from you! I'm tellin' you right now!
+261788	Yeah, go on, run your mouth, you ain't nothin' and you know it.
+261789	Uhm... yeah...
+261790	Yeah, well, stay quiet. I might forget about this...
+261791	Look at this crack head...
+261792	The hell has gotten into you, boy?
+261793	Girl! What's up your ass?
+261794	For reals, get the hell outta here!
+261795	We ain't fuckin' with you. Bye.
+261796	You better get on outta here!
+261797	Stop playin', or you'll get yourself hurt!
+261798	Shit... what? What you want?
+261799	Let's go! I'll whoop yo' ass like yo momma shoulda!
+261800	I'm sixty percent that bitch and forty percent that other bitch, so what you goin' do?
+261801	I said move your car!
+261802	Pfft. Unbelievable....
+261803	Mmm-hmm, what now, huh?
+261804	Swear to God, you're a creep.
+261805	Get outta that damn car, so I can put my foot in yo' ass!
+261806	'Ey... get off me!
+261807	What? What you lookin at?
+261808	I'm tellin' you!
+261809	What's up baby?
+261810	Don't make me ask you again!
+261811	C'mon y'all, we outta here.
+261812	Mm. The Lord needs to watch over them...
+261813	Girl, you just got your nails did, lemme handle this.
+261814	Yeah... what now?
+261815	Uh... can you back up please?
+261816	I'm right here! What you goin' do?
+261817	Yeah. Now keep yo' ass quiet 'til I'm gone.
+261818	Bring ya momma back, so I can whoop her ass for havin' you!
+261819	I'll shoot! I swear to God!
+261820	Hey! You ain't coming around here and act like that!
+261821	Mm-hm. I was headin' to church anyway.
+261822	I swear! You better get your ass outta here!
+261823	Yes, child.
+261824	Child... I will slap you so hard!
+261825	Uh... I don't agree with it, but I also didn't see it...
+261826	I gotta pick up my Angstipan. I'm out!
+261827	Just leave! Leave me alone!
+261828	Ugh, can I just get one minute to myself? Damn...
+261829	Uhh... excuse you?
+261830	Hey! What the hell? My phone!
+261831	Watch me teach this lil' punk some manners!
+261832	The hell you starin' at?
+261833	C'mon, don't be another idiot with a gun...
+261834	Shut yo' ass the hell up!
+261835	Keep talkin' all that nonsense, see what happens.
+261836	Can you move? Please and thank you.
+261837	Not again! What the hell is wrong with you!
+261838	Don't just stand there, now!
+261839	Watch out for that crack head...
+261840	You come round here and try all this with me? Uh-uh. You gotta do better than that.
+261841	I don't know what that was...
+261842	That shit hurt!
+261843	Argh! The cops are gonna fuck you up!
+261844	Goddamn! You need to take your ass to the hospital!
+261845	What's up? Can I help you?
+261846	You need to leave us the hell alone.
+261847	Oh, I'm about to make fo' damn sure you don't follow me again!
+261848	You scared, now, huh?
+261849	Pfft, fine.
+261850	Wait, wait, wait – say that again.
+261851	Uh... we ain't your friends. Go follow someone else.
+261852	Go on! Run ya mouth then!
+261853	Umm... Excuse us.
+261854	You think I'm scared of you? You think I'm scared of a two-bit lil' punk like you?
+261855	Uh-uh! What that boy do to you?
+261856	Don't come back around here!
+261857	Yeah, I'mma need you to send someone down here.
+261858	Pfft... punk! You better cross the street next time you see me!
+261859	Ah! My nose! My nose!
+261860	Can't stand kids like you!
+261861	You're wastin' your life!
+261862	I'm done with this, uh-uh.
+261863	That's it! Get out the car!
+261864	Nah, hell no, c'mon we done this!
+261865	Mmm. How you doin'?
+261866	Ah! Go to hell!
+261867	Let's go y'all.
+261868	Punk!
+261869	Hello! I got somewhere to be!
+261870	Oh! Look at you!
+261871	Fine. Next time I will slap your lil' titties across your back, I swear to God...
+261872	'Ey... You serious?
+261873	'Ey! 'Ey! Ey, Ey!
+261874	I will run yo' ass over!
+261875	Take a goddamn walk!
+261876	Uh, the hell you just say?
+261877	Get up outta my face!
+261878	Nah, you ain't about to smooth talk me!
+261879	Uh-uh! You better get the hell outta here!
+261880	Put a hand on me! See what I do!
+261881	You oughta be ashamed!
+261882	Oh! Are you crazy?
+261883	Pfft. I knew you wasn't shit...
+261884	Don't fall!
+261885	Ooh... I'm okay...
+261886	What is with you, little girl?
+261887	Okay. I'm done playin' with you.
+261888	Pfft, swear to God, kids these days...
+261889	Pfft... hell with this. Tired of cleanin' up around here...
+261890	Now, you think about this... C'mon...
+261891	I ain't got time for this nonsense...
+261892	C'mon now, you were raised better!
+261893	Too busy.
+261894	Yeah get on home!
+261895	Well, alright. Have a blessed day...
+261896	Oh... oh fuck... Lord forgive me!
+261897	'Scuse me? Who are you?
+261898	Mmm. Mmm-hmm...
+261899	Ah! Hell nah!
+261900	Will you leave me the hell alone?
+261901	Ah, nah, uh-uh. I ain't scared of you!
+261902	Ah! My God!
+261903	I ain't playin'!
+261904	What you goin' do? C'mon! Do it!
+261905	Mm-mm! You ain't about to jack me!
+261906	You thought better, huh? Yeah...
+261907	Mmm. Somethin' don't feel right here...
+261908	Lord! You okay?
+261909	You don't wanna do this!
+261910	I mean, thanks I guess...
+261911	'Scuse me. You see me talkin'.
+261912	You better back the hell up!
+261913	You hangin' around us like we know you...
+261914	Move your dumbass car!
+261915	Nah, we ain't playin' like that, let's go.
+261916	What y'all tryin' to do, 'cause I'm bored. Let's go...
+261917	Nah, nah, nah, leave 'em alone!
+261918	What the hell you touchin' me for?
+261919	Dammit, go to hell!
+261920	Run on home! Lil' punk!
+261921	You think I'm afraid of you?
+261922	Hang on, hang on. What the hell you want?
+261923	Hold on... What the hell?
+261924	Well, okay, girl...
+261925	That's why you shouldn't be messin' around out here.
+261926	Uh-uh now, we good.
+261927	You better not touch her again!
+261928	I know you're following me.
+261929	Shut your ass up.
+261930	What? I know you ain't tryin' to start with me!
+261931	Mm-hmm. They gunna be here any second, now.
+261932	We ain't playin'!
+261933	Uh-huh, try that shit with me.
+261934	Oh! Oh, hell no!
+261935	Got me trippin'...
+261936	Yeah..
+261937	Do what you want. We done here!
+261938	'Ey... can I get a hand over here?
+261939	I'm about to whoop your ass I swear to God!
+261940	Yeah that's what I thought...
+261941	Oh, you still wanna try me?
+261942	Don't make me use this, now!
+261943	Little girl, I know you ain't tryin' to gimme a reason...
+261944	Ohh, no, no, no, no, you don't come around here and run your mouth at me. Uh-uh! Not gonna happen! Not from a lil know-nothin' punk like you.
+261945	I know you ain't ignorin' me right now!
+261946	Mm-hmm... you a boy, you ain't no man.
+261947	Hey! Hey!! I'll use it! I will!
+261948	Hey! What the hell? Pick that up!
+261949	Why you comin' up on me again?
+261950	I'll handle this.
+261951	You better get on 'fore I beat yo' ass!
+261952	You goin' need God when I'm done with you!
+261953	Did you not hear me? No thank you.
+261954	Let momma handle this one for you, baby.
+261955	If I let up, you better leave!
+261956	Mmm. Somebody tore them up...
+261957	That's enough... that's enough!
+261958	Whoa... whoa, now!
+261959	Mm-mm. I'm good.
+261960	You see me walkin'.
+261961	Where you goin' go? I'll find you!
+261962	Why would I know?
+261963	Oh, you ain't staring at me like that
+261964	Step up to 'em!
+261965	Well. We waitin' on you! What's up?
+261966	I'll call the damn cops, don't think I won't!
+261967	She think she all that...
+261968	'Ey! That's my car!
+261969	I'll call the cops! I swear to God!
+261970	Oh! You did not just do that to my car!
+261971	Uh... Who you talkin' to?
+261972	Mmm... nah, I'm done, I'm done
+261973	I'm about to lose my shit, I swear to God!
+261974	Mm-Hm.
+261975	Uh, hold on, what you say?
+261976	Okay. I ain't likin' this, let's go...
+261977	Get out the car. See what I do!
+261978	We're done here! Enough!
+261979	Uh-uh! You ain't gotta take that!
+261980	So, you just ain't goin' say nothing? Punk ass!
+261981	Don't get all quiet now!
+261982	You know what? I'mma pray for you.
+261983	Watch where you're goin'.
+261984	Okay now... just leave us be...
+261985	I've lived my life! I ain't afraid!
+261986	I know you ain't followin' me again!
+261987	Uh, what else can I help you with?
+261988	Text ya momma, cause I'm about to slap the shit outta you!
+261989	Well? What you got to say now?
+261990	What's good with ya?!
+261991	Oh, hell no, my fuckin' car!
+261992	Oh you a real gangster? That it?
+261993	Okay... um... I'm out...
+261994	You ain't shit! Just like the rest of 'em!
+261995	We was havin' a good day 'til you showed up.
+261996	You ain't slick! I know you hear me!
+261997	'Ey, what's wrong with you...
+261998	Mm-mm. We good.
+261999	I ain't got shit to complain about today.
+262000	Pfft, please.
+262001	Alright, I gotta get home.
+262002	Ay! Stop!
+262003	Keep followin' me and I'mma put my foot up your ass!
+262004	Appreciate you, baby.
+262005	You know where you are? You think I ain't seen a gun before?
+262006	Honey, I know.

@@ -1,0 +1,192 @@
+# GTA6 VIET HOA | phan final_p0643 | 188 dong | id 407892-408080
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 188 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0643_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+407892	Yo so we headin up to Ranchers to race if you wanna roll I need some beer money for the weekend ~BLIP_EMOJI_CASH_BAG~~BLIP_EMOJI_CASH_BAG~
+407893	[phone rings]
+407894	*You're
+407895	Dessert shop serving ice cream, shakes, and drinks to go.
+407896	Andrew Node's Thrax
+407897	247 Gas - Belville
+407898	@yagirltrinity442
+407899	Gains lost ~BLIP_EMOJI_SAD~
+407900	Just left it.
+407901	Best price in VC.
+407902	Narcotics Stolen
+407903	Chang Thai & Sushi
+407904	Leave the bag in Brian's strong box ~1b~ for him to collect later.
+407905	Figured you might not have
+407906	All That Glitters
+407907	@BigBoyBrent
+407909	BuckMe~n~~n~Hi Nancy,~n~You Received $5,000 USD from Golden Data Harvesting~n~~n~Transaction Details~n~Transaction ID: 729YTDKJSIEF4B67~n~Amount received: $5,000 USD
+407910	Leonida Canal South
+407911	Leave the bag in Donnie's old toolbox ~1b~ for him to collect later.
+407912	Seaside food truck in Gellhorn serving burgers and soft drinks.
+407913	I never said all that
+407914	Animals...?
+407915	Unowned weapons ~BLIP_AMBIENT_WEAPON~ are dropped by enemies or found in the world ambiently. They cannot be owned or modified.~n~~n~If lost, they can't be recovered. They will also be removed if you get ~b~wasted~b~ or ~b~busted~b~.~n~~n~~b~Tip:~b~ A limited amount of unowned weapons can be stowed in your trunk ~BLIP_STYLE_PERSONAL_VEHICLE~
+407916	247 - Downtown
+407917	...are you coming back for me or what?
+407918	Hole 6 - Rocky Mountain
+407919	The movement speed of the camera.
+407920	Some animal carcasses can be sold to Bret ~1b~ Study animals and check the ~b~Progress~b~ menu ~INPUT_MAP~ for more info.
+407921	DEL
+407922	come on brooo I gotta do something.
+407923	Press ~INPUT_MAP_MENU_RIGHT~ to open the index
+407924	Critical engine damage ~BLIP_STYLE_VEH_STAT_ENG_LOW~
+407925	Alcoholic Drink
+407926	[nearby police sirens]
+407927	@havana_hefe
+407928	not far! be there in 5
+407929	CLAIM
+407930	Purple eggplant
+407931	West Buckskin Swamp
+407932	Okay. This is Jason, by the way. We work together, so you might see him around. He's cool, don't worry.
+407933	Lucky Stroke
+407934	Cultivator Sandking
+407935	Land the plane near the ~o~marina~s~
+407936	Vice-Dale Courthouse
+407937	Got the money. Left the '64 Mamba GT out front for you!
+407938	Add Light
+407939	@ElloGuvnar_4
+407940	Deliver the ~1~ to ~COLOR_MISSION_SIDE~~2~~s~
+407941	Dude I'm done with this van and these chemicals. Come get it yourself.
+407942	Behind on Payments
+407943	Pool - Dalton Island
+407944	Lake Leonida Lock East
+407945	GK
+407946	Sweetbay Inn
+407947	Pursue and take out the ~e~target~s~
+407948	While driving, press ~INPUT_VEH_TOGGLE_HOLSTER~ to draw your sidearm and press ~INPUT_VEH_ATTACK~ to fire.~n~~n~~b~Tip:~b~ Some vehicles will have weapons installed. Hold ~INPUT_OPEN_WHEEL_MENU~ to select a vehicle weapon.
+407949	Equipped Ammo (Full)
+407950	@NotUrAverageFeminist
+407951	GTA+ Unsubscribe
+407952	Seafood truck in Watson Bay serving sandwiches and drinks.
+407953	José Luis
+407954	Obviously
+407955	I don't know. Maybe. What if all the internal chaos is actually good for me?
+407956	SW 1st Ave
+407957	Wait you think that stuff is anything to do with those missing person posters? Here's the tip line number, you never know.
+407958	Law enforcement on the block
+407959	WESTERN DISTRICTS CITY MAP~n~VICE CITY, LEONIDA
+407960	Vice Beach Police Impound
+407961	@snorycory
+407962	Unknown~n~~n~Hi Vanessa~n~~n~blocking u just msg me on peekhole~n~~n~WAIT I got you something~n~Hint: it's NOT another Teddy Bear, lmao~n~Go to LaPerle right next to Auntie's Place and use 92665 to get it. I think you're going to really love it~n~Well, what do you think?~n~Vanessa?~n~Did you get it?
+407963	My treat. I got a 2 for 1.
+407964	By Marcus Duhamel~n~~n~Leonida has become the occult epicenter of the world, according to experts. Paranormal investigator Peter Randerson explained that a shift in the Earth's magnetic poles has turned the state into a psychic whirlpool that is drawing spirts, demons, and shapeshifters from across the globe – and even visitors from beyond our globe.~n~~n~With this uptick in psychic energy, Randerson predicts that the legendary creatures, or cryptids, who already reside in Leonida will grow increasingly confident:~n~"Take the skunk ape you call Mister Mangrove. We've had historical sightings about something with red eyes, growling in the Grassrivers' swamps. But mark my words, it won't be long until your Mister Mangrove is spotted in Vice City buying a six pack before heading back to his condo."
+407965	TIP
+407966	REB
+407967	Shorebeach Rd - A
+407968	@CutsByMaverick
+407969	@daveyEarl
+407970	Take Brian's seaplane and pick up his package, then deliver the contents to his buyers.
+407971	@ElG_Cares
+407972	@Hunterrrrr3
+407973	Once you're truly zen, the gunshots and dicks won't even faze you.
+407974	Cal's fishing spot
+407975	Stop Tracking
+407976	Quick Weapon Swap
+407977	Vinny, Jason, Lucia
+407978	Wyman, a local mechanic, said there's big prize money to be won at Thrillbilly Mud Club. Jason and Lucia head there and meet a local racer named Billy, who says he may have extra work for them if they can prove their skills in a race.
+407979	Gold-plated assault rifle bearing the insignia of La Polilla Negra. Stolen from an isolated residence in Watson Bay.
+407980	Golden Sands Poolside Bar
+407981	Cal challenged you to catch a channel catfish larger than 6 lbs 2 oz.
+407982	10th — Vicious storm last night. Strange, locked container found by Godfrey, washed up on beach. No ships sailed during storm so unsure of its origin. G attempted to break it open, but as senior officer I took it from him. Never know who might come in searching for it. Unlikely but best to be safe. Brought it into keeper's dwelling. Normal duties postponed by repairs to damage caused by storm.~n~~n~—~n~~n~11th — Skies black. Sea rough. Mood foul. Much bickering between Godfrey and I. Claims he was plagued by "Wretched dreams of a vessel from hell". I blame the storm but mind is constantly drawn to the chest. Normal duties still on hold as we continue to patch up dwellings.
+407983	Car Mod Shop
+407984	Mission Blip: First Impressions
+407985	Fleeca - Peacock Bay
+407986	SEO-JUN KIM~n~LIBERTY CITY SWINGERS~n~AVG | .216~n~HR | 5~n~SO | 197~n~RBI | 30~n~~n~P 27~n~OFFICIAL PARTNERS OF PBL | STAKS
+407987	Draper Bay
+407988	Market - Beginner
+407989	A gold legacy card featuring Zaria "RI RI" Luckett, one of the dancers at the Jack of Hearts.
+407990	LOB DUNKS~n~~n~NARCOS~n~VICE CITY~n~~n~OTIS ADAMS~n~VICE CITY NARCOS~n~PPG | 20.3~n~3P% | 15~n~BLK | 2.4~n~REB | 9.8~n~POSITION: C~n~NUMBER: 34~n~~n~OFFICIAL PARTNERS OF LOB | PRIMO
+407991	Large open-air gym with the latest strength equipment.
+407992	Actually, I'll catch you later.
+407993	@x_Viva_Mexico_93
+407994	So did you ever check Cafe Orquídea?
+407995	Pete's Dodo
+407996	Jason needs painkillers to recover from his surgery. Ask around the motel for some.
+407997	Hit your targets to make money on your FAMILY SAVINGS account with our generous interest payment plan. The higher the goal, the harder the Bucking!
+407998	An apex predator native to Asia, some Bengal tigers can be found in Leonida's wildlife parks and illegal zoos. Powerful and ferocious, it should be approached with extreme caution.
+407999	You busy? Sry
+408000	By Jared Parker~n~~n~César Navarro doesn't like the word 'genius': "For me it is a label you stick on somebody when you want them to shut up. Like your life's work is done."~n~~n~César leans back in his chair, the master of all he surveys. His beginnings were humble. Coming from a modest if not impoverished background, César balks at the attempts to overpraise him. "If people want to call me a genius then that is up to them. It's called freedom of speech and it lives here in America."~n~~n~When asked what it is that makes him love our country so much, he turns to a wonderful poetic image. "America is like a second mother to me. I already have a mother and she's beautiful. But I also have a beautiful wife. Does that mean I should not love my mother? No, of course not. I also have children. My wonderful Petra, and her husband who is perfect... ly fine, and my wonderful grandson, Rafa."~n~~n~He dabs a tear from his eye. "But then there's my other daughter – Megamundo. I have built this company from nothing. Back in my home in Venezuela I achieved all I could. I knew I needed a bigger pool to swim in." With a wave of his arm, César gestures to the brand new, magnificent headquarters around us.~n~~n~From growing up poor in Venezuela, Navarro found the resources to build a television empire. "I only saw stories like mine in telenovelas. I am living proof that happy endings exist if you work hard for a goal." But now, the CEO of the Spanish-language network has made his own iconic telenovelas like El Destino Extiende sus Alas (Destiny Spread Your Wings) and La Sucia Princesa (The Dirty Princess).~n~~n~It's enough to earn him the title 'genius', just don't tell him I said so!
+408001	@Volinii
+408002	Dropped off some stuff at the lockup.
+408003	You're not picking up your phone, can we at least talk about this? Or call Gates.
+408004	@DJTipDollaz
+408005	Compass Marine
+408006	~BLIP_EMOJI_RELATIONSHIP_BROKEN_02~ Breakdown
+408007	Chopper Mod Shop
+408008	Rob the motel room safe
+408009	Quad Bike
+408010	Cruise Control: Simple ~1~mph
+408011	Peewees
+408012	Central West
+408013	Spend some time in Courtyard Bar in Stockyard.
+408014	@ThinSkinBit
+408015	A special white card featuring Great Uncle Sam and President Blunt, characters from Right Wing: America's Hero.
+408016	Under Investigation
+408017	Principe Lectro
+408018	Recover Narcotics
+408019	58th Floor
+408020	Land a ~b~backflip~b~ over the train tracks
+408021	Rotten
+408022	You've unlocked a new makeup style for Lucia available at any salon.
+408023	RU SERIOUS RN???!?!
+408024	Sunbelt Hwy - C
+408025	Multiple Accounts
+408026	Steal the Acid
+408027	Any trouble you let me know. Rides hot. Gotta be careful.
+408028	A special purple card featuring Brianna Blue, one of the dancers at the Jack of Hearts.
+408029	Get within range of the ~o~airboat~s~
+408030	U wanna race swing on by
+408031	Cardio workouts can permanently extend your stamina bar ~BLIP_STYLE_PSI_STAMINA~ and burn calories to help with ~b~weight loss~b~.~n~~n~The best place to do cardio exercises is in a gym ~BLIP_STYLE_ACTIVITY_GYM~ via running, cycling, and using the punching bag.~n~~n~Use the Fitness app ~BLIP_APP_FITNESS~ to track your workouts, body shape, and overall progression. If you miss your ~b~workout window~b~ enough times, you'll risk going down a level.~n~~n~~b~Tip:~b~ Make sure you're well-rested before a workout. If you're tired, it will impact your stamina recovery.
+408032	Peacock Bay Ink
+408033	You can't enter the Mud Club while the cops are nearby or in pursuit.
+408034	@McCoyHarris
+408035	Safes Robbed
+408036	GP
+408037	Keep Earning Money
+408038	~BLIP_AMBIENT_HUNTING_AREA~ ~1$~ Animal Value
+408039	High Tide Hotel Restaurant
+408040	Japanese chain serving tea, soft drinks, and sandwiches to go.
+408041	Coastal, Forest
+408042	Trophies Killed
+408043	Robbing Together
+408044	Loggerhead Rd
+408045	Cool, heading over to meet you guys.
+408046	Tyrone's Robbery Tips
+408047	'73 BF Injection modified for extra speed and traction. Discovered at Thrillbilly Mud Club.
+408048	Beat
+408049	Exclusive rooftop bar at The High Life Hotel with views of the city skyline.
+408050	Press ~INPUT_SCRIPT_LT~ or ~INPUT_SCRIPT_RT~ to push the handles and press again to return.
+408051	Twenty it is. How you feeling?
+408052	Cal challenged you to catch a permit larger than 9.1 kg.
+408053	Lazaretto Cruise Ship
+408054	Pawn shop that buys collectibles, like ~b~cards ~BLIP_STYLE_COLLECTIBLE_CARD~~b~ and ~b~meteorites ~BLIP_STYLE_COLLECTIBLE_METEORITE~~b~
+408055	@BIOBustslut
+408056	Empty Garage Slot
+408057	Kiosk
+408058	Rodgers Ranch Cops & Robbers Range
+408059	Left something at the lock up
+408060	Visit ~b~~1~ ~2b~~b~ to get specialized mods for your new vehicle.
+408061	Stamina Overpowers
+408062	Bars
+408063	Westbrook Dr - G
+408064	Cleave's Seafood Bar & Restaurant
+408065	Forest Fern Cabin
+408066	Tommy...
+408067	A special silver card featuring Boris, winner of America's Next Top Hooker 2017.
+408068	Trailer Park
+408069	Downtown Tattoo Co.
+408070	Kordell Grant
+408071	DIY bar built into a private residence in Ambrosia, serving cocktails, beer, and other drinks.
+408072	@BestBess7
+408073	NW 4th Ave - C
+408074	@deshawnintergalatic
+408075	Nova Auto Junkyard
+408076	By Nana Tokui~n~~n~Everyone knows that when it comes to Leonida Lottery scratchcards "you gotta scratch". But when Mariana pig farmer Hank Croft won the ten million dollar jackpot, maybe the slogan should have been "you've got to pay all your old classmates to worship you." Not as snappy, sure, but a damn sight more accurate. Because rather than splurging on penthouse apartments or fast cars, Croft paid the inhabitants in his nearby hometown of Hamlet to pretend they not only respected the farmer, but actually admired him.~n~~n~Local hair stylist Justine Hanlen, aka Miss Hamlet '97, was paid $10,000 to walk up to random people on the street and ask if they knew whether Hank was single as he was "so dreamy". Meanwhile, regulars at Skeeters in Hamlet were each paid $500 to cheer Croft whenever he walked into the bar.~n~~n~Mechanic Aaron Polney, who bullied Croft in high school, then received a further $25,000 for throwing himself through the Skeeter's window as if the pig farmer had punched him very hard. "You should have seen his face, worth every cent," said Croft, who is now back at his farm, castrating pigs.
+408077	Jason and Lucia finally meet Raul in person. He gets into their car and reveals he just robbed a Fleeca bank. Jason and Raul hold off the cops while Lucia drives. When they escape police attention, Raul reveals they were merely a decoy for a bigger heist his crew is performing on the other side of the city. He pays them and tells them he'll be in touch soon with more work.
+408078	Clutch Bag
+408079	Canister
+408080	@gus_henson

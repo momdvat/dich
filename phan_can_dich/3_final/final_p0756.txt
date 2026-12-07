@@ -1,0 +1,208 @@
+# GTA6 VIET HOA | phan final_p0756 | 204 dong | id 430196-430399
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 204 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0756_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+430196	Updated: faint ship spotted by Godfrey briefly at night, approx 0130. I was woken by him sounding the alarm. By the time I got up it could not longer be seen.God help them, who ever they were.~n~~n~—~n~~n~12th — Woke to carnage. G wrecking dwellings looking for chest (which I had hidden). A fight ensued. But I am not so old and weak as he supposes! Supposed to make trip for supplies but he won't leave. Neither will I. He claims he saw ship again off coast at night. Again, I saw nothing. Something about his white face and sunken eyes and sudden violence is making me feel such unease...
+430197	Small outdoor bar near the Wonder Whale, serving beer, cocktails, and other drinks.
+430198	Buy In
+430199	Mod shop offering a range of custom parts and street-racing cosmetics.
+430200	@SherryStars
+430201	~COLOR_YELLOW_BRIGHT~Incapacitate~s~ or ~e~take out~s~ the enemies
+430202	A special silver card featuring Oskar Wolff, a soccer player for Vice City Club de Fútbol.
+430203	Use the No Flusher code: 00-00-02.
+430204	Intact Synthetics Lab
+430205	Pay Toll (~1$~)
+430206	Warp
+430207	CYNIC
+430208	EMERGENCY PROTOCOLS~n~FOR AUTHORIZED EYES ONLY~n~~n~ALL INDIVIDUALS HANDLING THIS DOCUMENT ARE REQUIRED TO PROTECT IT FROM UNAUTHORIZED DISCLOSURE, FAILURE TO DO SO MAY RESULT IN THE IMMEDIATE REDACTED RECALL OF MEMORY, AND OTHER REDACTED OUTCOMES~n~~n~HANDLING, STORAGE, REPRODUCTION, AND DISPOSAL MUST BE CONDUCTED IN ACCORDANCE WITH EXECUTIVE STATUTES, AGENCY PROTOCOLS, AND ANY REDACTED.~n~~n~THE ATTACHED CONTAINS RESTRICTED DATA AS DEFINED UNDER THE REDACTED ACT OF 1954. UNAUTHORIZED DISCLOSURE IS SUBJECT TO CRIMINAL SANCTIONS, SPIRITUAL EXCOMMUNICATION, AND BRUTAL RETALIATION. NO EXCEPTIONS.~n~~n~Protocol REDACTED: Watcher Contingency Cascade~n~~n~Upon detection of an Emergency* event (Level C or above), the Bunker will initiate Automated Shutdown Procedures, thereby sheltering all Watchers from external dangers, internal doubt, and redacted unpleasantness.~n~~n~Please follow these official Guidelines in exact order unless REDACTED~n~~n~1. REMEMBER YOUR TRAINING**~n~2. BECOME FAMILIAR WITH YOUR SURROUNDINGS***~n~3. ALL ANOMALIES MUST BE NOTED~n~4. ANOMALIES HOLD THE KEY~n~5. EVERYTHING MUST BE IN ORDER~n~6. PHONE TO INITIATE EXTRACTION. DIAL COMPLETE NUMBER FOLLOWED BY #~n~~n~*Definition of Emergency - Please consult your Watcher's Handbook, Chapter 17: "On Fire, Under Siege, or Unreasonably Damp":~n~~n~NOTE:~n~Misplacement of your Watcher's Handbook does not constitute an Emergency but will result in REDACTED~n~~n~WARNING: NEVER PLACE BEVERAGES ON OFFICIAL DOCUMENTS, ALWAYS USE YOUR OFFICIALLY SANCTIONED COASTER AND SPILL GUARD.~n~~n~** If you do not recall your training, assume you were trained in forgetting and proceed with confidence.~n~*** PROCEED WITH CAUTION! WATCHER EXPERIENCES MAY VARY SIGNIFICANTLY
+430209	Spawns a Maibatsu Boomazoom at your current location.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_LEFT~
+430210	Purple Gallinule
+430211	A blue base card featuring Swallow, a hero from The Legends of Ratface.
+430212	Deposit pocket cash at an ATM to avoid losing it if you're arrested or die.
+430213	Got that lab in Balsero you guys told us about.
+430214	Port Vice City Tunnel
+430215	Arrange Drop-Point ~1~
+430216	By Nana Tokui~n~~n~Sir Todd Bancroft, the oceanic explorer who has brought so much joy to lovers of the deep sea, has been declared missing, presumed dead. Sir Todd was last seen leaving port on a voyage into the Leonida Straits and has not been seen since. Describing himself as a humble man who hated the spotlight, Bancroft was about to embark on a year-long world tour dressed as Poseidon in order to promote his memoirs, 'God of the Sea.'~n~~n~Throughout his career, Bancroft was fearless in his aquatic quests to uncover historically important artefacts – from a jar depicting a Roman solider pleasuring a monkey to an ancient penis cage made from gold. As police continue to investigate Bancroft's whereabouts, fans fear the treasure hunter has made his last dive into the great unknown.
+430217	Catalan Blvd - A
+430218	Drake
+430219	Sell ~1~
+430220	Sam's Sanchez
+430221	Officer Gooch
+430222	Status Auto Rentals (Stockyard)
+430223	You really just gonna bail?
+430224	Range Finder (~1~m)
+430225	Cheddar Biscuit
+430226	All Ammo (Full)
+430227	ATM (Towable)
+430228	Hold ~INPUT_VEH_PUSHBIKE_PEDAL_ALT~ to pedal.~n~Repeatedly tap or hold ~INPUT_VEH_PUSHBIKE_SPRINT_ALT~ to speed up.
+430229	Let's just grab this shit and get outta here. What u doing?
+430230	[device clatters]
+430231	Some bikers picked up a shipment of weed from this isolated compound.
+430232	I think I've found a way to fully connect with your guardian angel. Please come back and see me soon!
+430233	Nah that was a lil somethin I threw in for ya ~BLIP_EMOJI_WINK~
+430234	Preppy
+430235	A special silver card featuring retired basketball legend Otis Adams, a former player for the Vice City Narcos.
+430236	A short, counterclockwise race with a long sweeping turn and fast straights.
+430237	Flexing arm
+430238	Uniform Hat
+430239	Get back in the ~o~helicopter~s~
+430240	@SwimnBun
+430241	Moses mentioned that ~b~Kolt & Associates~b~ keep vans used for drug trafficking in this warehouse.
+430242	Übermacht FCR 1000 with an unusual gold frame and extra-thick tires. Discovered in a lockup at VCIA.
+430243	Eyyy happy to hear from u Lu! U know what to do. We got money to get!
+430244	@Bubble_Jam
+430245	Not right now sorry
+430246	Relationship status: Deep red heart
+430247	2020~case_lower~s~case_end~ Modern
+430248	AudaCity Stunts: VCIA
+430249	Decor District Freeway
+430250	I just can't believe I have to write off that house. Luciaaaa!?!?!?
+430251	Bravado Bison
+430252	Investigate Charles' apartment
+430253	Hold and release ~INPUT_SHOW_SWITCH_CHARACTER~ then press ~INPUT_SCRIPT_RRIGHT~ next to your partner to hand over a bag.
+430254	@LotionLova
+430255	Aficiona Dough
+430256	Station parking lot
+430257	@vortex992
+430258	Tie Up Loose Ends
+430259	@Follow4Followers1247089751
+430260	That lab in Tequesta's all handled.
+430261	~1b~ Goods to sell
+430262	Shooting Range - Maze
+430263	County Route 62 Roadworks
+430264	I'd get there faster if I wasn't texting you.
+430265	[struggling]
+430266	Come meet me?
+430267	~1~ new articles
+430268	Long as we're smart about it.
+430269	Sprawling off-road race track with big air jumps.
+430270	North Heron River
+430271	Classic suppressed SMG, discovered at a gruesome crime scene at a motel in Ocean Beach.
+430272	This one is in the mall. Code 0161
+430273	Tool Box
+430274	where'd u go?? come to abe's.
+430275	Henderson Medical
+430276	Search the facility for all the unique valuables.
+430277	Create
+430278	Jason ~BLIP_EMOJI_SLEEP~ (cooldown)
+430279	Raul has told Brian he owes him a favor after giving Jason and Lucia a place in his crew. In return, Brian arranges to receive a shipment of weapons from his old smuggler contact, Pilot Pete, that Raul needs for his heist. Jason, Lucia, Brian, and Pete are unloading the weapons but are forced to flee when the IAA and cops show up.
+430280	Leave him be...?
+430281	Locks Opened
+430282	You can recover owned longarms from your trunk ~BLIP_STYLE_PERSONAL_VEHICLE~ after you die in a populated area.
+430283	Select the pistol
+430284	Kenton, Jason, Lucia
+430285	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~Farmer Scrumpy's Apple Orchard is a popular farm near Manifest Canyon, Leonida, where visitors can enjoy a seasonal 'Pick Your Own' experience, play with animals at the petting zoo and look at the traditional English-style farmhouse. In recent months, as indicated by a surge of social media activity, the orchard has become a hot destination for Leonida's gay community. While the tonally unstable levels of sass in the comments under any post mentioning this location make it hard to discern the objective reason for this, four possibilities stand out based on a statistical analysis of multimodal linguistic cues: 1) The elderly proprietor of the farm is a pioneering "muscle bear" icon. 2) The gay community in Leonida has a wholesome proclivity for cozy rural weekend getaways. 3) A vibrant, multifaceted but ultimately random viral outbreak of nude, surrealist, apple-themed, LGBTQ flashmobs. 4) It's funny.
+430286	MANATEE
+430287	@LoreyMills578
+430288	[dog snarling]
+430289	@PerryAlex291
+430290	~BLIP_CASH_BAG|COLOR_PERSONAL~ Sell Stash
+430291	@Peewees
+430292	Dirt Bikes
+430293	Bank the cue ball off 3 rails before potting a shot.
+430294	@yukmeister
+430295	Land the jump going over ~b~100mph~b~
+430296	ay, no more tourists, my car still smells like shit
+430297	In a little bit.
+430298	@NacyHanson
+430299	Go back to the ~o~convenience store~s~
+430300	Opinion: Do we need to teach kids anything if AI's going to do it?
+430301	I'm just gonna sell it
+430302	@BlakeRat63
+430303	[door squeaks, clanks]
+430304	By Monica Perez~n~~n~Cuban president Ratero Quintana has celebrated the recent deadly attacks by Colombian milita FAP on a Vice City nightclub and Megamundo TV station.~n~~n~The grandson and political heir of Cambolo Quintana – who imposed communism in the country a century ago – used the island's eight hours of electric power to televise a memorial service for "the fallen Colombian revolutionary comrades who died bravely fighting capitalism".~n~~n~Twenty thousand Cubans were forced to voluntarily participate as the audience for the event, which included a minute of silence and a seven hour speech by Quintana alone, where he declared that "imperialist hellhole" Vice City has its days numbered.~n~~n~Shortly after, the International Affairs Agency warned, "Nightclubs and television are some of our nation's most cherished assets, and we will respond to terrorist attacks on our way of life as we have always done: by doubling down, increasing state surveillance and declaring war on an unconnected country."~n~~n~After the release of a video where FAP calls the victims traitors and American dogs, sources told Weazel News that it was likely Quintana himself who wrote the first draft of the message, given his obsession with dogs.~n~~n~Weazel News experts speculate this attack is not an isolated event but a calculated plan orchestrated by North Korean and Cuban intelligence agencies to destabilize Vice City's economy, taking advantage of its deep structural dependence on nightclubs, drugs, cryptocurrencies, influencers and vibes.
+430305	Gabriel Wexler
+430306	@AdamRhett768
+430307	Fuck... police chopper in the sky!
+430308	Please try again later.
+430309	we'll check it out. thnx vic.
+430310	@LottieHuney
+430311	Ok well be safe!
+430312	@BugHale852
+430313	Heads up. Safe is in his office. Think there's a security cover, and a remote to open it.
+430314	~1b~ Sell Marked Bills (Full)
+430315	Angler's Retreat
+430316	7 guys
+430317	Hidden Cash Stash
+430318	 Smash Window
+430319	Aside from that, there's a group that races down at Buckskin Swamp. They come to the shop every now and then to mod their rides.~n~One of them has a Bandito that needs to go missing. I'm sure you know the rest.
+430320	Forest Meditation Spot
+430321	Convenience stores, restaurants, and liquor stores will have cash in their registers.~n~~n~Aim your weapon at the staff and press ~INPUT_INTERACT_LOCKON_NEG~ to threaten them and demand cash. Keep your gun on them so they don't pull anything.~n~~n~Check the ~b~Robberies ~BLIP_INDEX_OPPORTUNITIES~~b~ section of the map index for locations to hit.~n~~n~~b~Tip:~b~ Be on the lookout for CCTV ~BLIP_ROBBERY_CCTV~ and destroy any footage for a cleaner getaway.
+430322	Lucia noticed something unusual going on here.
+430323	Wanna meet up or just wait til later? I sold the bag.
+430324	Hold ~INPUT_SHOW_SWITCH_CHARACTER~ and ask ~1~ to distract the cops while you escape.
+430325	The Last Mile: Backseat Pilot
+430326	@DeviantDriver
+430327	@lexy_the_sxxy
+430328	Exotic Animals Front
+430329	@Manine
+430330	By Kira O'Conner~n~~n~A wanted criminal, believed to be behind a string of high-profile robberies across Leonida, has been found brutally murdered on board a luxury houseboat moored at Ocean Beach Marina.~n~~n~After receiving a tip-off, VCPD pursued suspects fleeing the crime scene in a high-speed boat chase but were unable to apprehend them.~n~~n~Local boat owners said they were outraged that the sanctuary of Ocean Beach Marina had been spoiled by Vice City's underworld, which clearly had no respect for well-fitted teak decking or hand-stitched leather handrails.
+430331	I'm here! Waiting by Sunbelt hwy
+430332	Sure. Again.
+430333	[♪ uplifting music continues ♪]
+430334	@BigBetty
+430335	Infinity Tower
+430336	Call me
+430337	Want me to come?
+430338	Photosensitivity Health Warning
+430339	@JenTaylorLovesPeace
+430340	Hit ShoreFront - Downtown
+430341	Raise
+430342	Accompany Andrés and work personal security for him.
+430343	Flight Attendant Drug Ring
+430344	LOB DUNKS EXCLUSIVE~n~~n~LEV VOLKOV~n~~n~LOB DUNKS
+430345	An illegal chop shop in a towing lot in Salton. Cash is kept on site.
+430346	@VCcustomTEES
+430347	Graciasss see ya
+430348	Convenience store where you can grab a cheap bite or some snacks, drinks, and other essentials.
+430349	Lucia. Gotchu.
+430350	Pudding
+430351	Athleisure
+430352	~BLIP_STYLE_OBJECTIVE~ Coffee Table
+430353	ATMs are unavailable when your BuckMe account is frozen.
+430354	Pull Over ~1b~
+430355	Pick up Scout
+430356	MINKY~n~A MINKY PRESS PUBLICATION PRINTED IN THE USA~n~BLEETER/TERESA_HOLSTROM
+430357	King of the treasure hunters! Bring me what u got
+430358	@samantha_martin_ty
+430359	@PhilJr
+430360	~1$~ worth of valuables stolen
+430361	Steal the Piccia Furia from a mansion in Peacock Estates.
+430362	@Z3RODARK
+430363	Callus - Capri
+430364	Cool. Home workout it is ~BLIP_EMOJI_HOT_DOG~~BLIP_EMOJI_TONGUE~
+430365	Hilltop
+430366	[tracker unlocks]
+430367	Rip out the ATM at Merlin's Palace Casino using a winched vehicle and grab the ~b~marked bills~b~ inside.
+430368	Look for Autograph Aviation Vice City, the private terminal off Sallow Springs Drive. Very exclusive.
+430369	Damn, ok ~BLIP_EMOJI_BOMB~
+430370	Target Deck: Iguana Glands and Turtle Meat
+430371	Previous Weapon
+430372	NW 17th St
+430373	JDM International
+430374	On task
+430375	Meet José at his Apartment
+430376	A Wild West-themed mini golf course in Leonard County. Play either 9 or 18 holes.
+430377	@leslie.louding
+430378	The most common catfish in North America, the channel catfish can be identified by its whisker-like barbels and is found in wetlands.
+430379	Weight lost
+430380	Maintenance
+430381	Couldn't Join
+430382	Yo, Royce mad about Donatello not being in the club. Might've fucked up. Can't afford to anymore. I'ma smooth it over.
+430383	A quick Buck, from us to you: we've paid $2,000 in interest into your FAMILY SAVINGS account for meeting your first goal. Each savings goal unlocks a new level of interest so keep on Bucking.
+430384	Total Cards Found
+430385	[bullets clinking]
+430386	bicycle
+430387	[thuds, drawer closes]
+430388	Goose
+430389	Temple Parks Apartments West
+430390	Waste Transfer Services Pond
+430391	Dig
+430392	@carlbjones
+430393	Chase down the ambulance and make sure it's destroyed.
+430394	Turn Page Right
+430395	70~n~~n~You attempt to sing the song of your people. The laird is unimpressed because he has ears.~n~~n~Do you apologize or continue singing?~n~Apologize~n~Turn to 128~n~Keep singing~n~Turn to 276
+430396	Treasured Trash
+430397	Take a Vehicle to Moses
+430398	Emerald Bridge
+430399	Hunger Satiated

@@ -1,0 +1,361 @@
+# GTA6 VIET HOA | phan story_p0509 | 350 dong | id 162571-162920
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0509_ban_dich.tsv
+# --- nhom 0x3de07a0be6d184c9 ---
+162571	Hey, we're too high.
+162572	How about the radio?
+162573	Out! Reloading!
+162574	Easy goddamn it.
+162575	Copy, copy!
+162576	Whoa, why we stopping?
+162577	They got me stuck!
+162578	Welp, anyway...
+162579	Tip of the spear, motherfuckers!
+162580	Laying cover fire!
+162581	Let's stay quiet...
+162582	Oh my God, are you fucking kidding me?
+162583	You wanna maybe speed this up? We got shit to do.
+162584	Watch your asses!
+162585	Not lookin' good...
+# --- nhom 0x72d17ef18e04785e ---
+162586	In Spanish: Director... cut... cut.
+162587	In Spanish: This wasn't on the script... cut! Cut!
+162588	Screw- Oh no!
+162589	In Spanish: No... everybody loves me... you can't kill Rolo Cristóbal...
+162590	In Spanish: Thank you, God... Rolo is not a hero!
+162591	In Spanish: Okay, okay, it's all right.
+162592	In Spanish: Ugh... who turned on the light?
+162593	In Spanish: Agh, shit...
+162594	~sl:0:7.2~In Spanish: Back in the day all I had to say was “Spin the wheel” and I get whatever I wanted.~sl:0~In Spanish: Girls, pills, anything... the only pill anybody give me these days is for my blood pressure.
+162595	In Spanish: You're the worst!
+162596	We're leaving, we got... a casting. Yeah, yeah.
+162597	In Spanish: I give up!
+162598	Ah... no, no, no!
+162599	In Spanish: Enough... please...
+162600	In Spanish: Very kind.
+162601	Too loud!
+162602	~sl:0:2.1~In Spanish: Don't tell the Big Boss, but~sl:0:5.46~I'm not a fan of this new studio... I-I don't see a statue of me.~sl:0~I don't see my wheel... No promises were made... Eh, but maybe I dreamed it, you know?
+162603	In Spanish: All good?
+162604	In Spanish: Fuck this, this is when Rolo leaves.
+162605	In Spanish: No... leave me...
+162606	You're nicer than you look.
+162607	Ugh, my bones!
+162608	In Spanish: Stop! I'm a national treasure!
+162609	Ok, Rolo is standing on business... What do you want?
+162610	You just hate me because I'm a legend!
+162611	In Spanish: Right, right.
+162612	In Spanish: Can you give me a beer?
+162613	In Spanish: No... not like this...
+162614	Chin-chin!
+162615	In Spanish: God save me!
+162616	In Spanish: Ay hands off!
+162617	Oye fuck you!
+162618	In Spanish: Help!
+162619	In Spanish: Danger!
+162620	Ay, ay, ay...
+162621	In Spanish: No... Rolo Cristóbal can't die like this...
+162622	In Spanish: Phew... Almost peed myself...
+162623	Please... it's me, Rolo... you love me, everybody loves me...
+162624	In Spanish: Enough. Rolo is leaving. Goodbye... and goodnight.
+162625	In Spanish: Oh damn!
+162626	In Spanish: 'Ey that hurts!
+# --- nhom 0x62a3ace6bb4d86ff ---
+162627	Stop, no!
+162628	Shit, my God!
+162629	Please! Don't!
+# --- nhom 0x739ba64f7ff4a7f2 ---
+162630	Are you really that fucking stupid?
+162631	Say that again.
+162632	I'm not telling you again. Move.
+162633	Mm... fucking Vice City...
+162634	The hell are you stopping for?
+162635	It's coming up.
+162636	I said, get off your phone.
+162637	Oh, you wanna be quiet all of a sudden?
+162638	It's Vice City. Honking isn't gonna help you. Knock it off.
+162639	I'm telling you. Walk away.
+162640	That... was stupid...
+162641	You better keep driving.
+162642	Speed up.
+162643	It'd be a lot smarter if you talked less.
+162644	Here it is.
+162645	Cops. Lose 'em.
+162646	Hey! Fucking stop!
+162647	I liked you, man!
+162648	You better start driving like a normal fucking human being.
+162649	I guess... I guess that's it...
+162650	Turn this shit off.
+162651	Dumb fucking move!
+162652	I don't need this right now. Lose them.
+162653	Go faster.
+162654	Look. You keep following me, no one's ever gonna see you again.
+162655	How about you shut the fuck up?
+162656	C'mon. Let's see if you got what it takes.
+162657	If you're gonna kill me you better kill me!
+162658	Stop drawing attention you idiot.
+162659	Hm. Poor guy.
+162660	Keep going. Fuck them.
+162661	Well, what do you wanna do?
+162662	It's raining, moron.
+162663	You better make sure I'm dead.
+162664	'Kay, lady...
+162665	Keep the wheels on the road.
+162666	Was that a dog? Hm.
+162667	That was close. Lucky you.
+162668	Okay... good...
+162669	I told you.
+162670	Well, you fucked up now.
+162671	Stop drawing attention.
+162672	Not gonna end how you like it!
+162673	Argh! Fuck! Son of a bitch!
+162674	Turn on the radio.
+162675	I won't tell you again. Turn. Around.
+162676	Really? You're gonna follow me?
+162677	You had to do it, lady!
+162678	You have no idea...
+162679	Fucking guy...
+162680	Hey, wrong way. Turn around.
+162681	Ah-ah. You need to be sober for this.
+162682	Goddamn it! You see what you did?
+162683	Get off your fucking phone.
+162684	Will you drive the fucking vehicle!
+162685	Lot of heat. You better lose it.
+162686	Fuck you all.
+162687	Nice music.
+162688	You ready? I'd like to get this over with.
+162689	What are you nervous?
+162690	Get a grip, idiot.
+162691	Real fucking dumb!
+162692	Look at you. I picked just the right person.
+162693	You're in way over your head!
+162694	Put something on the radio.
+162695	Hey! Let's go.
+# --- nhom 0x0b98276edf8267bf ---
+162696	~sl:1.2:1.23~'Scuse me, sorry...
+162697	~sl:1.32~You're good.
+162698	Hey, which storm drain?
+162699	You, uh... you okay? You look a little freaked out.
+162700	Oh yeah. There's a guy down there.
+162701	~sl:0.98:1.04~'Scuse me, sorry...
+162702	~sl:0:1.64~I- I dunno think I...~sl:0.24~just heard a voice down in the storm drain...
+162703	By the fence, between the trees.
+162704	Oh! I'm-I'm not on drugs! Or at least, no drugs that could do that! I think...
+162705	Okay, well... have fun tweakin', I guess!
+162706	Wait, which storm drain?
+162707	~sl:0:2.38~I- I dunno think I...~sl:0.7~just heard a voice down in the storm drain...
+162708	Oh yeah, I heard that too. You should go after 'em.
+162709	~sl:0.3:1.88~Just losing my fucking mind...
+162710	Yeah! Yeah... Okay. You heard it too. Thought I was going crazy!
+162711	Alright. Keep tweakin', bro!
+162712	You okay? You look a little freaked out.
+162713	~sl:1.08~You're good.
+162714	Go down there? In the sewer? Are you out of your mind?
+162715	~sl:1.19~Losing my fucking mind...
+162716	Hey, I heard it too. You should go down there. Maybe that's what he wants.
+162717	Oh yeah. The guy down there. Pretty weird.
+# --- nhom 0x5c1e60c4b5f47ca4 ---
+162718	I really should just buy a gun...
+162719	Do not touch me.
+162720	Eh... What?
+162721	Yes, police? I have a trespasser here! Send the angry men over!
+162722	This is over. I am done with your face.
+162723	Forget it. I cannot care about your stupid life.
+162724	Please do not make me look at you ever again.
+162725	Come on, this stupid alarm...
+162726	Oh fuck, take what you want, I don't care, please.
+162727	Don't go there!
+162728	This is such a stupid way to die, I hate it!
+162729	~sl:1.14~Okay. You can do it. Easier for me.
+162730	I don't like you this close.
+162731	Your parents must be so disappointed with the way you turned out.
+162732	I hope you die in an embarrassing way.
+162733	~sl:0:1.38~Why are you still here?~sl:0.32:1.7~It's uncomfortable, get out.~sl:0.88~Get out.
+162734	Please stop being a fuckhead and just listen!
+162735	Right. Well, if that changes, I'm stuck here.
+162736	Ah! Why would you do that?
+162737	Hi, someone's trying to rob us again.
+162738	Stop it! Stop! Stop! Ah! Stop!
+162739	Are you done? Can I go back to hating my job in peace?
+162740	~sl:0.68~Why did I ever move here?
+162741	Oh. Okay. You can think that.
+162742	Give this dog anus extra time for making a pretty girl frown.
+162743	~sl:1.74~Did we get bombed?
+162744	Oh please, I will happily call in the cops.
+162745	Why is life so shitty...
+162746	And why the hell would I do that? Huh?
+162747	Enjoy the American justice system, asshole!
+162748	Argh! Fine!
+162749	911? I'm being robbed. Get over here, now!
+162750	Yes... off you go...
+162751	I'll call the cops! They won't be nice to a person like you!
+162752	~sl:0:1.55~So...~sl:0.39~Did you want something?
+162753	I hope you didn't come back to ask me out.
+162754	Have at it. It's not my money.
+162755	Here. You like that?
+162756	Y-you are shitty and gross! You're shitty and gross.
+162757	Did you want me to call the police?
+162758	Why do I care? Do- Do what you want, I hate this place.
+162759	Uh-uh. Not interested.
+162760	Oh, I'm so scared.
+162761	Okay... It's not over until you're dead.
+162762	Sure, let me work my magic.
+162763	Ha! You're terrible at this!
+162764	~sl:0:3.45~Oh! No please, I don't wanna die, please!~sl:0.04:2.25~Being dead sounds so boring...~sl:0.18~I don't wanna be bored...
+162765	Why are you here? You can't be here.
+162766	~sl:0:0.7~Ow!~sl:0.42:0.7~Argh...~sl:1.19~Ugh, of course!
+162767	~sl:0:0.86~Help!~sl:0.6:1.73~But don't call an ambulance...~sl:0.32~They cost too much...
+162768	Maybe don't talk to me.
+162769	Goddamn it... wait, how much emotion did I show?
+162770	~sl:0:1.11~Oh...~sl:0.9~Did they ruin my hair?
+162771	~sl:0.42~Oh my God!
+162772	This is America. You need money.
+162773	Next time try a store with money.
+162774	What's the rush? I'm doing what you asked.
+162775	And I won't even get a thank you...
+162776	Ah, it's what I do.
+162777	Why are you in my way?
+162778	Stop this!
+162779	Ooh... Please don't ask for my number now. It's not cute.
+162780	Finally, I can get back to my boredom.
+162781	Why did I move here?
+162782	No! No, I will ruin you!
+162783	Wait, I don't care.
+162784	This place is not for you.
+162785	I need my space.
+162786	Take your time. What do I have going on?
+162787	And now you go home and I never have to look at you again.
+162788	Why are you people... always so obsessed with me?
+162789	Hello? Security?
+162790	Look. There's more stuff in the back. It's all yours. I cannot give a shit about it.
+162791	Go away. I don't care.
+162792	No, no, no, no. I don't want you in my store.
+162793	It's time for you to stop.
+162794	Hello? You can't be over there.
+162795	Ugh... This is such shit...
+162796	It is a nation of assholes...
+162797	Why are you here? Don't be stupid! You can't be here!
+162798	You! 'Ey, stop!
+162799	Use the ATM, or leave. Either are fine with me.
+162800	Are you brain damaged?
+162801	~sl:0.65:1.5~You can't push me around.~sl:0.29~I barely care if I live or die.
+162802	Am I sending mixed signals? I'm not flirting, I really hate you.
+162803	Will you just go away?
+162804	You got everything you wanted. Now you go. That's how this works.
+162805	I don't... That's all we had.
+162806	Wait... wait, what is happening?
+162807	Fine! Fine... fine.
+162808	Yeah, I'm armed, like a real American!
+162809	I cannot believe this!
+162810	That's them, officer!
+162811	Oh God! Wait, j-just wait!
+162812	Okay, what do you want?
+162813	This is unacceptable!
+162814	Mm... Mm-hmm...
+162815	You see I'm busy, yes?
+162816	Stop wasting my short life.
+162817	Hey! Why are you not helping me?
+162818	No! No, don't! My... My day is already so shitty!
+162819	Stop, stop. Just stop. Go away!
+162820	I don't think that's how doors work.
+162821	Thank you for that...
+162822	~sl:0:1.42~Fine, fine.~sl:0.96~Let's just get this over with...
+162823	No! No, I don't need to take shit from you. I have enough shit.
+162824	Ugh, hello? I can't clock out until I find you...
+162825	Put that away! I am not going to tell you again!
+162826	~sl:0:2.4~Perfect... Fucking perfect...~sl:0.36:1.77~This is so stupid...~sl:0.36~I hate it... I hate it...
+162827	I will call security, you know.
+162828	Okay, then why bother?
+162829	You heard me. Off you go.
+162830	Are you looking for something?
+162831	So, you want to impress me? Okay. Impress me.
+162832	What? No! Apologize! I want to hear you apologize!
+162833	Kill yourself.
+162834	Do you think that's attractive?
+162835	Oh, that's not gonna work, is it? This is a little sad.
+162836	Ugh, go outside. You can kill each other out there.
+162837	No... no! I cannot look at you ever again!
+162838	I hope a dog eats your face.
+162839	Why do you think this is okay?
+162840	Oh my God! No!
+162841	Is this finally over?
+162842	Don't make me beg. Please. I really hate begging for my life!
+162843	Did you want to do this with the police? They love to hurt idiots like you.
+162844	~sl:0:1.67~You go!~sl:0.42~Now.
+162845	Ju- Get down! Ridiculous...
+162846	Uh-uh, no! You listen when I speak!
+162847	Come on, not right now...
+162848	I'm... I... I'm going to leave!
+162849	Huh. Look who it is.
+162850	Hey, wait, wait, stop!
+# --- nhom 0x74595d0fdabf5a87 ---
+162851	If I no train, I dead. Forget about it. Watch me, you'll see.
+162852	Oh, c'mon, that's nasty! Stinks.
+162853	Ah c'mon, now your breath gonna stink.
+162854	Me? No, me not crazy, man. What's crazy? Crazy is nothing.
+162855	You're a fucking beast, man. I gotta admit.
+162856	Now I know you got more than that, mano.
+162857	Ooh. I think I'm seeing those little legs start to shake.
+162858	You know last time I heard the kinda noises you make, I was at the zoo.
+162859	What's the matter? Don't get lazy. Go pick up some weight.
+162860	~sl:3.43:2.27~Goddamn!
+162861	Shit, look how you grow. Already your body change. You train heavy, huh?
+162862	C'mon, you can't lift heavy and be on the phone. It's impossible.
+162863	I gotta be like fuckin' twisted, man, yeah. Psicótico! You watch, you'll see.
+162864	That's how I do, you know!
+162865	Always, I'm loving torture my muscles.
+162866	Jeez, that's intense. You gotta be crazy.
+162867	~sl:0:4.21~Hey, you eating a lot, and you don't train hard, that's why your body look like that.~sl:0.04:1.7~Keep fuckin' pushing!
+162868	You hidin' from somebody dressed like that?
+162869	Yeah, you real funny, mami. Goodbye.
+162870	'Ey, you still got more in the tank. C'mon, let's go.
+162871	You got the whole space here, c'mon.
+162872	~sl:2.71:4~Fuck, mami! Fuck!
+162873	I don't got time for games.
+162874	~sl:0:2.9~You do like this for the muscles.~sl:2.21~It's gonna be like torture.
+162875	No worry, mami. Don't worry about it.
+162876	Take that shit outside. This ain't no fuckin' nightclub, okay?
+162877	Mami, go pick up the fuckin' weight, man. What's the matter with you?
+162878	~sl:2.46~Fuck!
+162879	I lookin' good, huh?
+162880	Look again, I don't shake. I'm hard like a rock. You see that?
+162881	Ay! What you thinking, man? Put that shit out.
+162882	~sl:2.15~You dizzy, mami?
+162883	Mami, watch out.
+162884	Never. I don't joke about training. For me, it's live or die.
+162885	~sl:0:4.23~You know, I don't know many porn stars that get tired so easily.~sl:0.25~But, then again, I don't know any porn stars.
+162886	Not right now, mami. I focando.
+162887	~t~In Spanish: Come on, fucker! You can do it!
+162888	Damn! You're no joke, man.
+162889	Come on... vamos, vamos, vamos.
+162890	You're getting it in big man.
+162891	~sl:2.68:1~Chicken?~sl:1.31:3.3~Mami, please, you crazy.
+162892	Hey. I no porn star, mami. Get away from me with that shit.
+162893	Ah c'mon. Don't be crazy. I don't want no pics, okay?
+162894	Hey, don't make me call Raina to come kick your ass.
+162895	C'mon. Let's see it, chicken legs.
+162896	Bad day, mami.
+162897	~sl:3.83:1.31~Let's go, baby.
+162898	Just you watch.
+162899	~sl:1.05:1.87~Raina!
+162900	You in my way.
+162901	Mami, you look like shit, for real.
+162902	~sl:0.96~Don't become like fuckin' Nate did. Make sure whatever you get is pure, okay?
+162903	Go pick up some weight!
+162904	~t~~sl:2.5:2~Get it. Get it.~sl:1:1.61~Let's go.~sl:0.42:1.97~In Spanish: Fucking come on!
+162905	~t~~sl:3.7:1.6~In Spanish: Fucking come on! Wake up!
+162906	Hey, what's that's all about, huh? You gotta do that right here?
+162907	Yeah, you got it, go heavy with that.
+162908	The fuck is that about?
+162909	That's it, never forget to eat and water. That's how you fuckin' grow.
+162910	Ah, you polluting your body with that shit.
+162911	You gotta train harder, mami. I don't remember you looking so skinny.
+162912	Uh-uh. You're not giving up already? C'mon!
+162913	The fuck is that, big man? Work! Show me something.
+# --- nhom 0x1c3c8f1ae2eb9fa7 ---
+162914	Yeah, come to momma!
+162915	Just once, I'd like to be treated like a lady...
+162916	Hands to yourself, hon.
+162917	Seriously, don't mess this up!
+162918	Ah, that's too much...
+162919	I hope you've got your seatbelt on...
+162920	Ah fuck it...

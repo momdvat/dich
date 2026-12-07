@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0328 | 350 dong | id 312304-312653
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0328_ban_dich.tsv
+# --- nhom 0xf343a4649f51b11e ---
+312304	We've pinned the bastard!
+312305	Okay, you've had your fun! Enough! Pull over!
+312306	Yup, heard.
+312307	Police! You need to give up and come out with your hands in the air!
+312308	Ahh, no...
+312309	Multiple targets approaching!
+312310	Come on, people! Who sees her?
+312311	Uh, hold up.
+312312	My freakin' cruiser! You're catching a felony for sure!
+312313	Okay. I'm gonna leave this be. And you and me are gonna walk away still breathing, okay?
+312314	Yeah, yeah, keep it moving.
+312315	Slowly put the body down!
+312316	Whoa! Hold up!
+312317	From now on you'd better be on your best behavior. Screw around and I'll know!
+312318	Where is she? Dibs on the nut and butt...
+312319	Jesus, we got a runner!
+312320	Okay, I need you to move along.
+312321	743, shots fired!
+312322	Got you, dispatch. Headed over
+312323	743, no can do.
+312324	You've giving them a clean shot!
+312325	Hands up! Hands fucking up!
+312326	Quit embarrassing yourself.
+312327	I don't really like the attitude I'm getting from you. You hiding something?
+312328	Do not move! Do. Not. Move.
+312329	Cool gun. Don't point it at anyone that matters, alright?
+312330	Don't move. Stay right there.
+312331	Suspect ditched vehicle!
+312332	What the... You?
+312333	You been drinking or do you just suck at driving? Either way, I'm taking you in.
+312334	743, I, uh, might have a disturbance. Standby.
+312335	Lock this perimeter down now.
+312336	On it, dispatch!
+312337	Ha. Okay. Let's not fuckin' do this, alright?
+312338	Coming through here.
+312339	She's armed! Watch out!
+312340	743 – I can't find 'em, dispatch. Permission to disengage?
+312341	Hey, you. Clear on out.
+312342	Yeah boy, I think I got 'em!
+312343	Uh huh, sure thing.
+312344	Get the hell down from there.
+312345	743, spotted Furry!
+312346	Hey, hey, that's police property!
+312347	Hey, give me so room.
+312348	Oh hell, they're not slowing down!
+312349	Disregard, dispatch. No match.
+312350	No, not now.
+312351	Nope, I have bigger fish to fry.
+312352	743, taking fire! I don't know where they are!
+312353	Love the first time you hit someone with a shocker. Really lights 'em up.
+# --- nhom 0x83c0fbfe2e14cb27 ---
+312354	Break the lock
+312355	Run Them Over
+312356	Make the Driver do it?
+312357	Open the Doors
+# --- nhom 0xfb7c4bbceec8eb6a ---
+312358	Enter the ~o~car wash~s~
+312359	Steal a vehicle for yourself and take it to Moses Watkins ~1b~
+312360	Return to ~o~Vicki~s~
+312361	Go to Dunk's ~o~trailer~s~
+312362	Go to the ~o~shooting range~s~
+312363	Dunk died.
+312364	Drive to ~o~town~s~
+312365	Return to Vicki's ~o~room~s~
+312366	Get in Vicki's ~o~car~s~
+312367	Confront the Kolts
+312368	Return to ~o~Jason~s~ with the pills
+312369	Some locations ~1b~ will be easier to hit when done with a partner.
+312370	Follow ~o~Dunk~s~
+312371	Deal with the Kolts
+312372	Go to Frankie's ~o~office~s~
+312373	You can make money by mugging people. Approach with your gun drawn and target with ~INPUT_AIM~ to rob.
+312374	Go to the ~o~boatyard~s~
+312375	Wait for Frankie
+312376	Return to ~o~Dunk~s~
+312377	Vicki died.
+312378	You abandoned Vicki.
+312379	Chase down ~o~Dunk~s~
+312380	Delights was disrupted.
+312381	You brought cops to Dunk.
+312382	Wait for Vicki
+312383	Wait for ~o~Dunk~s~
+312384	Leave Delights
+312385	The Kolts killed Dunk
+312386	You can also do ~b~stick ups ~BLIP_STYLE_STORE_LIQUOR~~b~ to get cash from store registers.
+312387	Follow ~o~Frankie~s~
+312388	Leave Vicki's room
+312389	Wait for ~o~Vicki~s~
+312390	Confront ~o~Vicki~s~
+312391	Return to ~o~Delights~s~
+312392	Follow ~o~Vicki~s~
+312393	Check the ~b~Robberies~b~ section of the map to find targets to hit.
+312394	Enter Vicki's ~o~room~s~
+312395	~o~Pull up~s~ next to Dunk's friends
+312396	Find Dunk at the ~o~car wash~s~
+312397	Vicki was arrested.
+312398	Go to ~o~Delights~s~
+312399	Go to the ~o~car wash~s~
+312400	Approach ~o~Dunk~s~
+312401	Give ($50)
+312402	Find Dunk in the ~o~shooting range~s~
+312403	Dunk was spooked.
+312404	Vicki was spooked.
+312405	Go into ~o~town~s~
+312406	Take the pills from ~o~Vicki~s~
+312407	Park at ~o~Delights~s~
+# --- nhom 0x9b1b2c2259da79f4 ---
+312408	No, no, fuck you doing?
+312409	You ain't the only one.
+312410	That supposed to scare me?
+312411	A'ight you're done!
+312412	The fuck you ain't gettin'?
+312413	These crops ain't for sale, fuck off.
+312414	This lady is dumb crazy.
+312415	Oh you want it, huh?
+312416	Lady you must not know, keep playing with me!
+312417	You lucky today...
+312418	Wha...?
+312419	Got a bitch back here!
+312420	She's batshit.
+312421	They stealing our shit!
+312422	Whoa, fuck you come from? Out!
+312423	I'll pull your fucking eyes out!
+312424	Never seen a pussy so big.
+312425	Girl, close that fuckin' mouth!
+312426	You want a piece?
+312427	What the hell you doing up there?
+312428	Fuck wrong with your brain, dragging your dumb ass back here?
+312429	That's my shit! Should take your teeth too!
+312430	Let's go or this is gonna get worse!
+312431	You need me louder? I can get louder.
+312432	Fuckface here needs some punishment.
+312433	Oh fuck, bullets flying!
+312434	Sticky fingers huh?
+312435	Yo, stop! Fucking stop!
+312436	Don't get up!
+312437	We got a tweaker!
+312438	Sneaky fuck!
+312439	Don't look like nothing here.
+312440	Fuckface!
+312441	Fuck, you stupid. You should've run already. Go!
+312442	You know how to use that thing?
+312443	You wanna see them hands?
+312444	We throwin' hands or not?
+312445	I'm ready to let some blood out of you!
+312446	All y'all need to start runnin'!
+312447	Shit's gettin' kinda fucked over here!
+312448	He lookin' to get fucked?
+312449	You need to get the fuck on.
+312450	Come on out, pussy fuck!
+312451	Little dick.
+312452	I'mma count to three!
+312453	Fuck kinda farm you think this is? Run away.
+312454	You deaf, motherfucker?
+312455	'Ey, 'ey, 'ey, 'ey! Fuck! Watch it!
+312456	Hey. Use them eyes.
+312457	Next one's goin' into your ass!
+312458	She took our shit!
+312459	Stupid bitch. Walk away.
+312460	Quiet, boy.
+312461	Your fuckin' ears broke?
+312462	Someone's coming, they're packin'!
+312463	Fuck, fuck! Lost that fuck!
+312464	Fuck them shitheads!
+312465	Move it, idiot!
+312466	Ah, some bitch got in!
+312467	What the? He's back!
+312468	Fuck your whole life!
+312469	Now what the fuck you gonna do?
+312470	Wet piece of shit.
+312471	Keep fucking walking!
+312472	Try that shit over here!
+312473	Out. Out!
+312474	Didn't I just forget your stupid face?
+312475	I'm done talkin'!
+312476	Really think they big and bad, huh?
+312477	Lady, you even know where you at?
+312478	'Ey, we gotta straighten this bitch out!
+312479	Hmm, no clue.
+312480	Fast little fuckers!
+312481	Why's your face like that? I wanna take parts off it.
+312482	Why the fuck you touchin' our shit?
+312483	Better tell him to keep it down.
+312484	You know fuckface over here?
+312485	Waste of goddamn time...
+312486	Ass eater!
+312487	Shit, you change your face or somethin'? What's up?
+312488	Find this motherfucker!
+312489	They here, I know they fuckin' here.
+312490	Need me to clean that mouth up for you?
+312491	Something smellin' off...
+312492	Fuck this, and fuck you.
+312493	Fuck you doing? You following me?
+312494	What's up boy?
+312495	Walk or we getting to it.
+312496	The fuck you even here for?
+312497	Nuh-uh, fuck that.
+312498	You think you can take us?
+312499	What we got here?
+312500	Why am I the only fucker looking for this bitch?
+312501	Done looking at you. Leave!
+312502	You ain't even know who you fucking with!
+312503	Faster! Faster!
+312504	Have a shitty fuckin' day!
+312505	Get in that motherfucker's ass!
+312506	Where'd you fucks come from?
+312507	The fuck you gonna do now?
+312508	Get those motherfuckers!
+312509	I see you again, I'm taking some of those teeth!
+312510	Yo, come check this...
+312511	You in the wrong fuckin' place, lady.
+312512	All y'all get here, shit 'bout to get bad!
+312513	Keep fuckin' looking.
+312514	Hey, hey, hey! No! You ain't allowed!
+312515	Fuckface...
+312516	Yeah, be less of a dumb fuck next time!
+312517	You ain't funny, so you better run fast.
+312518	Boys like you don't have a good time here. Better go.
+312519	Don't get buried!
+312520	Okay, okay! Damn, we done!
+312521	Man, fuck you! Can't fuckin' control me!
+312522	Come on, I'll show you that you a bitch!
+312523	Show me what the fuck you got!
+312524	So, what the fuck we doing?
+312525	Big balls on you, man, big stupid balls.
+312526	Bull fucking shit...
+312527	Yeah, you good at runnin' away!
+312528	Childish. Need to get spanked.
+312529	This chick fuckin' dumb...
+312530	You wanna see what this does?
+312531	Go fuckin' get 'em!
+312532	The hell is your problem?
+312533	You so fucked!
+312534	Oh, you wanna be tough?
+312535	You not as dumb as you look!
+312536	Oh shit... Oh fuck... Maybe I can't die...
+312537	Ugh..
+312538	Open your fuckin' ear holes.
+312539	See 'em.
+312540	I see your ass, bitch! I see you!
+312541	Hey. I'll do this one.
+312542	You ain't gonna have a face left when we done!
+312543	Think he's tough, huh?
+312544	I'm done, fuck you
+312545	Oh, what's this fuckin' bullshit now?
+312546	Chicken shit!
+312547	Fucking tweakers.
+312548	You slippery bitch, just slid right in here?
+312549	Some motherfucker get over here!
+312550	Fuck all that shit comin' out your mouth.
+312551	You fuckin' done!
+312552	Nah, they want a lesson I think.
+312553	Don't do this shit! I'm fuckin' sorry, or whatever the fuck!
+312554	Kinda slow-ass shit is that? Run, bitch!
+312555	Point that dumb-ass face somewhere else and walk.
+312556	Whoa. Fuck this
+312557	Need some angry fucks over here!
+312558	Need to fuck off!
+312559	You ain't who you think you are, what you gonna do?
+312560	Quit it, you won!
+312561	You ain't too fuckin' smart are you? Run, bitch.
+312562	Shit! Some dumb fuck got in!
+312563	A'ight, think I'm fucking around now?
+312564	You really back?
+312565	Yeah, you know you fucked up now!
+312566	I hit one, aim at the other!
+312567	Which dumb fuck let you in?
+312568	Look at 'em. They wanna die.
+312569	Show me! Where they at?
+312570	Motherfuck! You done!
+312571	Fuck off, tweaker, or I'mma take whatever you ain't smoke yet!
+312572	Yeah, I got one. What we doin'?
+312573	Hey you! Keep that fucking mouth closed.
+312574	Hey. Fuck you doing?
+312575	Where dude go?
+312576	This gonna go bad for you, fuckface!
+312577	What the hell, the dog is down!
+312578	Keep that fuckin' hole closed.
+312579	Can't do shit by yourself, can you?
+312580	They scared, look at 'em tryin' not to piss.
+312581	Uh, what up?
+312582	Go ahead and twist those nuts off.
+312583	The fuck is this bitch doin'?
+312584	You gotta cool it.
+312585	Die, fuckers!
+312586	Don't flap your hole at me.
+312587	Hey! Come handle this shit!
+312588	You blind? We havin' an important talk!
+312589	Y'all just finish fingering each other's assholes?
+312590	You fucked in the head? Walk the fuck away.
+312591	'Ey, cool it out.
+312592	Y'all picked a bad fuckin' place to try to fuck around.
+312593	Shit, he's fuckin' gone.
+312594	How fast can you run, little lady?
+312595	Hurry the fuck up, I wanna see what's in those pockets!
+312596	Ay! Some fuck snuck on in here!
+312597	Fuck, we ain't never findin' her.
+312598	He got something!
+312599	Fuck is your deal!
+312600	Oh shit, damn, this fucker dead!
+312601	Shit, a'ight, you asked for this.
+312602	They look like they 'bout to shit themselves!
+312603	Uh-huh. Now run.
+312604	Hand over whatever you got!
+312605	Shut this lady up before I do it.
+312606	You ain't learn the first time?
+312607	What a cunt.
+312608	Hey! Fuckin' look!
+312609	You ain't even worth a fuck...
+312610	Outta my face. You ain't gettin' shit.
+312611	Man, can't fuckin' be here.
+312612	Hey I'm talking to you, fuckface!
+312613	You wanna make this somethin'?
+312614	Where the fucking party?
+312615	Stupid fucking bitch!
+312616	You're dead, shithead!
+312617	Watch where the fuck you going.
+312618	I'm 'bout to put one in you, and I don't mean this dick!
+312619	Why's shit still coming out your mouth?
+312620	Oh fuck, she's back!
+312621	Next time, I peel your ears off!
+312622	Use that fuckin' brain and walk the fuck away.
+312623	Boy, I promise you ain't wanna be here.
+312624	We gonna do bad things when we find you!
+312625	I don't know them. You know them?
+312626	'Ey, I need a second pair of eyes!
+312627	How the fuck we lose them motherfuckers?
+312628	Look like I know? Or give a fuck?
+312629	Y'all ain't even know how fucked you are, huh?
+312630	Fuck, I'm getting bodies!
+312631	Hey! Come fuck this bitch up.
+312632	This 'bout to get ugly!
+312633	You a tough lady. Too bad you're fuckin' stupid.
+312634	Walk, fuckface. Go!
+312635	I want some of his clothes when you done.
+312636	I'll... I'll fuck you with this!
+312637	I don't got time for this!
+312638	Oh, you ain't got the heart for this.
+312639	Leave, or you gonna get fucked up!
+312640	Are you seriously tryin' to do this shit again?
+312641	Don't let me see you again.
+312642	Ah... you bitch!
+312643	Okay, you win this one.
+312644	Get that shit out here! Drive!
+312645	Huh? The fuck happenin'?
+312646	You think this is a game, fuckface?
+312647	I can't run no more... just stop.
+312648	We done with you!
+312649	I'm not playing.
+312650	Fuck right off.
+312651	I'll squeeze this shit! I wanna do it!
+312652	You fucks need to get here!
+312653	The fuck's this shit?

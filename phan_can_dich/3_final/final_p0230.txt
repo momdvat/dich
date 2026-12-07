@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan final_p0230 | 350 dong | id 279852-280201
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0230_ban_dich.tsv
+# --- nhom 0xafc6c2d1dc907fec ---
+279852	Horned Dragon
+279853	Pink & Blonde Mosaic Faux Hawk
+279854	Baby Tomás
+279855	Kitsch Illustration
+279856	Abstract Line
+279857	Rustic Patchwork
+279858	Pop Star
+279859	Rainbow Leopard Buzz Cut
+279860	Rose Buzz Cut
+279861	Right Helix & Flat Set
+279862	Bulldog
+279863	Trust Me
+279864	Black Paisley
+279865	Trapped by Grief
+279866	Muted Platinum Rose
+279867	Tousled Quiff
+279868	Golden Bleach Blonde
+279869	Poison Patchwork
+279870	Intense Platinum Flat Top
+279871	Unkempt Full Beard
+279872	Four Suits
+279873	Silver Cut
+279874	Diamond Adorned Pink Cat Eye
+279875	Pool / 8 Ball
+279876	Royale
+279877	Surgical Line Buzz Cut
+279878	Undercut Side Part Quiff
+279879	Shaggy Mullet
+279880	Tribal Metal
+279881	Hipster Mustache
+279882	Barbed Rose
+279883	Spiky Bun & Framing
+279884	Wasted
+279885	Rainbow Sessanta Nove Buzz Cut
+279886	Bubblegum Sidekicks
+279887	Black French Tips
+279888	Ombré Blue & Clouds
+279889	Chevron Beardstache
+279890	Cowgirl
+279891	Platinum Surgical Line Buzz Cut
+279892	Gold Tiger Print
+279893	Female Soldier
+279894	Pool Reaper
+279895	Right Flat Star Stud
+279896	Sad Jester
+279897	Left Fire Swallow
+279898	Green
+279899	Blonde-Brown Side Part Curtains
+279900	Daddy
+279901	Brown with Blonde Highlights
+279902	Curled Vintage Glam
+279903	Blue Dotty
+279904	Folklore Frog Patchwork
+279905	Cosmic Floral
+279906	Straight High Ponytail
+279907	Straight Rear Knot
+279908	A Call To Adventure
+279909	Pink Beams Faux Hawk
+279910	Film Noir Beauty
+279911	Short Undercut Pompadour
+279912	Bleach Blonde Balayage
+279913	Winged Skeletons
+279914	Intense Dark Brown
+279915	Life's a Gamble
+279916	Chrome Devil Heart
+279917	Sheer Milk Gel
+279918	Sailor Knot
+279919	Bright Copper Brown
+279920	Gold Python
+279921	Pole Dance Macabre
+279922	Slick Back Ear Tuck
+279923	Straight Middle Part Clipped
+279924	Anime Girl
+279925	Beaded Cornrows Fade
+279926	French Crop
+279927	The Razor's Edge
+279928	Black Checkered L Script
+279929	Gentleman Skull
+279930	Dolphin
+279931	Right Rook Bar
+279932	Chevron Mustache
+279933	Layered Flow
+279934	Square Goatee
+279935	Platinum Blonde
+279936	Subtle Natural
+279937	Five-Flower Chain
+279938	Spider Web
+279939	Corruption Patchwork
+279940	Bunching Floral
+279941	Broken Line Faux Hawk
+279942	Tiered Mandala
+279943	Bejeweled Mace
+279944	Woolly Boxed Beard
+279945	Untrimmed Growth
+279946	Decorative Pistols
+279947	Shaded
+279948	Pixie Cut
+279949	Angel Wings
+279950	Cloudy Eye
+279951	Small Nick Buzz Cut
+279952	Leopard Print
+279953	Platinum Flames Buzz Cut
+279954	Deathlock Patchwork
+279955	Cherry Cola
+279956	Cherries & Tortoiseshell
+279957	Horseshoe Woodsprite
+279958	Crazy Young Minds Break
+279959	Siren
+279960	Blue Snakeskin Buzz Cut
+279961	Gold & Diamond Bejeweled
+279962	Sultry Grunge
+279963	Pink Tiger Buzz Cut
+279964	Ratface Salute
+279965	Snow Leopard
+279966	Dark Messy Eye
+279967	Dark Strawberry Blonde
+279968	Abstract Silver
+279969	Three-Eyed Dog Witch
+279970	Mors Ab Alto
+279971	Dicing with Death Patchwork
+279972	Bleach Blonde
+279973	Short Slick Back
+279974	Hello, Old Friend
+279975	Three-Eyed Dog Pinup
+279976	Tied Box Braids
+279977	Webbed Skull
+279978	Dark Brown
+279979	Panther Head
+279980	Lucky Horseshoe
+279981	Scalp Web Buzz Cut
+279982	Si Dubitas, Impetum Fac
+279983	Cherry Red Gel
+279984	Feline Warriors
+279985	Samurai Sword
+279986	Vice Skull
+279987	Star Dance
+279988	Blonde-Brown Ombré
+279989	La Elegancia
+279990	Zebra & Floral
+279991	Cowboy
+279992	Milk Sessanta Nove Knuckle
+279993	Crew Cut & Light Spikes
+279994	Garibaldi
+279995	Bold Chola
+279996	Wavy Ponytail
+279997	Left Upper Lobe Studs
+279998	Cherry Hearts
+279999	Flower
+280000	Left Beauty Mark Stud
+280001	Surgical Line Faux Hawk
+280002	Top Knot & Twist Framing
+280003	Blue Shooting Star Faux Hawk
+280004	Spider
+280005	Smoke & Gloss
+280006	Pride & Protection
+280007	Tousled Lob & Bangs
+280008	Aim and Fire
+280009	Do It Anyway
+280010	Bronzed Vamp
+280011	Butterfly Floral
+280012	Friendly Mutton Chops
+280013	Dual Morality
+280014	J
+280015	L Script
+280016	Adorn Print
+280017	Flaming Torch
+280018	Death To Innocence Patchwork
+280019	Heart Switchblade
+280020	Dagger
+280021	Platinum Undercut Mullet
+280022	Flames
+280023	Two Cranes
+280024	Cortadito
+280025	Embellished Dollar Sign
+280026	Collared Dog
+280027	Right Brow Bar
+280028	Lotus
+280029	Classic Vinewood
+280030	Dollar Sign
+280031	Jackals Buzz Cut
+280032	Long Bangs Pixie Cut
+280033	White & Black Ornamental Dots
+280034	Black Ear Web Buzz Cut
+280035	White Dotted Faux Hawk
+280036	Hot Rod Flames Buzz Cut
+280037	Buena Suerte, Mala Suerte
+280038	Tribal Butterfly
+280039	Yeard
+280040	Diamond
+280041	Side Part Curly Bob
+280042	Gold Panels
+280043	Flail
+280044	Long Straight Ponytail
+280045	Birds of a Feather Patchwork
+280046	Beauty
+280047	Van Dyke
+280048	Bubblegum Power
+280049	Celestial Gold French Tips
+280050	Clasped Bun & Wavy Bangs
+280051	Textured Spiky
+280052	Black Parallel Bars Faux Hawk
+280053	Embellished Line
+280054	Play It Koi
+280055	Glossy Red Stars
+280056	Queen of Thorns
+280057	Unnatural Death Patchwork
+280058	Copper Blonde
+280059	Adventurer Patchwork
+280060	Neon Yellow Web Buzz Cut
+280061	Chrysanthemum
+280062	Rose & Dagger
+280063	Floral Mandala
+280064	This Too Shall Pass
+280065	Shoulder Length Textured Bob
+280066	Cherry Skulls
+280067	Little Devil
+280068	Swan Song
+280069	Warm Jet Black
+280070	High Fade Side Swept
+280071	Platinum
+280072	Fight Like a Girl
+280073	Cannonball
+280074	Geisha
+280075	Momentos de Suerte
+280076	Wispy Horseshoe & Growth
+280077	Mid Length Wavy Ear Tuck
+280078	Wavy Center Part
+280079	Straight Side Ponytail & Clip
+280080	Half Horseshoe Mustache
+280081	Intersected Line Faux Hawk
+280082	Wavy High Ponytail & Braids
+280083	Bunny Girl
+280084	Long Wavy & Choppy Bangs
+280085	Sharp Line Design Buzz Cut
+280086	Lollipop
+280087	Left Brow Hoop
+280088	Tough To Love
+280089	Budding Rose
+280090	Short Stubble
+280091	Vice City Outline
+280092	Nose Stud
+280093	Chrome Charm Chain
+280094	Dark Blonde-Brown Ombré
+280095	Undercut Slick Back
+280096	Skinny Box Braids
+280097	Skull Mandala
+280098	Macabre Portrait
+280099	Martha & Lyle
+280100	Rainbow Kitsch Buzz Cut
+280101	Dripping Cherries & French Tips
+280102	Strawberry Blonde
+280103	Impaled Snake
+280104	Braided Cornrows Top Knot
+280105	Grassrivers Gator
+280106	Right Beauty Mark Stud
+280107	Siren Eye
+280108	Long Wavy Ponytail & Framing
+280109	Top Knot & Hair Tie
+280110	Bleached Geo Diamond Faux Hawk
+280111	Bleached Cobra Faux Hawk
+280112	Charm Chain
+280113	Shaped Full Beard
+280114	Relentless Script
+280115	Black-Blonde Ombré Web Skullet
+280116	Come Back
+280117	Luxe Leopard Floral
+280118	Red Tiger Buzz Cut
+280119	Bitch Goddess
+280120	Star Dazzle Buzz Cut
+280121	French Braid Updo
+280122	Long Straight Ear Tuck
+280123	Mid Fade Mohawk
+280124	Death Before Dishonor
+280125	Warm Platinum Mosaic Faux Hawk
+280126	Angular Lines Buzz Cut
+280127	Sword
+280128	5 O'Clock Shadow
+280129	Black Web Faux Hawk
+280130	Messy Ponytail & Bangs
+280131	Lucky Bird
+280132	Flying Tiger
+280133	Cherry Blossoms & Clouds
+280134	Medium Red
+280135	Crime of Passion
+280136	Drama Masks & Dice
+280137	Demise of Venus
+280138	Fire-Breathing Dragon
+280139	Messy Fringe Side Swept
+280140	Flicked Bob & Top Braids
+280141	Wishing Web
+280142	Zebra French Tips
+280143	Copper Brown Highlights
+280144	Flaming Dice
+280145	Blood, Sweat, and Fears
+280146	Beach Pinup
+280147	Koi
+280148	No Risk, No Reward
+280149	Sitting Mermaid
+280150	Floral Vine
+280151	Outline
+280152	Backswept Mullet
+280153	Wavy Side Part & Black Pin
+280154	Gorilla King
+280155	Celestial
+280156	Lips
+280157	Orange & Yellow Tiger Buzz Cut
+280158	Metamorphosis
+280159	Against All Odds
+280160	Palm Tree
+280161	Muted Ash Blonde
+280162	Snakeskin Buzz Cut
+280163	Musical Mori
+280164	Winged Demon
+280165	Green & Red Shards Buzz Cut
+280166	Death's Embrace
+280167	Ornamental
+280168	Cardinal Snake
+280169	Vice City Graphic
+280170	Mutant
+280171	Tousled Caesar Cut
+280172	Warm Brown Highlights
+280173	Scorpion
+280174	Two-Tone Faux Hawk
+280175	Jackals Faux Hawk
+280176	Winged Devil
+280177	Medium Bleach Blonde
+280178	Iridescent Crocodile
+280179	Liquor is Quicker
+280180	Menpō & Katanas
+280181	Wavy High Ponytail
+280182	Barbed Wire
+280183	Unkempt Circle Beard
+280184	Shaggy Rock Star
+280185	Messy Mullet
+280186	Double Dollars
+280187	Textured Bed Head
+280188	Modern Retro
+280189	Right Fire Swallow
+280190	Dusty Pink French Tips
+280191	Smoking Floral
+280192	Shoulder Length Swept Back
+280193	Dragonfly
+280194	Cobra & Skull
+280195	90~case_lower~s~case_end~ Beachy Waves
+280196	Budding Mandala
+280197	Star Mandala
+280198	High Top Knot
+280199	Cuts Like a Knife
+280200	Exotic Orchids
+280201	Gothic Joyride

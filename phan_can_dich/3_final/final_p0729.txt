@@ -1,0 +1,207 @@
+# GTA6 VIET HOA | phan final_p0729 | 203 dong | id 425105-425307
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 203 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0729_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+425105	By Yasmin Delgado~n~~n~There's a new murder hotspot in Leonida and it's not a corner of Southside but a housing development in Waning Sands. Jeanie Carlisle, 52, described herself on Lifeinvader as "man-eating and free-swinging" and was discovered dead in her pool, having been "asphyxiated by soiled waters" several days earlier, according to the medical examiner.~n~~n~With evidence of a struggle, the words "Filthy Fornicator" were painted on the ground near the body. While this suspected murder is the third fatality to have been uncovered over a short period in the once peaceful Lake Bonner Estates, investigating officer Detective Denise Sharman was reluctant to make any connection between the cases.~n~~n~"We would like to reassure everyone in the wider community that the police are working tirelessly on this investigation. For example, following detailed interviews with neighbors and in-depth forensic analysis, we can reveal that Amy liked swimming," said Detective Sharman, confirming that the victim regularly swam 20 lengths of the pool and sometimes "a pretty impressive 30".~n~~n~According to the local Homeowners Association, residents are now terrified to leave their homes: "Of course that poor woman liked swimming. We want to know why the police aren't arresting vagrants from Port Gellhorn and the surrounding areas."~n~~n~Detective Sharman acknowledged the frustration in the local community but stressed that police work is a slow and methodical process. "Our job is to follow the facts – sink or swim," said Detective Sharman before apologizing for her choice of words.
+425106	Big Mike's Club
+425107	This long-haired, cream-colored cat can be found prowling Leonida's streets and alleyways in search of prey.
+425108	Land of Plenty Farms
+425109	Famous for its signature crest, the yellow-crested cockatoo is a member of the parrot family and is only found in captivity.
+425110	Narcotics Stashed
+425111	See you at home I guess.
+425112	What's up with the Kit Cars?
+425113	Safe Code?
+425114	Win a game of pool at 3 different locations in a day without losing or quitting.
+425115	[♪ Everybody Have Fun Tonight – Wang Chung ♪]
+425116	A range depicting an encounter with visitors from another world.
+425117	Anime
+425118	~b~Focus ~INPUT_SPECIAL_ABILITY~~b~ to locate the package.
+425119	Nah, nothing really.
+425120	I Have It On Vinyl
+425121	Griffin - Maze Range - Intermediate Challenge
+425122	Found a lab in Rockridge. Right around 9th St and Santiago. Nothing to worry about now.
+425123	Fishing spot for cobias, where unusually large specimens can be found.
+425124	A range based on a gas station with a robbery in progress.
+425125	C0-B8 Fairing
+425126	Yasmani wants a chain stolen. It's in a jewelry store in the Shoreline Market area, but he's not sure which one.
+425127	(Location/Site) Switchback Tower~n~(Personnel)K. Bates~n~~n~Date | Time | Notes~n~~n~June 14 | Storm cleared in the night. Clear now. No response from other towers. Network still down.~n~~n~1900 | SF still gone. Not coming back looks like. Tried everyone again on radio. No response.~n~~n~2000 | Still no response~n~~n~2100 | Radio call from Moreau. Sounded like CN but def not him.~n~~n~2359 | see the gliding man
+425128	Visit Leonida
+425129	@BubbaBoo
+425130	Someone's flying a drone around the swamp near Pelican River. Go check it out.
+425131	Shiny
+425132	You can't carry any more cash. Store some in your stash in your house ~BLIP_STYLE_SAFEHOUSE~
+425133	Saved Eyewear
+425134	East Pelican Valley
+425135	Investigate the Pilot
+425136	Most Common Health State
+425137	Locate Underwater Meteorite
+425138	Dubsta money
+425139	A special red card featuring Brianna Blue, one of the dancers at the Jack of Hearts.
+425140	@EarnPohler47
+425141	@PTT_Pete
+425142	He looks so happy!
+425143	Lampedusa
+425144	Crastenburg Hotel Poolside Bar
+425145	Wait for a message
+425146	Lucia added Jason to the group chat
+425147	@tracey_365
+425148	I know, but it's such a good location. Developers are buying up everything over there! ~BLIP_EMOJI_CRY~
+425149	All gd. Talk tomorrow.
+425150	Not wearing in this style
+425151	COMPLIMENT
+425152	Prisons
+425153	By Sofia Ortiz~n~~n~A Watson Bay teenager has been accused of ignoring any victims of Hurricane Juliana whom he deemed responsible for the freak weather event.~n~~n~Volunteer Timothy Vallant, 18, is alleged to have refused to help rescue anyone over the age of 30 in the hurricane's aftermath. When he rafted to the submerged house of the Cox family, witnesses say Vallant only offered to take Chelsea Cox, 17, to safety, leaving her parents, Marty and Becky Cox clinging to the roof of their property.~n~~n~When asked about his rescue selection process by local police, Vallant remarked: "It's the pre-Millennial's fault – they knew about global heating and had the power to do something but did nothing. Now they're watching a lifetime of greed being washed away and I'm supposed to feel sorry and drag their selfish wet assess out of the rain? And I guess Chelsea was kinda cute."
+425154	Your vehicle was impounded ~1b~ You can try to steal it back from the impound lot.
+425155	NUMPAD 0
+425156	August
+425157	ED Comics~n~$2.95 | #21 October
+425158	'67 Transgressor location
+425159	Plus Parking Lots
+425160	Scrub
+425161	Hook - Advanced
+425162	Just don't fuck it up this time.
+425163	You can now use the ~b~snap gun~b~ to break into locked doors quietly.
+425164	Cal challenged you to catch a permit larger than 20 lbs 2 oz.
+425165	A special red card featuring Braelynn, one of the dancers at NINE1NINE.
+425166	[♪ dramatic music ends ♪]
+425167	Dinka Police Verus
+425168	Land the jump using a ~b~Vapid Marshall~b~
+425169	Give Andy a hand delivering more products for Cellerica.
+425170	Pay 'n' Sprays don't currently service vehicles with ~b~advanced trackers ~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~~b~
+425171	Spent on Food
+425172	K/D Ratio
+425173	Double Hole in One
+425174	Light rain
+425175	~1~/~2~ owned
+425176	... bag
+425177	@UFOSeeking
+425178	Gustavo's Mesa
+425179	[rumbling]
+425180	hey Lu, check BuckMe. I got ur entry fees back!! consider it a ty and sorry all-in-one lol. hope you're good! I'm actually not. I can't stop thinking about the Sticks and it's getting pretty dark over here LOL!!! so yeah, just wanted to give you a heads up that I'm gonna be in rehab for the next little while if you're looking for me. ~BLIP_EMOJI_SHUSH~~BLIP_EMOJI_WINK~
+425181	Smart move, Randy.
+425182	Arrow Gas - Waning Sands
+425183	@MarkeNit
+425184	Buck around and find out. Your final FAMILY SAVINGS goal of $2,000,000 has been unlocked. The future success of your family is in your hands.
+425185	Nine-Banded Armadillo
+425186	A Rockridge apartment complex where San4San control one of the floors to sell cocaine. Drugs and cash are kept on site.
+425187	Hey, I'm over by the building where D wanted to meet. I'll hold up until you get here.
+425188	Digital Raindrops
+425189	Trip complete
+425190	Not much, getting back to the apartment.
+425191	West Royale St - C
+425192	[vomits]
+425193	Custom Shitzu Squalo with a unique, graffiti-inspired finish. Parked outside a Key Lento residence.
+425194	Pro Angler
+425195	Medium Saltwater
+425196	Kordell said to meet him at Ajax Gym.
+425197	Animal Carcass
+425198	Sorry about Rosebud. I'll never forget her no matter how hard I try. I can look into helping out with the chimps.
+425199	Rodgers Ranch - Hunting Range - Beginner Challenge
+425200	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~Based on the level of decay, the style of the boat and its location on a small island in Permit Keys, this appears to be a 1960s-era fishing vessel that has likely sailed from Cuba. Despite high tensions between the United States and its Caribbean neighbor, many young Cubans fled to Vice City during this time, attempting to escape the harsh rule of the country's dictator, Prime Minister Quintana. This wave of immigration introduced vibrant culture, music, language and food to Vice City, as well as dramatically increasing the rates of caffeination, gesticulation, hip movement, shit talk, dominoes and sofrito consumption.
+425201	Sunrise Motel
+425202	@BroskiBrute
+425203	Camilo
+425204	8-Ball
+425205	You can now freely fly drones from this Top Fun van.
+425206	Yasmani's Jewelry Jobs
+425207	TERRENCE JACKSON~n~~n~LOS SANTOS CORKERS~n~AVG | .207~n~HR | 5~n~RBI | 59~n~SB | 0~n~~n~CF 22~n~OFFICIAL PARTNERS OF PBL | STAKS
+425208	STAKS LEGACY~n~COLLECTORS EDITION~n~~n~HALL OF FAME~n~STAKS CERTIFIED AUTOGRAPH ISSUE~n~STAKS CERTIFIED~n~~n~ULYSSES WHITLOCK~n~VICE CITY FLAMINGOS
+425209	You got mushies?
+425210	HAVE YOU SEEN SKUNK APE???~n~LEONIDA COUSIN OF BIGFOOT/SASQUATCH/YETI~n~Native to GRASSRIVERS
+425211	@MaddiLufstick
+425212	A card featuring Gouwan Marcus, a football player for the Vice City Manatees.
+425213	HIGH UP IN THE MOUNTAINS, GENERAL DREK IS BRIEFING THE TOTAL ANNIHILATION RAMPAGE DEATH SQUAD, AKA T.A.R.D.S, ON THEIR TOUGHEST MISSION YET...~n~"T.A.R.D.S! Listen up! This is a special mission of the highest degree..."~n~~n~"My previous attempts at defeating the Special Friends Force have failed. Which is why I've assembled you to defeat them!"~n~~n~"Yes, General. We were built to kill."~n~"There is no enemy too powerful."~n~"We will make simple work of the Special Friends"~n~"We are T.A.R.D.S. We never lose!"
+425214	Yeah, I don't think the digital future is really my thing. Good luck though.
+425215	@PaigeASMR
+425216	Crimson Palms Champagne Bar
+425217	Unbranded Furniture Store
+425218	Large roadside convenience store selling snacks, drinks, and smokes.
+425219	GUYS NAM IS ROCCO. HE DIVES A CYPHER. GNNA BE OUSIDE N NW 6th.
+425220	Joey's '65 Dominator
+425221	@DadBodSquad
+425222	@thatguymark
+425223	Sal's Chino
+425224	[drill clicks]
+425225	© 1997 – 2026. Rockstar Games, Grand Theft Auto, Grand Theft Auto VI, ●, ∑, Vice City, and related logos are trademarks and copyrights of Take-Two Interactive Software, Inc. All other marks and trademarks are the property of their respective owners. All rights reserved.
+425226	I'll see you up there. Heading now.
+425227	Make money to support your stay in Gellhorn while Jason recovers.
+425228	Gloriana key, there's an old ride by the stands.
+425229	Hold ~INPUT_VEH_FLY_THROTTLE_DOWN~ ~INPUT_VEH_FLY_THROTTLE_UP~ to hover down and up.
+425230	Hit Payday Loans Store - Southside
+425231	We'll handle it.
+425232	A special teal card featuring Oskar Wolff, a soccer player for Vice City Club de Fútbol.
+425233	Going back up to our room.
+425234	Remove Grillz (~1$~)
+425235	Clovis Way
+425236	that's no. 2
+425237	Police declare furries extinct
+425238	Use Kenton's boat ~BLIP_BOAT~ to head out to sea.
+425239	Fully repairs your current vehicle.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~
+425240	Catch up with Halifax and make him explain where the statue is.
+425241	Spoke to staff. Turns out these guys just left. Missed our window.
+425242	Jason and Lucia's relationship will change based on your choices, actions, and time spent together. Track it in the ~b~Jason & Lucia~b~ menu in the map via the Pause menu ~INPUT_FRONTEND_PAUSE~ or by holding and releasing ~INPUT_SHOW_SWITCH_CHARACTER~~n~~n~~BLIP_EMOJI_RELATIONSHIP_04~ Hot Together (4/4)~n~~BLIP_EMOJI_RELATIONSHIP_03~ Crazy in Love (3/4)~n~~BLIP_EMOJI_RELATIONSHIP_02~ Not So Hot (2/4)~n~~BLIP_EMOJI_RELATIONSHIP_01~ Running on Empty (1/4)
+425243	Karim mentioned the ~b~Guardia Brothers~b~ store drugs at this boatyard.
+425244	Yeah. He does alright as long as someone else plans everything.
+425245	Retro Maibatsu Boomazoom, worn by heavy use. Discovered behind a thrift store in Port Gellhorn.
+425246	A set of collectible basketball cards picturing the Liberty City Penetrators.
+425247	Spaceship House
+425248	Vetiver Minimarket
+425249	Happy to take it off your hands.
+425250	Dodo, come back. You can't leave the chimps. They have high intelligence, they'll remember that you abandoned them.
+425251	247 Gas - West Kalaga
+425252	Beta Audio
+425253	Marissa
+425254	¡Bienvenidos!
+425255	See u soon!
+425256	Randy's Big Gas Mart
+425257	Hiii me again ~BLIP_EMOJI_BLUSHING~
+425258	@zaksback
+425259	Hey you remember that Sahara driver? She just dropped off a package and said to say thanks. I put it in the wardrobe for you.
+425260	Trixie
+425261	Towns
+425262	Ashely
+425263	Harbor View Ct
+425264	Rusted '74 Declasse Vamos once owned by outlaws Martha and Lyle. Found in an abandoned shed in Bonanza.
+425265	Bayside Construction
+425266	A range depicting a zombie apocalypse. Finish with the highest score possible.
+425267	Longest Score Streak
+425268	You're gonna want to see this deer.
+425269	Let's meet up. Sending you the address, I'm gonna head there soon
+425270	Yo, we got to try something. Let's split up.
+425271	@DigitalBirdsVC
+425272	Deposit All
+425273	Nope. Just waiting for the call.
+425274	AmLoco
+425275	While in water, repeatedly tap or hold ~INPUT_SPRINT~ to swim faster. Hold ~INPUT_DIVE~ to dive or ~INPUT_DIVE_ASCEND~ to surface.~n~~n~~b~Tip:~b~ While underwater, hold ~INPUT_AIM~ to strafe in the water or swim backwards.
+425276	VICTOR MARAVILLA~n~~n~LOS SANTOS CORKERS~n~AVG | .293~n~HR | 11~n~SO | 656~n~RBI | 5~n~~n~P 66~n~OFFICIAL PARTNERS OF PBL | STAKS
+425277	Let's link up!
+425278	ENJOY!! You can keep the unit :))
+425279	Unique, gold-plated machine pistol. Stolen from M7 at a large weed farm near Lake Tallaloko.
+425280	Collect your ~b~Ultimate Edition~b~ '67 Vapid Dominator Buggy from your new Paradise Garage.
+425281	A red base card featuring Flamer, a villain from Right Wing: America's Hero.
+425282	Alright, I know times are hard for everyone and you probably needed my duster for good reason so I'll tell you what, I won't report it stolen if you can pick me up some chemicals. They're discontinued so, I can only get'em at this warehouse
+425283	At the bank. You comin?
+425284	Get out of the ~o~~1~~s~
+425285	Too cute.
+425286	Dennis
+425287	'98 Declasse Burrito
+425288	08/09~n~~n~@RIDEOUTCUSTOMS
+425289	@JumpJackBax
+425290	@RealStripper69
+425291	Racing Challenge - Drag Race
+425292	Kalaga Cycling Trial
+425293	East Watson Bay
+425294	@IntellectGalaxie008
+425295	@thebookofmemers
+425296	Bravado Sojourn
+425297	Montoya Jewelers
+425298	Wet Orange Gradient
+425299	Catalan Key West
+425300	7047 V.C.I.A Building
+425301	Rev
+425302	Do me a favor take it to my lockup beside the Isla Tropical Private club. Code is 7700.
+425303	By Brandon Hughes~n~~n~Lombank customers will shortly have the pleasure of meeting the bank's latest recruit, Lombot. The AI-powered assistant will be able to field questions, provide financial guidance and process transactions.~n~~n~CEO Lawton Matthews stressed that customers would not notice any difference in the levels of service they have come to expect from the bank.~n~~n~"Lombot has been designed to be indistinguishable from a human," said Lawton. "Customers will still be kept waiting for minutes, sometimes hours on end, before Lombot fails to understand their question, transfers them from department to department, and then tries to upsell them on a credit card with triple digit interest rates before cutting them off."~n~~n~Following the spate of bank raids across Leonida, Lombank is facing increasing security and insurance costs, meaning it has had to cut back on staff and will be hoping that Lombot can help recover some of its losses.
+425304	Dealerships
+425305	@mind.goblin.dz
+425306	@gratyb33
+425307	Why'd you leave? Come back. Not funny.

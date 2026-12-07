@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan final_p0350 | 350 dong | id 319675-320024
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0350_ban_dich.tsv
+# --- nhom 0x464d680849abc702 ---
+319675	Slim Fit Long Sleeve Shirt
+319676	Moss Green Paisley
+319677	Old Flying Bravo Sweatshirt
+319678	Worn Bowery 72 Jersey
+319679	Fine Curb Chain
+319680	Heat Track Shorts
+319681	Indigo Checkered
+319682	Light Blue Crochet
+319683	Brown & Black
+319684	White Gold & Sapphire Pavé
+319685	Onyx & Walnut
+319686	Green Acid Wash
+319687	Black & White Text
+319688	White & Black Geometric
+319689	Ivory & Brown Striped Edge
+319690	Silver & Yellow
+319691	Peep Hole Halter Mini Dress
+319692	Black Satin & Silver
+319693	White, Gray & Red
+319694	Shoot First T-Shirt
+319695	Distressed Regular Fit Jeans
+319696	Black Distressed
+319697	Ecru
+319698	Cropped Denim Jacket
+319699	Khaki Digital Camo
+319700	Baddie Zipped Hoodie
+319701	Honey
+319702	Black Embroidered
+319703	Eris Strife 360 Origins
+319704	Gold & Gray
+319705	High Waisted Zip Cargos
+319706	Mustard & Brown Speckled
+319707	Faded Indigo Contrast Collar
+319708	Eris Elite Half Zip Top
+319709	AES Bomber Jacket
+319710	Vintage Track Pants
+319711	Fuchsia Lace
+319712	Deep Red
+319713	Faded Dark Blue
+319714	Vintage Alpha Gas Shirt
+319715	Key Lento Sunset Hoodie
+319716	White & Pink-Blue Geometric
+319717	Clear Orange & Blue
+319718	Gray Pinstripe
+319719	Olive Rhinestone
+319720	Double Back Strap Bikini Top
+319721	Vice City Narcos Jersey
+319722	Los Santos Pounders T-Shirt
+319723	Gladiator Strap Sandals
+319724	Black & White Velvet
+319725	Toffee Canvas
+319726	Santo Capra Swimsuit
+319727	Tank Top & Track Pants
+319728	Anguished Cornhole T-Shirt
+319729	Blue Beach Tile
+319730	Eraso Analog Watch
+319731	White, Green & Pink
+319732	Stain-Effect Vintage T-Shirt
+319733	Orson Keele Crop Top
+319734	Scarlet
+319735	Hunting Shades
+319736	Pißwasser T-Shirt
+319737	Stacha Shorts
+319738	Twin Shells T-Shirt
+319739	Rectangle Aviators
+319740	VC Graphic Cap
+319741	Paint Stained Cutoffs
+319742	Faded Olive
+319743	Pale Chartreuse Glitter
+319744	Gray Olive
+319745	Anna Rex Frayed Jacket
+319746	White & Red Spikes
+319747	Navy Bleach Tie Dye
+319748	Blue Painted Landscape
+319749	Faded Coral
+319750	Keep It A Buck! Cap
+319751	Black Diamanté
+319752	Ocher
+319753	Aimtru Boonie Hat
+319754	Flight Helmet
+319755	Gold & Black Diamond
+319756	Flat Gray Sand Wash
+319757	Brown & White
+319758	247 Big Chug T-Shirt
+319759	Frontier Golf T-Shirt
+319760	White & Turquoise Heel Tab
+319761	Stretch Bandeau
+319762	Russet Viscose
+319763	Heat Zip Neck Sweater
+319764	Shield Aviators
+319765	Deviant Graphic Top
+319766	Top, Shorts & Leggings
+319767	Brown Alligator
+319768	Black Sunset Ombré
+319769	Navy & Royal Blue
+319770	Stained Gray, White & Red
+319771	Leather Sneakers
+319772	Muted Sage
+319773	Tan Leather
+319774	Black Leather & Gray Sole
+319775	Midnight Blue & Muted Blue
+319776	Ivory Crochet
+319777	Browline Shades
+319778	Saute Cap
+319779	New Navy Satin
+319780	Green Paisley
+319781	Ankle Strap Stilettos
+319782	Disheveled Fitted Tank
+319783	Matte Black
+319784	White, Black & Cherry Red
+319785	Burgundy & Faded Maroon Stripe
+319786	Brown, Cinnamon & Yellow
+319787	Black & Yellow
+319788	Baggy Cargo Shorts
+319789	Classic Sneakers
+319790	Light Brown Straw
+319791	Rampageous Graphic T-Shirt
+319792	Light Pink Tropical Print
+319793	Stone
+319794	Aline's Thrift Ensemble
+319795	Small Pendant Choker
+319796	Light Gray Melange & White
+319797	White Resin
+319798	Light Faded Indigo & Silver
+319799	White & Camo Logo
+319800	Bangle Set
+319801	Green Camo
+319802	Ankle Cushion Logger Boots
+319803	Midnight Blue Lace
+319804	Fun Cat Eye Shades
+319805	Clive's Bucket Hat
+319806	De'Luge Resort Shirt
+319807	High Waisted Ripped Jeans
+319808	Black, Orange & Green Geo
+319809	Motorcycle Half Helmet
+319810	Rib Knit Tank & Chinos
+319811	Infoe Long Sleeve Top
+319812	Light Teal & Yellow Mesh
+319813	White, Misty Blue & Gray
+319814	Storm Gray
+319815	Clear & Purple
+319816	Moss & Oxblood Canvas
+319817	Old Fitted Tank
+319818	Gray Melange, Navy & Yellow
+319819	Senator Mask
+319820	Barnett 85 Jersey
+319821	Briggs 49 Jersey
+319822	Eris Origins Regular Tank
+319823	Bronze & Blue
+319824	Neon Orange
+319825	Black & White Suede
+319826	H Strap Sandals
+319827	Quickscope T-Shirt
+319828	Faded Black Heather Melange
+319829	Vice City FM T-Shirt
+319830	Black & Gold Chain Print
+319831	The Chamber High Tops
+319832	Russet Seersucker
+319833	Vice Beach Top
+319834	No Cap, Bro
+319835	Hurricane Crop Top
+319836	Boone Speedway Cap
+319837	Light Faded Indigo
+319838	Distressed Blue
+319839	Ivory & Burgundy
+319840	Eris Elite Track Shorts
+319841	Eris Basics Track Shorts
+319842	Ripley Basic Swimsuit
+319843	Vice City Flamingos T-Shirt
+319844	Used Low Tops
+319845	Short Sleeve Shirt
+319846	Navy Paisley
+319847	Medium Sand Wash
+319848	Lines and Hookers Cap
+319849	Leonida Flamingos T-Shirt
+319850	Regular Fit Patched Jeans
+319851	Cushioned High Tops
+319852	To Hell With Me Tank
+319853	FAILE Crop Top
+319854	Blossom Pink
+319855	Santo Capra Halter Bra Top
+319856	Baggy Board Shorts
+319857	Zkee Bandana
+319858	Henley Top
+319859	Square Scoop Sports Bra
+319860	Satin Nola Speedboat Print
+319861	Liquid Wilson T-Shirt
+319862	Taupe Camo
+319863	Ecru Suede
+319864	Baby Blue & Ocean Blue
+319865	Sandstone & Ocher
+319866	Heat Pullover Hoodie
+319867	Coral Floral
+319868	Platinum & Teal
+319869	Peach Beige
+319870	Pewter Pinstripe
+319871	Light Pink & Black
+319872	Dark Blue & Cinnamon
+319873	Hurricane Cropped Zip Hoodie
+319874	Cross Stitch Denim Cutoffs
+319875	Rainbow Tie Dye
+319876	Blue & White Paisley
+319877	Black Satin & Gold
+319878	Black & Large White Logo
+319879	Rectangle Shades
+319880	Shodi Joggers
+319881	Cowrie Shell Necklace
+319882	Thin Cross Strap Romper
+319883	Backless Halterneck Mini Dress
+319884	Ripped Denim Cutoffs
+319885	Ginger
+319886	Badges Jungle Jacket
+319887	Cream & Denim Heart
+319888	BDC Hazmat Suit
+319889	Seafoam Green Block Print
+319890	Fluffy Slides
+319891	Hollow Earth T-Shirt
+319892	Walnut, Green & Pearl
+319893	Walnut
+319894	Raffia Panama Hat
+319895	Worn Vice City Sweatshirt
+319896	Oversized Linen Shirt
+319897	Black & Gold
+319898	Weathered Eris Strife 90
+319899	Santo Capra Pullover Hoodie
+319900	Black, Red & Yellow
+319901	Double-P 21 Jersey
+319902	Gray Weave & Black
+319903	Slim Fit Tank
+319904	Hurricane Cotton Shorts
+319905	Black & Foil
+319906	Cutout Strappy Maxi Dress
+319907	Storm Gray & White
+319908	Teal Cow Print
+319909	Navy & Orange
+319910	Ghosts & Glory T-Shirt
+319911	Bancroft's Bracelet
+319912	Faded Red & Gold
+319913	Nagasaki Racer Jacket
+319914	Pale Gold & Pink
+319915	Real Dimez Script T-Shirt
+319916	Gray, White & Red
+319917	Hunting Cap
+319918	Red Crepe
+319919	White & Mint
+319920	Black & Orange
+319921	Black Patent
+319922	Neon Green Refractive
+319923	Beige & Black
+319924	MID Mascot T-Shirt
+319925	Faded Black & Gray
+319926	THIS/THAT Swim Shorts
+319927	Hot Pink
+319928	Vice City Narcos Flip Flops
+319929	Woven Straw
+319930	Scarlet & Black Logo
+319931	Studded Wide Leg Jeans
+319932	Yellow & Pink
+319933	Port Red
+319934	Clear Blue & Brown
+319935	Ash Gray & White
+319936	Ivory Viscose
+319937	Blue Ombré
+319938	Camnut Long Sleeve Top
+319939	Gray & Orange
+319940	Fitted Mini Skirt
+319941	Regular Cargo Shorts
+319942	Vintage Tiger T-Shirt
+319943	Basic Slides
+319944	White & Gold Geo Collar
+319945	Gold & Olive
+319946	Stained White & Black
+319947	Stacha Bomber Jacket
+319948	Faded Earthy Camo
+319949	Gray & Red Plaid
+319950	THIS/THAT Zip Neck Sweater
+319951	Eris Basics Sweatshirt
+319952	Earthy Green & Smoky
+319953	Platinum & Blue-Green
+319954	White & Red
+319955	Faded Flamingos T-Shirt
+319956	White & Dark Green Heel Tab
+319957	Black Heather Melange
+319958	Cool Blue & Magenta
+319959	Dark Slate Tropical Print
+319960	Slinger Cutoffs
+319961	247 Big Chug Tank
+319962	Black Monogrammed Twill
+319963	Edgy Cat Eye Shades
+319964	Icy Blue Satin
+319965	Rod's Racing Cap
+319966	Tortoiseshell & Yellow
+319967	White Leather
+319968	Shooting Glasses
+319969	Brown & White Snakeskin
+319970	Vintage Ripley Hoodie
+319971	Lightweight Windbreaker
+319972	White & Yellow
+319973	Eris Origins Half Zip Top
+319974	Shodi Pullover Hoodie
+319975	Cream Woven
+319976	White & Black
+319977	Thrillbilly Life Bikini Top
+319978	Cranberry
+319979	Key Lento Palms Tank
+319980	Slate, Brown & White
+319981	Tangerine
+319982	Light Multi Stripe
+319983	Pale Gray
+319984	Love Is Love
+319985	White & Red Color Block
+319986	Warm Taupe
+319987	Burnt Orange
+319988	Snakeskin & Black
+319989	Thick Strap Tank
+319990	Hinterland Gilet
+319991	Distressed Faded Black
+319992	Fishing Shades
+319993	Light Gold, Blue & Red
+319994	Twisted Strap Stilettos
+319995	Seafoam Sharks
+319996	PG Fire Service Cap
+319997	Windbreaker Jacket & Shorts
+319998	Black Leather & Gold
+319999	Female
+320000	Gray & Pink-Orange Ombré
+320001	Heavy Cuban Link Bracelet
+320002	Cedar Suede
+320003	Yellow Topaz
+320004	Gold & Clear
+320005	Médaillon Tank
+320006	Black Raffia
+320007	Eris Origins Classic Sneakers
+320008	White, Warning! Big Booty
+320009	Braided Leather Bracelet
+320010	Pißtol Pack'n Graphic T-Shirt
+320011	White & Black Outline
+320012	Faded White
+320013	Orange Paisley
+320014	Almond & Lime
+320015	Monochrome
+320016	Black & White Ornate
+320017	Ahol Shorts
+320018	Faded Black
+320019	Crew Neck Tank
+320020	Dr Froogal Ensemble
+320021	Gray Mesh Reflective
+320022	Vapid Dominator Tank
+320023	Off-White, Beige & Red
+320024	Black & White Stripes

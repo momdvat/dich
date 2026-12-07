@@ -1,0 +1,292 @@
+# GTA6 VIET HOA | phan story_p0324 | 288 dong | id 105229-105516
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 288 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0324_ban_dich.tsv
+# --- nhom 0x6fe2156db30d2929 ---
+105229	I truly believe this is going to be an incredible addition to your collection.
+105230	Oh God, please tell me you're not with him.
+105231	Jay, I thought we packed everything?
+105232	~sl:0:3.22~Alright then, congratulations. You guys are all set.~sl:0~Get out there and reintroduce yourselves to VC.
+105233	Think you can keep up?
+105234	Really? We just left the dealership.
+105235	Nah, I'll check it out later. Thanks though.
+105236	Oh, yeah, all cause I'm the man.
+105237	You can try!
+105238	~sl:0:4.29~Alright, chat, I'm at the dealership, Status Auto Imports,~sl:0:2.02~you know, somethin' slight, not too much.~sl:0:1.12~You know what I'm sayin'?
+105239	Ooh, congratulations! We'll keep these out front, Mr. Walker.
+105240	Couple days, I'll get the car back! We're good!
+105241	I lose you already?
+105242	I'm looking at all the buttons and shit!
+105243	~sl:0:2.35~Sorry, I only do private appointments.~sl:0:2.47~But, uh, if you go to the front desk and talk to Jenna...~sl:0~She'll-she'll hook you guys up.
+105244	Gimme a few weeks to get used to the car,
+105245	You happy? 'Cause they called the cops.
+105246	~sl:0:2.58~There's 24/7 valet, so whenever you need your car,~sl:0.1~just give me a shout, I'll have them bring it around.
+105247	No fair! I'm in a tank!
+105248	Nah, just warmin' up.
+105249	We goin' in?
+105250	Oh, congratulations! We'll keep these out front for you, Mrs. Walker.
+105251	Jeez, you're bangin' it up already?
+105252	You even look at 'em, Jay?
+105253	~sl:0:5.46~The Carbonizzare? Aww, just a beautiful car with a beautiful spec.~sl:0.15~I mean look at this thing, baby. It is Grotti at its finest.
+105254	~sl:0:2.42~And that right there, my friend, that is your Canis Kamacho,~sl:0~military styling, but with a supreme luxury feel.
+105255	Babe, c'mon. I wanna see these.
+105256	You can handle that, then we can link up.
+105257	~sl:0:2.6~So, we got every toy you can think of.~sl:0:3.2~Tuners, cruisers... the ones everybody's rappin' about,~sl:0:1.88~the ones that'll have people stopping you like,~sl:0.16:2.14~"hey, man, what do you do for a living?".
+105258	Excuses, excuses.
+105259	Hey, Lu, I'm at the dealership. You around to look at those cars?
+105260	~sl:0:0.54~Yeah...~sl:0.75:3.22~Can y'all imagine me rolling up to a party with like,~sl:0~three bad bitches and like, thirty bottles in the trunk?
+105261	You seen the size of this thing? I don't think it's fitting anywhere.
+105262	Hey, what about the cars?
+105263	You're killin' me, Jay.
+105264	~sl:0:1.62~Then why'd you ask for three of 'em?~sl:0.21:2.17~You want me to get you another expensive car~sl:0~for you to complain about and leave in the garage?
+105265	~sl:0:3.26~See. She know it, I know it...~sl:0.08~the only person who still want me to have a care in the world is you...
+105266	They're gonna throw us out, Lu.
+105267	~tone~ [mocking laugh] ~tone~
+105268	Sorry, this one's mine.
+105269	Oh, yeah? Here I come.
+105270	Yeah, well, new car, you know. I was holding back.
+105271	Let's just look at these first.
+105272	~sl:0.5~Thanks, man.
+105273	Congrats. You pulled the trigger?
+105274	Hey. Showroom's over here.
+105275	Sounds like you got a good deal.
+105276	Yeah, like these cops can keep up with you, now. I'll meet you back at the Y, okay?
+105277	Okay, have a great day, here whenever you need me.
+105278	How's it feel, Jay?
+105279	I just wanted to let you know of a few extra services we have here.
+105280	Hit me on the speakerphone, sucker!
+105281	'Ey, look man, y'all grown, y'all can handle your own business.
+105282	Alright, take a look, go crazy. I'll, uh, be here if you have any questions.
+105283	This thing's not built for speed, you know.
+105284	We can look around later, let's go.
+105285	Look at all that! Huh? Are you kidding me?
+105286	~sl:0:3.16~Next, we'll take you down to the Baller, baby!~sl:0:3.9~Looks good in pictures and even better in person! Whew, look at her.~sl:0.4~If you know, you know, type shit, hm?
+105287	Shit, that was bad, Jay. Look at the car.
+105288	I still got time!
+105289	Jay, he's goin' that way.
+105290	Ah, you wouldn't get it. This is some 'if you know, you know' type shit.
+105291	Holy shit, you alright, Lu?
+105292	Hey nobody said this thing was fast.
+105293	~sl:0:1.54~Alright, alright, will you relax?~sl:0~Calm down, look, you're embarrassing yourself in front of the customers, here...
+105294	Alright, let's find her sales rep.
+105295	Oh shit, chat, did she eat?
+105296	Sometimes.
+105297	Give it up already, Jay!
+105298	~sl:0.37:1.5~Are you, like, a fan of mine?~sl:0~Okay, me too, but, but uh, I'm streaming right now, so... yeah.
+105299	Oh, yeah, this one's comin' home.
+105300	C'mon, Lu, I wanna drive this thing.
+105301	~sl:1.04:3.45~It would be hard to find someone who's not impressed by this car.~sl:0.37~Am I right?
+105302	then I want a rematch.~n~~m~Mm-hmm.
+105303	Now, why would you do that?
+105304	What gave us away?
+105305	I mean, it's not really my thing, you know what I'm sayin'?
+105306	Really? Give 'em a chance, bro.
+105307	~sl:0:2.21~You'll be very comfortable no matter where you take them.
+105308	Okay, outta the way, slowpoke.
+105309	Come look at these, Lu.
+105310	Oh, are you looking for Rob? He's over there.
+105311	Hey, hey! Excuse me! That section's by appointment only, you can uh...
+105312	~tone~ [whistles] ~tone~This thing's a beast.
+105313	You're not racing anybody in that tank, Lu.
+105314	Sure thing. I'll let Mr. Walker know to join you. Welcome to the Y.
+105315	Can you get rid of it?
+105316	This is gettin sad, Jay.
+105317	What do you think? Want to head over there now?
+105318	Alright. Let's see what they got for us.
+105319	Uh, duh? Let's do it.
+105320	Dassit, I'm here! Damn, Jay, not even close.
+105321	He's trying to show us these.
+105322	Hey, I lose you?
+105323	You wanna do this later?
+105324	You're holdin' me back here, Lu.
+105325	Don't worry, you still got options.
+105326	This not our stuff!
+105327	Hear that? They picked some out for us.
+105328	~sl:0:2.35~Okay, I can see you're busy, so I'll make this quick.~sl:0.54:1.41~I just wanted to let you know,~sl:0~that we have a few extra services here you might like.
+105329	Oh, uh, yeah... a lot, actually.
+105330	I don't like to brag, but, you know...
+105331	Oh, it's so on.
+105332	~sl:0:2.35~Sorry, bro, I only do private appointments.~sl:0:2.48~But, uh, if you go to the front desk and talk to Jenna.~sl:0~She'll-she'll hook you guys up.
+105333	Okay, you see a sales rep?
+105334	Uh-huh. Sale's a sale, my guy.
+105335	Don't tell me you scratched it. Already?
+105336	Wow. okay.
+105337	Alright, there's the Y... Unless you took a shortcut, I think this race is over.
+105338	Better let me drive that.
+105339	You good? 'Cause the car's fucked.
+105340	Just when you thought you pulled it off.
+105341	You watching me, or the road?
+105342	Oh, please I got it.
+105343	Hey, he's taking us to see the cars.
+105344	Hey. We're here for a free car.
+105345	You happy? 'Cause we're not getting shit, now.
+105346	This place better than Boobie crib, though.
+105347	Should'a done his research, right?
+105348	Ah, there you are, Mrs. Walker. Do you have a minute?
+105349	Does it look like it?
+105350	Hey! Way too soon for that shit.
+105351	~sl:3.71:3.77~That, uh, that is impressive, sir.~sl:2~Are you happy with the car?
+105352	Uh-oh, I know that look.
+105353	Oh, give it a rest, Jay.
+105354	~sl:0:2.21~Go talk to Jenna at the front desk and she'll hook you up.~sl:0.05~If you guys are interested.
+105355	Settle down, hot shot.
+105356	Okay, nosy... move around.
+105357	You sure? Valentina sent us.
+105358	Go for it, I'm still thinking.
+105359	You hittin' the drive-thru, Jay?
+105360	Not for long.
+105361	Think this is the one.
+105362	Got any questions? Guy's right there.
+105363	Hey, think we're supposed to follow him.
+105364	~sl:0:3.72~I dunno, Jay, might wanna head back to the dealership if I was you.
+105365	~sl:0:2.82~Seriously? Excuse you...
+105366	So that's how it is, huh? Okay, race you back to the Y.
+105367	Shh. You ain't getting into my head.
+105368	Should tell the salesman we're here.
+105369	~sl:0:1.5~Take some time to think it over,~sl:0.09:3.3~but just imagine yourselves cruising down Ocean Beach~sl:0:1.9~without a care in the world.~sl:0.08~Listening to some great music, living your best life.
+105370	You goin' first?
+105371	Val's gonna kill us.
+105372	Couldn't get through one ride?
+105373	These might be yours?
+105374	We can't have that. You know what I'm saying? Don't worry about it.
+105375	~sl:0:3.72~And last, but not least... ~tone~ [trilling] ~tone~the Carbonizzare!~sl:0.57~Really great design, plus the handling is just outta this fuckin' world.
+105376	I don't know what hotel you're drivin' to, but I'm about to be at the Y.
+105377	Eh, no promises.
+105378	Babe, c'mon, let's go with him.
+105379	You guys, you do repairs here, right?~n~~m~Oh, yeah. Def.
+105380	'Ey, that's FeetSucker with the Tier three! Love you, twin!
+105381	Nah, I'm just lettin' y'all know. This?
+105382	He threw it up, all I had to do was dunk.
+105383	Nice, bro. You'll be broke in no time.
+105384	Oh, yes. Opposites attract, right?
+105385	Who you talking to?
+105386	Loser buys drinks at the pool?
+105387	Hey, sorry. Do you guys do repairs, here?~n~~m~Oh, yeah. Def.
+105388	Are you Rob? Valentina sent us here to pick us some cars.
+105389	Congrats, brother!
+105390	Damn. Maybe we could return it?
+105391	Hey, hey. Did you wanna look at those cars? I just got to the dealership.
+105392	Don't try this at home.
+105393	Dealership's gonna lock us out, Jay.
+105394	~sl:0:2.99~Ah, the Walkers! You enjoy the cabana?~sl:0.53~How's everything going?
+105395	Ooh, oh, oh, you gotta see this video.
+105396	We'll check out the show floor later.
+105397	Oh. Really?
+105398	There go your two reasons.
+105399	It's about time for us to get into a few of the clubs, fo' sho'!
+105400	Dassit, baby! I knew I had that shit.
+105401	Bitch, you jus' jealous.
+105402	Okay you ready? I gotta let this baby loose.
+105403	I didn't, just gotta warm up to it.
+105404	Maybe you should've went with something else.
+105405	Change of plans, Jay. Just lose the cops and meet me back at the hotel.
+105406	~sl:0:2.88~You saw that, right? That's how you buy a car.~sl:0.87~Go get yours, pimpin'.
+105407	You say goodbye to your money?
+105408	~sl:0.61:3.81~Seriously, seriously, look, it is one thing if you're not gonna sell the cars,~sl:0~but they can't just straight up disappear!
+105409	Alright, let's party.
+105410	Hey, is Rob here?
+105411	I'm here to help. Welcome to the Y!
+105412	C'mon, I wanna know what you think.
+105413	~sl:0:5.08~Oh, Valentina? Oh, you're the couple, right? Yes! Jason and Lucia.~sl:0.31~I'm so glad you guys are here, alright, great!
+105414	Watch the truck! Just bang a right up here.
+105415	Car's brand new, Lu!
+105416	You trying to screw this up?
+105417	Just lemme know when you're ready.~n~~m~Mm-hmm.
+105418	Not too worried about it.
+105419	Whew, I'm smoking you, Lu.
+105420	I see how it is. In that case, race you back to the Y?
+105421	He laid it up, all I had to do was dunk.
+105422	I wanna go see the cars, Jay, come on.
+105423	Go ahead. I'm with you.
+105424	~sl:0:1.28~Oh, hey there, Mrs. Walker!~sl:0.44~How're you liking your stay so far?
+105425	~sl:0:0.87~Ugh.~sl:2.56~Uh... I know you ain't raising your voice at me in these people's car dealership like that.
+105426	Get in there, bro, take a closer look.
+105427	Okay, babe. Homestretch.
+105428	You ready? Time to let 'em rip.
+105429	Wanna call dibs on any?
+105430	Hey chat, suck my dick!
+105431	~sl:0:3.15~Oh, Valentina? Right, right, right, yeah, yeah. The couple.~sl:0~It was Lucia and your name is Jason? Is that right?
+105432	Okay. I see how it is.
+105433	Why? I'm winning!
+105434	Uh-oh. I know that look.
+105435	Cool, thanks. Let's do it.
+105436	Would'a picked your car, if I was going for that.
+105437	I'mma hit you up and we gon' work it out.
+105438	Of course. Welcome to the Y.
+105439	Hey, I'mma show you how to get a deal, just, uh, gimme some space.
+105440	Now I know how you get up under that.
+105441	I know that look.
+105442	Get on the freeway.
+105443	You get commission for that?
+105444	Hey, congrats on the sale.
+105445	~sl:0:1.77~Great, great. It's expensive, right?~sl:0:1.95~Young women these days dry up like the desert~sl:0~if you show up in a car that costs less than a four-bedroom home.
+105446	Ever heard of an underdog?
+105447	~sl:0:1.7~I'm not usually a feet guy,~sl:0:3.23~but she sent me this clip of her peeling a banana with her toes,~sl:0~and my banana just about busts out of its peel every time I see it...
+105448	Would'a picked your car if I was going for that.
+105449	I just came to drop it off,
+105450	~sl:0.77~Exactly. Lemme go tell that lady you came to your senses.
+105451	What, you too good for these?
+105452	Get your ass back here, Jay, we gotta pick up these cars.
+105453	~sl:0:4.36~Well, guess what? You are in good hands, just follow me, I got you.~sl:0.34~I'm Rob, by the way.
+105454	That car deserves better.
+105455	So much for a free car, Jay. Now we gotta go.
+105456	If you can't spot their ding-dongs in a lineup, you don't know dick!
+105457	Urgh, I don't know. You go first.
+105458	Text me your room service order!~tone~ [laughs] ~tone~
+105459	Alright, let's make moves.
+105460	You as dumb as your boyfriend?
+105461	Oh, yes. Like a rom-com.
+105462	You talkin' shit about our place, D?
+105463	Sorry, want me to let you win?
+105464	Or you can wait until later, no problem...
+105465	Come on, Lu, already?
+105466	~sl:0:1.57~Okay, this is pointless...
+105467	Oh, sorry, did you need something?
+105468	Alright, watch this.
+105469	Hey, man. Think it's time to go see these cars. You said you'd organize a ride there, right?
+105470	Ah-ah-ah, we just got these.
+105471	Oof. Gonna be close.
+105472	Look, I'm about to head into another meeting right now, but, uh...
+105473	What's up, Lucia? You good?
+105474	How 'bout this one?
+105475	Aww, you a little butthurt, Jay?
+105476	I hope you're smarter than him.
+105477	Like I'm back in the army.
+105478	I wanna look at these, Jay.
+105479	I'll take the lead, thanks.
+105480	Doesn't exactly fit in around here, like, literally.
+105481	Hey, these are private images, alright? All for me...
+105482	~sl:0:2.18~Well, what I was saying before,~sl:0:4.63~was that this model packs a lot of power in a very sleek frame.~sl:0~So, you really can't go wrong here.
+105483	Man, back up. You're gonna ruin this for me.
+105484	You just got bent over, bro.
+105485	Appreciate it, guys.
+105486	I know, big decision, even if it is free.
+105487	~tone~[laughs] ~tone~Think you can keep up?
+105488	He is not my man.
+105489	Get in there, girl, take a closer look.
+105490	He is not my boyfriend.
+105491	Where'd you go, Jay?
+105492	Just meet in the pool when you get there, babe!
+105493	~sl:0:3.06~They're cool people, lots of great cars.~sl:0.02:4.59~Our guests usually rent from them for a day or two... sometimes even a week.~sl:0.29~Really, it's whatever you need.
+105494	Trust me, mami. You're gonna wanna see these.
+105495	~sl:0:3.93~So look, I take the car out, okay, people see me in the car,~sl:0.33~and then they say, where'd I get the car? You know what I do?
+105496	Just grab a sales guy or something, Jay.
+105497	Keep it up and they're not gonna let us in, Lu.
+105498	Hi, someone will be with you shortly...
+105499	Alright then, congratulations. You guys are all set. Get out there and introduce yourselves to VC.
+105500	Sorry, I'm with a client.
+105501	~sl:0:0.64~Ugh.~sl:4.86~Ye- 'cause they too damn big!
+105502	No promises.
+105503	Held an event one time, had to hand print their logo
+105504	Oh, you don't want a free car anymore?
+105505	Can't blame the car this time, Lu.
+105506	Nice, great choice.
+105507	What, Joe?
+105508	No, I'm serious. Here, let me show you this thing...
+105509	Oh, yeah, that's what happens when you're the man.
+105510	~sl:0:2.95~Alright, so first up, we got the Comet S2 '20.~sl:0~Good center of gravity, you know, tighter handling. All that.
+105511	I'm good for now, thanks.
+105512	Comin' up on the Y!
+105513	I mean, the song's been done viral now, right?
+105514	It match my hair.
+105515	Get rid of it!
+105516	~sl:0:1.48~I got you, bro. Right here.~sl:6.33~You're gonna fucking love this car.

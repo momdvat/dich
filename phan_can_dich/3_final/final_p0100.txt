@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0100 | 350 dong | id 237205-237557
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0100_ban_dich.tsv
+# --- nhom 0xd0133958cc67ead9 ---
+237205	You can't lose me! Why even try?
+237206	Did I just hear verbal harassment of a Law Enforcement Officer out of you?
+237207	Good, thank you. Now don't move.
+237208	Drop the weapon immediately.
+237209	Drop the fucking weapon! Drop it!
+237210	Okay. This is a crime scene now so it's time for you to go.
+237211	Got vis on him!
+237212	You can't be here, do you understand?
+237213	Sir, you know you can't stay here. Come on.
+237214	Stop the vehicle now.
+237215	Hey! You are not permitted there!
+237216	Be quiet!
+237217	Police! I got you all! You're all suspects!
+237218	Come on, off the scooter.
+237219	Stop! Police!
+237220	I'm gonna need you to step back.
+237221	This is such a stupid thing to go to jail for.
+237222	Huh, passed. Maybe you're just like this all the time.
+237223	695, bringing in some real dirtbags, dispatch.
+237224	Oh, hey! There!
+237225	You are wasting public time and resources. Move along.
+237226	Got vis on her!
+237227	UGH – LOST VISUAL!
+237228	695 on the scene also.
+237229	Hey! Move the vehicle!
+237230	695 on scene!
+237231	Eyes up! Could be anywhere!
+237232	Move along. Could be toxic gas or something.
+237233	Control the area!
+237234	Put the weapon on the ground. Now.
+237235	Who has eyes on?!
+237236	Dispatch, I need a physical description of the perp's vehicle.
+237237	You need to step aside for me.
+237238	Bringing in a good one, dispatch.
+237239	Don't move! I'm not telling you again!
+237240	Hey, what's this now?
+237241	Dispatch, we got an odd duck... but it might be our duck.
+237242	Hey! When an officer talks, you listen.
+237243	You need to stop and you need to leave! Now!
+237244	Ma'am, anything you wanna tell me?
+237245	Sir, you're gonna need to tell me what's been going on.
+237246	I lost eyes on her!
+237247	Perp confirmed! Send back up! Now!
+237248	You're free to go. But take this as a warning that I'm always watching.
+237249	I'll let you off with a warning. Be better.
+237250	Stay alert! Suspect is out here!
+237251	695, we need SWAT ASAP!
+237252	Look alive, people! Look alive!
+237253	They've got a weapon!
+237254	We need police backup at this location!
+237255	695, on the scene!
+237256	I recommend you act like an adult.
+237257	Are you happy? Ugh!
+237258	Cancel that, dispatch. Not a match.
+237259	Okay, guess that's over...
+237260	Suspect's is running.
+237261	I don't have visuals!
+237262	You understand I'll be taking action if you don't stop.
+237263	Okay, you're not worth the citation. But don't make it a habit.
+237264	We gotta do our job, just go, alright?
+237265	You're lucky I'm on duty.
+237266	Oh, you screwed up bad!
+237267	Hold on, this area is off limits
+237268	695, eyes on suspect! I need back up!
+237269	Now you're gonna get it!
+237270	Come on, move! Let's go!
+237271	Taking a shot at their tires!
+237272	695, I have possible eyes on a known suspect.
+237273	Keep pushing in.
+237274	Unfortunately I can't help with that.
+237275	Keep showing those hands.
+237276	They took the cargo!
+237277	Police? We need some support over at TSS. Someone's causing problems here.
+237278	Okay, get it out of your system.
+237279	I ordered you to stop!
+237280	Hey! You can't be here! Turn around.
+237281	I'm pinned! I'm fucking pinned! What do I do?
+237282	Come on! Dispatch, I've lost visual.
+237283	Please move back!
+237284	We're asking you nicely, okay? So, comply.
+237285	Get off the bike now.
+237286	695 on arrival.
+237287	We got one more!
+237288	Have eyes on suspects!
+237289	Was that a little wobble I saw?
+237290	Keep walking. Keep walking. You heard me.
+237291	This is your last warning! Move!
+237292	Stop or we will use force!
+237293	I'm gonna take out their tires!
+237294	They aren't going to stop!
+237295	Hey! No, wait!
+237296	On scene, tracking this guy down.
+237297	Hey, c'mon, you and me, we gotta chat.
+237298	Ah! I knew I'd find you!
+237299	Good, good. I don't wanna see you move, okay?
+237300	You even think about using that weapon and I'll be all over you.
+237301	I will protect myself!
+237302	Right. Now you stay right fucking there.
+237303	Flash incoming!
+237304	My God, we've got a major car wreck here. Will likely need EMS and tow trucks.
+237305	Hey. I'm gonna need you to tell me what's going on here.
+237306	Okay, all clear, thanks for cooperating.
+237307	Okay you can stop.
+237308	695, suspects have been lost, moving to search
+237309	I-I'm... I can't move! I need backup!
+237310	No vis on the subject.
+237311	I need everyone to clear out! The area may not be safe!
+237312	Come on, they can't be far!
+237313	Cancel that, dispatch, it's not our suspect.
+237314	Just show me your hands.
+237315	Hey! That way!
+237316	Stop or I shoot!
+237317	Perp's armed. Stay alert.
+237318	Oh grow up.
+237319	Leave. I'm not telling you again.
+237320	Don't stop till we find this guy.
+237321	Hey, I'm too busy to deal with this. You should holster that though. I better not get called back here.
+237322	Comply or I will use the stun gun.
+237323	Yeah, just don't let it happen again.
+237324	You can't be here! Leave!
+237325	Sorry, we've got a situation here.
+237326	Suspect in vehicle! Repeat, suspect in vehicle!
+237327	Dispatch, we lost visuals. But don't worry, we'll find 'em.
+237328	Okay. Okay. Don't you move.
+237329	Get out! Get out, now!
+237330	Down! Keep the gun down!
+237331	Perp's in a car! They're in a car!
+237332	You need to follow my instructions exactly. Walk in a straight line, one foot in front of the other, then turn around and come back doing the same. Do it right, and I might go easy on you.
+237333	I'm just about ready to call the police.
+237334	Hey! I got your plates! I will track you down!
+237335	Dispatch, we're under fire! I don't have vis on the shooter!
+237336	Now! Fucking now!
+237337	Go right now! I won't ask again!
+237338	Have a safe day.
+237339	Yeah, okay, very funny.
+237340	Hands in the fucking air!
+237341	Stay still. Stay still!
+237342	I will confiscate your phone if you don't cease and desist.
+237343	Drop the gun. I'm not telling you again.
+237344	Stop, or you're getting shocked!
+237345	You are clearly being evasive with my questioning.
+237346	No, you're out!
+237347	Hey, watch your corners! Look alive!
+237348	695 requesting immediate backup!
+237349	Moving to search for our suspects, dispatch. No visual on them at the moment.
+237350	Just stay still. We'll talk it out at the station.
+237351	Pathetic. Take that outside!
+237352	Gonna need you to back it up.
+237353	Hey! No civilians! Leave.
+237354	You want to get shocked?
+237355	Hands! I need hands!
+237356	Dispatch, reporting more wounded!
+237357	Yeah sure...
+237358	Hey I told you not to come back here! That's it, you're coming with me.
+237359	Attempted robbery! Get ready!
+237360	You're welcome. It's what I do.
+237361	Hey. What are you doing? Hiding from something?
+237362	Dispatch, I've got another crime scene at my location.
+237363	Let's keep an eye on that one.
+237364	Hey dispatch, we might have a tail...
+237365	No! Get down from there now!
+237366	Okay. I'm gonna let you go with a warning. But I'll remember you.
+237367	Suspects are approaching!
+237368	Leave now, or I gotta get the cops to handle you.
+237369	What'd we say? Drop it!
+237370	Better safe than sorry. I'm sure you'd agree.
+237371	I'm going to check for anything illicit. But you can fess up and save us all some time if you'd like.
+237372	You! Hey! Stay right there!
+237373	Dispatch, reporting a casualty on scene. Anyone ID 'em?
+237374	Stay right there. Got it?
+237375	Don't move! Police!
+237376	Hey, requesting backup.
+237377	You need to look where you're going!
+237378	You! Hey! Come over here, I wanna talk to you.
+237379	Hey! Hey! That's a fucking misdemeanor!
+237380	Okay raise one leg for me, and keep your hands by your sides. I'll tell you when you can put your leg back down.
+237381	Reporting a traffic incident. No major injuries.
+237382	Hey! Move up!
+237383	Police! Show me your hands now!
+237384	One second- You are interfering with an officer performing her duties!
+237385	Hey! Drop the weapon now!
+237386	If you have nothing in here, then you have nothing to worry about, right?
+237387	Shut the area down! Don't let 'em out!
+237388	Stop! I won't tell you again!
+237389	Shut your goddamn mouth.
+237390	I'll be watching you...
+237391	I need you out of the vehicle.
+237392	This is what happens when you break the rules.
+237393	You're out of chances. Drop the weapon!
+237394	Move up! Move!
+237395	Hey! This vehicle can't be here!
+237396	Okay, see you later then...
+237397	Sorry I don't know.
+237398	Brave of you to show your face again.
+237399	He might try something. Careful!
+237400	695, subject is fleeing on foot!
+237401	You can't go in there!
+237402	Not right now, I'm on call.
+237403	What was that? Say it again.
+237404	You guys see anything suspicious happen here? You're required to tell me if you did.
+237405	Blow into this for me.
+237406	Drop the fucking knife!
+237407	Shit! We got an officer down!
+237408	695, ready!
+237409	Suspect coming out now!
+237410	Stop! Back it up!
+237411	Clear out! Everyone clear out!
+237412	Watch him! He's armed!
+237413	Officer down. Repeat, officer down. An officer has been killed.
+237414	Funny. Too bad for you that was disorderly conduct and now I need to arrest you.
+237415	Freeze! Hold still!
+237416	Confirming injured on scene. Let's get EMS here ASAP.
+237417	These deadbeats can't have outsmarted us.
+237418	You respond when an officer is talking to you!
+237419	What happened to respecting the badge? I mean...
+237420	Everyone clear the area right now!
+237421	Show us your hands!
+237422	Here's what going to happen! You're all going to come out with your hands up!
+237423	I'm writing you a ticket, understood?
+237424	That kind of disrespect is a sign of substandard intelligence.
+237425	Searching for suspect! Stand by...
+237426	You got a problem with firefighters?
+237427	Stop! Last chance! Stop or you're dead.
+237428	One more! Yeah!
+237429	Confirmed suspect's ID, moving in now.
+237430	How did you guys lose 'em?
+237431	Stop fleeing! You have to stop!
+237432	Alright, I've done all I can. 695 wrapping up here.
+237433	Wha... Suspect's fleeing on foot!
+237434	Stop! Hey! Stop, stop, stop, stop!
+237435	Can't move the truck! We're just sitting here!
+237436	Police! Exit now with your hands up!
+237437	Doors are breached!
+237438	Hey, keep moving.
+237439	Dispatch, I think I see our perp!
+237440	Who is this guy?
+237441	Easy... I'm going to need you to come with me.
+237442	Everyone needs to clear the area.
+237443	Could be better. Focus.
+237444	Hey... hey! We're not doing this today. C'mon, I'm taking you in.
+237445	Dispatch, 695... pausing pursuit... need a second here...
+237446	What are you doing? Get out of there!
+237447	You're running out of chances! Come out or we will be forced to escalate!
+237448	Good job, you can put your leg down now.
+237449	You need to watch your mouth. Walk away.
+237450	Thought so, vehicle confirmed. 695 moving in.
+237451	Hey, I got something! I think.
+237452	Following me is harassment of a law enforcement officer. Do you want to get arrested?
+237453	That's it. Show me those hands!
+237454	You! Hey! Police!
+237455	Hey! Stop, what are you doing?
+237456	Suspect just got on the train!
+237457	I can't get to 'em from here!
+237458	Eyes on the exits!
+237459	Let's go. You're done driving.
+237460	Drop it! Be smart about this!
+237461	You people never listen!
+237462	Confirmed. These are our suspects, dispatch.
+237463	Confirming it's them! Going in!
+237464	Suspect just got on a bicycle!
+237465	Hey, you there! You're coming with me!
+237466	Comply! Do not resist!
+237467	695, requesting air support ASAP!
+237468	Dispatch, can I get some police backup at TSS?
+237469	Hey! You almost hit a cop!
+237470	So why are you hiding your identity with that mask?
+237471	Sorry, this doesn't seem important.
+237472	695, I have possible eyes on a vehicle of interest.
+237473	Oh God, you're going away for a very long time!
+237474	Stop your vehicle now
+237475	Shots fired, we have shots fired!
+237476	Stop or you will be stopped!
+237477	Get out the way now!
+237478	695, perp's long gone. Permission to call it?
+237479	Dispatch, they're gone again...
+237480	Hey! Hey! I'm surrendering, okay? Are you fucking proud of yourself?
+237481	Hey, stop the vehicle!
+237482	Wha... not this again! Stop!
+237483	Yeah, sure, not a problem.
+237484	Look alive! Perp's switched vehicles!
+237485	Hey! Perp's loaded, use your head.
+237486	Standby, I think I have something...
+237487	Clear air! Suspect is aggressive and dangerous!
+237488	You need to holster your gun.
+237489	Final warning! We will use force if you don't comply!
+237490	Stop. We're done here. Keep it moving.
+237491	Yeah, don't do something you're gonna regret.
+237492	Surrender! Come out with your hands up!
+237493	Searching. We'll find her!
+237494	Lock this building down!
+237495	Hey, look... you don't want this, and I'm on overtime anyway. This could have never happened...
+237496	695, where's backup? I'm a sitting fucking duck here!
+237497	Hope this teaches you a lesson. Maybe frame it.
+237498	Let's clean it up!
+237499	I don't trust 'em! Eyes up!
+237500	Anyone got eyes on him?
+237501	Do, uh, you need something else?
+237502	Dammit!! Dispatch, the truck has been hijacked!
+237503	Ma'am, you are not permitted in this area, keep moving.
+237504	Hey! This isn't a fucking playground! Cut that out.
+237505	Perp spotted!
+237506	We've got multiple casualties. Repeat, multiple bodies on scene.
+237507	Uhh... Yes?
+237508	I can't believe we're still looking. This is fucking unacceptable.
+237509	Stop running before I give you something to run from.
+237510	Yes, I agree.
+237511	695, got possible eyes on our suspect here!
+237512	Suspect has a knife! Watch it!
+237513	695 inbound to location.
+237514	I'm just doing my job. And I'm doing it really well, by the way.
+237515	Stop! Get out of here!
+237516	Hey, face me. C'mon.
+237517	Give me those hands. Good. Good.
+237518	She can't run forever. Come on!
+237519	There should be backup! Dispatch, the fuck is going on?
+237520	You need to move! Police business!
+237521	Dispatch, some asshole just took the truck!
+# --- nhom 0x430b9a19361dd1b8 ---
+237522	Suite
+237523	Leave
+237524	Join Lucia on the ~o~balcony~s~
+237525	Wardrobe
+237526	Go to suite 701
+237527	Hotel Lobby
+237529	Champagne
+237530	Get some ~o~champagne~s~
+237531	 Pour Champagne
+237532	Check out the ~o~wardrobe~s~
+237534	Enter the ~o~hotel~s~
+237535	You died.
+237536	Follow ~o~Valentina~s~
+237537	Explore your new suite with ~o~Lucia~s~
+237538	Go to ~o~bed~s~
+237539	Enter your ~o~suite~s~
+237541	Meet with ~o~Valentina~s~
+237542	Bag Boy
+237543	Drive to the ~o~Y Hotel~s~
+237544	Y Hotel
+237545	Elevator
+237546	Take the ~o~elevator~s~ to the 7th floor
+# --- nhom 0x794498d9b780ed36 ---
+237547	You 'bout to piss us off. Just go.
+237548	Hey, look, we good, a'ight? We gone!
+237549	Yeah, yo' ass got slept! Look at you!
+237550	You know what, bruh, I already see you ain't 'bout it.
+237551	Lemme stop playin', though...
+237552	'Ey we finna slide yo', come on.
+237553	You better go 'fore I let this shit off!
+237554	What you doin' ridin' around in this? Shoot, I'm 'bout to be rollin' with you!
+237555	I ain't just gonna let you hide in y'o whip!
+237556	'Ey, we need to be up outta here, come on...
+237557	'Ey, you gotta chill!

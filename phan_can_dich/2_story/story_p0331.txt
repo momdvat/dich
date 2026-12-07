@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0331 | 350 dong | id 107487-107836
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0331_ban_dich.tsv
+# --- nhom 0x6f8b837490cf9fb5 ---
+107487	Grabbing a drink at the bar.
+107488	Can just picture you now
+107489	You pass anywhere of interest let me know
+107490	Yeah watch your back
+107491	Just left the apartment, might check out few spots
+107492	draper bay
+107493	It is a swamp lol
+107494	Nada. Just at the motel.
+107495	Salesman
+107496	Hey it happens
+107497	Crazed Man
+107498	Horatio
+107499	Rosebud
+107500	Beefslap
+107501	Pricilla
+107502	Guess they couldn't keep up with you ~BLIP_EMOJI_WINK~
+107503	Hostess
+107504	Yeah it's brutal
+107505	You ok?
+107506	Cop leader
+107507	Sweatjuicy
+107508	Collie
+107509	Came to grab something from the gas station.
+107510	Hey, felt like the gym was calling. At Ajax.
+107511	nm, helping Andy with some deliveries for her MLM thing. Since when are book clubs so horny?
+107512	So... a dog just gave me a ride on a Seashark
+107513	Some fucking creeps out here bro!
+107514	Clubber
+107515	CONTINUE
+107516	Dealer's Goon
+107517	Having a little refreshment at ~1~.
+107518	~BLIP_EMOJI_JOY~ Since always, I think.
+107519	You look good in anything
+107520	Joey
+107521	Frank
+107522	Don't take too many chances
+107523	Kolt just ran up on me. Be careful.
+107524	Convoy driver
+107525	Hollow Earther
+107526	I'm working out, you good?
+107527	Port Gellhorn
+107528	Thinkin I might join you. See you soon
+107529	Cyclist
+107530	Kolt
+107531	Walking
+107532	Hey you ~BLIP_EMOJI_WINK~ what's up?
+107533	Ever heard of perineum sunning?
+107534	Gang leader
+107535	Not Yet
+107536	Peggy
+107537	Thief
+107538	Cecilia
+107539	Viper
+107540	Shirley
+107541	I just did something that rhymes with lottery.
+107542	They could be onto something..
+107543	Having a drink at ~1~.
+107544	Having a look around a jewelry store. Thinking of asking for a discount...
+107545	Swamp Witch
+107546	Donnie
+107547	Whoaaaa ~BLIP_EMOJI_MIND_BLOWN~
+107548	I knew you were hiding something!
+107549	washington beach
+107550	Found a beat up Declasse at this old cabin in Bonanza.
+107551	Are you high?
+107552	Bouncer
+107553	Yeah? We might wanna get that cleaned
+107554	Goofing around by a pool table
+107555	Just enjoyin the view from our penthouse.
+107556	Resident
+107557	I'll be back soon.
+107558	BULLSHIT!
+107559	What Now?
+107560	Florencio
+107561	Patient
+107562	Nothin, watchin TV.
+107563	All good, just getting a few things done out here, just sleep babe.
+107564	Jacki
+107565	Randy bought a ride.
+107566	Playing pool, banging balls.
+107567	DON'T touch the thermostat.
+107568	Get after it bb
+107569	Mario
+107570	Whatever You're Into
+107571	Assistant
+107572	You thinking like 100% off??
+107573	Do I Have a Choice?
+107574	haha enjoy!
+107575	Came over to Brians Marina.
+107576	Might order room service.
+107577	Drug runner
+107578	Wild ~BLIP_EMOJI_GRINNING~
+107579	Back at the sky palace, tired as a mf. gonna go put these 2k threadcount sheets to fuckin work. Gnite!
+107580	I get an invite?
+107581	southside
+107582	Car Surfer
+107583	Domestobot
+107584	Kingpin
+107585	Yeah, you're one of them lol
+107586	You wanna keep it that way. Don't leave me out here
+107587	In the dojoooo.
+107588	All good, don't worry, I'll be back soon.
+107589	Idk yet. Still in the room.
+107590	Podcast Guru
+107591	Crush it ~BLIP_EMOJI_FLEX~
+107592	At Delight's haha
+107593	I'm back at the Starlet.
+107594	Eddie
+107595	MyWays guy
+107596	Pawn Store
+107597	Came across a hideout or something. Let's just say we getting paid.
+107598	Hey, doing some shopping .
+107599	Sold a ride.
+107600	Cleaning
+107601	Shooting hoops like White Chocolate
+107602	Hold ~INPUT_SCRIPT_LT~ and ~INPUT_SCRIPT_RT~ to keep the failsafe in place.
+107603	Just got back to the motel.
+107604	Nothin, layin in bed.
+107605	Trapped Driver
+107606	Riding around.
+107607	Dealer
+107608	Just grabbing some stuff at a gas station.
+107609	vice beach
+107610	moreau
+107611	Emcee
+107612	Hey good-looking, home, where you at? Gonna head to bed soon, Im beat-as-fuuuuuck.
+107613	Yeah, nothing really. I'll be back in a bit probably.
+107614	Security
+107615	Just out making that money – don't wait up. ~BLIP_EMOJI_WINK~
+107616	Well it worked. Dacity coin is flyin right now.
+107617	Thanks I'll do my best
+107618	Ayyy ~BLIP_EMOJI_BEER~
+107619	Receptionist
+107620	Got a fresh cut ~BLIP_EMOJI_SUNGLASSES~
+107621	Tiger
+107622	We might be better off just using WAiNK lol
+107623	Not Surprised
+107624	Yarelis
+107625	Capture artist
+107626	Dodo
+107627	Officer Jackson
+107628	balsero
+107629	south kelly
+107630	Stevie J
+107631	Strolling around, not up to much.
+107632	Tipline
+107633	Just driving around ~1~.
+107634	Perfect
+107635	Home owner
+107636	Uhhhhh just watched one of the Dodo eco warrior people get eaten by a whale.
+107637	Lady
+107638	Lorena
+107639	Oh yk, just flyin around.
+107640	Stepping out for a bit.
+107641	Have funnn
+107642	Just pulled a you know what.
+107643	Just got out of some shit with the cops
+107644	Sunner
+107645	Construction worker
+107646	Intervals kicked my ass today. Fucked up tired. Going to bed. Dying fml.
+107647	Got a little wreckless, had the cops on me.
+107648	How's work? You crushin it?
+107649	Little Sam
+107650	Marcel
+107651	Your call
+107652	Stole you something.
+107653	Oh okayyy
+107654	Instructor
+107655	crosstown
+107656	Got to enjoy it while we can
+107657	Lol tell me about it.
+107658	Hell no ~BLIP_EMOJI_JOY~
+107659	Don't miss your stop!
+107660	Jingle
+107661	DJ Pretzel
+107662	Chester
+107663	Emelda
+107664	~BLIP_EMOJI_SAD~ IK babe. Doing my best.
+107665	Did you get any of Kyle's chemicals on you?
+107666	Trouble Making
+107667	Yeah and I'm not doing it
+107668	Raul
+107669	Dardan
+107670	Soap Woman
+107671	nm. Home watchin some stupid shit .
+107672	I found this lovers tree thing. We gotta take a pic here sometime.
+107673	Ah, I'll check it out when I'm back. Gonna be a late one.
+107674	Jackson
+107675	Grandchild
+107676	Have you ever car surfed?
+107677	Press ~INPUT_CONTEXT_A~ to secure the failsafe.
+107678	Influencer
+107679	Once or twice. Too old for that shit now
+107680	Leaving Tyrone's spot. Had some stuff for him.
+107681	Not gonna have to drunk drive home. I like!
+107682	Mobster
+107683	vice-dale
+107684	3AM Member
+107685	You do you. Ima be out here a little longer. Don't wait up
+107686	Inmate
+107687	Entourage
+107688	Just hopped in a RydeMe.
+107689	What're you gettin into? Miss you.
+107690	Think I'm drunk ~BLIP_EMOJI_JOY~
+107691	You makin friends?
+107692	Saxophonist
+107693	Table Lady
+107694	Found an unsuccessful bungee jumper. Dude must've been hanging there a while.
+107695	Nurse
+107696	Hey, just got back to the room, where u at? I swear there's some kinda new horrible smell in here.
+107697	Oh nice haha
+107698	All good. Ima be back soon to check on you.
+107699	Ever have a bird talk shit to you? Cause I just did.
+107700	Speaker
+107701	I'm good, just rest okay? Don't need to worry about me.
+107702	Jordy
+107703	Hang in there for the gains!
+107704	Thiago
+107705	peregrine pass
+107706	Seller
+107707	Biker leader
+107708	Book Club Member
+107709	Came to the zoo.
+107710	~BLIP_EMOJI_THUMBS_UP~ See you tomorrow.
+107711	Good thing there's a pool up there.
+107712	Rafa
+107713	Home, work detail wrecked me today about to passsss out.
+107714	Wax
+107715	Felt like heading out, getting some air.
+107716	Bob
+107717	SWEETPIECOSMO
+107718	Gym member
+107719	Authenticator
+107720	At the convenience store. Wanted to pick up some stuff.
+107721	SWAT
+107722	Need a second opinion?
+107723	I'm hangin in the suite.
+107724	Cisco
+107725	Make it Quick
+107726	Don't fall asleep!
+107727	Playing some pool
+107728	Is that like a sex robot?
+107729	Just did a job with that Billy guy's crew from the Mud Park. Wonder if they figured out that I stole all the money ~BLIP_EMOJI_JOY~
+107730	nm, got a haircut
+107731	Trainer
+107732	Hostage-taker
+107733	Thought I'd drop in on Delight's
+107734	Found a spot to fish
+107735	Thinking pawn shop might be a good spot hit. Over at one now.
+107736	Watching TV
+107737	Hairdresser
+107738	I saw the live stream!
+107739	Ryleigh
+107740	pavo canal
+107741	Why Do You Ask?
+107742	Where you at what you doin?
+107743	Megan
+107744	He remember to pay you?
+107745	Keepin an eye on room 6.
+107746	Sold a vehicle.
+107747	No doubt really getting along
+107748	Sniper
+107749	Oh that guy Billy?? Nice!!
+107750	Thought I'd take quick ride around.
+107751	Stay out of trouble
+107752	Mutandis Agent
+107753	Freddie
+107754	Smoker
+107755	VC
+107756	Alvan
+107757	Cal's car was destroyed.
+107758	Does that rhyme??
+107759	Savon
+107760	Wendy
+107761	With anybody?  Anybody who doesn't work there??
+107762	Mutandis agent
+107763	What're you doin up there?? ~BLIP_EMOJI_EYES~
+107764	In a kayak.
+107765	Could join you maybe, I like cruising
+107766	This city has a real car theft problem.
+107767	Would you believe I'm fishing?
+107768	Nothin, met up with that guy Yago from the races. He wanted a few pointers.
+107769	Good call. Feels like one of those days
+107770	Found a great sushi spot out here in ~1~.
+107771	Sahara AI
+107772	watson bay
+107773	Dr. Bill
+107774	Just left the Y.
+107775	Gunman
+107776	Lol ok?
+107777	gavin's creek
+107778	Niceee. Enjoy
+107779	Paramedic
+107780	Prison Escapees
+107781	Stay lucky
+107782	At Raul's spot.
+107783	Kid
+107784	Don't hurt yourself
+107785	Thanks Lu.
+107786	We should throw one lol
+107787	Back at the room, where you at? Bout to let these bed bugs have another go at me.
+107788	Honeymoon you say? I'll be back soon.
+107789	Juicebar clerk
+107790	Wasn't me. Imma head back in a bit.
+107791	That's my girl ~BLIP_EMOJI_FIST~
+107792	Yo, over at one the hotel bars.
+107793	Good. We could use the money
+107794	Final Chapter
+107795	Calm Down
+107796	Can you give me a lap dance later?
+107797	nm, at the motel.
+107798	Wouldn't hurt to use it more myself
+107799	You Scared?
+107800	Arugula
+107801	Randy
+107802	I'll come keep ya company. Back soon.
+107803	Hoodlum
+107804	Just had a clown scare the fuck outta me!
+107805	Do crocodiles eat kayaks.
+107806	At Gigi's. Tried to break into his office. No dice. Gonna call it a night.
+107807	lol good luck with that
+107808	I think I just ran into a merman filming peekhole content.
+107809	Shanese
+107810	Sad story. Beer deserved better. Yeah, see you in the am. Night.
+107811	It really is kill or be killed out here.
+107812	Annabelle
+107813	Everyone
+107814	Hostage taker
+107815	Don't worry, I'm heading home soon.
+107816	Doin anythin fun?
+107817	Kirk
+107818	Juan Carlos
+107819	It sounds so nice when you call it that ~BLIP_EMOJI_JOY~
+107820	You wanna know how it's done just let me know
+107821	Aw man, I like your brain
+107822	Lap Dance
+107823	Convoy guard
+107824	You into boats now?
+107825	Oh you're badddd  ~BLIP_EMOJI_JOY~ ~BLIP_EMOJI_JOY~
+107826	Vypertec
+107827	I should be doin that!
+107828	big pine creek
+107829	Just at the zoo.
+107830	Bailey
+107831	At the beach.
+107832	Neighbor
+107833	Andre Ye
+107834	Just stopped back at the motel.
+107835	She's on the move ~BLIP_EMOJI_VEHICLE~
+107836	~BLIP_EMOJI_HEART~ Hurry your ass up, this couch is real comfy rn.

@@ -1,0 +1,243 @@
+# GTA6 VIET HOA | phan story_p0300 | 237 dong | id 97543-97779
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 237 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0300_ban_dich.tsv
+# --- nhom 0x8422baee4e3c2685 ---
+97543	Oh God, oh God, oh God, oh God, oh God... oh God...
+97544	Ugh... you're just as crazy as the cops!
+97545	This place is full of psychos...
+97546	Ah... what... why...
+97547	Wait... wait!
+97548	God... oh wait... no!
+97549	Please! Please don't do this! You're better than those cops! Please!
+97550	Wow, okay... what?
+97551	Help! Someone please help me!
+97552	Wait no please!
+97553	Okay, what the hell is going on now...
+97554	What? Are we okay?
+97555	Whoa, too close.
+97556	Can you back up a little, please?
+97557	Oh my God... what... why? Please!
+97558	Oh... shoot...
+97559	Shoot, shoot, shoot!
+97560	Let's... give each other some space.
+97561	Ah... Whoa.
+97562	Death is.... the longest pose... of all...
+97563	Sorry, I just... need space right now...
+97564	If I die... make a statue... of me...
+# --- nhom 0x2af5e638e6e7a8ea ---
+97565	Hey. Armored truck. Maybe we take a look what's inside...
+97566	Shit, there it is.
+97567	Heads up. Armored truck. Could be an easy payday.
+97568	You take the vault!
+97569	'Kay. And we tail the guard inside?
+97570	This is the cafe that Yasmani told us about.
+97571	No cops yet, let's move!
+97572	Heads up. Cash truck. Could be an easy payday.
+97573	Take a seat. Might be a while.
+97574	Hey. You see the armored truck? It's right there...
+97575	This is the café Yasmani told us about.
+97576	~sl:0:1.95~The vault stays closed until the van pulls up,~sl:0.47~so this is pretty much the only way in.
+97577	Alright. So the guard goes through to the vault and we tail him?
+97578	Wanna chill here? See if that cash truck comes by?
+97579	Cops aren't here yet! Let's go!
+97580	This place is cute.
+97581	~sl:0:0.71~Alright.~sl:0.04:0.84~I'll take the vault,~sl:0.14:1.29~you keep watch outside the door.~sl:0.23~I'll throw you the bags.
+97582	Fuck. I wanted that vault. I'm gonna text Yasmani, let him know what happened.
+97583	C'mon. We gotta pull the trigger.
+97584	Bingo. There's the truck.
+97585	Okay... You wanna walk it through?
+97586	Okay! Hit the vault!
+97587	Wanna hang out, see if that cash truck comes by?
+97588	Hey look. Cash truck. You thinking what I'm thinking?
+97589	We're too close. They're gonna see us.
+97590	Okay, so we shouldn't get too close. The guys who drive these things are gonna be twitchy.
+97591	Sounds good. Don't forget the deposit boxes.
+97592	You're on the vault, let's move.
+97593	Hey. Cash truck. You see it? We could follow it, see if it stops at a bank. Hit the vault...
+97594	Got it. Good shit. Text Yasmani. Tell 'em we're good.
+97595	Shit... I really wanted that vault. I'll text Yasmani. Let him know.
+97596	~sl:0:0.73~Sure.~sl:0.25:2.35~Yasmani said the vault's only gonna open~sl:0:1.75~when the truck pulls up for the delivery.~sl:0.15~So we gotta time it.
+97597	Okay. They're pulling over. Park up.
+97598	Check it out. Cash truck. We could hit it if you want...
+97599	Alright, let's follow him.
+97600	Hey, we leave now, we don't get another shot at this!
+97601	You ready? This is our shot.
+97602	Cops got the place surrounded! You ready?
+97603	Not my first bank vault, Jay.
+97604	Fuck. Well that's a few hours I'm never getting back...
+97605	There. The truck.
+97606	Give 'em space. We're too close.
+97607	Hey, sorry I'm late.
+97608	Let's head through...
+97609	Okay, we got every cop in the city outside! Get ready!
+97610	Sure. Don't forget the deposit boxes.
+97611	You done this before or something?
+97612	C'mon! We can't come back to this...
+97613	C'mon. Let's follow him.
+97614	Thank you Yasmani... There's the truck.
+97615	This is our window. We doing this?
+97616	Alright... Be on the look out...
+97617	Heads up. Cash truck. Could be stopping off at a bank... If we follow it, we could hit the vault.
+97618	Heads up. armored truck. Could be stopping off at a bank... If we follow it, we could hit the vault.
+97619	Cops didn't get here yet! Let's move!
+97620	~sl:0:0.95~Yep.~sl:0.38:3.03~Hey, maybe if we move fast and light we can get in, get out,~sl:0~but it's gonna be tight.
+97621	Okay... The door to the vault's right behind the desk, on the right. You ready?
+97622	Okay, let's get in there.
+97623	Cops are here! Get ready!
+97624	C'mon. Now or never.
+97625	Hey. You see the cash truck? We could follow it. If it it's going to the bank, we could hit the vault...
+97626	Right, make sure we give 'em some space. They're gonna be on the lookout for anyone tailing 'em.
+97627	Lu, we're gonna lose this thing.
+97628	Hey. Cash truck. Maybe we take a look what's inside...
+97629	Shit, don't lose the truck.
+97630	No it is not.
+97631	That's a lot of cops! Get ready!
+97632	Ooh. You wanna hit the cash truck over there?
+97633	Jay, the truck! Drive!
+97634	C'mon! We gotta finish the job!
+97635	Lu! This is our shot, we gotta get back in there.
+97636	Okay. Let's get after it. You drive.
+97637	Don't lose the truck.
+97638	Hey look. Armored truck. We could follow it. If it stops at a bank they're gonna have the vault open...
+97639	You gonna sit? Could be a minute.
+97640	We not going after the truck?
+97641	Check it out. Cash truck. If they stop at a bank the vault's gonna be open... Could follow it if you want.
+97642	Hey. You see the armored truck? We could follow it. If it it's going to bank, we could hit the vault...
+97643	Right on time. There's the truck.
+97644	Shit. They saw us.
+97645	C'mon. Join me.
+97646	Jay, let's go, let's get after it.
+97647	Wanna chill here? See if that armored truck comes by?
+97648	Sit with me.
+97649	Alright... The vault's through the door there, behind the desk. Ready?
+97650	That's the truck. Just like Yasmani said.
+97651	Once. Went pretty well.
+97652	You gonna sit? Could be a long wait.
+97653	You wanna follow the cash truck over there? If it's going to a bank, we could hit the vault...
+97654	Hey look. Cash truck. We could follow it. If it stops at a bank they're gonna have the vault open...
+97655	Cops got it surrounded! You ready?
+97656	You wanna follow the armored truck over there? If it's going to a bank, we could hit the vault...
+97657	~sl:0.09:2.93~So Yasmani said these trucks are on a delivery schedule at the bank.~sl:0.33~It's a pretty tight window.
+97658	Yeah okay... I am kinda done with the registers...
+97659	The vault, let's go!
+97660	Fuck. They spotted us.
+97661	Hey. There it is.
+97662	Guard's going in. Let's follow him.
+97663	Guard's heading inside. Let's follow him.
+97664	Alright. Let's get after it. You drive.
+97665	Okay, no cops yet! Let's go!
+97666	Okay... How d'you wanna do this?
+97667	Jay, we didn't finish!
+97668	Go hit the vault!
+97669	Hey look. Armored truck. You thinking what I'm thinking?
+97670	We gotta do this right, c'mon!
+97671	Pff... You wanna call it?
+97672	There's the truck.
+97673	Check it out. Armored truck. We could hit it if you want...
+97674	~sl:0:1.32~Give it another minute...~sl:0.54:1.59~If we're gonna make some real money right now,~sl:0.2~getting into this vault is how we do it...
+97675	Hey. You see the cash truck? It's right there...
+97676	The vault! Go, go, go!
+97677	Hey. Armored truck. You see it? We could follow it, see if it stops at a bank. Hit the vault...
+97678	Alright, it's pulling over. Park up.
+97679	~sl:0:0.85~Okay...~sl:0.37:1.85~Why don't you post up outside the vault,~sl:0~keep watch, I'll pass you the bags.
+97680	Jay, this is it! We gotta get in there!
+97681	Okay... Keep your eyes peeled I guess.
+97682	C'mon, we don't know when it's gonna be here, let's chill.
+97683	Ooh. You wanna hit the armored truck over there?
+97684	~sl:0:2.03~Yeah. Response time'll be fast.~sl:0.1~We'll have to move quick if we wanna beat 'em out of there.
+97685	Done! That was slick. Text Yasmani. Let him know.
+97686	Lu! We're not done in there!
+97687	Cops are here! Buckle up!
+97688	Check it out. Armored truck. If they stop at a bank the vault's gonna be open... Could follow it if you want.
+# --- nhom 0xefd6f718fb17803e ---
+97689	~sl:0:5.23~a never-ending orgy, giant robots, inverse pyramids, it is all on the table.~sl:0.28~At least three branches of Peewees have been confirmed.
+97690	Yeah, you know what? I think I've heard all I need to.
+97691	You get indoctrinated?
+97692	Careful! Big hole! Thin crust!
+97693	Ugh... Wha-? W-we're open! I- I'm up... I'm up...
+97694	Earth's biggest secret is right under our toes...
+97695	You know what, if you're determined to mock the only one telling you the truth, maybe you should leave.
+97696	Have you escaped from somewhere?
+97697	~sl:0:1.31~You know how with a watermelon,~sl:0.02:3.45~well I found this location using a knocking system I developed,~sl:0~very similar to finding the perfect melon.
+97698	I can tell you're a thinker. But stop thinking and start seeing. Ask your questions, I know you want to.
+97699	Wait, don't leave! You have so much to learn!
+97700	~sl:0:4.07~Welcome to your future! Welcome to the truth!~sl:0.31~That's your future. Ready to begin?
+97701	Holy shit, you really scared me for a second. I knew I could trust you.
+97702	No! I knew you were an assassin! I knew I was getting too close!
+97703	So, do you have any more questions? I can talk about this forever so please don't hold back.
+97704	~sl:0:1.8~Bean Machine, possibly.~sl:0.4~It would be a surprise if they weren't there, put it that way.
+97705	Right now? Does it? Let that sink in...
+97706	I hear enough conspiracies from Cal, but you can have your fun.
+97707	Well, as I was saying... What was I saying? Ah yes...
+97708	He was digging this big hole right here trying to prove it.
+97709	Hey? Are you good?
+97710	~sl:0:2.02~Forget everything you thought you knew.~sl:0.13:2.58~You start asking questions in academic geology,~sl:0~you're gonna find out the hard way how the world really works.
+97711	Please don't go in there! I have theorems in there you're not advanced enough to see yet!
+97712	Really? You're curious about the active sinkhole?
+97713	That's about as much as I can tell you, at least while we're out in the open like this...
+97714	~sl:0:2.8~Now, before we apply our critical thinking,~sl:0.03:2.21~does it feel like you're standing on~sl:0~two hundred and sixty billion cubic miles of lava?
+97715	My prayers have been answered! Did you find me on the Hollow Earther message boards?
+97716	Great question. Great question. Now you're thinking like a scientist.
+97717	Well. It's a result.
+97718	Hey? You asleep?
+97719	Enough! I need you to leave. You're ruining our reputation!
+97720	Wait, so... you're just digging a hole down there?
+97721	Yeah, okay. I get it.
+97722	~sl:0:2.8~By the way, the same people controlling the weather.~sl:0.1:2.94~And lying about how the “diet” versions of sodas~sl:0~are better for your health than the regular versions.
+97723	Hey! Hey there, truth seeker! I got the truth right here! Right here!
+97724	What if I told you that there is a vast magnetic anomaly underneath Antarctica,
+97725	~sl:0:1.49~Well, let me kick things off.~sl:0:3.07~My name is Andrew, and yes! I'm a Hollow Earther.~sl:0.25~I believe the earth is hollow.
+97726	~sl:0:3.99~That's right, it would be flung violently against the outside of the spinner.~sl:0.15~Leaving the center... follow the logic, empty.
+97727	I was just here and there was this conspiracy guy. He had that whole booth and trailer setup trying to convince people that the earth is hollow.
+97728	Quite the operation you're running...
+97729	There you are... Fuckin' idiot.
+97730	~sl:0:3.19~Now, what if I told you that every satellite image we have~sl:0:2.71~has the poles literally redacted?~sl:0.15~Covering up the entry holes.
+97731	Okay, buddy... I get it.
+97732	You serious? Thank you, thank you, thank you! I owe you! The Society owes you! The truth owes you.
+97733	Alright, that's... enough of that.
+97734	Stay a bit longer! I have the perfect t-shirt for you to try on.
+97735	Hey! You look like a smart, reasonable person!
+97736	Well, y'know... Every dollar helps. Donate or buy a T-Shirt. They keep seizing my assets, but they can't take my cash.
+97737	Damn... Sorry dude...
+97738	~sl:0:4.17~I want you to imagine you rotated a salad spinner at one thousand miles per hour.~sl:0~What would happen to any “liquid magma” inside?
+97739	No, no, no, no! I need that money! The earth needs me to have that money!
+97740	Trying to dig a hole all the way through the surface.
+97741	So, if the earth's hollow, who's behind the cover up?
+97742	I think I'd rather spend money on... anything else.
+97743	~sl:0:2.42~I mean, it's exactly who you'd think.~sl:0.21:1.85~The same people behind everything.~sl:0.16~The 0.00001%.
+97744	Nice setup you've got here...
+97745	That's the perfect shirt for you. Wear it out everywhere! Spread the message!
+97746	~sl:0:2.66~and that it is full to the brim with molten rock~sl:0~at an average temperature of over a thousand degrees Fahrenheit.
+97747	~sl:0:1.09~Isn't it something?~sl:0.23:2.62~Take a look around, begin your independent research,~sl:0~or ask me any and all questions you might have.
+97748	Well. He made it.
+97749	~sl:0:1.68~Take a look through the books before you go.~sl:0.33:3.19~There's some texts in there I think you'll really like.~sl:0.33~Oh, and go check out the hole!
+97750	It might be hard to swallow... But inside the earth, it's hollow!
+97751	Well! I can tell it's started to sink in. An inch is all the truth needs. Your skull, like, the earth, is hollow and permeable.
+97752	Well, that's the basics. Pretty self-explanatory, right?
+97753	~sl:0:3.84~Now the so-called “standard model”, just in case you're not familiar with it,~sl:0.07:2.1~is that the earth is a sphere with a volume of~sl:0~two hundred and sixty billion cubic miles,
+97754	~sl:0:2.49~And they're the ones who mind controlled my ex.~sl:0.3:3.04~They put all these smaller lies in front of us to~sl:0~distract from the main big lie.
+97755	Oh shit. Sinkhole. The guy...
+97756	Wake up, idiot.
+97757	~sl:0:2.95~And while they contradict in some of the details, which is to be expected,~sl:0~the inside of the earth is big.
+97758	Okay, hold on... If the earth is really hollow, what's inside?
+97759	That excavator you brought here would be perfect coincidentally...
+97760	Can you swallow that it's hollow?
+97761	Yeah, you know, I think I got the idea. We're good.
+97762	~sl:0:1.35~You're welcome back any time.~sl:0.66:1.21~But come soon,~sl:0.11~before I'm too deep down to hear you.
+97763	Okay! Cool...
+97764	Yeah. Shit...
+97765	Olay... Now you're kinda interrupting my thinking time, so you better leave me to it.
+97766	Wait, who? What happened?
+97767	~sl:0:1.55~Now, it may surprise you to learn~sl:0:3.62~that we actually have multiple independent eyewitness testimonies~sl:0~of what's inside.
+97768	Hell yes, I'll take it! This is literally what I was trying to raise money for in the first place! I owe you! The Society owes you! The truth owes you.
+97769	You sure no one's sent you here? You're acting a bit suspicious...
+97770	Although, nothing really is coincidental, is it? Coincidences, like the earth, are hollow...
+97771	Look at all this truth, going free!
+97772	~sl:0:1.34~Honestly, truth seeker...~sl:0.45:5.08~every single line of inquiry you can take ends up pointing in one direction.~sl:0.06~And real explorers go deeper.
+97773	Thank you. Because of you, we are one step closer to saving the world by proving it's hollow.
+97774	Please tell me you're here to help dig my hole! My progress will be up at least two hundred percent with that!
+97775	Do you wanna hear a truth bomb?
+97776	~sl:0:1.09~Don't say it out loud,~sl:0.43:2.27~they're tracking mentions, and you should keep a clean record.~sl:0.39~It's too late for me.
+97777	I can give you this excavator if you want?
+97778	Stick around here. You have a lot to learn. So...
+97779	~sl:0:2.46~Ancient civilizations, aliens, dinosaurs,~sl:0:2.45~a bunch of supposedly dead celebrities,~sl:0~another sun, the afterlife, some Vikings,

@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0002 | 350 dong | id 204815-205166
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0002_ban_dich.tsv
+# --- nhom 0xfe1d58328cefbffb ---
+204815	Oh good, yes, bitch, let's go!
+204816	Son of a bitch came back!
+204817	Fuck you, I'm giving you a chance!
+204818	Pfft... Fuck if I know.
+204819	You don't even know how fucked you are.
+204820	Hey, if you OD'ing I ain't reviving your ass!
+# --- nhom 0x8ac25ef003ee4031 ---
+204821	Keep it movin', folks. Don't make me get you for failure to obey a police officer!
+204822	Do you want to get shot? Come out now!
+204823	The motherfuckers got it!
+204824	Get down, motherfucker!
+204825	Set a perimeter! Don't let this fucker slip through!
+204826	Let's go, move on!
+204827	Yo, you mind if we chat a bit?
+204828	Don't move! Don't fucking move!
+204829	Stop or I will fucking stop you!
+204830	Hey, you need to put that away.
+204831	Drop it, you fucking idiot!
+204832	They're pinned the fuck down!
+204833	Okay get out!
+204834	I got him, closing in!
+204835	Subdue 'em! Subdue them hard!
+204836	Clear out the way!
+204837	Ma'am, let's go. Move.
+204838	Police, drop the fucking gun!
+204839	We shouldn't've lost eyes!
+204840	Fuck! We've got an officer down
+204841	You need to put the firearm away.
+204842	Fuck they're coming straight at us!
+204843	I'm gonna walk away from this, so you don't have to die today.
+204844	Stay still! Do not fucking move!
+204845	Dispatch, disregard. Not the perp. Just some idiot that looked like them.
+204846	Off the scooter!
+204847	Last chance! Get the fuck out here!
+204848	Cover the building!
+204849	That's right, affirmative.
+204850	Police, drop that gun! Drop it!
+204851	Okay then do what you're told.
+204852	Get a perimeter up! Let's go!
+204853	Drop it! I'm done telling you!
+204854	That's right. Do not move.
+204855	Hey, y'all see what happened here?
+204856	Get those fucking paws up, you fucking furry!
+204857	Step away from the body, you fucking freak!
+204858	There! Fucking idiot!
+204859	Jesus, I need help, I'm not gonna make it! Get over here, you assholes!
+204860	Hey! You can't go there!
+204861	Nowhere to go, give up!
+204862	You better apologize, quick.
+204863	Got a body here.
+204864	You wanna be in cuffs for this conversation?
+204865	Never mind, disengage.
+204866	When I tell you to talk, you talk. So talk.
+204867	Copy that, I'm inbound.
+204868	Shit, attempted robbery! Right here!
+204869	Looking for the suspect!
+204870	That's it, you're under arrest.
+204871	Fuck! Dispatch, furry spotted!
+204872	Dispatch, arrival!
+204873	Furry! Right there! I got you!
+204874	Hey, police!
+204875	Okay, keep it relaxed. Don't try anything.
+204876	You see her?
+204877	Yeah, those are the perps. I'm on them.
+204878	It's them, I'm engaging!
+204879	Looks like disorderly conduct to me...
+204880	Dispatch, got some suspicious behavior here. I'm checking it out.
+204881	You're gonna pay for this! I'll break your fucking face open!
+204882	Now don't move a fucking muscle!
+204883	Come on, not this shit again!
+204884	Did I tell you to talk?
+204885	Let's go, don't make me fucking look for you!
+204886	Get back! Move back!
+204887	Out the fucking vehicle!
+204888	Look! See that?
+204889	Do not point that fucking gun! I will end you!
+204890	Hands! Now!
+204891	Dispatch, I have a visual on a furry vehicle! Need immediate backup!
+204892	Dispatch, I got eyes on someone tailing us. Likely hostile.
+204893	They're in!
+204894	I'm gonna hit you with these plugs!
+204895	You, stop!
+204896	Don't move! Lemme see hands!
+204897	Stop running or I will fucking shoot!
+204898	Dispatch, I see the suspect!
+204899	I got no visual here.
+204900	Eyes up, weapon!
+204901	Come out with your hands up or the K9 is coming in!
+204902	Dispatch, might have eyes on the suspect's vehicle.
+204904	Move aside now!
+204905	That looks like it hurts! Stop resisting!
+204906	Officer struck by a vehicle!
+204907	Dispatch, where the fuck is my backup? Lazy fucks!
+204908	Stop that vehicle now!
+204909	Hey, tell me what's going on here.
+204910	Lost the suspect.
+204911	Suspect is on a fucking bicycle!
+204912	Come out and you all might live!
+204913	Time to go. Everyone clear out now!
+204914	You need to leave immediately!
+204915	I surrender, I give up.
+204916	Okay we're moving on.
+204917	Fuck, they're gone!
+204918	Hands! Comply, comply!
+204919	Confirmed! It's a furry. Send additional units! I need fucking backup here!
+204920	Hold up. Are you disrespecting me?
+204921	Fuck I lost visual!
+204922	Okay, I'm not dealing with that, I got real work to do.
+204923	Get out of here before you end up in cuffs...
+204924	Follow orders or get shocked, idiot!
+204925	Why are you following me? That's harassing an officer.
+204926	You need to move or you will be arrested!
+204927	Okay, clown, you need to leave now.
+204928	Jesus... Dispatch, I need help, I'm not gonna make it!
+204929	You pull that thing and we'll have a problem. I'm watching you.
+204930	This is it, hands up! I should beat the fuck out of you!
+204931	You need to shut the fuck up now.
+204932	Hold up, hold up, I got something.
+204933	Come out now! Hands up! Comply!
+204934	Suspect swapped rides!
+204935	Police! Come out with your hands up. Walk slowly!
+204936	Dispatch, I might have a furry here. Stand by.
+204937	Civilians need to mind their fuckin' business.
+204938	I'm fucking ready!
+204939	We need SWAT!
+204940	Aiming for the tires!
+204941	Yo, you can't be here!
+204942	I have multiple wounded here.
+204943	Can't help right now.
+204944	You're done! I'm getting you off the road!
+204945	Yo, you can't be here! Off-limits.
+204946	Shit! Hey, stop right fucking there! Didn't think you'd see me again, huh?
+204947	We need a fucking bird in the sky.
+204948	Miss, what's happening here?
+204949	I see them!
+204950	Give it up! You're surrounded! It's done!
+204951	Hey! Time to move!
+204952	Keep 'em up!
+204953	I know he's fucking close!
+204954	Yo, no smoking in here. Fuck off with that.
+204955	Whoa, drop it!
+204956	Fuck I can't see them!
+204957	Dispatch, there's nothing here, headed out.
+204958	Let's go, let's keep it moving!
+204959	K9 is out.
+204960	Police, freeze!
+204961	Get down before you damage private property.
+204962	Searching for the suspect!
+204963	Okay, going on patrol.
+204964	No sight on the perp.
+204965	That fucking furry is here somewhere. Fucking deviant.
+204966	What did you just say? Repeat that.
+204967	Jesus, we've got multiple vics here.
+204968	Dispatch, we have more wounded here!
+204969	She's nearby, scan, scan!
+204970	Whoa! What are you doing?
+204971	They're headed there!
+204972	Stop! Stop the vehicle! Stop!
+204973	Police! Put your hands up and come out right fucking now!
+204974	Suspect is in a vehicle!
+204975	Yeah okay. Don't try that shit again.
+204976	We will use force. Move.
+204977	Leave or I fucking arrest you!
+204978	Suspect is exiting!
+204979	They have a knife!
+204980	Hey? You hear me?
+204981	Cut that out now.
+204982	Where's the fucking backup?
+204983	She's fucking pinned!
+204984	You, walk away, now!
+204985	Move this vehicle!
+204986	Better listen up.
+204987	Hands where I can see! Don't be stupid!
+204988	Hey, freeze! Hands up!
+204989	Keep that fucker pinned!
+204990	Do not move or I will shoot!
+204991	Do what we said!
+204992	K9 is on the hunt.
+204993	'Ey, stop running. What's wrong with you? Irritating ass.
+204994	They jumped in a car!
+204995	It's our perp, I'm moving in.
+204996	Dispatch, arrival. Evaluating the scene now.
+204997	Officer down! Officer fucking down!
+204998	Scan the area! I lost them!
+204999	Hey, you and me need to talk. In the cruiser.
+205000	You're about to get shocked!
+205001	Hope you get a nice celly.
+205002	What's with the mask?
+205003	Final warning to leave on your own!
+205004	Jesus fucking Christ! Do not move, you sick fuck!
+205005	They're on the water! Suspect's on a boat!
+205006	You're a slow learner. What now?
+205007	It's her, moving in!
+205008	Yo, yo, hey, turn this thing around and head back.
+205009	Do it again and that's assaulting an officer.
+205010	Lost sight of the perp.
+205011	Keep those hands where I can see them!
+205012	Stop this thing and turn it the fuck around!
+205013	That's harassment, that's enough to put you in jail right there.
+205014	Eyes up! Be fucking ready!
+205015	I need more units here!
+205016	Dispatch, I'm on scene!
+205017	I need some backup for a belligerent civilian.
+205018	Just... keep yourself out of trouble...
+205019	Aww shit, fuck it.
+205020	Hey, what are you doing here?
+205021	Anyone got eyes?
+205022	Stop where you are!
+205023	Police, don't move!
+205024	They're running!
+205025	You need to leave the area!
+205026	Fuck, I lost 'em, could be anywhere!
+205027	We got a fucking runner!
+205028	Dispatch, on scene too.
+205029	Yo, you can't be there!
+205030	They hit the K9! Shoot 'em!
+205031	You wanna get arrested?
+205032	Watch for the fucking perp!
+205033	What's gonna happen now is you're getting into the cruiser so we can talk.
+205034	Okay, if you're not gonna listen you're under arrest.
+205035	Don't move a fucking muscle!
+205036	I'm about to bring all y'all in! You're all suspects!
+205037	Lost visual, but they went in there!
+205038	Let me see the paws! Show me your paws!
+205039	Dispatch! Suspect is running!
+205040	Suspect is running!
+205041	Uh huh, yes.
+205042	What the... You're assaulting an officer, fucking idiot!
+205043	I'm not playing, knock it off!
+205044	We've got another one!
+205045	Gimme those hands. Now.
+205046	Fuck I found 'em!
+205047	Listen to me or you're getting shocked!
+205048	Excuse me, we gotta talk...
+205049	That's a negative.
+205050	They've fired shots!
+205051	You hear something?
+205052	Put it on the ground! Slow!
+205053	Do I need to deal with you?
+205054	Dispatch, I found another crime scene here.
+205055	I don't have eyes, but they're in there!
+205056	Throwing flash!
+205057	I spotted him!
+205058	Lost him.
+205059	Drop him now!
+205060	You're clearly not a real threat, and I got work to do.
+205061	Got a situation here! Suspect is aggressive!
+205062	Everyone needs to clear the area!
+205063	That's confirmed, dispatch, I have eyes here!
+205064	Last chance, drop it!
+205065	You! Right there!
+205066	Dispatch, the suspect is making a run for it!
+205067	Get her hands! Hit her if you got to!
+205068	You see 'em?
+205069	Hey... enough!
+205070	Hands! Fucking hands!
+205071	Hold up, sir, can you tell me what's going on here?
+205072	What are you doing? Do we need to get involved?
+205073	I lost her.
+205074	Stop! I'm so ready to fucking shoot you!
+205075	Move along before you get arrested!
+205076	On scene and searching for suspect! I'll find her!
+205077	Give me your hands!
+205078	Fuck, we got robbed! Some fuck took it!
+205079	Dispatch, might have eyes on the suspect.
+205080	Suspect is out of the vehicle, on foot!
+205081	Small accident here.
+205082	Damn it, lost them.
+205083	Do not fucking try it, idiot!
+205084	She's holding a weapon!
+205085	Okay we got wrecked vehicles everywhere.
+205086	Let me see your fucking hands!
+205087	Backup please, immediately!
+205088	Uh uh, stop filming. You need to move.
+205089	Don't let him reach for anything!
+205090	I can't see the shooter, maybe a sniper! We're under fucking attack!
+205091	Alright. Then move on. Active crime scene.
+205092	Open fire! Shoot them all!
+205093	Keep 'em up.
+205094	Dispatch! Our truck just got jacked!
+205095	Suspect is on a bike!
+205096	Leave or I'm arresting you, I'm not kidding.
+205097	Close your fucking mouth!
+205098	Fuck, we're not getting anywhere in this thing!
+205099	Watch out for the shocker!
+205100	Keep it moving, sir.
+205101	I'm calling it, I can't keep up.
+205102	I can't see him anymore.
+205103	Okay I'm taking you in, let's go.
+205104	They got on the train!
+205105	Push up.
+205106	You can't act like that here. Be fucking normal.
+205107	Police! Stop right fucking there!
+205108	Lost visual but searching.
+205109	Police! I got you for this, motherfucker! I got you!
+205110	I have wounded here.
+205111	Okay! Stay right fucking there!
+205112	Fuck, where's that backup! I'm pinned! Don't leave me out here!
+205113	Okay, move it along.
+205114	It's only two idiots, come on!
+205116	Don't even think about moving!
+205117	That's the type you take for a lesson in the cruiser...
+205118	This is bullshit. Not finding them here, I'm calling it.
+205119	Comply or you will be stopped!
+205120	Let's go! Move it!
+205121	Watch that fucking gun!
+205122	Move to the side.
+205123	Hey. I'm talking here.
+205124	You need to relax.
+205125	Attempted murder! You're going to prison!
+205126	It's them, I'm moving in!
+205127	Eyes up, looks like an attempted robbery!
+205128	Dispatch, repeat the vehicle description. I may have it.
+# --- nhom 0x4d67d1a3d2fea7c0 ---
+205129	Put the ~o~rattle~s~ back
+205130	Dance with Tomás
+205131	Put the ~o~teether~s~ back
+205132	Play With Bear
+205133	Check on Tomás
+205134	Pick Up
+205135	Tomás
+205136	Rattle
+205137	Pick up ~o~Tomás~s~
+205138	Leonida Power & Light
+205139	Turn Up Volume
+205140	Put the ~o~bottle~s~ back
+205141	Bottle
+205142	Check Diaper
+205143	Give Teether
+205144	Turn up the ~o~radio~s~
+205145	Pick up your ~o~phone~s~
+205146	Comfort ~o~Tomás~s~
+205147	Teether
+205148	Play With Rattle
+205149	Bear
+205150	Feed Tomás
+205151	Put the ~o~bear~s~ back
+# --- nhom 0x8813c82b335a6a92 ---
+205152	If you aren't gonna engage, neither will I.
+205153	You've pushed me, man! I'll call the cops!
+205154	Dude, just don't.
+205155	Please! We're just driftwood, man. Just let us float away.
+205156	Sister, I feel ya, but you gotta relax.
+205157	You must be on some good shit, man. You even hear me?
+205158	Dude! I'm trying to make this easy for you!
+205159	Fuck dude! Leave us be!
+205160	We're done wasting the day on your bullshit, man.
+205161	Uh, we're just gonna bounce.
+205162	Hey, buddy, no need to be like that.
+205163	This is seriously harshing my mellow, man. I gotta take a breather.
+205164	Listen, you gotta take that stick out of your ass and let the island in.
+205165	Uncle, dude! Uncle!
+205166	Dude, I dunno.

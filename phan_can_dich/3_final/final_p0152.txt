@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0152 | 350 dong | id 254578-254927
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0152_ban_dich.tsv
+# --- nhom 0xfc9e932ed67259c3 ---
+254578	Show me something then!
+254579	Don't make me air this bitch out!
+254580	Y'all get over here, got some dumb fuck we gotta deal with.
+254581	Let me get 'em.
+254582	Yo, you need to slide off, homie.
+254583	Okay I got it, fool.
+254584	That's cute. You cute. Okay go on, before I change my mind...
+254585	Y'all don't know who you fucking with!
+254586	Show 'em something!
+254587	Okay you done.
+254588	You ain't worth shit, you a discount bitch, bro.
+254589	Die, motherfuckers!
+254590	Stop, you won!
+254591	Help me find this motherfucker.
+254592	Y'all better leave!
+254593	This ain't a game.
+254594	I'mma bury you!
+254595	Speed this shit up! Come on!
+254596	Do something about it then.
+# --- nhom 0xa0bc4d11ca4dbc59 ---
+254597	Hey, not okay!
+254598	Ow, jeez! What the hell?
+254599	Come on, I'm on vacation, okay? Lay off!
+254600	Sorry, taking a photo here....
+254601	You know what, we don't need this! We're done!
+254602	What is your damn problem, I mean really?
+254603	Hey, I'm talking to you, here, so listen up!
+254604	What are you doing? Get down from there!
+254605	Let 'em have it!
+254606	You know what? I think that's enough for me, I'm leaving.
+254607	Okay, glad you learned your lesson...
+254608	Um, can you stop listening to us?
+254609	Welp, I'm supposed to be meeting up with the hubby... got an itinerary to keep!
+254610	Oh, God... Oh, God...
+254611	Oh, déjà vu! Hi, again...
+254612	Jesus, you're crazy!
+254613	Wow. Oh, God. Okay...
+254614	That's right, I hope you learned your lesson!
+254615	I've got a... thing I have to make it to...
+254616	You gotta leave us alone now, I mean it!
+254617	You know what? Screw you, jerk!
+254618	I don't know if you're a pickpocket or something, but don't even try it!
+254619	Hey, excuse you! This is a private conversation.
+254620	Is everyone down here this rude? Jeez...
+254621	I'm not scared, I'll do it!
+254622	Okay, no, you can't just ignore me, that's not gonna work!
+254623	Fine, you keep being a bozo. I have better things to do!
+254624	Did you get that out of your system? I sure hope so, jerk!
+254625	Hey, why don't you be smart about this...
+254626	Seriously, if I'm late for this boat tour, I am out five hundred bucks! Come on!
+254627	Okay well, I think my husband's probably looking for me...
+254628	~sl:0.3:2.02~Hello, police?~sl:0.04:3.11~I-I don't know how you do things down here in Leonida,~sl:0:2.08~but something is happening.~sl:0~You should get down here right away, before it gets out of hand!
+254629	Wait, are you talking to me?
+254630	Sorry, can you hold on a sec... What is it? Huh?
+254631	I won't say anything, I swear! I'm not even from here, you don't have to worry!
+254632	~sl:0:3.33~Uh, look, he was just some guy from my tour group.~sl:0.03:2.28~Really slowed us down actually, so...~sl:0.05~So, yeah, I-I-I think I'll just get going...
+254633	Oh, um, sorry, can I help you?
+254634	Can I get a little help here?
+254635	Oh, come on, now... really?
+254636	Come on, leave her alone!
+254637	We're leaving now...
+254638	Oh gosh, are you okay?
+254639	Hey, what are you doing? I'm trying to get through!
+254640	You know what? I don't like your attitude!
+254641	Uh, you better watch out, my husband's really strong!
+254642	Uh, you don't wanna do something stupid, do you?
+254643	What? No, please, come on!
+254644	Just tryin' to relax a bit, it's vacation after all...
+254645	Again? Really? Come on, stop following me!
+254646	Uh, I'm sorry, what?
+254647	Get off me, please!
+254648	Well... fuck you!
+254649	I'm about to call the goddamn cops, you hear me?
+254650	Oh God, why does this always happen when we travel together?
+254651	Fine, be a jerk about it, see if I care.
+254652	This day has been bad enough, I'm just done!
+254653	No, please, come on...
+254654	Oh, hi there!
+254655	I'll see ya around!
+254656	Mm-hmm, definitely.
+254657	Fine, you know what? Fine!
+254658	Yeah, yeah, thank you...
+254659	Welp, I have a tour group to meet up with, but have fun with the cops!
+254660	You know what? I don't have to deal with this, I'm on vacation!
+254661	Mm-hmm, yeah, bye...
+254662	Knock it off, now!
+254663	Oh, uh... hello.
+254664	Welp, the reviews on Ranter talked about guys like this...
+254665	Is that it? Are you done?
+254666	Hey, let me handle this...
+254667	We have a tour to catch in a bit, so... go bother some other people.
+254668	You know what? I'm gonna be the bigger person here, I'm gonna walk away...
+254669	Does everyone down here have a death-wish, Jesus! Get off the road!
+254670	You... you menace!
+254671	I am gonna knock you right upside the head, if you keep this up!
+254672	Come on, woman to woman, what is going on? Why are you acting so insane?
+254673	Oh! Don't see that every day. Uh, I gotta go...
+254674	That's it, we're gonna go...
+254675	That's it, we're leaving!
+254676	Mmm, yeah...
+254677	Whatever, I won't let this ruin my vacation!
+254678	What the hell? Screw you!
+254679	Do they not teach you how to drive down here, or what?
+254680	Uh, sorry, do I know you? Were you on our Grassrivers tour yesterday?
+254681	This is a rental! What were you thinking?
+254682	Welp, we should probably get a move on, got a lot to see!
+254683	Welp, gosh. Okay, guess I'm leaving now...
+254684	Oh gosh, you guys, look... another criminal type. This place is full of 'em.
+254685	Let's just go, you guys...
+254686	Come on, get it together!
+254687	Probably not worth the effort...
+254688	Hey, hey! Come on, hey!
+254689	A bit frazzled! But that's what it's all about, right?
+254690	Yeah, thanks! One for the album!
+254691	Whoa, whoa, hey, what are you doing?
+254692	Yeah, we're just trying to have a nice trip, okay?
+254693	I can't believe you just did that!
+254694	Uh, our RVs parked in a loading zone, so... I should probably go move it!
+254695	Um, hello? Is anybody home?
+254696	Um, did I do something wrong? What was that?
+254697	What's going on, are they alright?
+254698	Oh, uh, could you back up a little bit?
+254699	Okay, well clearly you have problems, so...
+254700	Okay, okay. Just stop, please!
+254701	Agh! Damn it, I didn't sign up for this!
+254702	Oh... yeah!
+254703	Oh, God. What?
+254704	Hey, get off my car!
+254705	Hey! I haven't gotten my vacation pictures onto the “cloud” yet!
+254706	Well, thank you!
+254707	We don't want to deal with you. Just leave!
+254708	What the hell? I didn't get rental insurance!
+254709	Hmm, what was that?
+254710	Please, I can't keep going, please...
+254711	I mean it, get down!
+254712	Uh, what are you doing, are you following us?
+254713	Okay, yeah, I get it, make fun of the tourist! I knew this would happen! This is why I wanted to do a cruise!
+254714	We don't want to do anything crazy, okay?
+254715	Now, what does she need a gun for, seriously?
+254716	Jesus Christ! Oh, God...
+254717	How could you? You psycho!
+254718	Did I do something to you, or do you just hate all tourists for no good reason?
+254719	Oh, I'm sorry, what was that?
+254720	Hey! I know I'm not from here, but this is not okay!
+254721	Jesus Christ, you look bad! Are you okay?
+254722	What the hell? You almost ran me over!
+254723	Hey... seriously, come on now...
+254724	Oh, God! That's my car!
+254725	You should be ashamed of yourself!
+254726	Agh, what the hell are you doing?
+254727	Hi, um... what are you doing?
+254728	Guh!
+254729	Okay missy, I think that's enough!
+254730	Whoa, hey, come on. I think this is a misunderstanding...
+254731	Damn it, screw you!
+254732	Hi, police? It is so unsafe down here. I am being harassed by some lunatic! Can you send someone?
+254733	Okay, sir, that's enough of that!
+254734	Oh jeez, seriously? Again?
+254735	Uh... I'm not from here, let's just not.
+254736	Look, I don't know why you keep pestering me, but I'm not interested!
+254737	What did I even do to you, huh?
+254738	Hi, there.
+254739	Well, guess what? I got a gun, too! Yeah!
+254740	Why the hell did you do that?
+254741	Oh, Jesus... Oh, Jesus...
+254742	Um, alright, so...
+254743	Aw, I guess there are some nice people down here, after all!
+254744	Whoa! Hey, now...
+254745	Okay, just what is going on with you?
+254746	That guy has a gun! Is that allowed?
+254747	Stop messing with that guy!
+254748	I'm just trying to have a nice trip. I don't want to deal with any of this!
+254749	Can you just back up a bit, jeez...
+254750	Okay, well that's just childish...
+254751	Leonida woman. Right here.
+254752	Y'know, she was yappin' my ear off all day, so I'll take the break! Um, bye!
+254753	Did you just assault me?
+254754	Welp, never mind...
+254755	Oh my gosh, why do you have that? Do you people just carry guns all wily-nilly down here?
+254756	Are you trying to be mister tough guy, or something? 'Cause I don't wanna deal with that!
+254757	I don't know if this kinda crap is normal down here, but I'm not from here! Maybe you deal with it...
+254758	We've got that tour in a little bit, so um.... Yeah.
+254759	Huh... what is that?
+254760	That was a lot, are you okay?
+254761	Look, I'm on vacation. I obviously don't want to get involved in any kind of altercation, okay?
+254762	Wow, I heard the locals could be rude, but you just take the cake!
+254763	Oh my gosh, what are you doing? Move!
+254764	Mm-hmm, sure...
+254765	Oh! Well, okay then...
+254766	You're such a creep, ugh!
+254767	Oh my gosh, are you alright?
+254768	Am I hearing things, what is that?
+254769	Okay, that's enough adventure for one day. I'll see you all back at the hotel!
+254770	I don't know how they do things down here, but it's rude to stare!
+254771	Agh! Goddammit, what was that for?
+# --- nhom 0x0d0c2d53c201665e ---
+254772	I'mma let you have that one. This time.
+254773	Not doin' time for a dummy bitch.
+254774	Coming, damn.
+254775	What I'mma say to that?
+254776	What they want?
+254777	Yo! Someone broke in!
+254778	You lost, bitch?
+254779	Some fool sneaking around...
+254780	You sleepwalked into some shit, huh?
+254781	Wha- How y'all dummies get in here?
+254782	Get that dummy bitch!
+254783	Let's find these dummies.
+254784	Get off me, fool!
+254785	Naw.
+254786	Ooh, he think he big dog!
+254787	Get down fool!
+254788	Chill, bitch. Girls can't have a lil' fun?
+254789	God don't like ugly!
+254790	Give it to me, now, bitch.
+254791	This skress gonna ruin my hair. Instead, you gon' move on.
+254792	Final warning, ho'.
+254793	Get back, fucker!
+254794	Move on, dummy bitch. Trust.
+254795	Damn, you fine!
+254796	Time's tickin', motherfucker.
+254797	'Ey! The fuck you want?
+254798	Chill. This fool is all mine.
+254799	You want something, bitch?
+254800	Where is he? Still rollin' the blunt?
+254801	Oh shit, we got a homie down over here!
+254802	'Ey, yo! I es-speak a lil' Spanish too!
+254803	You got this, kid!
+254804	Move, bitch! Vroom-vroom!
+254805	I was just havin' some fun.
+254806	Ooh, we got a scary bitch here now.
+254807	Bro, your girl's got mad attitude. I mean so do I, but I can be your Sweetie Pie.
+254808	Yo. You way too serious. Move on, fool.
+254809	This ho' came back!
+254810	Yo, come check it out!
+254811	That's about to go where the sun don't shine, in a minute.
+254812	You a lucky lil' bitch last time, for real.
+254813	Fuck this shit. I'm done.
+254814	It's real shit now! Leave!
+254815	You still tryin' to keep goin'?
+254816	Ooh, let's go!
+254817	This private property 'round here, jit. You gonna wanna leave.
+254818	Lil' dick dummy.
+254819	Um, ya heard?
+254820	Got ya, bitch.
+254821	I think it's best for you if you leave now, feel me?
+254822	Blood fo' blood.
+254823	Turn the music down!
+254824	Whole crew of dummy bitches.
+254825	On God.
+254826	She don't know no better.
+254827	What? You ain't on the guest list...
+254828	You see anyone lookin'?
+254829	Show this bitch how we do in La Perle!
+254830	'Ey, yo! Somebody broke in!
+254831	Hey! Get over here! Damn!
+254832	His bitch ass came back!
+254833	Oh, girl, you think you a badass too?
+254834	I win, dummy bitch.
+254835	Someone's here. I'mma handle it!
+254836	You want more, huh?
+254837	Everybody think they hard these days...
+254838	You still here, huh...
+254839	You heard me, fool.
+254840	Yeah, it's time for you to move on...
+254841	I tried so bad...
+254842	Gimme everything. Now.
+254843	This fucker got big balls...
+254844	GPS sent you the wrong way, fo' sho'
+254845	Surprise, bitch.
+254846	We got ourselves a thief.
+254847	You just a 'round the way, girl. This real here, bitch.
+254848	Naw, fool. You think I'm new to this shit?
+254849	You tryin' to die over this shit?
+254850	Man, a'ight, if you say so...
+254851	We gotcha! Chill!
+254852	Blast their ass!
+254853	Try me, ho'.
+254854	'Ey! They takin' the ride!
+254855	Enough. Bye, dumbass.
+254856	Faster, ho'!
+254857	We're good. Bye, now!
+254858	Okay, you got it playa.
+254859	He wanted you so bad, nigga.
+254860	Ooh... nah, fuck you!
+254861	Something's wrong with this motherfucker.
+254862	Man, fuck you for this shit!
+254863	You tryin' to get lit tonight?
+254864	Yo, something's over there. Really.
+254865	One down. Get the other bitch!
+254866	Fuck! Watch yo' backs!
+254867	Chill out, nigga.
+254868	Go 'head keep walking.
+254869	Damn you leavin' me?
+254870	Waste of my fucking time!
+254871	You see this ain't a game?
+254872	Yeah. Talkin' to you.
+254873	Get on, jit.
+254874	I said leave, fool.
+254875	Keep 'em from our shit!
+254876	Yo, he jacked our shit!
+254877	Get her bitch ass!
+254878	Where Pookie at?
+254879	Clown shit. Now leave.
+254880	This is over, nigga. Bye!
+254881	I heard you lil' one damn!
+254882	Fucker killed a puppy! Fuck!
+254883	'Ey, yo! We got a problem over here.
+254884	What you say to me?
+254885	Now you know you fucked up!
+254886	Dummy bitch.
+254887	You look good, girl!
+254888	They gone! We gotta tighten up, for real.
+254889	Come here. Lemme holla at you for a second.
+254890	Looky here...
+254891	Oh, you like attention, huh?
+254892	I'm a girl's girl, so I give you till the end of the sentence to start walking.
+254893	Y'all need to leave. Now!
+254894	That's that fishscale, for real.
+254895	Not a damn thang.
+254896	Shh, shh, sweetie. Mommy's got this.
+254897	I know you heard me, dummy bitch. Quit playin' games.
+254898	Yeah, keep walkin', fool.
+254899	Had enough wit' this dummy yet?
+254900	Come help me look, nigga.
+254901	I can take BuckMe too.
+254902	Don't touch me, motherfucker.
+254903	This look like yo' fuckin' house? Move around...
+254904	Clown shit. I love it!
+254905	Ooh! He's confident. I like that. Let me go fo' I cheat on my man.
+254906	Dummy bitch got something to say...
+254907	C'mon, dummy bitch, act fast!
+254908	You bold. But stupid.
+254909	Dummy bitch!
+254910	Get outta here, bro!
+254911	Catch you again, it's over for real.
+254912	You in?
+254913	What you want playa?
+254914	He can speak for himself.
+254915	Nigga has no idea...
+254916	My favorite customer! Holla.
+254917	This dog the bone collector, you heard!
+254918	You messin' wit' the wrong one.
+254919	Get over here, let's work this fool!
+254920	Where ya at?
+254921	Dummy bitch, huh?
+254922	Want?
+254923	Shut yo' mouth, dummy bitch.
+254924	Fuck you want, bro?
+254925	I think we good. Carry on.
+254926	Ya mama, ho'.
+254927	Lock down now, yo!

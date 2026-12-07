@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0171 | 350 dong | id 57886-58236
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0171_ban_dich.tsv
+# --- nhom 0x654e891ac94f1663 ---
+57886	Is this as fast as we can go? C'mon.
+57887	Uh, Jay... Why do we have this?
+57888	What the fuck? Jay, you okay?
+57889	Yeah, I'm down, just let me change.
+57890	Fine, okay, I'll go...
+57891	'Bout to be the shortest chase ever.
+57892	Hey! I can't see.
+57893	They're looking for this car, we should ditch it.
+57894	We should stay the fuck out of this, Jay.
+57895	It's dead. RIP.
+57896	Hey, seen any new faces around here? Setting up, bringing in a bunch of chemicals?
+57897	Safe code or you're dead!
+57898	Yeah, yeah, whatever you say!
+57899	Relax, jeez...
+57900	Just turn around and walk away.
+57901	Get the fucking car!
+57902	Yeah, floor it, let's get outta here.
+57903	Ay, lowkey it's a compliment.
+57904	Yo, bitch!
+57905	Spot the fucking tourist...
+57906	Do not fucking move.
+57907	Let's get it, baby!
+57908	Will you just grab a car? Please!
+57909	Well good luck!
+57910	Okay... bye.
+57911	No more cops, Jay. Get to the apartment.
+57912	You need me to reach something for you, you holler.
+57913	Fuckin' knew I should've drove.
+57914	You're going the wrong way!
+57915	Okay, I respect it!
+57916	None of those people are okay.
+57917	Get the ride and go, Jay!
+57918	Oop. I didn't know it was that serious.
+57919	I need you to lock in!
+57920	Hey, incoming ten!
+57921	Okay! Didn't realize you had a bodyguard. We good.
+57922	Your parents must be so proud.
+57923	Damn, can that thing even breathe in there?
+57924	Over here, babe!
+57925	Okay. This spot could be a good score?
+57926	What up, loser.
+57927	Cute place...
+57928	Sometimes I just snap!
+57929	Hey, wait for me!
+57930	Go get 'em, dude!
+57931	So you're gonna die soon anyway, right? Gimme your wallet.
+57932	Over behind that vehicle!
+57933	It is not hittin' today, sis...
+57934	This for a bachelor party?
+57935	Yeah, just like a Sprunk.
+57936	Are you too dumb to walk around?
+57937	You wanna get in somewhere your friends better be hot.
+57938	Ooh, I love when you doubt me.
+57939	I'm already leaving!
+57940	Well now, I'm not leaving.
+57941	Look at that, the only one who's allowed to have a gun is you...
+57942	Hey, I thought we had a connection!
+57943	Lemme get some gum.
+57944	Okay. What's uh, goin' on with your beard?
+57945	Just unlocking my potential on the Cellerichain, duh.
+57946	There you go. Looking great.
+57947	Comin on too strong, bro.
+57948	I know I shoulda filmed you!
+57949	Dude thought he was gonna be a headline.
+57950	Oh... shit, you see that?
+57951	Sorry, but you've got an annoying... energy.
+57952	The same only more.
+57953	Hey, kitty!
+57954	Chopper's down!
+57955	I'm reloading!
+57956	Watch out! They're coming around!
+57957	I think we scared the chopper!
+57958	The cops in this neighborhood know what we were wearing, you know.
+57959	Here. Have a look.
+57960	Don't even think about tryin that shit again.
+57961	Kill 'em!
+57962	Now we're talkin'...
+57963	How about I do whatever I want? That work for you?
+57964	Yup, that should throw 'em off...
+57965	Sup with you guys?
+57966	You need to chill, I'm not even doing anything.
+57967	Just let it happen!
+57968	Are you people serious? I said hi.
+57969	So bro-mantic.
+57970	Really? You're gonna shank me?
+57971	Bro, this is sick!
+57972	Oh shut up...
+57973	Yeah... we should do this again sometime!
+57974	No fuck this. Not even worth it.
+57975	You should go get a juice or something, really.
+57976	Get. The drugs.
+57977	Grab the jewelry, Jay!
+57978	I barely touched 'em!
+57979	Driving what?
+57980	Hey! Stop.
+57981	Yeah man you need your ass beat.
+57982	Wow, you're a real downer, aren't you?
+57983	~sl:0:2.13~What a fucking day...~sl:0.63~C'mon, let's get Halifax.
+57984	Oh yeah, shake it!
+57985	Hey, you got everybody fallin' asleep out there!
+57986	Keep cashing them checks.
+57987	I'll see you later, okay?
+57988	Mm, flavor smells good.
+57989	Bill me.
+57990	Now you got a problem.
+57991	Yeah, I'm over it. Later.
+57992	Holy fuckin' shit... Babe...
+57993	Eh. What are you gonna do?
+57994	You gotta be sweating in those pants.
+57995	Just seeing what's up...
+57996	The window! Watch out!
+57997	'Sup, loser?
+57998	Who's first?
+57999	It's all good! Saved me calling them on you!
+58000	Gonna need the ride, Jay.
+58001	Get the ride!
+58002	Need some cover!
+58003	Babe, I wanna hang out.
+58004	You two should enter a marathon!
+58005	Too broke for a car, huh?
+58006	What? C'mon!
+58007	Down! I want your nose touching the fucking floor!
+58008	Oh shut the hell up and go.
+58009	'Bout to scoot on by your mom's
+58010	Hey, sorry, don't let me stop you.
+58011	Yeah, no, fuck you!
+58012	Well that was... insane.
+58013	Too fucking late to walk away now, bro.
+58014	Aw, you miss me?
+58015	You are asking to get robbed in that thing.
+58016	Hey, if I could just say something?
+58017	Get your ass on the floor! Now!
+58018	I'll remember that shit!
+58019	We literally just did that.
+58020	Yeah you don't want this.
+58021	Hey. I'm in a hurry.
+58022	They can't tell us what to do...
+58023	Yeah... so, uh, yeah.
+58024	It's called texting. Look it up.
+58025	I'm gonna try and close my eyes for a bit.
+58026	You got them coked-up eyes though...
+58027	Okay... No stupid shit.
+58028	Oh, so you out here picking up fish?
+58029	Who, this guy? He's fine, okay.
+58030	Get that money, bro.
+58031	Let's just go home 'til the heat dies down.
+58032	Man, I'm tired... What a day.
+58033	Whoa! Okay...
+58034	Hey, how y'all doin?
+58035	What? I don't gotta like you.
+58036	Jay, keep it together, gotta get out of here.
+58037	You done? 'Cause I am.
+58038	Oh, silly me. Almost forgot to steal your shit!
+58039	Just one thing, babe, Your money. Now.
+58040	Trust me. He's the nice one.
+58041	That's all behind us now.
+58042	Ay, you see that?
+58043	You wanna fuckin' go?
+58044	Uh-oh. Not the rando...
+58045	Lady, shh...
+58046	Uh-oh, did we spend it all on the honeymoon?
+58047	You take this to work?
+58048	Where we goin in this?
+58049	Okay. Dear God though.
+58050	I love the disco balls in here.
+58051	Okay, I-I don't even know what to say about that.
+58052	Ugh, gross.
+58053	Look at you, making friends...
+58054	Oh damn, sorry.
+58055	Actually, never mind. No point.
+58056	You got any moves left?
+58057	You wanna do it do it
+58058	Whew... can we just go check on Cal now?
+58059	Shit! The bag!
+58060	Yeah. We needed that bitch.
+58061	How about a date?
+58062	Ever try couple's therapy?
+58063	Whoa, whoa, this doesn't need to get out of hand.
+58064	Yup, fuck that!
+58065	So, can I get a lap dance?
+58066	I'm gonna do my own thing. You got the ride?
+58067	Oh, hell no it's on!
+58068	I bet they're glad you're here...
+58069	Whoa, new jacket?
+58070	Hey, I'd be pissed too.
+58071	That guy didn't even have a fuckin' plan!
+58072	Have a good one tonight.
+58073	Don't worry about it, just go.
+58074	Hey, I'm here for it.
+58076	How 'bout we go over here?
+58077	Can you take our ride back to the penthouse?
+58078	We're good!
+58079	Maybe this spot stays between us...
+58080	Hey, dumbass.
+58081	Move! Over there!
+58082	I love that car.
+58083	They're runnin' from you, Jay.
+58084	Stay sharp...
+58085	Where's your ride, bro?
+58086	Hey, just seeing if you knew where I could grab a Cafecito...
+58087	Taking a smoke break, nice.
+58088	Hey, that's comin' out great.
+58089	Final Chapter run this spot...
+58090	I'm good on these idiots. Over to you.
+58091	Yeah, you keep up good.
+58092	Yo, I signed up for fishing. What the fuck are you doing?
+58093	What if we threw some hats on?
+58094	Looking good, girl...
+58095	Oh hell no, I'm fuckin' out of here.
+58096	Make it clap!
+58097	Hey, stop it!
+58098	Hey, c'mon. We gotta go. Let's get this over with.
+58099	Hey, hey, my bad, miles away.
+58100	See that? That's a pay day right there...
+58101	You want a cookie?
+58102	Probably nothing anyway...
+58103	Nice fit, man.
+58104	Oh you know, just watchin' where I step.
+58105	These guys still got beef with us...
+58106	Nobody move, this is a fucking robbery! Make sure they get the message.
+58107	Just get it done, okay?
+58108	Am I supposed to be intimidated right now?
+58109	Careful, I'm fucking crazy too.
+58110	Quit rubbernecking, yo.
+58111	Your phone. Now, mama.
+58112	Okay, we need some new clothes...
+58113	Wow... does that hurt?
+58114	That dog's obsessed with you.
+58115	Hey. There been anything sketchy going on around here? New people, weird smoke, that kind of thing?
+58116	Hey. See how everybody's vibin', but you?
+58117	Hey, I got it, so fuck it.
+58118	'Ey, I could keep going, or I could get what I fucking came for!
+58119	Hey! Who you gonna tell?
+58120	Get that shit out of my face.
+58121	Jason. Get the drugs.
+58122	Wait, are you okay though?
+58123	Bro. We're good.
+58124	You just parked, or what?
+58125	Well, we love that.
+58126	Okay if I pet 'em?
+58127	Nah, I wanna take it there.
+58128	See, now you caught our attention!
+58129	Oof, wrong place, wrong time...
+58130	Just here for the gold rush or whatever.
+58131	She knew she fucked up.
+58132	Better hope your friends can fight.
+58133	Not a thought in that pretty little head, hm?
+58134	C'mon, officer, make me famous!
+58135	You people are fuucked.
+58136	Shit, they found us.
+58137	Okay, I see we got some upgrades!
+58138	Mm, not right now.
+58139	Sorry girl, but you're too fucking annoying.
+58140	Ooh I'm down for that.
+58141	Nice spot you got there!
+58142	I'm stuck over here!
+58143	Zip it, sis.
+58144	Yeah, you're a weirdo.
+58145	Really? This is what we're stealing?
+58146	What a surprise. You're a pussy.
+58147	Enough. You're too good at this.
+58148	You having a good night?
+58149	Remember nobody likes a snitch!
+58150	No, bitch!
+58151	Aw, babe. Let's do it another day.
+58152	I'll walk wherever I want, bitch.
+58153	Oh, fuck off, fedora.
+58154	Gotta be a code somewhere...
+58155	'Kay, they were freaking me out.
+58156	We're going there again?
+58157	You and your friend are about to have a bad fuckin' day...
+58158	Nah, you go, old man.
+58159	What the hell was that!
+58160	C'mon, Jay, I wanna play.
+58161	What, you worried about people seeing you suck at your job?
+58162	Let's go to the mod shop – switch the ride up a little.
+58163	Oh, no. No, no, no, no, no...
+58164	This is fancy!
+58165	I kinda wanna check out that Mud Club.
+58166	Well, didn't expect that...
+58167	Great, so you knew this was coming.
+58168	You're one of those angry dudes, aren't you?
+58169	What? You gonna putt me to death?
+58170	That house! Goals!
+58171	This storm's intense.
+58172	See? It's fine.
+58173	Yo, you tryin' to get rolled out here?
+58174	I'm all good here, thanks.
+58175	Next hole. C'mon.
+58176	Fuck you, figure it out!
+58177	Ma said Tomas is learning to swim.
+58178	It takes two, bitch.
+58179	It's just a little remix.
+58180	Anyone else wanna fuckin' try me?
+58181	Yeah you're trouble, I know it.
+58182	And we're out.
+58183	You must be wasted!
+58184	She did not think that through.
+58185	Yes, love you.
+58186	Everybody in there. Go. Now.
+58187	We spooked 'em.
+58188	Shit... ow.
+58189	We still got the other building!
+58190	Yo, over here.
+58191	Girl, who's watchin' you?
+58192	Oh, so you wanna end up like them?
+58193	Ah I dunno just some alone time.
+58194	Oh. Okay.
+58195	Ah she was just yapping.
+58196	Hey, at least I do the fun drugs.
+58197	Stop the car!
+58198	Hey, you seen any new faces round here recently? People setting up shop? Smoke, bad smells, that kinda thing?
+58199	Thanks for helping out back there.
+58200	'Sup, dummy?
+58201	Bounce that shit!
+58202	We should film a music video.
+58203	Okay, so you're a lil' bitch. Got it.
+58204	They both came out so good!
+58205	No, sorry! I just got one.
+58206	Just looked too pathetic!
+58207	You decide?
+58208	Jason! Hold up!
+58209	Okay. Bye.
+58210	Babe, that was kinda bad.
+58211	Oh shit, are you crazy?
+58212	Lay down. Both of you, let's go!
+58213	Damn it, they got the car.
+58214	I think we should make a withdrawal.
+58215	Get this thing on the ground!
+58216	You guys should hang out underwater.
+58217	Can you take the ride to Moses?
+58218	Bitch, please.
+58219	Uh-oh, here we go... oh jeez...
+58220	There's a dog!
+58221	You're not even a little curious?
+58222	Heard the UV's like eight today.
+58223	Um, chill.
+58224	Wow, it's like you were in the army or something.
+58225	This came out of nowhere, huh?
+58226	What you just standing there, C'mon!
+58227	I'll do it... if I was blind.
+58228	'Kay, they're gone for now...
+58229	You get those man boobs from drinkin' IPAs or you got like a genuine problem?
+58230	Quit the bad bitch act and say hello...
+58231	Yeah! See you later.
+58232	Then why you still here? Go.
+58233	Don't make me laugh.
+58234	And fuck it.
+58235	Oh shit, what's up?
+58236	One day at a time.

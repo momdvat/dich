@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan final_p0613 | 350 dong | id 398900-399249
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0613_ban_dich.tsv
+# --- nhom 0xefc4a4b3ff493560 ---
+398900	Just give me those hands, that's it...
+398901	You ever been tased?
+398902	Officer down! Officer shot!
+398903	Alright get on the ground! Get on the ground now!
+398904	Hold on hold on, I'm trying to conduct police business here, what's so important?
+398905	Subject is fleeing on a bicycle
+398906	Hands open! Stay still!
+398907	257, we're taking heavy fire!
+398908	Okay, we got multiple armed suspects.
+398909	Subject is driving an armored vehicle, repeat subject in armored vehicle.
+398910	Don't make me deal with you again.
+398911	That's not an excuse.
+398912	257, we need some more officers down here.
+398913	Dispatch... no visual on the suspects... I'm gonna... search the area.
+398914	321, I have the suspect on foot, headed east.
+398915	Hey, man, put that away, alright?
+398916	913, subjects' location unknown.
+398917	913, need aviation down here as soon as possible.
+398918	257, please advise all responding units to set up on the west side.
+398919	257, vehicle 10-97. They ditched it.
+398920	Moving in to try another PIT!
+398921	257, visibility's low.
+398922	Suspect went indoors, looks like they're barricading themselves in!
+398923	You got a chance here to end this nice and easy! I suggest you take it!
+398924	Enough! It's over.
+398925	You're okay, you're fine.
+398926	That was an order, you understand?
+398927	913, K9 deployed!
+398928	Suspect is on foot headed north
+398929	Look at me, do not move. I don't wanna hurt you.
+398930	321, suspect is carrying a rifle.
+398931	Hey. Excuse me, just wait there a second.
+398932	Again! Hit them again!
+398933	New partner's fine as hell.
+398934	Do it now! You don't wanna get hurt!
+398935	'Scuse me sir, mind tellin' me what's going on here today?
+398936	Need this vehicle outta here, c'mon, move along...
+398937	846, subject is in custody.
+398938	Goddamn, suspect vehicle is fast, don't think I can stay on them!
+398939	You need some kind of assistance?
+398940	Suspect is armed! Watch that weapon!
+398941	That's it, I'll bring you in myself!
+398942	That's good impact on suspect vehicle!
+398943	Look at me, relax. Okay?
+398944	257, I have nothing to report.
+398945	Subject grabbed another vehicle.
+398946	Lost visual on the suspects. I'm gonna search the area.
+398947	Hey, I got one here... something's not right.
+398948	Shit like that will keep you scratching your head. What the fuck, bro....
+398949	Stop now or you will be shocked!
+398950	257, subject grabbed another vehicle.
+398951	You can still make it out of this!
+398952	Watch her! Watch the hands!
+398953	Injured civilian on me.
+398954	913, we're about done here.
+398955	Got one here that doesn't wanna cooperate.
+398956	Get your hands up now!
+398957	Subject is fleeing on a PWC.
+398958	I'm not fucking dying out here!
+398959	Hey fuck, she's got a gun!
+398960	913, possible visual on a known suspect here.
+398961	Get that vehicle out of here!
+398962	913, subject is in a boat.
+398963	Stop. Don't do it.
+398964	I'm gonna try to move, cover me!
+398965	Ahh fuck! I need help over here!
+398966	Dispatch, I got a furry vehicle in sight! Send additional units immediately!
+398967	For real, like we gotta be up, bro. Can't relax, not even for two seconds.
+398968	846, subject has a bike.
+398969	Hey, hey! What are you thinking? You can't be there! Leave now!
+398970	913, setting the box!
+398971	257, shots fired, shots fired!
+398972	We got a wounded individual on the scene, dispatch...
+398973	If you do not come out, we will be forced to send the dog in after you!
+398974	846, person down, requesting rescue.
+398975	846, I got their rear tire!
+398976	Shit I lost visual!
+398977	Keep em where I can see 'em!
+398978	I got a body on me.
+398979	846, please advise all responding units to set up on the north side.
+398980	You be good, you hear me?
+398981	Got a couple calls. You trespassing here?
+398982	Fuck, they took off again!
+398983	321... I lost visual on the suspects... gonna keep looking.
+398984	Ugh... I'm done... Waste of my time...
+398985	Okay perfect get the kitty... Yeah, yeah, pink is cool. She likes pink.
+398986	What...the fuck?
+398987	That's them, dispatch! Send additional units, I'm headin' in!
+398988	257, subject has a motorbike, fleeing the area now.
+398989	Keep looking boy, c'mon...
+398990	ID confirmed, engaging suspect to make arrest.
+398991	Show me your hands! Do not make me shoot you!
+398992	Stay right there! You are under arrest!
+398993	Alright, you can drop your leg.
+398994	913, bringing in a couple knuckleheads.
+398995	Think I tagged 'em somewhere!
+398996	We really fucked up some spring breaker last night.
+398997	Focus up, watch for movement!
+398998	Um, look, I don't wanna be an asshole, okay?
+398999	321, Requesting permission to ram them!
+399000	Come on, man, why you got a gun out? Put it away.
+399001	Zoek! Go on!
+399002	913, subject is in custody here.
+399003	Got the vehicle here, looks like they ditched it.
+399004	321 gonna need some backup, they're armed.
+399005	What'd they say? Hands!
+399006	Shut up. You had your chance.
+399007	257, negative.
+399008	Don't! I will fucking shoot you!
+399009	We're not going away! It's over!
+399010	Subject is female, Hispanic, medium height.
+399011	913, also on scene
+399012	It's time for you to leave.
+399013	I'm at the scene, over.
+399014	That guy back there look weird to you? Think we should talk to him?
+399015	913, civilian injured.
+399016	913, can we get more officers to our location.
+399017	Dispatch, got my K9 on the scene!
+399018	Police! Announce yourself and come out!
+399019	They're pinned down! Don't give 'em an inch, c'mon people!
+399020	Hey, what're you doing, get down from there!
+399021	Nothing here.
+399022	Not here.
+399023	846, need air support down here as soon as possible.
+399024	I will fucking shock you! Stop now!
+399025	He's low! On the ground!
+399026	Oh, you don't know how to respect a police officer? Well, a little jail time can be very educational.
+399027	Dispatch, I'm not seein' anything. I think we gotta call it.
+399028	Oh shit, dispatch! I got eyes on that furry!
+399029	Police! Hands where I can see 'em.
+399030	913, subject is in the water.
+399031	Get out of the way! Move!
+399032	Dispatch, no visual on the suspects. Doing a sweep now.
+399033	Vehicle has multiple blown tires!
+399034	Hey. Hey! Driver! Look!
+399035	846, subject grabbed another vehicle.
+399036	257, subject has taken a plane, repeat, subject has a plane.
+399037	Affirmative, HQ.
+399038	846, we have a robbery in progress.
+399039	No, that's negative
+399040	Show me your hands now.
+399041	Advise all units to approach on the north side.
+399042	Advise all units to approach on the west side.
+399043	257, subject is on a motorcycle.
+399044	321, you guys gotta get down here... I think everybody's gone
+399045	Hey she's here!
+399046	913, possible ID on the male suspect!
+399047	846, setting the box!
+399048	257, subject is escaping in a chopper, repeat, subject in a chopper.
+399049	Show me your hands. You're under arrest.
+399050	Subject is hit!
+399051	If this is how you wanna do it... freeze. Show me your hands.
+399052	Come on. Stop. Don't do this.
+399053	Alright, find 'em!
+399054	257, we're wrapping up here.
+399055	Got a disturbance over here.
+399056	'Kay, let everybody know they're armed.
+399057	846, finishing up over here.
+399058	846, subject is in the water.
+399059	Just like we trained for boy, sniff 'em out...
+399060	Subject has an armored vehicle.
+399061	Dispatch I do not have visual on the suspects. Gonna do a sweep.
+399062	257, we have lost the subject.
+399063	Do you... wanna get shot?
+399064	Fuck! I need NOOSE down here!
+399065	Why you got that thing out? Put it away.
+399066	Furry confirmed, furry confirmed! I'm moving on this freak, dispatch, send back up!
+399067	Listen, I'm not messin' with you, I'm livin' to see tomorrow, alright? I'm gone...
+399068	I'm gonna let this slide. Don't make me change my mind.
+399069	Just found a body at the scene.
+399070	257, subject has a bicycle.
+399071	913, subjects' location unknown, repeat, their location is unknown.
+399072	321, intersection is blocked!
+399073	I need some cover now!
+399074	Get some more units down here!
+399075	On me. Got something.
+399076	Hey, hey! Multiple armed, find cover!
+399077	Watch it, she has a gun!
+399078	846, pursuing subject.
+399079	913, subject has a motorbike, repeat, subject has a motorbike.
+399080	Do it! Put it down! Down!
+399081	Thanks, man I appreciate it. I'll see you over there later.
+399082	We can't fuckin' move!
+399083	846, I have subject in custody.
+399084	Got somebody here I'll talk to em.
+399085	Turn around! Turn around now!
+399086	Raided a nursing home yesterday. NOOSE and everything.
+399087	You need to clear out of here! Do it now!
+399088	You gotta go. Clear out now.
+399089	257, subject has abandoned the vehicle.
+399090	This one's clear.
+399091	We got injuries here.
+399092	Don't move do not move!
+399093	257, please advise all responding units to set up on the south side.
+399094	Step out of the vehicle right now.
+399095	No! Officer down! Officer down!
+399096	Paws in the air! If you scratch me, you're dead!
+399097	She's out! She's reloading!
+399098	Look at me, find some cover! Right now!
+399099	They lost their fucking mind...
+399100	I don't wanna shoot you! Drop it now!
+399101	Hey! Leave the area now!
+399102	Tell you what, fine. Just stay out of the way.
+399103	Hey! Leave the area right now!
+399104	C'mon, you can't stay here.
+399105	Don't reach for anything!
+399106	Eyes peeled, we're finding this guy, alright?
+399107	Alright, tell you what, since you're being honest with me, I'm gonna let it go.
+399108	I'm gonna go have a look, just hang tight.
+399109	Just a sec... What's up? You need help?
+399110	Hey, I'm busy, keep moving.
+399111	Just shot out another tire!
+399112	Keep him pinned, wait for backup.
+399113	Nothing over here.
+399114	Got multiple suspects, think they're all armed.
+399115	Dispatch, got someone in custody. Heading down to the station now.
+399116	846, subject has taken multiple hostages.
+399117	What, am I supposed to be scared of you?  I got real police work to do...
+399118	Let's see those hands.
+399119	Drop the fucking knife now!
+399120	913, subject fleeing on a PWC.
+399121	If I have to warn you one more time, I'm gonna get you for obstruction.
+399122	913, requesting more officers to our location.
+399123	You're about two seconds away from disorderly conduct, do you understand me?
+399124	I hit her, I hit her!
+399125	You are under arrest. Do not move.
+399126	913, subject is in a helicopter, repeat, subject in helicopter.
+399127	You need to comply! Stop the vehicle!
+399128	OKAY, easy, we keep them there, wait for NOOSE.
+399129	All units be advised approach from the north.
+399130	I guess you only learn the hard way. Freeze, right there!
+399131	Pull onto the shoulder now!
+399132	Where's his hands?
+399133	Yeah, that's not happening!
+399134	Suspect is on foot and heading south
+399135	Whoa, hey, why's it gotta be like that?
+399136	Hey! Stop and maybe I'll let you off with a warning!
+399137	Move up, go, go!
+399138	846, I have nothing to report so far.
+399139	OKAY, you need to get out of the vehicle.
+399140	Multiple suspects! Get down!
+399141	Yo you really don't wanna be playin' with us.
+399142	I don't have visual anymore... but searching the area.
+399143	Miss? Miss. Hey.
+399144	Shit, where are they? Who's got eyes?
+399145	Pull the vehicle to the side of the road right now!
+399146	913, we're wrapping up down here.
+399147	I need help over here!
+399148	They got a weapon on em.
+399149	Get some back up down here now!
+399150	Ma'am you're gonna need to move your vehicle.
+399151	913, subject has gotten onto a vehicle, repeat onto a vehicle!
+399152	Just act right out here.
+399153	Give me some fucking cover!
+399154	Fass!
+399155	Trying the next location.
+399156	You're just making this worse! Come on out and we can all go home!
+399157	Sure, let's do it! You're about to get a pic with a twelve-time officer of the month, you know that?
+399158	Sorry, gotta take this.
+399159	321 what's the ETA on NOOSE?
+399160	Suspect is getting out! They're on foot!
+399161	HQ we got injured over here.
+399162	Subject is now on a boat.
+399163	913, subject has a bike, repeat fleeing on a bike.
+399164	Vehicle 10-97. They ditched it.
+399165	Dispatch, K9's got 'em!
+399166	Stay where you are! Stay Where You Are!
+399167	I got you, move!
+399168	That's real nice of you.
+399169	257, subject is on a vehicle! Repeat: subject is on a vehicle!
+399170	Can't help ya right now, sorry...
+399171	Okay, do me a favor and just clear out of here.
+399172	846, got a body over here.
+399173	Do it now! You're gonna get shot!
+399174	Fuck! K9 down!
+399175	Uh huh, just wait till you need some help.
+399176	She's prone!
+399177	Wait for her move, we know where she is.
+399178	I'm gonna shoot you! Stop!
+399179	Alright, that's enough
+399180	I'm gonna have to write you a ticket today, alright?
+399181	913, they got through, they're still moving
+399182	846, advise all inbound units to approach from the north.
+399183	Hey, police! Stop!
+399184	What's goin on, huh?
+399185	846, subject has taken an armored vehicle, repeat, subject is in armored vehicle.
+399186	Keep your hands where I can see 'em.
+399187	Get this vehicle out of here.
+399188	913, subject is in custody.
+399189	Suspect is now on a boat!
+399190	Negative, no.
+399191	Dispatch, disregard that backup request. Situation under control.
+399192	Dispatch, all officers are down! It's just me! I need help!
+399193	Shit officer down!
+399194	Fuck, be advised, suspect vehicle is overturned
+399195	Alright, now you better keep cooperating, you hear me? I'm in charge here!
+399196	Dispatch, we need more officers here!
+399197	Better keep an eye on you....
+399198	Shots fired, who saw it?
+399199	321, I think I have eyes on that female suspect here!
+399200	Well, you gotta go.
+399201	Knew I'd find your ass again!
+399202	Get out now, or shit's gonna get real bad for you!
+399203	I know it's annoying, but we gotta keep the community safe. And grab any large sums of cash we find.
+399204	Hey! Hey! They're not slowing down!
+399205	846, requesting fire-rescue.
+399206	Requesting permission to fire on their tires!
+399207	913, we have lost the subject.
+399208	Listen to me, put it down!
+399209	321, they're armed.
+399210	I will fucking shoot you! Do you understand?
+399211	Can't talk right now, move along.
+399212	Damn, that was pretty good!
+399213	I wanna see your hands!
+399214	Okay, stay here I'll take care of it.
+399215	Do not make yourself a problem.
+399216	913, subject is on a motorcycle.
+399217	913, please advise all responding units to set up on the south side.
+399218	Excuse me but you're gonna have to move that.
+399219	You guys wanna grab lunch soon?
+399220	913, nothing to report here.
+399221	I'm gonna move, cover me!
+399222	What's up? Got a couple complaints.
+399223	321, possible visual on suspect's vehicle here. Standby.
+399224	257, requesting more officers to our location.
+399225	Crossfire, watch your crossfire!
+399226	You trying to get locked up? Cos this is how you do it.
+399227	Turn it off. Step out of the vehicle.
+399228	Keep your hands still. Don't move.
+399229	Dispatch we gotta get NOOSE over here now!
+399230	K9's got a hold of our suspect!
+399231	Dispatch, crime scene's growing. More at my position.
+399232	846, possible disturbance on me.
+399233	This is the police! You need to approach calmly and slowly with your hands in the air!
+399234	Somebody here wearing a mask.
+399235	Now! They're open!
+399236	Spread out, look around.
+399237	257, subjects are fleeing the area.
+399238	Check over there, okay?
+399239	I said don't fucking move!
+399240	I can't fucking move over here!
+399241	Where the hell is NOOSE!
+399242	So what's with the mask? That just for style? Doesn't seem stylish.
+399243	You make me say it again and I'm bookin' you right here...
+399244	846, they left the vehicle here.
+399245	846, I'm here, no visual on suspect.
+399246	I defused a bomb over here last night... For real.
+399247	Put the weapon down now.
+399248	Shit, you again? Don't move!
+399249	Multiple persons down, get fire rescue on their way.

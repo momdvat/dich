@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan final_p0222 | 350 dong | id 277112-277461
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0222_ban_dich.tsv
+# --- nhom 0x470c8a64e28e01c1 ---
+277112	Okay, just got here, where we at?
+277113	We got another target!
+277114	Moving downstairs.
+277115	Run her down!
+277116	You guys just gonna hide forever?
+277117	Officer fucking down! Shit... uh... shit! Officer down!
+277118	It's over, bro, you're done!
+277119	Come on, move up!
+277120	How bad you guys want this to be? Give up now!
+277121	Hey! You right there!
+277122	Lock this shit down! Don't let 'em out!
+277123	Last chance before we come get you!
+277124	Got one! Go for the other!
+277125	Stomp this fuckin' idiot!
+277126	Set a fucking box! Keep 'em here!
+277127	This is it, lady!
+277128	Get the building locked down!
+277129	You know who we are?
+277130	I heard you could fight, Caminos, what is this?
+277131	Give up! Come outside! Let's go!
+277132	There! I got you!
+277133	That's her! I got her!
+277134	Wait... I think I see her.
+# --- nhom 0xf3495a9a6cf0c61b ---
+277135	284, let's get it!
+277136	284, confirmed eyes on suspect!
+277137	Perp's gotta be close!
+277138	Cancel that, dispatch. Not our perp...
+277139	Okay... just be cool.
+277140	I see him, I see him!
+277141	Listen to us or get the stun gun!
+277142	Shit – suspect just got on the train!
+277143	Again? Seriously? Hope you learned how to act right...
+277144	Whoa, back it up, give me some space...
+277145	Just keep it moving, people!
+277146	I'm not telling you again, get out!
+277147	284, suspect's making a run for it!
+277148	Scene's cold so far.
+277149	Hey! Outta the way!
+277150	Hey I'm trying to do you a solid, but we can talk back at the station if that's how you wanna be...
+277151	Stay right there. Hands where I can see 'em.
+277152	284, ready!
+277153	Everyone move back!
+277154	Bro, I don't know what you're on, but this ain't the spot to party, alright? Cut it out...
+277155	Hey! You can't be acting like that around here, you gotta go! Now!
+277156	Whoa, whoa, whoa, wait!
+277157	Hey! Hey! Don't run!
+277158	~sl:0:2.39~Look, I'll be chill about this, okay?~sl:0.08~But you pull this kinda stunt again and you're done, you understand that?
+277159	Stop the vehicle now!!
+277160	Uh, you know, some cops would fuck you up for saying shit like that...
+277161	Dispatch, we got a major wreck out here! Vehicles everywhere, it's gnarly...
+277162	Move it, come on!
+277163	Got a wreck out here, dispatch. Nothing too crazy...
+277164	Hey, hey! You can't be over there, you gotta go!
+277165	284, we need backup!
+277166	You don't wanna get shocked, right? Then listen to me.
+277167	Perp went in there!
+277168	C'mon, move, move, time to go...
+277169	Pretty lame, bro...
+277170	Wait, hold up, I might have something...
+277171	Let's wrap this up. Detectives'll figure it out.
+277172	I don't really have time for this...
+277173	284, uhh, I might have a furry here, dispatch. Standby, gonna check it out...
+277174	Yeah, yeah, sure thing...
+277175	You just lost your driving privileges! I'm taking you in!
+277176	Looking for our girl. No sign yet.
+277177	Need everyone to clear outta here!
+277178	Okay, push up, push up!
+277179	You! Leave the area!
+277180	284, just got here as well...
+277181	Furry confirmed! I repeat, furry confirmed! Send everyone you got, dispatch! I'm gonna engage!
+277182	Hey! Stop filming, you need to clear out.
+277183	Seriously. You're seriously going to make me do my job.
+277184	Hey! Get back! Now!
+277185	Up, come on, let's go...
+277186	Taking fire! No eyes on shooter!
+277187	284, think I might have someone here, standby.
+277188	Hey, drop that weapon! Drop it right now!
+277189	You're about to get the stun gun!
+277190	284 confirmed ID on suspect, moving in.
+277191	Drop the gun! I won't tell you again!
+277192	Stay right there! Stay right there.
+277193	Hey, can I talk to you for a sec? What's going on here?
+277194	284, get some backup down here!
+277195	Hey! You got eyes, right? Get outta here!
+277196	Police! Building's surrounded! You're outta options! Come out now with your hands where we can see 'em!
+277197	Careful! Watch her hands!
+277198	Keep an eye on those exits!
+277199	284 on scene!
+277200	284, lost visual!
+277201	Drop 'em! Hurry up!
+277202	You need to come out, hands above your head! You understand? Give it up!
+277203	This chick's using cover!
+277204	Oh shit, dispatch, dispatch!! I got eyes on our furry!
+277205	Dispatch, no visual on either of 'em. Moving to search...
+277206	284, have eyes on a possible vehicle of interest.
+277207	It's nothin' big... just need to sit down with you for a minute, okay?
+277208	Moving in, moving in!
+277209	Hey! 284, suspect's getting violent out here!
+277210	Stop, or we will use force!
+277211	I said stop, right now!
+277212	Watch the gun, watch the gun!
+277213	Got you, you furry little bitch!
+277214	Keep pushin', keep pushin'...
+277215	Stop! Just put your fuckin' hands up!
+277216	Get back! Shocker, shocker!
+277217	I see her! Right there!
+277218	Off the bike, let's go!
+277219	Yup, that's our vehicle. Moving in...
+277220	Watch hands, watch hands!
+277221	She's probably here somewhere...
+277222	Why can't you just go? Why's that so hard?
+277223	Eyes on suspect! I have eyes on suspect!
+277224	Put your stupid little paws up!
+277225	Hey! Closed perimeter! That means leave!
+277226	I just need you to come with me to my cruiser.
+277227	Come on, dispatch, I lost visual!
+277228	Just stay outta my way.
+277229	Jesus fuck, I'm pinned down!
+277230	Hands up, hands up!
+277231	Think I might have something!
+277232	I said stop talking!
+277233	Hey! Out! Right now!
+277234	You need us for something or what?
+277235	Bro, if they scattered, I'm gonna be pissed...
+277236	Hey, can't go this way, back it up!
+277237	Do I seriously gotta deal with you?
+277238	Hey! Hey, stop right there!
+277239	Another one! Look!
+277240	Dispatch, heads up, we might have someone tailing us...
+277241	Don't make this worse for yourself!
+277242	Knife, knife, knife!
+277243	Hey! Yo! I'm pinned down over here, I'm stuck! Help me out!
+277244	Stop that! The hell is wrong with you!
+277245	Think you're real cool, talking shit to a cop? Let's see how cool they think you are in jail.
+277246	She's pinned down!
+277247	Who lost the perp? Just keep looking!
+277248	Look alive! Look alive!
+277249	Don't move! Show me your hands!
+277250	Hey hey, what the hell?
+277251	Not happening. Beat it...
+277252	Don't see him just yet!
+277253	Shit, suspect took off! They're running!
+277254	Damn it, 284, lost sight of our suspects. Gonna sweep the area...
+277255	You're just making things worse for yourselves! It's time to give it up and come out!
+277256	Step aside, please...
+277257	Shh. Quiet. Just stay calm.
+277258	Suspect entering a vehicle!
+277259	Suspect's cornered, keep it up!
+277260	Honestly, I dunno...
+277261	Agh, stop! Enough!
+277262	284, on scene!
+277263	This is your last chance – stop the vehicle!!
+277264	Hey! Can't be running around like that...
+277265	Hey... we're good. I'm getting another call, anyway...
+277266	Last chance. I'm not telling you again, come on.
+277267	One of you better find this jackass...
+277268	Oh fuck, they're not slowing down!
+277269	Psh, wow, so anti-authority.
+277270	Uh, hey... you wanna come talk to me real quick?
+277271	Yo, what's up...
+277272	284 on scene.
+277273	Hey, wanna watch where you're going?
+277274	Seriously? Just put the gun away, okay?
+277275	You need to stop your vehicle!
+277276	Hands behind your back. You don't get crazy I don't get crazy.
+277277	Gonna try to PIT again, I'm getting them this time...
+277278	Ay, we got an officer hit over here!
+277279	Uh, whatever, bro.
+277280	Hey! Don't! Or I will light you up like it's nothing!
+277281	Dispatch, might have eyes on our suspect, standby.
+277282	Shit, dispatch! They jacked the truck!
+277283	S'cuse me. You got a minute?
+277284	Stop and turn around! Now!
+277285	No sign of suspect. Gonna keep lookin'.
+277286	Everyone get back! Get back!
+277287	Are you fucking kidding me? Dispatch, lost visual...
+277288	Wait, wait, I'm... I'm... I'm done, okay?
+277289	Fuck this... dispatch, can I just go?
+277290	I told you to shut up.
+277291	284, might have eyes on our suspect.
+277292	Dispatch, this crime scene just got bigger...
+277293	Hey! Hey! Someone wanna help me out over here?
+277294	Hey, what's going on, you hiding out or something?
+277295	I need you to drop the weapon.
+277296	Come on... you really wanna make a problem? Just stop.
+277297	Yes, alright, moving to PIT!
+277298	What is that, you see that?
+277299	Look, I'm too hungover to deal with this right now, just move along!
+277300	Oh shit, hey, hey!
+277301	Hey, miss, can you move along?
+277302	Get outta here, okay?
+277303	You trying to get arrested or something? Move!
+277304	Dispatch, need some backup out here!
+277305	Exit with your hands up!
+277306	Uh, forget I said anything. Not our perp's vehicle.
+277307	You can't be here, clear out.
+277308	Is that mask like a... sex thing, or what's going on?
+277309	That's what I'm talkin' about! They're spinning out!
+277310	C'mon, right now!
+277311	Can you just knock it off? C'mon.
+277312	Police! One of you better tell me what's going on, right now!
+277313	Suspect's running, they're running!
+277314	Stop stop stop! I give up!
+277315	Focus, bro, eyes open!
+277316	Set a box! Lock this place down!
+277317	Let me see those hands! Hands!
+277318	284, got some unusual activity here, might be our perp.
+277319	Dispatch... gotta stop... I'm about to puke... might need medical...
+277320	Move the vehicle! Now, let's go!
+277321	Get those exits! Cover 'em!
+277322	Shit. 284 lost visual on suspect.
+277323	I'm gonna put your head in the trophy cabinet, freak.
+277324	They got the cargo!
+277325	Just put the weapon on the ground!
+277326	Gonna take a tire out!
+277327	Shit. Multiple bodies here. All gross.
+277328	Yeah, I'm not looking for more work here. Just don't do anything too stupid...
+277329	That means now, not when you feel like it.
+277330	That's true, for sure...
+277331	Douchebag's using cover!
+277332	I power through a hangover to make it to my shift and this is what I gotta deal with?
+277333	Open up on him!
+277334	Where's my backup, I need it!
+277335	What the hell? Are you high?
+277336	Just relax. Stay right there.
+277337	You think I care about you? Pft. I don't.
+277338	I already gave you a chance and you blew it, so let's go, you're coming with me.
+277339	Ah shit, PIT failed, dispatch, suspect's still on the move...
+277340	'Scuse me, miss, mind telling me what's goin' on here, today?
+277341	Okay that's it! You're under arrest, give me those hands!
+277342	Ugh, not now...
+277343	I can PIT 'em! Come on, am I good, dispatch?
+277344	Aw, ride's totally fucked, dispatch!
+277345	Dispatch, we got multiple wounded on the scene – gonna need EMS
+277346	She got away!
+277347	284, can we get SWAT over here?
+277348	Hey! Don't you move!
+277349	Dispatch, I got a furry vehicle right here. Moving to engage! Can't let this animal run!
+277350	No eyes yet.
+277351	No... I'm done with this bullshit.
+277352	What did I just say?
+277353	~sl:0:2.22~Definitely on drugs. I know the look.~sl:0~Same one I got on my department ID card.
+277354	I'm not gonna repeat myself, do not move!
+277355	Hands, hands!
+277356	Hey! You trying to act guilty? You want me to just cuff you right now?
+277357	Oh, shit! Officer down, not moving...
+277358	They're running, they're running!
+277359	Suspect has a stun gun! Watch out!
+277360	Dispatch, I'm inbound.
+277361	Oh shit! Stay right there!
+277362	This whole state is sun-damaged, seriously.
+277363	That's enough, get outta here!
+277364	It's fine, just chill out...
+277365	You guys been here chilling here long? Wanna tell me what's going on here?
+277366	Police! We need you to exit with your hands up!
+277367	Alright. Good enough for me. Now why don't you get outta here...
+277368	Pack it up man, let's go.
+277369	Anybody got eyes on her?
+277370	Uh-uh, not in here! Take it outside...
+277371	Dispatch I'm in route, guess I'll check it out.
+277372	284, shots fired, shots fired!
+277373	Dispatch, additional wounded at the scene!
+277374	Dammit! Can't reach!
+277375	284, need air support over here, ASAP!
+277376	Hey, got you!
+277377	Clear outta here! It's not safe!
+277378	Comply! Hands up!
+277379	Seriously, again? C'mon...
+277380	Someone had a rough date. Got a body here.
+277381	Nowhere to go! Just surrender!
+277382	Not today, not today!
+277383	Last chance! Put it down!
+277384	Fuck... last warning!
+277385	Hey, can't follow a cop around. That's harassment or something.
+277386	We're gonna find you! We always find you losers!
+277387	He's got a weapon on him!
+277388	You! Just stay where you are!
+277389	Whoa, holy- hey! Freeze, you psycho freak!
+277390	Area's off limits. Sorry...
+277391	Nope, nope... they don't pay me for this!
+277392	What, too cool to talk to me? I'm a cop. You talk when I tell you.
+277393	Got you, I got you!
+277394	Alright! Don't move!
+277395	Hey sir, you got a sec? Help me out. What's going on here?
+277396	That's them, dispatch. I'm moving in...
+277397	Oh what, you gonna “remain silent”? So annoying...
+277398	Get out of the vehicle! Out!
+277399	You're about to get your shit rocked when backup gets here...
+277400	Suspect's on the move!
+277401	Police! What the hell's going on here?
+277402	Set up a perimeter!
+277403	I'm serious, come on! do it!
+277404	Don't do anything stupid with that thing, alright?
+277405	You hear that right?
+277406	I need police backup at my location!
+277407	Don't make me tell you again! Go!
+277408	Such a hassle, man. Jesus...
+277409	Not gonna warn you again! We will take you by force!
+277410	She has a weapon!
+277411	Uh, don't have eyes on him!
+277412	Hey! Cut it out!
+277413	284, eyes on our suspects! Moving in!
+277414	Hold up, what do you want? I'm on duty and hungover, not a good combo!
+277415	Lost sight of suspect!
+277416	Alright, you wanna go for a ride? Fine.
+277417	Save us the paperwork and chill out. Seriously.
+277418	We got wounded here, dispatch. Send medical.
+277419	Keep it moving, let's go.
+277420	Nothing for you here, let's go!
+277421	They might've split up by now, keep looking...
+277422	Hey! I'm talking to you here.
+277423	Get away from this area right now!
+277424	Just wait until my friends get here. Good luck!
+277425	Stop now! I will shock you!
+277426	Don't just go around with that. Put it away.
+277427	Whoa! Away from the body!
+277428	He's here somewhere, right?
+# --- nhom 0x87aa89b752fe822e ---
+277429	Tail the ~o~guard~s~
+277430	Wait for the security van
+277431	Wait at the ~o~table~s~
+277432	The security van guard was killed.
+277433	You lost the security van.
+277434	Rob the ~o~security van~s~
+277435	Tail the ~o~security van~s~
+277436	You alerted the security van.
+277437	Rob the ~o~vault~s~
+277438	Wait for Yasmani to text
+# --- nhom 0x39a4e1b7e48700d0 ---
+277439	Break Window
+277440	Climb Out
+# --- nhom 0xc0315cb02dc5961d ---
+277441	Oh shit... I ain't see shit, bruh...
+277442	Yeah, like, you gotta keep it pushing, bruh. We ain't the ones...
+277443	Bruh, cringe, what the fuck...
+277444	Yeah, she a mood...
+277445	Again? I know you fuckin' lying.
+277446	Uh, we closed. For you. Bye.
+277447	Argh, shit! Oh my God, you crazy as hell!
+277448	Bruh, I got early onset fuckin' arthritis, I'm trying!
+277449	~sl:0:3.31~Where that motherfucker's red nose at?~sl:0~Clowns supposed to keep that shit on at all times, for identification...
+277450	It's the hot ass breath for me...
+277451	Fuckin' with people who ain't fuckin' with you. Sad.
+277452	Gonna take it! You know what to do...
+277453	You better... chill out!
+277454	Damn... what y'all got into?
+277455	Um... we not interested.
+277456	Ay, I don't wanna do it, bruh! Quit tweakin'!
+277457	Cute.
+277458	Yo, what...
+277459	A'ight... you got it. I'm not even 'bout to play with you no more...
+277460	Don't kill me, please! That's what you 'bout to do, huh? You deadass? Come on, man, please!
+277461	You must want me to get nine down here with this shit you on, bruh...

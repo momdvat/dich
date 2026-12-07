@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0160 | 350 dong | id 54022-54373
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0160_ban_dich.tsv
+# --- nhom 0x654e891ac94f1663 ---
+54022	Steroids, right?
+54023	Oh, look at that. We're in.
+54024	~sl:1.14~You're crazy.
+54025	Okay, but where are you going?
+54026	No, no, it's nice!
+54027	Uh... hey...
+54028	Get us a car!
+54029	Oops, lemme just go.
+54030	Shut your fucking mouth!
+54031	Over there, look! They do resprays!
+54032	Ugly motherfucker.
+54033	Just quit already!
+54034	Be back later.
+54035	Up, go up!
+54036	Seriously, before someone sees you.
+54037	Don't bite off more than you can chew.
+54038	You want a putter up your ass?
+54039	Where'd they come from?
+54040	Now this is how you age gracefully.
+54041	She was not playin' with you.
+54042	That's how you fight?
+54043	Hey, she wanted it...
+54044	Couple on the right!
+54045	Floor that punk.
+54046	Oh shit, my bad!
+54047	You guys look goofy as hell!
+54048	Hey! There could be.
+54049	Okay bitch, you wanna party?
+54050	Wow. What year is that from?
+54051	That's all of it! C'mon!
+54052	Dump out your wallet.
+54053	Think again, bitch!
+54054	Officer, I've never even been in a fight...
+54055	Whoa... right, okay.
+54056	Get those drawers open! I'm not fucking around, people!
+54057	Should we... get another drink?
+54058	Let's not do this, okay?
+54059	Oh you're stuck with me now.
+54060	Handle SWAT!
+54061	Damn, it's fine, just go.
+54062	Don't be stupid!
+54063	Alright, I'll leave y'all to it.
+54064	What's the big deal?
+54065	That was so fuckin' worth it.
+54066	The gun? Don't worry about it.
+54067	I know her blood pressure's crazy.
+54068	Oop, thought this was the bathroom.
+54069	It's about to get interesting.
+54070	Try again!
+54071	Get outta there.
+54072	Gonna make your friends do all the work?
+54073	Mm. Feels like a beach day to me.
+54074	I think we gotta split up, Jay!
+54075	Okay, man, I'm bored. Give me some money.
+54076	Been looking after your snake?
+54077	You visiting?
+54078	Really? Why do you do this to me?
+54079	I'm gonna roll. You good to deal with all this?
+54080	Getting your ass kicked on a date is not a flex, for real.
+54081	Easy, bro.
+54082	What are you staring at?
+54083	Let's do another one.
+54084	That's right! Fly away, bitch!
+54085	Well this was fun, huh?
+54086	You people know how to party, huh?
+54087	Okay, Yasmani's...
+54088	Guys are embarrassing, bro!
+54089	Get off the fucking road!
+54090	Uh-oh. We gonna play a game of chicken here?
+54091	Oof. Dude. No.
+54092	We got anybody under sixty around here?
+54093	You out here catchin' all the bad guys?
+54094	Aww, am I being mean?
+54095	It's a paycheck, right?
+54096	Oh my God, Jay.
+54097	I'll take these guys!
+54098	Yeah, all done. Let's go.
+54099	Well, it's definitely different...
+54100	I'm down to get to work.
+54101	You getting rowdy tonight?
+54102	What was she talking about?
+54103	'Ey, get it, bro!
+54104	You'll figure it out.
+54105	Sorry. Maybe next time.
+54106	Wanna stop by the pawn shop?
+54107	That start tasting like wires yet?
+54108	What's good officer?
+54109	You want some of this too?
+54110	Sorry, can't come home.
+54111	This where you all bro out?
+54112	Sure you don't wanna stay and hang out?
+54113	This again.
+54114	Jay! You good?
+54115	Put that shit away, now.
+54116	Just leave it! Let's get the hell outta here!
+54117	Excuse me I was talking to your boyfriend.
+54118	Now you.
+54119	That's fucked up, you know!
+54120	You look like you fall for spam calls, bro.
+54121	Girl, he's doing his best.
+54122	Ooh, touchy.
+54123	Nah, it was nothing.
+54124	Here's something to bitch about: this is a robbery.
+54125	Beat it you little shit!
+54126	Just pick something.
+54127	Cops always overreact around here...
+54128	Sleepy baby...
+54129	Keep goin', say what you like and give me your fuckin' money.
+54130	Don't take any shit tonight!
+54131	Pull over, motherfucker!
+54132	Fuck, Jay. It happened so fast...
+54133	Weirdo...
+54134	Why don't we see what's up with that spot Tyrone was talking about...
+54135	Hey, girl, hey!
+54136	Are you fuckin' deaf?
+54137	Did you see that?
+54139	Yeah yeah talk your shit.
+54140	Yeah. Nightmare.
+54141	Bet you lived in Port Gellhorn your whole life.
+54142	My turn.
+54143	Hey, nice night, huh?
+54144	Where the hell we goin', Jay?
+54145	Think we could grab a couple stacks?
+54146	Girl...
+54147	Teller's gonna know the code!
+54148	C'mon. More?
+54149	Don't worry, I'm cool.
+54150	This place is really cool, huh?
+54151	Uh, yeah. I'm good.
+54152	Yap, yap fucking ya- ugh, see?
+54153	I never need to see that shit again.
+54154	Well... Shit.
+54155	~sl:0:1.39~Hey, you live around here?~sl:0:3.29~I heard a bunch of shady shit's been starting up. You seen anything?~sl:0~New people, smoke?
+54156	That's it, just saying hey to you guys.
+54157	Whoa, look at you. You good?
+54158	Ugh, pretend you didn't see that.
+54159	Oh, we're flying.
+54160	I do. I'm gonna change and then we can go...
+54161	No! Fuck.
+54162	'Ey, fuck you!
+54163	Girl, I'm gonna need you to wrap it up.
+54164	I'll do whatever you say, okay?
+54165	Sorry, miles away.
+54166	Wow, you're still mad about that?
+54167	M7 have a place out this way, could be worth a visit.
+54168	Gun store?
+54169	You took the ride to Randy?
+54170	That coffee place is pretty good.
+54171	On the fuckin' ground now!
+54172	You know these guys all hate you, right?
+54173	Yeah, well I don't know who smells worse, lady.
+54174	You like wearing that vest?
+54175	Shit there's a dog..!
+54176	Now get the fuck outta here.
+54177	Damn, the hell did you take?
+54178	Oh, give me a fuckin' break...
+54179	Who let you in?
+54180	Nice crumple zone, idiot.
+54181	Get off the bike.
+54182	Just one for the full course.
+54183	Psshh!
+54184	Hey, you in here?
+54185	You guys need to be studied.
+54186	Got some in front!
+54187	What, I can't run out of cash?
+54188	You just had to invite the cops!
+54189	There's nothing to watch on this thing. Come see.
+54190	Sorry, got lost!
+54191	What's goin on y'all?
+54192	Ah, look who it is!
+54193	Yeah, well I've been busy.
+54194	Head home and chill?
+54195	Oh you know what? I'm late for something.
+54196	The bike! Drop it!
+54197	Why you driving so slow?
+54198	Hey, say that to my face!
+54199	Move, move, let's go!
+54200	Get a life...
+54201	Hundred bucks says you're looking at some nasty-ass porn.
+54202	Maybe you need to mellow out.
+54203	You know what this is?
+54204	Yeah, I'm good, Jay.
+54205	Always time for a vape, right?
+54206	That was really nice, Jay.
+54207	Take care of NOOSE!
+54208	I like that, is it new?
+54209	I know. I'm great, right?
+54210	Oh, he means business today...
+54211	Are you guys my fans?
+54212	Hey, girl, stay sharp, I just saw some cops.
+54213	Whoa, you can drive-drive!
+54214	Hey, babe, look at that...
+54215	Mm, look at you.
+54217	I was being friendly guys, you should try it.
+54218	Guys it's late, how do you still have the energy to be this annoying.
+54219	C'mon! Let's fuckin' go!
+54220	You're in the way.
+54221	Keep poking man, see what happens.
+54222	You got five seconds to tell me that safe code.
+54223	They got dogs!
+54224	Let's just go in that store and throw something on!
+54225	Mine now!
+54226	Why do you look bored?
+54227	Why do you give a fuck?
+54228	¡Cálmate! Seriously...
+54229	Jay, babe. We're here.
+54230	Okay! Damn...
+54231	You or me?
+54232	Don't be a hater, J. It's not cute.
+54233	Oh stop, I'd kill a bitch.
+54234	Nah, she's crazy.
+54235	Nope! Fuck you!
+54236	I hear a fuckin' sneeze, I swear to God it's over.
+54237	This place is not it...
+54238	Let's get it, guys!
+54239	Hey! It was a joke!
+54240	Yeah I don't remember talking to you bitch.
+54241	Ugh my mom hates this one.
+54242	And you're next, bitch.
+54243	Jay! You for real right now?
+54244	So anyway, you got any cash, girl? 'Cause I'm gonna need that.
+54245	I'm just here. It's nothing.
+54246	What d'you think? Time to go?
+54247	Okay? That's nice...
+54248	We need to get rid of the cops!
+54249	Are you fuckin' serious right now?
+54250	Ugh, it smells, Jay.
+54251	Bitch, did you just cut me off?
+54252	Uh-oh! Now I'm in trouble!
+54253	What about there?
+54254	Yo, you're so ugly, I almost crashed.
+54255	Rooting for you, girl.
+54256	Suck it up!
+54257	No, no, don't worry, I definitely don't wanna join it.
+54258	I'm not doing anything.
+54259	Whatchu getting into today, girl?
+54260	Lady get your wrinkly ass back to the nursing home.
+54261	Do you want my fucking money or not?
+54262	Let's get it again!
+54263	Babe, no mask.
+54264	This bar is so special!
+54265	Don't turn your back on me, bitch.
+54266	So serious...
+54267	Get on the fucking ground now!
+54268	Girl we gotta get you another drink.
+54269	Yes! Just like that!
+54270	~sl:0:1.5~Little slow in here, huh, guys?~sl:0~How about you speed things up and empty the fuckin' registers?
+54271	Why don't we rent one of those?
+54272	We 'bout to fuck it up!
+54273	Hey, you live here? I heard some you got some new neighbors. Causing trouble, making a real mess. Is that right?
+54274	You're worse than me...
+54275	Chill out, okay?
+54276	Oh, okay! See ya!
+54277	I'll be right back, just wait in the car.
+54278	Got a lot of stuff back here... it's a lot better than the setup we had in the yard...
+54279	Thank God!
+54280	Well, they know we're in this car.
+54281	Seriously. Let's move.
+54282	Yup, this thing's goin', any minute now.
+54283	Go buy your friends a drink, they fuckin' deserve it dealing with you.
+54284	We're wasting time. Let's grab a car, Jay.
+54285	Wait... no?
+54286	Sorry, what the fuck d'you say?
+54287	What d'you think?
+54288	Did you just-? Fuck you!
+54289	Ooh new cruiser?
+54290	Guess we're taking the scenic route...
+54291	Bag, Jay.
+54292	Ah, you didn't see shit. Right?
+54293	Wanna get a tattoo? I got the itch.
+54294	Air's kinda nice out here...
+54295	Wow, is that a map?
+54296	Ugh, I feel bad.
+54297	Girl, you don't think I want to?
+54298	Come on, let's go fish! Before I change my mind.
+54299	On the fucking floor!
+54300	Oh, and there he goes!
+54301	Fuck it! We gotta split up!
+54302	Oh! that hurt.
+54303	We didn't come all the way here just to stand around.
+54304	Good for you, douchebag.
+54305	Yo, what is that?
+54306	This is the life, right?
+54307	Ugh, so shitty out.
+54308	I'm fucking with you, you look ridiculous.
+54309	What's up? Don't you wanna go to the store?
+54310	I know you were showin' off for me!
+54311	You're the company mascot, huh?
+54312	They make the best hot dogs here right?
+54313	Those don't mess up your stomach?
+54314	Hell yeah I'm fired up.
+54315	I guess we don't have to.
+54316	Are we in a horror movie, or something?
+54317	Oh nah, you're good.
+54318	Hey, an asshole convention.
+54319	What are you thinking about?
+54320	Yeah, that's a good pup.
+54321	Hi, baby girl.
+54322	Let's not get hit by a train, okay?
+54323	Okay, cool down. Let's just get back on the road.
+54324	Stupid... fuckin' question.
+54325	I think you like that one.
+54326	Relax, could've been worse!
+54327	The ocean freaks me out.
+54328	That's a sweet ride.
+54329	Well you should've finished high school then.
+54330	Alright, go kill it.
+54331	Maybe later.
+54332	Okay, y'all are hilarious...
+54333	Good smoke?
+54334	Ah, ah, ah, ah, ah, I got a mother for this, thanks.
+54335	Catch ya later...
+54336	Get those bags.
+54337	Thanks, mama. Bye!
+54338	Bitch, you better cough up some cash!
+54339	Judging your harder.
+54340	Did you get dressed in the dark?
+54341	C'mere...
+54342	Creep.
+54343	Ooh, sounds like you're interested...
+54344	Ugh! The fuck is that?
+54345	Take the ride! Sell it!
+54346	Shit, Jay.
+54347	Hey, babe. Give me everything you got.
+54348	Oh that's on me.
+54349	Ugh, pop a mint or something!
+54350	Night is young, baby.
+54351	Okay, let's take it down a notch.
+54352	Wait, hold on... okay, go.
+54353	Got plans today?
+54354	Whoa, he was pissed.
+54355	You'd like to think you could kick my ass...
+54356	Go for it!
+54357	Girl, if you don't mind your damn business...
+54358	Have a good night, guys....
+54359	Nice kicks.
+54360	Careful there.
+54361	You look bored. How bout a robbery?
+54362	You know, you're driving like a guy who shops for antiques.
+54363	Can I have that back?
+54364	Wow you're makin' me look shy.
+54365	Hi. Got a second?
+54366	Oh you're giving it right back. I respect that.
+54367	Here they come.
+54368	You takin' a nap?
+54369	How you guys doing?
+54370	This one's all yours, Jay.
+54371	You guys look like gator nuggets people, am I right?
+54372	Jay. Wrong way.
+54373	Yes, but... later, okay?

@@ -1,0 +1,268 @@
+# GTA6 VIET HOA | phan story_p0613 | 262 dong | id 193835-194096
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 262 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0613_ban_dich.tsv
+# --- nhom 0x5313b48d1dce1148 ---
+193835	Kitty Litter. Tell me what you know. Where are the labs?
+193836	Pff. I knew you was full of shit. Fuck it...
+193837	There's one in, uhh... Crosstown! New Avalon Apartments on 10th Street. That's all I know, I swear!
+193838	Okay. I lied. How about fifty bucks and you tell me what you know?
+193839	Tell me where the labs are and I might let you walk outta here alive.
+193840	Oh you looking for us?
+193841	Hey! Get over here! Somebody found the lab!
+193842	Get on with it, before I raise my price...
+193843	I don;t know. I'm good off lean for real. I don't be needin' too much.
+193844	Hey, just–just relax!
+193845	I think we both know how this'll play out if you play dumb.
+193846	Some of our residents are complaining about weird smells from this way, kinda chemical?
+193847	Tell me what you know about this Kitty Litter shit! Now!
+193848	You got other labs cookin' this shit up, right? Where at?
+193849	They got these projects out in Lil Cuba... I think it's a lab in one... it's on 3rd Avenue...
+193850	Let's go, money first.
+193851	You're not gonna blow yourself up, moron.
+193852	Come on, let's see it...
+193853	Tell me what you know about this Kitty Litter operation.
+193854	~sl:0:2.87~I heard they're trying to set up on 3rd Avenue, in Little Cuba.~sl:0.02~I don't know anything else!
+193855	Or, you tell me anyway, I keep the money, and you keep all the teeth in your head.
+193856	Alright, going, going, gone. Now get the fuck outta here.
+193857	There's one at the New Avalon Apartments on 10th Street, not too far from here!
+193858	Goddamn! Easy! Easy! It's the trailer in the back corner. Shit...
+193859	Let me in. Just droppin' somethin' off.
+193860	~sl:0:1.13~Hey. You live around here?~sl:0:2.08~I heard some you guys got some new neighbors recently.~sl:0~Probably causing trouble, making a mess. That right?
+193861	I don't... I... I can't say!
+193862	Kinda sounds like you're bluffing... You really wanna go down this road?
+193863	Down there. Third door on the left. Tell em I said “fuck you”.
+193864	They're in the trailer at the end there with the cat painted on it. Can't miss it, there'll be a bunch of guys outside.
+193865	Aww, hell nah! Put that away, fuck, I'll tell you! It's the apartment block by the highway, okay? Shit!
+193866	Hey, hey, hey, relax! Goddam fucking crazies... The white trailer. With all the shit outside. Go crazy. Fuckin' lunatic...
+193867	Fuck! Chill, chill!
+193868	You wanna get hurt or you wanna start talking?
+193869	~sl:0:3.7~Bad people. Apartment five.~sl:0.05~Tell them they owe me a dog.
+193870	You wanna die, comin' in here?
+193871	This shit kinda crazy, man, I ain't gon hold you.
+193872	A'ight look, bruh, chill out. Ion know what the fuck you doin' but... check the apartment block by the highway.
+193873	Fuck, what hell is wrong with you! Behind Norton's hardware! Okay? Fuck...
+193874	Out! Now! Go! we're done!
+193875	Fucking Americans... This shit stinks... Even the drugs stink here...
+193876	Yeah... Look, I seen some addicts around that storage unit back behind the Quick-Mart.
+193877	Nah, I'm out!
+193878	Tell me where the labs are.
+193879	Man, heard a lot of people around here are on that Kitty Litter shit. They make it around here or something?
+193880	Hey. You seen anyone kinda sketchy comin' around here? Cookin up something nasty, bad smells, that kinda thing?
+193881	~sl:0:2.83~Hey. I got called out here to check on some kinda bad smell~sl:0.03~from one of these apartments. You know which one that could be?
+193882	Maybe they know somethin' I don't. But look, take my advice on this one, walk the other way...
+193883	Stop! No!
+193884	Go. Now.
+193885	Nah, see... I think you do know, and I think you're gonna tell me...
+193886	Wrong door!
+193887	Hey! Get over here, somebody found the lab!
+193888	'Ey! Him over there! He did that shit! Take him out!
+193889	Look, bro... You wanna go fuck with some junkies, be my guest. I ain't getting beat up for 'em.
+193890	No! hands off! Hands off!
+193891	Fuck off. I haven't seen shit, I don't know shit.
+193892	Okay. You think this is funny? Tell me!
+193893	Not a cop. You don't start talking you might wish I was, though.
+193894	Nah. I think you know, and you wanna tell me.
+193895	~sl:0:2.44~Hey, you live around here?~sl:0.16:3.05~I heard there was some kind of disturbance in these apartments?~sl:0.03~Shady people, weird smells... that kind of thing?
+193896	Oh fuck, stay back! I'll throw this shit!
+193897	What the fu-? Ohh shit! Are you the cops? Don't shoot, don't shoot!
+193898	What about now? Feel like talking now?
+193899	This a time limited offer, my friend...
+193900	No way! Fuck you!
+193901	How you askin' a question like that round here? You trying to die today? Shit...
+# --- nhom 0xf1063804b3abe5e3 ---
+193902	Did I tell you about my wife? She's hot.
+193903	I just got to draw up the documents for the DOJ.
+193904	You really trust him?
+193905	Mm. Or maybe... he just didn't like what he saw.
+193906	And why would he wanna stay there?
+193907	You two. Didn't think I was gonna see you again.
+193908	Maybe it was a penthouse.
+193909	~sl:0:1.98~Gigi?~tone~ [laughs] ~tone~~sl:0.71:2.55~I mean, we're in this together now.~sl:0.28~I trust him not to be dumb and fuck it all up.
+193910	Mm-hmm. That's what we're doing.
+193911	~sl:0:1.15~Oh, what?~sl:0~You think Dardan's gonna pop out of a fuckin' bush and shoot us up?
+193912	This is not a good situation.
+193913	There's a fuckin mutant starin' back at me.
+193914	Take a seat, I only got about five minutes.
+193915	No, that's it.
+193916	Shh! Come on.
+193917	downward doggy with her yoga instructor by now.
+193918	 ~tone~ [laughs] ~tone~Let's just talk to Abe, see what he says.
+193919	~sl:0:3.47~You don't get that rich being dumb, unless you got a rich daddy.~sl:0.66~Wait, does he have a rich daddy?
+193920	This...
+193921	I look in the mirror now and bam!
+193922	~tone~ [scoffs] ~tone~That can't be the ending.
+193923	Ahh... we're free!
+193924	Thank God I'm rich, or my wife would be
+193925	Should be plenty.
+193926	Look, can we talk about how to get you outta my fuckin' life
+193927	Hurt? I haven't been in a fight since the fifth grade.
+193928	Yeah. It's not my first rodeo, buddy.
+193929	give it to the kid?
+193930	so this never happens again?
+193931	Hi, Jason and Lucia. We're here to see Abe?
+193932	This her?
+193933	Your tie's a little off.
+193934	You have an appointment?
+193935	What do I think? Well, I think it sounds insane!
+193936	No. That's what's happening. What do you think?
+193937	The money will vest and I give it back to you.
+193938	Well, your pal Giorgio Gallo tells me Camila Fuentes
+193939	But hey, if a senator and a shipping magnate
+193940	Yeah, you bet. You got a savings account?
+193941	Going outside? Yeah, fuck it. Let's go.
+193942	He knows we're comin'.
+193943	Sure. How's that lookin'?
+193944	are willing to take time out their busy days to help
+193945	Or, God forbid, something happens to you, I...
+193946	What do you think? Should we try it?
+193947	You can go up.
+193948	You got a deal on the way backed all the way from the top.
+193949	Great. Put whatever you're gonna want in there,
+193950	at your buddy Raul's when they were turning him into a crème brûlée.
+193951	Uh, yeah. I would say so.
+193952	has taken a special interest in your case.
+193953	Then after a couple of years, you've laid low, played ball.
+193954	As soon we sign that thing they're gonna be all over us.
+193955	I'll tie it up where no one can touch it, minus the fees of course.
+193956	From the sound of it, it's whatever you want. Full pardon.
+193957	What about an exit strategy? A pardon gets us cleared,
+193958	Let's get going.
+193959	Your checkings is useless to me, it's gotta be savings,
+193960	Well, think it's about time we talked to our lawyer.
+193961	You better do good lawyer shit.
+193962	so spend it while you got it.
+193963	but that doesn't stop every cop with a grudge trying to make it right.
+193964	Legal forgiveness for any and every offense known to the law.
+193965	Guys, c'mon. Please. Tell me this is bullshit.
+193966	you're just a nervous guy.
+193967	We got a lot riding on this.
+193968	We got a Buck Me Family Savings.
+193969	Well... Nobody's stopping us.
+193970	~sl:0:1.68~See, what I tell you?~sl:0.26:4.09~All it took was just one favor to some stupid rich dude and boom!~sl:0.14~We're clear.
+193971	a total pardon, you can get any kid you want.
+193972	When this deal goes through,
+193973	Under all that...
+193974	you two fuckin' lowlifes, who am I to stop 'em?
+193975	One favor? Is that what that was?
+193976	Do we know what the deal is?
+193977	You know, you coulda shown up when those
+193978	Just Tommy, thanks. Our son.
+193979	~sl:0:1.94~Yeah, and eventually one gets out,~sl:0.27:1.78~sees the world and is like, "no thanks".~sl:0.65~Then he goes back in the cave.
+193980	and it's got to be at least a couple months old.
+193981	you're gonna have to kiss everything in your checking goodbye,
+193982	~sl:0:3.16~Huh, shame we didn't try and get that drive to Gigi sooner,~sl:0.5~could have probably cleared up this whole thing from the jump.
+193983	You said we had five minutes, right?
+193984	We're not gonna need a lawyer anymore.
+193985	knuckle draggers came in here and tore this place to shit. Or, better yet,
+193986	~sl:0:3.83~They only decided not to kill us on sight very recently, remember?~sl:0.24~After the auction blew up?
+193987	~sl:0:1.85~Feel like there's a story about this...~sl:0.65~about guys that were chained up in a cave or something?
+193988	Do we get Tommy back?
+193989	Tommy? That's the kid?
+193990	If we have any doubts... about our deal, or our money...
+193991	~sl:0:2.17~If we'd have come to him before he knew he needed us,~sl:0~we woulda been dead on arrival.
+193992	5'10", IQ genius, maternal instincts, natural BBL.
+193993	If Camila Fuentes is gonna stick her neck out to get you
+193994	Well, so far so good...
+193995	Hm. Maybe.
+193996	It's why you talk so much.
+# --- nhom 0x4282e95b64723212 ---
+193997	Sure. See you soon.
+193998	Okay... Can you get out, so I can go? Jeez, what is with you?
+193999	~sl:0:1.88~Yeah, look, I don't even-~sl:0.13~Wait, what? Three days?
+194000	Like... three days?
+194001	So, like... did they get you naked? Or that's just how you roll?
+194002	Can you just- just please leave me alone...
+194003	You know what? Yeah. Bring me my car.
+194004	~sl:0:4.43~Thanks. I gotta get home... I gotta think of a way to...~sl:0.64~Don't you tell no one, okay? I gotta get back to 'em...
+194005	So does this, um... happen to you often?
+194006	~sl:0:4.46~Wait here? Where else am I gonna go?~sl:1.37~They already left.
+194007	Yeah, okay. Just wait here. Okay?
+194008	So, is this a... regular thing, for you?
+194009	Can you remember what happened?
+194010	~sl:0:4.04~Yeah! Look... what you do with your time is your business,~sl:0.17~but I need to know if I'm on my own out here or not, okay?
+194011	Oh, you don't know. You don't know!
+194012	~sl:0:1.49~Maybe I could get back?~sl:0.58~Do you think I could get back? They need me...
+194013	So... you come here often?
+194014	~sl:0:2.69~No, yeah, of course. I- I didn't mean to...~sl:0.96~Look, I'll see you soon, okay?
+194015	Yeah... yeah, I saw.
+194016	~sl:1.02~What the fuck?
+194017	~sl:0:1.45~Their eyes...~sl:0.91~Oh my God... their eyes...
+194018	~sl:1.12~For sure.
+194019	~sl:0:1.99~Jay... Where the hell have you been?~sl:0.19~You've been gone for like, three days.
+194020	You! You!
+194021	So why'd they make you strip, though? They just into that?
+194022	~sl:0:1.04~I don't know!~sl:0.05~But... they have their reasons...
+194023	Hey... don't let me interrupt.
+194024	Ooh, God...
+194025	Okay. Drink's on you though.
+194026	~sl:0:1.59~Yeah, Lu, it's been...~sl:0.48~It's been- wait, three days?
+194027	~sl:0:3.3~Don't tell anyone about this. They won't believe you anyway...~sl:0.15~If you do I'll just deny it... I don't want this kind of publicity...
+194028	Are you okay? You remember anything?
+194029	~sl:0:4.61~Ugh... you! You spoil everything and...~sl:0.81~Oh goddammit, fine...
+194030	Really? They abducted you?
+194031	~sl:0:1.68~You know what? This is too much for me.~sl:0.82~I'm sure there's a hotline you can call, or something.
+194032	You're not makin' any sense, lady...
+194033	Oh... the fuck?
+194034	~sl:0.58~They need me... I need them, and they need me... oh, God...
+194035	~sl:0:1.21~Hey, hey!~sl:0.29~You fucking creep! What's your problem? Put it away!
+194036	~sl:0:1.5~~tone~ [panting] ~tone~
+194037	~sl:0:0.89~Just...~sl:0.68~Where the hell is my car?
+194038	Okay, what the f-
+194039	Where's my car, goddammit?
+194040	~sl:0:4.52~Oh, I was so close... I was so close, goddammit...~sl:0.34~You should have just left me.... just left me to it!
+194041	You okay? Do you remember anything?
+194042	Lu, hey...
+194043	~sl:0:4.61~I was driving, and... and then there was a... there was a light.~sl:0.15:2.82~And I had to... there were some...~sl:0.53~Eggs! Oh my God, the eggs!
+194044	~sl:0:3.09~You! D-did you see them?
+194045	~sl:0:3.04~Hey! Hey! My car!~sl:0.29~Goddammit, why are you ruining everything?
+194046	~sl:0:3.97~Where are they? Where did they go?
+194047	Well, if it happens again... tell 'em I say hi.
+194048	~sl:0:5.01~You ruined it! Goddammit, you ruined it!
+194049	~sl:0:4.03~Checked out for what? They didn't mean no harm.~sl:0.56:2.63~What would you know about it? I- I was...~sl:0.41~I was helping them! Ugh, you wouldn't understand...
+194050	Agh, I'm startin' to get cold here... My car?
+194051	Anyone out there?
+194052	So, what do you remember?
+194053	~sl:4.01:2.41~What the... fuck?
+194054	Hey. You... okay?
+194055	~sl:0:3.06~Three days? Man...~sl:1.08:3.85~Okay, Lu... it's a pretty crazy story, I'm...~sl:0.45~Gonna get my head straight, I'm gonna explain it all when I see you, okay?
+194056	~sl:0:2.42~You know what? Never mind. This is too much.~sl:0.24~I'm sure there's... a hotline you can call.
+194057	~sl:0:2.99~Three days? Shit...~sl:1.08~Okay, uh... honestly, it's a pretty crazy story.
+194058	~sl:0:2.49~Hey! Leave it alone!~sl:0.36~I have enough to worry about!
+194059	Hey. Snap out of it.
+194060	~sl:0:0.83~So?~sl:0.55~Are you gonna get my car, or what?
+194061	Uh... is anyone out there?
+194062	You should probably get checked out or something...
+194063	Okay... it better be good, ya dumbass.
+194064	Lu! You're okay... Man, I thought...
+194065	If there's a next time, I'm tellin' them to take me to the fuckin' stars!
+194066	~sl:0:4.12~Oh... oh, God...~sl:1.22:1.85~Where am I?
+194067	Agh, shut up! With the honking! I'm trying to think.
+194068	~sl:0:0.99~And you!~sl:0.2~Thanks for scaring them away... asshole.
+194069	~sl:0:1.11~The eggs...~sl:2.22:1.77~I've gotta get out of here...
+194070	~sl:0:2.41~I- I didn't... You mustn't...~sl:0.01~The- the eggs... not... not the eggs!
+194071	~sl:0:2.2~Yeah. Look, I'm not your P.O.~sl:0.29:3.11~I don't care what you do on your own time, but... I just...~sl:0.42~If you're gone I need to know if you're coming back, okay?
+194072	~sl:4.04:1.89~Where are they?
+194073	Maybe you should get checked out or something.
+194074	~sl:0~You know what? I... I can get to my car. Asshole.
+194075	Yeah... I saw them.
+194076	Jay, hey, what's up?
+194077	Do you... do you need anything?
+194078	~sl:0:3.3~Oh, God! Take me back!~sl:0.25~Are you up there? Take me back!
+194079	~sl:0:3.67~Yeah, no, uh... of course. I- I wasn't...~sl:1.55~I'll be back soon.
+194080	Yeah. Love you, too.
+194081	Is there anything I can do?
+194082	Are you just screwing with me?
+194083	Oh, oh shit...
+194084	You better not be posting about this...
+194085	~sl:0:2.29~I dunno, you- you'd been gone for a minute,~sl:0.21~I just thought, maybe, you know...
+194086	Hey... it's gone. It's okay.
+194087	Their eyes... oh my God, their eyes...
+194088	~sl:0:2.38~I wish...~sl:0.33~I need it to happen again... oh, I was so close!
+194089	I dunno! You've been gone for while, and I just thought maybe you'd gotten...
+194090	Sure, okay. See ya.
+194091	I dunno. Maybe three days?
+194092	Ah! Ahhh!
+194093	Lady, relax. You're not making sense.
+194094	Hey... hey, it's okay. It's gone.
+194095	~sl:0:1.25~I- I...~sl:0.47~I... I need to go.
+194096	~sl:2.39:3.11~Oh... oh, God...~sl:1.09~Oh God, where am I?

@@ -1,0 +1,241 @@
+# GTA6 VIET HOA | phan final_p0739 | 237 dong | id 427075-427311
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 237 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0739_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+427075	ENTERED SEARCH AREA ~1~~2~
+427076	Displays a prompt on vehicles that can be entered.~n~~n~~b~On:~b~ Prompt will always appear on approach.
+427077	Nate Bozer
+427078	Nate let slip about their next job and him basically not wanting Raina on it. But they said they need a woman, so...
+427079	Search the area ~1b~ for valuables.
+427080	? go to abe's
+427081	Hold ~INPUT_MELEE_BLOCK~ to block melee attacks.~n~~n~Press ~INPUT_MELEE_BLOCK~ before an incoming attack to counter, then follow up with ~INPUT_MELEE_ATTACK~ to attack during an opening.~n~~n~~b~Tip:~b~ Countering requires precise timing. Watch your opponent's movements closely.
+427082	Egret Ln
+427083	ESCALATION WARNING
+427084	#2 Gun range in Leonida!
+427085	GELLHORN INTERNATIONAL RACEWAY 500~n~~n~America's premier endurance race is back! Join us for another year of the Gellhorn 500 where the world's best drivers will compete for the ultimate prize in American motorsports.~n~~n~Get your tickets now by calling:~n~1-999-FAST~n~~n~Kinetline | LTD | Patriot Beer | Lombank~n~Atomic | Want | Xero Gas | Oilio~n~Crowex | Chepalle | Sidio
+427086	Port Gellhorn Police Impound
+427087	Lol. Atta boy.
+427088	@hypebestia
+427089	Investigate inside the facility.
+427090	Unidentified Animal Pen (UAP)
+427091	Bret's Target Decks Completed
+427092	CCTV Camera
+427093	Pawn a Collectible Card
+427094	524 Offices
+427095	10 STEPS TO WINE WISDOM
+427096	Previous Checkpoint Missed (+~1~s)
+427097	Thrillbilly Mud Club - Hill Climb Trial
+427098	@AngelFR
+427099	Right on target, Lucia! The influencers are just blasting out AudaCity content and the tech bros are emptying their savings into DacityCoin! Exactly what we needed to keep the momentum going!
+427100	Scramble up the Mud Club's steepest slope and reach the summit as fast as possible.
+427101	The northern raccoon is nocturnal and can be found in urban areas where a human population provides easy scavenging, as well as forests and wetlands. Hunt with a low-power rifle to preserve the carcass.
+427102	@ConradContuer
+427103	Businessman who runs a smoke shop in Little Cuba, and also handles stolen goods.
+427104	Leave the synthetics lab
+427105	Big Payday?
+427106	Racing Bike
+427107	St. Vitus Treatment
+427108	--GOAT MILK--~n~--ALMOND MILK--~n~--SOY--~n~COW~n~~n~Why COW Milk?~n~| Feeding Request~n~~n~WHY MILK??~n~~n~| Sample 077 | Cow ID #S013MR~n~Calcium (Ca) to Phosphorus (P) ratio = 1.618~n~~n~Reaction! Subject Stable~n~Promising specimen~n~NEED MORE COWS~n~~n~- Mammalian behavior?~n~- Sucking reflex?
+427109	Collect Mandy's Rent
+427110	OK. So. You wanna invest in your career? Pull up to the shop or call me. LMK.
+427111	Flying without me again?
+427112	Big Entrance
+427113	Xero Deli - Millport
+427114	@Colfox
+427115	Tactical Mask
+427116	India, Jason, Lucia
+427117	@O_rietta_B_Erti_LaBarca
+427118	By Bea Jackson~n~~n~Tia Hermosa always said that she wanted to look good at her funeral. But it was only after she died in a tragic car accident that husband Ramon discovered Tia wanted to be buried in more than her favorite dress. The Decor District resident is just one of many people in Vice City who have requested 'breast and ass implants' in their last will and testament.~n~~n~"I'd never really liked open casket funerals; they always seemed creepy to me. But when Tia's will was read I found out she wanted fantastic new boobs and a big, luscious ass," said Ramon, who asked the funeral parlor to prepare her this way. "Man, she looked great; I just wanted to dive in the casket and give her one last go. But I thought that would be weird in front of her family."~n~~n~With thousands of could-be corpses now requesting implants, maybe it's time to change that well known expression to "live fast, die young... but have a beautiful ass".
+427119	@sakurastarr14
+427120	Oh n if u find any more of dem doubloons, I'll take em! Meteorites too. Think we could get a gooood price ~BLIP_EMOJI_MONEY~
+427121	@SauceyStacie
+427122	Marbles - Key Lento
+427123	'84 Declasse Bobcat XL loaded with lawn flamingos. Found parked at a ranger station in Belpoint.
+427124	Having made a deal with Royce Jones, meet Dre'Quan at the Jack of Hearts before breaking into Dante's mansion.
+427125	A silver legacy card featuring Clarissa, one of the dancers at NINE1NINE.
+427126	North Kelly County Ledge
+427127	Buzz
+427128	@straightstallion
+427129	1024 - Salton to Decor District~n~420 - Rockridge to Peacock Bay
+427130	Vice-Dale Dept. of HS
+427131	Murder at Lake Bonner
+427132	Ha! Working on it. Same bs as it ever is in here, Still waiting on that care package from u tho... ;)
+427133	Race north through Vice City, along the edge of Catalan Bay.
+427134	Tequesta Bridge
+427135	Often seen flocking in Leonida's forests and occasionally in urban centers, the blue jay is one of the region's most distinctive birds. It has striking blue plumage and an unmistakable crest.
+427136	@Dreadie_Yeti
+427137	@22TooLow
+427138	Reggie's Family Soul Food
+427139	Grazie mille you guys. and good luck to you both! May you get everything you could ever want. ~BLIP_EMOJI_HEART~
+427140	Rialto Cswy - Q
+427141	Just coming back to the motel.
+427142	Using Your Phone
+427143	Unusual vehicles guaranteed to turn heads. Only in Leonida.
+427144	Extract Using Only The Pistol and Without Using Redraws
+427145	I haven't heard shit. Called him a couple times too. I say we go pay him a visit. Let him know we're not the patient type.
+427146	Fishing Gear
+427147	Tail Another Security Van
+427148	Take Groceries Home
+427149	Race day baby! Shoutout Jason and Lucia – spots open!!
+427150	~BLIP_AMBIENT_CAR_RENTAL~~1~ destroyed
+427151	Nobody's home wanna meet us there?
+427152	Security said they're out in the parking lot we'll come meet you there.
+427153	Are you serious??
+427154	MS Y
+427155	~1~ Ferry (~2$~)
+427156	Jeudy's Restaurant
+427157	NUMPAD 4
+427158	Eris Challenge Completed
+427159	3rd Eye Psychic
+427160	@bradboots
+427161	Bling blinggg
+427162	Hey, sorry, had to bounce for a minute. Let me know when you're done and we can meet up.
+427163	am
+427164	"BEING OVER THE HILL DOESN'T NECESSARILY MEAN HAVING NOTHING LEFT TO LIVE FOR"
+427165	DEAR CHEATER~n~FUCK YOU!!~n~STOP CALLING ME!! AND STOP CALLING DELIGHTS!! YOU NO I FUCKING QUIT!!!~n~~n~I HAVE INCLOSED YOUR SHIT SO THERE IS NO REASON TO SPEEK TO ME~n~EVER AGAIN!!~n~UNDERSTAND???~n~~n~- CDS~n~- PICS - DICK SO SMALL YOU CANT EVEN SEE IT~n~- MUDPARK SHIRT~n~- YOUR FAVRIT CRACKPIPE - SEE P.S.~n~~n~P.S. DELEET THE VIDEOS~n~MORE P.S... I PISSED IN IT~n~xx
+427166	The eastern cottontail rabbit is found in most regions of Leonida, and is easily recognized by its fluffy white tail. They're quick to flee and hard to catch, but a low-power rifle will take them down in one piece.
+427167	@CucumberBoy
+427168	Alarmed Vehicle
+427169	Commuter
+427170	A backyard wrestling card featuring B.A.M star J.D. Wild.
+427171	did u kno ur house burned down? thinking of u hon ~BLIP_EMOJI_FACE_KISS~ me and peggy r friends again XOXO
+427172	Buck Kills
+427173	Daily Driver
+427174	@laisquintana
+427175	@jontonasty
+427176	Adjust Rotation
+427177	Hit ShoreFront - Ambrosia
+427178	Mansion Thrax
+427179	Cash Flow Loans
+427180	Hey, Randy just lmk he can take care of any advanced trackers on vehicles we deliver. Guess he really likes us haha
+427181	Dr. Ray
+427182	Hey got that stuff from nuestra señora de la noche sold. Got yuh cut too
+427183	Kolt Work Van
+427184	@San4Dan
+427185	Chain ~b~both jumps~b~ in the National Park Trail
+427186	Eh nah
+427187	[explosion, screaming]
+427188	Wet Green Gradient
+427189	Hanson Aviation Inc
+427190	Mod shops won't service stolen vehicles with advanced trackers ~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~
+427191	Vice City Hospital
+427192	Perkins Deli
+427193	SHARP EYES. Congratulations :))) The last thing to find is your prize!! Location? Somewhere in this photo. You must know the code by now. ~BLIP_EMOJI_EYES~
+427194	Break Open
+427195	ONLY DRINK DRIVE IF CAPABLE
+427196	@MarioSan78
+427197	A local resident said ~b~San4San~b~ move a lot of money through this recording studio.
+427198	Blue Pearl's Rest
+427199	Racing Challenge - Hill Climb
+427200	Yo, you got somewhere else to be? Get back here.
+427201	Promotional bar at a Status Auto Imports showcase, exclusively serving Tamarro Spritz.
+427202	COMMUNITY CHEST
+427203	@DaddieZgrl
+427204	Impounded Vehicles
+427205	Abismo Bridges
+427206	@Marshland
+427207	Collect rum from Three Sheets Liquor
+427208	Mission Blip: Billy
+427209	Flyer
+427210	Wheel 216 - Rockridge
+427211	@NicoleSellin
+427212	@mikey_fits
+427213	Steal the Declasse Mamba GT
+427214	Oh very popular. All the girls wanted him.
+427215	Great! Thank you so much.
+427216	@JonyRzn
+427217	@reggaetonfan_444
+427218	@hurlythegurly
+427219	Use ~INPUT_GAME_MENU_TAB_RIGHT~ to select Contacts
+427220	~b~Tip:~b~ Hold and release ~INPUT_SHOW_SWITCH_CHARACTER~ to switch characters or interact with your partner. Interaction choices change depending on your situation.
+427221	@AngelaSkies69
+427222	Hold and release ~INPUT_OPEN_WHEEL_MENU~ then press ~INPUT_SELECT_NEXT_WHEEL~ to access your ~b~helmet~b~ from your loadout.
+427223	I found a gold coin on a dive, think it might be worth something. Should I take it to your friend?
+427224	Hit 'n' Run VC regularly meet in this Salton lot for illegal street races through Vice City.
+427225	Rusty Anchor?
+427226	A special pink card featuring Renata Vasquez, a soccer player for Vice City Club de Fútbol.
+427227	[gunfire, bullet impacts]
+427228	A shiny silver piece.
+427229	Be there in 15.
+427230	'82 Canis Crawler
+427231	Beta
+427232	@BarkAdam
+427233	Ya home? U better b! Me n cal comin by to take you out ~BLIP_EMOJI_BEER~~BLIP_EMOJI_ROCK_HAND~
+427234	Yeah, i'll Ask.
+427235	Attend the launch party and show your support for AudaCity.
+427236	No Saved Games
+427237	LOCATIONS
+427238	All ammo is incendiary.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_DOWN~
+427239	Honey FM
+427240	Spend over $50,000 at Ammu-Nations.
+427241	A thief who tried to steal your ride said he takes cars to Waxman Island to be shipped.
+427242	Grayson Rail Tunnel
+427243	Ines
+427244	Found in coastal regions, forests, and wetlands, the corn snake can be recognized by its reddish scales. It kills by constriction, but is too small to pose a threat to humans. A gentle kill will preserve the quality of the carcass.
+427245	WED
+427246	Fri
+427247	Driving Tips
+427248	Detox juice bar serving healthy food and drink options.
+427249	Minimap always displays during gameplay.
+427250	@KittyGal
+427251	Watch reruns of Destiny Spreads Your Wings daily only on MEGAMUNDO.
+427252	@GdayMATE_
+427253	A retro card featuring retired baseball legend Julian Hall, a former player for the Vice City Flamingos.
+427254	"We!"~n~"Are!"~n~"Ready!"~n~"To bitch cunt suck a fuck ass cock shit dick fight!"~n~~n~"Uh... are they...?"~n~"They appear to be facing the wrong way!"~n~"Sir, I feel morally and ethically compromised!"~n~"Yeah I don't wanna get canceled, tbh... stand down, T.A.R.D.S!"~n~~n~THE SPECIAL FRIENDS FORCE USE THEIR SUPER SYMPATHY POWERS TO DEFEAT EVIL! THE CITY IS SAFE ONCE MORE!
+427255	Awesome. One more I reckon. Then I'm set.
+427256	STAKS~n~~n~RIGHT WING~n~SUPERHERO~n~~n~ED COMICS
+427257	Fix and paint the bedroom wall
+427258	@brosdont
+427259	~b~Tip:~b~ Park any vehicle at your safehouse to temporarily save it. Unowned vehicles can still be lost when taken out.
+427260	Lucia has Cisco and Nate on side, but is unable to crack Raina. Andrea organizes a plan where Jason pretends to hire Raina as a dominatrix while Lucia takes photos to sew distrust and compromise Raina's position in Kordell's crew.
+427261	Shit, dude...
+427262	Range Finder (Too Far)
+427263	Booked us x2 rooms for a week. Fumigation co. says it's safe — But Shannon went back after 3 days, now the whole family watches CNT and I hear Timmy's gay. Headed there now in the car.
+427264	AI SOLVES
+427265	Sunken Fishing Vessel
+427266	Catch every species of fish.
+427267	José claims he has documents that support his assassination theory. Check his apartment for evidence.
+427268	The RA where else?!
+427269	Thrillbilly Mud Club - Dirt Track
+427270	Monorail Stations
+427271	1024 - Salton to Decor District~n~LC - Crosstown to Little Cuba
+427272	Jason and Lucia's relationship will change based on your choices, actions, and time spent together. Track it in the ~b~Jason & Lucia~b~ menu ~INPUT_MAP~ or by holding ~INPUT_SHOW_SWITCH_CHARACTER~~n~~n~~BLIP_EMOJI_RELATIONSHIP_04~ Hot Together (4/4)~n~~BLIP_EMOJI_RELATIONSHIP_03~ Crazy in Love (3/4)~n~~BLIP_EMOJI_RELATIONSHIP_02~ Partners in Crime (2/4)~n~~BLIP_EMOJI_RELATIONSHIP_01~ Running on Empty (1/4)
+427273	Adjust Range (~1~m)
+427274	Join Jason at the Gym
+427275	SHREDIQUETTE~n~Receptionist Jalen Wang on proper bodybuilding decorum at Ajax Gym
+427276	Jerry
+427277	Juice Hut - Ocean Beach
+427278	Dre'Quan has a plan to get revenge on DWNPLY and get the Dimez back on top. Jason helps him steal DWNPLY's car from the Eris Flagship store by posing as a fan. The two drive away while escaping DWNPLY's personal bodyguard, Bush, and a gang called Cash City, who DWNPLY pays for protection.
+427279	Another hard day's work, another dollar in the savings!
+427280	Skip Checkpoint
+427281	Rockridge Dumpster
+427282	- 9MM~n~- 4LB FLAT TRIGGER~n~- 4" BARREL~n~- STRIKER FIRED~n~- 17 CAPACITY~n~~n~SAFETY IN YOUR SIGHTS
+427283	A set of collectible baseball cards picturing the Liberty City Swingers.
+427284	Use ~INPUT_MOVE_DOWN_ONLY~ or hold ~INPUT_ATTACK|PromptId=CTX_CHARGE,Gutter~ to pull the cue back
+427285	Items
+427286	@KennethFlynn25
+427287	Sachem Parking
+427288	Checking out a bank.
+427289	@AsparagusPeel33
+427290	By Chris Lopez~n~~n~Luxury tequila brand Cazafortunas is threatening to sue former rapper Freddie over misused sponsorship money. The liquor company expected its funds to secure spots on Freddie's podcast The Safe Trap, as well as have him promote the tequila brand at VIP events.~n~~n~However, the controversial musician has instead buried the sponsorship money in a big hole in the ground – specifically, an underground bunker that Freddie expects to protect him and his associates from an impending apocalypse.~n~~n~With Cazafortunas determined to recover all its money, Freddie has shrugged off the threats of legal action. Climbing out of his bunker to make a brief appearance above ground, he told Vice City Horn: "They can sue me all they like. You really think this world's still gonna be spinning when this shit goes to trial?"
+427291	305-555-0199~n~CCoyoting99@poozle.info
+427292	@Liblivia
+427293	Julian Cruz
+427294	Destinations
+427295	Manatees Rest
+427296	Papa Audacity is injured, but wants to create more buzz. Perform stunts around the city in his place.
+427297	Hombre
+427298	Use ~INPUT_SHOW_SWITCH_CHARACTER~ to switch to Jason. Each character may be presented with their own opportunities as you play.
+427299	Thanks Andrea
+427300	Hey, just getting back to the apartment. Gonna wait for Boobie.
+427301	Ian's Manchez
+427302	Ok. If I find anything I'll drop it off.
+427303	AYOOOO
+427304	Freshwater
+427305	@muddie_maddie_baddie_
+427306	Sure. Be there soon.
+427307	1960~case_lower~s~case_end~ Restored
+427308	I'm headed to you. I'm ready for that bed too. Xoxo.
+427309	[TV turns on]
+427310	AMERICA'S NEXT TOP HOOKER~n~~n~WINNER '09~n~~n~BODY COUNT: 1,291~n~STD'S CONTRACTED: 934~n~ARRESTS: 86~n~CONVICTIONS: 9~n~~n~SEASONS 17 | DECK HEDZ
+427311	Facility 3~n~~n~You heard from F1? Had some weird messages come through, getting concerned.~n~~n~I'm worried. Last message I had was a close-up picture of a scrotum. Hard to see that as anything other than bad news.~n~~n~Escalating this. Don't contact F1, will follow up with others.

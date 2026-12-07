@@ -1,0 +1,193 @@
+# GTA6 VIET HOA | phan minigame_p0007 | 188 dong | id 1170-1358
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 188 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: minigame_p0007_ban_dich.tsv
+# --- nhom 0x8bca4e0f042153ff ---
+1170	They say time heals all wounds, but what if time itself is the wound?
+1171	The sound grows distant. This surely cannot be the way to its source.
+1172	~sl:0:1.56~The device has reset...~sl:0.55~good fortune that I can avoid such errors in the future.
+1173	~sl:0:2.21~Instructions etched in faded ink,~sl:0.18:2.47~with a series of designated Protocols...~sl:0.55~What purpose did this bunker serve?
+1174	~sl:0:2.3~Yet another leaf of cryptic prose;~sl:0.42~my patience grows thin, even as my curiosity deepens.
+1175	~sl:0:2.3~A page deliberately left in my path...~sl:0.68:3.01~almost as though someone wished me to discover it.~sl:0.54~I sense a hidden hand in plotting my journey in this place.
+1176	~sl:0:4.4~It would surely be folly to test my swimming abilities against the great abyss;~sl:0.26~my chances lie better in exploring this island.
+1177	~sl:0:2.84~The final notebook page, at last.~sl:0.52~Although I feel the true mystery of this place is only just beginning.
+1178	~sl:0:3.31~Surely there is... the Protocols said there was.~sl:0.34:3.93~It's there, in black and white. It wouldn't lie, would it?
+1179	~sl:0:2.69~I'm beginning to suspect this isn't just a puzzle,~sl:0.55~but a test of basic decency and respect.
+1180	~sl:0:2.1~A gnarled tree stands before me.~sl:0.68~I'm not sure what else to make of it.
+1181	~sl:0:3.72~The strange tattoo on my right hand has somehow changed,~sl:0.72:4.83~transformed by the mere presence of these flames... how curious.
+1182	October 30th again... happy birthday to a far greater explorer than I...
+1183	~sl:0:2.51~The clues of this fiendish riddle are as follows;~sl:0.25:2.45~the scent of decomposing waste and urea,~sl:0.35~a stark and sterile environment flooded with a cold light.
+1184	The candles in the lanterns appear to keep track of my missteps.
+1185	You're just wasting my time and yours here.
+1186	~sl:0:3.56~A crescent moon... a rustic garden ornament,~sl:0.13~or a vital clue to aid in my journey?
+1187	It recognised something in what I dialled, but it's not enough.
+1188	The lighthouse door ahead glows with a sterile luminescence.
+1189	~sl:0:1.79~A new page for the archive,~sl:0.42~I feel as though a twisted logic must connect them in some way.
+1190	~sl:0:2.59~Hark, that strange sound again,~sl:0.42~there must be a contraption in these parts.
+1191	It doesn't seem wise for me to venture forth into the dark.
+1192	~sl:0:2.31~This wreck serves as a constant reminder~sl:0.06~of a catastrophe that not even the tides can erase.
+1193	~sl:0:1.5~Denied safe passage,~sl:0.22~I should step both carefully and wisely to make my journey across.
+1194	Mistakes are, after all, the foundation of which truth lies.
+1195	The Protocols, the answer to this riddle of stone must lie within.
+1196	~sl:0:3.49~The winds have changed. Aeolus turns his face towards me,~sl:0.18:2.58~and I sense a storm gathering on the horizon.~sl:0.51~I should seek shelter, and quickly.
+1197	~sl:0:1.85~That's it... success!~sl:0.61:3.39~I appear to have activated something... somewhere...~sl:0.68~I know this is somehow taking me one step closer to the light.
+1198	And the answer is... door number five.
+1199	~sl:0:2.53~I don't wager my chances swimming to safety,~sl:0.42~I should explore the island further.
+1200	~sl:0:3.28~The path ahead demands wisdom beyond the obvious;~sl:0.12~with secrets veiled beneath layers of mystery and meaning.
+1201	It doesn't look like I can do much here. If only I could reset my failures.
+1202	~sl:0:4.89~A language without words; dots and dashes, darkness and light.~sl:0.56:3.06~A silent tongue that might yet call for rescue...~sl:0.49:1.81~if rescue still exists.
+1203	Okay, I see how it is.
+1204	I should perhaps look elsewhere for greater insight.
+1205	~sl:0:2.7~A page from a notebook carefully placed;~sl:0.51~it seems someone wanted me to find it.
+1206	Hmm... perhaps my success lies elsewhere.
+1207	~sl:0:4.02~What strange device is this? Tene... brae Lux.~sl:0.26~I should remember my Latin.
+1208	~sl:0:3.16~I can go on all day, you know. Although at a certain point,~sl:0.05~I'm going to start repeating lines, or simply say nothing at all.
+1209	~sl:0:2.12~Both pairs of lanterns are now unlit,~sl:0.27~my next step here feels of vital importance.
+1210	~sl:0:3.58~Voices... no, a recording?~sl:0.46:3.04~A sea shanty or ballad played on a vinyl record,~sl:0.23~drifting through the silence...
+1211	~sl:0:2.44~I thought the eleventh page would bring closure.~sl:0.36:3.99~Instead, it feels like the threshold of something far greater.~sl:0.73~I should carefully examine all the pages I've collected.
+1212	Ah, much better; a fresh start. I should learn from my past mistakes.
+1213	~sl:0:3.48~This feels less like a challenge and more like a reminder:~sl:0.76~even in the most twisted places, there's a code of conduct.
+1214	 The wreckage... I must have gotten turned about in this infernal darkness.
+1215	I swear, I nearly had it then...
+1216	October 14th, 1926... Again.
+1217	~sl:0:2.78~I no longer know how long I've been in same room.~sl:0.5:3.65~Days, weeks... or perhaps simply hours.~sl:0.31~As any recording I keep is altered.
+1218	~sl:0:5.58~You there... I'll tell you a secret. Come close, I'll whisper it...~sl:0.52:5.15~It's not the hour or the minute... it's the angles!
+1219	October 30th, 1926... Again.
+1220	~sl:0:3.97~"upon entering the lodge he reads various notes scattered around until,~sl:0.6~finally he discovers the one he's reading... right now..."
+1221	~sl:0:2.48~Alas, the door is locked...~sl:0.65~I sense the nearby device is somehow binding it shut.
+1222	~sl:0:5~Curses... all but empty it would seem... although not quite...~sl:0.52~a lone notebook page is within... how peculiar.
+1223	~sl:0:2.2~There aren't any secrets or easter eggs~sl:0~for proving yourself an idiot, you know.
+1224	~sl:0:4.17~A bridge of stone bearing strange markings in a lexicon unfamiliar to me.~sl:0.6~Whatever could they mean and what secrets do they hold?
+1225	My footing it seems was incorrect... and the bridge naturally rejected my folly.
+1226	~sl:0:2.42~Back again... and again.~sl:0.49~Whatever this place is, I must break its cycle before it breaks me.
+1227	~sl:0:2~You can't leave! You can't!~sl:0.43:3.83~I've been here forever, and I'll be here forever more!~sl:0.11~Round and round we go... where we stop, no one knows...
+1228	Door number five.
+1229	Inscribed with victory, first, no less.
+1230	~sl:0:4.54~You remembered your training perfectly. Protocols complete.~sl:0.45:3.86~You may stand down. Shore leave is granted, watcher.~sl:0.41~But remember, the watch is never truly over.
+1231	~sl:0:5.76~A cryptic poem; ruins with various mysterious objects between each arch...~sl:0.43~I know these elements must hold the key to my path ahead.
+1232	And it seems perhaps not.
+1233	~sl:0:2.37~"Prototype designs for notebook pages..."~sl:0.11:4.78~"Idea: a secret ending where the player character becomes self-aware,~sl:0.56~discovering he is in fact an avatar, within a video game..."
+1234	So even when explicitly told the answer, you still choose incorrectly.
+1235	~sl:0:2.93~Then again, I should remember a lot of things.~sl:0.56~What's this note? A timing of some sorts?
+1236	~sl:0:3.51~This infernal contraption... there must be a solution.~sl:0.07~Perhaps my newfound environment will deliver such clues.
+1237	~sl:0:2.04~Okay, that's it then!~sl:0.16:3.76~Let's number the doors, one to seven from left to right.~sl:0.35~I'm presuming you know your left and right if you've made this far...
+1238	One more notebook page, I shall no doubt pour over its cryptic ponderings.
+1239	~sl:0:2.42~The air hums with paranoia and despair;~sl:0.63:3.13~time itself feels as though it has stood still in this place.~sl:0.47:4.6~A memory repeated, minds locked in a conflict unending.
+1240	~sl:0:5.23~Oi! You out there... it's the Protocols... the answer's in there.~sl:0.12:2.19~I know it. You know it.
+1241	~sl:0:1.2~The door is locked.~sl:0.59:3.04~It feels as though I must overcome various challenges,~sl:0.17~before it finally yields to me.
+1242	~sl:0:3.97~Those men in the photograph, this must have been their living quarters.~sl:0.52:4.26~A meager existence, but hopefully they enjoyed one another's company.~sl:0.7:3.25~Did they suffer the same fate that almost befell me?
+1243	The lanterns that light the way on the left are now extinguished.
+1244	You have done well to reach this stage watcher, for few of the multitude do.
+1245	~sl:0:3.05~At last, the eleventh page.~sl:0.5:4.69~Yet holding it feels less like completion, and more like initiation.~sl:0.66~It feels as though it has revealed a far greater knowledge within these pages.
+1246	~sl:0:3.52~Ah... Hello... me again, the narrator.~sl:0.49~Let us assess the situation with a calm and collected mind.
+1247	~sl:0:3.35~It's a trap, a cage of clocks and calendars!~sl:0.35:2.74~There's no escape... but there must be, right?
+1248	Ah, that's it.
+1249	~sl:0:2.71~"He discovers the notes scattered around the lodge...~sl:0.43~plans for long term player engagement..."
+1250	Door number four. Right in the middle.
+# --- nhom 0xe2153454eee5cc25 ---
+1251	Another tick in the tank.
+1252	Drugs Lab... what you DominiCorp fucks cooking up in here?
+1253	Darwin says hi, freak.
+1254	Is this what God mode feels like?
+1255	See you at the next Uplink Chamber.
+1256	Tthirty-three percent, huh? Hell, I like those odds. Let's roll the dice and hope I don't crap out. And what about my squad?
+1257	Great, another bootlicker with a badge.
+1258	Risks, yes. But the alternative is allowing DominiCorp to dominate the future completely. This is our last chance to change the course of history.
+1259	Extreme caution is advised.
+1260	You got me all figured out. No sweat. I got this!
+1261	And stay down you son of a bitch!
+1262	Shit... that was close!
+1263	You're just a cog in the machine.
+1264	~sl:0:2.92~I'm sick and tired of being jerked around.~sl:0.36:3.06~DominiCorp... they knew we were coming.~sl:0.57~Always one step ahead of us, this whole time.
+1265	Not entirely. Disrupting the factory will slow them down, but the real target is the Data Vault beyond that facility.
+1266	Damn, what the hell is this place?
+1267	Those RavenStrike missiles should've cleared the last of them... for now.
+1268	Die already, you sack of shit.
+1269	Badge revoked.
+1270	You die, I live.
+1271	Through mass surveillance, they've gathered an unimaginable amount of data.
+1272	I'm just getting started.
+1273	Next!
+1274	You're just fuel for the Chronos tank.
+1275	Second core integrity breach detected.
+1276	Predictions... fragmented. Precognition logic tree collapsing at multiple timeline nodes.
+1277	Boom! How'd you like that?
+1278	Stabilization protocol initiated.
+1279	~sl:0:3.21~So far you have wasted precisely eleven-point-nine seconds.~sl:0:2.05~No time for trivial plot exposition.~sl:0~Hostiles inbound on your coordinates, move!
+1280	Hope someone's keeping score.
+1281	~sl:0:2.87~Sorry for boring you, Captain, with the details.~sl:0.26~I can see you're a man of action not words...
+1282	Core Two: offline. Predictive model desync: Seventeen-point-Four percent.
+1283	Central processing core has sustained near critical damage.
+1284	Keep 'em coming. I'm on the clock.
+1285	More seconds in the tank.
+1286	~sl:0:0.91~Now you mention it,~sl:0~in my haste I didn't tell you about the power of the ChronoFist.
+1287	Crazy fucks!
+1288	Expect heavy resistance. See you at the next Uplink Chamber.
+1289	Fatal Error: Core Five terminated.
+1290	Security operations disrupted.
+1291	Central processing core.... offline.
+1292	Checking squad vitals and geolocation... Merc, Kala, Wells, Zeitman... all... gone.
+1293	Tanks running on empty!
+1294	Target coordinates locked: Year 2084. Location: Gigatropolis forty-four, Grid Sector zero-six-delta.
+1295	Onwards, I guess.
+1296	Hurry up and die; I'm on the clock.
+1297	Alright, no sweat. But all this time travel stuff; there's gotta be risks, right? Paradoxes? Messing up the timeline?
+1298	DominiCorp's precognition project is completely offline, paving the way for at least the possibility of victory in 2084.
+1299	Die, motherfucker, die!
+1300	Warning: Core One non-functional. Predictive sync compromised at Three-point-Eight percent.
+1301	Guess your timeline expired.
+1302	A compound currently being tested on citizens known as PRO-ph-C.
+1303	Woo, getting jacked up!
+1304	Need more time!
+1305	Locked and loaded. Alpha squad, do you copy?
+1306	You made it Jack, against all odds.
+1307	Bleed, motherfucker!
+1308	Core Four: Offline. Repeat... a fourth core has been taken offline.
+1309	Urgh.... What the fuck just happened? Gotta reach that recon point...
+1310	Cognitive enhancements applied.
+1311	That's more like it!
+1312	Deceleration of the what now?
+1313	Move it, Hoffman!
+1314	Look who crawled outta the trash heap.
+1315	Predictive probability... at: not a number error. Four-Zero-Four error.
+1316	Hoffman, do you read me? Let's get moving.
+1317	but I have every faith in your abilities. Are you ready to return to where it all begin?
+1318	Take this multi blaster... you'll find better gear in the city.
+1319	Emergency protocols Six ZETA Foxtrot initiated.
+1320	One less jackboot on the street.
+1321	Commander... Chronos? Like that's your actual name? Sounds like a character from a Saturday morning kids show, but I actually kinda dig it.
+1322	Efficient. Messy. Kinda therapeutic.
+1323	Nice warm-up. Who's next?
+1324	That should keep me going a little longer.
+1325	Now that's what I call waste management.
+1326	Top dog got put down.
+1327	~sl:0:2.28~No time for quips or celebration, Hoffman.~sl:0~WolfStrike missiles are locked on your position.
+1328	Rodger that, on my way.
+1329	Still breathing. Still killing. Still no answers.
+1330	Right. On it.
+1331	Got you covered, Hoffman. Recon point is up ahead, across the bridge.
+1332	You've done well, Hoffman. Now, your final objective; the Data Vaults.
+1333	Re-routing all precognition processes to central progressing core.
+1334	Nice! Feelin' jacked.
+1335	Not sticking around here one second longer. Let's get the hell out of this nightmare.
+1336	This shithole seems familiar.
+1337	Tick tock, big guy.
+1338	Big guy bites the dust.
+1339	Fuck... this went from bad to worse.
+1340	Precious seconds, let's use them wisely.
+1342	Damn... it's like fighting a sewer.
+1343	The room up ahead with the pink glowing light.
+1344	Recalibrating data threads.
+1345	Call me Commander Chronos.
+1346	Shit... it's Zietman. Poor bastard didn't stand a chance.
+1347	Ah, shit! So that's why they were running!
+1348	Heh. You're gonna need more than that to take me down.
+1349	So, if I shut the place down, we stop their future-predicting tech?
+1350	Got it, heading to the evac point.
+1351	Not only does it allow you to be quantumly tethered to this timeline,
+1352	Already overriding local security protocols. Hold your ground, Captain.
+1353	Battle Pod launch sequence: Engaged.
+1354	Shit, that was messy.
+1355	No future detected. No future detected. No future... no past.
+1356	~sl:0:4.68~Destroyed by WolfStrike missiles, now replaced with the Chrono Fist.~sl:0.41~A necessary sacrifice and upgrade.
+1357	Warm-up's over, let's go!
+1358	Skeletal frame: reinforced.

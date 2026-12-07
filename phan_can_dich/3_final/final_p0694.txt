@@ -1,0 +1,129 @@
+# GTA6 VIET HOA | phan final_p0694 | 125 dong | id 418162-418286
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 125 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0694_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+418162	Leave the location
+418163	Marshal's
+418164	On my way. Get my tacos to go.
+418165	@ErikaBlair907
+418166	Barrage Gun Supply
+418167	A silver legacy card featuring Chibuike Bello, a basketball player for the Los Santos Panic.
+418168	91~n~~n~Oh no! You've woken the Radiation Roo!~n~It jumps down from its nest and lands with an earth-shattering thud, sending a shockwave that you can feel in your bones (minus 25 HP) and kicks up huge swirling eddies of dust. What's even worse: trapped within its grotesque pouch you can see a still-struggling survivor.~n~~n~Do you:~n~Unholster your sawn-off and blast the mangy mutant marsupial~n~Turn to 110~n~Attempt to distract it with a slice of fairy bread so that you can free its potentially attractive captive~n~Turn to 123
+418169	Look for Vapid Riatas and scan them with WAiNK.
+418170	Raceway Introduction
+418171	Good luck getting your shit together.
+418172	Just text me! Text me anything! I can't deal with this shit right now!
+418173	Fortuna St
+418174	Lucia is getting released from Hamlet Correctional and she needs a ride.
+418175	Alright I'll see you later.
+418176	@Vice_Lux_Autos
+418177	77~n~~n~You run wild and free through the hills when suddenly you come acoss a hunter bathing naked in a loch. He is tall and muscular and well-equipped, his manhood bobbing through the peaty waters like a happy eel. He bids you join him.~n~~n~Do you:~n~Wield that thing like a claymore~n~Turn to 284~n~Respectfully decline. You have eyes for one Scotsman and one Scotsman only~n~Turn to 375
+418178	After meeting with Abe, Giorgio reveals he has betrayed Jason and Lucia. They are separately taken into custody, and Lucia is told by the statewide prosecutor, Danica Howard, that unless they can get the hard drive from Giorgio, they'll never be free. Jason and Lucia separately fend off attempts on their lives by dirty cops, leading to a final confrontation with Méndez himself.
+418179	@HARsings_
+418180	Rodgers Ranch - Saloon Range - Intermediate Challenge
+418181	El Lado Soleado
+418182	A multigenerational brotherhood of Cuban mobsters, the Guardia Brothers have a finger in every pie in Vice City: drugs, robberies, hijacking, extortion, kidnapping, murder, and politics - all while peacocking on every street corner in Little Cuba. If someone runs this town, it's them.
+418183	@ManJamall045
+418184	American Foxhound
+418185	You hear about that AudaCity crypto thing? I think I just watched their mascot guy explode.
+418186	Car trackers encourage thieves who love being chased
+418187	Saved Game File ~1~ Is Damaged
+418188	View on Map
+418189	Animal
+418190	Linda, Jason, Lucia
+418191	RON Gas - Balsero
+418192	Tybee Channel Railroad North
+418193	@peytonplays__110
+418194	Help the group go to the ~o~location~s~
+418195	Investigate the liquor store
+418196	This is our Washington Beach garage.
+418197	BATTEN DOWN YOUR FOREVER-STYLE~n~You know me; I've had the same look for nearly 30 years, and I've had no complaints! However, YOU may want to consider if your style can withstand fending off flesh-eating, irradiated, uptight marauders, because there ain't gonna be no barbers or salons in the after-days. I'd recommend getting yourself over to the good folk at Barnacle Beauties in Key Lento and picking a look to last.~n~~n~HOWL FROM THE BOWEL~n~I'm a man who's earned his stripes, but time sure comes for everyone. These days eight mango daiquiris and two Marbles Big Balls will run through me like the Kalaga Rapids, so imagine what eating a nuclearized squirrel might do to your insides. Just like I say in the chorus of IBS Blues: "I'da caught a red snapper, but I'm stuck on the crapper." Bulk buying Abyzmol for your survivalist stash could damn well be the smartest decision you ever made.~n~~n~ROOTIN', TOOTIN' AND LOOTIN'~n~Unless you want to rinse your own precious resources, you'd better start honing those safecracking skills. I know the Good Lord tells us, "Thou shall not steal," but I don't remember Him saying much about repossessing the valuables of your disintegrated neighbors. Food, medicine, ammo, pornography, fuel, narcotics: you just don't know what little treats they've left for you. Get cracking!~n~~n~PACK A RUM PUNCH~n~As I say on my 1982 album, Six-String Six-Shooter: "I'd rather pour liquor than pull a trigger." Having said that, I won't hesitate to dual wield a couple Goodwin LMG 6s if that's what it takes to keep my stash of Salty Squid safe from raiders. I strongly suggest you hit up your nearest Ammu-Nation and take advantage of our constitutional lack of gun control while you still can!
+418198	Im gonna fuckin die out here bro!
+418199	lmfao again?
+418200	Nice try. That's exactly what one of Node's agents would say.
+418201	HUSTLER | 1932~n~I used to rule the roost with this old boy, cruising the Keys, picking up chicks and dodging the draft. Things now are a lot different to the way they were in the '30s, but my Hustler ain't changed a bit!~n~— Tommy O'Callahan, 103~n~~n~JOURNEY | 1978~n~All my profoundest moments happened behind the wheel of my Journey, like having a Skunk Ape go down on me at a MyWays rally outside a fracking site. Pure memories.~n~— Antigone Robertson, 45~n~~n~GAUNTLET | 1969~n~My Grandaddy passed and left me his Gauntlet. I went to Rita the psychic and she told me to keep it just how he gave it me. Not one wash, wipe, or repair. Miss you pops.~n~— Sid Thompson, 19~n~~n~MARSHALL | 2021~n~It's the proudest day of a Gellhorner's life when the Thrillbilly Mud Club convenes an emergency vehicular safety committee to declare your modded Marshall "too rad" to compete on the tracks!~n~— Benny Copperfield, 33~n~~n~SOVEREIGN 107 | 2010~n~My Sovereign 107's motor is so tricked it's the loudest noise in PG. This helps evade vexing law-enforcement questions such as "Can we see some identification" or "Would you like to tell us how much you've been drinking tonight, sir?"~n~— Hunter Bracey, 35~n~~n~DEVANITY | 1959~n~My sweet girl has stuck with me through the mysterious drownings of my last three husbands in Tortoise Lake. Won't start for anyone else but I've got the knack.~n~— Butter Collins, 73~n~~n~YOUGA XL | 1979~n~I'll never forget the day I maxed out the storage of my Youga XL and the Leonida State Department of Housing had to register her as a 'legal living space'. I've been renting it out to 12 out-of-work Rushwood loggers ever since.~n~— Jillian Jones, 61~n~~n~BANSHEE | 2002~n~One man's scrap is another girl's treasure. Found her at the heap and raised her back to health then some. One of a kind, just like her momma! A Hamlet legend that'll chew up the track — with the right driver (& that driver is me!)~n~— Emma Gary, 32
+418202	Steal the watch from Rococo Rich in Ocean Beach
+418203	Tattoo parlor known for clean, classic designs, also offering facial jewelry.
+418204	Yo Loony, gotta see more of the club. Where you at?
+418205	Getaway Vehicle
+418206	Last Driven
+418207	Money successfully moved!
+418208	Rialto Cswy - I
+418209	Union Rd
+418210	Military Incapacitated
+418211	By Selena Athenaes~n~~n~Vice City residents are living in a perpetual state of anxiety about "something really awful" that may happen "sometime soon", new figures reveal.~n~~n~According to a survey from market research firm Arsek, 64% of the city's adult population believe the future of humanity hangs in the balance because they have a "gnawing feeling in the pit of the stomach". Only 2% of respondents cited 24/7 news as being a major contributing factor to their anxiety, with 38% highlighting "that ticking countdown music they use in quiz shows" and 19% finding "teachers who act all superior but are probably deviants" unnerving.~n~~n~"We tried to help interviewees better identify their concerns, pointing them in the direction of the economy, law and order or healthcare, but they just looked confused," explained Arsek research analyst Lorraine Cremalto, who spoke to 1,239 Vice City residents. "When we asked one respondent which country he was most worried about on a world map, he pointed at the USA. We soon realized he wasn't making a political point; he just hadn't seen a map before."~n~~n~With the survey conducted on Ocean Beach over a two-week period, interviewees were asked how living in a perpetual state of anxiety affected them in their day-to-day lives. A revealing 35% said that it made them want to party harder, with 43% saying it made them want to drive faster and 22% saying it definitely made them want to have more cosmetic surgery.
+418212	@BLOODSUGAR
+418213	A bronze legacy card featuring Jada Watts, one of the dancers at the Jack of Hearts.
+418214	@slay_her
+418215	[♪ ominous music ♪]
+418216	Guzzler
+418217	Unique Seashark Azure with a proudly American color scheme. Parked outside a house in Key Lento.
+418218	Purchase headphones at any electronics store ~BLIP_STYLE_STORE_ELECTRONICS~ Access them by opening your loadout ~INPUT_OPEN_WHEEL_MENU~ then pressing ~INPUT_SELECT_NEXT_WHEEL~~n~~n~Headphones allow you to listen to the radio on foot. Hold ~INPUT_PLAYER_MENU~ to select a station, and press ~INPUT_GAME_MENU_ACCEPT~ to turn them on or off.~n~~n~~b~Tip:~b~ Getting into a fight can knock off your headphones. Be sure to pick them up afterwards if you get in an altercation.
+418219	Lucia's vehicle ~1b~ was recognized by the cops and impounded. Check the Pause menu ~b~map ~INPUT_FRONTEND_PAUSE~~b~ to locate it.
+418220	Now
+418221	M7 turns Hamlet into a prison
+418222	FAQs
+418223	Steal from the Lockbox
+418224	The definition of the image.
+418225	Mod shop offering a range of custom parts and all-terrain cosmetics.
+418226	NW 8th Pl and St
+418227	ShoreFront Banks
+418228	Face with higher halo
+418229	Giorgio's '95 Cheetah
+418230	Lucia's clothes were moved to your trunk and can be picked up anytime.
+418231	Unique knife designed for use underwater, discovered in a subterranean cavern beneath Emerald Springs.
+418232	Hold and release ~INPUT_SHOW_SWITCH_CHARACTER~ then press ~INPUT_SCRIPT_RLEFT~ to switch to ~1~.
+418233	Check out track racing at Gellhorn Motorsports Park.
+418234	Dome Depot
+418235	Saputka River Railroad West
+418236	By Tom Alvarez~n~~n~A man is under arrest for vehicular endangerment and reckless driving after causing a 40-car pileup on the Interstate 297. Police say Jacob Owen, 32, of Ambrosia, reversed into oncoming traffic, after he decided to speed backwards to verify what he'd seen on two billboards. Owen told arresting officers that "the two signs made it look like that girl's got poop coming outta her butt".~n~~n~While the accident resulted in one fatality, six minor injuries and 26 vehicles being written off, the police have acknowledged that the juxtaposition of the BBL and Tacobomb billboards did create the illusion of fecal matter being excreted from an anus. "Leonida drivers have a notoriously short attention span, so we will be working with billboard advertisers to avoid further distractions." said a police spokesperson.
+418237	Peewees - Rockridge
+418238	2000~case_lower~s~case_end~ Modern
+418239	Find the meditation spot northwest of Tallaloko overlooking a waterfall on a river flowing east.
+418240	Magazines, Books & Comics Found
+418241	Just sold the stuff. Wanna meet?
+418242	[♪ upbeat rock ends ♪]
+418243	Yo. I'll see you later ok.
+418244	A silver legacy card featuring Julia, one of the dancers at NINE1NINE.
+418245	~BLIP_APP_AI_ASSISTANT~ WA~case_lower~i~case_end~NK Locations
+418246	16th Floor
+418247	So, about the Fleeca in Ocean Beach. The safe will be in the back room. One guard, tops. Magic number 9283.
+418248	@munchers.reformed
+418249	Start Talking
+418250	Use ~INPUT_VEH_ATTACK~ to fire
+418251	Knew you could do it, Lu
+418252	Ammu-Nations ~BLIP_STYLE_STORE_GUN~ will offer weapon mods to improve its stats and performance.~n~~n~Attachments include custom grips ~BLIP_WEAPON_MOD_GRIP_ON~ magazines ~BLIP_WEAPON_MOD_MAG_ON~ optics ~BLIP_WEAPON_MOD_SIGHT_ON~ and more. Suppressors and tactical flashlights can be equipped and removed in your loadout. Other attachments can only be managed at an Ammu-Nation.~n~~n~Hold ~INPUT_OPEN_WHEEL_MENU~ to check your weapon stats and attached mods anytime in your loadout.~n~~n~~b~Tip:~b~ Hold ~INPUT_OPEN_WHEEL_MENU~ with a weapon equipped to quickly compare stats with a found weapon on the ground.
+418253	Total Food & Drink Purchased
+418254	WA~case_lower~i~case_end~NK Locations Scanned
+418255	@NevaehHeaven
+418256	Apr
+418257	Bar at Delights, serving beer, cocktails, and other drinks.
+418258	Endurex
+418259	This isolated house is under heavy guard.
+418260	Leave the ~o~electronics shop~s~
+418261	Slow down the vehicle to surrender.
+418262	A hunting magazine said this is a good place to find black bears and wild boars.
+418263	By Kent Morgan~n~~n~A prolonged shootout has struck the freeway heading east out of Vice City, after a crew of professional thieves carried out a ruthless raid on a bullion truck.~n~~n~The initial heist took place in a side street in Balsero, with security guards attacked by a determined gang apparently made up of construction workers. A car chase and shootout then tore through Vice City, leaving a trail of destruction along some of the city's busiest highways.~n~~n~Vice City Police Department have now made several arrests and say those behind the robbery were no ordinary construction workers, but a crew of sophisticated thieves.~n~~n~However, some witnesses have cast doubt on the police's conclusions. Store owner Tania Morales, who witnessed the attack, said: "They were clearly super-jacked in a Special Forces type way. Just because you wear a high visibility jacket don't make you a thief. Call me crazy, but it might actually make you a construction worker."
+418264	This is what a Thrax looks like. In case you been living under a rock ~BLIP_EMOJI_EYES~
+418265	Leonida Black Bobcat
+418266	Meet up? ~BLIP_STYLE_PARTNER_TOGETHER~
+418267	Exit Zoom
+418268	Big
+418269	SAMMY WOODSWORTH~n~~n~VICE CITY FLAMINGOS~n~AVG | .321~n~HR | 29~n~RBI | 62~n~SB | 9~n~~n~RF 8~n~OFFICIAL PARTNERS OF PBL | STAKS
+418270	Don't crash just yet, I'm sleepy and missing ya. Coming to you.
+418271	@MelodyMelody
+418272	Hamlet BMX Stunt Run
+418273	Boat Population
+418274	~1~ owned
+418275	Yasmani wants you to search a series of jewelry stores in the Decor District.
+418276	@Jason_TheHellHound
+418277	Return to the warehouse NOW please. You must sign an NDA after seeing our production line.
+418278	It's good exercise Brian. For the body and mind!
+418279	Find the meditation spot on a wooden dock by a lookout tower in the middle of Buckskin Swamp.
+418280	Smash 'n' Grabs Fully Completed
+418281	Help Wyman source parts to rebuild classic cars. Ultimate Edition rewards.
+418282	Recover owned longarms and manage your loadout from your trunk ~BLIP_STYLE_PERSONAL_VEHICLE~ or at an Ammu-Nation weapon locker ~BLIP_STYLE_PERSON_WEAPON_LOCKER~
+418283	Yeah? I'll read up on it
+418284	Rob 3 stores in a day without dying or being arrested.
+418285	Griffin - Maze Range - Advanced Challenge
+418286	[crumbling]

@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan story_p0306 | 350 dong | id 99442-99793
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0306_ban_dich.tsv
+# --- nhom 0xd0b6887915ae0696 ---
+99442	Think he said the lockers are upstairs here.
+99443	~sl:0:1.64~No. No, no, no, no.~sl:0:1.73~You're... you're in bad shape, Jay, we gotta go.~sl:3.77:1~Jay?~sl:4.79~Jay?
+99444	Okay. Alright, I gotcha. There you go.
+99445	Shit. Okay, umm...
+99446	Whatever you think.
+99447	Come back, Lu!
+99448	They got the bag?
+99449	C'mon, you're freaking me out, Jay.
+99450	There's too many. Push 'em back! Surpressing fire!
+99451	I can't keep running!
+99452	I'm gonna fucking nail you for that!
+99453	~sl:0.4~Is it bad?
+99454	Keep going! Keep going!
+99455	You and the men stay here.
+99456	Think we take the ramp.
+99457	Cuffs, huh?
+99458	Okay, just drive!~n~~m~Okay, but pay attention!
+99459	For real, you gonna blow this. I want to do this. Do you?
+99460	Goddamn, Hang back! We're going this way!
+99461	~sl:0:1~Are you okay?~sl:0.9:1~Lu,~sl:0.57~are you okay?
+99462	Take these pussies down!
+99463	Not looking good!
+99464	Ahh fuck! The bullet didn't pass through.
+99466	~sl:0:0.7~Ugh...
+99467	~sl:0:0.7~You good?
+99468	Gonna put you down, little girl!
+99469	Hey you. Stop!
+99470	No! They're hit... take cover!
+99471	Ah! You're fuckin' dead, bitch!
+99472	They got us covered. Trust me, play dumb. They got nothing.
+99473	Drop the shit you hear me? Drop the fuckin' bag!
+99474	Does it matter? C'mon.~n~~m~~tone~ [groans] ~tone~
+99475	Beautiful.
+99476	Some weather, huh?
+99477	~sl:0:2.57~Just grab anything else you can find, and get out.~sl:0.18~They're gonna come looking.
+99478	~sl:0:2.18~Fuck! We just got to ride this out.~sl:0.3~Just... get through the next few days...
+99479	That bag's stolen evidence!
+99480	Alright, just keep fucking moving.
+99481	Look, we just need to stick together, okay?
+99482	~sl:0.09:0.7~What?
+99483	What's up, Jay? Where we going?
+99484	Alright, back to Kat and Mattia.
+99485	Just like that!
+99486	That you don't know how to take help.
+99487	Say it was a hunting accident. That should buy us some time.
+99488	Where you going? Stay on me!
+99489	They had a bad look.
+99490	What if something goes wrong?
+99491	Oh! Anyone home?~n~~m~Hey.
+99492	Hold up! Hold up!
+99493	You okay? What's the matter?
+99494	Cal!~n~~m~Yeah, I'm coming!
+99495	We need a ride, Lu!
+99496	~sl:0.39:0.83~~tone~ [groans] ~tone~
+99497	Engaging suspects! Cover me!
+99498	Alright, anything happens, you were right here, chilling on the couch.
+99499	We need to push 'em back!
+99500	~sl:0.92~C'mon. Ugh... let's go.
+99501	Hey, get in here!
+99502	~t~In Italian: Okay, okay.~n~~m~Excuse us.
+99503	Fuck, I can't move.
+99504	~sl:0:3.16~Check it out, they're setting up a new exhibition space:~sl:1.16:2.28~Apex Predators of Leonida.~sl:0.62~You're getting the early sneak peak.
+99505	You need to take him to the hospital.
+99506	What? Deal? No deal here.
+99508	Jay! Shit.
+99509	What, you just standing there?
+99510	Grab the bag, I'll keep watch.
+99511	There a fuckin' plan, Lu?
+99512	what trouble you're in.~n~~m~Right, Cal.
+99513	~sl:0:1.83~Yeah, I don't know who they're afraid of.~sl:0.14~But you're on probation, if it's cops, don't pull your gun.
+99514	~sl:0:1.3~Okay, we're good.~sl:0.5~Let's move, Lu! Help me up.
+99515	I need a huge favor.
+99516	Drop it! Last warning! Comply now!
+99517	He's worried for you.
+99518	~sl:0:1.7~It's under the floorboard in the bedroom.
+99519	Mattia said second floor.
+99520	God fuckin' damnit.
+99521	S'up, bro?
+99522	Jay, can we go to the locker? They're waiting on us.
+99523	I'm bleeding real bad... fuck this...
+99524	~sl:0:1.6~Yeah. Yeah, I get it, I mean...~sl:0.5:2.96~I didn't even really think, I just- I just had to get us out of there.~sl:1.63:0.9~Jay?
+99525	Shit.~n~~m~I said, freeze!
+99526	~sl:0:0.81~Excuse me.~sl:0.42:1.16~VCPD.~sl:0.32~Mind answering a few questions for us?
+99527	Know what your problem has always been, Galecki?
+99528	C'mon, what is this?
+99529	VCPD. Slow down. You're coming with us.
+99530	Yeah, why?
+99531	What? No problem here.
+99532	Missed, bitch.
+99533	So, we can take this crap off and get going.
+99534	C'mon, stay with me. Stay with me, Jay...
+99535	They were trying to fuck with us!
+99536	Hold 'em off me!
+99537	We'll take as much as you'll give us.
+99538	Hey, what a day, right?
+99539	~sl:0:0.95~How bad is it?~sl:2.35:0.7~Okay...
+99540	~tone~ [groans] ~tone~Oh, fuck.
+99541	You good, bro? Don't worry, we'll be right here.
+99542	Push up, let's go!
+99543	Fuck me. C'mon...
+99544	Need a little help here!
+99545	Just wait for us out front, okay?~n~~m~Huh?
+99546	Jay's been shot.
+99547	~sl:0:1.46~We're takin' the boat at the end of the pier...
+99548	You call this place secure?
+99549	Come on, cafeteria. Now!
+99550	It's Mattia.
+99551	Aw fuck, sure, man, no problem.
+99552	Sir, ma'am, could you help us out, please?
+99553	On your six. Turn around!
+99554	What's it gonna be, you coming willingly?
+99555	My supervisor told me to stay.
+99556	Can't stop here.
+99557	Take him, get him fixed.
+99558	'Ey! Sergeant Galecki!~tone~ [laughs] ~tone~
+99559	Yo. Let's go...
+99560	Wow, hard work, huh? Slow down, you're gonna hurt yourself.
+99561	~sl:0:1.45~Holy shit, you okay?
+99562	See you in a sec.
+99563	some friends. W-w-okay...
+99564	We're on the clock, wrap this up! STK!
+99565	Alright, this is it, locker 17, right there.
+99566	We get picked up, we don't know shit. Be confident. Let them do the talking.
+99567	I see them! I got eyes on!
+99568	we were just picking up something for
+99569	Can you pick me up from Jason's?~n~~m~Whoa, what?
+99570	10-00. God damn! 10-00.
+99571	They were looking at us.
+99572	VCPD. Come on now, we just have a few questions.
+99573	~sl:0:0.86~Woo!~sl:2.59:1.49~You killed a lotta cops today.~sl:0.93:1.45~You're in big trouble.
+99574	~sl:0:3.74~You did what you had to do back there, okay? They shot at us.~sl:0.82~If you didn't do what you did, we'd both be dead, you get that, right?
+99575	I was literally just thinking about you,
+99576	Dammit! Officer down!
+99577	Wonder who they want us to take this thing to.
+99578	Lu! I can't, I got nothing left.
+99579	We're in.~n~~m~We're definitely in.
+99580	Stop! Stop the vehicle!
+99581	It wasn't us! It wasn't fuckin' us!
+99582	Here we go. You know what? This might hurt a little bit.
+99583	What the fuck do we do now?
+99584	Missed a spot.
+99585	C'mon! We gotta split!
+99586	Yo, I'll meet you at the lockers, man.
+99587	You're doing good.
+99588	You asked for this!
+99589	If it's cops, play dumb. Got it.
+99590	~sl:2.58~~tone~ [groans] ~tone~Ugh... Uh...
+# --- nhom 0xf28faff0e033e25a ---
+99591	Where're you going? Let's take the ride!
+99592	Sirens coming this way. Let's go.
+99593	Hey, they made us do it, right?
+99594	You going? C'mon, we're not done!
+99595	It's long enough, let's go!
+99596	Those are coming fast. We should move.
+99597	Well, I ain't comin' outta here, ya dumb bitch.
+99598	Might wanna move soon...
+99599	~sl:0.23~Nah, this is fucked. We gotta go!
+99600	Trust.
+99601	and I'd be on my way to recreation.
+99602	You said in and out! Jay!
+99603	But I would want somebody working from the inside,
+99604	I made it while you was out cold.
+99605	Remember, in and out, we're taking too long. Let's go!
+99606	Put this on.~n~~m~Lu! I thought...
+99607	So, how did we do?
+99608	Oh, whaddaya know... we're kinda good at this together.
+99609	~sl:0:3.38~I told you about Dunk, right? Robbed these pill dealers once...~sl:0.34~twice wouldn't be a problem.
+99610	Jay, I got you, c'mon!
+99611	Yeah, I'm okay. I just need to start looking up some jobs
+99612	Guess what? It's a fuckin' robbery!
+99613	We're not doing this shit on foot!
+99614	I'm trained! I'm trained!
+99615	We're done here, right?
+99616	Babe! Look in the other register.
+99617	get through this...
+99618	Take off your shirt.
+99619	Yeah!~tone~ [laughs] ~tone~
+99620	Yo, come back, there's still cash!
+99621	Hear the cops? Let's get out of here.
+99622	~sl:0:1.29~We're good here, come on!
+99623	Sirens are heading over here. C'mon.
+99624	This is a long ass chase.
+99625	Sirens. We should make a move.
+99626	~sl:1.98~Stupid motherfucker!
+99627	You're gonna make me drag your ass out of there?
+99628	How to make money off that thing in there.
+99629	if I was them and it was me,
+99630	You didn't wanna have breakfast at all, did you?
+99631	I'm down for waffles.
+99632	Okay, we should make a move.
+99633	Uh, little help in here!
+99634	You'll think twice about coming back here again, you piece of shit.
+99635	when you waiting for the shower
+99636	The only way we're gonna
+99637	Woah, hello.
+99638	~tone~ [yawns] ~tone~
+99639	Something I learned how to do in prison.
+99640	You gotta make 'em give you what you wanna take.
+99641	Everybody, hands where we can see them!
+99642	Five years of practice
+99643	Yeah, or... later, maybe?
+99644	Eye on the clock. We're out of time!
+99645	Where're you going? We're not leaving, c'mon.
+99646	What the fuck? Come on!
+99647	Fuck. It's encrypted.
+99648	I need you in here.
+99649	What are you doing up? You better?
+99650	Ah, you'll be back on your feet soon.~n~~m~I'd fuckin' say so.
+99651	We got time for that?
+99652	Where're you going? We're not done!
+99653	Alright, come on, you dumb bitch!
+99654	~sl:0:0.7~I'm sorry...
+99655	I mean, that's a no-brainer.
+99656	You're not gonna do this!
+99657	You gotta keep moving!
+99658	Everyone just be fucking cool. Alright?
+99659	Well, yeah. I mean,
+99660	Good. You ready?
+99661	Time's running out.
+99662	You, out of the fuckin' car!~n~~m~What? No, no, no!
+99663	but not for that.
+99664	Fuck this. We gotta go!
+99665	Yeah, I gotta get the fuck outta there.
+99666	we put 'em down hard and fast.
+99667	We're gonna need this car!
+99668	We robbed a Hank's Waffles.
+99669	Yeah, same.
+99670	Hey, wait...
+99671	Oh.~n~~m~~tone~ [laughs] ~tone~
+99672	It should be our first step, and then...
+99673	Hey, we still got some time in here.
+99674	Put this on.
+99675	Let's keep movin'!
+99676	We both agree we shouldn't
+99677	~sl:0:0.7~Hey!
+99678	Stay here, don't leave.
+99679	The cops, Jay! We gotta move!
+99680	Good luck on that job search.
+99681	And doing a string of 'em clean... forget about it.
+99682	What's happening in there?
+99683	Let's go, we're running out of time, c'mon.
+99684	We're not done, where're you going? C'mon.
+99685	It's news to me.
+99686	You feelin' better?
+99687	~sl:0:1.31~It's Leonida, baby.~sl:0.3~Everybody thinks they're Jack fuckin' Howitzer.
+99688	Baby, it's been a long time comin'.
+99689	~sl:0:1.46~Leave us alone!
+99690	~sl:0:0.7~Okay!
+99691	You wanna do this now?
+99692	Come on! Let's go.
+99693	Nope! Not at all!
+99694	You got it?~n~~m~I got it!
+99695	The answer is "no"!
+99696	I don't know what's going to happen...
+99697	I need to get a soda.
+99698	Need to hurry up and leave, come on!
+99699	Go, go, go! Come on!
+99700	'cause Frankie is up my ass.
+99701	don't I get to do one on you?
+99702	Hey, what's that?
+99703	Hey! We got more time, let's do this.
+99704	If I was gonna shank you, Holmes...
+99705	Barely.
+99706	You're good.~n~~m~Fuck!
+99707	I love it when you're all serious.
+99708	Get back here, let's do this.
+99709	Yo! Get in.
+99710	Stick-ups?
+99711	we're doin' it right.
+99712	Just- just bored.
+99713	We're leaving, let's go.
+99714	~tone~[laughs] ~tone~Woo!
+99715	Sit there. Let it bleed.
+99716	C'mon, you drive!
+99717	Okay, good... cool then.
+99718	~sl:0.29~The locals are feisty!
+99719	Hey, let's finish this off! C'mon back.
+99720	~sl:0:1.39~Now, we gotta keep moving!
+99721	You fucking with the guy, you understand me? I'll fucking kill you!
+99722	Well, I was gonna say the liquor store...
+99723	You agree?
+99724	You buying the store? Come on.
+99725	Cool. Let's take a look.
+99726	Shit, we fucked it. Let's go!
+99727	We're out of time here!
+99728	Been thinkin'...
+99729	Floor it, Jay!
+99730	Hey, where you going? Get back!
+99731	Somebody looks like they're gonna fuck around,
+99732	Cool, I'm down.
+99733	I'd come at you from behind
+99734	That's not bad for a Hank's Waffles.
+99735	Finally. Lay it on me.
+99736	I'm not leaving, we're still not done yet, Jay!
+99737	Jay? What're we still doing here?
+99738	If we're gonna do this,
+99739	I think we're not having
+99740	Who else wants to start some shit?
+99741	That necessary? Come on.
+99742	What is that, a shiv?
+99743	Bro, get on the ground.
+99744	Get your ass... over here! Don't move!
+99745	Hey, hey, times almost up. Let's move.
+99746	This time, I choose the place.
+99747	You really inking me?
+99748	You just gotta work with me here.
+99749	Get out of the car!~n~~m~What's- what's happening? Wh-
+99750	Don't quit on me. We got it. C'mon.
+99751	Eh, you know, it's not the only shitty little town around here.
+99752	I'm gonna... get...
+99753	Babe, come on. Let's go.
+99754	Alright, we wanna get in, then out. One of us controls the crowd.
+99755	What're you doing? Let's go!
+99756	When you wanna get started?
+99757	Oh, hey, have you heard about all those stick-ups?
+99758	a few hundred bucks here, or something.
+99759	Well, we hit a few spots!
+99760	~sl:0.76:0.79~I'm sorry!
+99761	You stay calm, you don't get hurt, and we go.
+99762	Enough shopping. Time to go!
+99763	That's a warning to all of you!
+99764	Hey, I said we got more time!
+99765	It's been a while since we've eaten out together.
+99766	You want to talk about the other thing?
+99767	waffles for breakfast.
+99768	The other empties the register.
+99769	~tone~ [sighs] ~tone~Morning.
+99770	Hurry up and get in here.
+99771	Don't deviate, don't second guess.
+99772	~tone~[breathing heavily] ~tone~
+99773	Get back in here.
+99774	~sl:0:0.93~You fuckin' hear me?
+99775	Now, now! I got you.
+99776	Yeah, we should go.
+99777	You gotta be on point at all fucking times, okay?
+99778	We did good.
+99779	be doing that...
+99780	So, come on.
+99781	Low risk means low reward. We'd have to hit a bunch.
+99782	~sl:2~Stupid motherfucker!
+99783	~sl:0:1.11~Come on, let's get going.
+99784	What's going on? Hurry up!
+99785	I said get the fuck out.
+99786	You get some sleep?
+99787	I dare you to try me, crackhead junkie motherfucker.
+99788	Or you'll be spitting teeth in those waffles, bitch.
+99789	Hey, get your own, okay? This one's mine.
+99790	You, give us the cash. Now!
+99791	Get back in! We're not done!
+99792	and plenty of volunteers.
+99793	Looks pretty good. You count it.

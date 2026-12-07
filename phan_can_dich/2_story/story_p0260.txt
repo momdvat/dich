@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan story_p0260 | 350 dong | id 85075-85425
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0260_ban_dich.tsv
+# --- nhom 0x38a714933e72be1c ---
+85075	~sl:0:3.88~You know, Jimmy was in not long ago?~sl:0.17:3.48~When I say he pissed everywhere but the urinal,~sl:0~I mean that man pissed everywhere but the urinal.
+85076	You need anything, hon?
+85077	~sl:0:2.65~You know those dolphins keep coming back.~sl:0.04:3.19~I told the old boys to stop throwing hamburgers off the dock,~sl:0~but would they listen?
+85078	Hi baby Jay. Where's Cal today, hm?
+85079	Where the hell you been, huh?
+85080	Hey, it's me. Yep, trouble at the Rusty Anchor again...
+85081	Lotsa new faces lately...
+85082	Party on, Bri.
+85083	Come on, you know this ain't for you.
+85084	Hi, you two.
+85085	You folks want something?
+85086	Hey, chill the hell out will ya?
+85087	Nope, no way...
+85088	Ugh. Moron...
+85089	What I do to you, huh?
+85090	Just fuck off outta my day!
+85091	Sorry, what are we talking about?
+85092	You know we don't tolerate bullshit here. Just saying...
+85093	I'm gonna need you to shut the fuck up now.
+85094	Damn it, boy, cut that shit out.
+85095	Good morning!
+85096	Baby, you just let me know.
+85097	Hey, don't take any more fashion advice from Cal, okay?
+85098	We're tying one on tonight, huh?
+85099	Things just haven't been the same since Brian left...
+85100	Don't you start your crap with them!
+85101	Lil' close there huh?
+85102	Don't scare the customers.
+85103	What're you in the mood for darlin'?
+85104	Lucia, you are pushing me over the fuckin' line.
+85105	God, you really crawled out the bottom of the barrel today, huh? I mean, no offense.
+85106	Have you boys been up to no good?
+85107	Now look. I'm pissed, your pissed, cops are pissed...
+85108	Stop fucking doing that!
+85109	Fuck, fuck, fuck, fuck!
+85110	Y'alright?
+85111	'Scuse.
+85113	This is so fucked up...
+85114	Ooh, maybe I should get a bucket...
+85115	Baby Jay! How the hell are you? I hope all that trouble's over.
+85116	Cal, honey, you're looking well.
+85117	You both want the usual?
+85118	The bar's your oyster, hon.
+85119	You two looking for a drink?
+85120	Oh you.
+85121	Managed to slip away from the marina, huh?
+85122	You're asking the wrong person, honey.
+85123	Hi sweetheart!
+85124	Well hi baby Jay!
+85125	Hi, Bri.
+85126	Don't! Don't, please!
+85127	You sure know how to make a girl like ya.
+85128	I'm serious. Don't make me call the muscle on you.
+85129	No, you can't speak to Dorean.
+85130	Hey honey, you want a drink?
+85131	I said God, you dumb motherfucker!
+85132	Oh, hey you!
+85133	Huh. Wow!
+85134	Ahh, no complaints.
+85135	Okay hon, whatever mood you're in, snap outta it.
+85136	Pssh...
+85137	Look at this cute couple.
+85138	Uh-oh! It's the rent collector!
+85139	The fuck happened...
+85140	Here, honey.
+85141	Oh hey, baby.
+85142	Well would you look at that. I know you didn't get those clothes from Billie's.
+85143	Perceptive, that's what you are.
+85144	So this is the lady everyone's talking about?
+85145	Honey, please don't cause chaos here.
+85146	Whatever you get, it'll taste better than prison wine, I promise you that.
+85147	That grinds my gears, it really does.
+85148	Oh my God! I thought it was a coupla ghosts!
+85149	Well ain't this a pleasure?
+85150	Yeah, y'know, I was thinking the same thing.
+85151	Sweetie, are you... you know... okay to be here?
+85152	You go ahead and talk to my friend over there.
+85153	No, I've already told you.
+85154	I dunno how he does it...
+85155	You need to leave, right now, or I'm ratting you out.
+85156	Lucia! Is that you?
+85157	Huh, rude...
+85158	Fuck you. I'm too old for this bullshit!
+85159	Listen son, I'm old enough to be your momma and I'll sure as shit spank you like it.
+85160	I'm fucking serious, stop it.
+85161	Donnie! How ya doin', you son of a bitch?
+85162	No, no, I'm not starting a tab.
+85163	Oh stop, I'm camera-shy.
+85164	~sl:0:3.09~I swear, if I see people skinny-dipping off the dock again,~sl:0~oh fuck it, I'm joining in!
+85165	Ugh, fuck I knew today was a bad day...
+85166	Ah, my babies!
+85167	Hi sweetheart.
+85168	Quiet these days...
+85169	Um, I beg your pardon?
+85170	Goddammit. I ain't cleaning that shit...
+85171	Hey, you good over there?
+85172	How's your night?
+85173	The hell... get off!
+85174	Ah! What? Why?
+85175	Well if it ain't Mr. Key Lento himself, huh?
+85176	What'd you take, hmm?
+85177	You been keeping okay?
+85178	Baby, what in the world are you doing here? Don't worry, I won't tell a soul.
+85179	Easy breezy baby.
+85180	No rush now.
+85181	Anyway, continue...
+85182	What're you in the mood for?
+85183	'Kay, bye now.
+85184	Don't you go bringing trouble.
+85185	Oh, you're just the wrong kinda drunk, huh.
+85186	Come park yourself.
+85187	See ya later!
+85188	That boy...
+85189	Party time!
+85190	Why the fuck would you do this? I-I serve you drinks, damn it!
+85191	I hope you fuckin' drown!
+85192	~sl:0:3.01~You see that sunset last night? Man.~sl:0.13~Don't matter how many times I see it, it always takes my breath away.
+85193	Just doesn't feel the same round here huh?
+85194	Can we help?
+85195	Oh my God... Oh my God...
+85196	You sure? Not that I'm judging...
+85197	What can I do for y'all?
+85198	Nice to see you, hon.
+85199	So, what's it gonna be?
+85200	Jason's girl, right? I knew it the moment I saw you.
+85201	Ugh, seriously? You want me to call the cops here?
+85202	Ooh no.
+85203	Wow. You can take the girl outta penitentiary, but...
+85204	Health and safety stuff, y'know? Out you get.
+85205	Hey you! Does your boss know we're your favorite bar? I'm just kidding!
+85206	Goddamn girl, you're built like a HVY...
+85207	Holy fuck, I can't believe you shot me!
+85208	That's not how it works.
+85209	Oh baby, you drunk too much juice...
+85210	Bye baby.
+85211	In the meantime, sit your ass down.
+# --- nhom 0x9e819c8cf4311e64 ---
+85212	I'll see ya later then.
+85213	Take it easy, bud.
+85214	You can go ahead and hit the track with the wheels you got.
+85215	Ay, you mind backin' up a little?
+85216	Yeah... the wheels you got ain't gonna work.
+85217	We got races over here if you feel like it.
+85218	Look who it is. You're here to race, aren't you?
+85219	I thought I saw you earlier. You racin' or what?
+85220	You just got one problem and it's your ride. You can't use that for this.
+85221	More than welcome to check out our rentals if you want.
+85222	What you're drivin' works. But it will get bust up. You know that.
+85223	Just can't get enough can ya? Come on sign up. Get it over with.
+85224	We got some wheels you can use. Just gonna cost you a lil' extra.
+85225	I see you there. Thinkin' 'bout racin', aren't you? Come on and sign up.
+85226	Oh, yeah. This one's a little harder.
+85227	Well, look what the cat dragged in. Come on, sign up. I know you're tryin' to race.
+85228	We've got some rentals if you wanna use one of those.
+85229	If you wanna use your ride you can. Just don't come cryin' to me if you bust it up.
+85230	Hey, what you doin'? You wanna race?
+85231	Ay, ay! C'mon now!
+85232	You'll come back. They always do.
+85233	I knew you'd show up sooner or later. You signin' up?
+85234	Goddamn it, would you take that shit elsewhere?
+85235	Alright, what we thinking?
+85236	You gonna be slippin' and slidin' everywhere on this one.
+85237	You know where I am when you wanna race.
+85238	C'mon. It ain't life or death. Probably.
+85239	Have fun out there.
+85240	Whoa, the fuck you doin'?
+85241	What you thinkin'?
+85242	You wanna use our wheels, you can. Gonna be a rental fee, though.
+85243	Hey, how ya doin'? You here to race?
+85244	This is gonna be your classic figure eight.
+85245	You look bored. Why don't you come sign up for a race?
+85246	We got two different routes out here on the oval.
+85247	You tryin' to sign up for a race?
+85248	What you're drivin'll work.
+85249	What's goin' on? You tryin' to race?
+85250	What you up to? Come here. Sign up for a race.
+85251	You can race. Just not in what you're drivin'.
+85252	Alright, classic.
+85253	Ay, you look like the racin' type. You wanna sign up?
+85254	You can use that ride if you want.
+85255	Go ahead, pick what you want.
+85256	I'd say you're clear but what you're drivin' ain't gonna work for this.
+85257	If you wanna rent out one of our loaner vehicles, you can do that.
+85258	Oval race, pure and simple.
+85259	Gonna be plenty of people racin' no matter which you pick.
+85260	Standin' a little close there, huh?
+85261	You're good to race, but the wheels you got ain't allowed.
+85262	Come on down! Get over here! Get in on these races!
+85263	This a classic route right here. Hit a couple jumps, drive in a circle.
+85264	Both routes are fun. The Oval... The figure eight... Hell, do both, I don't care.
+85265	So, uh... mind givin' me a little space?
+# --- nhom 0x649f8d4b433b1739 ---
+85266	'Cause there's nothin' greater, than golf with gators!
+85267	Swi- oh!
+85268	Just like this King Gator "chomp"-ion. Boom!
+85269	Swing!~n~~m~Swing!
+85270	That's right, mm-mm.
+85271	Just look at all them holes, ready to be filled
+85272	by your sweet, sweet putts.
+85273	like our famous waterfalls,
+85274	and our creepy, creepy croc caves!
+85275	with all their limbs still intact!
+85276	And this... Aw, yeah!
+85277	Looks like these friends survived the putt putt swamp
+85278	King Gator has so many wonders and mysteries to be discovered,
+85279	So go ahead and swing!
+85280	Hey y'all, you ever wondered what it'd be like to have something to do today?
+85281	Just teasin'.~n~~m~Your mother is ashamed of you.
+85282	Well, I "gator"-antee you'll have the time of your life
+85283	Like this one. Bang!
+85284	at King Gator Adventure Golf!
+85285	The rules are simple.
+85286	You just grab our gator balls, and you put it in the hole.
+85287	Swing on by to King Gator Adventure Golf.
+# --- nhom 0x04807e57f78b0a6b ---
+85288	Oh, oh, oh shit!
+85289	You can't do this to me...
+85290	Drink 'til we drop!
+85291	I seriously fucking can't...
+85292	Could you just fucking go?
+85293	Uh, something wrong?
+85294	Good shit, bro!
+85295	Please, continue.
+85296	Whoa! Who the hell are you?
+85297	I'm not so sure...
+85298	You... You don't have to kill me!
+85299	Okay, let's all relax...
+85300	Not me, not me...
+85301	Need something from us?
+85302	Oh fuck! Hey! Stop!
+85303	Whoa! Unnecessary!
+85304	Don't make me beg! Please!
+85305	So? What're you even after?
+85306	Uh, yes...
+85307	So stupid...
+85308	Uh, I'm not a fan of “jokes.”
+85309	I'm sorry!
+85310	I need help! Now!
+85311	You could've injured me!
+85312	This is beneath me...
+85313	You got the wrong guy.
+85314	Ah! Oh shit! Why?
+85315	Don't make eye contact...
+85316	To life!
+85317	Yo! Where's my drink?
+85318	Eugh...
+85319	What in the actual fuck?
+85320	Behold, America's homeless problem.
+85321	Stop this! Please!
+85322	Fascinating...
+85323	There you go, baby!
+85324	Oh no, oh no...
+85325	Yo! You guys kick ass!
+85326	Please, no!
+85327	I don't even... I can't...
+85328	Uh... not my crowd...
+85329	Whoa, excuse you?
+85330	Wrong pipe!
+85331	Hey! Don't touch me!
+85332	Ah! What did I do?
+85333	Of all days...
+85334	I have had it! You asshole!
+85335	Hilarious...
+85336	Ah jeez!
+85337	Let go of me!
+85338	Hold on, what?
+85339	You way too close.
+85340	Just stop talking!
+85341	Oh, hello, again.
+85342	Oh fuck, oh fuck, oh fuck, this is bad!
+85343	Yeah, bro!
+85344	This isn't our scene...
+85345	Okay... Alright...
+85346	Ugh, one moment.
+# --- nhom 0x6521a644a387f454 ---
+85347	I went fuckin' deep. I dug a hole...
+85348	Kenny, did you hear what I said?
+85349	you're probably thinking it ain't.
+85350	I love y'all for coming out! Alright!
+85351	Yeah, the shackles are off,
+85352	We-we talked about the ass thing, move on please, sir.
+85353	You're going through life thinking you're doing one thing,
+85354	Hey... look at y'all! What's up, what's up?
+85355	are working through a very public falling out
+85356	Oh, let me soak it all in, ladies!
+85357	who tried to control me and my message.
+85358	My apologies, I'm sure you all know that me and Cheryl
+85359	I'm trying to help these people out here, Kenny!
+85360	J-J-Just ride with me, Kenny. Ride with me, Kenny. Okay?
+85361	Yeah... you know what you are, WTCR.
+85362	and are in the process of trying to fall back in.
+85363	You know what you are, Kenny? You're a distracted driver.
+85364	Yeah, you gonna fuck around and find out, Kenny.
+85365	It should be consentual?~n~~m~Yeah.
+85366	man, and free to deliver my personal truth to you.
+85367	I think we're moving on, to two.
+85368	Putting dirt on my fuckin' self.~n~~m~Oh my God.
+85369	Yeah, yeah, yeah, I just wanna-
+85370	You damn right you will! Let's go this, baby, c'mon!
+85371	We got a whole lot to go over today,
+85372	Damn it. First Kenny and now you.
+85373	Put your damn hands out your damn pants,
+85374	somebody throwin' the fuckin' dirt back in the hole!
+85375	You know who that is? That's me.
+85376	Oh, it's like that, Cheryl? Okay.
+85377	So your smart ass is too motherfuckin' busy producing the show to hear the goddamn show?
+85378	That strong-ass, funky smell, sometimes that shit's coming from you.
+85379	If you dont feel me... guess what?
+85380	I need clarity, Kenny, sometimes...
+85381	Dr. Ray De Angelo Harris is back up in this bitch, let's go!
+85382	Yeah... something about dirt on you and people being nasty as hell.
+85383	Listen to this... my message today is...
+85384	and I'm unencumbered, I'm "unencumbered"...
+85385	Hello?~n~~m~Yeah.
+85386	Welcome damn back. I'm Dr. Ray De Angelo Harris, and what, ladies?
+85387	Heard what I said, Kenny? I went deep.
+85388	Damn it, Kenny! Fuck me!
+85389	I don't wanna get all litigious on you, but
+85390	some work on yo' ass!
+85391	It... it is you. It's you.
+85392	I can't feel you.
+85393	You need permission to ask somebody, do you mind...
+85394	Is it me, Cheryl?~n~~m~You don't wanna ask me.
+85395	Woo, you see that? Now that's what the fuck I'm talking about, people.
+85396	Come to grips with yourself.
+85397	Hey! I see you guys in the top!
+85398	if I travel through the crack of you ass?~n~~m~Yeah.
+85399	When you can't smell yourself.
+85400	Uh, what was that?
+85401	maybe tuck your shirt in and make yourself presentable,
+85402	Oh, it's like that, huh?~n~~m~Yeah.
+85403	and the good doctor and his attending nurses are better than ever.
+85404	'cause we got some work to do...
+85405	Oh, is somebody pregnant? Okay!
+85406	I look up there, what the fuck you doin'?
+85407	so I'm gonna need y'all to pay attention and keep up.
+85408	If I measure right now, you are too close!~n~~m~Yeah.
+85409	You've heard of "nose deaf," right, people?
+85410	You're motherfuckin' right I'm back,
+85411	Look at y'all, lookin' all good over there.
+85412	That's all- that's all I'm saying.~n~~m~Alright.
+85413	I'm actually cueing up the next segment.
+85414	Hey, that ain't my baby!
+85415	Sorry, I'm just going through a nasty divorce.
+85416	To be able to go through the crack of somebody's ass. You need permission.
+85417	involving some cookies and a hammock,
+85418	Now to be honest, when you ask that question,
+85419	I dug a big-ass hole!
+85420	Gone are my oppressive bosses from WCTR radio,
+85421	It's coming from you ass. Look in the mirror, it's you.
+85422	You begged for those cookies.
+85423	Alright! We back, baby!
+85424	The crack of somebody ass!
+85425	You know how sometimes you find yourself looking asking, "is it me?"

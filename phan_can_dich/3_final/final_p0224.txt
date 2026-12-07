@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0224 | 350 dong | id 277752-278101
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0224_ban_dich.tsv
+# --- nhom 0xa8e031979f73f5ea ---
+277752	~b~Griffin Shooting Range~b~ ~1b~ has six run-and-gun ranges to test your skills.
+277753	Earn medals and win rewards by completing challenges with speed and accuracy.
+277754	Use the free fire range ~1b~ to test out your weapons.
+277755	You can practice at the ~b~free fire range ~1b~~b~ to test out weapons at your own pace.
+277756	Gold
+277757	Hit ~b~headshots~b~ to earn time reductions and improve the final results.
+277758	Market Range
+277759	Intermediate
+277760	Medal
+277761	Saloon Range
+277762	Master
+277763	Compound Range
+277764	Locked
+277765	Class
+277766	Zombie Range
+277767	Earn medals and win rewards by completing challenges at each range.
+277768	Beginner
+277769	~b~Rodgers Ranch & Shooting Range~b~ ~1b~ has six themed ranges to test out your aim.
+277770	Loop Range
+277771	The ~1~ ~2b~ has been unlocked.
+277772	Scoped
+277773	3-Point Range
+277774	Missing will impact your score. Use ~b~combat focus~b~ to highlight targets and line up your shot.
+# --- nhom 0x11cd906558043157 ---
+277775	Whoa! Really? C'mon!
+277776	Like I even care. I don't need external validation when I've got my muscles.
+277777	Low value human.
+277778	That was... what's the word? Traumatic?
+277779	What? Seriously, what?
+277780	Little bitch... weak-ass shit.
+277781	Later, player.
+277782	Ouch... what the hell happened?
+277783	Whatever. OTN... onto the next...
+277784	Coward! Let's go! Your wheels won't save you.
+277785	If you ever want to suck more dick and eat some ass you know where to find me!
+277786	Look at you! You couldn't rip a wet napkin!
+277787	Go off, king!
+277788	Uh thanks?
+277789	Funny. Did AI write that for you? Enough bullshit.
+277790	Again? Oh, you're extra dumb.
+277791	Get off me! Stop!
+277792	Don't block us.
+277793	So your dick ain't shit and now it's society's problem?
+277794	Dream on, dipshit! I've already forgotten you exist.
+277795	Fuck it, I don't play games and I don't kiss ass.
+277796	The cops are going to curb-stomp you so fast.
+277797	Tap out! Do it!
+277798	You want this smoke?
+277799	Fuck it... suck my exhaust!
+277800	Yo! Something going down?
+277801	You think I'm joking? I'm no clown!
+277802	Argh! No fair, bro!
+277803	You've been giving me the eye for a second... You gonna do something?
+277804	No, no, no... you go through me.
+277805	Don't you have somewhere to be? Go there!
+277806	Go on, get humble!
+277807	Internet porn exists. Go stare at that.
+277808	You people think I'm joking? I'm no clown!
+277809	I'll kill you! With my wheels or my fists, I'll do it!
+277810	Thanks, but I'm a lone fucking wolf, okay?
+277811	Okay boss, okay... here we go...
+277812	I'll find you! I'll track you down like a dog!
+277813	This is our moment! Let's go!
+277814	Try me. Do it! Superior manhood is within me!
+277815	A real man talks with actions. Violent actions.
+277816	Whatever you're selling, we aren't buying it.
+277817	You want to die like a bitch? Like a little fucking poodle on a leash?
+277818	Ah man screw this... so lame, bro.
+277819	Ooh, spoken like medium fish in a little pond. Pathetic.
+277820	Fuck it... I don't want to tear my rotator cuff beating your ass.
+277821	Yeah, I'm calling it, okay? We're out. Over it.
+277822	You look like a pool-pisser.
+277823	Goofy bitch.
+277824	Relax... take it easy...
+277825	Tough bitch thinks they're tough, okay let's see it.
+277826	Happy? I could've broken my foot. Shattered all my toes.
+277827	Hey! All hot females are under my protection... it's the code.
+277828	Want to get humbled? Do you?
+277829	Back! Back off!
+277830	I'm cool, you're cool, we're all super cool.
+277831	Next time don't gatekeep your pussy!
+277832	Loser... can't handle man on man.
+277833	Sorry lady, I only date myself.
+277834	Cool... thanks...
+277835	That's your insecurity talking.
+277836	Whoa, whoa fine, I'll stay a virgin, no sweat.
+277837	I'm sick of you, beat it.
+277838	Was that a shit test? Are you for real shit-testing me, bro?
+277839	Who do you think we are? You got the wrong impression...
+277840	Hold up, bro... the fuck you say?
+277841	Whoa, whoa, fucking stop!
+277842	Sit your ass down!
+277843	Uh hey... what?
+277844	Bro, you're too close, I could drink you with a straw.
+277845	Yeah, not interested.
+277846	Actually lady, if I wanted to get in a cat fight I'd volunteer at the pound. And I would never volunteer!
+277847	We're cool, you're alpha, bro! You've been the alpha all along! You're dominant! I'll groom your hair, suck whatever you want, just say the word!
+277848	You a pit bull? I'm a rottweiler! Certified German shepherd, Cane Corso, best-in-show fighting dog.
+277849	You paint that yourself? Don't quit your day job!
+277850	Yeah, hey 911? Want to send some uniforms down here?
+277851	Don't interrupt my flow! Got it?
+277852	Yo, check this low-value shitstain... Extreme virgin energy, right?
+277853	Don't interrupt my vitamin D intake.
+277854	C'mon gang. Let's go.
+277855	You trying to sell me something?
+277856	Classic beta.
+277857	These are glamour muscles, bro. I'm harmless.
+277858	Yeah bro! Yeah! Chew on this!
+277859	I'm fucking over this shit.
+277860	No games! Cut the shit! I'm talking to you!
+277861	Yeah so actually... you don't scare me. Nothing scares me. I'm out.
+277862	Why be a fucking dumbass?
+277863	C'mon! Get down!
+277864	No stress, champ... you and me are on the same team.
+277865	Sorry bro... locked in.
+277866	Was he asking for it?
+277867	You females and your emotions! We don't care what you feel!
+277868	Just let me go, okay? We're cool!
+277869	Fuck! Here comes the dysphoria...
+277870	Hold up, for real?
+277871	Yo, hey! That's my shit!
+277872	Get off my ass, bro!
+277873	Oh ouch! You good?
+277874	Really? For real? Bro...
+277875	I'm ready! I'm ready for you, asshole! Let's go!
+277876	Sure, boss! On it!
+277877	Try me! Do something!
+277878	Insecure loser.
+277879	Whoa, okay, okay, I feel ya...
+277880	You sizing me up? I'm right here! Take it all in!
+277881	Beta simp.
+277882	Go! Show some hustle!
+277883	Look, that's what low T looks like!
+277884	Really, bro? I can swim a nautical mile right now and still have the energy to kick your ass.
+277885	It's like you want me to be weak. You and everyone else. Nice try.
+277886	Forget it, you aren't shit.
+277887	Yeah what? What now?
+277888	Get a room, you guys!
+277889	Guys, let's just... yeah...
+277890	Oh okay, you want to start shit? Start with me.
+277891	Shut it down, this is over!
+277892	Bro! You call that a swimsuit?
+277893	Out! Out of my zone!
+277894	Whoa okay and fuck you, too!
+277895	Who asked you? No one, that's who! Fuck off!
+277896	C'mon, loser. Get on my wavelength.
+277897	Okay so, what do you want?
+277898	Eat dick, bro!
+277899	Pft... loser.
+277900	I bench 375 and can dead lift a baby fucking whale, who are you, huh? Who the fuck even are you?
+277901	C'mon... You're making a mistake!
+277902	Yeah, can't handle me. No surprise there.
+277903	Pressure! The pressure is building!
+277904	I'm crushing it... beast mode, dog.
+277905	Yeah uh, I'm out...
+277906	What's your end game? Just stop.
+277907	Get your flabby ass on your flabby feet!
+277908	Shut up and get on my level!
+277909	Okay so... my dick has fully retracted into my body... yeah, out of terror... we good, I swear.
+277910	Trust me, you can't handle us.
+277911	What's up, big dog? What's good?
+277912	Oh, dog, you know it.
+277913	Some people... Society has made them weak...
+277914	Hey, do we know you?
+277915	Go to hell and suck my dick!
+277916	Uh yeah... I don't think so, pal.
+277917	What is this, amateur hour? Let me show you how it's done.
+277918	Okay now we're doing it. Yeah, it's happening.
+277919	Whoa! Don't you fucking dare!
+277920	Estrogenated psycho.
+277921	Sure, pip-squeak.
+277922	Come on, bro! Not me!
+277923	Keep tailing me, go on, see where it gets you.
+277924	Whoa fuck... fuck you!
+277925	Oh uh... cool, cool, cool... not my problem.
+277926	What is that, a toy? Fucking child.
+277927	Impressive display, but I'm all good.
+277928	Okay, asshole, you want a fight, you've got one.
+277929	Guys, we're too optimized for this, let's go.
+277930	Drink salt water, bro.
+277931	What bitch taught you to drive?
+277932	You're crowding me. I can smell your low testosterone.
+277933	Let's go! Showtime!
+277934	Go sit in your corner, cuck!
+277935	Thanks, my masculinity coach picked it out.
+277936	Whoa! Not fair! Foul! Foul!
+277937	You hit like a girl!
+277938	Fuck that! Talk is cheap!
+277939	No! Don't!
+277940	Hey! Hey, hey stop!
+277941	Yo! I demand your attention!
+277942	Spare me, bro.
+277943	Stop hogging the sun.
+277944	Ridiculous piece. Hell yeah.
+277945	Hey, hey, hey... who're you? Fuck off.
+277946	Move! I have a life!
+277947	No! No, fuck you, fuck you, fuck you!
+277948	Okay... hi again.
+277949	Dog! Don't ignore me!
+277950	Seriously, bro, I have work later.
+277951	Got ya! You're mine!
+277952	This is your moment! Make your move!
+277953	Can't stop, won't stop.
+277954	Fuck that! I'm no simp!
+277955	Fuck! My phone! All my biohacking apps!
+277956	Oh uh, hey again... you're as sexy as I remember.
+277957	Yo! Yo!
+277958	Smell the success, bro.
+277959	Let's go there!
+277960	Big biceps coming through.
+277961	Ow! Kitty likes to scratch.
+277962	Yeah, bro. We all like the beach.
+277963	It's come to this. This is on you, bro. You brought us here.
+277964	Bro, hustle harder. You look like shit.
+277965	Lady, you going to calm yourself down or am I going to have to make you?
+277966	Yeah... no shit...
+277967	Think I'm playing?
+277968	You can't hide in there forever! Get out!
+277969	Bro, you suck. I'm out of here.
+277970	You alpha, bro? Yeah? You a lone wolf?
+277971	What? Do I know you?
+277972	Know what? Curb stomping you isn't worth the blood on my shoe.
+277973	Get out! I'm dead serious!
+277974	Hey, hey... what do you want?
+277975	Really? Stop tailgating!
+277976	Would it kill you to smile?
+277977	Want me to spread your guts over the road?
+277978	Lady, please. Let a high-value man take care of this.
+277979	Yeah, bro, my body is a temple.
+277980	No fair! No fair, bro!
+277981	Hey cutie, what's your body count? You know what, you're so fine don't even care.
+277982	No fair! Fuck you!
+277983	Fucking don't touch me, bro.
+277984	Yo, this loser is about to get stomped by an alpha, you wanna step in?
+277985	C'mon, let's talk!
+277986	C'mon, bro, talk to me.
+277987	Whoa! Not on your life, bro!
+277988	Get on my level, bro!
+277989	Fuck it! I don't slum with low-value individuals.
+277990	Get away from us, for real!
+277991	Argh! My nose! I need a doctor!
+277992	Goddamn! You still drawing breath?
+277993	Don't! Just don't!
+277994	Nah, go, go, go.
+277995	Just relax, lady!
+277996	I was joking... sue me.
+277997	We're through, this is done!
+277998	Not my wheels, bro!
+277999	Shit... shit, bro... what'd I do to you?
+278000	Goddamn it, my car!
+278001	Yeah... yeah I'm out, bro. Peace.
+278002	Nope, I'm on my grind.
+278003	Ow fuck! Fuck it, and by the way I'm not surrendering, I'm innovating conflict.
+278004	Fine, stay a little fucking mute child forever.
+278005	I don't need romantic love. I'm courageous in my solitude.
+278006	Yes! No one steals from a high-value male!
+278007	Yeah, girl! You got my attention.
+278008	Mm yeah, baby... Modesty is for losers.
+278009	Don't make us a part of your bullshit.
+278010	Respect the celibacy, bro.
+278011	Man, get the fuck out of here.
+278012	We both know you can't handle this smoke.
+278013	Oh hell no! Like, really?
+278014	Take a hint, motherfucker. I'm not down with you!
+278015	You're the product of a pussified society.
+278016	C'mon, we out!
+278017	You ain't special, motherfucker
+278018	Yeah, I'm not your average, limp-dick “nice guy.”
+278019	Screw it! How about I call the cops?
+278020	Yeah, you feel me now, bro?
+278021	Yo, towel off!
+278022	Hey, leave us out of it, okay?
+278023	Yeah, uh huh, now you're listening.
+278024	You want to live or what?
+278025	Cut the parkour bullshit.
+278026	Again? Get a life! Be well-rounded!
+278027	Yeah, bro, how about a sexually charged game of tetherball?
+278028	You see my crew? We're warriors! It's war time!
+278029	Chill, unless you want this smoke.
+278030	Man, I feel my T levels dropping just from being near you. I need to find some real alphas.
+278031	Do-nothing, low-agency, beta bitch! Prove me wrong!
+278032	You don't think too good, do you?
+278033	C'mon, we'll rest when we're dead.
+278034	Yo! Off the road!
+278035	For real! Don't touch!
+278036	You're weak! You're pathetic!
+278037	C'mon player. Roll the dice. Make a move.
+278038	Whoa! The hell was that?
+278039	Okay, okay, okay, we've made our points.
+278040	Ah! Yes! Let's go!
+278041	We'll end you!
+278042	No one's texting you! If I don't have friends, you definitely don't have friends.
+278043	Do me a solid and say that again.
+278044	Oh, I get it, it's a pissing contest! Whip it out! Let's see what you got!
+278045	Grindset mindset.
+278046	Oh please. I'm an Asian Adonis.
+278047	You're so full of shit it's insane!
+278048	Fine, lady. Your loss.
+278049	Hugs and kisses.
+278050	C'mere, bro, want an ocean swirly?
+278051	Oh bro, yikes... Okay, let me get in there.
+278052	Haha! That was quick!
+278053	Whoa, hey... whatever it is, I don't want to hear it.
+278054	Oh boss, you gonna take that?
+278055	Whoa hey! Get the fuck out of here.
+278056	You messed with a beta male but whoops... now you're dealing with the alpha.
+278057	Yeah, this is boring. I'm outtie.
+278058	Oh, you think you got a big swinging dick, is that it?
+278059	C'mon, asshole, outta the car.
+278060	Asshole! Learn from this!
+278061	Moron! Chode!
+278062	Thanks, champ.
+278063	Wet blanket.
+278064	You know a dumbbell hates to see you coming.
+# --- nhom 0x8bcc88c46eb06363 ---
+278065	Oh, hey, man!
+278066	Let me get a taste!
+278067	Hey there lil' mama! You lookin' for me?
+278068	City girls always want a country boy.
+278069	How about you fuck off.
+278070	Last time the Chapter got rid of a suspicious individual, the post got ten thousand likes...
+278071	Boy was drooling all over himself.
+278072	These individuals are clearly involved in gang activity.
+278073	You fucking dumb?
+278074	Hey. No one wants to hear what you got to say.
+278075	You know damn well you're trespassing.
+278076	I got him. Already have an angle.
+278077	Catch her ass!
+278078	Wait a damn minute, where you fuckers at?
+278079	Take your asses home, go on.
+278080	They don't leave this fucking bar!
+278081	New guy's taking his sweet time...
+278082	Get on with it, c'mon.
+278083	What you riding me for? Huh?
+278084	You need to start acting right, lady.
+278085	Give me the go-ahead.
+278086	I don't need your flattery...
+278087	You wanna push your luck with us?
+278088	Hey! Intruder!
+278089	What do you think these patches mean?
+278090	Alright, coming to you.
+278091	Alright, earned yourself some steak...
+278092	What you got this time?
+278093	You shitlib! I'm calling this in!
+278094	He looks violent. Need me to step in?
+278095	You got eyes on this one?
+278096	Yeah, got eyes on a female.
+278097	Please give me an excuse...
+278098	Alright sweet thang, get on outta here.
+278099	You gonna say hi there? I don't advise it.
+278100	That was not a fucking suggestion!
+278101	Enough's enough.

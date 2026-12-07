@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0313 | 350 dong | id 101750-102099
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0313_ban_dich.tsv
+# --- nhom 0xb5caa5e67a861181 ---
+101750	Ho-ly shit... You hear the wind?
+101751	That is not the gym.
+101752	Climb over, right here! There's a bald spot!
+101753	That's why no one goes in there, never. Now...
+101754	Yeah, same here.
+101755	Gate's still open. We goin' for it?
+101756	Do it now! We gotta turn the tide, here!
+101757	Are we ready to go, Vinny?~n~~m~All set.
+101758	Bandit turnin' back in! Take the shot!
+101759	Least you got a little mamacita to bounce on that pole! If I was her I'd go ballistic on that shit, just...
+101760	Up, up, up! Come on!
+101761	You find the controls?
+101762	That thing's not flying anymore.
+101763	Helo up top!
+101764	I paid my dues, bro. I went on those ops to get a book deal, not go on more ops.
+101765	~tone~ [whistles] ~tone~Right side of the base. Got some movers on the dock.
+101766	Man... Place is huge.
+101767	What you thinking? Heavy metal, soft rock?
+101768	Yeah... I guess that stuff in the closet's ours.
+101769	I wanna work with people who have bigger nads than me. Hasn't happened yet.
+101770	They're dropping off.
+101771	Make the call, bro. We getting in?
+101772	Your call, stud.
+101773	Who makes the schedule?~n~~m~This is Jason and Lucia.
+101774	We can go through the gate, just gotta handle these two first.
+101775	Burnin' daylight here, Marauder.
+101776	Okay. See you on the X.
+101777	It's all fucking optics, just posing for the cameras. Fucking pussies.
+101778	You think we're leaving?
+101779	Nice. Let's keep moving.
+101780	Sorry, assholes.
+101781	Just wanna know the plan, bro.
+101782	G, you mind takin' over the controls before I go postal on this dude?
+101783	~sl:0:2.24~Yes, there is no time to waste.~sl:0.04~If they move the coke out of the base, we are all fucked, ah?
+101784	Babe, let's just go. Guy's basically a statue.
+101785	This the way out? It's locked.
+101786	Clear. Go.
+101787	Let's just throw those on.
+101788	Yeah, splashed one!
+101789	One there.
+101790	Got a couple movers by the guardhouse. You see 'em?
+101791	Get this bird off the ground now.
+101792	Guard. There.
+101793	Tally target.
+101794	Yeah, we're here. The hatch is locked.
+101795	Yeehaw! Flyin' Fish ain't got shit on me, baby.
+101796	Those fagpies got lucky.
+101797	~sl:0.47:2.4~There. That's Mile Zero.~sl:0.13~Way under staffed, but the database showed plenty of inventory.
+101798	You okay? You know where we going, or no?
+101799	Can't hesitate, bro. Just walk.
+101800	Hey. You see that truck? Think the driver said he's goin to the hangar.
+101801	Okay, this looks good. Go ahead.
+101802	Okay, so we got a couple dozen dipshits in uniform, a set of bridges. Standard UO shit.
+101803	That's it, stud.
+101804	Bet he's got every closet stacked...
+101805	Go. Get it open.
+101806	Guy's got a lot of secrets, huh?
+101807	Pilot's out. Lookin' good guys.
+101808	~tone~ [vulgar mouth noises] ~tone~
+101809	Okay, keep us posted.
+101810	Hey, this guy's got a whole-ass tree in here.
+101811	We know, Kevin Crumbles. Ducked combat every chance you got.
+101812	Now, on me!
+101813	I want an update on that door, now.
+101814	Yeah, it's all goin' to the hangar,
+101815	Fallin' asleep here, honey.
+101816	Pilot's out! It's going down.
+101817	Come on, Jay, we're at the tunnel. You have the cutter.
+101818	No, you wouldn't know it.
+101819	Okay, done. Get these out of here.
+101820	Take your pick.
+101821	Don't shit your pants Kev, your mom just bought you that thong.
+101822	Argh, I'm fuckin' hit!
+101823	He really doesn't want us sniffing around, huh?
+101824	I don't even want to think...
+101825	Let's go, pull out!
+101826	The big boys are coming. Look out.
+101827	Vinny, you fuckin' legend!
+101828	Been outta the game too long, huh?
+101829	Get that bird out, Sensei! Push!
+101830	Look at me. Later.
+101831	Weapons ready. QRF is inbound.
+101832	Must be why there's a shit-ton of guards. Wearing body armor and carrying big guns.
+101833	So that's what this is? You just want revenge on the guys who took your ships?
+101834	They're all loud. You've been ridin' the desk for too long.
+101835	Hmm. Fuckin' show ponies. Must be their first rodeo.
+101836	Dude, you could've just scared 'em off!
+101837	~sl:0:2.57~Clear, they got plane parts in here.~sl:0.41~They're going to the hangar.
+101838	C'mon, big dawg. Call it.
+101839	What's it gonna be, stud? We doing this?
+101840	Copy that. Set to go.~n~~m~Good.
+101841	Get eyes on that guardhouse, okay?
+101842	See? That's the fuckin' spirit, man.
+101843	Very good. Is that everything, Vinny?
+101844	Jason, on me and Kev.
+101845	Take us blackside.
+101846	These are some boujee sweats.
+101847	These guys have an amazing program. Tell them.~n~~m~Yeah,
+101848	~sl:0:2.47~Me, Kevin, and Liz have enough precision raids under our belt~sl:0~to cockslap everybody in there twice.
+101849	You see that guy?
+101850	Gun up, they're comin' in!
+101851	Bravo-Zulu.~tone~ [laughs] ~tone~
+101852	Might as well throw rocks at it!
+101853	We got crew-serveds inbound!
+101854	Two minutes out, over.~n~~m~Copy.
+101855	But you two are real fuckin' thieves.
+101856	Where are you going? We're not even compromised.
+101857	You see those guys by the dock? 'Bout three o'clock.
+101858	That's it. Go.
+101859	How? There's no controls down here.
+101860	~sl:0:1.17~No, no, no coffee.~sl:0~Take a nap, or something.
+101861	Let's take that ladder, drop in from the roof.
+101862	Alright, we're pushing our luck here. Time to move.
+101863	Must be whatever they found. Looks like pallets, with packages... Gotta be from a bust.
+101864	Merryweather?
+101865	Let's go, take back the fuckin' initiative!
+101866	~sl:0:1.76~If get sack-tapped by a cable,~sl:0~I'm nukin' your fuckin' ancestors, sensei. You got me?
+101867	Damn, bro that was Dummunition?
+101868	beta bullshit for three hours?~n~~m~Kevin!
+101869	~t~Oh, shit. Like, right now?~n~~m~In Italian: Oh my God.
+101870	~t~In Italian: God save us all!
+101871	Gimme cover. I'll get her out.
+101872	Thought you were gonna tuck 'em in.
+101873	Okay. Think you and me go above ground, head to the hangar from there.
+101874	You got us on at oh-nine-hundred in Hall C! Crockett has the main stage and he gets to host a Q&A?
+101875	~sl:0:2.29~Can't even tickle that fucker without something HE!~sl:0~L, see what we got in the back!
+101876	Got the light.
+101877	This is a one way trip for you, bad boy.
+101878	Time's up. Advance on foot.
+101879	Got this one. Other one's yours.
+101880	Tighten up, dumb-ass! He saw you.
+101881	Can you fly this thing, please?
+101882	Let's deal with these limp dicks!
+101883	Do it, bro!
+101884	Got guys goin' in and out, could be a possible breach point.
+101885	You chokin' up over there?
+101886	we could really use a straight cash injection-~n~~m~Vinny, Vinny!
+101887	'Kay. What am I looking for?
+101888	Let's just find it, huh...
+101889	Ugh. That thing's loud as shit.
+101890	Wake up. Advance.
+101891	Shit, really? Sorry, I was-
+101892	Good work, guys.
+101893	Fuck are we gonna do from there?
+101894	This fucking guy.~n~~m~Hoo-yah!~tone~ [laughs] ~tone~
+101895	Sorry, comin' now.
+101896	Move, Lu, we gotta go!
+101897	Cover me, I'm takin' fire!
+101898	Affirmative. That's the one.
+101899	Every swingin dick's gonna be coming over that drawbridge. We'll just raise it.
+101900	Guess there wasn't much action at that security job.
+101901	Mayday, motherfuckers.
+101902	Whoa, not cool! We said no live ammo!
+101903	Come back. We can rope in from here.
+101904	Come on, bro, get us back in the air.
+101905	I'm on it! Just stay fucking calm!
+101906	I know Giorgio's got us pinned here, but come on, man. I thought we were podcasters now.
+101907	Both bandits down!
+101908	Dunno, bro. Starting to think you've never flown one of these before.
+101909	And did he say get dressed?
+101910	~t~~sl:0:1.38~In Italian: Come on, damn it.~sl:0.01~Don't you want to leave?
+101911	You stop to take a shit, back there?
+101912	The guards are takin' selfies with something.
+101913	What's it gonna be, killer?
+101914	Hop it. Let's go.
+101915	~sl:0.47:1.36~GPS is set.~sl:0.32~I need to talk to Vinny, so you two, up front.
+101916	Target is below.
+101917	This is Valk Vinny.
+101918	Let's go before they come get us.
+101919	We can help.~n~~m~Ah, good.
+101920	Doing okay?
+101921	Get over here, we have guests.~n~~m~No, I actually wanna fuckin' know.
+101922	Jason. Give me a hand with this.
+101923	They're turnin' back in! Take the shot!
+101924	Alpha team, come in.
+101925	Shit, shit. It's an ambush! They know we're here!
+101926	~sl:0:2.83~~tone~ [laughs] ~tone~Might have you take point on this thing.~sl:0:2.67~I went on one opp with some marauders and lemme tell you, brother,~sl:0~I fell in love.
+101927	Let's keep the focus here, bro.
+101928	Intel. Whatever you see.
+101929	We are stealing twenty tons of cocaine from the coast guard.
+101930	We can handle it, c'mon!
+101931	Wake up, bro. Get the hatch.
+101932	Uh, no thanks. I'm good.
+101933	Under different circumstances... sure.
+101934	and Mia, your mamma.
+101935	Shit, shit, shit. We're out of time!
+101936	Killing the lights.
+101937	And it's locked.
+101938	I think they're backin' off!
+101939	Should get his number.
+101940	You gone lethal on me? Okay.
+101941	He lost the appetite, huh?
+101942	Move up, Kev!
+101943	~t~~sl:0:0.96~In Italian: Let's move it.~sl:0.01~Come on.
+101944	Yeah, mainly 'cause we can't leave.
+101945	Roger. You keep soy sauce in your first line, right?
+101946	Use that thing.
+101947	What the hell? You just scrambled the whole base!
+101948	Lock and load. We got company!
+101949	Got eyes on it! Hangar's just here.
+101950	We hittin' these guys? I can take one of 'em.
+101951	Hangar's right there. We're clear.
+101952	Yeah. Listen, G, the banks have been calling in those loans,
+101953	Yeah. Hopefully you're right and this dumps us inside the hangar.
+101954	Good idea.
+101955	Hey. Guys by the warehouse. I get one, you get one?
+101956	Wake the fuck up, bro. That's the wrong hangar!
+101957	Yeah, I don't like where this is going.
+101958	Hey, you don't see me getting stale.
+101959	No, no! The bridge is that way.
+101960	Your move. I'm ready.
+101961	Yeah, I copy, bro.
+101962	Shit, I should've brought Liz. She's got bigger balls than you, anyway.
+101963	Copy, two minutes!
+101964	Yeah, yeah, yeah, why not? We don't want any mistakes.
+101965	Hey, hey, stay in control!
+101966	We don't need to stop. Let's roll.
+101967	Oof. That was hot.
+101968	We should go. Might take a minute to find 'em.
+101969	Oh, that's right, you got a little mamacita to bounce on that pole, huh?~tone~ [laughs] ~tone~
+101970	Some diet.
+101971	Yeah. Hopefully you're right and there's a cargo bird in the hangar.
+101972	Hey, we weren't supposed to kill anybody.
+101973	my trainers. They are ex-Navy ORCAs.
+101974	Holy shit. That's all cocaine?
+101975	It's at the end of that service road!
+101976	This is Kevin. I like to call him "Crazy Kevin."~tone~ [laughs] ~tone~
+101977	Get in the fuckin' chopper!
+101978	Yeah, fuck it. Too risky.
+101979	Nice. Savage.
+101980	We got movement. They're opening.
+101981	Alright, let me put in the coordinates.
+101982	Pilot jumped out. We got it.
+101983	~t~In Italian: Very well, very well.~n~~m~Right.
+101984	One time. I ducked combat one time because my appendix exploded.
+101985	You mean like... they're watching us?
+101986	What? You got a better idea?
+101987	He's in the spa.
+101988	Ah, there's the gym.
+101989	We're not going back, bro, the hatch is right here!
+101990	Set up a fast-rope.
+101991	Up there. See 'em by the warehouse? One for you, one for me.
+101992	Where you going? We're gonna set up a rope.
+101993	Dude. It's not that complicated.
+101994	You're insane, over.
+101995	Yeah, okay. No problem.
+101996	The hell is going on up there?
+101997	Mauraders, man... bunch'a fairies.
+101998	They're not usin' Dummunition, bro!
+101999	Fuckin' skull crushers, man. What'd you do when you were done?
+102000	We were about to roll it out coast to coast, but, uh...
+102001	Take it up. Fuck are you doing?
+102002	This isn't our first MOUNT, mamacita.
+102003	Southwest. Go.
+102004	Jason, give me control.
+102005	We should go.
+102006	Other two are gonna be waitin' on us. Let's move.
+102007	Giorgio wants to talk to you.
+102008	You hear that? Think they just unlocked the door.
+102009	When was your last mish, Vin?
+102010	Kev, there's a tank!
+102011	They're about to blow us to shit! Go!
+102012	Hold. Stay in cover.
+102013	Why do you think they are here? Vinny!~n~~m~Okay, let's rendezvous on the rooftop, then. Wheels up in ten.
+102014	Fuck, man. We gotta get you in the armory.
+102015	Is that it? Are we good?
+102016	~sl:0:1.94~I just wanna check the other side real quick.~sl:0.12~Show 'em a few more things.
+102017	Yo. We're going this way.
+102018	There. Couple movers by the door.
+102019	Safe to say you lost the magic, bro.
+102020	Jason on me! We gotta prep the helo!
+102021	Just cut it, come on.
+102022	Patience, my friends. You will know everything soon.
+102023	until those bastards tied up all my cash.
+102024	I'm not, I just... Are we sure about this, bro?
+102025	Got me wet there, Marauder.
+102026	Well, we can't go in here.
+102027	C'mon. Let's share 'em.
+102028	Got a heart of gold, bro.
+102029	Okay. We're good.
+102030	Not that one, dumb-ass!
+102031	Just keepin it a buck, bro. He's all about the brand.
+102032	Are you ready?
+102033	No stops. Keep movin'.
+102034	Stay here, Jay, we need help!
+102035	Hey, I'm waitin' on the man of the house.
+102036	I was at a private security company for a bit.
+102037	Bird's naked, she can't take much!
+102038	Bro? What happened to Dummunition?
+102039	Your call. We goin' shadow or hammer?
+102040	Marauder, we need to cut this up.
+102041	How bout these two?
+102042	You guys could teach them many, many things.
+102043	I didn't know any better, I'd think you were buggin' out.
+102044	Where you going, bro? Entry point is the hatch.
+102045	Jig's up, we're headin' to the hangar.
+102046	~t~~sl:0:1.64~In Italian: Come on, what the fuck are you doing?~sl:0.36~Go up!
+102047	~t~Okay. In Italian: Stop here. This is perfect.
+102048	~sl:0:2.43~No clue... but, you know, knowing billionaires,~sl:0.04~it's probably the last one on Earth or somethin'.
+102049	We were hanging IVs from trees, while you were ordering dim sum or some shit to the CZ.
+102050	~sl:0:1.6~Yeah you do, you fuckin' stud.~sl:0.5~If I was her, I'd go ballistic on that shit, just...
+102051	Oh! Be careful with my fuckin' chopper!
+102052	I'm hit! Get me some fuckin' cover, now!
+102053	The base is right in the middle of VC. That in your notes too, Vinny?
+102054	Should be a zoom on those binos.
+102055	Not that one, dumb-ass.
+102056	~sl:0:1.46~Yeah. I'm pretty sure we're stuck here till we fix~sl:0:2.08~whatever he's got goin on with these drug traffickers...~sl:0.2~and uh, apparently the government, too.
+102057	Dinghy... set... go!
+102058	Bro, they already got these Valk on wheels, you thinkin' what I'm thinkin'?
+102059	Alright, push!
+102060	Start cutting.
+102061	Embarrassing for the base, too. They won't want it getting out.
+102062	Shit, we're compromised.
+102063	You hear that? I think they're over there.
+102064	Through here.
+102065	PTSD is for pussies, man. Push through it.
+102066	~tone~ [whistles] ~tone~Hey. You're here now. So be here. Wait for the brief.
+102067	'Sup? You rusty?
+102068	Brother, Southwest means Southwest.
+102069	Vinny, we're not really doing this, right?
+102070	Yeah, yeah, don't be a pussy.
+102071	We go to the roof. Come on.
+102072	Keep it pushin', Sensei, we're almost there!
+102073	Jay, I think they're-
+102074	Enough! We're leavin'!
+102075	Bravo. We go to Kevin.
+102076	Miss DEI here just deployed with us.
+102077	I don't want 'em comin back for us, do you?
+102078	Hey, you see this shit?
+102079	Mmhmm, shocker.
+102080	You got moves. Come on.
+102081	C'mon. On me.
+102082	Okay, great. Enough with this shit. Now why are we here?
+102083	You wanna fucking kill us?
+102084	Alright, c'mon. We have until sunset to get our shit together.
+102085	Showin' mercy, huh? I like that.
+102086	You see a way outta here?
+102087	Oh, yeah. That's going down.
+102088	Think I just fell in love, brother.
+102089	I need the front of the hangar clear!
+102090	Hasn't let me down yet.
+102091	Go time, people. It's fuckin' on.
+102092	Remember your point, sweet cheeks.
+102093	Shit! They're stealing the aircraft!
+102094	What the...? He likes this?
+102095	Damn, poor tree.
+102096	Weird. You think they're waiting for us to get changed?
+102097	Come on, bro. Wrong way.
+102098	On your time here, big guy.
+102099	No, we take what we came here for and that's it.

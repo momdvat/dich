@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan final_p0229 | 350 dong | id 279502-279851
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0229_ban_dich.tsv
+# --- nhom 0xafc6c2d1dc907fec ---
+279502	Skeleton Hand
+279503	Swallow
+279504	Long Curly Ponytail
+279505	Mirrored Divine
+279506	Smoky Peach
+279507	Black Flames
+279508	Reaper's Finger
+279509	Balayage Blonde
+279510	Layered Mandala
+279511	Curly Bun & Framing
+279512	Demon Biker
+279513	Mid Length Slick Back
+279514	Mousy Dark Brown
+279515	Warm Platinum
+279516	Martini
+279517	Skull Spider
+279518	Soft Dewy Neutral
+279519	Crystal Pendant
+279520	Man's Ruin
+279521	Duality Patchwork
+279522	Long Wavy Side Part
+279523	Milk Gel & Gold Hearts
+279524	Tiger Print French Tips
+279525	Sunburst Mandala
+279526	Dark Brown Variegated
+279527	Light Blonde Wavy Spikes
+279528	Patriot Beer
+279529	Nails
+279530	Hungry Eye
+279531	Blooming Rifle
+279532	Global Reaper
+279533	Dark Alluring
+279534	Every Sinner, Every Saint
+279535	Door Knocker
+279536	Surf Center Part
+279537	Full Beard & Chin Puff
+279538	Dollar Rose
+279539	Short Ponytail & Bangs
+279540	Deathly Delights
+279541	Full Grill Set
+279542	The Commander
+279543	Hand of Fate
+279544	Ceremonial Mandala
+279545	Deathly Duo
+279546	Pencil Mustache & Chin Apron
+279547	Small Spider
+279548	Target This
+279549	Rose High Twin Buns
+279550	Smoky Blue
+279551	Twin Tigers
+279552	Winged Eyeball
+279553	Husky Girl
+279554	Wings
+279555	Eye of the Beholder
+279556	90~case_lower~s~case_end~ Neutral
+279557	Smoky Bronze
+279558	Boxer & Rose
+279559	Curly High Bun & Center Part
+279560	Cream Paisley
+279561	Gold French Tips
+279562	Shaped Stubble
+279563	Shaved Close Mohawk
+279564	Grim Monkey
+279565	Flower Dragon
+279566	Flame Dagger Patchwork
+279567	Garden of Eden
+279568	Cherub & Masks
+279569	Shoulder Length Wavy Side Part
+279570	Military Knife Pinup
+279571	Butterfly Portrait
+279572	Off Black
+279573	Pharaoh's Horses
+279574	Hooked Fish
+279575	Skull & Dagger
+279576	In Case of Doubt, Attack
+279577	Skullet
+279578	Hold Steady
+279579	Rose Garden
+279580	Black-Blonde Ombré
+279581	Earthy Mix 'N' Match
+279582	Sleek Bun
+279583	Demon Knight
+279584	Skeletal Cowboy
+279585	Light 'Em Up
+279586	Aqua Blue Twinkle Buzz Cut
+279587	Straight Side Ponytail & Pin
+279588	Lotus Pillar
+279589	Clear Glossy Soap
+279590	Natural Glow
+279591	Right Helix & Tragus Set
+279592	Straight Classic
+279593	Soft E-Girl
+279594	Intense Jet Black
+279595	Blue Glossy
+279596	Dark Blonde
+279597	Intense Blonde Balayage
+279598	I'll Bleed After You
+279599	Seafarer Patchwork
+279600	Surgical Line Close Buzz Cut
+279601	Zigzag Cornrows
+279602	Straight Side Part
+279603	Light Blue
+279604	Strength and Courage
+279605	Pale Brown Gel
+279606	In This Life
+279607	Fatalitas
+279608	Winged Skull
+279609	Vampiric Skull
+279610	Cobra
+279611	Barbed Wire Skull
+279612	Trailing Reaper
+279613	Gambler Patchwork
+279614	Gold Canine Panels
+279615	Machete Flower
+279616	Twin Scorpions
+279617	Brown Highlights
+279618	Seraph
+279619	Spiky Fringe Flick
+279620	Butterfly
+279621	Braided Cornrows
+279622	Leafy Rose
+279623	Rock Star
+279624	Dark Brown Balayage
+279625	French Manicure
+279626	Black Web Fade & Mohawk
+279627	Gold & Pink Bejeweled
+279628	Female Warriors
+279629	Gold Highlights
+279630	Long Straightened
+279631	Tiger Eating Snake
+279632	Long Wavy Ear Tuck
+279633	Undercut Top Knot
+279634	Skin Fade Buzz Cut
+279635	Intense Platinum
+279636	Blossoming Snake
+279637	Light Copper Blonde
+279638	Intense Brown Highlights
+279639	Not Everything That Glitters
+279640	Light Green
+279641	Reaper with Peacock
+279642	Reckless Crane
+279643	Tiger Butterfly
+279644	Five-Flower Bunch
+279645	Butterfly Lady
+279646	Giddy Up
+279647	Gothic Garnet
+279648	Milk Gel
+279649	Golden Blonde
+279650	Neutral Chola
+279651	Kissing Bench
+279652	Life is My Enemy Patchwork
+279653	Lilac Blue
+279654	Icy New Wave
+279655	Straight Lob
+279656	Horseshoe & Growth
+279657	Gunner Girls Patchwork
+279658	Gilded Dagger
+279659	White Tiger French Tips
+279660	Wavy Topknot
+279661	Side Part Curtains
+279662	Blonde Ash
+279663	Ear Web Buzz Cut
+279664	Diamond Faux Hawk
+279665	Cheetah Hearts Buzz Cut
+279666	Chestnut Brown
+279667	Cyber Glyph Butterfly
+279668	Stars
+279669	Caesar Cut
+279670	Merlot Red Gel
+279671	Leafy Flower
+279672	Hold Fast
+279673	Skull Stars
+279674	80~case_lower~s~case_end~ Pop Shimmer
+279675	Tribal
+279676	Induction Cut
+279677	Faint Platinum Rose
+279678	New Money
+279679	Ornate Symbol
+279680	Deathly Weapons
+279681	Blooming Floral
+279682	Vida Loca
+279683	Pale Light Blonde
+279684	Irezumi Waves
+279685	Oxblood Hearts
+279686	Ornate Line
+279687	Winged Leopard
+279688	Bun & Forehead Curl
+279689	Love At First Bite
+279690	Warm Dark Blonde
+279691	Dragon's Sacrifice
+279692	Mandala Blackout
+279693	Medusa's Gaze
+279694	Zebra Stripes Buzz Cut
+279695	Bronzed Glossy
+279696	Draconic Three-Eyed Dog
+279697	Eagle & Snake
+279698	Por Mi Familia Me Sacrificaré
+279699	Dusty Pink & Brown
+279700	Gold Window Frame
+279701	The Final Reveal
+279702	Sunburst Pattern
+279703	Japanese Blooms
+279704	Red Braided Cornrows Top Knot
+279705	Flaming Tiger
+279706	Golden Dark Blonde
+279707	Front Swept Textured Faux Hawk
+279708	High Top Ponytail & Baby Hair
+279709	Smoky Raspberry
+279710	Right Brow Hoop
+279711	Significant Other
+279712	Life Sentence
+279713	90~case_lower~s~case_end~ Gothic
+279714	Blonde Leopard Buzz Cut
+279715	Half Horseshoe & Chin Patch
+279716	Sleepy Eyes
+279717	Backswept Spiky
+279718	Skulls & Roses
+279719	Platinum Rose
+279720	Ruby Red Gel
+279721	Leaves
+279722	Cyber Glyph Gunner
+279723	Unlucky in Love Patchwork
+279724	Enhanced Everyday
+279725	Crystal Pixie Dust
+279726	Cherries
+279727	Nose Ring & Stud
+279728	Pierced Torso
+279729	Rearing Cobra
+279730	Female Reaper
+279731	Right Mid-Helix Hoop
+279732	Curly Pixie Cut
+279733	Flowering Blackout
+279734	New Beginnings Patchwork
+279735	Enamored Wolf
+279736	Vice Wreath
+279737	Colored
+279738	Petal Mandala
+279739	Till Death Do Us Part
+279740	Skewered Skulls
+279741	Mami
+279742	Black Drip French Tips
+279743	One Last Kiss
+279744	Winged Heart
+279745	Rabid Wolf
+279746	Merlot Cherry Hearts
+279747	Dancing with Death
+279748	Undercut Curly Bob
+279749	Flat Top Mullet
+279750	Spiked Heart
+279751	Loose Bun & Stray Curls
+279752	Bow
+279753	Gorilla
+279754	Wild Ride Patchwork
+279755	Silver Lines
+279756	Silver Stars
+279757	Reaper & Raven
+279758	Sprunk Head
+279759	Extra Light Blonde
+279760	Taupe
+279761	Chrome Reaper
+279762	Ancient Statue
+279763	Masked Portrait
+279764	Mullet Faux Hawk
+279765	Seahorse
+279766	Paradise
+279767	Faux Hawk
+279768	Afortunada
+279769	Buzz Cut
+279770	Medium Growth
+279771	Live Every Day
+279772	Medusa
+279773	Liberty Or Death
+279774	Reaper Head
+279775	Silver & Faint Blue
+279776	Bleach Blonde Highlights
+279777	Cornrows Fade
+279778	Fighting Panthers
+279779	Pale Blue Mix 'n' Match
+279780	Flower Line
+279781	Honor Among Thieves
+279782	Voyager Patchwork
+279783	Blue Stars Buzz Cut
+279784	Endless Anarchy
+279785	Line Design Buzz Cut
+279786	Circles of Hell Demon Boss
+279787	Virtue & Vice
+279788	Dancing with Death Patchwork
+279789	Skulls & Web
+279790	Neon Pink Brain Buzz Cut
+279791	Brown-Blonde Ombré
+279792	Bleached Flames Buzz Cut
+279793	Soy Como Soy
+279794	Crew Cut
+279795	Cedar
+279796	Black Gel
+279797	Tiger Eyes
+279798	Medusa Stud
+279799	Platinum-Brown Ombré
+279800	Geometric Buzz Cut
+279801	Pastoral Skull
+279802	Wreath
+279803	Hairy Chest
+279804	Alligator
+279805	Undercut Pixie Cut
+279806	Natural Mocha
+279807	Drama Masks
+279808	Sky Ombré & Gold Flecks
+279809	Zig Zag Faux Hawk
+279810	Matador
+279811	Hammerhead Shark
+279812	Dagger Through Hearts
+279813	Chained Three-Eyed Dog
+279814	Luxe Gold Floral
+279815	Mocha Gel
+279816	Lovely Butterfly
+279817	Pop Trio
+279818	Subtle Sunkissed
+279819	High Ponytail & Loose Strands
+279820	Bendecida
+279821	Love Me Nots
+279822	Beast
+279823	Intense Red
+279824	Shaggy Side Fringe
+279825	Panther
+279826	Wild Child Patchwork
+279827	Mother's Nature
+279828	Ad Astra Per Aspera
+279829	Snake
+279830	Bright Pink
+279831	Black Lace
+279832	Skull & Crossbones
+279833	Heavy Growth
+279834	Pink Aura
+279835	Death Not Today
+279836	High Top Knot & Bangs
+279837	Yellow Leopard Buzz Cut
+279838	Two Flowers
+279839	Cherub Soldier
+279840	Born To This
+279841	Short Undercut High Ponytail
+279842	Life & Death Patchwork
+279843	Skull with Boned Wings
+279844	Vinewood Glam
+279845	Pencil Mustache
+279846	Dangerous Love Patchwork
+279847	Flaming Panther
+279848	White Gel
+279849	Fire
+279850	Black Heart French Tips
+279851	Shaved Chest

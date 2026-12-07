@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan final_p0191 | 350 dong | id 266961-267310
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0191_ban_dich.tsv
+# --- nhom 0x09c037b5142ee932 ---
+266961	You should probably put that gun away.
+266962	Yeah, I don't give a shit. Get outta here...
+266963	214, we've lost visual!
+266964	214, we've got 'em.
+266965	569, subjects are gone. Goddammit...
+266966	Dispatch be advised, suspect has a handgun of some kind.
+266967	Get outta here right now, or we're gonna have a problem, you hear me?
+266968	What the, you know you're assaulting an officer?
+266969	They just rolled the vehicle!
+266970	569, got a situation here. .
+266971	Dispatch be advised, suspect is now in custody.
+266972	569, I got nothing. Goddammit...
+266973	569, suspect appears to have abandoned their vehicle.
+266974	Hey, hey! Stay there!
+266975	You, Stop!
+266976	We're stuck!
+266977	Hands! Let me see your hands!
+266978	214, be advised, possible murder, there's... a lot of blood.
+266979	I've got my eye on you.
+266980	I said, you need to move the vehicle.
+266981	Thanks a lot!
+266982	Dispatch, requesting air.
+266983	Hey! Hey! Put the fucking gun down now!
+266984	Last warning, drop it!
+266985	Is NOOSE on the way?
+266986	Dispatch, I think I'm gonna ram the suspect vehicle, am I cleared for that?
+266987	Dispatch, I'm on location. No visual.
+266988	He's on the ground!
+266989	Such!
+266990	This is 276 requesting backup! 276 requesting backup!
+266991	I've got no visual!
+266992	569, got a visual on dangerous suspect.
+266993	214, I am at the location with no visual on subject.
+266994	I will fucking shoot you if you do not stop!
+266995	Dispatch, subject is swimming. Repeat. Swimming.
+266996	214, subject has stolen a plane.
+266997	Keep your distance. Police business.
+266998	Dispatch, backup! Get backup!
+266999	They're out!
+267000	Suspect exiting! I think they're unarmed!
+267001	569, units to the north.
+267002	569, subject running!
+267003	569, I'm in pursuit!
+267004	Whoa, whoa, he's got a knife!
+267005	Something ain't right here, standby while I check it out.
+267006	~sl:0:1.04~I'm not even joking.~sl:0.21:4.36~“Why are you late?”, “Why don't you talk?”, “When do I get to meet your friends”~sl:0~Wah-wah-fucking-wah.
+267007	Jesus fuck! Are you crazy?
+267008	Dispatch, got a lot of blood on someone here.
+267009	Oh fuck! Shots fired, I'm hit! I'm fucking hit!
+267010	Bite!
+267011	You got nothing for me? I find that hard to believe...
+267012	214, subject just climbed onto a vehicle!
+267013	214, subject has a scooter.
+267014	Move along. Move.
+267015	Dispatch, subject has hostages. I repeat, subject has hostages.
+267016	569, I've arrived. Visual on subject.
+267017	Pull the fuck over now!
+267018	276, multiple suspects, armed and dangerous.
+267019	214, requesting fire rescue.
+267020	214, let's set the box!
+267021	569, at the scene.
+267022	Don't make me ask you again...
+267023	Fine. Good.
+267024	We need to lock this place down!
+267025	Drop the gun! Do it!
+267026	That gun doesn't need to be out okay?
+267027	I don't have visual!
+267028	Dispatch, they're swapping vehicles.
+267029	What are you trying to pull? Put it away.
+267030	I'm gonna need you to stay nice and calm, alright? You're gonna need to come with me...
+267031	They're in cover! The wall!
+267032	What are we up to here?
+267033	569, subject in custody.
+267034	Fuck, lost visual!
+267035	If we get another call, you're booked.
+267036	Alright, that is enough.
+267037	569, that's a 10-29 in progress.
+267038	You got something you wanna raise?
+267039	321, I need a little help here!
+267040	Hey, just a minute.
+267041	Dispatch, we've got a casualty on scene...Looks pretty fucking dead...
+267042	Ma'am you can't have that gun out.
+267043	Fuck! Drop the gun! Drop the fucking gun!
+267044	Fuck I can't see them, they were going that way!
+267045	If you don't hand yourself over, we will use force.
+267046	You wanna go mess with Officer Niven later?
+267047	214, FUCK I've lost them.
+267048	214, requesting air support.
+267049	She has a knife, she has a knife!
+267050	~sl:0:2.25~Apparently, her mom's been telling her,~sl:0:4.9~“You shoulda known you'd be married to the badge” And I'm like, yeah, that must be it.~sl:0.04~I haven't had one fucking blowjob since you moved in, but it's definitely all about the badge.
+267051	Dispatch, subject is Hispanic female, medium build.
+267052	The off-ramp here is blocked!
+267053	Damn it! 569... lost fucking visual. Searching now.
+267054	569, subject's got a bike.
+267055	Time to give it up! Just slowly and calmly come out where we can see you!
+267056	Dispatch, that's a yes- yes.
+267057	569, they're in a new vehicle.
+267058	276, suspect has a pistol
+267059	Hey, you mind explaining to me what's going on here?
+267060	569, negative.
+267061	We're done here, move along...
+267062	Keep them pinned 'til backup arrive!
+267063	~sl:0:4.11~This fucking chick, for real. Driving me insane.~sl:0.44~She only moved in like two weeks ago and I'm already pulling double shifts.
+267064	Goddammit, I need cover!
+267065	214, be advised the suspect has left the vehicle.
+267066	Go check there
+267067	Hey, do yourself a favor and answer me.
+267068	Watch 'em! They're probably armed!
+267069	Hands behind your back, don't do anything fucking stupid.
+267070	Dispatch, suspect on foot, headed north!
+267071	214, I got 'em, the vehicle is done!
+267072	Dispatch, we'll be returning shortly, and we won't be alone.
+267073	Show me your hands! Show me your fucking hands!
+267074	Don't start anything weird, alright?
+267075	Did you guys get fucking distracted? Come on! Keep looking!
+267076	214, subject is in a plane.
+267077	Gun! Gun! He's got a gun!
+267078	You need to go, this is police business!
+267079	569, got someone over here acting a bit odd... gonna check it out
+267080	Well, gotta scram.
+267081	Police! Tell me what's going on here, right now!
+267082	They've hit the floor!
+267083	214, moving now.
+267084	That's it. You're under arrest.
+267085	I got them! They're boxed in behind me!
+267086	569, investigating a potential situation.
+267087	Hands. Now.
+267088	569, trying again to PIT them!
+267089	Dispatch, err... the subject is swimming now.
+267090	276, we have someone armed at the scene.
+267091	Dispatch, all responding units approach from the north.
+267092	Just keep it moving, let's go...
+267093	Erm, okay?
+267094	Cover me, I'm gonna try something!
+267095	Dispatch, someone here's covered in blood.
+267096	Fuck! Fuck, I'm hit! Shots fired, I'm hit!
+267097	This is the police! If anyone's in there you better let us know!
+267098	She's carrying something, oh shit, she has a weapon!
+267099	You gotta move this vehicle, okay? Like, right now.
+267100	569, subject has leapt onto a vehicle!
+267101	Let's agree to let this go, but if you even think about doing it again...
+267102	Dispatch everyone's... Please, I don't wanna die!
+267103	Dispatch, subject is female, Hispanic, medium height.
+267104	569, they're trying to take off!
+267105	Let's get the fuck in there!
+267106	Hey! Did I tell you to speak?
+267107	Dispatch, we have no visual on the subjects. Shit...
+267108	For fuck's sake! We need backup!
+267109	NOOSE are on their way. Meantime, keep them pinned.
+267110	Dispatch, we got this intersection blocked!
+267111	214, I need fire rescue.
+267112	Move again and I'll shoot!
+267113	276, someone failing to cooperate here.
+267114	Dispatch, we got them, they're pinned in!
+267115	Hi there
+267116	569, civilian down, we need fire rescue now.
+267117	Dispatch, suspect has been detained.
+267118	Uh-huh, you're real tough. I got real police shit to do, but I'm sure I'll see you again sooner or later...
+267119	Dispatch, I can't get a fucking shot on the tires!
+267120	214, I need backup!
+267121	I shot out a front tire!
+267122	You'll be sorry if you keep fucking around!
+267123	569, subject's gone. Dammit...
+267124	276, don't have eyes on our suspects. I'll keep looking.
+267125	I should make you beg for forgiveness, but I got too much shit to do. I'm watching you though.
+267126	Shit! This freak is armed!
+267127	Dispatch, officer down! Officer down!
+267128	569, injured at scene require EMT.
+267129	Ohh I fuckin' live for this shit... So, what are we gonna do to him next?
+267130	Behind the car!
+267131	Fuck. Drop it!
+267132	Dispatch, the subject is now in custody.
+267133	214, subject is on a scooter.
+267134	569, robbery in progress.
+267135	569, I got them, they look pretty fucked up!
+267136	Here! Here!
+267137	Dispatch, one dead at the scene.
+267138	You know what happened here?
+267139	Dispatch, I lost visual on our suspects. Searching the area...
+267140	You checked over there yet?
+267141	Shit, shit! Injury's flaring up! Fuck...Should've stretched...
+267142	569, subject lost.
+267143	We've got a runner, headed south!
+267144	Dispatch, got someone here I wanna ask a few questions.
+267145	569, we have the subject.
+267146	569, might have another furry on our hands, gonna check it out...
+267147	Dispatch, subject on motorcycle.
+267148	Give it up! No more tricks. Just put your hands where I can see them.
+267149	Suspect hopped on a fucking bicycle!
+267150	Hands up! Get your hands up!
+267151	Alright, so.
+267152	Can I get some assistance here?
+267153	Whatever you say!
+267154	I don't see em!
+267155	Put down the weapon! Now!
+267156	I'll remember you! Okay?
+267157	Shitty.
+267158	569, also on scene
+267159	Do as they say.
+267160	Checking out a possible disturbance, standby.
+267161	569, all incoming units approach on the south side.
+267162	I can't reach them!
+267163	Get outta here, before you get into serious trouble .
+267164	You're lucky I'm not taking your name!
+267165	Dispatch, c'mon set the box!
+267166	Dispatch, where the fuck is NOOSE?
+267167	Get your shit together, people!
+267168	Hey, anyone see that?
+267169	Dispatch, they're on a bike.
+267170	214, subject's running!
+267171	In position to PIT! Am I clear, dispatch?
+267172	NOOSE! We need NOOSE!
+267173	Dispatch, need some fresh bodies out here. I need a break... gonna take a minute...
+267174	Stay down! Stay fucking down!
+267175	Get that thing out of here.
+267176	569, officers be advised, subject has taken a police vehicle.
+267177	Ehh, dispatch. I think I lost 'em. But I'm searching.
+267178	Dispatch, subject is in the water.
+267179	Request backup! Repeat, backup!
+267180	276, searching the area for the suspect.
+267181	276, I don't have eyes on the suspect.
+267182	276, suspect is heavily armed.
+267183	569, I can't see any sign of the subject. Fuck...
+267184	Stay straight.
+267185	Eyes on that rifle! Watch it!
+267186	This guy is nuts...
+267187	Dispatch, got someone here may know something.
+267188	276, I need backup down here. Suspect is armed.
+267189	569, switching vehicles.
+267190	569, that's Negative.
+267191	There's some people down at the station who wanna ask you some questions, okay? So, I'm gonna bring you in...
+267192	Eyes on the car!
+267193	569, subjects on a motorbike.
+267194	214, maintaining visual on a PWC.
+267195	Okay, bring it in now!
+267196	569, got a potential disturbance .
+267197	Alright, let's cover some ground.
+267198	Stay right fucking there!
+267199	Dispatch, there's a lot of blood...
+267200	Got a female here who looks like our girl. Standby.
+267201	One of their tires is blown!
+267202	Dispatch, subject has a boat.
+267203	214, trying again to PIT them!
+267204	Whoa, drop the gun!
+267205	Dispatch, we have eyes on the vehicle.
+267206	Dispatch, they're running for it. Eastbound.
+267207	321, think I got eyes on the male suspect.
+267208	Put the gun on the ground, now!
+267209	They've got backup!
+267210	C'mon, please. Please!
+267211	214, that's a yes-yes.
+267212	214, got injured requiring immediate attention.
+267213	Backup are coming, just keep them locked down. All of them.
+267214	She's lying on the ground!
+267215	214, there's a broken window to report here.
+267216	Subject's hurt I think!
+267217	Tragic...
+267218	You guys want me to send you that footage of Peters at the station party? He is so fucked that shit cracks me up
+267219	569, I need a little help here!
+267220	That's it! She's down!
+267221	Dispatch be advised, suspect is armed. Requesting backup.
+267222	Dispatch I got a male that matches the description.
+267223	Dispatch, suspected robbery in progress.
+267224	Dispatch, suspect turned east.
+267225	I got nothing in here.
+267226	That's one subject down!
+267227	You're about to get fucking shot! Drop it!
+267228	Dispatch, be advised, units should approach from the north.
+267229	569, the subject is attempting to flee on a... on a bicycle.
+267230	Dispatch, suspects missing. I'll search the area.
+267231	Okay, you're free to go, but stay out of trouble.
+267232	Dispatch, we've lost the subjects. Shit...
+267233	276, yeah somebody here's armed.
+267234	214, requesting medical on scene.
+267235	276, I lost em. I'll search around.
+267236	569, got a white male. Height around 5'9”/5'10”
+267237	You better surrender or he's coming off the leash!
+267238	Hey, hey! Turn this thing around, this is an active scene!
+267239	It's a match on the vehicle, moving in.
+267240	I'd quit now, if I were you.
+267241	Dispatch, I've arrived, but subject is not in sight.
+267242	Stop fucking moving! I will shoot you!
+267243	Dispatch, I'm looking at a major traffic incident. It's a mess out here...
+267244	Are you alright? Are you injured?
+267245	276, suspect on foot, running south!
+267246	Hey! Get ahold of your vehicle!
+267247	Hey you're going to need to keep still!
+267248	Dispatch, subjects are moving fast!
+267249	You know I'm a fucking cop?
+267250	You better stop being stupid right now!
+267251	214, can anyone see the subject?
+267252	Dispatch, time to set the box here!
+267253	Turn around and place your hands behind your back. Do it now.
+267254	214, subject in stolen police vehicle.
+267255	Dispatch, lost sight of both suspects. Searching for 'em now...
+267256	Hey, get yourself together now.
+267257	214, arrival.
+267258	Move it. Both of you!
+267259	~sl:0:1.99~So, I ask for license and registration.~sl:0:3.99~"Officer, I'm not driving, I'm moving in a vehicle."~sl:0:5.15~Speeding's not illegal, and even if it was, I declare myself immune to the law.~sl:0~On and on and on...
+267260	Dispatch, got a body down here.
+267261	I have eyes on!
+267262	Try that crap again, I won't be so lenient.
+267263	Hey, hey! Step away from that body, right now!
+267264	You wanna move or you wanna get arrested for disorderly conduct?
+267265	What do you want this time?
+267266	Dispatch, got more here, crime scene keeps growing.
+267267	Dispatch we have situation here...Send some guys.
+267268	This is your last warning! Stop!
+267269	596, looks like something bad went down here...
+267270	Drop the gun, drop the gun!
+267271	Hey, you're bothering people! Stop that!
+267272	214, units take the south side.
+267273	569, let's get fire rescue down.
+267274	Fine, move along.
+267275	Keep your head down, okay?
+267276	Ugh not again....
+267277	Where the fuck is our backup! Dispatch! Fuck!
+267278	Er, I'm gonna give you a second to apologize
+267279	Fine, just stop distracting me.
+267280	I need you to clear the area, ma'am...
+267281	276, suspect is armed with an automatic weapon
+267282	Dispatch, we have additional wounded on the scene!
+267283	Hey, hey, you know what? I think I was mistaken, you didn't do anything so I'm gonna let you go! Sound good?
+267284	Alright, asshole, let's go. Move along.
+267285	Hey, you respond when I speak to you, understood?
+267286	Dispatch, all subjects fleeing the scene.
+267287	Dispatch, they got some serious firepower.
+267288	569, I can't see any of them! Dammit...
+267289	276, that's a handgun in their hand.
+267290	276, be advised, suspect is still in the area.
+267291	Dispatch, got a Hispanic female, around 5'5”
+267292	Dispatch, get backup right fucking now!
+267293	Watch your back...
+267294	214, subject is on top of a moving vehicle!
+267295	Damn, I've lost visual. I'll keep looking.
+267296	We got the highway roadblock ready!
+267297	Suspect is running east! I repeat, suspect eastbound.
+267298	569, requesting support now!
+267299	214, we have a possible vehicle theft.
+267300	569, think I got eyes on him over here.
+267301	If she pulls that fucking gun up, drop her!
+267302	Fuck, we're pinned here!
+267303	~sl:0:2.56~So, it's a regular traffic stop, right?~sl:0:3.77~And as soon as I get close enough to see the guy, I'm like, oh fuck.~sl:0~I just pulled over two tons of crazy.
+267304	Fuss! Come on back!
+267305	Okay, fan out.
+267306	Come out you fucking furry! I'll make sure you have a scratching post in your cell! Get out here, you freak!
+267307	Fuck, I missed!
+267308	Hands, now!
+267309	Confirming this is our female suspect. Send backup.
+267310	Sorry, you're not allowed to be there!

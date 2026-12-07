@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0019 | 350 dong | id 7893-8250
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0019_ban_dich.tsv
+# --- nhom 0x8cad417feb9c883c ---
+7893	Bring 'em down!
+7895	Shit.~n~~m~Shit...
+7896	Okay, blow this sucker.
+7897	From there, it is game on.
+7898	Nice shots, mami.
+7899	~sl:0:1~Hola.
+7900	Look out! Behind us!
+7901	This way! Let's go!
+7902	Yo. Lucia's here, too.
+7903	No talking! You got nothing to talk about!
+7904	Now do that again!
+7905	You got it, you got it.
+7906	Okay. Okay, good. You know what to do.
+7907	LC, get cover!
+7908	Pull over to the shoulder and lay down your arms!
+7909	Don't let it hit red!
+7910	Fuck, he's going for the fire alarm!
+7911	~t~In Spanish: Nah, it was Kordell and those juicehead motherfuckers.
+7912	You wanna fuck this up for us?
+7913	It's really crowded in here!
+7914	What you waitin' for? We'll miss the window!
+7915	Pull to the side of the fucking road.
+7916	~t~In Spanish: Car Service, roll on in here, fast.
+7917	You're good, you're good, keep going.
+7918	And Lucia?
+7919	Over there, left side.
+7920	Try and breathe. Be over soon.
+7921	Okay, now find the end of the cable...
+7922	You're running down the clock. C'mon, you gotta be quick.
+7923	It takes the time it takes.
+7924	So talk to me, this island, what they got there?
+7925	We blew our shot. I'm calling it!
+7926	~sl:0:2.13~Take him to the office, get that basement door opened.~sl:0.07~Need to let in our driver.
+7928	You two will head in, just a couple of regular customers.
+7929	Argh! Fuck!
+7930	The fuck you doing? Get in the elevator!
+7931	That's okay, that's the adrenaline. It looks like it went right through.
+7932	~t~In Spanish: Fuck! This is bullshit.
+7933	Hey! I thought you were laying down fire?
+7934	Yeah, just about there.
+7935	Front! Hold 'em off!
+7936	Pull to the shoulder and cut your engines!
+7937	Mamita, help us with the bags!
+7938	Why we stopped?
+7939	Oh, where you running? Uh-uh. Let's go!
+7940	Yeah, yeah. I'm on it.
+7941	It's the Y, on Ocean Beach.
+7942	I can't feel it. Why can't I feel it?
+7943	Watch it! Right side – right side.
+7944	A'ight, we're clear.
+7945	She's gone.
+7946	It's gonna come apart.
+7947	Watch the front!
+7948	Knock them off the fuckin' road!
+7949	Go, go, go.
+7951	Lobby team, where are you?~n~~m~Almost there.
+7952	There it is!
+7953	Shit, this bus is done. It's fucking over.
+7954	~sl:0:1~Hey!
+7955	Coming in! Coming in!
+7956	I'm surrounded! I need cover!
+7957	Lose the fuckin' cops!
+7958	We gotta go faster. Come on.
+7959	I said don't bump into shit.
+7960	~t~In Spanish: Shit. What's this amateur bullshit?
+7961	Karim, did Felipe's line drop?
+7962	Pull over the bus, now!
+7963	Give me some cover!
+7964	That's all of them.
+7965	On my way!
+7966	We're on the next phase.
+7967	Got an undercover near the alarm. Watch him!
+7968	Why you acting like we got no place to be? ¡Dale! Let's go!
+7969	there's maybe three crews in the whole country who can pull this off.
+7970	Been ready.
+7971	Stay with me.
+7972	Not what we're here for.
+7973	What, d'you wanna go right now?~n~~m~No.
+7974	Sounds real nice, maybe I'll come visit you. You can show me around.
+7975	Got armor on both sides!
+7976	Okay, move forward.
+7977	We're burning time, elevator now!
+7978	~t~In Spanish: A couple more minutes, he's almost done.
+7979	Keep up the pace in there.
+7980	You're leaving me? Be fast!
+7981	SWAT's on our left! They're riding us!
+7982	~sl:0:3.16~If you'd like to make a wire transfer or bank order,~sl:0.58:2.83~we'd be more than happy to make that out for you now.
+7983	Our ride's about to die on us... get 'em off our ass.
+7984	Fuckin' traffic!
+7985	Coming in hot. I need that cover!
+7986	Now, don't let go of that fuckin' wire.
+7987	We might have a window. What's happening?
+7988	Watch the rig!
+7989	~t~In Spanish: Jimenez, go check it out.
+7990	Alright, enough with the suspense. Blow 'em up.
+7991	¡Vamos! Keep your eyes open.
+7992	That's it! Get it done!
+7993	~sl:0:3.23~Shit, guys. There's an emergency service terminal up there,~sl:0~it's got an OOB hookup to the main network.
+7994	Hey, one of 'em's still in there, go get 'em.
+7995	Okay, let's get to work. Grab the drill.
+7996	Keep down! Lucia, get that fuckin' bird before it tears us apart!
+7997	Big power up front!
+7998	More coming in!
+7999	Pushing in - right side!
+8000	Okay, let's all be a bunch of cool little cucumbers, alright?
+8001	~t~In Spanish: Shut up! I said shut up!
+8002	Alright, what's left of the crowd is secure. Good to go.
+8003	Argh, fuck!
+8005	That's good! That's good. Keep going.
+8006	Okay, clock's looking good. Pack it up. Toss it over here.
+8007	I know it seems like we got all the time in the world, but I still need you to move your asses.
+8008	I think we take one more hit and we're done!
+8009	Let's do this shit.
+8010	Lobby team, where you at?
+8011	You fuckin' kidding me?
+8012	Just leave a couple, okay?
+8013	Almost through. Nice 'n' easy.
+8014	Okay, first car we see, we're getting in, okay?
+8015	Hey, get down! Get down!~n~~m~Oh, shit!
+8016	Don't let up on 'em! Remember we got extra clips in the bag!
+8017	Nearly there.
+8018	Center of the room, now!
+8019	Ladies, elevator, let's go!
+8020	Okay, and what is this missing, Jay?
+8021	We got a medkit on the bus, just gotta clear these fuckers out first.
+8022	Hey, they're trying to run. The doors!
+8023	Data wiped.
+8024	You're not done yet.
+8025	The basement gate is up. Driver, stand by.
+8026	Hey, what are you doing? Stick to the plan!
+8027	Not gonna make it if it takes more damage!
+8028	That must've been the perfect run.~n~~m~Woo!
+8029	Cops on the left!
+8030	Perfect! Hook onto that cable.
+8031	Hey! ~tone~[laughs] ~tone~Patience, mano.
+8032	Fuck, we can't take all this!
+8033	Let's just get this job behind us and we'll figure it all out, okay?
+8034	They're gone! Fuck, that's not good.
+8035	~sl:0:1.34~You, where you going, huh?~sl:0.23~Fuckin' fall in line. Center room, now.
+8036	What you doing? Chill.
+8037	~t~In Spanish: You really gonna say to the boss that they took the cash just like that and we didn't do anything?
+8038	Lucia, don't just stand there, get that gun on these cops.
+8039	You're idiots.
+8040	Hands above your head!
+8041	C'mon! ¡Rápido! Mano can't hold 'em off long! Boy can't shoot for shit!
+8042	I was pulled up by the roadblock, man, cops were all up in my business, man. I couldn't talk.
+8043	Oh, she's on her way, won't be long.
+8044	Final warning, stop the damn bus!
+8045	Okay, people, stay low. Grab the bags, and let's go.
+8046	Mostly.
+8047	He's gotta get Nicole, too.~n~~m~Mierda.
+8048	I got her, she's good. We're leaving now, c'mon!
+8049	Watch it. You're breaking the rig.
+8050	Lobby team, get them in a room and zip tie all the fuckin' doors. Vault team,  let's go.
+8051	~t~~sl:0:0.89~In Spanish: Okay, good!~sl:0.52~In Spanish: Let's go.
+8052	Okay, I think I can get the gate opened, but I can't access the backup servers.
+8053	~sl:0:3.25~Oh, yeah, I'm over the moon, just I don't know what's coming.~sl:0~Any intel I did have, is out of date-
+8054	God damn it.
+8055	Goddamn! They've got us!
+8056	~sl:0:2.87~Sure, um, yeah. Um...~sl:1.95:1.66~You know there's no service in here?
+8057	Hey, how's everyone?~n~~m~They're good, layin' low.
+8058	Raul!
+8060	Dammit! I can't hold 'em off!
+8061	Stay in it. Stay focused.
+8062	Pull over the vehicle now or we will ground you!
+8063	Don't you do it! Don't you fucking do it!
+8064	You're gonna drill up until the moment I tell you to stop.
+8065	Bye bye, birdie!
+8066	'Ey, Lucia, eyes left.
+8067	Go, go, go, I got you covered!
+8068	Dumbass, move!
+8069	Doors secured? Good. Kill the lights, make it look closed. No surprises.
+8070	Fuck these fucks up!
+8071	And watch the wire!
+8072	Pull over, now!
+8073	Hey, move.
+8074	Ran outta time. We're doing this the hard way.
+8075	What was wrong with the other car?
+8076	Yo. C'mon.
+8077	This is a protein shake.
+8078	Let me see. Where's it coming from?
+8079	You got it, you got it!
+8080	Where's that cable?
+8081	We need a weapon on the right – quick!
+8082	Breach!
+8083	Can't have those eyes on us!
+8084	Ahh.
+8085	You're alright, just keep your head down.
+8086	Felipe, you're our eyes outside the bank, get the armored truck in position.
+8087	Don't leave the bank! We dig in here!
+8088	~t~In Spanish: God damn. What's your fuckin' problem?
+8089	Double time! This is fuckin' messy.
+8090	Just under a minute, I want all this in bags, we got the time, get it done.
+8091	You ladies grab the bags.
+8092	~sl:0:0.79~Good, okay.~sl:0~So here's what it is... the party's tonight, okay?
+8093	Fuck! You gotta get these guys off us!
+8094	I mean, we knew they were protected. Nicole said those guys, they were...
+8095	Hey, get the guys in the office room over there! I'll watch these assholes!
+8096	Tuck your head down, you'll be fine.
+8097	Anyone else want some?
+8098	Easy, there.
+8099	Keep firing! There's more ammo if you need it!
+8100	Yo, driver?
+8101	I'm looking into it.
+8102	Get in!
+8103	That's one.
+8104	My man! Everyone regroup on me, we're moving out.
+8105	Bullshit.
+8106	What? We need you in there.
+8107	Closer. Right up on it.
+8108	Just place the charges on the hinges!
+8109	What you doing? Find some cover.
+8110	Andrea, make sure everyone has what they need.
+8111	Good work, don't slow up.
+8112	Stop fuckin' around!
+8113	~tone~ [whimpers] ~tone~
+8114	Push him off the road!
+8115	I really want to get out of here.
+8116	Hey! Don't run off on me, stay in the bank!
+8117	~sl:1.13:0.97~Nah, man hold on a sec.~sl:0:2.56~I've been with this bank a long time, you know?
+8118	Get your head down!
+8119	Hey, they're trying to dip out front.
+8120	On our right, on our right!
+8121	Okay, car service, warm that engine up.
+8122	We got this covered! We need you up top!
+8123	You two up to speed with the vault?
+8124	I'm holding this line... get alongside me.
+8125	Goddamn alarm.
+8126	It's go time! Get to work.
+8128	Another load!
+8129	~t~In Spanish: Let's move! Let's go, let's go!
+8130	Take 'em down, take 'em down!
+8131	Fuck! This rig's about to come apart.
+8132	You're getting really fuckin' lucky.
+8133	Atta girls. Good job, ladies. Let's pack her up.
+8134	That's too much blood.
+8135	You're running out the clock, c'mon.
+8136	We should not be switching shit up like this.
+8137	Yeah, those meatheads really fucked our shit up!
+8138	One down. Fuck, this is taking forever.
+8139	Nicole, hang back, get ready to ziptie that door.
+8140	You tryna pull some shit, pussy, huh? Fuckin' move!
+8141	~t~In Spanish: Bro, you got our girl?
+8142	Let's just get this job behind us, and we'll figure it all out, okay?
+8143	Yo, yo, watch the front entrance.
+8144	What you doing? You missed it!
+8145	Timer's running out. We lose out if we gotta blow that vault.
+8146	Stay put, we're almost there.
+8147	You're the one getting robbed.
+8148	What are you doing? Destroy the fuckin' servers.
+8149	Pick it up! come on!
+8150	Chopper down!
+8151	Shoot the tyres.
+8152	Tires and drivers! Take 'em out fast!
+8153	Name of the game is suppressing fire.
+8154	Hang on Nicole. This might get a little bumpy.
+8155	Okay, just do what I tell you.
+8156	Aim for the tail.
+8157	Hang in there. Keep pressure on it.
+8158	Quick, they're just a couple clicks away, dude.
+8159	Gah! Easy!
+8160	Over there, stand by the wall.
+8161	~t~In Spanish: We don't know what we're dealing with.
+8163	~t~In Spanish: Garcia, quit fucking around! Report!
+8164	Get changed, get set, meet back here: A-go time!~n~~m~Got your outfits upstairs.
+8165	Hey, you ready?
+8166	You're driving, right? Drive!
+8167	Think that's all of them, how we lookin'?
+8168	Can we please get the hell out of here?
+8169	Ride's here! C'mon!
+8170	This is Mr... Smith? He's here to resolve the...
+8171	Go!~n~~m~Don't move! Don't fucking move!
+8172	You didn't hear me? Check the truck?
+8173	~sl:0:3.07~Yeah. VCPD really amped up their presence downtown,~sl:0~and they got NOOSE on fast response.
+8174	Looking better back there!
+8175	No. Not you. Anyone else?
+8176	Get up there. You need to stop these guys shutting this whole building down.
+8177	Get on it! SWAT truck. Now!
+8178	Chill, bro.
+8179	Crowd secured. They're not going anywhere.
+8180	Okay, let's go again. Softer touch.
+8181	Lock in.
+8182	~t~In Spanish: Great!
+8183	Dammit! They fucking got us!
+8184	Screen's up!  We got our lift, or what?
+8185	We got hostages making a play for the door. Jason, can you do something?
+8186	Stay behind something!
+8188	You got five seconds.
+8189	Coming in on the left.
+8190	Little help, can you get these guys off me?
+8191	~t~In Spanish: Patience.
+8192	Lucia, help Nicole. Hurry up.
+8193	Right behind you!
+8194	You trying to blow this shit or what? Back in the bank.
+8195	So you ready to do this?
+8196	Ooh, it's starting to overheat, lighter touch, okay?
+8197	Hey, wrong way.
+8198	~t~In Spanish: Shit, what are you saying about traffic, man?
+8199	That's a protein shake?
+8200	Mm. Is that right?
+8201	~sl:0:1.32~Looks like the rest of them are just waiting~sl:0~on a green light to come fuck you up.
+8202	Front entrance, don't let them get out!
+8203	Aww, shit.
+8204	Them or us!
+8205	What they doing?
+8206	~t~In Spanish: And when the cops breach, we take the stairs down and box 'em in.
+8207	Relax, dude. We cool.
+8208	Roof secured.
+8209	It's hooked!
+8210	Oh, shit, SWAT coming in hot!
+8211	Pull over, now! Last warning!
+8212	You good, Nicole? Got a little quiet back there.
+8213	Stop the bus and come out with your hands up!
+8214	~t~In Spanish: Watch out, they're armed!
+8215	I don't know how much longer we can last.
+8216	Great. This will just take a couple minutes.
+8217	You're gonna blow this shit!
+8218	Oh, you still got one in that office.
+8219	Where they fuck they come from? I thought we had everyone accounted for.
+8220	Shh, can you let me concentrate? Damn!
+8221	Come on! Come on!
+8222	Lobby team! We got you from below.
+8223	That's the end.
+8224	Attagirl. Keep digging.
+8225	In! Come on!
+8226	C'mon, this door's not gonna open itself!
+8227	~t~In Spanish: Lucia! Take this!
+8228	Oh, okay. Connection halted.
+8229	~sl:0:3.68~Okay... Shit... well, this will take a minute, but...~sl:0.34:1.14~I may have a back way in.~sl:0.26~Just tie up the guard, and we'll take it from there.
+8230	~sl:0:1.5~Yeah, yeah.~sl:1.41:1.44~Is that my blood?~sl:1.14~Fuck...
+8231	This is it, right here. Spin ninety degrees and hit the brake.
+8232	Jay! They're squeezing us. C'mon!
+8233	Do what the fuck I say! Go!
+8234	Move it, move it!
+8235	Go on! Hook it!
+8236	We got an opportunity to do this right, cops are tied up with those cell towers, let's go. Dale.
+8237	Get them outta there!
+8238	Let's move.
+8239	Find cover.
+8240	But don't run into it.
+8241	On the right.
+8242	Fuck me. That's gonna make it hard.
+8243	You're maxed out right. It won't turn anymore.
+8244	~t~In Spanish: Let's go.
+8245	Keep pressure on that wound.
+8246	Jason? Where are you going? Stay at the bank.
+8247	Yeah, keep going. Could be up there.
+8248	Everybody move to the center. I mean everybody.
+8249	Just stay with me, okay?
+8250	Fuck! This bus is dead!

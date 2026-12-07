@@ -1,0 +1,278 @@
+# GTA6 VIET HOA | phan story_p0317 | 270 dong | id 102914-103183
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 270 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0317_ban_dich.tsv
+# --- nhom 0x9978fa9f1adb64d2 ---
+102914	Maybe we should just get it over with...
+102915	Yeah I'm not touching it till they get here...
+102916	I cannot wait, my DNA sample is on the line, I do not have the option of hesitation! I'm going without you!
+102917	I'm going to let nature take its course,
+102918	Fine. Fine! This will not be my most elegant break in, but it will be my most significant.
+102919	We need to go west.
+102920	Okay, interesting route, but I think it will get us there...
+102921	I'd like another extra large e-Cola,
+102922	Oh no, this says we're moving away from it now? This is the wrong way.
+102923	I can't lose the tracker! I have to go!
+102924	It's to the right.
+102925	Hey, you're the guy who texted about meeting here, You set up the flyers around town?
+102926	It's all so blatant it makes you feel insane!
+102927	Oh, there you are. Thank God. We need to stay together. They could be onto us. Let's go.
+102928	~sl:0:0.95~What-ah!~sl:0.13:1.19~I-it's happening.~sl:0.48:1.2~It's happening!~sl:0.46~It's happening.
+102929	You need to drive, please!
+102930	No?~n~~m~Exactly.
+102931	The only toxic thing down here is the truth!
+102932	We're here, man. What do we got?
+102933	~sl:0:2.65~Heart rate elevated. Increased perspiration.~sl:0.43:1.73~Satiety levels extreme.~sl:0.14~Digestive and rectal comfort levels... low.
+102934	Oh, new direction, head north-west.
+102935	I want you to flush me.
+102936	~sl:0:3.62~Oh God... You-you- you did what you had to do.~sl:0:2.58~I guess sacrifices have to be made for the truth...~sl:0.31~He was almost certainly a clone anyway...
+102937	Is, er... That outfit insulated?
+102938	Push the button! Push the button!
+102939	What is this? You're acting like a Node-ist. Put it away!
+102940	Xīnán... okay, head southwest! Yes, southwest!
+102941	The power draw is crazy high.
+102942	I just tested the plumbing and it was successful, but if you can confirm we are up to code, we can go...
+102943	Better to not take the risk of them seeing us.
+102944	There must be something I'm missing, please... please? You-you have to help!
+102945	Their infiltration of the municipal infrastructure is complete!
+102946	Okay.~n~~m~Wish me luck!
+102947	I think I'm okay.
+102948	I think that says north. We need to head north!
+102949	Oh, I'm sorry, have we met?
+102950	We can take my research van, it's outside! Let's go!
+102951	Oh, well that's good...
+102952	Node demands it!
+102953	Wait, are you... friends? Of The Movement?
+102954	Did I flip it around? No, no, it's behind us. We need to turn around now.
+102955	~sl:0:1.86~You're probably going to need more skills up your sleeve,~sl:0.38:2.89~who knows what we'll face when we track my sample to its destination.~sl:0.68~Advanced combat, maybe...
+102956	Oh no, oh God, my van! This will set the movement back years!
+102957	Relax, we'll be fine.
+102958	The police are here! Remain calm! Stay away from the chamber and come out peacefully!
+102959	Andrew Node has defeated us once again. Must be anti-tracking technology, or maybe they replaced my sample with another one somewhere in the system.
+102960	Canine fecal- Wait, dog shit? Seriously?
+102961	Self-service, bro.
+102962	~sl:0:1.33~Hey, careful,~sl:0.13~this van is a member of the movement just as much as I am, okay?
+102963	Uh-huh.~n~~m~Excuse me?
+102964	We're getting close to the tracker. My sample is in here somewhere.
+102965	This says the tracker is south-west.
+102966	This is the exact right direction. Good.
+102967	~sl:0:1.86~What have you done? They're onto us!
+102968	Yeah... I get that.~n~~m~Me too!
+102969	I had to learn Mandarin just to work out how to turn it on.
+102970	~sl:1.06:3.53~Look at this place!~sl:0.53:3.78~This is it... This is it!~sl:1.26~This-this must be the cloning chamber!
+102971	I won't stop now. I won't. Not when I'm so close!
+102972	Don't give up on me! I need your help!
+102973	Alright, we're here. What do we got?
+102974	Oh, hey. You guys the electricians? The pump feeding this line got overloaded with the leak.
+102975	Well, now it's behind us. Turn around please.
+102976	You'd think Andrew Node would train his guards to be more ruthless.
+102977	Anyway, look, I must be going. Nice to meet you, and... don't forget to flush!
+102978	Head west.
+102979	So what do you think we're gonna find?
+102980	Okay, okay, start going north-east now.
+102981	He seemed pretty laidback.
+102982	Canine fecal- Wait, you got dog shit in your van?
+102983	There must be a way down! Goddamnit!
+102984	~sl:0:3.44~I can only tell you which ones of them are clones with forty percent certainty.~sl:0.35~Just be ready.
+102985	into the federally-controlled "sewers."
+102986	~sl:0:1.18~Once I find the right journal,~sl:0~one that's brave enough to publish, that'll get people's attention!
+102987	Get down here! You need to see this! Come on!
+102988	It's to the east of us. Head east.
+102989	Oh you came! It's too late. It's all over. The tracker says it's below us, but there's no way down.
+102990	Yeah, I'm not touching those wires.
+102991	It's not stopping yet. It's headed towards Gloriana key now. Don't lose it!
+102992	We cannot hesitate in this vital moment! I'm leaving you behind!
+102993	Why didn't you just drop the tracking device in the toilet, and flush that?
+102994	Thank you. I'll try not to let you boys down.
+102995	Bro, there might be toxic stuff in there...
+102996	Don't crack under the pressure! That's what Andrew Node wants!
+102997	The guards will probably all be control-chipped clones transferring their visual data directly to Andrew Node. Can't say for sure, though. Just be ready.
+102998	~sl:0:4.62~Wait, you serious? We were at the sewage treatment plant together.~sl:0.33:2.06~You got into the chamber thing?~sl:0.04~I flushed you, dude.
+102999	Whoa, shit. Dr. Merle?
+103000	Kinda where'd you'd expect...
+103001	~sl:0.5:3.96~Uh... As you were! It's a... routine maintenance!
+103002	This is the right way. Stay the course.
+103003	What exactly should I be looking for?
+103004	Oh God! They're coming for me!
+103005	It's behind us. That's not good. Turn around.
+103006	I have a whole chapter in my thesis on the question of whether killing your own clone is murder, suicide,
+103007	Damn... Weird right?
+103008	No, no, no, this is bad. We're leaving the range of the tracker!
+103009	Good, you came. I hope you overcame whatever doubt you had, we need full commitment from here on.
+103010	Makes sense...
+103011	Your timing is perfect. Excuse me for a second.
+103012	Just... try to breathe as little as possible...
+103013	Wait, it's doing something! Start heading north-east.
+103014	That will draw too much attention! We need to walk.
+103015	Are you finding anything? The tracker says it's below us. I just don't know how it can be...
+103016	Who is this? Is she a friend of the movement? I'm afraid she needs to leave. We need maximum operational security...
+103017	Really? This is not clandestine! Secrecy is our only defense! Node's army is theoretically infinite! He can produce clones faster that you can subdue them!
+103018	Hey, you the guy that texted me? You've got the flyers all around town?
+103019	The Node-ists will be coming now. We have to hurry.
+103020	No, no, you can't get out! My sample is getting further away by the second!
+103021	If you'll excuse me, I'm... very busy at the moment.
+103022	Who is this? Is he a friend of the movement? I'm afraid he needs to leave. We need maximum operational security...
+103023	Looks like it worked.
+103024	~sl:0:1.46~Thank you for handling the driving.~sl:0.2:1.34~This is a high stakes operation,~sl:0~and my PHD is in Biopharmacology and Cloning Science, not driving.
+103025	Relax. There's a hole in the fence. They sent us to fix it.
+103026	No, stop! We're so close!
+103027	~sl:0:1.22~Alright.
+103028	Hey, you the guy that texted about meeting here? You've got the flyers all around town?
+103029	To find out what Node's doing.
+103030	Maintain this direction. We're catching up to it.
+103031	Stay with me! We're so close to the truth.
+103032	Okay, I see you have your own plan, and even though I'm the doctor here, I'm willing to follow your lead.
+103033	~sl:0:2.76~Oh yes. That's a study I've been running for a few years now.~sl:0~It's possible all dogs in America are Node-created clones.
+103034	Lose them. You have to! Do it for the movement.
+103035	Okay, head left.
+103036	~sl:0.65:1.79~Uh, no...~sl:0.07:3.31~Andrew Node though... quite the humanitarian, don't you think?~sl:0.06~I mean... you should see what he's doing in Africa. And right here in America!
+103037	Okay, we don't have much time.
+103038	Sequence Initiated.
+103039	Okay, I'm certain this is the door. Stay with me here.
+103040	Canine fecal material... as in dog shit?
+103041	~sl:0:2.34~Maybe they found the tracker. Maybe they've taken it over.~sl:0.52~Maybe we've walked right into their trap. And now they have my DNA!
+103042	So what's the security gonna be in there?
+103043	This is good. Covert. Park under the bridge.
+103044	Can you code-ify your presence here?
+103045	Okay... I guess this is pretty weird...
+103046	It's south-west, so that's where we need to go.
+103047	I can't give up now. They have my sample, it's more important than ever I find them. Meet me at the same location soon. We can try again.
+103048	Pretty sure the tracker says we need to head straight ahead. Easy.
+103049	Běi... okay, head north!
+103050	We need to go to the right.
+103051	or the moral equivalent of using a bidet... I didn't reach a conclusion.
+103052	This looks like it's to the south. Head that way.
+103053	It's east. Head in an eastern direction.
+103054	Oh wow, not optimal, but effective...
+103055	~sl:0:4.16~No, my extensive research into biogenetic inverse ligation and recomposition~sl:0~did not inform me of the security schedule.
+# --- nhom 0x90eb5f926a0d85f1 ---
+103056	Nah, bro. We got no time! The guards are gonna find that tunnel.
+103057	No, we're gonna bake them a fucking cake! Of course we're gonna leave 'em!
+103058	We did what we came to do. Whoever the fuck that is, good night!
+103059	Yeah I know. But you heard what Basilio said. Seal it off, close the door, get the fuck outta there. We gotta regroup.
+103060	Wait for real? Luis?
+103061	He's dead, bro! I was down there! He's fucked.
+103062	I said I don't know! Someone from the prison?
+103063	Yeah, bro... He was coming out with Yaroldis. Him and Álvaro went to meet him.
+103064	Okay! Come on... Let's go...
+103065	Well then, who the fuck could it be?
+103066	There'd be cops everywhere, bro.
+103067	Fuck, just go, go, go!
+103068	How the fuck should I know?
+103069	Shh, you hear that?
+103070	Maybe it's el jefe? Maybe he got out?
+103071	Serious?
+103072	I dunno, alguien de la prisión?
+103073	We're busted, they found it!
+103074	Fuck, go, go, go!
+103075	Yeah... shit!
+103076	We just gonna leave 'em?
+103077	This? Since before the trial, bro!
+103078	Yeah. Plan ahead!
+103079	Yeah... It's just... weird leaving it like this man. Tú sabes?
+103080	Ohh, what the fuck?
+103081	How long you guys even been working on this?
+103082	Nah, I didn't go down... Did you?
+103083	Yeah... It's messed up. You know Luis is down there under the fuckin' rocks?
+103084	Shh, you hear that? Someone's down there!
+103085	What the fuck, who?
+103086	Man... It's fucked up, bro...
+103087	And they couldn't get Yaroldis' body?
+103088	So unless you wanna go down there and cut el jefe in half... We gotta cut our losses, bro.
+103089	Yeah... You see him down there?
+103090	Luis must have been, like, two steps behind. Boom. Descanse en paz, asere. Álvaro made it out.
+103091	Who the fuck is down there?
+# --- nhom 0x2d5166954bc926e5 ---
+103092	Don't worry everyone, Vice City's finest, here right on time...
+103093	Hey! Put your fucking phone away and get with it!
+103094	How 'bout you mind yo' fuckin' business 'fore you get shot!
+103095	To hell with this job, though.
+103096	Shut the fuck up! I know what I'm doin'!
+103097	Open the register! Empty that shit out. Now.
+103098	What? Now what the hell?
+103099	You stupid? Back up!
+103100	Stay right there! Anybody follows me, you're getting shot up.
+103101	You sure you know what you're doing?
+103102	Hey move! Move!
+103103	You too? C'mon now...
+103104	There ain't no more money here, dumbass! You ain't just see me get cleaned out?
+103105	I quit. I'm fucking done.
+103106	'Ey! Put that away!
+103107	You think I'm paid enough for this shit, uh-uh...
+103108	Alright, you know what?
+103109	Hey, this is a fuckin' robbery. You get brave, you get shot!
+103110	How you doin?
+103111	Wanna put the fucking gun down, lady?
+103112	I'm out. Take whatever the hell you want.
+103113	Fuck! I will light yo' ass up!
+103114	Hey, you know what woulda been useful during the armed robbery? Cops.
+103115	You wanna make it home today?
+103116	Oh Lord... are you alright?
+103117	Something tells me this isn't your first time...
+103118	'Ey, what the hell you doin'? You in on this shit too?
+103119	'Ey, back up! Ain't nobody ask for yo' help!
+103120	Take whatever you want. I'm out.
+103121	I'm doing it, alright? Jesus.
+103122	Hey I see you! Stay the hell away from me!
+103123	Yo... who this junkie? You fucked up...
+103124	Really? You need to be on your phone right now?
+103125	Hey, lady, why don't you go rob someplace else?
+103126	You want the job? They hiring as of now...
+103127	Sure you got this?
+103128	Move! You think I'm playing with you?
+103129	Here. That's everything.
+103130	You see me moving, don't you?
+103131	I fucked up, okay? Just... don't be takin' this shit too far.
+103132	I said back the fuck up!
+103133	I don't know what the hell your crazy ass want me to do? Dance?
+103134	Shit, it ain't the first time today.
+103135	Let me guess, not the first time that happened?
+103136	'Ey, what the fuck are you doin'?
+103137	Get the fuck off my car! Fuck is wrong with you?
+103138	Argh, fuck, fuck! Wait!
+103139	Hurry up! I swear to God, if you play with me!
+103140	Mmh. Tired as hell, and my feet hurt.
+103141	All of it. And you better not be holding back.
+103142	Get away from me! Get the fuck away from me!
+103143	Hey! Get yo ass the fuck out my car!
+103144	It better be.
+# --- nhom 0xee4d03a92d619fd9 ---
+103145	So, that's Hardin? Right there?
+103146	I'm serious, you got a good bank here.
+103147	You know, I'm more of a BuckMe girl, but never say never, right?
+103148	Right, well, we're here if you need us.
+103149	You got a good bank here.
+103150	~sl:0:1.99~Shame about those robberies, huh?~sl:0.11~Must be real stressful for you.
+103151	Yeah, you're not the only one.
+103152	Shame about all these robberies in the news. Must be stressful for you.
+103153	Great bank you got here. Looks real safe and secure. Thanks for taking the time.
+103154	Uhh, yeah. Thanks.
+103155	Uhh, yeah. Thanks...
+103156	See I didn't think it was a road 'cause it doesn't have any cars on it.
+# --- nhom 0x3e6e2858c66ac830 ---
+103157	It's about breaking the cycle of addiction, crime, and violence.
+103158	Well for one cargo ship, the answer was cocaine...
+103159	Party! Party! Party!
+103160	You boys know what I'm talking about!
+103161	in three years by vessels owned by Bilgeco.
+103162	y-you're going to be having one hell of a party, yeah?
+103163	and now he's got the biggest collar yet.
+103164	Or should that be dog collar?
+103165	Th-this seizure represents the third major drugs bust
+103166	I believe the most important thing
+103167	It is not enough to blame rogue employees, or opportunistic drug cartels.
+103168	We believe this seizure represents an important step
+103169	They've just seized a record amount of cocaine from the ship behind me.
+103170	These companies need to start taking responsibility for their own cargo.
+103171	so we can investigate what has taken place.
+103172	And I'm Marissa Tercio, taking that win for Weazel News.
+103173	This is a very large catch for the Leonida Coast Guard.
+103174	This is Jerry Turner.
+103175	I'm here with the head of the Drug Observation Agency,
+103176	Over twenty tons, to be precise.
+103177	And I'm with them.
+103178	That is why I am recommending a full impounding of the fleet,
+103179	We see container ships coming in and out of the Port of Vice City every day,
+103180	Alright, boys, let's do this, come on!
+103181	Mr. Caputo, where do you think all of this cocaine came from?
+103182	after a one-month surveillance campaign.
+103183	but have you ever wondered what's in them?

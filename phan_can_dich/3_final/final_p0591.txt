@@ -1,0 +1,301 @@
+# GTA6 VIET HOA | phan final_p0591 | 294 dong | id 391606-391899
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 294 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0591_ban_dich.tsv
+# --- nhom 0xa32f58fe003ad9c9 ---
+391606	Shoot, alright... gon' head then.
+391607	Wait... what'chu say? You talkin' to me?
+391608	Nah, don't switch up now! Where'd all that energy go.
+391609	Bitch, what the fuck wrong wit' you?
+391610	What'chu got that thing for? Decoration?
+391611	Come get this ass whoopin', let's go!
+391612	'Ey... hell yeah! Shoot...
+391613	I'mma get my ass outta here, I got too much heat on me already.
+391614	You ain't see shit.
+391615	I'm 'bout to let the cops take care of you! That's what you want?
+391616	Yeah, you 'bout to get your shit kicked in!
+391617	Aw, hell nah, where you come from?
+391618	Nah, we're leavin'! Now!
+391619	Do it again, I'mma come at you ten times harder!
+391620	Basic-ass lil' no-name!
+391621	You still wanna keep goin'?
+391622	Why you all up on her like that?
+391623	Okay, be a hero then! Since you wanna be so damn nosy!
+391624	Uh... wassup.
+391625	You think I won't fuck you up?
+391626	Whoa, nah, what'chu doin' here?
+391627	If you're lucky I might let'chu work a corner one day!
+391628	Nah, this shit is squashed, yo, we're done.
+391629	Nah, wait a minute, run that back.
+391630	You wanna go? You wanna get fucked up?
+391631	You know what, I'mma just go. Cause you ain't about to get me caught up.
+391632	Girl, what's goin' on with you?
+391633	You know what, it's okay, I'mma let'chu slide. I'mma have you workin' one of my corners soon.
+391634	Nah, you know what... I don't even care no more. Out here dealin' with these ain't-shit-ass people...
+391635	What I tell you 'bout messin' with females like that? Ain't even worth it.
+391636	Come on, pussy, I know you heard me.
+391637	Oh, shit... there's some crazy muhfuckers out here...
+391638	'Ey, hold on... I know you see me here talkin'. So what'chu want?
+391639	Oh! That's what'chu wanna do?
+391640	Trick...
+391641	'Ey, don't be doin' all that!
+391642	Yeah, that's right. You know what type 'a time I'm on.
+# --- nhom 0x13355a209f202bde ---
+391643	Select
+391644	What Are You?
+391645	You Alive?
+391646	1st Floor
+391647	Control Panel
+# --- nhom 0x1e4537a78a189584 ---
+391648	Follow ~o~Omar~s~
+391649	~o~Plant~s~ the device
+391650	Go to the ~o~security office~s~
+391651	Talk to ~o~Omar~s~
+391652	Go to ~o~Omar~s~
+391653	Attach the ~o~trailer~s~ to the baggage tug
+391654	Ride with Omar
+391655	Go to the ~o~office~s~
+391656	Enter the ~o~restroom~s~
+391657	To throw, press ~INPUT_ATTACK~ and press again when the meter is in the highlighted area.
+391658	Enter the ~o~parking lot~s~
+391659	Go to the ~o~loading bay~s~
+391660	Wait for ~o~Omar~s~
+391661	Return to ~o~Omar~s~
+391662	The trailers were destroyed.
+391663	To throw, hold ~INPUT_ATTACK~ and release when the meter is in the highlighted area.
+391664	Attach the ~o~trailers~s~ to the baggage tug
+391665	Go to the ~o~ground crew~s~
+# --- nhom 0x7228e02b7ddf1bbe ---
+391666	You walkin' like a fuckin'... a bitch that can't walk right, fuck! You better pray I don't come back and crush your skull, bitch! I'm the skull crusher!
+391667	No! What the fuck? What the fuck? I'mma fucking end you!
+391668	Bro, look at you! Look at me! I'd be a bully to knock your fuckin' teeth out, man... I ain't no bully...
+391669	I'll fuckin' get out and come move your shit my fuckin' self! Move!
+391670	Oh. Shit... I didn't know my friends were so pussy. Need some new ones, I guess...
+391671	Psh. Pussy.
+391672	Yeah, stand there like a fuckin' freak. That's the only thing you know how to do! Pussy!
+391673	This is some dumb ass shit!
+391674	Yeah, okay, I'm fuckin' doing it!
+391675	Fuckin' shit... okay...
+391676	I'm fucking talk to you! Talk back or I'm gonna fucking lose it!
+391677	Let that fucker know how we do...
+391678	Don't be stupid, yo. You don't even know why you're mad!
+391679	I ain't got time for cute shit, 'cause I'm a real big... un-cute motherfucker! I'm 'bout to put you on my time!
+391680	You better stop fucking with me!
+391681	Fuck me up then!
+391682	Are you fucking crazy? You wanna die?
+391683	Yo, you see me here? Get out my way!
+391684	Nah, you making us look like bitches. Move...
+391685	Yo... how'd we get here? Whatever you think I did, I one hundred percent maybe did not do that shit...
+391686	Ooh, you out here talkin' shit? Flex for me. Lemme see what you got behind it, motherfucker...
+391687	Too pussy to fight? This is fuck shit!
+391688	Hit me, bitch! Hit me! Hit me! Hit me! Do it!
+391689	Let's fuckin' go already...
+391690	I eat steel for breakfast. A thousand grams of metal protein, motherfucker! Try me!
+391691	Bro, that shit sounds wild...
+391692	I'm already having a bad day, fucker! You want me to run you over? Just... stay there, i guess!
+391693	You look a little backed up, man... you need the shit beat outta you?
+391694	Hell yeah, dude...
+391695	The fuck you on? You don't know who we are?
+391696	Fuck it! I don't even wanna kick your bony ass anymore. Soft ass glutes. Bitch.
+391697	You better know how to un-choke your fuckin' throat if you keep following me...
+391698	Pick my shit up right fucking now...
+391699	You wanna get hit, stupid? I'll fuckin' do it! Move!
+391700	Hold up, hold up... what was that?
+391701	Uh, you tryin' to get knocked the fuck out?
+391702	I guess?
+391703	That's fuckin' right. You learned a lesson today...
+391704	Yo, get the fuck away from us.
+391705	Fuck, you guys okay? Shoulda called me... I grind bones!
+391706	How 'bout I stick this shit in your mouth and... see how much you talk then?
+391707	I will fucking shoot you! Do you get that, stupid?
+391708	How in the shit would I know?
+391709	I'll fuck a bully up real fast. Don't make me do it!
+391710	Now, bitch! Unless you want me to beat your ass out!
+391711	I'm fuckin' serious, don't touch me! You don't wanna know how serious I am...
+391712	C'mon, motherfucker! I got shit to do!
+391713	This is weird. I'm out.
+391714	All you bitches know how to do is be fucking followers! Pathetic! You can't keep up with me!
+391715	The fuck happened to you? You good?
+391716	Yes, fucker.
+391717	Shh. No talking. Fuck off.
+391718	Come out and fuckin' play! What you got?
+391719	You think you the shit? Fart, motherfucker, I'll let you know. wassup?
+391720	Fucking freaks! They... they don't even know...
+391721	Don't you fuckin' start...
+391722	I'll scoop those eyeballs right out your fuckin' head. Look at me! You know I can...
+391723	You see my pretty face? Bash it! Come on!
+391724	Whoa, I think I'm hearing bullshit...
+391725	I know it don't look like I need your fuckin' help, bro... be for real...
+391726	You see this shit? You taking me there! I'll fuck you up!
+391727	Out the car, motherfucker!
+391728	Do what you wanna do, bitch! You clearly wanna do something!
+391729	You see these fuckin' traps? They're for skull crushing, bitch! You wanna find out?
+391730	You ain't tryin' to do this, huh? Huh? Lemme know!
+391731	You checking out these arms? They're skull crushers, bitch! You tryin' to get crushed?
+391732	Shut up! You thought you were gonna fuck me up so come fuck me up!
+391733	Aargh! Ooh, you're a dead motherfucker now...
+391734	Man, forget it. I'm still alive so you're a fuckin' pussy, fuck you.
+391735	Yo, yo, that's my fucking car! Bring my shit back, bitch!
+391736	Yo... hard times, man...
+391737	Yo, chill out! We too pretty for this.
+391738	Yo, bro, what the shit? That's what we doing out here?
+391739	Fuck this shit, man... I ain't dealing with it...
+391740	Fucking freak!
+391741	Bitch shit...
+391742	Oh, you're asking for it... You're Fuckin' asking for it, bitch!
+391743	Come try me again any time! You know where to find me!
+391744	Just fuck all the way off, bro!
+391745	Next time I'm squeezing the life outta those puny fuckin' lungs!
+391746	You wanna do something? Make a fuckin' move!
+391747	Oh shit... move out! We moving out!
+391748	You see these forearms, bitch? You see this bangin' bod? Don't ever try that dumb shit with a motherfucker like me again!
+391749	Who sent you? Vinny? I got his fuckin' money. Fuck off...
+391750	You got the wrong motherfuckers today...
+391751	Yo... how the fuck did you get in here? Get out!
+391752	You can fucking hear me. My dead fucking grandma hears me!
+391753	Fuck you! I don't need this shit!
+391754	You shut 'em the fuck up then!
+391755	Yo, we playing deaf? 'Cause I can play crunch your fuckin' kidneys together... let me know...
+391756	So... what? Oh.
+391757	Argh, my nose! You know how much this shit cost?
+391758	Yo, are you fucking serious? Are you fucking blind? Are you fucking fucked?
+391759	Yo, what else you want?
+391760	You got a fuckin' problem with me, huh? You jealous?
+391761	Good lookin' out...
+391762	Fuck off, dude.
+391763	I'm not fuckin' around! Fuck off!
+391764	Uh... the fuck did you just say?
+391765	I'll blow your ass up real fuckin' bad. That's what you want?
+391766	Get me, bitch. Break my jaw. I'm right here. Do it.
+391767	Look like you need somebody to put you in your fuckin' place...
+391768	Oh, you in my space now? You in my space? What you planning to do up in here?
+391769	Get the fuck out now! Now! Now! Now!
+391770	Move out the way...
+391771	I don't have time, dude...
+391772	Fuck you lookin at? I mean, me, obviously...
+391773	Go fuck with somebody else while you still got a dumb ass head on those weak ass shoulders...
+391774	Nah... I don't do cardio... clearly. Just fuck off...
+391775	Hurry the fuck up, turtle! Everything now!
+391776	What you workin' with, lil' bitch!
+391777	Shit, whatever. I got a life. I ain't fuckin' it up over this shit...
+391778	I look like a not serious motherfucker? Gimme everything!
+391779	Yeah! Yeah! Wassup, now? Huh?
+391780	Psh. Freak.
+391781	That's a fuckin' freak. Let's go, man...
+391782	Yo, get over here and show this motherfucker wassup...
+391783	Yo, you tryin' to get me to pop off? Huh?
+391784	Hold up a minute... yo, can I fuckin' help you?
+391785	Man, fuck you, suck a fat dick!
+391786	Come on... let me walk, man. I'll teach you all my training secrets. You see these pecs? They can be yours... big and juicy, just chill!
+391787	Don't let that freaky... fuckin'... goblin lookin' motherfucker over there talk shit to you. Stand up for yourself...
+391788	I'm strangling your ass so fuckin' good...
+391789	You ain't never seen a motherfucker ripped like me, I know. Get your ass in the gym.
+391790	You're such a fuckin' freak!
+391791	Yo, get off me! The fuck?
+391792	Well shit... these biceps not gonna curl themselves...
+391793	Anybody else wanna tag in? This is the worst bitch up I ever seen in my life! Record it!
+391794	Aww, we got us a little bitch over here! How they get so little? And... so bitch?
+391795	I swear, I fuckin' swear, I'll call the cops!
+391796	Nah, fuck you, thanks.
+391797	Move your ass out the fucking way!
+391798	Later, fucker.
+391799	Catch you later, motherfucker!
+391800	Holy shit, I did it... I fuckin' did it! Yeah!
+391801	I'll rip your fuckin' ears off to make sure you can hear me, motherfucker! You want me to?
+391802	Tryin' to pop off?
+391803	Bro, you don't know who you fuckin' with! Not even a little bit!
+391804	Yo, you lost your fuckin' mind?
+391805	You got a fuckin' issue with me or you just a bored motherfucker? Which one?
+391806	Nah, I'mma see you 'round for sure...
+391807	I fuckin' swear if you don't get the fuck out, I'mma punch your fat fuckin' head through the wall!
+391808	Fuck this shit, fuck it, we're done...
+391809	We're just gonna get the fuck outta here...
+391810	You can't fuckin' bully me! MOVE AROUND!
+391811	We ain't got shit for you and we don't want shit from you, bro...
+391812	You barking up the wrong tree, bro. It's walnut, and you got a fuckin' nut allergy! You forgot? Don't fuck with me!
+391813	'Cause you know you could never do shit against me! I'd win every fuckin' time! I'm a fuckin' winner!
+391814	Let's have a competition... your muscles against my muscles. Who's gonna win?
+391815	Man, fuck you, skinny motherfucker!
+391816	I don't want you around me...
+391817	Say it again... with your full. Fuckin'. Chest!
+391818	What a fuckin' pussy, bro. How do you live with yourself?
+391819	Get your flabby ass out the car!
+391820	Aargh! Bitch!
+391821	Mm. They musta heard about me... skull crusher!
+391822	Are you fuckin' blind, bitch?
+391823	I'm so fucking done! Done!
+391824	Oh, these pecs turned your shit to water now, huh?
+391825	Look at this bitch go! Fuckin'... mega pussy! Keep running!
+391826	Gimme all your shit right fuckin' now...
+391827	Uh... get the fuck outta here...
+391828	You wish you could be us, don't you, lil' bitch? Confess...
+391829	Hold up, bro... the fuck was that?
+391830	Show us how you pop off. Maybe you can replace me in the group. Maybe not, bitch!
+391831	I fuck with whatever mental problem you got mami... kinda hot.
+391832	You're fucking kidding me. Just say you're kidding me and fuck off! I'm not doing this shit again!
+391833	Chill out, bro, fuck!
+391834	You tryin' to scare me, motherfucker? Scare me hard!
+391835	You want me to get the fuckin' pigs down here on your ass? Keep it up, bitch!
+391836	Fuck words! Use your fuckin' hands!
+391837	What you want, motherfucker?
+391838	You hot shit, motherfucker? Show me.
+391839	Move, dude.
+391840	Yo, this bitch over here trying me! Come save 'em before I beat their fuckin' brains out!
+391841	You're gonna leave us alone... right fucking now!
+391842	Not now, bitch.
+391843	I'd fuckin' stomp your ass to hell. I ain't tryin' to go down there yet...
+391844	Weirdo bitch...
+391845	Oh, you're done. Fuckin' finito!
+391846	Kinda obvious, but okay.
+391847	You're so fucking lucky I gotta get to training or else I'd carve that fuckin' face off and eat it on a bagel! Nom, nom, nom, nom!
+391848	Mami, I got this motherfucker right here...
+391849	You can't see I'm putting in fuckin' work here?
+391850	And that's a cut... before I have to fuck somebody up...
+391851	Nah, don't bitch up now. I wanna know wassup!
+391852	You don't know about me. I'mma give you a pass this time...
+391853	You didn't see shit. Get the hell outta here.
+391854	Mm, you talking to me?
+391855	Yo, you can't be in here with no invite. Fuck off.
+391856	Don't fuckin' touch me, bro...
+391857	I ain't got time to fuck around, bro...
+391858	Yo... yeah, I need police to come handle this motherfucker in my face before I do it the wrong fuckin' way!
+391859	Let's get the fuck outta here, dude...
+391860	Bro, you don't even lift. Let me handle it.
+391861	Get the fuck away from us! I'm fucking warning you...
+391862	Turn around. Don't make me fuckin' lose it!
+391863	Yeah, okay... this how we do!
+391864	It's about to be over for you, man. Say your last words or get the fuck out my face...
+391865	Are you fucking with me? What the hell, bro?
+391866	VC Muscle Monstrosity Pro Cup is coming up and I'm taking the fuckin' gold...
+391867	Nah, you gonna have to step to me, motherfucker...
+391868	Yo... we can just chill. You don't need that...
+391869	Fuck you, dumb bitch! Fuck you!
+391870	Your head would look so fucking good locked in my fucking arm. I wanna see it so fucking bad!
+391871	We're some serious motherfuckers right now!
+391872	Yo, I'm not selling tren right now. I'm on break.
+391873	You better not be getting ready to use that shit...
+391874	Mami. How you doing?
+391875	Fuck this shit. I can't get locked up today...
+391876	Yo, got 'em!
+391877	I'm so fucking serious, bro, you don't even know! get your ass down now!
+391878	Get back, motherfucker!
+391879	Hold the fuck up, bro! What the hell?
+391880	Yo! Nice shoes, motherfucker, they look new! Where's my fuckin' money?
+391881	Ain't got shit to say? Fuckin' freak...
+391882	These fuckin' bitches...
+391883	Boohoo, bitch.
+391884	Yeah! You sorry now, huh? Bitch...
+391885	You better get outta there right fuckin' now! I'mma bash your shit!
+391886	The fuck you wanna do, bitch?
+391887	Yo, police? It's some shit going down and you're on your ass. Come do your fucking job!
+391888	Mm. I'd crush your skull like a lima bean, bitch. Count your blessings.
+391889	You think I'm lying? You wanna try me? Move your fat ass!
+391890	Ugh, whatever the fuck , man...
+391891	Choke on my dick, bitch!
+391892	I'll break your fuckin' neck, you say one word...
+391893	Yo, fuck you! Yeah!
+391894	I know I'm a pretty motherfucker, but I'm about to get ugly as shit. Get from behind me!
+391895	Argh! Ooh, the cops are coming for your ass!
+391896	Alright. That's a freebie.
+391897	Mm, I knew you were a pussy. You better fuckin' stay that way...
+391898	You think you're so tough. Aww. Fuck You! You're a... fuckin' cookie! A soft one!
+391899	Dude, let's blast some tren and hit Ajax. We not doing shit...

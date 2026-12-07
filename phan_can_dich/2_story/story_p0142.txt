@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan story_p0142 | 350 dong | id 48354-48707
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0142_ban_dich.tsv
+# --- nhom 0x12d6e237d2fba177 ---
+48354	~sl:0:2.59~What... what the-?~sl:0.19:1.15~Who the hell are you?~sl:0.52:3.4~Isn't it obvious? He's gone! He's fucking gone!~sl:0.27:2.22~That motherfucker...~sl:0.13~Whoever the fuck you are just untie me!
+48355	Oh, thank God...
+48356	Hey! That's mine!
+48357	~sl:2.97:5.92~Argh, fucking untie me!~tone~ [grunting] ~tone~
+48358	Hey, hey! I heard that! Get away from that safe! Don't you dare!
+48359	"Meh-meh-meh-meh-meh"... I hope you get robbed by a muscle bear on Ocean Beach after you point out you have the same Crowex.
+48360	~sl:0:1.64~Alright, I'm done being nice.~sl:0.06:2.1~You're getting on my nerves.~sl:0:2.32~This is my house and you need to leave.~sl:0.14~What is so hard to understand about that?
+48361	~sl:0:1.01~Oh, whatever.~sl:0.13:2.31~Honestly still cheaper than the date I had with~sl:0:3.11~Mr. “Can you get us a table at Palometa, daddy?”.~sl:0.15~Asshole. Now get out.
+48362	Huh- Hey, hey!
+48363	Okay? It's mine now.
+48364	Let's see how you like it! Now fuck off!
+48365	~sl:0:0.75~Is that you?~sl:0.47:2.02~Is that you? You had your fun!~sl:0.15:2.63~Cut me loose and we'll forget all about it!
+48366	You already have everything! Fucking hell! Leave me alone!
+48367	Pw! Ow! Fuck!
+48368	Tsk, I will call the cops!
+48369	Ahh! Who the fu-? Oh God, don't shoot, don't shoot!
+48370	Oh what's in this bag? All your shit.
+48371	Urgh, that motherfucker...
+48372	Actually, I'm going to need you to open the safe.
+48373	Maybe save getting tied up for the second date...
+48374	Hey, hey! What-what the fuck? I knew it! You are here to rob me!
+48375	You got anything else?
+48376	What? No, man. This is my gym stuff.
+48377	I am so not turned on right now, get the fuck off me and untie me!
+48378	That's it. I'm deleting Pester.
+48379	Honestly, if you didn't break in... I... dunno... thanks, I guess?
+# --- nhom 0xe20d61c721507fa3 ---
+48380	Fuck you! Fuck you!
+48381	Oh why you scared? Come here!
+48382	Shit, I don't want nothing to do with this...
+48383	What's wrong with these people?
+48384	Pussy-ass bitch!
+48385	Please! Please! Change this!
+48386	Fuck you mothers!
+48387	Okay! Give it to me!
+48388	No! I don't want this!
+48389	Augh fuck!
+48390	You are nothing!
+48391	Please! Anyone help!
+48392	What's problem? Stop!
+48393	~sl:1.64~What's going on?
+48394	Yeah, fuck off!
+48395	Augh!
+48396	Ooh, fuck!
+48397	Want more?
+48398	Ah! What is this?
+48399	Shut up! Shut up!
+48400	Hey, hey, hey, fuck!
+48401	I swear I don't know you! Go!
+48402	You're dead, brother!
+48403	Enough! This is shit!
+48404	Ahck! Fuck!
+48406	This can't be it, please no.
+48407	Someone help me.
+48408	I spit on you!
+48409	Please! I not ready, man!
+48410	I'll fucking skin you, man.
+48412	This can't be it... shit...
+48413	Eugh! Am I going to fucking eat it, man.
+48414	Ah... shit!
+48415	Don't be a pussy, get them!
+48416	You're full of crap!
+48417	What the fuck... Shit...
+48418	Okay fuck you!
+48419	Oh God why?
+48420	Why so angry? Stop!
+48421	Finish this shit! Come on.
+48422	Why is this happening, man?
+48423	You- You have a problem!
+48424	Come! I kill you!
+48425	Oh fuck, not me...
+48426	You scared?
+48427	What the fuck is happening...
+48428	Stop okay! No more, please!
+48429	Get out of my face now!
+48430	I'll rip your fucking head off!
+48431	Hey... listen to me! Don't do this!
+48432	Your brain is small!
+48433	What is problem? Why?
+48434	No, no! What is wrong with you?
+48435	You all are fucked!
+48436	No problem! We go!
+# --- nhom 0xfbb76113875aad9c ---
+48437	Y'ello. Joey's.
+48438	Y'ello, Joey's.
+48439	Mm-hm, just gimme a minute. Be right with ya.
+48440	Joey's, y'ello.
+48441	Joey. Car needs someone to take a look at it.
+48442	Ohhh - I think I know him too. Good job he's got a company account.
+48443	Hey, Joey, need the car brought over. You got someone you could send?
+48444	Could use someone bringing the Ganado over, if you got a minute...
+48445	Hey, Joey, could you send someone to bring my car round?
+48446	Yup. Two minutes.
+48447	Uh-huh. It got a pulse?
+48448	Hey man, it's Jason. You said you could help out if I hit some trouble with the car?
+48449	Sure thing, I'll have someone go pick it up.
+48450	Hey, Joey, you know anyone who's good with impounded cars?
+48451	Hey, Joey, hit some trouble with the car.
+48452	Hey, Joey, you got someone who could bring the car round?
+48453	You got someone who can pick up the Ganado for me?
+48454	Oh. Thanks, man.
+48455	Joey's.
+48456	Alright, comin' up. Later man.
+48457	A little as in a lot?
+48458	Hey, man. It's the Ganado.
+48459	Yeah, that'd be great.
+48460	Y'ello. Joey here.
+48461	~sl:0:2.66~Yeah, sure thing, man. Do it for Donnie all the time.~sl:0.1:1.84~We just throw it on Brian's account.~sl:0.06~You need me to send someone out?
+48462	Hey, man. The car could use a little work. Think you can send someone?
+48463	Oop. I know that “so”. I'll send someone out.
+48464	Ahh sorry, man. Used to, but he left town. Can't help ya.
+48465	No problemo, I'll send one of the guys now.
+48466	Not really man. But shit, how high is the fence, you know what I'm saying?
+48467	Uh-huh. Sure thing. Be there in a minute.
+48468	Hey, man, it's Jason. You said you could help out if I needed the car brought round?
+48469	Sure, I'll find someone...
+48470	Alright, no problemo, man, I'll send someone out.
+48471	It's Joey's.
+48472	Point taken. Thanks anyway, man.
+48473	Don't worry about it, thanks, man.
+48474	Hey Joey, think you can send someone to fix up the Ganado?
+48475	Joey, Jason. Ganado needs some work.
+48476	Hey, Joey, you know anyone at the impound lot? Need a favor getting my car.
+48477	S'alright, I got a guy who knows CPR. Right with ya.
+48478	Could you send someone out to grab the Ganado?
+48479	Say no more, man. I'll send someone out.
+48480	Say no more. Be right there.
+48481	Hey, Joey, got stuck without the car. Could you get someone to run it over to me?
+48482	'Course it does. Hang on. I'll send someone over.
+48483	Y'ello. This is Joey.
+48484	Yeah, I gotcha. Hang tight.
+48485	Joey here.
+48486	Y'ello, this is Joey. I'm not around right now, leave a message.
+48487	Alright, alright. I'll send someone over. Sit tight.
+48488	Cool, I'll send someone out.
+48489	All good, thanks, man.
+48490	Yeah, not really.
+48491	Sure, two secs.
+48492	Hey, it's Jason. I need some work done on the Ganado.
+48493	Mmm! Sorry, compadre, I'm short on staff right now.
+48494	Hey, Joey. So...
+48495	Hey, Joey, car needs a little work.
+48496	Yeah, sure thing. Hold just a sec, she'll be right there.
+48497	Ahh, sorry man. No can do this time.
+48498	This is Joey.
+48499	Hey, man, you got someone who could pick up my car?
+48500	Don't worry about it, no problem.
+48501	Joey's, Y'ello.
+48502	Hey, Joey, so my car got impounded. Anything you can do about that?
+48503	Y'ello, this is Joey.
+48504	Uh-huh. Gimme a minute, be right there.
+48505	Yeah? How's big block doing?
+48506	Hey, Joey, you got someone that could bring the car over?
+48507	Yeah... Might need a little work, too.
+48508	Mmm, not so good.
+48509	Hey, Joey. So this idiot I know totaled his car.
+# --- nhom 0x05e46a9c91669161 ---
+48510	In Spanish: No, this can't be!
+48511	In Spanish: You fucked up, fucker.
+48512	Fucking gringo, gonna do ground meat with him.
+48513	In Spanish: Shoot, shoot.
+48514	I'm fucking sick of this guy.
+48515	In Spanish: Motherfuckers.
+48516	In Spanish: Where the fuck is he?
+48517	In Spanish: Asshole motherfucker.
+48518	What you gonna do now eh?
+48519	In Spanish: Shit, he took off.
+48520	Show your stupid face already.
+48521	These motherfuckers won't get tired.
+48522	In Spanish: Break his ass.
+48523	Fucking coward!
+48524	In Spanish: Don't let him escape.
+48525	~sl:0:1.77~In Spanish: Son of a bitch.~sl:0.04~I'll feed your ass to the sharks!
+48526	In Spanish: Anybody see them?
+48527	In Spanish: Shit, how long...
+48528	This fucker fucked our operation.
+48529	In Spanish: Watch out, get back!
+48530	In Spanish: Here! He's here!
+48531	Got another one here.
+48532	Stop that son of a bitch!
+48533	In Spanish: Agh, shit.
+48534	You'll see.
+48535	In Spanish: Agh! Motherfucker!
+48536	Agh... mm-hmm, mami...
+48537	In Spanish: Get closer.
+48538	I don't fucking play!
+48539	This is not going anywhere.
+48540	In Spanish: Agh, the fuck?
+48542	In Spanish: I should have had you drowned, son of a bitch!
+48543	In Spanish: I can't keep going.
+48544	In Spanish: No, this can't be.
+48545	No, no, this is your friend's fault... He did this shit.
+48546	In Spanish: Ah, son of a bitch.
+48547	Shit's fucked bro, fucked.
+48548	In Spanish: 'Ey! Get me outta here.
+48549	In Spanish: Ugh, where's that motherfucker?
+48550	In Spanish: They're not normal people.
+48551	In Spanish: Shit, I can't reach 'em.
+48552	In Spanish: Fucking asshole piece of shit motherfucker.
+48553	They made us lose the merch.
+48554	In Spanish: He's there!
+48555	These fuckers fucked us.
+48556	It's over, motherfucker!
+48557	You think you're the men, eh?
+48558	In Spanish: Surround him.
+48559	You go sleep with the fish, gringo!
+48560	Fucking kill him!
+48561	Nowhere to hide, pendejo!
+48562	In Spanish: Shit, we lost them.
+48563	What happen gringo, eh?
+48564	Fucking die!
+48565	In Spanish: Fucking hurry.
+48566	In Spanish: Shit, I don't see him.
+48567	In Spanish: Shit, I lost him.
+48568	In Spanish: Get them.
+48569	Get him.
+48570	In Spanish: Fuck you, bitch!
+# --- nhom 0xe1706a8c848e2292 ---
+48571	All together, bro!
+48572	~sl:0:1.59~Fuckin' free, bro!
+48573	~sl:0.62:1.74~But, shorty, just wait.~sl:0.27:3.59~I got so much Cazafortunas coming, you're gonna be swimming in that shit.
+48574	En route to the house.
+48575	~sl:0:1.97~Okay, you can go on through.~sl:0.48~Please make use of one of our community caddies straight ahead.
+48576	Where the fuck are you?
+48577	Yeah, I'm not usually here this early.
+48578	What? No way, dude. We just ordered shots.
+48579	Like, serious buzz kill.
+48580	~t~In Spanish: Over here! Over here!
+48581	This whole thing is turning into such a fucking mission, man.
+48582	When's it all gonna stop?
+48583	Ahh! Ah, this is fucked!
+48584	It's all on you, my man. Come on.
+48585	Bro, I need to know they got the order, man.
+48586	~sl:0:4.06~Woo, yes... Pretzel...~sl:1.99~Oh yeah?
+48587	~sl:0.69:2.45~Woah, woah...
+48588	Make me cum I lose control... uh... thumb in, thumb out...
+48589	You can go on in. Have a good one.
+48590	Take the shot!
+48591	That was dope.
+48592	~sl:0:3.25~Hey, uh, I can try and talk to Mr. Herrera,~sl:0~but we're on high alert right now.
+48593	~sl:0.45~No more trouble, please. Come on.
+48594	Hey, is there anything else in here?
+48595	You're a fat clown that can't stay out of the fucking circus.
+48596	Hey, yo, let's take a selfie, man...
+48597	Hey, is Hector gonna comp these drinks?
+48598	I totally thought Pretzel was friends with more models.
+48599	Where the fuck is he?
+48600	~sl:0:2.86~I don't know what I'm on! It's fucked up!
+48601	Oh, Go- g-get away from me, man. Just get away.
+48602	~sl:1.29:2.19~I'm fine. I'm fine. I'm fine. I'm fine.~sl:0~I'm fucking Andrés de León.
+48603	Hey, did you get the shit?
+48604	Oh my God, I fuckin' felt that! Hot!
+48605	Yo... Is it, like, glowing for you?
+48606	Oh nah, bro, I gotta get outta here! I gotta get out!
+48607	He hasn't been back here.
+48608	Uh... no... I'm not.
+48609	You with him, or you with him?
+48610	~sl:0:2.24~'Eyy, ooh...
+48611	You just hit your head.
+48612	Andrés! Get to the chopper!
+48613	You're like, even cooler than I thought.
+48614	Duval! In the vehicle!
+48615	Is it fuckin' bedtime?
+48616	~sl:0:0.9~Ooh!~sl:1.03:2.26~It's like, glowing, man...~sl:5.49~Yeah, yeah...
+48617	Yeah... yeah, whatever.
+48618	You got him?
+48619	~sl:0:1.54~Bye...
+48620	~sl:0:2.16~And I like to be there in front of the crowds.~sl:0.06~You know, feel the anticipation.
+48621	~sl:0:2.66~Wait, what? Wh-why you leaving me?~sl:0.15:1.96~Why would you leave me?~sl:1.31:0.9~Oh!~sl:0.68:1.42~Fucking dick...
+48622	I mean, it's full. No one's coming in.
+48623	~sl:0.42~That's bullshit. You know... okay, what else you got for me?
+48624	~sl:1.17~I don't know if that shit was just molly. My legs are gone.
+48625	~sl:0:1.68~Don't shoot! Don't shoot!
+48626	~sl:0:2.21~It's kinda small, right? And far...~sl:0~I can't even see the booth.
+48628	On our right.
+48629	~sl:0:2.23~Nah, that's right. Cals ain't gonna beat me, bro,~sl:0~I'm disciplined. I'm disciplined.
+48630	Round to the left, come on.
+48631	Okay, well, I have to go into the office for a couple of hours.
+48632	Uh-huh. Bada bing.
+48633	What does that even mean?
+48634	~sl:0.55:2.81~Can't we all just get along? Please?
+48635	~sl:0:1.32~Some things you gotta do face to face,~sl:0:2.02~'cause face to face is better is for these things.~sl:0.13:1.77~And besides, it's my spot, bro.~sl:0~They know me there, they miss me.
+48636	Door's just down there. Move!
+48637	~sl:0:3.05~Ah, fuck... I shoulda went, man. I shoulda went.~sl:0.29:1.87~You know, I- I-I got to stop playing the big man~sl:0~and humble myself a little more.
+48638	Mr. de León said you gotta be dressed up, you're going out.
+48639	Switch fucking sides, bro!
+48640	Emelda. The dry cleaner just shrank my shirt again.
+48641	~sl:0:1~Comin' through.~sl:0.57~Uhh... yep.
+48642	~sl:0.3~This table kinda sucks, huh?
+48643	Fuck these hoes!
+48644	Can we use our phones? I heard the DJ doesn't like phones.
+48645	~sl:0.18:5.24~I can't, bro! I can't! Argh! Not again! Not again...
+48646	~sl:0.09~No pics, man.
+48647	You hearing this set, bro?
+48648	Andrés!
+48649	~tone~ [scoffs] ~tone~I said açai, not raspberry!
+48650	Lime?
+48651	~sl:0:1.3~He wants to talk to Donatello.~sl:1.54~He's an actor, too... he runs a studio.
+48652	~sl:0:4.39~Oh my God, I'm staring straight into the abyss, bro...
+48653	Lime, lime, it's fucking lime! Wheres the water?
+48654	You're not gonna leave me alone unless you're in the booth, are you?
+48655	Where's your security, sir?
+48656	they should be able to get you on the guest list.
+48657	Andrés.
+48658	~sl:0:1.75~And sometimes they will literally, like,~sl:0:2.61~kidnap your ass and throw you out of a fuckin' helicopter,~sl:0~and that's a big piece!
+48659	~sl:0:5.3~Ohh shit! Oh, I see air, fresh air! We're free!
+48660	Yeah, it-it's good shit, right?
+48661	You gotta hit the plug, bro. We need this.
+48662	Look, I- I can't help you, bud.
+48663	Hey, you seen Andrés?
+48664	Nah, sin lima.
+48665	Argh! Damn it! They know our every move!
+48666	If you ask him nicely he might.
+48667	~sl:0:2.54~And that takes some upper body, bro.
+48668	Do we have any more fucking guns?
+48669	Bro! Other side!
+48670	Amazing, well, you two are good!
+48671	See 'em?
+48672	~sl:0:1~Where is the door?~sl:0.27~Where is the do- Fuck me...
+48673	~sl:0:1.63~C'mon! We don't have time for this!
+48674	~sl:0:1.19~They're communists, bro.~sl:0~You know what's another word for communist? "Hater."
+48675	~sl:0:0.9~Watch out!~sl:0.05~Ohh shit, Alicia, no!
+48676	Oh, oh, yeah. That-that's the molly, bro.
+48677	G-good for you, man. Good for you. I fucking love it!
+48678	~sl:0.86~Thanks.
+48679	~sl:0:1.72~Fuck! I shoulda worn my head scarf.
+48680	~sl:0:1.05~Gotta keep it symmetrical.
+48681	This is over. Come on.
+48682	~sl:0.61:4.17~Whoa, that's fucking good! Pure Colombian tuci, bro.~sl:0.09~I'm getting, like, sunscreen, that's legit, bro.
+48683	Oh yeah, baby.
+48684	Go fuck yourself. ~tone~ [laughs] ~tone~Alright, there's a problem with the table, so we're over here.
+48685	Nice mix.
+48686	~sl:2.39~Okay!
+48687	~sl:0:1.64~How do they have choppers?
+48688	~sl:1.32~Okay.
+48689	Hey. I want you to say hi to my friend, Jason.
+48690	~sl:0:0.9~Hey...~sl:0.47~You know Andrés de León?
+48691	Quick!
+48692	Gonna be a minute, sir.
+48693	Sweet.
+48694	Here's your Tequila Soda.
+48695	One moment.
+48696	The Vault? The Vault nightclub?
+48697	Did you order drinks? I feel like we need drinks.
+48698	Oh! Yo, what up, girl? 'Ey... booty-hole... fuck me till my coochie swole...
+48699	It's blocked.
+48700	Haven't you done enough drugs?
+48701	Yeah... c'mon, man... Thanks, Pretzel... Give me the fuckin' mic.
+48702	~sl:0:1.52~Why the fuck are we here?
+48703	~sl:0:1.44~Move, move!~sl:1.42~Get in, sir.
+48704	We need your help!
+48705	~sl:0:2.23~Bro, business hours are over!~sl:0.16~We gotta get to the Vault, dude!
+48706	See the piece?
+48707	To the roof!

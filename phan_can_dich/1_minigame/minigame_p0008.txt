@@ -1,0 +1,294 @@
+# GTA6 VIET HOA | phan minigame_p0008 | 290 dong | id 1359-1651
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 290 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: minigame_p0008_ban_dich.tsv
+# --- nhom 0xe2153454eee5cc25 ---
+1359	Time well spent!
+1360	Nice, I got this!
+1361	Unknown anomaly escalating.
+1362	DominiCorp Predictive Control... terminated. Precognition modules entirely offline.
+1363	Algorithm didn't see that coming.
+1364	Leaving so soon, Captain?
+1365	That's what I call a hard reset.
+1366	Chrono-stabilizers online.
+1367	Should've stayed underground.
+1368	Trash king, dethroned.
+1369	Efficiency loss: Negligible.
+1370	~sl:0:2.85~Dammit, detecting WolfStrike missiles inbound on your position.~sl:0.21~Quickly, get across that bridge!
+1371	~sl:0:1.64~You seem like you have all need,~sl:0.2~step back inside if you want to discuss things further.
+1372	~sl:0:2.98~But seriously, you got any cool tech shit kicking around in here?~sl:0.27~This blaster really ain't cutting it.
+1373	Let's go, you pasty-ass freaks!
+1374	The Tangential Uplink what?
+1375	Temporal backlash risk: within acceptable thresholds.
+1376	Quit jerking around and move it!
+1377	Hell... it's just a scratch.
+1378	Reaction time increased by sixty-six percent.
+1379	Boom. Give me that sweet Chronos.
+1380	Military-grade loser.
+1381	Back off, skin job.
+1382	Terrain collision imminent. Please brace for impact.
+1383	To save countless lives, including those of your fallen comrades.
+1384	Tough guy, huh?
+1385	~sl:0:1.13~Okay.~sl:0.66:1.56~When the fuck am I?~sl:0.48:1.39~What am I doing here?~sl:0.34~And what the hell happened to my arm?
+1386	That's the good stuff.
+1387	A fifth core has sustained significant damage.
+1388	Hell yeah! We make a hell of a team; you with the brainy tech and me blasting everything in sight. So, what's next?
+1389	The remaining core has sustained significant damage.
+1390	Unfortunately their fate remains unclear. Also, you will need more than luck where you're going, Jack,
+1391	Consider your warranty expired.
+1392	Core integrity breach. sustaining sustain localised damage.
+1393	You just got deleted, punk.
+1394	No sweat. I got this!
+1395	An overpopulated, hyper-surveilled totalitarian nightmare... sounds real cosy.
+1396	One less mutant to worry about.
+1397	~sl:0:4.29~Once activated, it slows down time and perhaps some other effects;~sl:0.09~it's an experimental technology, after all.
+1398	Got it. See you on the other side, Commander.
+1399	Back from the dead. And pissed off.
+1400	That wasn't the timeline I wanted.
+1401	Hope you had dental records.
+1402	Chrono-tunnel stabilized. Initiating jump.
+1403	Is that all you got?
+1404	Your move, scumbag.
+1405	Okay, tin can. Let's dance.
+1406	Get high on these bullets!
+1407	Time Travel Complete.
+1408	Installing Chronos-class prosthetic.
+1410	Tell the algorithm I said hi.
+1411	Still breathing... just.
+1412	I've died worse.
+1413	Oh, great, these assholes again!
+1414	~sl:0:2.64~but it can also activate, for a finite period,~sl:0~the phenomenon of temporal deceleration.
+1415	You thought what, Cap? That we'd leave your ass stranded in this hellhole?
+1416	DominiCorp's technological revolution and its consequences have been a disaster for the human race, I'm here to correct that.
+1417	Millions of humans packed into this concrete hellscape, ain't no way to live.
+1418	Significant impact detected. Moderate to severe injuries sustained.
+1419	Warning: All cores offline.
+1420	Reinforcements? More like donations.
+1421	Sector clear. Let's go.
+1422	I hear you, on my way!
+1423	But the more important question you should be asking is 'when' the fuck are you?
+1424	Those bastards got Wells. DominiCorp fuckers have to pay.
+1425	Your next objective is the central pharmaceutical factory where DominiCorp is developing their proprietary agent for precognition.
+1426	Rewound, reloaded and ready to rock.
+1427	Boom stick secured.
+1428	Holy shit, what a mess!
+1429	~sl:0:2.22~I need a few more moments on that door.~sl:0.04:2.51~Enforcer heavy ops unit inbound on your position.~sl:0.13~Hold fast, keep the high ground.
+1430	Loaded and locked. Omega squad, do you read me?
+1431	Bleeding, but still breathing.
+1432	Chrono Transit in three... two... one...
+1433	Subject critical. Medical consent bypassed. Executing auto-surgery protocols.
+1434	I got this.
+1435	The apocalypse called. It wants its lunatics back.
+1436	Vital life signs stabilized. Recon point established. Hostile forces detected in the area, Captain Hoffman.
+1437	How's that algorithm working out for you?
+1438	Preparing to land at your position, Captain. We'll be with you soon.
+1439	Full auto, full attitude.
+1440	Hell yeah, boom therapy!
+1441	Damn... I needed that.
+1442	Chronos, baby; better than caffeine.
+1443	So, what's next, Commander Chronos?
+1444	~sl:0:3.32~Target coordinates locked: Year 2055.~sl:0.08~Location: Gigatropolis forty-four, Grid Sector Zero-Six-Delta.
+1445	Whole damn city is propped up on dope and sedatives to keep them in line, I'm about to put an end to that.
+1446	The residential district. It's crawling with DominiCorp forces. You'll need to get through it to reach the central pharmaceutical lab.
+1447	Hoffman, we don't have time to stand around, reach that evac point ahead.
+1448	Damn, more warp fucks.
+1449	Think that helmet will save you?
+1450	False futures. False f-futures. Future is false.
+1451	Omega squad? Kala, Merc, Wells... Zeit?
+1452	So, this is how they developed their future predicting tech.
+1453	Hull breach detected. Structural integrity: compromised.
+1454	Come on, who's next?
+1455	Timeline integrity: fracturing, fracturing, fracturing.
+1456	One more corpse in a can.
+1457	Am I the glitch... or the patch?
+1458	No sky. No stars. Just neon, noise, and nihilism.
+1459	I got this, heading to evac point.
+1460	~sl:0:2.69~Contingent probability of surviving such an encounter in your~sl:0~current condition calculated at less than seven-point-two-three percent.
+1461	Hell yeah, time is on my side.... yes, it is!
+1462	Me, only even more awesome!
+1463	~sl:0:1.6~I can see you're in a hurry, Captain.~sl:0.34~I'll let you get on with the mission.
+1464	Another corporate drone to wreck.
+1465	Chronos? You there, Commander?
+1466	Urgh... Where the fuck am I?
+1467	Corpo pig, deleted.
+1468	Yes, Captain. Someone has to keep this band of reprobates in line while you're not around.
+1469	Got you covered, Hoffman.
+1470	Checking all squad vitals and geolocation... scrambled, damn this hardware.
+1471	Need more Chronos, fast!
+1472	Corpo scumbag erased.
+1473	Teleport all you want. You still bleed.
+1474	Shotguns: because aiming is pussies!
+1475	Nice armour. Let's stress-test it.
+1476	Hell yeah! That's montage-worthy.
+1477	Shit... back here again...
+1478	Corpo grunt down.
+1479	Nice. More target practice.
+1480	Stinks of dope and desperation in here, let's shut down production.
+1481	Excellent work, Hoffman.
+1482	Time-surge core stabilized.
+1483	Shit... that'll leave a scar.
+1484	A fourth core has sustained significant damage.
+1485	Move. Cross the bridge ahead. Reach the Temporal Uplink Chamber.
+1486	Guess your warranty really has expired.
+1487	Damn, that hurt.
+1488	Was that justice, revenge, or just maintenance?
+1489	Hoffman, get to that evac point, now!
+1490	Place stinks of sewage, shit and broken promises.
+1491	Phased out permanently!
+1492	I'll continue...
+1493	In short, shoot the fuck out of them till they glow pink.
+1494	Every life in the city tracked and surveilled and stored right here...
+1495	Catastrophic failure imminent.
+1496	Establishing a temporal chronolink... Preparing quantum-relative state formation... multi-dimensional wavefunction collapse initiated.
+1497	Hell yeah, now we're talking! Let's do this!
+1498	Chronos Fist integration: in progress.
+1499	That fucked me up real bad.
+1500	Got a bad case of déjà vu.
+1501	~sl:0:1.93~I can see you're a man on a mission, Captain.~sl:0.34~I'll waste no more of your time.
+1502	Door's open! Enforcers got me pinned down. I can't take that thing one-on-one.
+1503	Strategy's for losers. I've got lead.
+1504	How do I get through this blast door?
+1505	Augmentation protocol: complete.
+1506	Great, this should help.
+1507	Affirmative, inbound to evac.
+1508	More scrap for the scrap heap.
+1509	Got it. What's next?
+1510	Could use some backup Sector Zero-Six-Theta! Anyone read me?
+1511	Third core integrity breach detected.
+1512	Precog this, asshole.
+1513	I read a few trashy data slate pulps about this.
+1514	Focus. No time for grieving. Recon point's up ahead. Just gotta clear a path.
+1515	~sl:0:2.82~You're outnumbered, outmaneuvered and outgunned.~sl:0.1~Captain Hoffman. Head west. Now.
+1516	Focus. No time to waste. Recon point's ahead. Just gotta clear a path. I'm starting to get a bad case of déjà vu.
+1517	What the hell? Back here again? I died...
+1518	Fuck, that will leave a dent.
+1519	That's the last of 'em. For now.
+1520	Just in time!
+1521	If poverty had a smell, this would be it.
+1522	Damn... It's Kala. You'll pay for this, DominiCorp.
+1523	~sl:0:2.62~Besides, I'm guessing you'd rather skip the science~sl:0~and get back to the shooting and killing.
+1524	Looks like your social credit score just hit zero.
+1525	Slippery bastard's down.
+1526	Temporal Nexus... voided.
+1527	Main engine failure. Reactor stability: critical.
+1528	More seconds on the clock!
+1529	This is impossible! There's too many of them... Looks like this new timeline is somehow more fucked than the last!
+1530	Fancy footwork. Still dead weight.
+1531	Right. One last thing... who the hell are you?
+1532	Scrap's piling up.
+1533	This is almost... therapeutic.
+1534	~sl:0:2.14~Not much for small talk, huh, Captain?~sl:0.57:1.61~I'm sure you'll figure things out.~sl:0.37~Reach the next uplink chamber and we'll talk more later.
+1535	Time's up.
+1536	Eat lead, shitlord.
+1537	Boo-yah! Those DominiCorp bastards didn't stand a chance!
+1538	Room clear. Who's next?
+1539	In simpler terms, Jack... I'm sending you back to the f...
+1540	One step closer...
+1541	Cross the bridge ahead to reach the residential district. Be careful, Hoffman, I'm detecting significant hostile activity in the area.
+1542	~sl:0:1.25~Cross the Slums.~sl:0.16:1.55~DominiCorp avoids the area,~sl:0:2.28~but it's a warzone with scavengers.~sl:0.2~They'll gut you for parts. Expect ultra violence.
+1543	Core Six structural integrity heavily compromised.
+1544	But with experimental compounds and advanced data processing, they're moving closer toward true precognition.
+1545	Hoffman! Do you read me Hoffman? Jack, come in! Hoffman!
+1546	Home, sweet hellhole.
+1547	Let's pick up where we left off.
+1548	Just a flesh wound.
+1549	One less cog in the machine.
+1550	Don't mind if I do!
+1551	Try phasing past this.
+1552	Ready for action.
+1554	but I doubt you're in the mood for a physics lecture.
+1555	No shit. Thanks for the tactical analysis, who the hell are you?
+1556	Down goes Big Ugly.
+1557	This should come in handy!
+1558	Looks like I'm flying solo. Something's off... Feels the same, but... different.
+1559	Back in business!
+1560	Taking damage accelerates the drain. If it empties, you reset to the last chamber.
+1561	Later, Captain. All in good time. Focus on reaching the next uplink chamber.
+1562	Hoffman, quick, you need to disable each of crystalline quantum enfoldment precognition termini.
+1563	Nice! Fully loaded!
+1564	Fuck you, bootlickers!
+1565	The big glowing crystals. By damaging them, you should shift their alignment to our quantumly tethered timeline.
+1566	Shit... So this what DominiCorp have been working on...
+1567	Cleanup complete!
+1568	If it bleeds, it can die.
+1569	Play dead.
+1570	As I was saying, Captain...
+1571	Let the good times roll.
+1572	Guess this wasn't your timeline, punk.
+1573	Think fast. Shoot faster.
+1574	System stabilization successful. All is well.
+1575	Requesting evac at Sector Zero-Six-delta! Repeat, requesting evac.
+1576	Nice! The tank was running real low.
+1577	The O-Log mainframe, where all this data is processed, is heavily fortified.
+1578	These guys, again... I thought I purged them from the gene pool.
+1579	How's it looking down there, Captain?
+1580	Seems to be the last of them, let's move.
+1581	~sl:0:3.23~They were outnumbered, outmaneuvered and outgunned.~sl:0.25~Congratulations, Captain Hoffman. DominiCorp is vanquished... for now.
+1582	Tell your HR about this!
+1583	~sl:0:1.76~Sorry for boring you, Captain.~sl:0.42~I can see you're a man of action not words...
+1584	What you are waiting for Hoffman? Get moving.
+1585	Good news? Enemies drop Chrono Shards. They refill your Chrono tank.
+1586	Path blocked up ahead, thanks again for nothing, I guess.
+1587	Looks like my scanners are back online.
+1588	That's why it's imperative we annihilate this technology in its infancy.
+1589	Bad dog, bad.
+1590	~sl:0:3.3~I'd explain the mechanics of relative state formation,~sl:0~multi-dimensional wavefunction collapse, and quantum decoherence,
+1591	Playtime is over, fuckers.
+1592	Gigatropolis forty-four; where dreams go to be data mined.
+1593	Recommendation: immediate amputation.
+1594	I'm on it!
+1595	Nothing says 'freedom' like nine hundreds rounds per minute.
+1596	I'm having the time of my life!
+1597	There's a massive temporal anomaly beyond the sight of my scanners at the core of the Data Vault. Proceed with extreme caution.
+1598	Boom. No body, no problem.
+1599	Got it. Anything else?
+1600	Barely broke a sweat, doc. But seriously, what should I call you?
+1601	I'm a one-man army.
+1602	It's good to hear your voices. I thought...
+1603	Where did you come from?
+1604	Big. Slow. Dumb as hell.
+1605	I was running on empty!
+1606	Central processing core: damage level critical, alerting all available units.
+1607	Yeah, you're right.
+1608	You just got Jacked Hoff... man.
+1609	~sl:0:2.79~Your mission: reach DominiCorp's Data Vaults~sl:0:3.42~and destroy them before they perfect their precognition tech.~sl:0.35~This is the tech that killed your squad.
+1610	Well, not exactly. It's... complicated.
+1611	Now where was I? Ah, yes...
+1612	The future's lookin' brighter already.
+1613	Stay dead, you shifty son of a bitch.
+1614	Locked and loaded.
+1615	Warning: catastrophic injuries detected.
+1616	No armour, no brains, no chance.
+1617	Assault Rifle! Don't mind if I do.
+1618	I got you, Commander. This mission is critical.
+1619	DominiCorp... I'm one step ahead of you this time.
+1620	You patrol. I purge.
+1621	Another pawn bites the dust.
+1622	Efficiency's a hell of a drug.
+1623	~sl:0:2.48~Time travel's not without its limitations.~sl:0.39~Outside uplink chambers, your life force drains over time.
+1624	Fucker came outta nowhere.
+1625	Shoot first. Question... never.
+1626	Metal on the outside, rot inside.
+1627	This is fed into their universal algorithm to tailor pharmaceuticals and propaganda to citizens in real-time.
+1628	Leaving so soon, motherfuckers? Next time bring a bigger army!
+1629	I don't need a plan... I've got bullets.
+1630	Jack!
+1631	Well done, Captain. I knew you had it in you.
+1633	Hey, junkie freak; try dodging this!
+1634	Die, watch dog!
+1635	Stay still, fuck head!
+1636	~sl:0:1.22~Broadcasting on all channels,~sl:0~this is Captain Jack Hoffman requesting immediate support!
+1637	All that tech; still soft as shit.
+1638	~sl:0:3.11~Damn, looks like Merc got taken out.~sl:0.23:1.85~Sick fucks even wasted Cooper.~sl:0.95~Rest easy, boy... You were a good dog.
+1639	Alert: Core Three destroyed. Data Vault synchronisation failing.
+1640	I don't do warning shots.
+1641	As for when... you're in 2055. A critical juncture in the timeline.
+1642	Okay, given the current circumstances, I think I'm going to go with your plan.
+1643	Note to self: less dying.
+1644	You ran at me with a pipe. Bold.
+1645	Let's call that "population control".
+1646	What the fuck are you talking about?
+1647	Let's go, you mindless corpo fucks.
+1648	Back to the trash heap.
+1649	Gotcha, Houdini motherfucker!
+1650	Guess you blew it.
+1651	Hope your cooling system's up to date.

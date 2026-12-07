@@ -1,0 +1,184 @@
+# GTA6 VIET HOA | phan final_p0763 | 180 dong | id 431459-431638
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 180 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0763_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+431459	By Leonard Wright~n~~n~Buddy Krever? More like Enemy Krever! The Libturd trying to take over Ambrosia has been caught red-handed.~n~~n~At a recent rally Erin Henshaw, the rightful leader of the town, revealed that Krever is secretly a communist. Naturally, many had questions and demanded more "solid proof," so we at CYNIC set out to bring you just that.~n~~n~Fortunately, as Henshaw has supporters all over Ambrosia, it was easy for us to find help. We approached Mama Bean's Coffee Shop, known Henshaw fans, and implemented our plan. If Krever came in for a coffee, the good people of Mama Bean's would retrieve his cup and send it to us.~n~~n~Proving how predictable and unworthy of elected office he is, Krever stopped by Mama Bean's for a coffee less than 24 hours later. Everything ran smoothly and we were able to harness his DNA. And, just as Henshaw predicted, the results came back showing communist blood in his system: Buddy Krever is 2% Cuban.~n~~n~"I even saw him sharing his cup with his wife," claims one of the baristas. "Goddamn Commie."
+431460	Match Body Color
+431461	Relax, he got the message.
+431462	It's official yall, these supercar WWs think they OWN this place. One of yall needs to set em right.
+431463	@Wolf_is_in_Charge
+431464	What snake?
+431465	Find 3 collectible cards in all 5 counties.
+431466	Take Cal fishing to help him clear his head after Donnie's death.
+431467	Bike Rentals
+431468	Bobcat Key Carcass
+431469	Paid Abe's fee, Sandy.
+431470	@BlowOutTerri
+431471	Abandoned Mine
+431472	[dog barks]
+431473	An abandoned warehouse in Watson Bay used by La Polilla Negra to store their shipments of cocaine. Drugs are kept on site.
+431474	~1b~ You have animals to sell here
+431475	@That_cousin_JOJO
+431476	Leave the ~o~hair salon~s~
+431477	The Animal Crackers off-road enthusiasts regularly meet by this bar for illegal cross-country races.
+431478	Glamis Hotel
+431479	A local said bodies keep turning up by this apartment building and ~b~San4San~b~ are rumored to be involved.
+431480	By Tom Alvarez~n~~n~The No Flushers movement has filed a planning application to create a safe space where men and women can defecate without fear. The group believes that human waste is being harvested for DNA by a cabal of top-ranking government officials and business leaders, led by tech titan Andrew Node.~n~~n~The so-called 'Stool Sanctuary' will have off-grid septic tanks and a sewage furnace for secure waste disposal. The move comes on the heels of No Flushers applying for religious status as an organization, meaning the sanctuary will be tax exempt as a place of worship. The proposed location is a disused canning factory near Watson Bay in south Leonida. A local fisherman remarked: "If this gets the go ahead, they'll have done the impossible and turned our town into an even bigger sh*thole."
+431481	@ElectricFang
+431482	Score points on the motocross track by pulling off stunts and air time.
+431483	really can't use nos on a turn? like ever?
+431484	Remember that Italian couple from the rusty anchor? If they try to talk to you or ask about us don't tell them shit, ok?
+431485	~b~Tip:~b~ Rob banks ~BLIP_STYLE_STORE_FINANCE_BANK~ and other targets with your partner for a greater chance of success.
+431486	~b~Tip:~b~ Use ~b~combat focus ~INPUT_SPECIAL_ABILITY~~b~ while aiming a firearm to slow time and highlight vulnerable areas.
+431487	Customers worry Fleeca not fit to bank with after spate of robberies
+431488	Cops will recognize you faster in areas with heat if you haven't changed your appearance ~BLIP_STYLE_HEAT_APPEARANCE~ and clothing ~BLIP_STYLE_HEAT_OUTFIT~
+431489	Know what, just come by the shop.
+431490	The Phone Spot
+431491	NW 12th St - B
+431492	Hold ~INPUT_VEH_OAR_DRIVEN_BOAT_ACCELERATE~ to paddle.~n~Repeatedly tap ~INPUT_VEH_OAR_DRIVEN_BOAT_SPRINT~ to speed up.
+431493	[door slams]
+431494	Cool, heading over Ajax. Rainaaaaaa!!!
+431495	B.A.M~n~BACKYARD AMERICAN MANIA~n~~n~CHRISSY DEANGELO
+431496	Max Brightness
+431497	Lowrider
+431498	South Vice-Dale County Overpass
+431499	@XxStunnaA
+431500	[knocking on door, opens]
+431501	ShoreFront Ambrosia
+431502	Kelly County Tip Line
+431503	Novelty Mask
+431504	[bottles clinking]
+431505	Dino Golf Challenge
+431506	Fix the leaky roof
+431507	@hammerhal
+431508	Permit Causeway
+431509	The American crocodile is the largest reptile in Leonida. More comfortable in salt water than an alligator, it can be most commonly sighted in tropical regions and should be engaged from a safe distance.
+431510	Peggy's House
+431511	The Ocean Beach branch of Fleeca was highlighted by Yasmani as a suitable target.
+431512	@_allofthis_
+431513	That better mean you're on your way.
+431514	San Malo Bay
+431515	Chariot to Valhalla
+431516	Mouth with tongue out
+431517	@AppleFlynn
+431518	Did you just fall off the freeway??????
+431519	Everything is ready to take on the coast guard and Olaf. Talk to Vinny.
+431520	Save Found Eyewear?
+431521	If the Clothes Fit
+431522	@wiliam.peterson12582
+431523	@CarltonEvans
+431524	see?
+431525	Harold Toye
+431526	Unusual Maibatsu Caddy with a vivid, patriotic finish. Found parked by a flea market in Ambrosia.
+431527	Land the jump using a ~b~Declasse Burrito~b~
+431528	Poop with eyes and smile
+431529	Emerald Springs
+431530	@New_TEAM_DEMO(_ph)
+431531	@CoolKatz555
+431532	Atlantic Goliath Grouper
+431533	@BrainyGeorge4389
+431534	Cost
+431535	255~n~~n~The giant stone woman advances on you, eyes flaming red and smoke pluming from her flaming nostrils. You know if you stare at her, you will also be turned to stone. But she is naked from the waist up and really hot though. It truly is a no brainer.~n~~n~Do you:~n~Turn away~n~Turn to 314~n~Look those breasts right in the nipple~n~Turn to 266
+431536	DROPPED YOUR PHONE
+431537	@overlyfrenchx
+431538	Kidnap the safe expert and deliver her to Raul.
+431539	Search and destroy the ~COLOR_MISSION_SIDE~synthetics lab~s~
+431540	Seashark Azure
+431541	By Hana Walker~n~~n~Following the police raid on San4San's stronghold in Rockridge, Mayor Donny Profanaldi has put Vice City criminals on notice while announcing an urban renewal program named "Operation Clean Slate".~n~~n~"The dealers, robbers and murderers just want us to accept their behavior as the norm, but it isn't," he told reporters. "My promise to you now is that the days of these monsters walking our streets with impunity are over."~n~~n~Profanaldi admitted that he had been accused of his fair share of misdemeanors since he took office as mayor, yet still walks the streets. "But the fact that all the cases of fraud and bribery were dropped after witnesses withdrew their testimonies or went missing proves that the system can work."
+431542	@RickyHenn74832
+431543	Manatee
+431544	@BeautheBachelore
+431545	Using Explosives
+431546	Rap legend Madd Dogg set to take hip-hop yachts to the next level
+431547	Nice, keep em coming
+431548	Dock Coal Company Dirt Pile
+431549	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~The Pelican Valley Observation Tower is a 69-foot-high viewing deck built in 1965. From its central observation platform, visitors are gifted with stunning 360-degree views of the Mariana County Sheriff's Office and vibrant vistas of the Pelican Valley Visitor Center. They report also being able to see the Grassrivers and Pelican Valley itself. According to the most recent Leonida State Census, this tower is the people's favorite poured reinforced concrete federal structure in the county.
+431550	A special purple card featuring Jemila, one of the dancers at the Jack of Hearts.
+431551	Talk to a ~o~bartender~s~
+431552	Buy a Necklace
+431553	 Brew Coffee (~2$~)
+431554	Here. Where you at?
+431555	And 2 here. Have fun ~BLIP_EMOJI_FACE_KISS~
+431556	LADIES WE WANT YOU!~n~It's a Bad Bitch takeover at Trigger Happy! If you think that women can't be gun-stockpiling, bullet-hoarding heroes of the domestic arms trade, think again. We're here to tell you the quarterly report of your local armaments manufacturer is a feminist issue.~n~~n~To our girlboss readers, we say: be bold, be brave, be good for business! Here's the Trigger Happy Truth: Your secret weapon is actually a weapon. Your magic bullet is actually a bullet. You can stick to your guns when they're actually guns. Your best shot is to actually shoot someone. And always remember: a woman without a gun is like a fish without a gun. We want to sell them both guns.
+431557	Hey Vogel. I just got some decent game. Is your outfit up and running yet?
+431558	Although I had a piece, it wasn't loaded; however, I did have a big mouth and several hours of acting lessons at the Willis Performing Arts Center under my belt. Here we go again, I told myself, sweat beading my forehead as I walked through the door. But life has a funny way of panning out. You have a destination in mind; you end up somewhere else entirely. You think you're easing yourself back into the shallow end, and then the Liberty City riptide gets you firmly by the balls.~n~~n~The store I'd picked was under the protection of none other than Giovanni Ancelotti, notorious Liberty City don, and he didn't take too kindly to me trying to rob it — but my story as a recently released ex-con trying to integrate back into civilian life moved him. A compelling choice was given to me: accept either his offer of employment at the store, or the blast of the sawed-off parked halfway down my throat. Suddenly, I was working for the fifth most powerful crime family in Liberty City. And I wasn't just stacking shelves, either. During an attempted robbery that occurred the very next day (there must have been something about the storefront), I got shot whilst my co-worker overpowered the would-be thief. Old Man Ancelotti was thrilled.~n~~n~"If you'd take a bullet for our stock, you'd take a bullet for my daughter," he declared, and immediately promoted me to her protection detail. This ruffled some feathers, but on reflection,
+431559	We need the asset, dodo. Do not fail me. Get back to your mission.
+431560	Raul has called in a favor from Brian. Meet him at Skeeters and collect the hardware.
+431561	Boone Speedway Trial
+431562	Close Relationship...
+431563	Told you about these shades. We look like a pair of old dykes. And don't call me grandma
+431564	Collectibles Sold
+431565	IAN HARRIS~n~~n~VICE CITY CLUB DE FÚTBOL~n~GP | 102~n~G | 33~n~A | 14~n~SHT | 63~n~~n~F 4~n~OFFICIAL PARTNERS OF ASS | STAKS
+431566	Pick up Shayna?
+431567	Black and white boldness with extra depth.
+431568	Impounded Stash Bag Value Recovered
+431569	Maximum of ~1~ active sticky bombs
+431570	Open the map using the Pause menu ~INPUT_FRONTEND_PAUSE~ then press ~INPUT_MAP_MENU_ACCEPT~ to set a destination ~BLIP_STYLE_WAYPOINT~~n~~n~You can also set a destination while using ~b~quick navigation~b~ by holding ~INPUT_REVEAL_HUD~ and pressing ~INPUT_PING_SP~ on an in-world marker.~n~~n~~b~Tip:~b~ You can only set one destination at a time, but can add multiple markers to the map to help remember useful locations.
+431571	@CluckinBell
+431572	Robusta Coffee House
+431573	GALLERY (~1~/~2~)
+431574	+ Cheat (~1~)
+431575	@ImSeuregi
+431576	Certain ATMS ~BLIP_STYLE_TOWABLE_ATM~ can be ripped out of the wall by a vehicle with a winch, so the marked bills inside can be stolen.~n~~n~After you rip it out, drag it around to break it open. When the cash cassettes come out, you'll need to break them open too.~n~~n~~b~Tip:~b~ You can install a winch on suitable vehicles at a mod shop ~BLIP_STYLE_STORE_MOD_CAR~
+431577	Wokester
+431578	Can't say for sure. Might not wanna make any moves til we have to.
+431579	Sunken Passenger Jet
+431580	You still in the store?
+431581	OK sorry that got weird. Not sure what happened. I'll tell you about it later.
+431582	Ok cool. Just wanted seee how you were doing.
+431583	@OwenDemHoes
+431584	SHT
+431585	[engines revving]
+431586	The key cloner is a third-party phone plugin that allows you to break into keyless vehicles ~BLIP_STYLE_VEH_STAT_KEYLESS_OFF~ without tripping any ~b~alarms~b~.~n~~n~Approach a keyless vehicle and press ~INPUT_ENTER~ to break in then choose the key cloner.~n~~n~~b~Tip:~b~ The key cloner will also start the engine without needing to hotwire the vehicle.
+431587	Kordell wants to introduce you to some people.
+431588	Quayside outdoor bar serving beer, cocktails, and other drinks.
+431589	Sooo turns out we've maxed out on our savings!!!! 2 mil
+431590	BREAKING NEWS: Shipping boss targeted in helicopter high-rise attack
+431591	Yeah, Staying out for a bit. Night!
+431592	@LeonidaJacksonEngineering
+431593	Sorry, got cut off there. Anyway, the truck's pretty much totaled.
+431594	Sign in to XBOX network to access the Store.
+431595	[oil dripping]
+431596	Investigate Room
+431597	Panos Plaza
+431598	Pull Out Chest
+431599	Got another big one here.
+431600	@megamundotv
+431601	You've done very well, Lucia. I'd like to entrust you with something incredibly high profile, but you need to see something first. Come back to the Warehouse. It's time to bring you deep into the fold, my little Whisper.
+431602	Look for places to perform stunt jumps around Leonida. These include ramps, construction sites, and more. Track how many you've completed in the ~b~Progress~b~ menu.~n~~n~While jumping, use ~INPUT_VEH_MOVE_LR~ to control your vehicle in the air. Use ~INPUT_VEH_SLOWMO_UD~ to change the speed of the cinematic camera, or press ~INPUT_STUNT_JUMP_CANCEL_CINEMATIC_CAMERA~ to exit it.~n~~n~~b~Tip:~b~ Each stunt jump has a unique challenge to complete. View the challenge in the map after the jump is discovered.
+431603	the squad members
+431604	Sallow Springs Dr
+431605	@FreakOliver536
+431606	@LomBikeCrew
+431607	Wyman's Mamba GT
+431608	Land the jump using a ~b~convertible~b~ with the ~b~roof down~b~
+431609	PLAY/PAUSE
+431610	Dried puke I HOPE. Donnie took the boat out last night and Brian needs it prepped like right now
+431611	Stage Light
+431612	This / That - Waning Sands
+431613	Came out for a jog.
+431614	The Jack of Hearts
+431615	You can always tell who played grab ball behind the bleachers with his high school football coach.
+431616	Focus Overpowers
+431617	Full Challenge Completed
+431618	@siltherinstello
+431619	@Sprunk
+431620	The Belgian Malinois is a well-muscled, short-haired sheepdog, and is often employed by militaries worldwide thanks to its athleticism and intelligence.
+431621	Messages~n~PantymanPete09~n~~n~R they wet? R they musky? Wet n musky ?? panties in my face~n~I just sent you $15.00 tip~n~~n~their so dirty I don't even think they can ever be washed...~n~~n~Oh my gfuckig god panties face panties face~n~I just sent you $20.00 tip~n~~n~so I'll probably just have to throw them in the trash... x~n~~n~NOOOO~n~I just sent you $25.00 tip~n~Did u mail panties?
+431622	Hey Duval, you still alive and out of prison?
+431623	Declasse Akane
+431624	You can't cast out when standing too high above water.
+431625	Leroy Rook
+431626	@thic_beckii
+431627	Joyeria Empeños
+431628	@CuntryBoiLuvr
+431629	Grassrivers Cafe & Deli
+431630	Harborside Ave
+431631	Dunk will pay what little he can for any ~b~stolen goods~b~ dropped off at his trailer.
+431632	Back at the place, gonna crash. Nite.
+431633	Binnacle St
+431634	Alderney Joe's
+431635	Rent (~1$~)
+431636	Billy's crew are waiting at the mud club. He's planned a big job and is ready to move.
+431637	+ ~1~ Meteorites ~BLIP_STYLE_COLLECT_KENTON_TRSR~
+431638	Critical Damage

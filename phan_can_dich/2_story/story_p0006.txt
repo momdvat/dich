@@ -1,0 +1,353 @@
+# GTA6 VIET HOA | phan story_p0006 | 349 dong | id 3309-3702
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 349 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0006_ban_dich.tsv
+# --- nhom 0xf950259a96ae24d6 ---
+3309	~sl:0:1.57~You're lucky to have me out here.~sl:0.12:3.25~W-women are better bike cops than men.~sl:0.07:1.55~I've seen what happens to an officer~sl:0:2.27~when he accidentally sits on his testicles.~sl:0.07~Not pretty.
+3310	Yup. Copy as well.
+3311	Last chance before things get bad for you. Leave!
+3312	Might need to get rid of this one.
+3315	I'm out! Reloading, reloading!
+3316	You need us? What's going on?
+3317	Watch out, they're armed!
+3318	I'm done with you. But I'm sure I'll be seeing you again.
+3319	Fuck you guys! Where the hell's that backup?
+3321	Perp's got a stun-gun!
+3322	Do as you're told or find out what happens...
+3323	Can't you see I'm on duty? Very important stuff here...
+3324	Hey, hey! Do not run!
+3325	After that little stunt, you're never driving again... let's go!
+3326	Mm, uh-uh...
+3327	That's it, I'm done with you, scumbag! You're coming with me!
+3328	Stupid little lowlife, where are you?
+3330	It's fine, I'm fine!
+3331	Hey... you guys aren't causing problems are you?
+3332	Dispatch! Suspect's fleeing on foot!
+3333	One of you wanna fill me on the situation here? What's going on?
+3334	We got enough on our plate, okay? Just move along!
+3335	No way! No way!
+3336	Gah... the hell?
+3337	These rubberneckers make me sick.
+3338	Ugh, scumbag...
+3339	Scumbag!
+3340	Hey! We don't tolerate crap like that here!
+3341	Hey, stop, stop!
+3343	Woah, what?
+3345	Hey, stay in cover!
+3346	Turn around and look at me.
+3347	I'm over this. We'll be watching though.
+3348	Dispatch, I might be looking at our perp right now...
+3349	You think that's funny? Because it isn't!
+3350	Just pin her down!
+3351	Hey! Hands off of him!
+3352	Look everywhere! Find this scumbag!
+3354	No, I got it. Confirmed, that's our perp! Moving on him now!
+3356	Ugh... Gah, fuck, I can't believe... some scumbag finally got me.
+3357	Oh you're gonna pay for that!
+3358	Yup, those are our perps. Moving in.
+3359	This is the thanks I get, huh?
+3361	Alright, you need to get out...
+3362	That's enough! Just put your hands up, you're done!
+3363	Think I might have something here, stand by...
+3364	Again!
+3365	Well, someone's gotta clean up these streets...
+3367	Hey! Officer down over here!
+3368	I'm going for the tires!
+3369	Whoa, whoa, whoa, whoa, hey! Hey!
+3370	Pff, junky losers...
+3371	Ignoring me is illegal, you know!
+3372	Oh God... shit!
+3374	Do not point that gun!
+3375	Yup, confirmed.
+3377	Would somebody help me already, shit!
+3378	Argh, crap... I'm hit! Shots fired!
+3379	Agh, God! I'm hit!
+3380	Woah, hey, turn that around and leave!
+3381	You're out of options... nowhere to go!
+3382	Do not resist! Do not resist!
+3383	Stun-gun! Use the stun-gun!
+3385	Bunch of degenerates...
+3386	Urgh... Gah...
+3388	Oh, you're not gonna talk? Seems pretty guilty to me...
+3389	Show these leeches how we handle threats to our city.
+3390	Gimme those hands, right now!
+3391	You need to move along.
+3392	Yeah, affirmative!
+3393	Hey! I'm a cop! You're done!
+3394	Just so you know, around here, silence is an admission of guilt. You know that, right?
+3395	Let's clear the area, people!
+3396	One sec... I am in the middle of important police work.
+3397	Police! You scumbags look guilty to me!
+3398	Hey! You need to get down!
+3399	You need to cut that out and leave!
+3401	They a distraction or a problem?
+3402	Yeah, I guess that's true...
+3403	Fuck, I can't get to 'em!
+3404	Push in, let's go.
+3405	You better watch your mouth.
+3406	~sl:1.44:0.99~Crap.
+3407	Wait, hold on... dispatch, I really think that's our perp...
+3408	Enjoy freedom while you can. Won't last long.
+3409	Listen, I'll let you walk away! I don't even care that you're scum!
+3410	Yeah. Whatever.
+3412	Dispatch... this perp's on meth or something, I can't keep up... I'm done...
+3413	Hey! You are obstructing an officer! Move!
+3414	Can I get a little backup over here?
+3415	Stop! That's an order!
+3416	Everyone needs to move! C'mon!
+3417	Stop the nonsense or you're gonna get the stun-gun!
+3418	Ugh, God!
+3419	Oh nice.
+3420	Oh God, what?
+3421	Negative, negative!
+3423	Dispatch! Some lowlife just c-commandeered my vehicle!
+3424	C'mon! You can't kill us! We're cops!
+3425	What're you doing? Find cover!
+3426	Don't be an idiot! You can't kill a cop! You can't!
+3427	If you don't clear outta here, we're gonna have a problem.
+3428	Did I not make myself clear? We don't tolerate loiterers here...
+3429	Agh, I'm a cop, you can't touch me!
+3430	I'm stuck taking fire here!
+3431	You have to do what we say, that's how this works.
+3432	Dispatch, these scumbags are long gone, can we call it?
+3433	Gun on the ground, now!
+3434	Say whatever you want, won't change who has the power here...
+3436	Ah! Taking fire! I can't see the shooter!
+3437	That's her, that's her! Moving in!
+3439	Yeah? What is it this time?
+3440	Wait, wait, scratch that. This is our perp, I know it!
+3441	Scratch that dispatch, not our perp...
+3442	Stay covered!
+3443	Listen lady, you leave the area or I have to deal with you.
+3444	Hey, cut it out!
+3446	Fuck! Officer down! We have an officer down!
+3447	Yeah. I know.
+3448	What's goin' on...
+3449	Crap... we got a runner, dispatch!
+3450	Put the gun away. We don't allow that kind of nonsense here.
+3451	Move again and you are dead!
+3452	Ah, argh! I'm hit! Agh! It's not lookin' good!
+3453	Can't wait to do this one... Gonna get rid of this scumbag.
+3454	Gah, what the... I'm wounded!
+3455	Here they come, here they come!
+3456	Whoa, whoa, whoa, whoa, no! Turn that around right now!
+3457	No perp in sight.
+3458	Alright... now don't you dare move again!
+3459	Taking fire... I'm pinned down!
+3460	Hey! You need to get outta here!
+3461	FD is outta here.
+3462	Find some cover, now!
+3463	Which one of you lost our perp, huh?
+3464	Don't get any ideas, can't be getting all friendly with the scumbags.
+3465	We're pinned down over here!
+3466	What... the... hell?
+3467	I lost sight in there!
+3468	Hey, you leave her alone!
+3469	What's that stupid mask about, huh?
+3470	Hey, you want me to break that thing? Stop filming and leave!
+3471	We need to fall back!
+3472	You need to step out of the vehicle!
+3473	~sl:0:2.27~Y'all need to be ready for the farmers' market.~sl:0.12:2.35~It's basically an invitation for lowlifes,~sl:0:2.6~loiterers, and deadbeats to roll into town.~sl:0:1.42~I think they should be banned.~sl:0.07~Farmers disgust me.
+3476	~sl:0:4.26~I love that we don't have to do any of that “probable cause” nonsense.~sl:0.17:4.13~Don't have to pretend like I smelled marijuana to bust a perp's face open.~sl:0:1.72~We just get to do our jobs.~sl:0.51~Getting rid of problems.
+3477	Police! Put the gun down!
+3478	Shit, gotta delete some texts...
+3479	W-wait, huh?
+3480	Give me some space!
+3481	Not a clue...
+3482	Hey, no, stop right there!
+3483	I think we figured things out here. Just act right.
+3484	Just stay calm... don't be as stupid as I know you are...
+3486	Those are the ones I was talking about...
+3487	Woah... step away from the corpse!
+3488	~sl:2.52~Stop, or I... I'll shoot you in the head!
+3489	Get off that stupid scooter!
+3490	Weapon!
+3491	Hey! Dumb move, scumbag! Hands up!
+3492	Uh-uh, you aren't going anywhere! You're gonna find out what happens to scumbags here.
+3493	Hands! Show me hands!
+3494	We've got shots fired!
+3495	Hey! Break it up!
+3496	Can't have that out here. We consider that a threat. Put it away.
+3497	~sl:0:3.57~I'm hoping one of the residents work at the FIB and notice my good work.~sl:0:3.67~That's the dream: clearing out lowlifes at a federal level.~sl:0.09:2.17~I'd make a great interrogator.~sl:0.29~You've seen what I can do with some pliers.
+3498	Police! Drop your gun!
+3499	Police! What do you think you're doing?
+3500	Just move along, this doesn't concern you!
+3501	You ready to handle this? 'Cause I'm always ready.
+3502	Alright, not bad.
+3503	Ugh! Anyway...
+3504	Probably one of those Gellhorn degenerates. They make me sick...
+3505	I hit her... she's wounded!
+3506	Come out now or we deal with you our way!
+3507	We're stuck here... taking fire!
+3508	This is your last chance... drop the gun!
+3509	Oh. Nice.
+3510	Get aggressive! Move up!
+3512	Scumbag's hurting!
+3513	Hey! You just assaulted an officer!
+3514	Any movement, you shoot, got it?
+3515	Woah, hey!
+3516	Keep those hands visible...
+3517	Yeah, that's right, buddy. Capri PD. Why don't you and I have a little chit-chat?
+3518	Yikes...
+3520	Just leave!
+3524	Turn around, right now!
+3525	Don't be difficult, just comply.
+3526	Comply! Drop it!
+3527	Hey there... what seems to be going on here?
+3528	Are you gonna be an issue for me?
+3530	Hey! You can't be over there, leave now!
+3531	Hey, hey! Watch those civilians!
+3532	You scumbag!
+3534	~sl:0:3.87~We see any homeless out here, I say we just throw 'em in the ocean.~sl:0.06:1.61~Don't wanna put 'em in jail, they...~sl:0.3:2~Th-they doesn't deserve a roof over their head.~sl:0~They made their choices.
+3535	You're outta options! Time to surrender!
+3536	Hey there mister... wanna tell me what's going on here, today?
+3537	Stop, now!
+3538	Grenade!
+3539	Oh, well fuck you!
+3540	Ugh, what? I'm protecting the city.
+3541	Well... we lost 'em, dispatch!
+3542	What the hell were we doing again?
+3543	Suspect is on a boat!
+3544	If this scumbag pops up? Stun-gun to the temple. It's supposed to cook their brain.
+3545	Hope this was as fun for you as it was for me!  I'm watching you!
+3546	Perp's got a car!
+3547	Alright. Fine. Now get out of here before I change my mind...
+3548	Oh God, oh God, oh God, oh God...
+3550	Don't call me again unless it's an emergency.
+3553	Dispatch, got some kinda freak acting crazy over here... could be our perp. I'll check it out.
+3554	Oh man... blood went everywhere!
+3555	Alright, we'll pause this for now. Don't worry, I'll remember where we left off.
+3556	Alright, I'll let you walk. We're not done with you though.
+3557	Show me those hands! Do not move!
+3558	Fire just pulled up.
+3559	Hey! Found you, idiot!
+3560	There! Landed a shot!
+3561	Just trying to keep this place safe...
+3562	Ugh, yeah.
+3563	You think you scare me? No! I'm just busy right now!
+3564	I said stop! That means you have to stop.
+3565	Don't you dare die... I've got you!
+3566	Last chance before I deal with you... leave. Now!
+3567	Woah, what... you can't be here! Leave, now!
+3569	You're gonna get the stun-gun!
+3570	~sl:0:2.71~You get a lot of perps getting erections when you tackle them?~sl:0.72:3.04~That's how I know all these lowlifes are perverts and deviants,~sl:0:2.5~half of them have erections after I stun gun them.~sl:0.78~Need to be removed from society.
+3571	You need to shut up now.
+3572	Alright, I'm gonna take you in and we're gonna talk, okay?
+3573	Scumbags can't control themselves...
+3574	Y-yeah, I don't care.
+3575	Dispatch, I'm seeing the same thing... might be our perp...
+3576	I'm hit! Shots fired... I'm hit!
+3577	Hey! We told you you can't be here! Now you're gonna find out what happens. Let's go.
+3578	Over there, over there!
+3579	Okay, you can go play hero now...
+3580	Ah... Dispatch, I lost visual. Gonna keep looking.
+3581	Yeah... Anyway, what were you saying?
+3583	Focus up, we're close... I know it.
+3585	Ugh, hold on. Could be a resident in need.
+3586	Um. What?
+3587	Whichever one of you comes out first might make it!
+3588	Just get his hands!
+3589	She's losing steam, stay on her!
+3591	We find anything? I wanna get some work done here.
+3592	That was an assault on an officer!
+3593	~sl:0:2.41~We should grab a coffee later. On me.~sl:0.09:2.09~I get free coffee wherever I go around here.~sl:0.07:2.64~All the owners know I'll get rid of any problems they have.~sl:0~Loiterers, customers, employees that say they didn't get paid...
+3594	Some people don't deserve rights.
+3595	You need to stand down!
+3596	Whoa! Are you really harassing a police officer?
+3597	Unload!
+3598	Stop running or I will shoot you!
+3599	Okay, scumbag, do I have to deal with you?
+3600	Dispatch, think I got eyes on our perp.
+3601	Yeah, sure, it's my job.
+3602	Alright, I have better things to do. But we're watching you.
+3603	We got a knife!
+3604	Verbally assaulting a peace officer? How bad do you want this to go?
+3608	Hey do it, right now!
+3609	I'm pinned down over here, dispatch!
+3610	Ah... urgh... crap!
+3611	Got you, got you!
+3612	Dispatch, I'm lookin' at a vehicle that might match our description...
+3613	That's right, scumbag! Don't test me!
+3614	'Scuse me, miss? Any chance you can help me figure out what's going on here?
+3615	I say we keep an eye on that one...
+3616	EMS just headed out.
+3617	Hey! I need you out!
+3618	Uh-huh... Fuck! Do I need to drag you out here in cuffs?
+3619	Crap, crap, crap! Oh fuck!
+3620	Watch his hands, he's got something!
+3621	Ah, perp changed vehicles, perp changed vehicles!
+3622	What kinda crap are they on?
+3623	Everyone needs to clear out, right now.
+3624	Okay, good... just remain calm...
+3625	Sure, yeah.
+3626	Put down the weapon!
+3627	Sit down and think about what else I can do to you.
+3628	That's them! Let's take them down!
+3630	Perp's about to go down!
+3631	Just another day doing pest control.
+3632	Hey. How about you and me have a little chat?
+3633	That's unacceptable.
+3634	Hey, you keep pushing it and I'll have to deal with you.
+3635	Perp's coming out!
+3636	Drop it! Drop it now!
+3637	Confirmed, that's the suspect.
+3638	Don't get me started...
+3639	No, no, no, no, no, no, no...
+3640	Don't! I'm a protector!
+3641	Scumbag deadbeats...
+3642	We don't let degenerates get away...
+3643	Move up, c'mon!
+3644	I don't see her!
+3645	Ah fuck! Dispatch, we're pinned down under heavy fire!
+3646	Would you stop running?
+3647	Fuck! Lost visual!
+3648	Ugh, get these smug little lowlifes out of our city...
+3650	Give it up! Come out where we can see you... no funny business!
+3651	Yeah. Hi.
+3652	I lost him!
+3653	Fuck, fuck, fuck! Die, you scumbag!
+3654	Hey! Lose the attitude or I'll start giving you attitude.
+3655	Hands up! Keep 'em up!
+3656	That's enough! Just stop the vehicle!
+3657	This is what I get for being a good cop!
+3658	Get back, loser!
+3659	Hey! Stop filming! You're interfering with police business. We don't tolerate that.
+3660	Police! Stay where you are, no funny crap!
+3661	'Scuse me!
+3662	Are you hiding? What's going on here?
+3663	Let's just find this scumbag, get rid of them...
+3664	Uh, just stay right there... I-I'm gonna bring you in for a little conversation.
+3665	Woah, hey, no one said you could leave! I'm in charge here, and I say you're not going anywhere.
+3666	Ugh, these people...
+3668	Shit... Hey! Help me out, I'm taking fire!
+3669	Are we gonna have a problem?
+3670	Confirmed, that's our perp! Moving to arrest.
+3671	Wait, wait, wait, hold on... Something's going down.
+3673	Dispatch, remind me what I'm looking for here?
+3674	An officer's been struck!
+3675	Oh God, come on!
+3676	Hurry up and go! I don't wanna see you here again, understood?
+3677	Watch it... stay down!
+3678	Hey, shut your mouth!
+3679	Yeah, I have real work to do. But better believe I'm watching you...
+3680	I'm so screwed, shit...
+3681	Yeah? What is it?
+3682	I swear, these deadbeats... No reason to live...
+3683	Hey... cover me!
+3684	That was unnecessary.
+3685	Degenerate trash!
+3686	What the fuck? Argh...
+3687	~sl:0:1.76~I found this video online about how to~sl:0:2.52~disable the voltage limiter on our stun guns.~sl:0.45:2.19~All these junkies have stronger drugs.~sl:0.05:1.31~We need stronger equipment.~sl:0.35:2.77~Plus, I wanna see if I can make eyeballs sizzle.~sl:0.49~You know what I mean?
+3688	~sl:0:2.65~What's this I hear about you letting perps off with a warning?~sl:0:2.74~You're too soft on these dirtbags. You gotta break something.~sl:0:2.25~A car window, a phone, their arm.~sl:0.04~Man up and do the job.
+3689	Dispatch, we need backup!
+3690	Your friend OD or something? You look like junkies.
+3691	Hey, stayin' outta trouble?
+3692	Scratch that, dispatch.
+3693	Stop, or I'll have to deal with all of you!
+3694	Final warning... stop the vehicle!
+3695	Suspect's on a motorcycle!
+3697	Move on me, let's go...
+3698	I lost eyes!
+3699	Oh! Got a funny little scumbag, huh?
+3700	That's right... this is how it always goes for scumbags like you.
+3701	Hey... hey... over here!
+3702	Hey, you! Clear outta here!

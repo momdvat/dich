@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan final_p0044 | 350 dong | id 218145-218494
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0044_ban_dich.tsv
+# --- nhom 0x5633fd127e12243e ---
+218145	Perp's changing rides.
+218146	Hey, hey, suspect's got a shocker!
+218147	Now you just stay cool. I'm cool. Everything's cool. Just tryin' to talk to you someplace safe...
+218148	Put that weapon down, now...
+218149	344, that's a positive ID. Requesting backup!
+218150	Dammit, c'mon, stop running!
+218151	Damn! I lost visual!
+218152	We got another shooter!
+218153	Hey, you want a problem here? Knock it off.
+218154	Shit! Dispatch, someone jacked the truck!
+218155	Hey, no, no, hold up!
+218156	Ain't nowhere she can go!
+218157	Okay, now you stay right there!
+218158	344, lost our couple... Gonna keep looking though!
+218159	It's fine, don't do it again though.
+218160	Hey! We're getting robbed here!
+218161	I lost visual on 'em!
+218162	Shit! Lost 'em again, dispatch
+218163	Hey! They're down there!
+218164	Suspect's in a car now!
+218165	You need to cut that out and move along.
+218166	Nope, that ain't happening here! Get out!
+218167	Dispatch we got a traffic accident, nothing serious.
+218168	Dispatch, subject just fled on foot.
+218169	Put it down now!
+218170	Police! Listen to me, you need to come outside with your hands up!
+218171	Yeah! There they go! Spun 'em out!
+218172	Whatever, I don't care.
+218173	Keep it moving, keep it moving
+218174	I said enough. Not gonna tell you again.
+218175	Over there! That way!
+218176	Alright, let's set up a perimeter here!
+218177	Do not follow me unless you want some cuffs and a few less teeth in your mouth.
+218178	Y'all see anything strange happening around here?
+218179	Stop right now or I will shock you!
+218180	Why even hide? We know you're here! Come out!
+218181	Dispatch, this crime scene's bigger than we thought
+218182	Ma'am, I need you to clear this area and quickly.
+218183	Oh, okay, okay... I'm gonna leave, and this didn't happen, alright?
+218184	Stop running! You on speed or something?
+218185	Y'all need to get out here! You're only making it worse!
+218186	Port Gellhorn PD! Surrender now! Approach with your hands up!
+218187	Can you try to act like an adult?
+218188	I'll stop you myself if I have to!
+218189	Keep eyes on the exits!
+218190	Damn, dispatch, we got a serious wreck out here. It's a mess.
+218191	Stop! You can't be there!
+218192	You need to calm down and clear out, you got that?
+218193	She's around here somewhere...
+218194	He slipped me!
+218195	Dispatch, not our suspect. My bad.
+218196	Agh, PIT failed. My bad.
+218197	Kill the engine now!
+218198	I said stop the vehicle!
+218199	Dispatch, I'm done here. Fuck it...
+218200	Watson bay Police! Surrender and come out with your hands where we can see 'em!
+218201	Yep, that's a furry! Send everyone we got!
+218202	Confirming we got a furry vehicle here. Send backup now!
+218203	Don't you raise that gun!
+# --- nhom 0xf9ca3e584d643b12 ---
+218204	Unknown Location
+218205	Location Updated ~INPUT_MAP~
+218206	Location Added to Map ~INPUT_VEH_HANDBRAKE~
+218207	Location Added to Map ~INPUT_MAP~
+218208	Location Added to Map ~INPUT_FRONTEND_DELETE~
+# --- nhom 0xac6926ba1b019974 ---
+218209	C-c-c-c-cut it out!
+218210	Urgh, I'm gonna feel that in the morning...
+218211	Love it, keep doing your thing, I gotta run but we should definitely grab a coffee soon. You'll have to buy, but I promise very soon I'll be able to get you back!
+218212	No! No! No! Enough! I'm taking my business elsewhere!
+218213	No! I might look like a skid mark on the pants of society, but that doesn't mean you can treat me like shit!
+218214	Oh-oh-oh-oh-okay! I see! I get it now! You're trying to network! Well, let's jam!
+218215	What? Why? Come on!
+218216	Oww! W-w-why?
+218217	Hey, hot stuff! Wanna become partners? I mean, ugh, business partners...
+218218	Wait, sorry, what, did I miss something? Did I say something? I've had a bit to drink...
+218219	Whoa, okay, okay, okay, I like the vigor!
+218220	Baby, baby, baby, baby, wow, wow, wow, boing! Hubba-hubba-meow!
+218221	Yes! Keep this energy!
+218222	Hey, hey, hey! That is not how to make a sale!
+218223	What- where- how?
+# --- nhom 0x2fff09b49a77a760 ---
+218224	You can't visit Yasmani while the cops are nearby or in pursuit.
+218225	Yasmani has locked up due to a disturbance. Come back when things cool down.
+218226	You can't visit Yasmani while you're in combat.
+218227	Items left in your trunk can be sold to Yasmani ~1b~ if you're parked nearby.
+# --- nhom 0x4b0ff03e29738f5c ---
+218228	Hey... you... you gotta get off our dick! Okay?
+218229	Just... just get off my dick, sucker!
+218230	Guess you learned something today, didn't ya?
+218231	Hey, look, please... Just leave us the fuck alone!
+218232	Let's get off this block, it's stuffy.
+218233	I need a unit here right away!
+218234	Ay, pleasure doing fucking business.
+218235	You better be fucking paying for that!
+218236	Cut it out. This ain't the place for beefin', take it to the streets.
+218237	Hey, you... You better get the fuck from behind me!
+218238	Uh, yeah, you can't be here, dog.
+218239	Uh, what's your problem then?
+218240	Yeah, nah, maybe leave me the fuck alone.
+218241	Hey, whatever you say, doc. We good.
+218242	Damn, crazy ass!
+218243	What, your GPS tell you to be stupid today?
+218244	Where your good sense go?
+218245	Fuck, how I'mma return this car now?
+218246	Oh damn, I know somebody dead.
+218247	You a'ight? What you doing?
+218248	Let's move, I need a new pack of smokes.
+218249	I ain't stunting 'bout you. You do your thing.
+218250	Please, just let me enjoy a fifth in peace.
+218251	Fuck if I know, I don't even know what day it is.
+218252	You fucked up now, he on your ass!
+218253	Goddamn what'd I do, huh?
+218254	Get off me, stop!
+218255	Police? I need help immediately!
+218256	Really, you causing trouble?
+218257	You crazy!
+218258	Uh huh, won't happen twice.
+218259	Okay let me know if you have any questions...
+218260	Huh? What the fuck was that for?
+218261	Hey now, go on cut all that out.
+218262	Whatever you need.
+218263	What the fuck is wrong with you? Not cool!
+218264	Yo, what is that? You better step back!
+218265	Fuck your mother in the ass! With a long dick!
+218266	Everything is fucking poison, you idiot!
+218267	Whoa, okay, you really wanna say something, I guess? Go ahead!
+218268	Cash only, ATM over there.
+218269	You got about two seconds before I lose it, move!
+218270	Whatever, blood, I'm just out, alright?
+218271	Oh you think I'm playin'.
+218272	Motherfucker, that ain't yours!
+218273	Go for the neck!
+218274	Youngblood trippin'.
+218275	Crazy mess.
+218276	I knew you was good people.
+218277	Do I look like I wanna talk? Damn...
+218278	Okay, okay, you just a stupid-ass...
+218279	Hey there. Let me know if you need anything.
+218280	Anybody here?
+218281	Shit, I'll leave if you won't.
+218282	Hell happening over here?
+218283	C'mon, we don't mean no harm...
+218284	Ah! Help!
+218285	C'mon now, I got places to be!
+218286	Oh nah. You back again?
+218287	Yo stop! You can't be over there!
+218288	Any slower and we'd be going backwards!
+218289	I'm busy right now, can't you see that?
+218290	Man, be careful, lot of stores in the area been getting hit. Probably some stupid-ass young wannabe doin' it. They'd know better than to fuck with me, though.
+218291	What you fucking with him for? Let's chill out!
+218292	Ain't nobody gotta die today.
+218293	Whoa, nah, nah... Hands off!
+218294	I mean what happened to a lil bit of manners? Huh?
+218295	C'mon what's that about?
+218296	That's all we got. You cleaned us out.
+218297	A'ight, keep your head up, youngster.
+218298	Yo, my favorite customer, good to see you.
+218299	Cool, anything else?
+218300	This isn't worth dying over, but I'm still calling them.
+218301	Clean up your own mess, I ain't your mom.
+218302	'Ey! Motherfucker!
+218303	Fuck off, rude motherfucker!
+218304	This ain't a hangout spot. Buy something or bounce.
+218305	You realize this glass don't break, right?
+218306	Damn right, we're not giving in!
+218307	Good buy!
+218308	Simple ass.
+218309	What's good, youngin'?
+218310	She said move. You should probably listen.
+218311	You... you better get to steppin'!
+218312	Don't ignore, that ain't polite!
+218313	What just happened? Is everyone still breathing?
+218314	Hope you don't park like that at home, champ.
+218315	Why can't we be civil? Huh?
+218316	You're a maniac!
+218317	Nah, but, for real, you can't be here.
+218318	Naw, naw.
+218319	Yo, yo, stop!
+218320	Jesus, Mary, and Joseph!
+218321	C'mon, let me live! You need me to give you some names? I'll snitch on every fuckin' body! Who you want?
+218322	Fuck what you want with me?
+218323	Whoa, shit, what the problem here?
+218324	We gonna go ahead and step.
+218325	Man, you crazy, I got shit to do!
+218326	Look, just... just get out my fucking face would ya!
+218327	Not now, unless you can get this thing to drop.
+218328	Good luck explaining that to your insurance.
+218329	Oh you done fucked up now!
+218330	H-hey, for real, the fuck is your deal?
+218331	Squad rolling deep today, huh?
+218332	Okay the drama's done. Now get out of the store.
+218333	Next time I'm faking a fire drill and leaving early.
+218334	Oh shit! Look! Fuck no, I know what you here for!
+218335	Oh them people on they way now.
+218336	Back up! Back... up!
+218337	Thanks, have a good one.
+218338	Fuck is you doing? Quit it!
+218339	Why don't you leave me the fuck alone!
+218340	Excuse me, partner.
+218341	Aw, shit, hey, what you doing back here?
+218342	Not rude at all... Just a class fucking act.
+218343	Ay, whatever makes you happy yo.
+218344	Let's just walk into traffic instead.
+218345	You want me to call them people on you?
+218346	Man, fuck this store!
+218347	Oh you know the vibes!
+218348	Fucking 12 always picking on people.
+218349	Yeah, I'm outta here, don't worry about me...
+218350	Motherfucker trippin'.
+218351	A'ight be safe.
+218352	Sorry just give me a sec.
+218353	Nothing in the till! We're cashless today!
+218354	Nah, we ain't gotta do this. I ain't doing this...
+218355	Yeah, keep kicking, maybe it'll open in another life.
+218356	My b, my b.
+218357	Whoa what's wrong?
+218358	Get 'em, boy!
+218359	You gotta move around, dude.
+218360	When did these bitches start getting scary?
+218361	Hey, what you walking this way for? We good!
+218362	Nope! I'm out! This is not my job anymore!
+218363	Sorry, he bites.
+218364	Hey... hey, can you just leave us alone?
+218365	Ay, you know... Shit, suck my dick, ho.
+218366	Welcome in. Take your time, look around.
+218367	Think he wants you to pet him.
+218368	Yo that's locked for a reason.
+218369	Fuck you, you know how much money I put in this thing?
+218370	Simple motherfucker! What's your problem?
+218371	Damn, you kinda fucked my shit up.
+218372	Yeah you can pet him.
+218373	Hey, the trash belongs out back not in here.
+218374	Mother... Agh!
+218375	Don't be stupid. Just give it up, please!
+218376	Ay, stop, what you doing?
+218377	Please, please! Don't shoot! Just take it!
+218378	You got some fucking nerve.
+218379	Right, 'cause you killing it with your life choices.
+218380	What you chasing me for?
+218381	C'mon, c'mon, don't do it.
+218382	Watch it, 'ey! Stop!
+218383	I need police here now... armed robbery in progress!
+218384	You tryin' to gimme a kiss or something? I don't want one!
+218385	Hope I never see your face again.
+218386	Think you could just fuck off?
+218387	My dog wants to say hi.
+218388	Oh nah, not the hallucinations again.
+218389	Look you got everything but my drawers, what more you want?
+218390	You done lost your damn mind!
+218391	Motherfucker! Some rude-ass shit!
+218392	Fuck was that about?
+218393	Please, don't do this, c'mon.
+218394	You got your loot. Time to vanish.
+218395	That was my baby, you maniac!
+218396	Noted. Moving on.
+218397	Okay, I'mma call that big-ass security guard over here.
+218398	Why don't you leave her alone! Like, relax!
+218399	Whoa, whoa, don't irritate them now.
+218400	Hey, what you doing, man?
+218401	Little help huh?
+218402	Cut it out! I'm calling the cops!
+218403	Fuckin' dick, damn...
+218404	Hey, you tailing me? I ain't goin' nowhere interesting...
+218405	Hold up, y'all multiplying now?
+218406	Whatever, you just looking for a problem and I ain't giving it to you.
+218407	What up then huh? We gotta do somethin'? We don't have to!
+218408	You don't hear too good huh?
+218409	I hope your fucking head explodes.
+218410	Yeah hey.
+218411	Try me right now. I dare you.
+218412	A'ight, you just a damn mess then!
+218413	What's up, something on my face or something?
+218414	Cool. Leave now.
+218415	Shit yeah.
+218416	Just... Don't touch me! It ain't hard!
+218417	Oh my God, they're dead!
+218418	Just knock it off!
+218419	Unbelievable. You breaking it means you buying it.
+218420	I ain't playing man!
+218421	Appreciation, take care.
+218422	Nah, don't do it, he'll bite your arm off.
+218423	Fuck off we not buying nor selling.
+218424	Okay leave now, I'm warning you.
+218425	Break's over, hell awaits.
+218426	Yeah? Well enjoy jail time. Cops are on the way.
+218427	He's not here to argue... do what he said.
+218428	Hey! What you doing over there? This ain't for customers.
+218429	Unless you're a mechanic or a time machine, keep walking!
+218430	Alright! Hang on, I'm opening it now!
+218431	Oh my young blood, what's up?
+218432	No one here will say a thing, take what you want, everything, just let us go, please!
+218433	Fuck you and that piece of shit ride!
+218434	Look what the fuck you did!
+218435	Whoa! Hey! You... you need to get the fuck on!
+218436	Pay me no mind, I'm drunk.
+218437	If you don't put that away you gonna have to leave.
+218438	Oh boy, you finna get in some trouble ain't ya?
+218439	Shit, you blind?
+218440	There you go, fam.
+218441	Back up before you embarrass yourself.
+218442	Take 'em!
+218443	Okay, okay. It's all yours. Just chill.
+218444	Fuck is wrong with you, man?
+218445	We gone!
+218446	Oh nah yo! That's... Yeah, I'm done.
+218447	Come on, don't be stupid today.
+218448	This ain't bumper cars, learn to drive!
+218449	What the fuck? Who are you?
+218450	Is that one of them sex dolls? Been tryin' to get me one of those.
+218451	Oh you know.
+218452	Hell nah! I ain't doin' that!
+218453	Please, I'm about to pass the fuck out.
+218454	Okay, yeah, you a piece of shit or something, I got it.
+218455	Don't be a motherfucker!
+218456	Oh, shit, motherfucker! Rude shit!
+218457	Yo this is for employees only.
+218458	Excuse me please.
+218459	There's a safe in the back! Take it, just don't hurt anyone!
+218460	I'm not tryin' to fight you!
+218461	We gonna be on our way, I think.
+218462	Them people on the way and I ain't tryin' to be here when they arrive.
+218463	Chump!
+218464	Nah, fam, you can't come in.
+218465	Okay I'm calling the laws.
+218466	It's all yours. I'm stepping away.
+218467	The fuck you doin' up there? Shit's weird...
+218468	Uh, what you do that for?
+218469	Oh you must love me or something, I don't feel the same!
+218470	Well... come back when you have the rest I guess.
+218471	Shit a'ight, I can take a hint.
+218472	Lemme go ahead and get on, you do your thing here.
+218473	Terrorist!
+218474	Great purchase, my friend.
+218475	Look we got places to be anyway. Nowhere you wanna go though...
+218476	Yessir can't wait till they get here and fuck you up!
+218477	Whatever, we're gonna go on about our business.
+218478	This motherfucker crazy.
+218479	Whoa, whoa, what you doing?
+218480	Yeah, I need a couple a badges over here.
+218481	Just dumb.
+218482	You stay the fuck outta this and mind your business! Fuck is your problem?
+218483	Hey, come on, you really think I'mma let you in with that?
+218484	Okay I'mma just go on 'bout my business.
+218485	Fuck this, I'm over this.
+218486	You speaking in code or something?
+218487	Yo, you tryin' to signal aliens or blind me?
+218488	Who raised you?
+218489	Back off before this gets worse for you.
+218490	Get out! Get out before I get my pistol!
+218491	What the fuck? You just don't care at all huh?
+218492	Unfortunately.
+218493	Goodness fuck.
+218494	Go on now, motherfucker!

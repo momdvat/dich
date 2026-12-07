@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan story_p0304 | 350 dong | id 98740-99090
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0304_ban_dich.tsv
+# --- nhom 0x2f9436cd1538a463 ---
+98740	Go get Rafa!
+98741	How good?
+98742	~sl:1.82:1.36~C'mon!
+98743	C'mon, c'mon! The fuck?
+98744	Yo! Go get him!
+98745	~sl:0:4.12~Dad! Dad! Where are you?
+98746	Gustavo. I can't believe it, man.
+98747	Are you talking to them?
+98748	Daddy's little girl.
+98749	More to the party, bro!
+98750	Yeah, well, you just play the part, okay?
+98751	Oh my God. This is so fucking fucked.
+98752	Would you just leave me? Take a bike and go save my son!
+98753	Go, get down that ladder.
+98754	I tried to flank, I tried to flank! So fucking cheap...
+98755	You hear him, lady? Put him down.
+98756	You gonna do it? Do it!
+98757	Hey I want-
+98758	Jay, we're on the move. Where are you?
+98759	I'm working on it, okay? Need more time.
+98760	~sl:0:1.01~It's getting hot over here!~sl:0.44~Get Rafa out, we'll deal with this. Find an RP.
+98761	~t~In Spanish: Ah.... But he's fat, too.
+98762	Jesus, man.
+98763	Come on! Hurry!
+98764	So they paid the money, then? Finally. Damn.
+98765	Gustavo?~n~~m~Yes! Fucking Gustavo!
+98766	Alejandro! No!
+98767	Yep. Alright, let's do this.
+98768	Are you okay? Don't, like, die!
+98769	Just... hurry up and get there.
+98770	Yeah, he seemed nice. Now, hurry up!
+98771	Eat dong, loser!
+98772	Oh, God, that was so scary.
+98773	Yeah, I'll... make note of that.
+98774	Almost there. Keep stalling.
+98775	~t~In Spanish: Gentleman, it's time.
+98776	More vehicles moving around.
+98777	Hey, hey... Rafa! Rafa! Stay there, Rafa!
+98778	~t~In Spanish: What? For the belly?
+98779	I'm not going.
+98780	Yeah, yeah, got it! I'm movin'.
+98781	~sl:0:3.44~Lu, Petra just called. Sounds like they moved him.~sl:0.67~Shit's fucked, we're calling it off.
+98782	It's, like, some kinda like, concrete place or something?
+98783	You doing good kid, almost there!
+98784	But we got people in every continent, every time zone...
+98785	Stop, stop, stop! Stop, you fucker!
+98786	Everybody stay calm!
+98787	There's Gustavo.
+98788	We know where they are. We just need to get 'em, and put 'em in a safe place.
+98789	Okay, hold tight and stall. I'll scan the place.
+98790	~t~In Spanish: Got the kid, what should I do?
+98791	Go! I'll be fine, just get him!
+98792	~sl:0:0.7~Where's Rafa?
+# --- nhom 0xd0b6887915ae0696 ---
+98793	Aww, shit!
+98794	~sl:0:1.92~Whoa, whoa, easy, okay?~sl:0:4.04~Full disclosure, I'm like half a bag of sativa gummies in right now,~sl:0~and I respond best to low, calming tones, okay?
+98795	That's good, that's good!
+98796	Oh yeah, for who?
+98797	~sl:0:1.28~C'mon! Almost there!
+98798	On me! Let's move!
+98799	Hey. How was your day?
+98800	VCPD, put the weapons down!
+98801	we can pick up Tommy in style.
+98802	They're fuckin' hanging this on us. We gotta get out of here.
+98803	You too, Castro. Need you guys out.
+98804	~sl:0:0.85~Oh, they got you...
+98805	You know, meet you at the locker.
+98806	~t~In Italian: Quiet, don't start.
+98807	Yeah, I've got you something.
+98808	~sl:0:1.27~C'mon. Let's go. Ugh!
+98809	Yeah, we good.
+98810	What do you got goin' on down here?~n~~m~Méndez.
+98811	You go! You go!
+98812	Moving now!
+98813	Wrong place, bro.
+98814	Here we are. Nothing to worry about.
+98815	Stay on her, stay on her!
+98816	But someone needs to get you to the hospital, okay? I'll call Cal.
+98817	Jay? Jay! Fuck.
+98818	Time to go...
+98819	Got eyes on them!
+98820	What you doing? Let's go!
+98821	~sl:0:3.15~Check it out, they're setting up a new exhibition space:~sl:1.17:2.28~Apex Predators of Leonida.~sl:0.62~You're getting the early sneak peak.
+98822	Officers reporting a shots fired at the Grassrivers Visitors Center. Requesting all nearby patrol squads for backup.
+98823	Watch your fuckin' hands!
+98824	You look good in that shirt, y'know?
+98825	Hey, Leonida weather, huh?
+98826	Just go.
+98828	Backup's here! What's the status?
+98829	Officer on scene, confirm status!
+98830	Okay, lockers right there.
+98831	Locker 17. Second floor.
+98832	Come on. Let's get out of here.
+98833	Someone needs to land a shot!
+98834	and that juicy, fat a-~n~~m~Andy, listen.
+98835	C'mon, they're over here.
+98836	You're watching out, right?
+98837	Give me the key, I'm gonna open the locker myself.
+98838	~sl:0:1~Okay.~sl:0.73:2.5~Come on, let's go. Come in, sit down.~sl:1.72:1.3~My name is Sergeant Galecki.~sl:0~You've already met Officer Jackson, Officer Gutierrez.
+98839	~sl:0:0.9~C'mon.
+98840	Cal, it's Lucia, we're in a bad fuckin' situation, man.
+98841	Cuffs? Really?
+98842	VCPD. Slow down. Where you going?
+98843	Okay, we'll take it from here.
+98844	~sl:0:1.1~This what you gotta do,~sl:1.11~you gotta get me to Cal, and he can get me to the hospital.
+98845	Your right! Your right!
+98846	That's a lot of blood, man!
+98847	We don't need to go in there.
+98848	Us cops, we gotta protect each other.
+98849	~sl:0:0.7~Urgh!
+98850	And don't pull your piece.
+98851	Shit, I think we're in the clear.
+98852	Get in formation. Cover me!
+98853	Fall back! We're not going into that!
+98854	Hey, Marino.~n~~m~Hey.
+98855	Put the bag down and your hands up.
+98856	as far away from here as you can get.
+98857	We should probably split up.
+98858	Parking lot! We need a ride before this turns into cop city. Keep up!
+98859	Take 'em out! Drop 'em!
+98860	Coño. You're all exposed out here.
+98861	Goddamn, we need more of our guys in here. We're getting fucked.
+98862	'cause I'm confused, and hungry. What is happening?~n~~m~Just fuckin' drive, man.
+98863	I see her!
+98864	Oh shit... Shit!
+98865	Run, babe!
+98866	Dammit. Fuck!
+98867	You never told us we'd be playing dress-up.
+98868	Are you at home?
+98869	I got you, Jay, I got you!
+98870	Sergeant? Sergeant, respond!
+98871	'Ay, yo! Holy shit!
+98872	Keep moving.
+98873	The fuck you thinking running off like that. Think I split myself open!
+98874	C'mon, Lu, we gotta go!
+98875	Okay. ~tone~[half laughs] ~tone~Okay.
+98876	Lu, come on! Hey, we're almost there!
+98877	~sl:0:2.47~Oh my God, oh my God, oh my God!
+98878	Yeah, sure you are. Let's go, buddy.
+98879	Watch your hands!
+98880	Don't move! Stay there!
+98881	Let's go. If Kat says they're ready, let's do it.
+98882	That fucking asshole, I knew it!
+98883	Leave them, we gotta keep moving!
+98884	~sl:1.37~Lu... I'm gonna pass out any second, I can feel it.
+98885	Don't make this harder than it needs to be.
+98886	We trying to get attention?
+98887	Officers, stand down.
+98888	Holy shit, I thought that would never end!
+98889	Fuck, bro!
+98890	For now. Oh, fuck.
+98891	~sl:0:1~~tone~ [slowing] ~tone~We just gotta...~sl:1.14~got to ride this out...
+98892	VCPD, just come with us.
+98893	Soon as we turn a corner, we run.
+98894	Bullshit. Don't play stupid with me.
+98895	There a problem?
+98896	Brr.
+98897	Moving in! Watch my back!
+98898	~sl:0:0.75~~tone~ [groans] ~tone~
+98899	Freeze! Stay right there!
+98900	~sl:0.4:0.7~Ah!
+98901	No, no, hey, hey, hey, hey, look...
+98902	a cop, asshole.
+98903	That's it! On me, on me!
+98904	This is nowhere near the lockers Jay. We bailing?
+98905	You gotta be shitting me! More coming in!
+98906	Talk to us, Sergeant... Sergeant?
+98907	Remain still, ma'am.
+98908	Officer down! We have an officer down!
+98909	~sl:0:2.77~Lu, don't take me to the fuckin' hospital, you hear me?~sl:1.61:2.3~God damn it...
+98910	Very cool, very beautiful. Can I see your ankle, please? Alright.
+98911	Fuckin' A!
+98912	"Please"?
+98913	They're too close! Look out.
+98914	Where the fuck are we going?
+98915	They're coming! Up front!
+98916	Or set us up!
+98917	Repeat, cut your engines!
+98918	~sl:0.36:1.5~He can get me to the hospital.~sl:0.12:5.06~You, go home, get my cash, under the floorboard. Then get out.~sl:0.34:1.7~They'll come looking.
+98919	That ain't yours!
+98920	~sl:0:2.69~Oh, fuck... I can't...~sl:3.78:0.7~Just go.
+98921	~sl:0:0.8~Excuse me.~sl:0.28:1.01~VCPD.~sl:0.73~Mind answering a few questions for us?
+98922	Great choice. Where am I supposed to sit, On your lap? Get something else!
+98923	Okay, straight ahead.
+98924	Hurry, Jay, get in!
+98925	Got his ass! Perps tryin' to bust out with our shit!
+98926	Shit, look out!
+98927	~sl:0.55~Yeah...
+98928	Talk to us, Sergeant. What's going on? Sergeant?
+98929	Are you listening to me?
+98930	What? Cal. No, you're in bad shape Jay, we gotta....
+98931	I'll cover you.
+98932	Good, now punch it, Lu! We gotta lose 'em.
+98933	Just stay there, I'm coming over, right now.
+98934	We need to move, Lu.
+98935	Fuck! You gotta listen to me!
+98936	~sl:0:2.32~Fuck! We just got to ride this out.~sl:0.16~Just... get through the next few days...
+98937	They're closing in, take them out!
+98938	We're heading to your place now.~n~~m~Wait.
+98939	Oh, shit. Okay, I think we lost them.
+98940	~sl:0:1.64~No. No, no, no, no.~sl:0:1.73~You're... you're in bad shape, Jay, we gotta go.~sl:3.77:1~Jay?~sl:5.16~Jay?
+98941	Look at this fuckin' mess.
+98942	Ah! Don't shoot!
+98943	Nothing personal, baby.
+98944	Okay. Ugh!
+98945	No, no, don't come yet.
+98946	You trying to mess this up?
+98947	Great work.
+98948	Okay, you are under arrest!
+98949	Spy shit, okay.
+98950	We're way off course, Jay. What's up?
+98951	Change course now!
+98952	Oh my God, I'm gonna kill you, Jay.
+98953	Now I'd appreciate it if you'd leave and let us conduct the interview, please.
+98954	Fuck 'em, full throttle, gun it!
+98955	You wanna wait in the car.
+98956	Backup's here! Confirm status!
+98957	What you hanging out? Let's go!
+98958	Get down! Get down!
+98959	He said second floor.
+98960	Why we gotta do the cuffs?
+98961	Locker 17.
+98962	Oh, that's a lot of blood, man. That's a lotta fuckin' blood!
+98963	You know, you're real grumpy for a guy who's about to be, like, ten K richer.
+98964	Can't move til they're thinned out!
+98965	Cal! Will you shut up and fucking listen?
+98966	~sl:1.48~Please.
+98967	Think Mattia said second floor, right?
+98968	Just keep shooting! Keep shooting!
+98969	Wh- what do I do?
+98970	I can't keep up!
+98971	C'mon, the damn coast guard now!
+98972	You're fucked now!
+98973	C'mon, stay on my ass!
+98974	This whole place is all locked down.
+98975	Gas it, Lu! Go! Go! Go!
+98976	and I thought I'd bring these guys over here,
+98977	Food truck, c'mon!
+98978	What is this all about?
+98979	Lockers are upstairs.
+98980	Copy. All squads, all squads. Zero on our position. Weapons hot.
+98981	Now, you're making me nervous with all this stuff.
+98982	I'll call you.
+98983	~sl:0.82~Go, go, go!
+98984	You looking at me?
+98985	Gonna keep my eye on you...
+98986	I won't last much longer, c'mon!
+98987	Officer Castro.
+98988	No, it has to be both of us.
+98989	Shit, turn back.
+98990	C'mon! C'mon! C'mon! Start, you piece of shit.
+98991	Unload! Unload!
+98992	Dispatch! I said keep those monkeys out of the goddamn way, goddammit! Task force is on site.
+98993	Why can't they just leave shit alone?~n~~m~Yeah.
+98994	Tagged him! He's down!
+98995	C'mon, Jay, boat!
+98996	Where'd he say?
+98997	Camera. Head down.
+98998	Just getting all the angles.
+98999	~sl:1.89:1.72~Ugh... Urgh...
+99000	Do you not want to do it?
+99001	Come on, hurry up!
+99002	Let me take that bag into evidence.
+99003	They got the bag, don't let them fuckin' leave!
+99004	Sure, man, no problem.
+99005	Officer down! 10-00. Repeat. Send backup!
+99006	Hey!~n~~m~Ciao, sweeties!
+99007	~sl:0:1~Okay.~sl:1.01~Do you know what's in this bag?
+99008	~sl:0:1.1~You gotta go home,~sl:1.01:4.68~get my money, under the floorboard, grab anything else,~sl:0.72~and get out. They're gonna come looking.
+99009	Shit, gotta thin 'em out first!
+99010	Yeah, we saw your deconflict...
+99011	Oh, blonde!
+99012	Can't sit here!
+99013	~sl:0:1.68~Lay down there. Keep your head down.~sl:0.25~We're getting the hell outta here.
+99014	Stop fuckin' around, over here!
+99015	The bridge. Head toward the bridge!
+99016	Holy shit, you okay?
+99017	Marcello, hey, come on. What is this?
+99018	This is the coast guard. Cut your engines, drop your weapons, and prepare to be boarded.
+99019	Easy there.
+99020	What is it? Are you okay?
+99021	All this trouble, this shit's better be worth a lot of fucking money.
+99022	Oh, right, “some guys”?
+99023	I'm doing it, I'm doing it.
+99024	C'mon, hands behind your back.
+99025	~sl:1.28~~tone~ [laughs] ~tone~Yeah, okay.
+99026	Who did this? Was it those swamp fucks?
+99027	Look up! Walkway!
+99028	Aw, this is so fucked!
+99029	Come on, big guy! Here we go!
+99030	Wh- what the fuck?
+99031	Cool, back to that locker.
+99032	And we gotta get the fuck outta here, Jay.
+99033	~sl:0.81~Watch your hands!
+99034	I don't.. don't think so.
+99035	Come on now, we just have a few questions.
+99036	~sl:0:2.37~Nope! Nope! Bad idea. This way.
+99037	~sl:0.5:0.8~I did.
+99038	What the hell is this? Where am I supposed go, huh?
+99039	see if you can use some help.
+99040	Uh... all good here.
+99041	Cafeteria, let's go!
+99042	Eh, I need to sleep on it.
+99043	Get us out, Lu!
+99044	We making friends now?
+99045	C'mon. Let's get outta here...
+99046	There was something off about them.
+99047	What you doing here, huh?
+99048	Negative on Sgt. Galecki. Active shootout in progress. Immediate backup requested.
+99049	Just gotta get to the car.
+99050	thought you could use some help, Sergeant.
+99051	We gotta get out of here.
+99052	Light 'em up, remember, no witnesses!
+99053	Shit, straight ahead!
+99054	Okay, I get it. Let's go, cupcake.
+99055	Do tourists carry these?
+99056	Is it bad?
+99057	As far away from here as you can get.~n~~m~Okay.
+99058	~t~In Italian: Maybe this is a bad idea?
+99059	Yeah, it's bad, okay?
+99060	I didn't like 'em.
+99061	Eyes up! They're coming in from the other side.
+99062	Whoa, whoa, whoa, whoa...
+99063	The evidence stays here, Captain Méndez.
+99064	Don't slow down! You got it!
+99065	It's going.
+99066	Stay here...
+99067	I-I-I-I got an idea.
+99068	~t~In Italian: Quiet, Katerina!
+99069	Keep up the pace, Keep up the pace!
+99070	~tone~ [scoffs] ~tone~
+99071	Alright. Let's have a chat in here.
+99072	Shit. You know, same as usual.
+99073	Can you please just go get on somebody else nerves? Dang!
+99074	No! Officer down!
+99075	Sweeties, are you okay?
+99076	Leave that, c'mon!
+99077	First time in the keys.
+99078	C'mon, we can't stay here!
+99079	~sl:0:0.7~Come on...
+99080	Castro! Goddamn!
+99081	Back here! Back here!
+99082	Perfect Keys day, huh?
+99083	Kat's in the car, she wanna see you guys. Let's go!
+99084	Lowlife piece of shit!
+99085	~sl:0:2.22~Get the bag. I'll find us a gun.
+99086	Jay? Jay!
+99087	Stop the vehicle! Pull over now!
+99088	Anyone looking?
+99089	Finish the job!
+99090	Hang in there, buddy!

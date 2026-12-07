@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan final_p0365 | 350 dong | id 323557-323906
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0365_ban_dich.tsv
+# --- nhom 0x2a9ed7eddb4c62da ---
+323557	Yo, I don't think we know you...
+323558	I'm not runnin' anymore, bro... what're you gonna do?
+323559	Uh, you say something?
+323560	This shit again? Yo, leave me the fuck alone!
+323561	We're gonna get outta here, 'kay?
+323562	'Ey! Don't touch me!
+323563	Yo, wanna step in before I kill this motherfucker?
+323564	What, you too stupid to know what to do next? Run away!
+323565	Yo, don't be stupid...
+323566	Hey, pussy, out of the car! C'mon!
+323567	Ugh, you're such a little bitch...
+323568	You're being sketchy as fuck right now, bro, like what are you doing?
+323569	Yo, you lookin' for something?
+323570	Just come out, bro! I just want to talk! I just want to fucking talk!
+323571	I can't hear shit, bro!
+323572	Are you serious? Fuck you, you fuck!
+323573	Alright, cool, I gotta stay makin' moves.
+323574	Weak-ass loser...
+323575	Seriously? You trying to get fucked up?
+323576	Surprise, bitch! Yeah, what're you gonna do?
+323577	Literally what's your deal, bro?
+323578	I'll fuckin' kill your ass, bro! Leave!
+323579	Look at that loser energy coming off this bitch, bro!
+323580	Fuckin' psycho...
+323581	What, you wanna say shit? C'mon!
+323582	You hear me? Fucking leave!
+323583	You say shit, you're fucking dead, got it?
+323584	I don't give a shit...
+323585	Wait, what? You got something to say to me? What, bro?
+323586	We're fucking going...
+323587	Yo, I gotta go before I start choking losers...
+323588	What you got? C'mon, what you got?
+323589	Yo, chill, chill...
+323590	Fucking move that thing, before I get out and flip it over!
+323591	Yo, you see me? I can handle myself!
+323592	Bro... fuck that.
+323593	What makes you think you can talk to me, bro? The sheep don't talk to the wolf...
+323594	I swear to God, bro!
+323595	Bro, yeah...
+323596	'Ey, do not follow us!
+323597	Ah! You fucking kidding me, bro? Fuck, my nose!
+323598	You wanna stare at me, huh? Well, here I am! What're you gonna do about it?
+323599	I'm serious! Get the fuck down. Now!
+323600	'Ey! Yo!
+323601	The hell? Bitch, fucking move, bro...
+323602	Come on! What you got?
+323603	What the fuck? You see what you did? Look at that shit!
+323604	Fucking people are so stupid. I just want to squeeze their heads until brains come out.
+323605	Fuck, let's bounce. C'mon...
+323606	Fucking back up, bro!
+323607	Gonna bitch out? Yeah, I thought so!
+323608	Yo, you wanna get your ass beat? Keep staring...
+323609	Huh, whatever...
+323610	How do you wanna do this, huh?
+323611	Hey, can we chill? C'mon, bro, what the fuck is this?
+323612	How 'bout you show us all how tough you are, huh?
+323613	Stop ignoring me! Or I swear to fucking God!
+323614	You fuckin' pussy!
+323615	Just go away, fuck!
+323616	Yeah, bro, that's what you want, that's what you get...
+323617	Have a nice day.
+323618	Oh, shit. Have fun with that
+323619	You keep following me, it will not go well for you, you hear me? That's a promise!
+323620	I can't believe that shit...
+323621	C'mon, bro, you made your fuckin' point!
+323622	You wanna die? Outta the fucking car!
+323623	Hey, you fuck! I'm talking to you!
+323624	Hold up... what the fuck did you just say?
+323625	Mm-hmm, yeah!
+323626	You need to get the fuck outta here...
+323627	Don't be a bitch, bro, fuck 'em up!
+323628	Hold on... Hey, are you stupid, bro? We talking important shit here.
+323629	Yo, you're in the wrong spot, bro!
+323630	What the fuck are you doing? Move your lame shit out of the way!
+# --- nhom 0x6185c99e9132ea25 ---
+323631	You drew unwanted attention.
+323632	First Aid Kit
+323633	Help ~o~Jason~s~ stand up
+323634	Escape to ~o~open water~s~
+323635	Find the locker in the ~o~Visitor Center~s~
+323636	Follow the ~o~cop~s~
+323637	Some enemies can be suppressed and held back if they come under fire.
+323638	Protect ~o~Jason~s~
+323639	Get the bag from the ~o~locker~s~
+323640	You left the job location.
+323641	Protect Jason
+323642	Check on ~o~Jason~s~
+323643	Drag Jason
+323644	Retrieve the ~o~key~s~
+323645	Find an escape vehicle
+323646	Go to Cal's ~o~house~s~
+323647	Work with Mattia
+323648	Return to the ~o~car~s~
+323649	Parolee
+# --- nhom 0xef90573696c94566 ---
+323650	Find the ~o~cow~s~
+323651	What a Pain
+323652	Calm and capture the ~o~cow~s~
+323653	Free Tootsie
+323654	Calm and capture ~o~Tootsie~s~
+323655	Calm Tootsie
+323656	Dairy Farmer
+323657	Load Tootsie
+323658	Find ~o~Tootsie~s~
+323659	Return Tootsie to the ~o~farmer~s~
+323660	Stupid Cow
+323661	Return to ~o~Tootsie~s~
+323662	Pet Tootsie
+323663	Cow
+323664	Calm Cow
+323665	Return to the ~o~farmer~s~
+# --- nhom 0x77130ad2d97982f0 ---
+323666	Race to the ~o~finish line~s~
+323667	Return to the ~o~race~s~
+323668	Finish the lap in ~1~ or better
+323669	Finish before you time out
+# --- nhom 0x02b4efc2769c4919 ---
+323670	Be smart and do as he says.
+323671	Okay, I'm going to need you to get out of there
+323672	Be a good person! Just leave!
+323673	Superlative taste.
+323674	There's literally no upside... be smart.
+323675	Um... Can I assist you?
+323676	Not in front of the merchandise! Take it outside!
+323677	Oh, no. Was that intentional?
+323678	Some people are hopeless.
+323679	Oh come on...leave me alone...
+323680	You dress like a child and you act like one too!
+323681	We have that Santo Capra pop-up, so...
+323682	Mm, love to welcome back a customer with taste.
+323683	Okay? Hi again?
+323684	Wow I just realized I am so over you.
+323685	Really? Really? iIne!
+323686	Excuse me, staff only.
+323687	Don't I know it.
+323688	I'm going to have to insist you leave.
+323689	Whoa... okay... you guys have fun.
+323690	I'm complying, okay?
+323691	Let's just leave.
+323692	It's so not worth it, give them what they want!
+323693	Screw this. My dad will cover my rent this month.
+323694	Oh my god, is this for real?
+323695	We both know I have no business here... so, yeah...
+323696	Ack! My beautiful face!
+323697	Um, and you are?
+323698	Aww, right back at you!
+323699	Nuh-uh, not on my watch
+323700	So tacky.
+323701	Mm-hm..
+323702	Sorry, late for work.
+323703	Yikes, okay!
+323704	Take the fashion! Take all the fashion!
+323705	Yeah nope, not today!
+323706	How about... no?
+323707	Argh! My followers will think I'm dead!
+323708	Hey! Pull yourself together.
+323709	So, how are we doing?
+323710	Alright, I'm going to have to insist you leave.
+323711	Yeah, we've had our fill of you.
+323712	And I'm out. Don't judge! She'd leave me behind too!
+323713	I'm um, I'm late for my shift.
+323714	Show some decorum.
+323715	Um, seriously! Get down!
+323716	Go! Go go go!
+323717	Hi, robbery in progress here. Send help.
+323718	Aw sorry, but we just don't have anything for your income bracket...
+323719	Uhh... what's up?
+323720	Do I know you? I work luxury retail, meet a lot of people....
+323721	Congratulations! You caught me!
+323722	Have a heart! Please! If not for me, then for the outfit!
+323723	I know the customer is always right, but you really can't be here.
+323724	ARGH! What is your DEAL?
+323725	Does fashion intimidate you?
+323726	I uh, gotta jet.
+323727	Oh my god, crap, crap... you got it! The customer is always right...
+323728	Yeah, look sorry, but I'm a client advisor at Ferruccio Tucci. You want my time, book an appointment.
+323729	Total hanger-on... He's only friends with me for my employee discount at Leopold's...
+323730	We're having a kiki. Respect that.
+323731	Look, you cleaned us out!
+323732	C'mon, let's swing by Leopolds.
+323733	It's giving... desperation.
+323734	How about you don't? I've had like five cold brews today and could light a motherfucker up...
+323735	Argh! This job is the opposite of glamour!
+323736	Oh god no! Don't shoot!
+323737	Yeah, I've dined sufficiently! Buh-bye.
+323738	Ooh... Hope you aren't as hurt as you look.
+323739	Superb taste.
+323740	Get out of my business.
+323741	Jesus! Okay, how about we... don't?
+323742	Take anything! Please, just don't hurt anyone.
+323743	Exquisite taste.
+323744	Okay honestly? This dynamic is beneath me. And that's that on that.
+323745	Listen, I'll need to call our head of security if you don't vacate the premises.
+323746	A gun? In Leonida? Groundbreaking.
+323747	Oh, a picture of class you are.
+323748	You're even uglier from behind!
+323749	Oh my god... are you okay?
+323750	Sorry... do you work here or...?
+323751	Wonderful to see you again.
+323752	Truce! Truce, okay?
+323753	Hey, uh, okay... what are you doing?
+323754	You're back? How fast do you think we restocked?
+323755	Truth.
+323756	Get your grubby hands off me.
+323757	Let's leave it at that.
+323758	It's giving... spinster.
+323759	Aah, this is insane!
+323760	Obviously!
+323761	Are you lost? I need you to leave.
+323762	Hey, hey, watch it, this outfit is designer!
+323763	So what about retail don't you understand?
+323764	Are you all here together?
+323765	This is a company car!
+323766	My god you're ugly, inside and out.
+323767	We have that, uh, private Cimicino fitting, so...
+323768	So, you're just going to roll over? I can't lose this job.
+323769	I'm late, I'm not missing a commission on account of you.
+323770	I'm within my right to call security.
+323771	So, the cops are on their way...
+323772	Excuse me, you can't be there.
+323773	Ask and you shall receive.
+323774	So raggedy.
+323775	Hey, watch the shoes.
+323776	I simply can't! I don't have the bandwidth.
+323777	Shall I ring up the police? Well?
+323778	Seriously! You can't speak to me like that!
+323779	I need to get back to the boutique anyway...
+323780	Girl, can you just not?
+323781	Hear that? The sound of sirens in the distance?
+323782	Woah... hey, I'm just watching. Nothing more.
+323783	Hey, this isn't a tourist attraction. Are you gonna buy something?
+323784	Go! I can't be late again!
+323785	Am I, like, your hostage now? Just go!
+323786	Umm, can I help you?
+323787	Sorry, we're a cashless business... most of our customers have charge accounts...
+323788	Yup, opening it!
+323789	Yeah, can't help you.
+323790	Okay, that's a wrap on you.
+323791	Ciao, darling!
+323792	Well, I need to get back to the boutique!
+323793	Zing! You got me.
+323794	Excusez-moi, bitch. I don't have to take shit from people dressed like you.
+323795	Noo, again?
+323796	You better listen to her.
+323797	We're out of your league, okay?
+323798	Quit breathing on me.
+323799	And will that be all today?
+323800	Um, who invited you?
+323801	Oh! What was that?
+323802	No money? Cute.
+323803	Hi, 911? Yeah, I have a trespassing situation here...
+323804	Whatever, I still get paid, so buh-bye.
+323805	Is this what you wanted? To be arrested?
+323806	Oh, hi there...
+323807	You're not welcome here!
+323808	Leave us the hell alone.
+323809	Yeah no, time to get away from that guy.
+323810	Yeah well, our price-point is intimidating.
+323811	Bye babe, we're leaving.
+323812	Aww, is bullet proof glass a new concept for you?
+323813	Are you kidding me? Did you really just say that?
+323814	Am I really so offensive?
+323815	Hey! You're lucky I'm spry!
+323816	Oh, fuck you too.
+323817	Weird... what was that?
+323818	Bear with me for one moment.
+323819	Stop, okay?
+323820	Look... look... how about we... just don't?
+323821	Final warning, put your weapon away. Like, who do you think you are?
+323822	Besides the obvious, what's wrong with you?
+323823	And how are you doing today?
+323824	Jealousy is a bad look.
+323825	Apologies, but we can't serve you.
+323826	Oh goody. You again.
+323827	Alright, time to call in the pros
+323828	Hey, watch the clothes.
+323829	Move! Some of us have jobs to get to.
+323830	Yeah, absolutely not. No weapons.
+323831	I'll call the cops. In a heartbeat.
+323832	No, no, no, no... how could you?
+323833	Just... just kill yourself already!
+323834	Oww! Are you crazy?
+323835	How about I call the cops? They get paid more than me anyway.
+323836	Really? You're following us?
+323837	You're a charity case, and sorry, I'm not in the giving mood. Got it?
+323838	Let me take care of that.
+323839	Still browsing?
+323840	Please... I'm done... stop already...
+323841	Just... what's, like, so hard about leaving us alone?
+323842	We're leaving. NOW.
+323843	C'est la vie.
+323844	Seriously, who do you think we are?
+323845	Are you fluent in stupid? It's worth a shot.
+323846	Why am I even talking to you?
+323847	Yess! Drag this asshole!
+323848	Am I screaming into the void? Hello?
+323849	Hey. The camera loves you!
+323850	Am I talking to myself?
+323851	Oh my god... I literally can't... phew...
+323852	If you want to check out my ass find me on Snapmatic.
+323853	Just relax, okay?
+323854	Um, where's this toxic energy coming from?
+323855	Ooh, sorry.
+323856	You disgust me.
+323857	I see you, creep!
+323858	Hi, 911? Yeah I'm being harassed... just some raggedy bum...
+323859	Just come on out. You obviously won't get away with this...
+323860	Why are you behaving like this?
+323861	Uhh, sorry, do I know you?
+323862	And that's my cue to clock the hell out... buh-bye.
+323863	A girl with a gun... so editorial.
+323864	God, you're vulgar.
+323865	No! I just got that detailed!
+323866	Ohmygod leave me alone!
+323867	Finally. I am so over this maniac.
+323868	Can I help you find something?
+323869	Whatever. I don't slum.
+323870	This is pointless!
+323871	Hey, stop! That's a company car!
+323872	Actually... no. Screw this.
+323873	Are you looking for anything in particular?
+323874	You're ruining our day.
+323875	Fine! You're the boss.
+323876	This isn't a swap meet. Behave yourself
+323877	Really. A genius you are not.
+323878	Like... just... why... are you like this?
+323879	Come on in
+323880	Uh, hello? Who's there?
+323881	Oh hi! Come by the boutique later!
+323882	Yeah, we gotta go...
+323883	No! I'm at capacity.
+323884	Oh, wow... It's all yours! All of it! I'm no company man...
+323885	Personal space! Ring a bell?
+323886	Oh, I'm thriving!
+323887	Yes! It would literally be my pleasure
+323888	You better work.
+323889	Let's close the book on this.
+323890	You again? So tedious.
+323891	Get out of our business!
+323892	Watch the clothes! They're Didier! Sachs!
+323893	Just... why?
+323894	Let's just go our separate ways.
+323895	So this is staff only...
+323896	Hi all, come on in.
+323897	One sec... and you are?
+323898	I'll call the cops so fast your head will spin.
+323899	I can't take this anymore! Screw it! I'm applying to grad school...
+323900	It's impolite to leer.
+323901	Check out the safe in the back! See? I'm cooperating!
+323902	Oh God, screw you!
+323903	We are so out of here... c'mon...
+323904	Um, can we help you?
+323905	Come by the store later!
+323906	You're pitiful!

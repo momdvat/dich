@@ -1,0 +1,153 @@
+# GTA6 VIET HOA | phan final_p0706 | 149 dong | id 420435-420583
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 149 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0706_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+420435	Hold and release ~INPUT_OPEN_WHEEL_MENU~ to open your loadout, then press ~INPUT_SELECT_NEXT_WHEEL~ to view your items.~n~~n~The loadout will show anything you're carrying, including smokes and drugs, accessories, and gear.~n~~n~You can press ~INPUT_HUD_QUICK_SELECT_QUICK_USE_RDOWN~ to put on or take off any accessories and ~INPUTGROUP_GAME_MENU_UD~ to swap the wear style of certain items of clothing.~n~~n~~b~Tip:~b~ Change your accessories to prevent the cops from recognizing your appearance ~BLIP_STYLE_HEAT_APPEARANCE~
+420436	By Kelsey Bobbitt~n~~n~The highly popular Manifestick vaporizers have been temporarily pulled from shelves by Cellerica following an unexplained production snag. With Cellerica 'She-E-O' Cecilia Richardson also withdrawing from the public eye, loyal customers have been left scratching their heads, sweating through their clothes, and experiencing night terrors.~n~~n~"I'm manifesting they bring Manifesticks back soon," said one twitchy Cellerica patron in Cellerica-branded green yoga leggings. "I'm pretty sure Cecilia can hear my thoughts. I don't want her thinking I'm questioning her. This is all part of her plan."~n~~n~A representative from Cellerica has confirmed the company's intention to shift focus from vaporizers to skincare and wellness:~n~"Cellerica is now manifesting solutions to critical issues, like the nation's epidemic of dry skin and toxic energy. Anyone experiencing issues with their Cellerica product supply should visualize their life without any supply issues and their serenity should return immediately."
+420437	Scooter Bros Updated ~BLIP_APP_VEHICLE_MANAGEMENT~
+420438	Bro what? nearly there
+420439	We cannot accept failure. We're closer than we've ever been. I'll meet you under the bridge near the sewage treatment facility. This is our last chance to undercover their secrets.
+420440	Steal a Pegassi Tempesta and sell it to Randy at Leonida Auto World.
+420441	A special bronze card featuring Drake, winner of America's Next Top Hooker 2019.
+420442	Go to the ~o~store~s~
+420443	This is the kind of guy we're talking about. Very sensitive. Bro's got issues.
+420444	Remove Wrap
+420445	Weeny
+420446	Overpowered ~BLIP_STYLE_PSI_ADRENALINE~
+420447	Darkens the image edges.
+420448	By Rusty Travers~n~~n~The Mariana County Sheriff's Office has announced the sad news that everyone's favorite drug sniffing alligator, 'Laughing Louie', has retired.~n~~n~Louie was first spotted swimming erratically around the waterways of the Grassrivers, making a strange roaring noise that sounded like someone laughing. It's believed he had consumed the contents of a drugs bale, possibly dropped by a small plane in the wrong location, and was frantically searching for his next fix. However, rather than putting the alligator down, Mariana police decided to tame the creature and turn it into an invaluable weapon in their fight against local drug runners.~n~~n~"Everyone loves Jumbo the gator up in Port Gellhorn and they can't get enough of Rocco, the drug sniffing wonder dog. So, I thought, why not combine the two? Louie loves finding drugs and he's got such a cute little snout," said animal handler Officer Polly Hyams.~n~~n~Louie was fed a constant but measured supply of seized cocaine from the Mariana County police lockup to maintain what Hyams called "a healthy dependency". The newly formed 'Gator Unit' in the Grassrivers was then deployed when suspected drugs deals were going down. But then, after a series of successful busts, tragedy struck.~n~~n~"I'll never forget that night. We got a call about a seaplane landing, so I put Louie in his harness, and we went out into the swamps. I gave him a little pinch of powder to get him focused. Then Louie starts laughing – you know, making that fast, grunting noise - and swims off real fast. We find him 20 feet away, bobbing upside down," said Office Hyams.~n~~n~With veterinarians concluding that Louie had suffered a massive stroke, Officer Hyams had the paralyzed alligator moved to her backyard where she now cares for him. Officer Hyams hopes this is not the last of the 'Gator Unit' in Grassrivers: "Nature can be so unfair. Why do they always take the good ones? But you just wait, I know there's another Laughing Louie out there with a hunger for justice, truth and cocaine."
+420449	Stick
+420450	BACKSPACE
+420451	great man.
+420452	Um – OK? Omw.
+420453	Container 54 - Tequesta
+420454	Convenience Stores
+420455	Where Charles at, you find him?
+420456	@PythonBeGone
+420457	Reduced gear shift delay. Greatly affected by full engine upgrades.
+420458	Longest Fall Survived
+420459	Hydraulic Jump
+420460	FRANKLIN TURNER~n~~n~LOS SANTOS CORKERS~n~AVG | .287~n~HR | 23~n~SO | 332~n~RBI | 59~n~~n~P 8~n~OFFICIAL PARTNERS OF PBL | STAKS
+420461	Banshee?
+420462	[♪ Rhyno – Travis Scott ♪]
+420463	Cicada Ave - B
+420464	Attached
+420465	Think we got cutoff. Anyway, that place is a front. It's an acid lab. Fuckers owe me rent. Call me when you get it.
+420466	(Location/Site) Switchback Tower~n~(Personnel) S. Frosh   K. Bates~n~~n~Date | Time | Notes~n~~n~June 12 | 0915 | Smoke. 98° 10'. Campfire? No response from Kalaga. - KB~n~~n~1130 | Smoke. 142° 50'. Another campfire? Stone Hills report all clear. Strange. No response from Kalaga or Moreau. - KB~n~~n~1200 | Smoke. Smoke. 115° 45'. Something going on.~n~~n~SF gone for supplies, unable to investigate. Stone Hills report all clear. Still no response from Kalaga or Moreau. - KB
+420467	Storage & Management
+420468	Precision Aiming
+420469	You've found a unique livery ~BLIP_STYLE_COLLECTIBLE_VINYL~ which can be reclaimed at any mod shop.
+420470	You've unlocked new headlights for selected vehicles at Vice Auto Customs ~BLIP_STYLE_STORE_MOD_CAR_STREET~
+420471	You got it baby.
+420472	New activity
+420473	Premium Ryde
+420474	~BLIP_APP_PAYMENT~ BuckMe Family Savings
+420475	The opportunistic herring gull takes full advantage of human populations, and can be seen scavenging in any urban area with a nearby source of water.
+420476	Flips: ~1~
+420477	Dirt speedway where racers compete in elimination races.
+420478	Know what, I feel better. Least we got something put aside. ~BLIP_EMOJI_HEART~
+420479	Outside living better than most people I know
+420480	Mariner's Highway
+420481	Controlled ~BLIP_EMOJI_TEMPERAMENT_POSITIVE~
+420482	The time has come to blow people's minds and then get them into AudaCity before their minds have a chance to recover. I've planned a stunt that is so impressive it will destroy all rational thought and create thousands of DacityCoin buyers. It's a three stunt-person job though. Find someone as hungry for digital riches and as unafraid of horrific injury as you are and bring them to the Peacock Bay Condominiums. Meet me on the rooftop of the south tower.
+420483	Your ~b~unowned weapons~b~ were lost after being arrested.
+420484	Meditate Around Leonida
+420485	Stunt Flight complete ~BLIP_PLANE~
+420486	Painting
+420487	The Captains Cabin
+420488	come on we're all waiting on you! this is embarrassing!!!
+420489	JASON & LUCIA
+420490	Poppy
+420491	@karlblaze
+420492	Golden Eagle
+420493	Hang in there. Gotta keep Omar sweet, need the intel and access to CCTV room.
+420494	Control the line using ~INPUTGROUP_MINIGAME_FISHING_LSTICK_ALL~ to avoid fish escaping.
+420495	Psycho ~BLIP_EMOJI_TEMPERAMENT_NEGATIVE~
+420496	New tattoo designs are available at most parlors ~1b~
+420497	Our cat-killing coyote was last seen at the farms north of Belville between Caledonia Blvd and Chastity Ave. Get over and let the world know Killtelligence protects cats. The domesticated ones at least.
+420498	Thrillbilly Mud Club - Dirt Track Trial
+420499	Haha I don't know who's more out of control D or Bae-Luxe
+420500	76~n~~n~Nice try. But nobody can handle this many Scotsmen in one night.~n~~n~INSTANT DEATH.
+420501	- 7-Foot bipedal hairy musky swapmy homini~n~- Rancid stench (like skunk but worse)~n~- Grassrivers nest debris~n~- Hayfever (unexplained)~n~- Cattle mutilations~n~- Deafening roar (primate like)~n~- Hallucinations (no drugs)~n~~n~If you have ANYTHING, information or pictures/videos and/or soil-swamp-stool samples, contact me on~n~~n~461-555-0139~n~~n~I repeat this is not a hoax and I will not tolerate pranksters, time wasters nor "PHD holding zoologists". NO LUNATICS~n~~n~CALL KIRK
+420502	No problem man!
+420503	Construction - Roof access
+420504	Drop it here.
+420505	~1~M
+420506	Criollo Way
+420507	Lotto
+420508	Land the jump going over ~b~70mph~b~ and land a ~b~backflip~b~
+420509	Custom Maibatsu Sanchez modded for performance. Formerly belonged to a murder victim found in Waning Sands.
+420510	Mission Blip: Francisco
+420511	A special silver card featuring retired football legend Sione Apa, a former player for the Los Santos Pounders.
+420512	@tom456
+420513	lmao you sounding like a narc rn
+420514	See Linda, the Manager
+420515	Wrecked the truck. Gotta get a new one. I'll take care of it.
+420516	Add to Trunk
+420517	Aurum Condominiums
+420518	[feral breathing]
+420519	wowwww ur not even gonna check on ur student bro??
+420520	Standout
+420521	Psycho ~BLIP_EMOJI_TEMPERAMENT_VERY_NEGATIVE~
+420522	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~In this public art installation in the Decor District of Vice City, the artist appears to use puns and human wordplay to create a compellingly whimsical narrative about a gigantic, sentient, and felonious water pistol that is extorting the surrounding intersection for its oil. Some also baselessly believe that this is a commentary on US foreign policy. A person would have to be approximately 1,650 feet tall to wield such a weapon, yet one squirt would use 20% less water than a single LLM inquiry.
+420523	Zoologist
+420524	I thought we were going together wth??
+420525	The eastern brown pelican can be sighted in coastal regions, including urban centers, and is best known for diving into the water to scoop up fish in a specialized pouch beneath its giant bill. The smaller of the region's two pelican species.
+420526	@Granny_Turner_lovesU
+420527	Snapmatic Panther
+420528	thats a good point
+420529	Meat money
+420530	Euroform Automotive
+420531	2. THE REPTILIAN PRESENCE ANOMALY~n~Official Story: None: no government spokesperson, intelligence agency or mainstream media outlet has ever addressed the fact that there are clearly lizards in the picture.~n~~n~AI Analysis: "A clear grasp of the interplay between reptiles and extrajudicial murder is pivotal for effectively delving into the rich tapestry of historical and political fact. It has been suggested that reptiles possess hidden powers ranging from telekinesis to shapeshifting to colluding with governmental agencies to orchestrate state-sanctioned homicide. These findings highlight the importance of further research on this issue."~n~~n~Verdict: REPTILES = CONFIRMED~n~Official Narrative: DEAD IN A DITCH
+420532	Custom choppers, specially modified for cruising Leonida's highways.
+420533	The Lusty Wanker
+420534	Pete needs his plane recovered from the hangar with his stash on board.
+420535	~BLIP_PICKER_LUCIA~ Lucia's Weapons & Mods
+420536	You've unlocked new plates for selected vehicles, available at any bike ~BLIP_STYLE_STORE_MOD_BIKE~ or car ~BLIP_STYLE_STORE_MOD_CAR_STREET~ mod shop.
+420537	Normal service resumed at Vice City Airport
+420538	One Stop Liquor - Key Lento
+420539	Thanks for letting me go. I left a ride at that old church by the lost heaven cemetery. All yours if you want it.
+420540	BENJAMIN QUINTANA~n~LOS SANTOS POUNDERS~n~~n~POUNDERS~n~K | 49~n~~n~PRIMO
+420541	RETURN
+420542	Francis Dallal
+420543	Well-worn revolver, repaired with tape by a previous owner. Discovered in an old couch in Port Gellhorn.
+420544	@GrapeVineLS
+420545	Big Pine. Let's get it.
+420546	@youngandtallking
+420547	Tires 140 - Vice-Dale County
+420548	I'm sorry Kyle ~BLIP_EMOJI_SAD~
+420549	SW 4th St - C
+420550	TV 240 - Ocean Beach
+420551	FAP Member
+420552	[camera shutters click]
+420553	@talkbackcharlie
+420554	Heyyyy I wanna get into acting. Think you can make me a star?? ~BLIP_EMOJI_MISCHIEVOUS~
+420555	Shit went sideways with your supplier. Might wanna talk to that new broker. Still got one of the drops stashed at the house though.
+420556	GOOD. You been cracked out of your mind, girl.
+420557	@WetWilly
+420558	Negotiate a fortified compound and eliminate the targets inside. Finish with the lowest time possible.
+420559	@CrepeCleet
+420560	We gotta get your kid started NOW!! Get him ahead of the curve!
+420561	A short-haired mastiff with a square jaw and a strong bite, the boxer is a popular pet in Leonida, and is known for being very protective of its owner.
+420562	@ronald.mickeyyy
+420563	Lane Assist: Simple
+420564	Bret will need to pick up large animals. Switch to Jason, approach the carcass ~BLIP_AMBIENT_PHOTO~ and take a photo of it.
+420565	Fast, casual Cuban deli serving empanadas, sandwiches, and drinks.
+420566	Destroy (~1~)
+420567	Vice City police release furry from its miserable life
+420568	where u at bro?
+420569	Pick Lock
+420570	For the piece of shit lol
+420571	Seagull Ln
+420572	@shawtyluv
+420573	@flipperdooble47
+420574	'96 Pegassi Infernus
+420575	Catalan Blvd - R
+420576	@1000Peasants
+420577	Mezzasega Espresso
+420578	The civilian life is so full of modern conveniences that an ORCA must create his own stresses to overcome. I've got three wives and sixteen children to make my life as miserable as possible. Plus, by jumping between families my body never settles anywhere, and that's not mentioning all the mortgages it takes to run this operation. At any given point, I've got five+ balloon notes popping in my face and two bankers outside my place putting up foreclosure signs. This is no accident, I have plenty of money in the bank. I do this so I can live in constant "fight or flight" mode. My veins are coursing with cortisol, and my resting heartrate is 100 BPS (beats per second).~n~~n~Even in the toughest of lives, happiness will creep in from time to time. You need to be prepared for when it does. When I received the Medal of Honor, I swore I almost felt my cheek muscles raise for a split second. I asked the President if I could be excused (this was between vows of silence) and went into the bathroom to punch myself in face countless times. I even gave myself a few swirlies in some stranger's piss for good measure. When I returned to the President, I was bruised, bleeding, and dripping in urine. He asked, "Are you alright, son?" I said, "I'm better than alright; I'm a fucking ORCA." When the federal aids threw me out of the building. I felt like the biggest asshole in the world. That's the feeling I chase every day.
+420579	Jason and Lucia now have their own ~b~personal vehicles ~BLIP_STYLE_PERSONAL_VEHICLE~~b~
+420580	The '55 Stanier and Shore Court garage ~BLIP_STYLE_GARAGE~ are now yours. New outfits are also in your wardrobe.
+420581	Rhett!!!~n~~n~Any $$$ goes in the dockhouse safe!!!~n~Its NOT safer on you.~n~Especially if you wander off dick deep in the swamp.~n~I know how much is in there.~n~~n~--The first two digits of the code is aunt Angies birth year then the next two are Kennys age~n~its 6769~n~~n~THANKS ASSHOLE
+420582	Haven't see you in a minute.
+420583	Hey sorry I can't do Manatee's. Parole said no bars.

@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan story_p0104 | 350 dong | id 35008-35361
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0104_ban_dich.tsv
+# --- nhom 0xb558969da3843914 ---
+35008	Huh. Maybe they got something goin' on up there. I'mma check it out. Good work.
+35009	~sl:0:2.84~Yeah, think we need y'all to head down to Rockridge.~sl:0.29:1.96~It's some apartments by the blood center on the corner of~sl:0~Santiago and 9th Street.
+35010	A'ight. I'll let you handle it.
+35011	What's up, man. Good time for a pickup?
+35012	~sl:0:3.37~Yeah... found a list of addresses. Maybe delivery spots?~sl:0:1.37~I dunno, could be somethin'.~sl:0.21:2.52~And you know that laundry spot, Spin On This?~sl:0.03~I saw one of their vans there.
+35013	So, the other dealers out here don't care what you do?
+35014	I'm watchin' that.
+35015	Yup. Later, man.
+35016	~sl:0:3.36~Said it's a bunch'a smoke coming outta there, and weird smells and shit.~sl:0.09~Think they try'na get cooking. Check it out.
+35017	Yeah. Didn't get to it yet.
+35018	A'ight, no problem. I'll get that goin'.
+35019	Let's see what's going on in the trailer park over on 23rd first.
+35020	'Ey. 8th Avenue. Another lab down, I heard. Good shit.
+35021	Oh, no. Not you, too.
+35022	'Ey, so that trailer park over on Bayside Drive. What's going on with that?
+35023	'Ey, this ain't no damn Q&A.
+35024	Same place you got yours.
+# --- nhom 0x7152c4cec4b12b5d ---
+35025	Yeah. It's been... complicated.
+35026	Uh-oh. Should I be worried?
+35027	Looks like that Phoenix I picked up for Brian...
+35028	You ain't gonna regret it. Out the back.
+35029	I figured you'd wanna put your own touch on it.
+35030	Uh-huh, I bet. Well look, man, you want simplicity, here it is. No questions asked policy, still in effect.
+35031	Hey, your secret's safe with me...
+35032	~sl:0:4.47~Brought back the old paint job, engine upgrades, the whole nine.~sl:0~Cal said you used to drive one of these back in the day, that right?
+35033	Good man. You guys did a good job.
+35034	Is that...
+35035	I can't believe after everything you're driving a Phoenix again...
+35036	Something like that.
+35037	I can see it man. Big block with the T-top, fuck yeah.
+35038	I gotta make it mine, right?
+35039	Oof, T-top. Still got that rough commute, huh?
+35040	Man. Feels like a long time ago...
+35041	Yeah, that sounds good right now.
+35042	Hey, T-top! How's she treating ya...
+35043	Man... It's been minute....
+35044	Oh! You got somewhere to be? Alright, well... It'll be there when you got time!
+35045	Oh yeah... Damn. Cal must have picked it up for you.
+35046	Well, enjoy it, man. Good to have you back around.
+35047	Yeah you do.
+35048	This one's the good kinda surprise...
+35049	A classic, I know.
+35050	No way... Remember that Phoenix I told you about? The one I had to steal for Brian? From the impound lot?
+35051	Whoa... Jason lets you drive her sometimes, huh?
+35052	Oh, and thanks Joey. The Phoenix is awesome.
+35053	You check it out?
+35054	Hey, this thing is a-
+35055	Don't worry about it man. Cal got it from Brian and I just ironed out the kinks.
+35056	Oh yeah... Damn.
+35057	Oh by the way, you should head out back. Cal and I been working on something for ya.
+35058	Oh, it was his idea, but he needed my help. Dude ain't exactly a mechanic, you know, and this needed some finesse...
+35059	Don't leave this hanging, trust me.
+35060	Between you and me, I think it could use a woman's touch anyway.
+35061	Right round the back.
+35062	You got it, man. If you still see Brian, tell him we miss his business down here.
+35063	Well shit... What's up, big block, been a minute, man!
+35064	Yeah... I know.
+35065	Glad you like it, man.
+35066	Sure, he does.
+35067	You saw it right?
+35068	Big block! You got a minute? Go look round the back of the shop. Cal found something for ya.
+35069	I guess the Ganado's history, right? RIP big block, man. Long live T-top.
+35070	Cal said you were alive and kicking, and here you are. Sounds like you've been on a trip, brother.
+35071	Go on and take her for a spin. Let's see some smoke.
+35072	Thanks, Joey. That's awesome.
+35073	Lotta people figured you were dead, you know that?
+35074	I gotta ask. Does Jason know you're doin' this to the T-top?
+35075	How come Cal didn't give me this himself?
+35076	Well shit... What's up big block, been a minute, man!
+35077	Yeah, sometimes... Don't mention any scratches, will you?
+35078	Cal missed you though, man. Brother's got your back.
+35079	Come on, man. Go check it out.
+# --- nhom 0x99bdfc7339dbed5e ---
+35080	It's about to go down...
+35081	Look, man, c'mon...
+35082	Hey, heard some nasty shit's been going on around here. Someone making Kitty Litter? You heard anything about that?
+35083	'Sup, dude?
+35084	Don't know how much longer I can be around this.
+35085	Thanks. Can't see shit.
+35086	Freedom of speech, asshole. I don't make the law.
+35087	Yup, Let's just get this over with.
+35088	Nah, c'mon, I fucked up!
+35089	Got something to say to me?
+35090	Lady, you don't even know him!
+35091	Your daddy find oil or something?
+35092	Wow when you'd pick this up?
+35093	I'm out, I'm out.
+35094	Bro, there's no point.
+35095	Hey that's plenty for now.
+35096	Hey. I don't wanna have to leave you here.
+35097	That was intense.
+35098	C'mon, another one!
+35099	Quit squirming...
+35100	Gotta be careful when they're cliqued up...
+35101	Take care of the NOOSE vehicle!
+35102	Yeah I just need a little clean up...
+35103	Gimme what you've got, bro. All of it.
+35104	Hey, babe...
+35105	I'm done here!
+35106	D'you know the salt water's good for you?
+35107	Calm down, we both know I'm allowed to film this.
+35108	I'm from the Keys, sue me.
+35109	Fine, fuck it I guess.
+35110	Fuck d'you just say?
+35111	Man, we look good.
+35112	Take it easy!
+35113	Right back at ya...
+35114	Mmm. Might need to grab a burger.
+35115	You got balls, I'll give you that.
+35116	How the fuck did we end up here?
+35117	Give it all you got, Lu!
+35118	Yeah no good deed, huh?
+35119	You call this a fucking store?
+35120	Y'all good?
+35121	Think it's time we ditched this thing!
+35122	Curb that fuckin' thing.
+35123	Who needs the internet, right?
+35124	See that? Let's get to work, people, this is fucking robbery.
+35125	Okay, you win, lady. Damn.
+35126	'Ey, they got our car...
+35127	You're driving!
+35128	It's time to trade in these wheels.
+35129	You uh, you show that ride to Randy?
+35130	Should take this back to Vogel.
+35131	I mean, if you're gonna wear a fanny pack...
+35132	You know swimming in chlorine changes how your pee smells?
+35133	Out! Come on!
+35134	Guess the cops got nothin' better to do...
+35135	Wow. Okay.
+35136	Hey, go make your own drama, okay, lady?
+35137	It's close!
+35138	We crawling there or what?
+35139	Agh! Just fucking move!
+35140	I appreciate that.
+35141	Fuck it. Let's see how this goes.
+35142	Is this what you guys talk about?
+35143	That's my girl!
+35144	Looks tasty.
+35145	Oh, here it comes!
+35146	Over there, take it out!
+35147	Aw. Think you ruined their date.
+35148	I don't think the engine's doing too hot...
+35149	You wanna go to the apartment, right?
+35150	Hang a right!
+35151	I want the golf cart, now!
+35152	You don't want someone else to die, let's see the money!!
+35153	Chill. We don't need the cops.
+35154	Not a lot. But we can think of some things.
+35155	I'm feeling objectified.
+35157	Get the shit and let's go.
+35158	Aw.
+35159	Get the teller to give you the code!
+35160	I dunno which of you sucks the most.
+35161	Cool, gimme a sec.
+35162	Lu, I can't see.
+35163	Feel that?
+35164	You pick the slowest possible option?
+35165	I'll cover you, just grab something expensive.
+35166	Appreciate the feedback.
+35167	I'm here...
+35168	Fire!
+35169	Hey, my bad, what do I know anyway?
+35170	Think fast.
+35171	Ah shit. It's empty.
+35172	Yeah keep movin'. They're gonna be trackin' this.
+35173	Shit again? You good, Lu?
+35174	Nah, all you.
+35175	And you're ugly!
+35176	Nice sneakers.
+35177	Hey you! I don't like you.
+35178	I think I can handle her.
+35179	Wait here a minute...
+35180	Honestly fine until you showed up.
+35181	Sup, idiot!
+35182	Guess somebody's thirsty...
+35183	Gotta do better'n that!
+35184	Hey, that smell's super weird right? You know where that's coming from?
+35185	Yeah lay it on 'em!
+35186	Don't forget sunscreen.
+35187	What the fuck you doing?
+35188	Let's go, c'mon!
+35189	Think you should let it go.
+35190	Okay, boat day?
+35191	Fuck was that...
+35192	Don't worry, I'll get ya back.
+35193	Jeez, the freaks really come out at night, huh?
+35194	Ugh... Fuck.
+35195	Whoa. You know how to shoot that thing?
+35196	Alright. I'll be there.
+35197	Seeing as you asked so nicely, fuck you.
+35198	Told ya...
+35199	Calm the fuck down.
+35200	Nice little perch you got there.
+35202	What? I can be here if I want to.
+35203	Sorry, sorry, I had to.
+35204	Not lookin' good for you, lady.
+35205	Wait, what the...
+35206	Let's go...
+35207	Why you so jumpy, huh?
+35208	Yeah could be. I guess we gotta see.
+35209	Well, that was easy.
+35210	Come on babe... Let's head home.
+35211	Feelin one more?
+35212	Nah, come on, look, let's be smart here...
+35213	Meet you back home?
+35214	C'mere, you little...
+35215	Gotta stop meeting like this...
+35216	Whoa, whoa. Back up, shitheads.
+35217	Hey, buddy, you wanna get involved be my guest!
+35218	Think you can outrun me, huh?
+35219	They got our description, we should rethink here.
+35220	We staying or going?
+35221	Nice to meet you!
+35222	Down to take the ride to a shop? Switch it up a lil' bit?
+35223	You're just takin' everybody out, huh?
+35224	Actually, I forgot about something. Cool if we meet up later?
+35225	You too, beat it!
+35226	There's my favorite buzzkill.
+35227	Shit... Cops are lookin' for this boat.
+35228	Ugh, what the fuck?
+35229	That's not good...
+35230	Don't fuck around, just give me all your shit.
+35231	Hey you...
+35232	~sl:0.51~Nah... not today...
+35233	Okay, I'll go, I'll go.
+35234	Oof. Not a fan.
+35235	Wrong target, guys.
+35236	Shut up. Now.
+35237	Just gonna chill for a sec...
+35238	Alright, we got a game.
+35239	Well, see ya.
+35240	The hell are we driving?
+35241	Relax, wherever you all are going, I don't wanna be there.
+35242	There. Let's just go buy some T-shirts or somethin'.
+35243	Aw fuck! Get the drugs!
+35244	Well, would you look at that? I'm winning.
+35245	Yeah, yeah, wrap it up...
+35246	You're lucky I feel sorry for you.
+35247	What, do I make your nervous or something?
+35248	Hey. It's this way.
+35249	So what are you thinkin'?
+35251	You hoping I'll just go away?
+35252	It's cool, I'm done with you. Walk away.
+35253	~sl:0.77~Puttin' it out there, bro.
+35254	You got insurance right?
+35255	I'm running! Sue me!
+35256	Dick.
+35257	That guard should've ducked out.
+35258	Yeah, let's find a ride...
+35259	You're really trying though.
+35260	Come on, I put mine away.
+35261	You think I'm playing here?
+35262	No, fuck! Piece of shit!
+35263	Oh, you're backing down? I'm shocked.
+35264	The cops here have our description, maybe we should change it up.
+35265	Well. You guys are... dancing.
+35266	Think that's it...
+35267	We goin' shopping?
+35268	Who's talking now?
+35269	Pfft... fucking loser.
+35270	Once more with feeling, honey.
+35271	Shove it up your ass.
+35272	Ooh, yeah I needed that.
+35273	Well that took a turn...
+35274	Wake up! You're getting robbed, asshole.
+35275	You're really getting into it, huh?
+35276	Damn, you got a sweat on, huh?
+35277	Tell me the code. Speak up.
+35278	'Sup with you guys?
+35279	Helos coming in!
+35280	Hey, you mind? Scoot.
+35281	Real nice to know ya.
+35282	I'm low on ammo here!
+35283	Aw man, they got this place pretty good.
+35284	Yo, dickhead!
+35285	What's so hard about fuck you?
+35286	Don't you dare press any of those fuckin' buttons.
+35287	Hey, dipshits!
+35288	Guys.
+35289	Yup, lookin pretty crispy, ma'am.
+35290	Shit, I forgot. Some stuff I gotta deal with, meet back up soon?
+35291	Hey, yeah. Bro, listen a sec...
+35292	Well that was about to get ugly.
+35293	Focus, people. Do what I fucking say.
+35294	Uh, we know each other?
+35295	Yeah well, I got a license, so...
+35296	That's it... We're just walkin'...
+35297	Gotta make an effort sometimes, right?
+35298	Yeah, bad news, you're not gonna talk your way out of this one...
+35299	You chill here a minute.
+35300	I know you got more, asshole!
+35301	Tick tock, assholes!
+35302	~sl:1.05~You all good?
+35303	If you got anything on you, I want it.
+35304	Ma'am? Really?
+35305	Down to respray the ride? Don't really want the police hassle...
+35306	Well aren't you cool.
+35307	How about this?
+35308	Hey, can we listen to something?
+35309	See you guys later.
+35310	So... all good?
+35311	'Ey, you ever heard of a one-piece? Look into it.
+35312	C'mon, cowboy. Hole in one.
+35313	Hey, hey. Relax. I'm just messing around.
+35314	That lawn though.
+35315	You just gonna talk? Cause I'm standin' right here.
+35316	Oh. He's startin' to get pissed.
+35317	Copy that...
+35318	Just peachy.
+35319	Sorry, uh... I thought there was a dog stuck in here.
+35320	I'm right here. Let's see it.
+35321	What're you doing!
+35322	Gonna have to do better than that!
+35323	Place is a blast, right?
+35324	Mm... Yeah, we should get up...
+35325	Hey, if you like it, good for you!
+35326	That's something, right?
+35327	You gotta know you look stupid, right?
+35328	What, you want a turn?
+35329	Anybody else?
+35330	You know we all gotta look at this right?
+35331	It's all good, just being friendly.
+35332	The fuck are we driving?
+35333	Don't be the one that fucks up.
+35334	I guess he wants some too.
+35335	Watch my back!
+35336	Sorry, not right now.
+35337	I'll give you a reason to call the cops.
+35338	Yeah, let's get rid of this shit.
+35339	Get over there with them. Now!
+35340	That's one way to handle it.
+35341	Well, you two hit it off.
+35342	The fuck you gonna do for her, lady?
+35343	Don't suck, it's a party.
+35344	Hey, are they hassling you?
+35346	Okay, and I'm gonna sit where? In your lap?
+35347	No. You back up.
+35348	We lost 'em. Head for the club.
+35349	Fuckin' lady almost screwed it up.
+35350	Wow. That looks expensive.
+35351	You got insurance, right?
+35352	Oh good. You're done.
+35353	Down.
+35354	Come on, this is bullshit.
+35355	Let's just fucking do this then!
+35356	Isn't she waiting for us?
+35357	It's a good thing looks can't kill, lady.
+35358	I haven't done much to it.
+35359	Yeah, it's funny.
+35360	Better hope you're both fast!
+35361	What ya doin'?

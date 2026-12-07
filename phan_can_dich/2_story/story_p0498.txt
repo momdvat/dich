@@ -1,0 +1,301 @@
+# GTA6 VIET HOA | phan story_p0498 | 296 dong | id 159074-159369
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 296 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0498_ban_dich.tsv
+# --- nhom 0xb28fc33febd7d426 ---
+159074	Yeah, Kyle, I would but... I like not being mutated...
+159075	Yeah, we know him. My name's Jason, this is Lucia.
+159076	I bet you could fly that chopper real good, ain't that right, Kyle? Why don't you come out and show us...
+159077	Fire! Fire!
+159078	Seriously, they'll throw the book at you. No phones.
+159079	Okay, Lucia...
+159080	Help... help me...
+159081	Kyle, I need you give me something here. I can't help you if you don't help me.
+159082	~sl:0:3.86~Mr. McKittrick, we're here from Mutandis... we're here to help.~sl:0.8~Can you hear me, Mr. McKittrick?
+159083	Sure. I live just down the road there. I'm... Lisa.
+159084	~sl:0:1.39~If you have any heart conditions,~sl:0.02:3.77~any respiratory conditions, any anxiety or autoimmune deficiencies,~sl:0.04~now's the time to speak up.
+159085	Okay, we're coming in.
+159086	We're fine. Why?
+159087	it's just a doctor.~n~~m~those guys outside...
+159088	Hey, hey, hey! Hey, hey, hey...
+159089	Apparently fucking so...
+159090	Serious? Why?
+159091	Kyle!
+159092	Kyle... There's no time, man...
+159093	Get a hold of yourself...
+159094	Stop! Turn around! This whole area is off-limits!
+159095	Hey, man, if I can smell the bullshit, he sure can.
+159096	Settle down. They're gonna think you're infected.
+159097	It's Kyle, right?
+159098	That's where you come in, sport.
+159099	Cut it out! We've gotta keep things quiet out here!
+159100	Buddy... no!
+159101	Hazmat suit. In the van. Let's go.
+159102	Back of the barn!
+159103	Everyone out here is rooting for you, Kyle. Come on out.
+159104	Yeah, yeah... Do we have the climate for strawberries?
+159105	Supervisor's up ahead if you wanna check in.
+159106	Yeah. And try to... you know... warn us.
+159107	Kyle?
+159108	Is this the cops? I thought we- no, wait. That's not a cop...
+159109	Yeah, uh... we live down the road. I'm Jake. This is... Lucretia.
+159110	Time's running out, Kyle...
+159111	Pustules? I dunno, is that this thing on my ass?
+159112	Where do you need me?
+159113	Come on. Van in the driveway. Hazmat suit. That's the only way you're getting in here.
+159114	Don't be surprised when we show up at your doorstep.
+159115	Dude, can you hear that in there?
+159116	Sure, if you plan on touching the guy. I sure as shit ain't gonna do that.
+159117	You know, Kyle... I think it's a big improvement.
+159118	Wait here for my supervisor.
+159119	~sl:0:2.86~We have a cash settlement ready for you, Kyle.~sl:0.14:4.95~You just some out, sign on the dotted line, it's all yours.~sl:0.3~Nice chunk of change.
+159120	Oh God, you are not trying to hug me...
+159121	~sl:0:3.27~Oh we will. But we believe that someone with a prior relationship~sl:0.02~with Mr. McKittrick stands a better chance of gaining his trust.
+159122	Dude. Do you see oranges? It's fuckin' strawberries.
+159123	Good luck in there.
+159124	Look, you don't know me, but, uh...
+159125	Hold on, I know Kyle, I can help out.
+159126	I'm gonna need you to get with the program, this is serious. Follow me.
+159127	Alright, stand by. We're going in.
+159128	If he's hostile, terminate him. Either way, do not get close.
+159129	Okay, Kyle. We're running out of road here. You're not giving me any options...
+159130	Sir, I have someone here who says they know the subject.
+159131	Okay. “Jake...” “Lucretia...”
+159132	Hey that's our vehicle!
+159133	Oh fuck! Call in air support!
+159134	~sl:0:2.03~My advice is to keep your heart rate low,~sl:0.42:3.28~your breathing under control, and your mind clear.~sl:0.94~One step at a time, you'll do fine.
+159135	Get to the back of the barn. We're good out here!
+159136	Hey! You go in there without protection that it is on you. The record will show we told you to wear protection!
+159137	I mean... I'm definitely starting to feel a pimple come in.
+159138	Knock it off! No loud noises!
+159139	Is Kyle okay?
+159140	Yes, sir!
+159141	Drop your weapon now!
+159142	Hold on, we know Kyle. Maybe we can help.
+159143	I just feel like I've never seen a strawberry farmer in Leonida... Like oranges, surely?
+159144	Oh... okay, you remember me.
+159145	If it goes downhill, we're right out here.
+159146	~sl:0:3.73~Tell, how have you been feeling lately? Anything out of the ordinary?~sl:0.09~Fever? Cough? Pustules, boils, blisters?
+159147	~sl:0:3.17~Okay. Walk with me. I'll brief you en route.~sl:0.67~My team and I are part of the field division of Mutandis PLC.
+159148	Why don't you take this settlement and imagine you signed the world's most aggressive NDA.
+159149	Enough with the horn! Loud noises aren't going to help here!
+159150	~sl:0:4.94~Okay, Kyle... we're gonna have a doctor come to you, okay?~sl:0.53~Just stay right where you are, remain calm. It's just a doctor.
+159151	Stop! Exit the vehicle!
+159152	Oh shit, shots fired, shots fired!
+159153	~sl:0:1.81~Now look, as long as you're here,~sl:0.02:2.84~you're here at your own risk, and you're under my jurisdiction,~sl:0.08~is that understood?
+159154	I don't think this is going to help...
+159155	Hey! This whole area is off-limits!
+159156	Just... watch your back. Doesn't sound good up there.
+159157	~sl:1.84~This isn't getting anywhere. Stand by.
+159158	No cameras! Put it away!
+159159	Shit... Thanks for the help!
+159160	Sir, I have someone here that knows the subject.
+159161	No phones on site.
+159162	Mm... Okay... buddy...
+159163	Me...
+159164	You're gonna be okay, buddy, 'kay?
+159165	No! Buddy!
+159166	Go put the suit on. That's the last time I'm tellin' you.
+159167	Yeah, we know him. My name's Lucia, this is Jason.
+159168	Get off your damn phone and listen!
+159169	Stop messing around, please. This is serious.
+159170	Hey, thanks for keeping your head down. Last thing we need is another settlement.
+159171	~sl:0:3.17~We were called to the area after the federal agency we partner with~sl:0:2.41~received a phone call from a neighbor of Mr. McKittrick.~sl:0.32~They were in some distress...
+159172	Sir!
+159173	Hey, man, look... it's my first day and I'm-I'm kinda nervous. Where's the supervisor? What do I need to do?
+159174	~sl:0:2.18~The chemicals you were exposed to...~sl:0.12~You must be worried, too, huh? You wanna talk about it?
+159175	Jesus. Rough first day, rookie. Supe's out front. There's a hazmat suit in the van down the driveway.
+159176	Hey, did I say you could leave?
+159177	In the back of that van is a hazmat suit. Put it on and report back to me.
+159178	What about you? Why aren't you going in?
+159179	I helped you, remember?
+159180	Backdoor of the barn.
+159181	Hey, hey, buddy. You okay?
+159182	Hey, Kyle, My name's Jason. I'm Lucia's friend. Think you could come out of the barn for me?
+159183	Okay, let's go, let's go!
+159184	You need to get off your phone and pay attention!
+159185	We got the son of a bitch.
+159186	Buddy...~n~~m~Mm-hmm.
+159187	Last chance! Get a move on over here!
+159188	Buddy... why?
+159189	Last chance! I do not have time for games...
+159190	Shit, man down, man down!
+159191	Boils? Oh, this guy! Mister boils.
+159192	He's cool with you, Lu. Take the lead.
+159193	Kyle, you're not in trouble. You know that, right? We're not the police. We're just here to get what you need.
+159194	Wait, we know Kyle. Maybe we can help.
+159195	Please stay back! This is for your own safety!
+159196	Okay, I'm through here. Guards! Don't let that timewaster interfere with this operation anymore.
+159197	No official reason. That's good though.
+159198	Yeah... Lucretia.
+159199	No, we're fine, why?
+159200	You know, Kyle... I like you better this way...
+159201	We don't have much time! Let's go!
+159202	Okay, how about you knock twice if you can understand me, Kyle.
+159203	Hey look, the guidelines are there for a reason.
+159204	~sl:2.97:1~Okay.
+159205	Out of the vehicle now!
+159206	Ky... ah, shit.
+159207	Do not make any sudden movements.
+159208	Fuck! We got a shooter over here!
+159209	Yeah. Kyle... you have to leave. They're gonna be looking for you...
+159210	~sl:0:3.04~If you fail to comply with my colleagues' or my instructions,~sl:0~you will be escorted from the area.
+159211	Well, ladies first.
+159212	Take it easy! I know what I'm doing!
+159213	Well, I guess you don't look like complete shit. That's good.
+159214	Going where I want, asshole...
+159215	Uh... are you new?
+159216	Back of the barn.
+159217	Gun gun, gun!
+159218	Okay. Put the damn suit on now, please?
+159219	No? I'm fine. Why?
+159220	Yeah, uh... I live down the road. I'm... Jake.
+159221	Yeah, I know him. My name's Jason.
+159222	Mr. McKittrick? Mr. McKittrick, can you hear me in there?
+159223	Look, big guy... you need to leave. They're gonna come looking for you.
+159224	Yeah, I know him. I'm Lucia.
+159225	Stop! Please step out of the vehicle!
+159226	Exit the vehicle, please...
+159227	Stop that! Loud noises are just gonna make him pissed!
+159228	Well done. Appreciate the help.
+159229	What? No, I'm fine, why?
+159230	Hmm... You might wanna seek medical attention after this...
+159231	Can you help me, Kyle?
+159232	Look, we can't let you in without proper PPE. Go to the van and get the hazmat suit.
+159233	He's your friend, Jay. You take the lead.
+159234	Okay, can we move on this, please? Go inside the barn and do whatever you need to do to convince McKittrick to come out peacefully.
+159235	Gun! On me, on me!
+159236	Buddy?
+159237	We got him!
+159238	Okay, Kyle, we're gonna have a doctor come to you.~n~~m~Oh shit.
+159239	Pustules? I dunno, I think she has one of those...
+159240	We'll be out here if things go south.
+159241	Hey-hey... Kyle!
+159242	Come back over here, please!
+159243	Hey! Don't come any closer!
+159244	No phones. It's against regulation.
+159245	Hey, you're gonna be okay, buddy.
+159246	Yeah. From... out here.
+159247	We're worried about you, Kyle. We're worried about your health.
+159248	He helped you.
+159249	Okay, we're coming in!
+159250	Wait here. My supervisor's on his way.
+159251	Hey, you good to go? You guys are clear to move up. Be sure to let someone know if you start feeling woozy.
+159252	We uh, we got your back.
+159253	Is Kyle going to be okay?
+159254	He's stage four. Standard protocol.
+159255	Just... remember your exits.
+159256	Every second wasted puts Mr. McKittrick's life at risk. Suit up!
+159257	Not another step!
+159258	Fine! You walk away from this operation, you don't come back.
+159259	Yeah... Wait, you're getting overtime?
+159260	~sl:0:2.17~If you can help open a line of communication,~sl:0.14~we'll make it worth your while. Walk with me.
+159261	Kyle... I'm gonna need you to give me something, Okay, anything, let's talk.
+159262	Kyle, it's me.
+159263	What's going on in there, Kyle? I need something from you here... Anything.
+159264	~sl:0:2.77~We have a state-of-the-art facility, Kyle. It's real close.~sl:0.04~Some of the best doctors in the world.
+159265	You like strawberries, Kyle? You got any you could show us?
+159266	Goddamn, Lu... I think that's it...
+159267	Hold on, I'm a friend of a friend of Kyle's, I might be able to help out.
+159268	Kyle? It's Jason. You in there, buddy?
+159269	Hey, man. I don't know if this is helping.
+159270	Alright. If shit hits the fan, you watch your six. Sounds like things are going south...
+159271	Move any closer and you will be detained!
+159272	Alright, can we continue, please, if that's not too much trouble? Time is not on our side.
+159273	Why aren't you going in there?
+159274	Hey, Kyle, I heard you like strawberries...
+159275	Kyle, it's Jason. You better get out here, dude.
+159276	This is a real nice farm, Kyle. Why don't you come out and show us around? We'd all like that...
+159277	Hey, easy, big guy. I'm Jason, I'm a friend of Lucia's. You okay, buddy?
+159278	You two!
+159279	Phone away. It's against protocol.
+159280	~sl:10.06~Look... for me...
+159281	Okay. “Lisa...” “Jordan...”
+159282	D-Do you remember me?
+159283	Buddy...~n~~m~Listen, Kyle,
+159284	That's what we all want. And you're gonna help us get there, sport.
+159285	They need you at the back of the barn.
+159286	Let's do our best to avoid contact, please.
+159287	Hey! No cameras allowed!
+159288	Uh-ah. Put that damn phone away, or it's getting confiscated.
+159289	C'mon, Kyle! I'm your best bet! Talk to me, I can save you a lot of trouble...
+159290	~sl:0:2.58~Oh fuck! Fall back! Fall back!
+159291	Kyle... you gotta go!
+159292	No PPE, no entry, I'm not telling you again.
+159293	Can you stop fucking around? Making me nervous...
+159294	Relax! I got this!
+159295	Behind the barn.
+159296	Hey! Look, once you go in there, you're on your own! Just get him outside! Peacefully!
+159297	~sl:0:3.03~If you breathe so much as a word of this to the press,~sl:0.22~prepare to spend the rest of your mortal days in court.
+159298	Goddamit, shots fired, we have shots fired!
+159299	You don't know me, but, um...
+159300	Just stay where you are, remain calm, it's just a doctor.
+159301	We're gonna have a doctor come to you.
+159302	Okay. “Jake...”
+159303	~sl:4.0:2.0~Okay, okay, okay...
+159304	I'm serious. Put the phone away.
+159305	It's Jason, I helped you, remember?
+159306	Wait, are you sure? Strawberries? In Leonida?
+159307	those guys outside, they're gonna- oh, fuck.~n~~m~Okay, Kyle.
+159308	Yeah, Jordan. That's a name.
+159309	Put the weapon down!
+159310	Dude, get a grip.
+159311	Okay, Jason, Lucia...
+159312	I'm hoping you can help with that.
+159313	I'm Lucia, I'm a friend of Jason.
+159314	Damn, rookie, you struck out. Supervisor's out front. There's a hazmat suit in the van down the driveway.
+159315	Listen, Kyle, you gotta go. Those people are gonna come looking for you.
+159316	Okay. Okay. Kyle... you have to go now, alright? They're gonna be looking for you.
+159317	Okay. “Lisa...”
+159318	Okay, I will not allow you to waste my time...
+159319	Shit, Lu... we gotta talk about your friends...
+159320	Kyle... It's Lucia... you okay in there?
+159321	They want you at the back of the barn.
+159322	Don't worry about anything you hear in there,– the acoustics are strange in these old buildings. He's just... coughing.
+159323	Target secured. Holy shit.
+159324	Hey! Drop your weapon now!
+159325	Can you do that for me, Kyle?
+159326	That's what I heard. There's whole fields of them over there.
+159327	Not enough overtime pay in the world, man...
+159328	Go ahead, Jay.
+159329	Kyle, It's Lucia. Get out here, man, it's serious.
+159330	~sl:0:2.12~Alright. I'm going to be straight with you.~sl:0.41~We haven't been able to contact anyone who knows Mr. McKittrick.
+159331	Get out of the vehicle, now!
+159332	I'm a friend of Lucia's.
+159333	~sl:0:1.8~Okay, get your team ready.~sl:0.2~If he's unconscious or docile, let the haz team deal with him.
+159334	~sl:0:1.49~By entering this area,~sl:0.16~you have entered into an automatic non-disclosure agreement with Mutandis PLC.
+159335	Code five! Code five! Open fire, open fire!
+159336	Wait, wait, I know Kyle, maybe I can help.
+159337	Alright, I'm told you know Kyle McKittrick? Is that accurate?
+159338	I gotta talk to Jay about his friends...
+159339	Mmm. Okay... buddy...
+159340	She helped you, right?
+159341	We've got the front covered! Check the rear!
+159342	They'll fix you right up. I just need you to come outside, slowly.
+159343	Buddy... stop...
+159344	Hey. Where have you been? Go ahead and check in up ahead.
+159345	Alright. If they approach again you have a greenlight to engage.
+159346	Weapon down, now!
+159347	Maybe just head to the back of the barn, I won't say you were late.
+159348	Yes, sir. Copy that.
+159349	Dude. This is such bullshit.
+159350	Berries...
+159351	Hey! The front's locked. Check the rear.
+159352	Rest...
+159353	So this guy's into... strawberries?
+159354	Wait I thought the cops were standing down... Wait hold on, that's not a cop...
+159355	If you wanna help Mr. McKittrick, I suggest you start playing ball.
+159356	Outside...
+159357	Target down! Oh my God...
+159358	Hey... hey, you okay, buddy?
+159359	Hey, sport. You did good. Why don't you take this settlement and imagine you signed the world's most aggressive NDA.
+159360	We're going to airlift you out of here! Have you travel in style! How's that sound?
+159361	Sure. We live just down the road there. I'm Lisa. This is... Jordan.
+159362	Look for you, got it.
+159363	Hey! On me. Let's go!
+159364	Wait, I'm a friend of a friend of Kyle's, maybe I can help.
+159365	You going in? Good luck.
+159366	Where do you guys need me?
+159367	Dude, we should have hazmat suits, right? I feel like we should have hazmat suits...
+# --- nhom 0x8d9e004040901578 ---
+159368	Thanks, my friend, see you again soon.
+159369	Jason, you got something for me today?

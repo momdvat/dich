@@ -1,0 +1,125 @@
+# GTA6 VIET HOA | phan final_p0741 | 121 dong | id 427479-427599
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 121 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0741_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+427479	A short but challenging race requiring skill and speed to conquer.
+427480	Chacey's Drive-Thru
+427481	~COLOR_GRAY_LIGHT~Unknown~s~
+427482	Hey. Got something for you, if you interested.
+427483	Too tired to hang a little? ;) I'm headed to you.
+427484	@Nola
+427485	Hey is this place Furry Friendly? ^^~n~~n~I can't outright condone activity outlawed by Leonida State but I can reassure you that this is an inclusive, welcoming crowd who are rebellious and free-spirited~n~Kelly x
+427486	Haymarket
+427487	"Sorry, one sec... Hello? Yeah. I heard Todd Lang's A.I. company "Space Sex" is building a pussy palace... on the moon! What an incel! "Oooo look at me, I'm Todd Lang...""~n~~n~""I can't get laid on earth, so I'm gonna have alien sex!" Ahahahaha!"~n~"WHAT DID YOU JUST SAY!?..."~n~~n~"Hurk!"~n~(SQUELCH)~n~"ABOUT... MY... PUSSY PALACE?!"
+427488	Maibatsu Iota
+427489	Facility 5~n~~n~wydd ~BLIP_EMOJI_EYES~~n~need someone to deliver down here... u got a guy?? ~BLIP_EMOJI_SNOWFLAKE~~BLIP_EMOJI_SNOWFLAKE~~n~plsplspslpslpsl~n~sweattttyyyy af~n~come join in HYPE FACILITY NUMBER 1 if u wanna get naked~n~we sucking on space rocks drinking gasolineeeee bbyyyyyyy~n~~n~CC'ing HR@BurgIndustries~n~~n~yo HR can u squirt?? I can squirt.~n~New safe code 80085 ~BLIP_EMOJI_DROOL~
+427490	The Banana Hole
+427491	Yeah, we doing this regardless.
+427492	Find Cars for Wyman
+427493	Buck's Pawn Shop
+427494	@bellybells
+427495	september
+427496	AudaCity~n~~n~FOUNDER PRE-SALE PULSEBIKE JUMP~n~~n~FIND US AT OCEAN BEACH~n~~n~Quit your job. Sell your house. Move to AudaCity
+427497	Just saw Rhonda in the Rusty... ~BLIP_EMOJI_WINK~
+427498	Sebastian
+427499	Hey Lu. You heard from Halifax yet? He never called me.
+427500	JESUS DE FUENTE~n~~n~LOS SANTOS CORKERS~n~AVG | .298~n~HR | 67~n~SO | 4,888~n~RBI | 670~n~~n~P 30~n~OFFICIAL PARTNERS OF PBL | STAKS
+427501	Password clues may be in the apartment
+427502	Fuuuuuuuuck. This is a problem.
+427503	We're good. You can lose my number now.
+427504	Burg Industries~n~~n~OK I know I said that was the last one, but this is the last one.~n~~n~We all know the brief. All five facilities working together in perfect synchronicity to find what we're looking for. Don't forget, perfect synchronicity is compatible with high levels of competition!~n~~n~If you do find what we're looking for, remember your safety briefing. I know you're all part of my body, but only this part of my body — the one that's typing this — can physically handle an object like this. It's traveled across billions of light years of space, and only physical perfection can safely assimilate it. You're all perfect little lysosomes! But I'm the first physically perfect human being in the history of our species. So, when it comes to physically touching this, I'm the only one who's qualified.~n~~n~Happy hunting!~n~- ZB
+427505	Control Rope
+427506	When I can, yeah.
+427507	Spawns a Hauners Rhino Tank.~n~~n~~b~To unlock:~b~ Complete all survival challenges.
+427508	Hold ~INPUT_AIM|PromptId=CTX_PROLO_AIM~ to aim
+427509	Make some money, together or alone, for your move to Vice City. Deposit cash into BuckMe to keep it safer.
+427510	Get the ~o~money~s~
+427511	Consumables like food and drinks can restore and temporarily extend your stamina bar ~BLIP_STYLE_PSI_STAMINA_BUFFED~~n~~n~When buffed, your stamina capacity will increase until you get ~b~wasted~b~ or start a new session.~n~~n~~b~Tip:~b~ Take adrenaline ~BLIP_STYLE_PSI_ADRENALINE~ to significantly overpower your stats, filling your stamina and reducing the rate it drains.
+427512	Buckingham Shamal owned by Cecilia, leader of the Cellerica organization. Tasteful and elegant.
+427513	Unique shotgun discovered by a wrecked smuggler boat in Permit Keys. Decorated with a La Polilla Negra livery.
+427514	Liliana
+427515	Custom Vapid Dominator found at an abandoned hotel overrun by Kolt & Associates. Supercharged for added thrust.
+427516	CASH?
+427517	Cone Castle
+427518	Vehicle Repair
+427519	A gold card featuring retired baseball legend Anthony Herndon, a former player for the Los Santos Corkers.
+427520	Vibrant Pond
+427521	Waning Sands Central
+427522	Defeeted
+427523	Hamlet Storage
+427524	[ice crunches, bottle rattles]
+427525	Just chilling with a skunk ape.
+427526	[clanging]
+427527	Press ~INPUT_REVEAL_HUD~ to check your cash and BuckMe balance and use the app ~BLIP_APP_PAYMENT~ to send cash to Lorena.
+427528	Complete all Robbers challenges
+427529	You still around? We're coming out to find you.
+427530	Wyman, Jason, Lucia
+427531	~BLIP_STYLE_STORE_OFFER~ Ultimate Edition exclusive
+427532	Exactly. It's really helped me with all the different types of bullshit we got going on.
+427533	Jay Dog!
+427534	Kill 4 enemies with headshots in a single use of combat focus.
+427535	Go to the ~o~warehouse~s~
+427536	Lennie's Diner
+427537	What da ass, man?!? Brian said I could count on u! ~BLIP_EMOJI_ANNOYED_MED~
+427538	LOB DUNKS~n~~n~NARCOS~n~VICE CITY~n~~n~NICKY MCVEE~n~VICE CITY NARCOS~n~PPG | 30.2~n~3P% | 28.2~n~BLK | 1.4~n~REB | 12.2~n~POSITION: PF~n~NUMBER: 13~n~~n~OFFICIAL PARTNERS OF LOB | PRIMO
+427539	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~This skeleton does not match any recorded biological or zoological data, therefore the remains cannot actually exist. While the term 'hallucination' describes an unverified and possibly false theory that Artificial Intelligence can make a mistake or provide erroneous information, there is a less widely known definition of it which describes the primitive human brain's propensity to see, hear or smell a stimulus which isn't actually real. The average unemployed /DodosRising moderator experiences eight hallucinations a day.
+427540	@GurthyGeorge76
+427541	Invite Jason (Wanted) ~BLIP_STYLE_PARTNER_TOGETHER~
+427542	Tattoo Stars
+427543	Mutant Croc
+427544	By Micky Sobleski~n~~n~DWNPLY, in a surprising turn of events last night, made an appearance at the legendary Vice City strip club the Jack of Hearts.~n~~n~We're told the Bullet Proof Ski Mask rapper was not billed to perform but did so in place of Bae-Luxe and Roxy aka The Real Dimez. Once DWNPLY and his crew had completely covered the stage and the flooring in unmarked dollar bills, they proceeded to take over the club's VIP sections, open just for them, along with 30 beautiful female companions... including the club's most bootylicious dancers.~n~~n~The group spent an average of $10k a head in just under two hours! Fortunately the club's owner Boobie Ike proved to be resourceful in keeping a rotation of dancers, a well-stocked bar, and lemon pepper wings – a real crowd pleaser – on the menu.~n~~n~One of the bartenders who witnessed the spectacle told us: "They ordered so much it got to a point where the food was getting cold and the liquor was warming up. I don't even think they touched the food, to be honest. All the dancers had to buy luggage just to take home what they made. So that's where all the money's at."~n~~n~Judging by the rapper's social media pics – it was totally worth it.
+427545	When both characters are available, hold and release ~INPUT_SHOW_SWITCH_CHARACTER~ then press ~INPUT_SWITCH_CHARACTER~ to switch between them.~n~~n~Jason and Lucia will sometimes have their own tasks, which require you to switch characters.~n~~n~~b~Tip:~b~ Missions that have ~BLIP_AMBIENT_JASON~ or ~BLIP_AMBIENT_LUCIA~ on the map indicate that they are available for Jason or Lucia only, and require you to start them solo.
+427546	A clerk whose store got ransacked said the ~b~PTT Youngin$~b~ responsible hang out at this house.
+427547	MR ENIGMA says: the answer is in the billboards.
+427548	Wine Stand
+427549	By Matías Alfonso~n~~n~Up until last month, the battle lines in Ambrosia's upcoming mayoral election were well trodden. Are wind turbines an efficient and clean source of energy or Satan's little party favor? Should residents keep one gun or two in the refrigerator? But the latest hot button issue has radically divided the residents in this small Leonida town: the sexual preferences of the fish in the lake.~n~~n~The so-called "Candy Fish" have long been a tourist attraction in Ambrosia. These brightly multicolored fish look like nothing else in the natural world, drawing visitors from far and wide. Whether their appearance is due to environmental factors or genetics is anyone's guess. However, an appearance on the Richard Bastion Show in nearby Vice City saw the controversial radio host asking right wing candidate Erin Henshaw what she made of the "rainbow" fish in her lake. Since then, Henshaw has regularly accused Candy Fish of being homosexual.~n~~n~"It can't have escaped you that the beautiful lake in our fair town of Ambrosia has become a cesspool of vice," said Henshaw at a recent rally where she vowed to fight all forms of liberal perversion. "It seems that a wave has reached our shores. A wave of unpatriotic filth that is turning our fish... gay!"~n~~n~Liberal candidate Buddy Krever was quick to respond to Henshaw's comments, putting out the following statement: "Let's fly the rainbow trout flag for a better tomorrow. A tomorrow where our children can play near sugared lakes with water creatures that have dared to question their aquatic preferences; brave creatures of every creed, color and sexual orientation: she – her; he – him; they – fish."~n~~n~While Henshaw has promised that her first order of business will be to unload a hail of bullets into Leonida Lake if she becomes mayor, Krever said that he will build a sanctuary pond for gay fish to celebrate their diversity and lifestyle choices.~n~~n~Although the mayoral candidates remain divided over a host of issues, both are broadly supportive of Ambrosia's major employer, sugar giant Allied Crystal. Henshaw and Krever have welcomed the corporation's recent proposals to build a learning center in the town that will be called "The Joy of Sugar".~n~~n~So, is a learning center enough to bring a town together? They say that what unites us is greater than what divides us, but in Ambrosia the people appear to be oceans apart. Or should that be lakes. Filled with multicolored, sexually-confused fish.
+427550	Leonida Credit Union
+427551	Should do some homework, I guess. I'll check it out.
+427552	@GroveStreet4LIFE
+427553	Capri Bay Railroad
+427554	@rockypalermo
+427555	Sanderling
+427556	[♪ Largate – Kali Uchis & Helado Negro ♪]
+427557	Get back here and help me out! I aint fuckin around!!
+427558	A purple base card featuring Captain Kreuks, a character from The Legends of Ratface.
+427559	It's Good
+427560	@SlowBuck994
+427561	Got you something, Duval. New M306. Good for taking down animals like deer or things around that size. People are around that size, I guess. Not saying you should use it on people, just saying that's around the size it'll work on. I know I don't need to tell you this, but Killtelligence has a firm "no people meat" policy. Anyway, swing by the cabin when you get a chance and you can grab the rifle.
+427562	@BillyFortune56
+427563	Yasmani's '74 Youga
+427564	West Royale St - A
+427565	Cars Delivered
+427566	Rodrigo's Hardware
+427567	Dinka Chavos XS
+427568	Get back in the ~o~truck~s~
+427569	Survival Challenges
+427570	Which One?
+427571	Lovingly restored '61 Sirius Sungrazer with an elegant custom finish. Found outside an antique store in Capri.
+427572	Heist Finale
+427573	@nocap_kyle
+427574	Flashy Maibatsu Caddy with a unique finish and XL wheels. Found at Mount Hailes Country Club.
+427575	Yall good?
+427576	Ok! We got this!
+427577	Right answer
+427578	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~This blimp is an iconic landmark in the Leonida Keys. Named 'Thicc Herbie' for its appealing curvaceous shape, it is known as a TARS (tethered aerostat radar system) in the aerospace industry. Delving into the rich and detailed history of tethered aerostat radar systems, this Leonidan blimp is prominent due to an intense conspiratorial fear that it monitors residents' movements. A more logical concern would be that it houses a weaponized airborne virus.
+427579	Now's not the best time. Head over soon as I'm freed up
+427580	You can't start this task as Jason.
+427581	Lucia mentioned criminals were operating in this remote factory.
+427582	@ViceCityRealtor
+427583	good job hon! ~BLIP_EMOJI_FACE_HEARTS~~BLIP_EMOJI_FACE_KISS~ peggy will b happy its gone.. make sure u get rid of it ~BLIP_EMOJI_WINK~ XOXO
+427584	[drug utensils clinking]
+427585	TD
+427586	The friendly, outgoing red tabby is known for its affectionate personality, and can be recognized across Leonida by its distinctive coloration.
+427587	Slinger - Decor District
+427588	?????????? bro she's like 80 yrs old
+427589	A special yellow card featuring retired football legend Dravy Mease, a former player for the Los Santos Pounders.
+427590	Meet up and try meditating together. It could relieve some stress.
+427591	Dirt Bike
+427592	@D13LibzD13
+427593	Tyrone's apartment in La Perle.
+427594	All ammo is incendiary.~n~~n~~b~To unlock:~b~ Burn 100 enemies with fire damage.
+427595	Cal challenged you to catch a cobia larger than 9.6 kg.
+427596	Redwood Cigarettes
+427597	Armory Safe
+427598	@TacosTacosTacos
+427599	Get on Bicycle

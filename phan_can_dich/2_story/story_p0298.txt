@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan story_p0298 | 350 dong | id 96894-97243
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0298_ban_dich.tsv
+# --- nhom 0x7409e782c51b0fd1 ---
+96894	Yeah okay bye... I got shit to do.
+96895	I've got an active robbery here... extremely active... see you soon.
+96896	Go, okay? Please? Leave me be!
+96897	Come on... Don't fucking do this...
+96898	It's policy, I'm afraid. You need to leave.
+96899	We appreciate your patronage.
+96900	Take that!
+96901	Okay, okay... I'm done running... What do you even want?
+96902	Yup okay, I'm opening it.
+96903	My blood is boiling.
+96904	Thanks for bringing the cops into this. That's just what I need.
+96905	Damn, you're a genuine asshole, aren't you?
+96906	Oh no, oh no! Shit!
+96907	Hey, excuse me! You can't be there!
+96908	Personal space!
+96909	Hm... well...
+96910	~sl:0:4.2~Yes, hi. Someone's trespassing, please send some officers...~sl:0.78~Thanks... Yeah, see you shortly.
+96911	Oh? Damn.
+96912	Yes, yes of course, absolutely.
+96913	Uh. Not now, sorry.
+96914	Excuse me, I don't think you're allowed back here?
+96915	I'm begging you! Alright? I'm begging!
+96916	Oh shit, what else?
+96917	You take care now! Bye-bye!
+96918	The money is in the register... you can handle it.
+96919	Oh no, we're cashless! It wasn't my decision, I'm all analog, please believe me!
+96920	Don't make me call the cops... I'll do it.
+96921	No... Are you kidding me?
+96922	Class act.
+96923	Excuse you! Damn.
+96924	That's all there is! You've cleaned us out!
+96925	Don't! Stop! Stop! Don't do it!
+96926	Would you be so kind as to back the hell up?
+96927	I'm within my rights to call security.
+96928	That was too much.
+96929	Well, I'm always here if you change your mind.
+96930	Stop! Get off now!
+96931	So, how about you get on with your day?
+96932	I'm not just gonna take this shit!
+96933	Stop or cops will be kicking down that door.
+96934	Did they get us?
+96935	Oh no, not today! Take this dog and pony show outside!
+96936	I'd like you to leave me alone now.
+96937	Well, what do I expect in this town?
+96938	Stop this crap, come on out.
+96939	Oh fuck! You actually shot me!
+96940	Could you fuck off!
+96941	Just do me a favor and don't come back.
+96942	Oh well... thank you.
+96943	Ah no! Why?
+96944	Neither of us want to deal with the police, but you're giving me little choice in the matter.
+96945	Hope you have your rabies shots... this one's feral.
+96946	Oh shit! The fuck is wrong with you?
+96947	What's going on? Stop! Stop!
+96948	So... I'm going to need you to vacate the area.
+96949	Hey, just stop, alright? Stop.
+96950	Need assistance?
+96951	Yeah, I'm closing the books on this, we're done.
+96952	I just made up my mind... I won't take this... I'm a free man...
+96953	I don't need the abuse! I really don't!
+96954	Come on, don't do this shit! The fuck I ever do to you?
+96955	Okay. What's your plan exactly?
+96956	Apologies, but we're cash only... Yes, call me a Luddite. The ATM is right over there though.
+96957	I'm thrilled for you.
+96958	Pardon me, this area is off-limits.
+96959	You still need to leave. Hop to it.
+96960	I'd appreciate a little space.
+96961	Excuse me! Do you mind?
+96962	I know you can hear me. It's your turn to talk.
+96963	Mhm, there you are.
+96964	No, I-I'm not doing that!
+96965	Um... yes?
+96966	Yeah okay... You take care now...
+96967	Hey, what're you up to?
+96968	Take all the time you need, make yourself at home.
+96969	I'd rather you didn't!
+96970	Oh uh, you again.
+96971	Always some kinda fuckery.
+96972	Hey! Could use a little backup here!
+96973	Oh for crying out loud... get down!
+96974	Look, I'll call the cops... You're not giving me many options.
+96975	Last chance... Put away the weapon.
+96976	Oh shit! Whoa!
+96977	Fuck this... I'm leaving... I'm gone, alright?
+96978	Why are you hovering? What is it?
+96979	Not what I need.
+96980	Think you could move?
+96981	Hey, hey, hey, how about you don't?
+96982	You took everything! Please, just go
+96983	Nope, not engaging.
+96984	I'm so sorry, but I can't allow you in here.
+96985	Oh shit! Go to hell!
+96986	Hold your horses! I'm going.
+96987	Too hard to say “excuse me”?
+96988	Argh! Why do that?
+96989	Fine, all you.
+96990	Wait, hold up!
+96991	Um... can I help you?
+96992	You're right! Let's collectively move on, great plan.
+96993	No, no, no, no, shit...
+96994	Security! I need security!
+96995	Oh come on! We just did this!
+96996	Fine, your call. I'm preserving my peace.
+96997	And like clockwork, here comes the migraine.
+96998	Oh shit, yes, take it all.
+96999	Uh huh, keep on pulverizing your meniscus.
+97000	Oh apologies, but that's off-limits.
+97001	Look who's back... Lucky me.
+97002	Oh! Excuse me?
+97003	Oh, that sucks.
+97004	Hey! No touching!
+97005	Well then!
+97006	You have a disorder or something? A disorder that makes you a dick?
+97007	Yeah, don't be such a nuisance.
+97008	Excuse me, you can't be here.
+97009	I knew this fucking state would kill me eventually...
+97010	Call an ambulance! And tell them to bring the good drugs!
+97011	I'm so sorry, but we don't offer credit.
+97012	Yeah, not good.
+97013	~sl:2.02~Uh, 911? I need help... I'm being robbed!
+97014	What a shithead...
+97015	Why even bother.
+97016	Fine then!
+97017	Sorry no, my mind is elsewhere.
+97018	Hey, hey, hey! You see this?
+97019	Oh shit... that's not good...
+97020	No, no, no, please no.
+97021	Mmhm, right you are...
+97022	On with it then.
+97023	Listen, listen, there's more stuff in the back. I won't stop you.
+97024	I need a nice long cuddle session.
+97025	Excuse you! Stop!
+# --- nhom 0xc57ddfd53fb65061 ---
+97026	Me and my niggas gonna fuck yo' shit all the way up... just wait...
+97027	Man, fuck outta here...
+97028	Yo, yo, yo, yo, you tryin' to do somethin' out here huh? Or you just wanna chit chat with a nigga?
+97029	Is you serious right now? What the hell?
+97030	Ugh... what the hell?
+97031	Cut the fuckin' shit!
+97032	~sl:0:3.94~It's not my fuckin' time, man, shit! I ain't goin'... I ain't!~sl:0.15~Y'all got me fucked up out here for real! Shit...
+97033	Man, shit!
+97034	No, what the fuck you doin'? Shit! Shit, man, what the fuck?
+97035	A'ight, a'ight, man, shit! Fuck off me!
+97036	Ay, hell naw! It ain't- you ain't seein' straight, man! It ain't me!
+97037	I ain't got shit to do with nothin' you on! For real...
+97038	I'm 'bout to call the nurse to come get yo' ass...
+97039	~sl:0:2.68~Goddamn it, man, shit! Why it always gotta be me?~sl:0~Fuck! I don't wanna die... not before I collect on my bitches...
+97040	Crazy-ass shit, bruh...
+97041	Ay, you ready to apologize to Big Papa, now?
+97042	Man, fuck outta here with that fake-ass shit!
+97043	The fuck wrong with yo' dumb ass?
+97044	A'ight, cool, I got you...
+97045	You a fuckin' rotten-ass bitch, you know that? Fuck you! I'm coming back for yo' ass, mmhm, wait!
+97046	Bitch, is you crazy?
+97047	~sl:0:4.26~Damn... I ain't wanna go out like this, man... ow!~sl:0.09:2.82~Where my lamb chops at... where my Shayna?~sl:0.08~That was a real-ass bitch... I liked you kinda... shit...
+97048	You look better already!
+97049	Uh-uh, motherfucker, you must wanna get pimp slapped. That's on yo' bucket list?
+97050	Argh, shit! The hell?
+97051	You better get the fuck up off me!
+97052	Goddamn, bruh...
+97053	Psh, you ain't talkin' 'bout shit, motherfucker, I'm gone...
+97054	You a lil bitch!
+97055	Oh my damn... fuck...
+97056	~sl:0:2.21~Ay, man, I'm a real-ass nigga, you feel me?~sl:0.25:1.08~You don't even know shit.~sl:0.08~I ain't fuckin' with yo' stupid ass.
+97057	~sl:0:2.81~Ay! C'mon, y'all see a motherfuckin' pimp down out here!~sl:0.1:4.03~I need stitches! And a bitch... any of 'em, fuck...~sl:0.07~C'mon, help a brother out, damn!
+97058	Motherfucker, you can't DRIVE?
+97059	Mother...
+97060	Come on, shit... you doin' too much, bruh... quit...
+97061	Ay, man... whoa, whoa, whoa, whoa, ay, ay!
+97062	Agh! Yo, you fuckin' serious?
+97063	Hell you doin' now? Lose with some motherfuckin' dignity, bitch! Skedaddle!
+97064	Ay, uh... sorry, damn...
+97065	Hold up, bruh... hold up, shit!
+97066	I ain't dealing with no more nut-ass shit today...
+97067	Try somethin'!
+97068	Fuck this shit, man... hell nah...
+97069	Motherfuckers don't be talkin' 'bout shit...
+97070	You need to find yo' ass a priest! Cough them ugly-ass demons up!
+97071	Big back ass!
+97072	Ah nah, I ain't doin' that shit...
+97073	Yeah, I run this shit out here... you better ask somebody!
+97074	The fuck you want... y-y-you tryin' to be one of my bitches or somethin'? I'll get the paperwork, damn!
+97075	Fugly bitch!
+97076	Come on, man, damn! We off it!
+97077	~sl:0:2.69~Nah, nah, nah, nah, nah c'mon man, be smart about this shit...~sl:0.15~They gonna lock yo' ass up with roaches and bologna sandwiches, no mustard.
+97078	Fuck, man, this ain't it... is it? Everything gettin' dark... oh my eyes closed... fuck, bruh...
+97079	Ooh motherfuckers out here wilin' for real...
+97080	Lil bitch!
+97081	Uh, nah, we good, we cool... we good...
+97082	Fuck-ass bitches...
+97083	Slurp my dick!
+97084	Ay, man! The hell you doin'?
+97085	~sl:0:1.86~Come on, don't do this shit, man.~sl:0.03:1.52~I'm-I'mma get you all kind of bitches~sl:0:1.75~you only ever seen on the Geography channel.~sl:0.04~I'mma show you, man, just don't kill me!
+# --- nhom 0x9f66d6387fa6163d ---
+97086	~sl:0.95~Anyway...
+97087	~sl:0.69~Why?
+97088	~sl:1.31~Okay, okay...
+97089	I'm... I'm gonna go, okay?
+97090	Oh... Oh shit... Ah...
+97091	Hey, stop! Get off of me!
+97092	~sl:0:0.71~Whoa...~sl:0.71~Don't mind me.
+97093	Please, just leave me alone!
+97094	Hey, don't make me use this!
+# --- nhom 0x472735325e0ac695 ---
+97095	In Spanish: Is this heaven or hell?
+97096	In Spanish: Having trouble with the lady my friend?
+97097	In Spanish: Are they IAA?
+97098	In Spanish: Let's fucking go!
+97099	Gimme your best, girl! Come on!
+97100	In Spanish: Okay, it's over.
+97101	You gonna make us come in?
+97102	In Spanish: What did they come for?
+97103	In Spanish: Where the hell are they?
+97104	In Spanish: Who pissed her off?
+97105	In Spanish: Someone look over there!
+97106	In Spanish: Maybe this asshole just ran?
+97107	In Spanish: This is a hate crime!
+97108	In Spanish: You first brother!
+97109	In Spanish: They should put armor on them. Like medieval knight shit.
+97110	In Spanish: You talk too much.
+97111	In Spanish: Agh, no! This motherfucker got me!
+97112	No no no, ¡por favor!
+97113	We're getting old, come out!
+97114	In Spanish: Even looking?
+97115	In Spanish: Argh... What time is it?
+97116	Pollo diablo, am I right?
+97117	In Spanish: Oh shit...
+97118	In Spanish: You need help there?
+97119	Kill that fuckin' bird!
+97120	In Spanish: This guy...
+97121	In Spanish: Oh shit, oh shit, this is the end...
+97122	In Spanish: I don't want to die in this shithole country!
+97123	In Spanish: I told you Gringoland was shit...
+97124	In Spanish: Back up! Back up!
+97125	In Spanish: What the fuck was that?
+97126	End of the road, coño.
+97127	You see this? Huh?
+97128	That's me! One hundred dollars, bitch!
+97129	In Spanish: Man down, shit!
+97130	In Spanish: Crazy people, Oh my God...
+97131	In Spanish: Help! Please someone help me!
+97132	~sl:0:3.98~In Spanish: Did you guys know stealing is legal here?~sl:0.26:3.57~Stores have a no chase policy.~sl:0.22~I grabbed some stuff from Le Chien... Very nice by the way.
+97133	In Spanish: Use your talons! Talons!
+97134	In Spanish: Over there! I can't get there!
+97135	Hey! Why the hell you do that?
+97136	In Spanish: Get your ass down from there.
+97137	Don't do it! If you kill me, you're dead!
+97138	Look, you wanna fight, we fight.
+97139	In Spanish: Finish it!
+97140	In Spanish: Fatass...
+97141	~sl:1.73~In Spanish: My God... My God, no!
+97142	'Ey fuck this!
+97143	In Spanish: Go, go!
+97144	Ay fuck you.
+97145	In Spanish: Die then!
+97146	In Spanish: Whatever you say.
+97147	In Spanish: You don't fuck with me!
+97148	In Spanish: Shut up! It's time to shoot!
+97149	In Spanish: Weirdo...
+97150	In Spanish: Eh, ehh, you don't see me, or what?
+97151	In Spanish: What? What, bitch?
+97152	In Spanish: Let's just wait. They gotta come out sometime.
+97153	In Spanish: What were we saying?
+97154	In Spanish: Ay! Get off!
+97155	In Spanish: What's this shit?
+97156	In Spanish: Ehh, what the hell?
+97157	Okay, if you want...
+97158	Stand still!
+97159	Finish it!
+97160	Come back! I'm not done with you!
+97161	Agh! Motherfucker!
+97162	In Spanish: Those bastards are fucking gone. Stop looking!
+97163	Hey crazy! Over here!
+97164	In Spanish: 'Ey! They got me!
+97165	In Spanish: Run, rabbit!
+97166	In Spanish: Fuck! They got our shit!
+97167	In Spanish: How you feeling now, beautiful?
+97168	In Spanish: Loser.
+97169	You wanna fuck with me?
+97170	In Spanish: Idiots everywhere.
+97171	In Spanish: Fuck you, asshole!
+97172	In Spanish: Go for the face!
+97173	What you waiting for? Come on!
+97174	In Spanish: Anyone check for her over there yet?
+97175	In Spanish: The fuck are you doing? Get down here now!
+97176	In Spanish: You guys fuck this up, or what?
+97177	In Spanish: Cover the exits! Now!
+97178	In Spanish: Just my fucking luck.
+97179	I can keep going! You?
+97180	Ugh, no...
+97181	In Spanish: Got them!
+97182	In Spanish: Don't let them just drive outta here, goddammit!
+97183	In Spanish: Beg!
+# --- nhom 0x2352c4f716c9b0a7 ---
+97184	Who are these guys?
+97185	Mm, let's see what goes down first.
+97186	Who gives a fuck, put 'em down!
+97187	Yeah, I'mma cut something outta you, boy, best believe.
+97188	Yo, we got some fuckin' tweaker in here!
+97189	Nah, I think I'm gonna take a look.
+97190	You, uh, hit some fuckin' traffic up there, or what?
+97191	Alright. I'll follow you.
+97192	Okay, you take it. I'll catch up with you later.
+97193	Cool bags. What's in them?
+97194	Okay, c'mon.
+97195	Hey look, you want 'em or not?
+97196	Okay, guys, so zero out of ten for keepin this on the DL...
+97197	Shit! Is that the feds?
+97198	~t~In Spanish: You too, bro.
+97199	~sl:0:1.19~Oh...~sl:1.28:4.31~Shit, I was sure he was gonna miss. I owe you fifty bucks.
+97200	IRS, I got some paperwork for you guys to sign...
+97201	We got someone!
+97202	Whoa, hey, hold up. Who is that? They with you?
+97203	Okay, fellas. Load it up. Let's get back to the hotel, my dick needs suckin'.
+97204	These motherfuckers, unbelievable. Yo!
+97205	You see that plane?
+97206	Ahh, you junkie fucks! Who the hell is this?
+97207	Take the van! Back to the bar! Now!
+97208	Stippled?
+97209	Hey. Y'all turn around. You're lost.
+97210	Huh, I'm guessing another off-the-books flight.
+97211	Fuck we need you for then? I don't speak Chinese neither.
+97212	So which half's mine?
+97213	Hey, look who it is!
+97214	Wait, I wanna see how this goes down.
+97215	Wait what the fuck? Someone's here!
+97216	Jesus, what the fuck?
+97217	Oops, didn't meant to interrupt...
+97218	~sl:0:1.13~Mmhmm.
+97219	You. Take 'em. You. Money. Good. Let's go.
+97220	Y-yeah...
+97221	Fuck! Grab the bags and we'll sort it out at the hotel!
+97222	So cut me out. See how far you get.
+97223	Ain't that the truth.
+97224	Motherfuck... how d'you get in here?
+97225	We should take the van. Whatever's in there's gotta fetch a price...
+97226	Fuckin' dumb ass tweaker crashed the deal!
+97227	Hey! Get your hands off your dicks! We're being followed! Fuckin' shoot 'em!
+97228	That one of 'em?
+97229	What you thinking? We go introduce ourselves? Could be worth something...
+97230	Okay, catch you later.
+97231	Uhh, yeah. Ran into a few problems, but we're all good. Where's the money?
+97232	Well, this isn't suspicious...
+97233	Shoot 'em! Blow it!
+97234	Hey, you see that? Coming in low.
+97235	Oh! That smells good!
+97236	Could be something in this... Reckon we take 'em?
+97237	They're right behind me! Fuckin shoot 'em!
+97238	Hey, you guys want to give me a cut? Or should I take all of it?
+97239	Think we got 'em.
+97240	Ay, shit! Who-who the fuck is this?
+97241	Look who finally decided to show up.
+97242	See that? You wanna bet what it's carrying?
+97243	Mmhmm. Stippled?

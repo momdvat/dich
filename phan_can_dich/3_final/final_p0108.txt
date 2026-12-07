@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0108 | 350 dong | id 239983-240332
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0108_ban_dich.tsv
+# --- nhom 0x31147a30fad67a3c ---
+239983	528, got a whole new crime scene here, dispatch!
+239984	Hey. gotcha!
+239985	Your parents should've hit you more...
+239986	Last warning! Stop right now!
+239987	She's pinned! Move in on her!
+239988	What's the story with that stupid mask, huh?
+239989	528, let's do this!
+239990	Keep your eyes open for this asshole!
+239991	No sudden movements, just stay still.
+239992	Get out now, or else!
+239993	Hands! Show me those hands!
+239994	Push up! Push the fuck up!
+239995	Stay frosty, everyone!
+239996	There he is! I got him!
+239997	Damn it, lost visual, dispatch. Gonna keep looking...
+239998	No way they all made it outta here... Find them!
+239999	Listen to me, don't fuckin' move, okay?
+240000	Yeah, get a move on.
+240001	Perp's running!
+240002	Ay, you need to get outta here, you understand me?
+240003	Yeah, dispatch, it's pretty cold here.
+240004	Hey! Area's off limits, you can't be here!
+240005	There a reason you're hiding? Something going on here?
+240006	~sl:0:1.49~What's with you? Knock it off!~sl:0.6~Idiot...
+240007	You wanna go to jail? Move!
+240008	Yeah, dispatch, I think I might have the suspect in sight.
+240009	Stop or we will run you off the road!
+240010	Turn and face me!
+240011	Police! Drop the gun! Do it now!
+240012	Put it down, or I'll shoot!
+240013	Gonna need an ambulance, dispatch. We got wounded.
+240014	Whoa, where'd the hell that come from?
+240015	Don't be an idiot! Show us those hands!
+240016	Hey, if you're gonna act like a freak, do it somewhere else!
+240017	Shit! Dispatch, they jacked the truck!
+240018	Uh huh. You're lucky I'm on the clock. Leave...
+240019	Hey, right now!
+240020	Perp's got a boat!
+240021	Show me hands!
+240022	Whatever it is, can't help...
+240023	Moving in, go, go, go!
+240024	Didn't learn your lesson, huh? What do you want?
+240025	Officer's hurt! Got an injured officer!
+240026	Dispatch, where's that back up, goddammit?
+240027	I will shock you, cooperate or I will shock you!
+240028	Shit! Another! Multiple shooters!
+240029	Stop or I'll shoot!
+240030	You need to stop! Now!
+240031	Whoa, hey, you can't talk like that to a cop. You trying to suck concrete right now?
+240032	Oh God, what the hell? Freeze, don't move!
+240033	I don't got time to mess around, okay? Knock it off.
+240034	Dispatch! We need some backup out here!
+240035	Yeah, dispatch, I got better shit to do. Gonna disengage.
+240036	Try that shit after I break your jaw...
+240037	Leave, or I'll have you arrested for obstruction.
+240038	You raise that gun, you're dead!
+240039	In a car! Suspect is now in a car!
+240040	Area's off limits, don't get any ideas...
+240041	Perp's down there!
+240042	Things aren't looking good for you guys! Just come out now or it'll get way worse!
+240043	Just stop! Don't piss me off!
+240044	Don't be stupid! You got nowhere to go!
+240045	Which one of you are going to tell me what's going on here?
+240046	Hey! Clear the area, now!
+240047	You see what's goin' on, right? Turn around!
+240048	Oh real nice, smartass. I put smart people in jail. Let's go.
+240049	Just got here, dispatch. No sign of her yet.
+240050	Hey, knock it off. Get outta here.
+240051	Ay, stop! Stop!
+240052	Whoa, hey, wait!
+240053	Hold on, I'm on duty right now, what is it?
+240054	You follow me, and I'm allowed to treat you as a threat. That what you want?
+240055	Psh... these assholes, right?
+240056	Need a little backup over here!
+240057	Police. Police, what the hell's going on here? One of y'all better fess up!
+240058	I think I got somethin'. Stand by.
+240059	Yeah, okay, not falling for it. Get outta here.
+240060	Come on you furry little idiot, where are you?
+240061	Sure, yeah, no problem...
+240062	Never mind, dispatch. Not our perp...
+240063	Cut it out, alright?
+240064	Alright, I've had enough of you! Let's go!
+240065	Move up! Let's go, let's go!
+240066	Confirmed, it's our guy! Moving in!
+240067	'Kay... whatever...
+240068	'Ey! Clear out!
+240069	ID confirmed. ID confirmed, engaging!
+240070	Goddamn it! How the fuck they slip us?
+240071	Okay! Now stay right where you are, got it?
+240072	She's using cover!
+240073	That was so funny you win a prize! Night in a cell. Time to collect.
+240074	~sl:0:2.52~Dispatch, confirmed, we got a furry vehicle here!~sl:0.29~Who knows what kinda fucked up shit they got in there, I'm moving in!
+240075	Yup, that's them, dispatch. Moving in...
+240076	Get down! Get on the ground!
+240077	Hey! Idiot! Time to move along!
+240078	We lost 'em... sweeping the area!
+240079	We won't ask again!
+240080	Okay, you pissed me off, time to go!
+240081	Shut up. Shut up!
+240082	Whatever, I don't have time for this...
+240083	~sl:0:1.72~I just got some questions for you.~sl:0~Let's take a ride to the station, huh?
+240084	I ain't gonna tell you again! Be quiet!
+240085	Cut the attitude! I got ways to make you honest.
+240086	Watch those hands, looks like a weapon!
+240087	Hey, what's the situation here, huh? What's going on?
+240088	What the hell? Get back here!
+240089	I said stop! Stop now!
+240090	C'mon! It's gonna hurt when I catch you!
+240091	Now stay right there, you understand me?
+240092	Turn around! That means now!
+240093	528, just got here too.
+240094	Drop them! Put them down!
+240095	Yeah, 528, that's affirmative.
+240096	I'm this close to shocking you!
+240097	Don't you move!
+240098	Get off that stupid little scooter, c'mon!
+240099	~sl:0:2.71~Multiple bodies, dispatch. I repeat, we have multiple bodies.~sl:0~We're dealin' with one sick fuck.
+240100	I said stop! That means now!
+240101	'Kay, later...
+240102	Damn! Don't know how that didn't work. Perp still on the move...
+240103	Did you not hear me? I said cut it out!
+240104	Clear the area! Come on, let's go, let's go...
+240105	Dispatch, requesting immediate back up!
+240106	Dispatch! Requesting a SWAT team, asap!
+240107	Let's just have you take a seat in my squad car so we can sort this out.
+240108	Gimme your hands. Don't try anything stupid.
+240109	Fuck, I can't get 'em!
+240110	Last warning, do not move!
+240111	Turn around and get outta here!
+240112	C'mon, miss. You need to clear the area.
+240113	Don't move an inch, you understand me?
+240114	You another idiot that's been indoctrinated with this “don't talk to cops” crap?
+240115	Shit, dispatch, we got a body.
+240116	528 on scene. Lookin' for our guy right now.
+240117	Move up, move up.
+240118	You need to step back...
+240119	Hey! You see the uniform, idiot?
+240120	Dispatch, we might have some idiots following us, gonna keep an eye on them...
+240121	Show me your hands! Now! Hands!
+240122	What are you doing-? Away from the body! Now!
+240123	Moving to PIT, watch this, boys!
+240124	Ay, just be smart, alright?
+240125	Stop running! I will catch you!
+240126	Stay right where you are.
+240127	Perp's on a bicycle!
+240128	Yeah, whatever, just watch yourself...
+240129	Surround the building! Cover the exits!
+240130	Put the gun on the ground!
+240131	Ah, screw this. Idiot.
+240132	Hey! Outta there! Clear the area, you gotta go!
+240133	528, we need some backup out here!
+240134	Shots fired! Repeat, shots fired!
+240135	This isn't a game, alright? Move it!
+240136	528, might have one of those furries out here! Have backup on standby, I'm checking it out...
+240137	Fuckin' civilians... swear to God...
+240138	Don't shoot! I'm done! Just go!
+240139	Yeah, 528 inbound.
+240140	I'm just trying to get some answers here. You won't cooperate, we're gonna have a problem...
+240141	Let's get outta here. Have the detectives do something for a change...
+240142	Drive like an idiot, you go to jail! Congrats, idiot...
+240143	Yeah, I got eyes on the possible vehicle.
+240144	I'm about to hit your ass with the stun-gun!
+240145	Do not push me, move along.
+240146	Hands! Lemme see hands right now!
+240147	Final warning! Exit right now!
+240148	Keep it movin'!
+240149	He's gotta be around here somewhere, goddamn it!
+240150	Hey! What, you thought I wouldn't find you?
+240151	Police! I got you! You're done!
+240152	S-Stay down!
+240153	Ah, shit! Someone help me out over here!
+240154	Dispatch, can I get another description of the vehicle?
+240155	Suspect now in a vehicle!
+240156	Keep this up and we're gonna have a problem, you understand?
+240157	I got 'em in sight!
+240158	Yeah, that's them. I'm gonna make the arrest.
+240159	You need us for something, or what?
+240160	Whoa, we got a crazy wreck over here!
+240161	Shit! We got an officer down! Officer down, damn it!
+240162	Ay, I'm gonna need you to clear the area!
+240163	~sl:0.76:2.34~Yeah, not looking to get a street named after me.~sl:0.3~Have a good one...
+240164	'Ey, put that damn thing away.
+240165	Ugh, shit! Fuck... fuck this...
+240166	Hey! No running!
+240167	Not a chance!
+240168	Yeah, I'm not seein' the suspect.
+240169	Down, right now! Get down!
+240170	PIT failed! PIT failed!
+240171	Ahh, stop! Stop running!
+240172	You're so lucky I don't feel like doing the paperwork. This is a warning. Don't pull this crap again!
+240173	Keep those hands where I can see 'em!
+240174	Yeah, we're on the lookout right now.
+240175	Okay enough of this, you're under arrest! Gimme those hands!
+240176	Hey, we just wanna talk! Don't make us come in there!
+240177	Lost sight!
+240178	There's two of 'em, this shouldn't be this hard!
+240179	Drop the knife! Drop it now!
+240180	Perp's taking cover!
+240181	Dispatch, they're runnin' for it!
+240182	I lost sight of 'em
+240183	Gonna try another PIT, dispatch!
+240184	For my safety and yours, I need you to put the weapon down.
+240185	Agh! You're dead for this!
+240186	New vehicle! Perp is in a new vehicle!
+240187	Ay, back up!
+240188	Got you now, dumbass!
+240189	Yeah, I'm on scene.
+240190	You trying to make a problem for yourself? That it?
+240191	'Ey, there's gonna be a real issue if you don't stop.
+240192	Sir, you gotta keep it movin'.
+240193	Cancel that. Not what we're lookin' for.
+240194	Dispatch! Suspect is attacking bystanders!
+240195	My boys are on the way, game over for you!
+240196	Nah, that's a negative.
+240197	Hey! You over there! Stop!
+240198	She can't be far! She ain't that fast!
+240199	Need you to step back!
+# --- nhom 0x978612ae4a09543d ---
+240200	You can stow the groceries in your trunk ~BLIP_STYLE_PERSONAL_VEHICLE~ to transport them back home ~1b~
+240201	Take the groceries to the kitchen
+# --- nhom 0xf528b8be34845d8e ---
+240202	Take Deal
+240203	Punch the ~o~clerk~s~
+240204	Just Shop
+# --- nhom 0x57ba5837ef2a8123 ---
+240205	Open fire on 'em!
+240206	Shoot her! Shoot her!
+240207	Do not move. Stay there!
+240208	Police! We got you now... all of you!
+240209	Oh, look who it is!
+240210	You going to be a problem for me?
+240211	They're running! Multiple suspects!
+240212	Stop! Or we will resort to force!
+240213	Not happening. Keep moving.
+240214	Hey, this is aggravated stalking of a police officer. Stop.
+240215	Yeah, now turn around. Face me.
+240216	What'd I just say? Walk!
+240217	Confirmed, that's them! Moving in!
+240218	Police! Exit with your hands up!
+240219	Clear the scene!
+240220	Hey! Get your ass down here!
+240221	Hey! Keep showing me those hands!
+240222	741, on arrival!
+240223	All of you, out! While it's still easy!
+240224	Sir! You need to move.
+240225	741, lost visual on the group. Searching now.
+240226	I can't get at 'em!
+240227	Firing!
+240228	You don't come out, we're sending the dog in!
+240229	Wounded on scene! Send fire rescue!
+240230	Drop the gun! Last chance!
+240231	These motherfuckers think they're so smart...
+240232	You need to back it up.
+240233	Stop. Do what I say or we're gonna have a problem.
+240234	We'll find them!
+240235	Hey! Got a robbery here!
+240236	741, confirmed officer down! Officer down!
+240237	Don't fucking hide, asshole! Get out here!
+240238	I see that thing in your hands, we're going to have a problem. Got it?
+240239	Eyes up, come on!
+240240	741 on scene. Beginning walkthrough now.
+240241	Stop, or you're getting shocked.
+240242	741, lost visual! Searching now...
+240243	Paws up! Show me the paws!
+240244	Hey. We doing this? Because I'm so ready.
+240245	Enough. Get out. Let's go.
+240246	I said shut the fuck up!
+240247	Freeze! Police!
+240248	You wanna explain what you're doing here?
+240249	We know you're here! Come out with your hands up!
+240250	Move. Move. Clear out. Come on.
+240251	Got him pinned here!
+240252	Stop! Hey! Stop there!
+240253	Final warning! Come out, now!
+240254	741, I need backup!
+240255	No more warnings! Stop or I shoot!
+240256	Hey, dispatch, give me a rundown of our vehicle?
+240257	741, requesting backup!
+240258	We'll get her!
+240259	741, ready to go!
+240260	Closing in... Closing in...
+240261	People get shot for less...
+240262	This is your final warning! Stop!
+240263	Hey! Attempted robbery! Lock this thing down!
+240264	Looking for suspect now!
+240265	Hey! Move this vehicle, civilian!
+240266	Give me your hands! Hands!
+240267	Know what? Not my problem until I hear screams.
+240268	741, need backup now!
+240269	Stop running! Give up now!
+240270	Breach! Hey! Breach!
+240271	I said don't move. Last warning!
+240272	741, it's him! Engaging!
+240273	Eyes fucking open! Watch for them!
+240274	Hey, stop! Now!
+240275	Can't be here!
+240276	Hey! You're not authorized to be in this area.
+240277	741, can't find either one of them. Searching...
+240278	What do these fucking people not get? We gotta bust some heads so they know who's in charge.
+240279	Hey, back it up.
+240280	Back away! Don't touch that corpse! It is state property!
+240281	Suspect has a car!
+240282	You all have anything you'd like to report?
+240283	Don't see him anywhere!
+240284	You're just making me angrier! Stop running!
+240285	Dispatch, en route now.
+240286	Dispatch, K9 unit has been released!
+240287	Who's got him?
+240288	Reporting a major traffic incident, dispatch!
+240289	Freeze right there!
+240290	Can't see the shooter! Taking fire!
+240291	You need to turn around. Can't come this way!
+240292	No eyes on the suspect here.
+240293	You need to respect me. Understood? I'm watching you.
+240294	Weapon! Watch out!
+240295	741, suspect is attacking!
+240296	Yeah, that's it. Now stay still...
+240297	Let's find this asshole.
+240298	Step aside, civilian.
+240299	Nowhere to go! Out!
+240300	Enough of that bullshit! Get out of here now.
+240301	You see them anywhere?
+240302	Do as I say.
+240303	Stay on the ground!
+240304	741, requesting air support now!
+240305	Set the box! Let's go!
+240306	Move! I need you to fucking move!
+240307	Hey! Hands!
+240308	Don't you fucking move.
+240309	Stop or I will shoot you!
+240310	Suspect has a shocker! Watch it!
+240311	False alarm, dispatch.
+240312	741, K9 is now active!
+240313	Hey, cut that weird shit out. It's pissing me off.
+240314	I know you're here! Don't try anything, you furry fuck!
+240315	Perp just boarded the train!
+240316	Hey, hey... letting you off with... uh... a warning. Don't do anything stupid.
+240317	Now don't... move...
+240318	Hey! Uh...
+240319	Hey! Let's move up!
+240320	Don't move. We just want to talk.
+240321	ID confirmed! 741, moving in now!
+240322	Don't shoot! Stop! Don't!
+240323	Keep moving, civilian.
+240324	Stun 'em!
+240325	She's got something!
+240326	Watch for 'em!
+240327	Suspect's firing! Shots fired!
+240328	Police! What did you do?
+240329	Get out of here. Now.
+240330	Paws up! Don't try anything, furry!
+240331	Drop the weapon! Drop it now!
+240332	I'm going to need you to come with me now.

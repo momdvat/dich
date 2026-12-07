@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0589 | 350 dong | id 390906-391255
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0589_ban_dich.tsv
+# --- nhom 0x6241392fe664c0b7 ---
+390906	Yuh, makes me bad hot...
+390907	ator don't like no staring, I don't like no staring! No staring!
+390908	I'm not going mess with a messer, nope!
+390909	Got a gator need to kiss.
+390910	Ain't listenin'! Keep... keep to yourself!
+390911	Ain't ignore me, got a lot of things need saying! Going hear them!
+390912	You stink right... gator piss... I like that.
+390913	Don't know. Don't need to know. Don't wanna know. Get!
+390914	No more shit!
+390915	Piss off wrong mud lady!
+390916	Get now! No more this!
+390917	Back! Don't you slurp what's mine!
+390918	Killing me... It going get that curse on you!
+390919	Don't start nothing with me!
+390920	Shut that up, got no truth in you.
+390921	Mind's gone! Gone! Sense gone with it!
+390922	Take me now, Bubba! Take me!
+390923	Hope the snapper eat your face...
+390924	Worrying ain't for, lady! No worrying! I'm here!
+390925	How you ain't gone? How? I go!
+390926	None them witchy words going these ears!
+390927	Slice you up for gator! He hungry!
+390928	Show me that head! Little brain going to be swimming in blood!
+390929	Ohh, dirt words! Dirt words! I put 'em back down your mouth!
+390930	Tricks? Ain't falling for them! Never will! Leave!
+390931	Getting on them mean getting on me, so bring on!
+390932	Mhm. Even Ma learnin' before mistakin'.
+390933	Gator up now!
+390934	Gonna go, gonna go, you smell wrong!
+390935	Scary? This? This scare ya?
+# --- nhom 0xba0513415f0eaa33 ---
+390936	You don't have enough cash to pick a track at the jukebox.
+390937	Select multiple songs to add them to a queue.
+390938	Someone else is currently using this jukebox.
+390939	The queue for this jukebox is currently full.
+390940	Playing
+390941	Next Up
+390942	Power On
+390943	80s
+390944	Hip-Hop & RnB
+390945	Latin
+390946	~BLIP_PICKER_MULTI~ Jukebox
+390947	Power Off
+390948	World
+390949	Track queued.
+390950	Queued
+# --- nhom 0xf0d082cf6add06c9 ---
+390951	The trial was ruined.
+390952	Complete the ~o~leap of faith~s~
+390953	Complete the course
+390954	Get as much air time as possible
+390955	The bike was destroyed.
+390956	CIRCUIT COMPLETE
+390957	Go to the ~o~next trial~s~
+390958	An AudaCity engineer died.
+390959	Second Penalty
+390960	The AudaCity project will not work with you again if you abandon the job.
+390961	Return to the ~o~test area~s~
+390962	Hitting the branded boxes will earn you a penalty.
+390963	Return to the ~o~AudaCity engineer~s~
+# --- nhom 0xf3bf37ce6ebfbe25 ---
+390964	Nah this ain't even fair on you, bro, I'd beat the fuck outta you. Hell with it.
+390965	Talk to me when you put on some real muscle.
+390966	You ain't seven-feet tall. Denied.
+390967	Mm-hmm, next time I'll beat your ass.
+390968	Yo, this fool's just a dead beat...
+390969	Yeah, loving the gains.
+390970	Fuck it, fine...
+390971	Oh, yeah? Fucking good one!
+390972	Stop acting like a dumb ass.
+390973	Keep your shit together. Alright?
+390974	Fucking seriously?
+390975	Go dry off! You're getting everything wet!
+390976	What you fucking looking at?
+390977	I'ma kill you!
+390978	You got a fucking problem with me?
+390979	Do you, bro. I'm done.
+390980	I'll fucking run you over, bro!
+390981	See you, bro.
+390982	Ay, wait, did you really just say that?
+390983	Nah, wait, you hear that?
+390984	Nah, back up, bro.
+390985	You really this fucking crazy?
+390986	You're already back, man?
+390987	Nah, man, not you.
+390988	Don't make me fuck you up!
+390989	Nah, come at me then!
+390990	Whatever. We doing this or not, bro?
+390991	Seriously, I'm fucking done!
+390992	Bring your ass back here!
+390993	I don't wanna see your bitch ass here again!
+390994	Keep talking that shit! C'mon!
+390995	You got a problem with me, bro?
+390996	I got a short fucking fuse today. Don't be stupid.
+390997	Yo, someone come put this fool in his place.
+390998	Start walking, fucker!
+390999	Fuck happened to you?
+391000	Stop fucking following us.
+391001	Don't do that stupid shit here.
+391002	Quit squirming!
+391003	Get the fuck out, before I drag you out!
+391004	Whatever, just do your thing and leave!
+391005	Oh hey, mami!
+391006	The fuck are you on? Looks like every damn thing...
+391007	Show my bro respect!
+391008	You're such a fucking dick head, bro.
+391009	Nah, bro. Quit fucking following me, already!
+391010	Nah! Chill!
+391011	Fuck! You fucked up my nose!
+391012	Some of us got goals unlike you, fucking loser.
+391013	You wanna get beat down, bro?
+391014	Need to check you.
+391015	Leave the car wherever, then you can come in.
+391016	Whatever, I don't wanna get fucked over by this.
+391017	Yo, what was all that?
+391018	I got 'em! Get outta here!
+391019	Keep me the fuck out of it.
+391020	Nah, your homie looks fucked...
+391021	Don't make me come looking for you! Just come out!
+391022	Yo, do what he says!
+391023	Nah! Get the fuck outta here!
+391024	Nah, nah... fuck this...
+391025	Alright, fucker, time to go!
+391026	You really wanna do this, then?
+391027	There's no way in hell you're getting back in.
+391028	C'mon, don't do anything stupid.
+391029	The cops will fuck you up.
+391030	Yeah, bro, you gotta go.
+391031	The fuck... just leaving me? This is bullshit!
+391032	You're good, just go in.
+391033	We can't do shit for you, so just stop.
+391034	Oh fuck, you alright?
+391035	Nah, fuck you, bro.
+391036	Yo, you need to stop fucking around!
+391037	Yo! The fuck are you doing here?
+391038	Check it, I'ma just go...
+391039	Uh, we don't know each other?
+391040	No! You fucker!
+391041	I won't say it again. Leave.
+391042	You're not coming in with that shit.
+391043	The fuck you staring at?
+391044	Get down from the fucking car!
+391045	Get out of our way.
+391046	What? This isn't your fucking house!
+391047	Chill out, shit's not worth it.
+391048	Hell, nah. Get the fuck out!
+391049	Nah, man, you need to fucking go!
+391050	Don't stare at me like that.
+391051	Well yeah, fool?
+391052	Yo, send cops.
+391053	Get the hell off me.
+391054	Wait, yo, the fuck is this shit?
+391055	Ay, go the other way.
+391056	You've gotta go, shit head.
+391057	You're fucking up my tan.
+391058	Bro, get the fuck off!
+391059	Why you staring, baby? You wanna see more?
+391060	Get out of there! Now.
+391061	Love the smell of the ocean... right? And all these fine bitches smell pretty good, too!
+391062	You serious, bro? I'll fuck 'em up easily.
+391063	Nah, you're done. Go home.
+391064	Yo, wait, what?
+391065	Yeah, this is dumb as fuck.
+391066	Look at this sloppy fool.
+391067	Nah, you're too much of a pussy, just go.
+391068	I don't have any more mental storage for this stupid shit.
+391069	I'll crush your face like a grape with one fucking hand.
+391070	Pfft, this shit's not even that serious.
+391071	Bro, fuck outta my face.
+391072	Last chance. Go!
+391073	Fucking move, already!
+391074	We're not interested, just go.
+391075	This is private property, you gotta go.
+391076	Nah, weapons aren't allowed.
+391077	You're good, just gotta leave that with me.
+391078	Wrong home, bitch! Yeah!
+391079	Alright baby, you already had some fun huh?
+391080	Nah, we'll beat the fuck outta you.
+391081	Nah! My fucking whip!
+391082	The fuck you doing, stupid?
+391083	Just fuck off, weirdo.
+391084	Keep being an asshole and I won't let you in.
+391085	Never test me again, fucker.
+391086	You need some fucking water, lady.
+391087	Yo, we're outta here.
+391088	Don't make me call the fucking cops, bro.
+391089	I don't got time for this...
+391090	Pretty sure we're the same age, dumbass.
+391091	Don't fuck with 'em!
+391092	You can catch these hands instead.
+391093	Uh, police? I'ma need you to pull up.
+391094	Such a fucking pussy...
+391095	I'ma just go...
+391096	Look out, baby, I'll drop this mother fucker.
+391097	I know you aren't fucking deaf.
+391098	Fuck this. You're done!
+391099	Get outta here, bitch. You think I'm playin'?
+391100	Cops got you now.
+391101	Don't move. Let's talk.
+391102	You looking for someone, bro?
+391103	Nah, not in my crib!
+391104	Alright, bro, fuck this.
+391105	Yo, you. We need to talk.
+391106	Just go fuck yourself!
+391107	Told you, fucker!
+391108	Huh? What is that?
+391109	Oh, fuck! Is this real?
+391110	You shouldn't have fucked with me.
+391111	Man, get fucking lost.
+391112	Alright, break it up. C'mon.
+391113	Pfft, you're just a straight hater.
+391114	Don't let 'em bitch you like that!
+391115	I don't wanna fucking hear it, you need to leave.
+391116	No one wants you in here, lady.
+391117	I can knock your ass out easy!
+391118	Cool. Chillin'.
+391119	Are you that shitty of a person?
+391120	Yeah, send some officers down here. This asshole won't listen.
+391121	I'll pull this trigger. Test me.
+391122	Don't follow me, bro, I'm telling you...
+391123	Back the fuck up. Or get ready.
+391124	You know what? I'll fix this shit myself.
+391125	Yo, we're out. C'mon.
+391126	You can come in anytime, sexy.
+391127	Damn, baby, it's been way too long.
+391128	You wanna keep going? Huh?
+391129	Yeah, walk the fuck away!
+391130	I'm down for whatever, bro.
+391131	Yo, there something you need?
+391132	Fuck are you doing back, asshole?
+391133	You're fucking with me, right?
+391134	Yeah, fuck this and fuck you.
+391135	Yeah? I stay strapped, too.
+391136	This fool's a try hard...
+391137	Alright. Don't become a problem, though.
+391138	Bro, did you not hear me?
+391139	Learn to shut the fuck up, bro.
+391140	Stop following or find the fuck out.
+391141	Why you followin' me, huh?
+391142	Alright then, bitch.
+391143	All of you need to fucking go!
+391144	You really wanna do this with us?
+391145	Good, fine.
+391146	Let's get outta here, bros.
+391147	Man, I'll get the cops right now!
+391148	Yo, you're tripping!
+391149	Yo, this fucker won't leave my place. Get down here!
+391150	This isn't even my most fire fit.
+391151	That's fucking it! C'mon.
+391152	Yo, we're fucking done with you.
+391153	Mm-hmm, whatever.
+391154	What you looking at, bro?
+391155	Fine, whatever. Give that weapon to them inside.
+391156	This whole ass beach and you gotta bother me?
+391157	That's your shit to handle, I'm gone.
+391158	Yeah, mm-hmm.
+391159	You cool.
+391160	Yo! I'm literally talking to you!
+391161	You think this is funny? Then cut the shit!
+391162	Fuck, man. Such bullshit.
+391163	Alright, lady, you won't be catching a beat down today. Think yourself lucky.
+391164	We gotta get you a punch card.
+391165	Show me what's up, then.
+391166	What? Y'all gonna let this dude ruin your day?
+391167	I literally don't got any beef with you...
+391168	Whatever, shit was weird...
+391169	You gotta stop being such a bitch, baby.
+391170	Don't, bro! C'mon!
+391171	Nah, don't come at me with your problems.
+391172	Whatever, piece of shit.
+391173	Yeah! Piece of shit!
+391174	Hit me, already. C'mon!
+391175	So you wanna make this into a problem?
+391176	Let's stomp their ass out!
+391177	Yo, swim the fuck away from me.
+391178	Bro. Fuck outta here.
+391179	Since when did you become a bitch? Move.
+391180	Then fucking hit me, do it.
+391181	Fuck this, you're just some crackhead.
+391182	Sick of these losers...
+391183	Man, go get fucked. Leave us.
+391184	You think I'm fuckin' around, motherfucker? Go!
+391185	Ay... the fuck? Get the fuck out!
+391186	Yo! Bring your ass down!
+391187	Shut the hell up, already!
+391188	Not now, I need to focus.
+391189	You're a fucking bitch!
+391190	Right, bro...
+391191	Chill, this shit's all me.
+391192	Fine, but don't fuck with anyone.
+391193	I'm trying to meditate and be Zen, bro. Fuck off.
+391194	You need to fuck off.
+391195	Bro, you really wanna get down in this pool?
+391196	Nope, nah, not this fool again!
+391197	Yo! Don't fuck with him!
+391198	That's some bitch shit. Put it away and fight for real.
+391199	Your stupid ass isn't coming in here.
+391200	So let's fucking go!
+391201	Alright, you really wanna run it back?
+391202	That's it for you, bitch.
+391203	What're you doing here? Leave.
+391204	Oh, so you done then? That's it?
+391205	Yeah, yeah. Now get the fuck out.
+391206	Pfft, didn't take much to bitch your ass.
+391207	Don't make me get the cops.
+391208	I won't say it again, you gotta leave!
+391209	Y'all cool with this lady callin' the shots? Huh?
+391210	Good fucking decision!
+391211	Yo! Don't fuck with our stuff.
+391212	I'm not fucking around anymore!
+391213	You scared now, huh? I can smell it...
+391214	I'm not doing that shit.
+391215	Ladies, you're all looking damn fine.
+391216	I'm not playing, get off the stage!
+391217	What up, bro?
+391218	Damn, bros, you brought no ladies?
+391219	Hold up... you fucking need something?
+391220	Yo! Don't be doing that!
+391221	If you gonna act stupid, then fucking go.
+391222	Aw, shit! That's some pussy shit!
+391223	Fuck all this shit, man.
+391224	Ay, you can't be there.
+391225	Ay. Fool, look, I'm done!
+391226	I won't say it again, get the hell out.
+391227	Yeah, you need to fuck off.
+391228	Yo, get a fucking move on!
+391229	Watch it. C'mon
+391230	You oughta pay for utilities at this point. Serious.
+391231	Yo! Cut the fucking shit!
+391232	Keep talking that shit and I'll drown your ass!
+391233	So, what's good then?
+391234	There's nothing special about you, bro.
+391235	Let's settle this shit right here.
+391236	Ay, what's going on?
+391237	Yeah! That's right, bitch!
+391238	Get fucked...
+391239	Stop acting stupid!
+391240	Can you drive fucking normal, dumbass?
+391241	Yeah, I'll just go...
+391242	Some crazy ass fools out here...
+391243	Turn around and go.
+391244	Stop, or we're gonna have a real problem.
+391245	Please, bro, don't fucking do this!
+391246	Move, bro. C'mon.
+391247	Don't fuck with me again!
+391248	Hold up... what is it?
+391249	Yeah, I'm done with this shit.
+391250	You got some shit against us, bro?
+391251	Ay! You fools pay attention and you might learn something!
+391252	Man, I don't even fucking care.
+391253	Pfft, shut your stupid ass up!
+391254	Now I got you.
+391255	Don't you ever fuck with me again.

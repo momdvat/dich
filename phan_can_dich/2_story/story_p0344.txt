@@ -1,0 +1,246 @@
+# GTA6 VIET HOA | phan story_p0344 | 237 dong | id 111648-111884
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 237 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0344_ban_dich.tsv
+# --- nhom 0xc9b1730131d2ab9d ---
+111648	~sl:0:1.43~Jason, sweetheart,~sl:0.14~I can't tell you how much you've helped me these last few weeks.
+111649	Okay, okay. I'm counting on you, Jason. This is serious business.
+111650	Jason! I know looks can be deceiving, but I'm not a spring chicken anymore. You've got to watch it, sweetheart.
+111651	It's kinda cute you're friends with her.
+111652	I'm on it, Shirley, I'm on it.
+111653	Come on, Jason, where's the rum?
+111654	~sl:0:5.5~Psst! Jason! Did you get the scooter?
+111655	I swear to God Jason, I am about to crumble!
+111656	Health is wealth, after all...
+111657	Don't tell me to calm down. You get off my property before I have you fired!
+111658	Okay, honey, I'll- I'll send you a text about it! But keep it on the down low!
+111659	You cut that out!
+111660	Yoo-hoo! It's me, Shirley! Got a sec?
+111661	It's for her own good, Jason! I mean she doesn't even need it.
+111662	Don't you harm, Arugula! That'll be very bad karma for you, you know.
+111663	I'm throwing extra cherries in mine today! Oh, I deserve it. What a long day...
+111664	~sl:0.78~Hey!
+111665	Psst, Jason! Any update on the you-know-what?
+111666	Jason! You stop that! I mean, yes, she's a problem, but she's my problem!
+111667	Hey, you be careful with that!
+111668	Ow! Jason! You hit me with your car! Arugula, help me up.
+111669	You're crazy.
+111670	Oh great, you're here. Now I can tell you about Peggy.
+111671	Oh, no you don't! No video evidence of this interaction! Wink, wink!
+111672	Oh! Jason, it's me! Hi!
+111673	~sl:0:4.28~Ooh, she is gonna really lose it...~sl:0.6:3.86~But it's for the best, you know? Thanks, again...
+111674	Now you just go ahead and drop it. I don't have anything to give you, so you're wasting your time.
+111675	Jason! Jason! What is going on?
+111676	Just please go, Jason! Don't worry, I'll act real casual while you're gone. I haven't seen a thing!
+111677	Jason, give it a rest. You're triggering my migraine.
+111678	Get off of there! It's mine!
+111679	That really hurt, Jason! Stop it!
+111680	Oh, Jason, I'll be with you in a sec.
+111681	~sl:0:2.99~Ugh, Arugula, get your shit together!
+111682	Nothin', I've been busy. I'll pick it up soon.
+111683	You didn't see me standing here, Jason!? Geeze!
+111684	Jason! You know how much I love my garden! Stop clomping all over my flowers!
+111685	Are you following me back there?
+111686	Sorry, sorry. How are you, dear?
+111687	~sl:0.87~I'm not surprised that you're intimidated by a bright little star like Arugula.
+111688	Ah! Jason! You are a bad, bad boy!
+111689	Arugula, hush!
+111690	Oh, did you leave it in your car?
+# --- nhom 0x1fb3765e7490ebdf ---
+111691	At least they.... Never took... my mind...
+111692	Fuck, they're everywhere... Fuck!
+111693	You're brainwashed!
+111694	Is this what you want? Is it?
+111695	Just forget you ever saw me!
+111696	Argh shit! They found me!
+111697	Ah! Shit! They found me! Government assassin!
+111698	~sl:0:3.38~Wait, wait, wait, wait, wait, wait, wait! Wait, wait... this is public property!~sl:0.09~You... you can't do anything on public property... right?
+111699	Stop it! Stop!
+111700	Fucking drone!
+111701	Are you tracking me?
+111702	Don't you get it? I don't have time for this!
+111703	Yeah! Yeah, you- you go back to your handler!
+111704	Not got me yet...
+111705	Let me go!
+111706	Please, please, please... Whatever agency you're with, it's not worth this!
+111707	Ahh! Who sent you?
+111708	Ahh fuck...
+111709	~sl:0:1.85~Okay, okay, okay, okay, okay, okay!~sl:0.02~Whatever you want! What-whatever you want!
+111710	You'll never take me!
+111711	Hey! You tell your handler! You tell them, I'm still standing!
+111712	I surrender! Isn't that what you want?
+111713	Oh fuck, it's happening...
+111714	Not today... No, no, no, no, no, not today.
+111715	I can't believe they've found me...
+111716	Who told you to do that? Who told you? Fuck...
+111717	Urgh... what? What happened...
+111718	Please! You're just doing whatever they're telling you! Stop! You don't need to obey them!
+111719	You're a fucking robot!
+111720	No, fuck you! I'll never do what you tell me!
+111721	Shit I should've left town days ago!
+111722	I-I shouldn't draw attention like this...
+111723	Ah! Can't believe... they got me! Uh!
+111724	They sent you to distract me, didn't they? Well it won't work...
+111725	No! No! No, you can't do this!
+111726	Help! Anyone! Help! It's the government! They found me!
+111727	I know who you are! I know!
+111728	Okay, fuck... Enough!
+111729	Stop talking to me! Just stop!
+111730	~sl:0:2.69~It's rigged, man. It's all fucking rigged.~sl:0.03~You don't wanna do this, man, please!
+111731	Open your eyes! You're not in control!
+111732	Fuck, they're tryin' to kill me!
+111733	Whoa shit, shit!
+111734	I gotta... I gotta get away...
+111735	Whoa! Shit...
+111736	I won't let them take me, understand me? I won't!
+111737	Just let me go! I'm not worth it! I won't tell anyone anything!
+111738	I-I'm going somewhere you'll never find me!
+111739	Urgh, I won't submit! I won't comply!
+111740	I've used this before and I-I'll do it again!
+111741	You- You can't control me!
+# --- nhom 0x50f1a3f594bb6616 ---
+111742	~t~In Spanish: All the animals here look soft. And not just in the swamps. Even the dolphins look like they got work done! They look gay, I swear.
+111743	~t~In Spanish: What's going on? I'm heading your way.
+111744	~t~In Spanish: They told me Leonidan swamps were dangerous. This is a fucking vacation compared to Colombia.
+111745	~t~In Spanish: Someone's here?
+111746	~t~In Spanish: Kill her! Now!
+111747	~t~In Spanish: Dude?
+111748	~t~In Spanish: Huh. Weird...
+111749	~t~In Spanish: Diego's here. Eyes up.
+111750	~t~In Spanish: Right... When my girlfriend heard I was coming to VC, she was like “Oh you gonna be meeting lot of Cubans, they're so suave, take me with you.”
+111751	~t~In Spanish: Everything good on your end?
+111752	~t~Take care of him! Now!
+111753	~t~In Spanish: Yeah, all clear.
+111754	~t~In Spanish: I'll do a round in a minute, make sure we're all set.
+111755	~t~In Spanish: Everyone!
+111756	~t~In Spanish: Who's here?
+111757	~t~In Spanish: Understood.
+111758	In Spanish: Deal with it! Now!
+111759	~t~In Spanish: Goddamnit. What the hell are you doing? I'm going there.
+111760	~t~In Spanish: Diego's here. Look alive.
+111761	~t~In Spanish: We might have a situation, stay alert!
+111762	~t~In Spanish: Like they got a potato in their mouth when they speak...
+111763	~t~In Spanish: What, you don't like it?
+111764	~t~In Spanish: Just don't call them “suave”. They get really pissed.
+111765	~t~In Spanish: Of course. I'm a man! I should be picking off gators right now, not being here, blowing air up my balls.
+111766	~t~In Spanish: Hey. You all good?
+111767	~t~In Spanish: Checking in. Anything to report?
+111768	~t~In Spanish: I kinda get it. That accent doesn't bother me in women.
+111769	~t~In Spanish: Nothing here.
+111770	~t~In Spanish: You there?
+111771	~t~In Spanish: I think something's up, eyes up!
+111772	~t~In Spanish: Let me know if you need anything.
+111773	~t~In Spanish: Dude, you just wanna have a hard time.
+111774	~t~In Spanish: Yeah, I'll check in.
+111775	~t~In Spanish: With teeth! Vicious! They steal children. But in America? They come to jerk off on you. Like my dog.
+111776	~t~In Spanish: Dude, how we doing?
+111777	~t~In Spanish: “Whatever you need my friend, you call me. Want food? I get it for you. A French girl? I know one, I got you bro take it easy.”
+111778	In Spanish: You let someone find us?
+111779	~t~In Spanish: Colombian dolphins? You've seen them! Ugly, bro. Ugly and straight. Like it should be.
+111780	~t~In Spanish: Well, go tell your Cuban friend to help you with that. "You want a gator, I got you, bro. Whatever you want my friend."
+# --- nhom 0x8b8fc0682900951f ---
+111781	Sandcastles. Dog fun. Metal detectors.
+111782	Long walks on the beach.
+111783	The following should avoid the beach at all times:
+111784	Layabouts. Misbegottens. Waybegones. Rambling men.
+111785	Horsin' around. Outside.
+111786	Message paid for by the Vice City Police Department.
+111787	and local authorities are predicting a three hundred percent
+111788	This hurricane season is set to be one of the worst in decades
+111789	Surfing. Tanning. Marco Polo.
+111790	here are some things you should avoid doing:
+111791	If a hurricane hits while you're visiting our beautiful state,
+111792	uptick in illegal activity.
+# --- nhom 0x12d62508bbf33967 ---
+111793	My apartment... Find the truth.
+111794	Okay, I'll admit. I'm a little curious.
+111795	Aw, kinda wanted to know where he was going with that...
+111796	Every day, I think... they'll come for me. And then it will be my turn. Bang! I was my job! Dammit! I have proof!
+111797	And I... It was my job...
+111798	Did they send you after me? To shut me up?
+111799	You again? You hate me because I tell the truth... Is that it?
+111800	In my apartment... Little Cuba. NW 4th Ave. Salmon-colored building. Cuban flags. Come see the truth.
+111801	You can't look it up... No one knows... No one, but me...
+111802	~sl:0:2.27~ Or are you too young?~sl:0.96:4~ Dead! He's dead. You think you know why?~sl:0.33~ You think they told you the truth?
+111803	~sl:1.88:6.18~You... maybe you're the one. My name... Is José Bermúdez.~sl:0.51~And... Russo! President Russo. You remember him?
+111804	You killed President Russo?
+111805	Mngh... Ugh... I'm... I'm sorry... I'm sorry... Just... Don't mind me...
+111806	What are you rambling about, bro?
+111807	Wait! It was my job! My job...
+111808	Aw, I was kinda interested...
+111809	Cuba! Yes! I am... I am Cuban, mamita. And I killed him. I am to blame. It was my job to-
+111810	Okay. What really happened?
+111811	Cuba! Yes! I am... I am Cuban. And I killed him. I am to blame. It was my job to-
+111812	Bang! The music then just- Bang, bang, bang! And he was dead. Afterwards... I ran. I ran, I ran, I ran.
+111813	What are you going to do? Are you... from the agency?
+111814	It was my job... He's dead...
+111815	You understand... This place makes you crazy...
+111816	Don't call me crazy! I'm not crazy! It was Me! Me! I was there, I can tell you anything! You're all crazy for not believing me!
+111817	They lied... They lied to all of you... José Bermúdez! Write it down! Write it down, send it to the news! Maybe they will listen to you!
+111818	I kinda wanna hear his theory.
+111819	President Russo? There's a video dude. The Cubans took him out. In the cold war.
+111820	Doesn't matter what you do to me... You can't change what I have done...
+111821	~sl:0:2.4~Hey! Hey you!
+111822	I was there... I watched him die... He died...
+111823	I'm telling the truth... You don't want to hear the truth?
+111824	Alright... so what really happened?
+111825	~sl:0:8.01~Cuba! Yes! I am... I am Cuban. Asere. And I killed him.~sl:0.21~I am to blame. It was my job to-
+111826	It was me... It was my job! My job! Dead! He's dead! I... killed him...
+111827	You're back... to punish me more... I deserve worse than you can do to me...
+111828	Oh, you killed President Russo? Cool. We can put that to rest.
+111829	~sl:0.92:1.05~And I...~sl:0.83~It was my job...
+111830	I did it! José... Bermúdez... That's me! Russo... Your president... It was me! I killed him!
+111831	So you killed President Russo? Well that solves that.
+111832	Ugh... Fuckin' weather...
+111833	Russo? Like the assassination? It was like a... a cold war thing, right? With Cuba?
+111834	You'll believe me, right? Someone has to believe me...
+111835	No! You don't know the truth! You don't...
+111836	The hell are you taking about, man?
+111837	Agh! No, no! I'm sorry!
+111838	Take your videos... Tell everyone I'm crazy... It's the truth...
+111839	Like when Russo was assassinated? I mean, it was Cuba, right? The cold war...
+111840	~sl:0:2.49~Hey, you see all this shit?~sl:0.47~You wanna know what really happened, right?
+111841	Okay. Walk away... Believe the bullshit... Just like everyone else...
+111842	Vice City stopped me...
+111843	President Russo? He got taken out by the Cubans, man, it's right there on tape. The cold war and everything.
+111844	I think he was just about to spill the beans...
+# --- nhom 0x7ebd8d5564e1d63d ---
+111845	In Spanish: Without fear of success!
+111846	In Spanish: The battle begins.
+111847	In Spanish: I think we have a drunk in the race! What an idiot!
+111848	In Spanish: Whoa! Someone's GPS is fucked! Not that way!
+111849	In Spanish: Vehicle on your marks, get set...
+111850	In Spanish: Go, go, go! Nearly there! Victory is within your grasp! Victory, or the ER! Or both!
+111851	~sl:0.52:1.82~In Spanish: We are off to a strong start.~sl:0.18:2.33~In Spanish: Diego from Ramon's grocery store~sl:0.1:2.31~In Spanish: taking off the line very quickly,~sl:0.24~In Spanish: even though he's completely wasted!
+111852	In Spanish: There are fewer drivers left!
+111853	~sl:1.36:3.47~In Spanish: Over here is Jorge trying to bite the guy on the left!~sl:0.77:1.54~In Spanish: No problem, Jorge!~sl:0.45~In Spanish: Say hi to the rest of the mara from us.
+111854	In Spanish: At least three drivers are drunk, I got no proof, but I also have no doubts.
+111855	~sl:0.51:3.07~In Spanish: Mister Narvaez is competing today!~sl:0.13:3.47~In Spanish: Wow, so great to see a Santero on the track!~sl:0~In Spanish: We're breaking records today! Blessings!
+111856	In Spanish: Wow, they totally lost control!
+111857	In Spanish: A jump like in the movies, people!
+111858	In Spanish: Around the corner, ooh! That must have hurt. But, hey, we all hated that guy anyway.
+111859	In Spanish: Bravo, Violeta! Hamlet's number one cam girl is also a speed demon!
+111860	In Spanish: Leonel is wearing the memorial helmet for Carla. Fernanda is wearing the memorial g-string for Constanza.
+111861	In Spanish: Josefa showing us how important experience is in this kind of race. She's taken out three guys, already.
+111862	In Spanish: What a race people, what a race. You don't see that every day.
+111863	In Spanish: And there they go!
+111864	In Spanish: Someone teach 'em how to drive! They're going the wrong way!
+111865	In Spanish: Lola has bet all her winnings from last week's chicken fight on herself today! That's confidence!
+111866	In Spanish: And overtook one of the favorites!
+111867	In Spanish: This lap could change everything.
+111868	In Spanish: The veterans started dominating the race, but everything can change!
+111869	In Spanish: Bad news for that driver.
+111870	In Spanish: Delfina already looking like she's running from the cops, that's the way to win, queen!
+111871	In Spanish: And we enter the final lap!
+111872	In Spanish: The white guy ends up in the first place. A round of applause, he earned it.
+111873	~sl:0:2.02~In Spanish: Officer Luca is not doing so well today!~sl:0.5:2.64~In Spanish: But, he has promised that, as far as the police are concerned,~sl:0~In Spanish: what happens on the track stays on the track. So, thank you!
+111874	In Spanish: Ladies and gentlemen, this is an Elimination Race. Each lap, to the last drivers we say “go home”.
+111875	In Spanish: Today's race is sponsored by Esperanza Insurance. Let's face it, you're going to need it.
+111876	~sl:0:3.02~In Spanish: If you are the family of someone who died in our track,~sl:0:1.12~In Spanish: come back in seven work days~sl:0:2.95~In Spanish: to get back the corpse of your loved one.~sl:0.2~In Spanish: Thank you, and Rest In Peace.
+111877	In Spanish: Those who didn't make it to the top three, look at it from the positive side, at least you didn't die.
+111878	In Spanish: Almost all our racers have been eliminated! One of these will take the money!
+111879	In Spanish: That rookie mistake will take its toll.
+111880	~sl:0:3.85~In Spanish: And as we predicated, Ignacio off to a weak start.~sl:0.27:3.45~In Spanish: That dumbass moved to a stronger strain of crippy,~sl:0~In Spanish: and he can't deal with it yet...
+111881	In Spanish: We got new faces in the top three.
+111882	In Spanish: Goddamn, they almost died.
+111883	In Spanish: They start another lap at full speed!
+111884	In Spanish: The little mama takes the gold! Well deserved!

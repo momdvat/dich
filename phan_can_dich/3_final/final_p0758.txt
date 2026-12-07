@@ -1,0 +1,165 @@
+# GTA6 VIET HOA | phan final_p0758 | 161 dong | id 430631-430791
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 161 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0758_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+430631	When together, hold and release ~INPUT_SHOW_SWITCH_CHARACTER~ at any time to split up from your partner and go solo again.~n~~n~After a robbery together, if your partner has any stolen goods on them or in their trunk when you split, they will also fence the goods for cash. However, they might not get the full value if you don't go with them.~n~~n~~b~Tip:~b~ In a police pursuit, you can ask to split up and have them distract the cops to reduce some of the heat on both of you.
+430632	Damarion Carter
+430633	Respirator
+430634	You've unlocked the Coal Roll emission effect for selected vehicles at One-Eyed Willie's Auto Shop ~BLIP_STYLE_STORE_CAR_OFFRD|MODIFIER_OVERLAY_STORE_OFFER~
+430635	@RareAsf
+430636	Video Games Played
+430637	@Carb0naraluv4
+430638	~BLIP_STYLE_STORE_PAYNSPRAY~ Pay 'n' Sprays
+430639	@RacksStackzz
+430640	If your vehicle takes enough damage, it will be destroyed and undrivable.~n~~n~If this happens to your personal vehicle it can be recovered. Unowned vehicles can't be recovered and are permanently destroyed.~n~~n~You can use the Scooter Bros app ~BLIP_APP_VEHICLE_MANAGEMENT~ to request services.~n~~n~~b~Tip:~b~ If your vehicle lands on its side or roof, approach it and hold ~INPUT_SHOVE~ to try and shove it back onto its wheels.
+430641	Mud Club Auto Repair
+430642	Ramon's Groceries Deli
+430643	Vehicle Controls
+430644	Points of Interest
+430645	TV (~1~)
+430646	Bellhop
+430647	Choke
+430648	Crimson Palms
+430649	Tequesta on the Water Apartments
+430650	S-17 Canal
+430651	[seagull caws]
+430652	LEARNED TO DIVE?
+430653	Winfrey Castiglione
+430654	While flying a helicopter, hold ~INPUT_VEH_PLANE_THROTTLE_UP~ to gain altitude or hold ~INPUT_VEH_PLANE_THROTTLE_DOWN~ to descend.~n~~n~Hold ~INPUT_VEH_FLY_YAW_LEFT~ or ~INPUT_VEH_FLY_YAW_RIGHT~ to perform a turn left or right. When landing, choose a flat area clear of obstacles and descend gently.~n~~n~~b~Tip:~b~ Helicopters will hover in midair if no controls are used.
+430655	They specialize in dirt bikes, but offer basic services for any motorcycle.
+430656	Buddy Action
+430657	What's up? Where are you?
+430658	Delights~n~KANDI~n~~n~LIMIT | SHARK | FLEECA
+430659	@miguel_jesus
+430660	Find out what the statue is worth at an antique store in Capri.
+430661	Car Delivered
+430662	Your grocery bag was lost.
+430663	Tybee Channel South
+430664	Burger Shot Drive-Thru
+430665	In case you need it, Raul's giving up the garage across his Stockyard location for you to use.
+430666	Fishing spot for stoplight parrotfish, where unusually large specimens can be found.
+430667	@Charismaticnegro
+430668	@trouty_mouth
+430669	Cartright Biff
+430670	The Jewelry Place
+430671	By Lachlan Murray~n~~n~The United States Military has signed a contract with Leonida-based Collateral Systems for $500 million for a new defensive material.~n~~n~Collateral Systems has been working with inventor Jackson Strap to create a new breathable fabric with twenty times the tensile strength of steel, called "Private Security".~n~~n~Military commanders plan to use the material to revolutionise combat gear for troops. Fully bulletproof and highly versatile, the already formidable US Army now hopes to be stylish too. "Think about it," said an Army spokesperson. "These cowardly nations are already terrified of us. Now we can ditch all that heavy armor and fight in bulletproof jorts! Uncle Sam would be proud".~n~~n~Collateral System's success has broken a state record for the largest defence contract won in Leonida – a trophy previously held by Bialke Solutions for the infamous 'Alli-gun-tor', a sonic weapon that emitted an alligator attack call over a one-mile distance. The device was designed to convince concealed enemies that they were about to be attacked by a fierce predatory reptile and therefore jump up, revealing their location.~n~~n~The 'Alli-gun-tor' is credited with helping the nation lose no fewer than four wars.
+430672	@SallyMoore
+430673	Ok here we go. Cobia. 9.6kg with the large saltwater lure.
+430674	Unsaved Mask
+430675	You good?? We gotta drop his shit off where he at. Come get this ride.
+430676	Red kiss mark
+430677	Start Tracking
+430678	[doors close, engine roars]
+430679	Just a waitressing thing. No drinking. Can arrange breath test if u want. Just there for employment status.
+430680	Polar Bear
+430681	Chloe Garcia~n~~n~RE: Claims Update~n~From: Chloe Garcia (chloe.garcia@sandsoftime.info)~n~To: Moira Ross (moira.ross@sandsoftime.info)~n~Legal Operations (legal.operations@sandsoftime.info)~n~~n~Hey Moira,~n~~n~I don't think so. There's been a few more claims, but it's not quite summer 2014 and the infamous hot tub incident. Trust me, I'm working hard to avoid another national scandal.~n~~n~One thing that would be good to pass on to your team would be the rocks. I don't know where they're coming from, but residents are getting quite hostile about them. Not sure if they're collecting them or if they've started up another gambling ring. Anyway, would be good to monitor/confiscate if found.~n~~n~Thanks again, and I'll be in touch if anything changes.~n~~n~Chloe
+430682	Moira Ross~n~~n~RE: Claims Update~n~From: Moira Ross (moira.ross@sandsoftime.info)~n~To: Chloe Garcia (chloe.garcia@sandsoftime.info)~n~Legal Operations (legal.operations@sandsoftime.info)~n~~n~Hi Chloe,~n~~n~Thanks for your reply. Have passed on your request to the team and have left one of the confiscated rocks on your desk.~n~~n~Wanted to flag that a few members of staff have been approached by police. I think the EDM weekends we spoke about in Thursday's meeting have started to spiral a bit and a few facility neighbors have complained about the DnB and the baggies being left on the sidewalk. Also, Mrs. Alexander was reutrned to us topless by troopers early on Sunday morning. She was rolling but they didn't say anything...~n~~n~Had more information requests from insurance and legal teams of some of the deceased, FYI.~n~~n~Moira
+430683	West Moreau Overpass
+430684	Aite my defenses on GO now! U aint makin it nowhere near my bunker again. But bring ya ass by and test my shit anyway. Got some $ waitin on u ~BLIP_EMOJI_WINK~
+430685	The Snowbird Hotel
+430686	Hey hey! My guy tells me there's barges around the island you can use to get out of there. Try the construction site to the East or terminal to the NW.
+430687	Dodos Rising is protesting outside an animal sanctuary in Bluegrass. Go check it out.
+430688	Ha I'll try not to
+430689	Bro,~n~Turns out bottle 5 is the easiest bottle. You just get in a groove bro.~n~Anyway the water is like up to my chest and I can barely breathe now but yooooooo holy shit I just found an edible.~n~Shoutout to my past self for thinking ahead~n~Plus I got like 10 per cent battery on my phone and even though there's no signal down here at the bottom of the ocean, I got the last Manatees game downloaded and ready to watch~n~I think I just saw an unopened bag of Flaming-Os go floating past too.~n~My name is Yordanis Castillo Perez and I want the world to know that, even though I literally died at the bottom of the ocean I wasn't too scared and I fucked up some sharks and got my drink on and there are worse ways to go~n~Peace! go Manatees! YCP
+430690	Hold ~INPUT_PHONE~ to open ~b~WAiNK ~BLIP_APP_AI_ASSISTANT~~b~ on your phone to check a vehicle's specs and info.
+430691	Yeah let's meet
+430692	"~1~" (~2~) will be permanently overwritten with your new save.
+430693	Maybe your energy attracts gunshots and dick talk. Work on shifting that.
+430694	By Sully Khan~n~~n~VCPD has announced Detective Yago Jiménez is to receive a memorial plaque after being killed in the line of duty.~n~~n~Police say Jiménez had been involved in a months-long undercover operation into the Guardia Brothers Cuban crime network. Jiménez had infiltrated the criminal organization by posing as a street racer, before tragically dying in a car crash after a firefight in Tisha Wocka Flea Market.~n~~n~VCPD said they hoped Jiménez's brave work would show the people of Vice City that "snitches are cool after all" and encouraged local criminals to come forward and share their "most badass stories".
+430695	One of Halifax's coworkers, Evelyn, may know where the statue is. Meet her at the antique store.
+430696	@$ugarBaes
+430697	Your stash bags were lost since you died in a populated area. Longarms were moved to the weapon locker ~BLIP_STYLE_PERSON_WEAPON_LOCKER~
+430698	After all that talk about the tech bros, you decided to go all in on the influencers? I'd say you screwed up, but actually all the content they're posting is great, and they are way hotter than the tech bros. The followers are definitely buying in. Good pivot, Jason!
+430699	Praise Form
+430700	~BLIP_EMOJI_RELATIONSHIP_LOCKED_02_ANIMATED~ Partners in Crime (2/4)
+430701	[bags thudding]
+430702	~BLIP_AMBIENT_BATH~ Freshening up & Showering
+430703	@Im2RandyBaby
+430704	~b~Tip:~b~ Press ~INPUT_REVEAL_HUD~ at any time to reveal the HUD.
+430705	Happy face
+430706	Restore Default Settings?
+430707	247 Gas - Millport
+430708	GO MANATEES
+430709	Capri Island
+430710	Home, don't see ya. Gonna pass out. Gnite!
+430711	please I'm too good for that place. ~BLIP_EMOJI_TONGUE~
+430712	Kent Paul
+430713	Delivery here.
+430714	If you're ~b~wasted~b~ or ~b~busted~b~ by the cops while using your personal vehicle, it may get impounded.~n~~n~Check the ~b~Personal ~BLIP_INDEX_PERSONAL~~b~ section of the map index via the Pause menu ~INPUT_FRONTEND_PAUSE~ to see where your vehicle is impounded. Any bags you had stashed in your trunk may be lost or locked in a police vehicle nearby.~n~~n~~b~Tip:~b~ You can try stealing your vehicle and stash bags back from the impound lot, but get out quick before the cops ID you.
+430715	@BigBuud434
+430716	Southside, SW 13th St, by the Ron Gas. Them same jits got a spot over there too.
+430717	@AnneMarie876
+430718	Ok SERIOUSLY if you dont make those deliveries asap IM FIRED
+430719	Milk King - Peacock Bay
+430720	Check the trunk when you get a minute.
+430721	HAROLD TOYE~n~~n~VICE CITY FLAMINGOS~n~AVG | .284~n~HR | 22~n~RBI | 61~n~SB | 19~n~~n~LF 47~n~OFFICIAL PARTNERS OF PBL | STAKS
+430722	You're getting close to the edge of the drone's range. Turn back before it loses the signal.
+430723	Thought you were done with the club?
+430724	Already done!
+430725	Hole 2
+430726	Really making the most of a short lifespan, Beefslap.
+430727	[distant crying]
+430728	Custom light machine gun fitted with optics. Used by Francisco during the VCIA heist.
+430729	@GunsAplenty!
+430730	Oh shit sorry I forgot!!
+430731	LPL Substation
+430732	[cage unlocks]
+430733	Requires Autodialer
+430734	I haven't seen you in how long and this is how you treat your ma?
+430735	Xero Food Mart - Waning Sands
+430736	Rialto Way
+430737	@LeonidaKyle
+430738	Thank you for everything.
+430739	Yes, I'm Ready
+430740	Transports passengers and vehicles to Waxman Island.
+430741	@Cuki_sugar
+430742	Mission Blip: Andy
+430743	(Location/Site) Switchback Tower~n~(Personnel) S. Frosh   K. Bates~n~~n~Date | Time | Notes~n~~n~June 7 | 0700-1300 | Light rain, clouds. Low visibility. 12 mi. Wind E 3.5mph. Humidity 62% -KB~n~~n~JUNE 7 | 1300-1900 | SHOWERS LET UP, INCREASED VISIBILITY, 18MI, WIND E 4MPG. HUMIDITY 59% - SF~n~~n~June 8 | 0615 | Moderate storm. 6 mi visibility. Wind S 28mph. Heavy rain, humidity 78% - KB~n~~n~1500 | Storm continues. 4.5mi visibility. Wind S 30mph. Humidity 77%. Radio received from Moreau but couldn't make him out. - KB~n~~n~JUNE 8 | 2030 | WEATHER CLEARED UP. 10 MI VISIBILITY. RETURNED RADIO TO MOREAU BUT NO RESPONSE.~n~~n~KB CAN YOU TRY TOMORROW? WIND SE 19 MPH. HUMIDITY 63% - SF~n~~n~June 9 | 0700-1300 | Fairly clear, 20mi visibility. Wind W 7mph. Humidity 55%. All clear from Moreau. - KB~n~~n~JUNE 9 | 1300-1900 | CLEAR, 30 MI VISIBILITY. WIND W 5MPH. HUMIDITY 57% - SF
+430744	Left you somethin
+430745	awesome. wish I was out on the front lines with you both
+430746	Sisters of the Sea
+430747	BURNING DESIRE
+430748	Dodo Rosebud
+430749	Owner of Island Dreams Boat Charters in Key Lento. Buys treasure discovered on the ocean floor.
+430750	Don't have to worry about that lab in La Perle anymore.
+430751	Lounger Guys
+430752	They didn't have your rent. Took some of the product but now that's gone too...
+430753	TBC
+430754	@Oye__Angel__
+430755	Ankle bracelet mami.
+430756	Five questions... with DWNPLY
+430757	The moon jellyfish prefers deeper waters but can occasionally be seen around the Leonida coast. It is translucent, and lacks the long tentacles common to many other jellyfish species.
+430758	@bigdickhunting
+430759	Open for Jason
+430760	Been better
+430761	A remote farm in Frogswater, used for growing and distributing illegal mushrooms. Cash and narcotics can be found on site.
+430762	Griffin Maze Range
+430763	Acai Dreams Balcony VIP Bar
+430764	Practice with the Safe
+430765	Already Tried...
+430766	@EyesOnU
+430767	yeeeeehaw, bitch.
+430768	@JanarpoMonarylll
+430769	I cant believe you gave this guy my number.
+430770	Hey, coming back to the motel.
+430771	[splashing]
+430772	[chain rattles]
+430773	Upper Lobby
+430774	Miss you too bro.
+430775	NoFlusher Batch #027~n~5 members~n~~n~Yordanis03~n~This is the non-clone group right?~n~~n~Flaming_o~n~yes of course~n~~n~Yordanis03~n~How do we know that?~n~~n~Flaming_o~n~fuck~n~~n~FLAMING_O EXITED THE GROUP~n~T4R4N1UL4 EXITED THE GROUP~n~PORCELAIN_PIRATE EXITED THE GROUP
+430776	xo do your thing!
+430777	While hidden, misdirect enemies to prevent detection. You can pick up objects like glass bottles, then press or hold ~INPUT_ATTACK~ to throw them and draw enemies away from you.~n~~n~Hold ~INPUT_INTERACT_LOCKON~ while looking at an enemy and whistle to lure them towards you. This can help you isolate individual enemies, making them easier to take out.~n~~n~~b~Tip:~b~ Focus ~INPUT_SPECIAL_ABILITY~ to keep a close eye on enemies nearby and check your surroundings for any objects to draw them away.
+430778	Reach For Weapon
+430779	STAKS~n~~n~SI-WOO CHOO (1B)~n~LOS SANTOS CORKERS
+430780	Xero Deli - Buckskin Swamp
+430781	A professional shooting range in Balsero, with six run-and-gun courses and a free fire range.
+430782	Wild Hog Inlet
+430783	Sorry mami, busy.
+430784	29~n~~n~You return to the dance floor with Chett, feeling his massive football muscles through his shoulder pads, and seductively finger his floral lapel pin. Just as you're about to suggest sneaking off again, a piercing shriek is heard from across the gym. A girl points towards the refreshment stall, frozen in horror, screaming. Bobbing in the punch bowl is the freshly severed head of the all-star quarterback tingeing the bright red bowl an even deeper crimson. His hollow eye sockets stare blindly towards the disco ball. Blind because the killer took his eyes, and also, because he is dead. Suddenly, the lights shut out!~n~~n~Do you:~n~Scream!~n~Turn to 215~n~Run to the nearest exit but trip over~n~Turn to 227
+430785	Buy & Equip?
+430786	@DebbieDips
+430787	Hey guys, with 2 million in your portfolio you're in the optimal position for your future in terms of financial security. Your Family Savings Account is officially maxxed out. Oh, and Mr. Gonzalez told me to tell you he's "in fucking disbelief" so, congrats. Best Regards. Sandy.
+430788	Fix Leaky Roof
+430789	@VCTT
+430790	KELLY~n~~n~JOH
+430791	You found an old satellite photo in the bunker on Sharktooth Island.

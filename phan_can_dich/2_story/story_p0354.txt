@@ -1,0 +1,346 @@
+# GTA6 VIET HOA | phan story_p0354 | 339 dong | id 114582-114920
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 339 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0354_ban_dich.tsv
+# --- nhom 0xfecfe4a78dab77b7 ---
+114582	You gotta go back to driver's ed!
+114583	But back to what I was saying...
+114584	Hey, I'm gonna head out. I'll see you around though.
+114585	Lucia, What's going on?
+114586	Don't got too much ammo left...
+114587	Hey we're not there yet!
+114588	Aw, fuck, I'm hurt!
+114589	Here, this'll help.
+114590	Just doing your own thing, huh?
+114591	Whoa, whoa...
+114592	You know we're kinda in the middle of something, right?
+114593	I gotta tap out! I'm empty!
+114594	Load up, come on...
+114595	Just trying to keep the buzz goin'.
+114596	It's like I can feel my blood vessels... I think they're racing each other...
+114597	Let's finish this up!
+114598	What the hell's going on...
+114599	Oh, shit. You got insurance?
+114600	Shit! Oh... am I dead yet?
+114601	Not me, man...
+114602	Here, take some.
+114603	Hurry up! You really wanna listen to Dr. Bill all night?
+114604	Loading up again.
+114605	Oh, okay. I'll see you around then.
+114606	You gotta cut that out!
+114607	More showing up!
+114608	So this is your ride? Lot of uh... character...
+114609	Go, go, go! Stay on that motherfucker!
+114610	We should get a move on.
+114611	Just back up, okay?
+114612	Shit, we still got eyes on us!
+114613	I need a boost, you got anything?
+114614	You're kinda off today, what's going on?
+114615	You're a piece of shit, you know that?
+114616	I can get with that.
+114617	I'm not even gonna waste my time.
+114618	Whoa, got some hangtime!
+114619	You're not giving me much of a choice here!
+114620	This way, come on.
+# --- nhom 0xcad12a335169695f ---
+114621	Uhh... hey.
+114622	Hey... I think I found another victim. This one's in-
+114623	Extraordinary. How're you finding 'em all?
+114624	~sl:0:2.83~Well, uh... there's this warehouse in Port Gellhorn.~sl:0~It has this weird room, and there's a bunch of photos of the victims.
+114625	~sl:0:3.66~Sorry, I just, I... well I guess I wanted to talk to you.~sl:0.54~No one's made any progress on this case in twenty years.
+114626	~sl:0:3.78~Well, there's this room, in an old warehouse in Port Gellhorn.~sl:0.37~It had a bunch of photos of the victims.
+114627	Uhh, cool? Anyway yeah, I found another. In this lake outside town. Body's in the front of a car.
+114628	~sl:0:4.06~Sorry, I just... well, I guess I wanted to talk to him, and you.~sl:0~You see, no one's made any progress on this case in twenty years.
+114629	You're the one who's been finding the bodies of the missing tourists?
+114630	Yeah, or what's left of 'em...
+114631	Are you with the man who's been finding the bodies of the missing tourists?
+114632	~sl:0:3.74~Really, wow... We'll have to investigate that.~sl:0.12~And again, thank you so much for all you've done.
+114633	Oh. Okay well, yeah, I think I found another one. In a car, it's underwater. Lake just outside town.
+114634	They're dead. Their car's in the lake just outside Port Gellhorn.
+114635	Hi, yeah, I found one of the missing tourists from the posters.
+114636	Are you with the lady who's been finding the bodies of the missing tourists?
+114637	Hey yeah, so I think I found one of the tourists on the posters.
+114638	Someone still in there?
+114639	They're dead, in a car in this lake just outside Port Gellhorn.
+114640	Somone in there?
+114641	~sl:0:1.09~Sorry, I just...~sl:0.82:3.29~well, I guess I wanted to talk to her, and you.~sl:0.25~No one's made any progress on this case in twenty years.
+114642	Yeah, not a whole lot of 'em left...
+# --- nhom 0x8ab90cbc5f154924 ---
+114643	Hey, 911? Yeah, I-I got a trespasser here... wh-what are they doing? They're trespassing!
+114644	Listen, this is dumb and I'm over it.
+114645	Um... do I know you?
+114646	The money's in the register, take it! I-I don't care!
+114647	H-hold it, babe!
+114648	No, I'm genuinely asking! What's going on with you?
+114649	So sorry, but we're actually cash only? I know, lowkey discriminatory. Uh, there's an ATM though.
+114650	Hey, hey, you can't be there, sorry.
+114651	Um... okay.
+114652	Again? I can't with you.
+114653	Are you dumb? That's bulletproof glass, hello.
+114654	~sl:0:4.76~Ugh, ugh... really, really hurts...~sl:0.1~Oh God, God... Even, even if I live the scar is gonna look so, so bad...
+114655	Totally, t-totally, dude.
+114656	Wait, wait so... what's your fucking deal?
+114657	I'm literally so late they should fire me, I-I can't.
+114658	C'mon, why be a jerk?
+114659	Ugh! No! I can't!
+114660	Hey, hey I mean it! Get off of me!
+114661	Ah, ah! Sto-stop! Ps-ps-psycho!
+114662	Um, excuse you!
+114663	How about I call the cops?
+114664	Okay? 'Scuse you.
+114665	Yeah hi, I need the police! We're being robbed!
+114666	Figure out your life!
+114667	I'm really, really sorry, but we don't have cash! Don't-don't be mad at me!
+114668	Hey, seriously! I have good life advice!
+114669	Oh God... okay, here we go!
+114670	Hi, 911? Please help! Please! Yeah, yeah, we're being robbed!
+114671	Ah! You-you literally shot me!
+114672	Wait, wait, w-what are you doing?
+114673	Ah! What is your deal?
+114674	Oh my God, who even cares?
+114675	Oh my God! Leave me alone!
+114676	Here, here! All yours, all yours!
+114677	Actually? No. I'm better than this whole situation, okay? Sorry about that!
+114678	Wow... just... just wow.
+114679	Can you please just go? Seriously.
+114680	Can you, like, give me some space.
+114681	Whoa what the heck?
+114682	Ugh, for real?
+114683	Y-you've taken it all! Wh-wh-what more could you want?
+114684	Wow, I hate you!
+114685	I am not losing this job. Get out of there.
+114686	Sorry, I'm so not your girl.
+114687	Just wow.
+114688	Suck my dick, babe.
+114689	Wow, actually this is so stupid, I'm over it.
+114690	I think I should call security... you want that?
+114691	Please just like, next time choose another store.
+114692	~sl:0:1.7~Ah, ow!~sl:0.41~Literal warfare going on here!
+114693	LOL... your ankles hate you right now.
+114694	Ow... what, what happened?
+114695	Okay so? Whatever.
+114696	Oh hey, so you can't be here.
+114697	I-I-I'll call the cops. Bet on it.
+114698	That's it, I'm going “no contact.”
+114699	Oh God, oh God, j-just take it all!
+114700	Personal space, please!
+114701	Seriously, please leave.
+114702	Sorry, um okay...
+114703	Okay no more Mrs. Nice Guy, put that away!
+114704	Literally so heinous.
+114705	~sl:0.63:1.74~This sucks, so sucky.
+114706	Oh my God, just don't!
+114707	Ugh, fine! We're doing this!
+114708	Um, can you get out of there?
+114709	~sl:0:2.5~Why kill me? It makes, it makes no sense!~sl:0:2.97~There are so many better people to kill!~sl:0~Like murderers and ugly finance guys...
+114710	Okay... and?
+114711	Good to see you again!
+114712	They're literally psychotic, so like, enjoy that.
+114713	~sl:0.76~What even is happening?
+114714	No, please no...
+114715	I'm calling the cops. Last chance, okay?
+114716	Guys, guys, please just like, get a grip.
+114717	No! No, please! No!
+114718	Yup, that's the jerk right there.
+114719	Wait, wait, wait, wait. wait, please just no!
+114720	Oh my God what?
+114721	Just so you know, my situationship is a cop and I'm about to call him...
+114722	Oh my God, I'm so glad it actually works. My boss usually just lies about that kind of thing.
+114723	Okay, okay listen, the good stuff's in the back. I-I won't stop you.
+114724	Hey, is that a Snapmatic stunt? My roommate got paralyzed doing one of those!
+114725	Don't! J-j-just don't! Like, why would you kill me? I'm nice!
+114726	Please don't hate me, but no.
+114727	One sec! My hands are shaking and I just got my nails done...
+114728	Okay and who are you?
+114729	Cool story...
+114730	Ugh... Why bother?
+114731	Take your time, I'm not going anywhere.
+114732	Welp. Here come the cops.
+114733	I don't get you! What do you want?
+114734	Um, I don't think you're allowed back here?
+114735	Ugh, I should just sell some feet pics.
+114736	Oh sorry, this is off-limits?
+114737	Okay, okay, you do you.
+114738	Ugh no!
+114739	No! No, I won't accept this treatment!
+114740	So sorry, but yeah no, you can't come in like that.
+114741	Ugh, why?
+114742	Th-th-this is pointless! There's, there's literally no point!
+114743	Oh my God... I can't...
+114744	Um... what are you doing over there?
+114745	My face! Ow-ow!
+114746	Oh God! Oh God!
+114747	What. Ever.
+114748	Oh good. You're back.
+114749	Ugh, can you not?
+114750	Just... just go away!
+114751	Are, are you kidding me? My, my life has value!
+114752	Sorry, sorry. I'm overwhelmed, uh, one sec.
+114753	Oh God, really? Again?
+114754	Go away! Ugh, I'm serious!
+114755	Ugh no... you're joking!
+114756	Loser behavior.
+114757	Go to therapy!
+114758	Okay... You take care...
+114759	Okay, let's run it back.
+114760	Oh I get it. I'm a smoke show and you're a jealous freak.
+114761	Can I, like, help you?
+114762	Okay, yeah... time for you to go.
+114763	Okay, now who's going to buy me a skinny marg?
+114764	Suck my dick and die!
+114765	We're cool.
+114766	I-I'm doing it!
+114767	Why? Why, wh- why, why, why? I can't, I can't!
+114768	Uh, need anything?
+114769	See for yourself! It-it's empty!
+114770	Just go away, just go away, just go away! Please.
+114771	Sure! Hi!
+114772	Please leave me alone!
+114773	~sl:1.89:1.67~C-can someone help?~sl:0.79~Please!
+114774	Well. Thanks?
+114775	Um, ooh yeah... my boss says customers need to pay full price, so...
+114776	Please just, just come out and don't be a creep.
+114777	Hey, come on in.
+114778	Um... hi?
+114779	Oh no! No! Fuck you! You fuck!
+114780	Hey, babe, I-I could use some help!
+114781	Yup. Sure.
+114782	I-I'm stumped.
+# --- nhom 0x96d3197688939eea ---
+114783	Oh, c'mon! He's got taste, yknow? He ain't gonna eat shit like that!
+114784	Are you-are you calling for help?
+114785	Shit! He don't like you now!
+114786	Poor Jumbo...
+114787	Oh, shit! No Jumbo! Bad Jumbo!
+114788	Relax, he was just hangry.
+114789	So you and Jumbo ever share a hotdog?
+114790	You serious? Look at those fuckin' teeth! I ain't touching that thing!
+114791	~sl:0:2.26~That'll do ya!~tone~ [laughs] ~tone~~sl:0.28~See? What'd I tell ya?
+114792	Do not do that! He likes it when you run...
+114793	Oh Jumbo...
+114794	Jumbo go eat a fucking fish, you moron!
+114795	I... wow really thought I was gator chow...
+114796	We all get hangry...
+114797	It wants a hotdog? Want anything on it?
+114798	Sure, he lives down by the river most days, but I know he'd rather be up here with me and the hotdog machine...
+114799	Bro, you need a new bestie. Jumbo is not it.
+114800	This whole fucking state is insane! I'm... I'm going home!
+114801	Big Jumbo fan, huh?
+114802	Relax... didn't you hear? His name's Jumbo.
+114803	You're next, unless you give me that money.
+114804	Good! Call pest control, call the fucking army!
+114805	He just needs a hot dog and he'll be good, can you grab one for him?
+114806	Whoa, easy...easy...
+114807	Was that so difficult?
+114808	Huh, I guess he aint a fussy eater...
+114809	Problem solved.
+114810	What the-? Really? You're shopping now?
+114811	Not my gator, not my problem.
+114812	Those hotdogs? Top-tier. Can't blame the guy.
+114813	Aw, c'mon! Gators got tiny ears, they're sensitive to loud noise. Poor Jumbo...
+114814	Hello? Yeah, ehh... there's been an accident at the store...
+114815	Hey now, I don't believe in negative reinforcement!
+114816	Holy shit, stop it! Christ...
+114817	Want me to throw you a hotdog?
+114818	Do you guys do a gator killing discount?
+114819	This asshole'd make a real nice pair of boots...
+114820	Okay... here you go, buddy...
+114821	Hey! Be gentle on him!
+114822	Ohh, thank God...
+114823	Gator got his food, now I get my money.
+114824	Fuck this! I'm not just gonna wait for that thing to eat me! I'm getting the fuck out!
+114825	Ah fuck this! We just need to fucking run!
+114826	Alright, thank you. Appreciate it.
+114827	Huh. Never seen a gator in a convenience store before?
+114828	Yeah, there you go! Get that fucking thing out of here!
+114829	Well, you're welcome.
+114830	Same time tomorrow then?
+114831	Who the fuck pulls a gator out a store? Like, I'm grateful, but fuck that's insane...
+114832	So you and Jumbo go way back, huh?
+114833	Are you crazy? Get away from that thing!
+114834	Ever wanted to wrestle a gator? He's got a great arm bar.
+114835	Bad gator! Bad boy!
+114836	He just wants a hot dog, can one of you grab one for him?
+114837	You want me to give it a hotdog? Okay... Does he like ketchup and mustard?
+114838	Oh my God! Oh my God! Oh, no-
+114839	Oh yeah. Y'know, that boy's just like people. Better than people! You can tell he's got a good heart in him, he just likes his personal space.
+114840	You didn't have to do that. He didn't have that coming.
+114841	Hey, you want a hotdog?
+114842	Hungry, huh? That one's for you. But the next one's for Jumbo, okay?
+114843	~sl:2.0~Oh God... Oh...
+114844	Yeah, Jumbo got one...
+114845	Oh Jesus... don't move the body!
+114846	Hey, easy now! Don't get cocky with him!
+114847	Oh haha.
+114848	You tried asking him nicely?
+114849	Hey! Jumbo and I go way back. I know the guy...
+114850	Honestly, I came in for a pack of Mondays and a Slosh Pot. I didn't ask for this shit...
+114851	Oh fuck what do we do? Who do we call?
+114852	Hangry? Hangry? He wants to eat you! Jesus, what's wrong with this state?
+114853	Go on! Throw it to it!
+114854	No... Oh... this is not good...
+114855	You're both fucking insane!
+114856	Are you fucking insane? That thing needs a bullet in the fucking head!
+114857	Listen now, we ain't got time for that kinda shit, okay?
+114858	Can one of you grab one for him?
+114859	Fuck! Phew. For once, I'm happy this entire fucking state has guns! Never coming back here...
+114860	Well eh, you both take care now...
+114861	Shit, I shoulda shot him...
+114862	~sl:0:3.28~Hey, hey, everybody needs to calm down!~sl:0.09:3.6~We just gotta toss the little guy a hot dog and he'll go!~sl:0.12~Right, Jumbo?
+114863	Uhm, okay... Shoo! Please, shoo! Fuck, it's not working!
+114864	Jesus Christ, how... how many have you ate?
+114865	Really? You're gonna take pictures now?
+114866	Oh, oh my fucking God!
+114867	Ah! Oh, fuck you!
+114868	I don't give a fuck what it's called!
+114869	Oh yeah load it up! Jumbo loves a big old sloppy dog, give to him, he'll be your friend for life!
+114870	Would you just do the sensible thing and fucking shoot it!
+114871	Oh! My God...
+114872	Hey! I'm just giving the lil' guy what he wants! I aint even considered the cost of his unblemished hide per linear foot...
+114873	No, no, no! That's Jumbo! He's probably just hungry!
+114874	Oh God! It keeps looking at me! It wants to eat me!
+114875	He'd rather be up here with me and the hotdog machine...
+114876	Hey, I gotta close! You head on out now!
+114877	The cops is on the way, you best go now.
+114878	Shit, shit, shit! I gotta get outta here...
+114879	Thank you for that. I know Jumbo's a real crabby customer sometimes...
+114880	Aw, son of a bitch...
+114881	Gimme the money, or you're next.
+114882	Look at you! Dry eyes, dry pants, I'm impressed.
+114883	Thanks for getting Jumbo out, but... did you have to go shooting up my store?
+114884	~sl:1.49~See ya next time, Jumbo!
+114885	No! Jumbo's getting a proper burial, like the proper lil' man he was!
+114886	Fuck this! I'm not dying today!
+114887	Hmm... do I gotta write his o-bitch-ery?
+114888	No! Oh... wait-
+114889	What? Have you never seen a gator in a convenience store before?
+114890	No, no, don't shoot! Jumbo don't mean no harm!
+114891	Hello? Yes, I'd like to report a... a death...
+114892	What the fuck do you know? You're trying to get us to feed that this fucking thing!
+114893	~sl:0:2.86~Tell you what, them hotdogs is yours.~sl:0.04:2.82~You help yourself to as many as you want.~sl:0.22~I gotta get back to business...
+114894	Watch out! The gator's back!
+114895	Guess he likes to share, huh?
+114896	Oh, fuck! Fuck, fuck, fuck, fuck!
+114897	Stop talking to it!
+114898	I seen him down by the river, sure, but I think he just does it for the other gators. Keep up appearances, y'know.
+114899	Look out! The gator's back!
+114900	Oh... oh my God... phew...
+114901	You never wrestled a gator before? Now's your chance.
+114902	Look at him! He's being perfectly polite, he just wants a hot dog!
+114903	Jumbo, J-U-M-B-O... No, I don't know his last name...
+114904	N'aww look he's blushing! He likes you!
+114905	You should mount the head, it'd make a real good talking point.
+114906	Oh shit! Fuck! Fuck fuck!
+114907	Try saying “shoo!”
+114908	What is wrong with you? There's a gator! A gator!
+114909	Man, what a review huh? Hotdogs five stars, gators love 'em.
+114910	Family? I dunno maybe. He was a good lookin' son of a bitch, but I don't think he'd tie himself down, y'know?
+114911	Hey! You can't just-
+114912	I gotta call someone to come clean this up...
+114913	Quick, your hotdog!
+114914	Nah see, I tried that before. Jumbo don't go to sleep so easy...
+114915	Yeah, you too.
+114916	Get him stuffed. Put him in the window.
+114917	Shoot it! Go on!
+114918	Whoa, are you fucking nuts?
+114919	I did, I told ya. Shit...
+114920	Uh-huh, well, good luck to both of you...

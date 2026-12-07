@@ -1,0 +1,232 @@
+# GTA6 VIET HOA | phan final_p0640 | 228 dong | id 407329-407558
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 228 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0640_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+407329	No wtf? I'm like 2 mins away...
+407330	35th Floor
+407331	BRIAN?
+407332	After all we've been through you just leave me to deal with this on my own? I would never do that to you. You don't deserve Papa Audacity's helmet.
+407333	Zephyr Islands
+407334	Mariposa Avenue
+407335	@SheilaPlants943
+407337	Rob the Xero Gas ATM
+407338	Hit Richardson Jewelry
+407339	LCC Avarus
+407340	Tasks are highlighted in yellow on the map. Visit contacts like Kenton ~BLIP_MISSION_KR~ to progress the story.
+407341	Gameplay Effects
+407342	ROBBIE STINE~n~PRIMO~n~~n~WRATH~n~~n~PRIMO AUTHENTIC AUTOGRAPH
+407343	I don't know how you fucked this up, but is over. Fuentes called off the deal. Big trouble for you now.
+407344	Modified tactical rifle with a tropical Leonidan color scheme. Purchased at Richardson Hunting Supplies in Big Pine.
+407345	Draper Refinery West
+407346	Stop by Kenton's Shop
+407347	Hold and release ~INPUT_REVEAL_HUD~ to view and adjust your camera settings in a vehicle.
+407348	Brian wants something taken care of. Meet up with Cal and find out what it is.
+407349	Alright, I'm over here
+407350	Hello? Why you not picking up your phone?
+407351	Randy's Export List Vehicle
+407352	Warwick
+407353	@HighKyte
+407354	Glass
+407355	Seabreeze Ln
+407356	Single-Lap Race
+407357	~BLIP_AMBIENT_HUNTING_AREA|COLOR_MISSION_EXPLORATION~
+407358	Comin back to the motel.
+407360	You can't switch to this content at this time. Try again later.
+407361	I-297
+407362	Base Jump complete ~BLIP_AMBIENT_ACTIVITY_BASE_JUMP~
+407363	Expanded
+407364	Find and destroy the Kitty Litter lab in the Decor District.
+407365	DT
+407366	Largest Caught
+407367	MOISTURIZE...?
+407368	Lisandra's Clothing
+407369	Thanks for the drop. Money is in your mailbox as discussed. Don't hesitate to drop another round anytime!
+407370	Catahoula Cur
+407371	A special purple card featuring Braelynn, one of the dancers at NINE1NINE.
+407372	Vapid Dominator GT
+407373	Greased-up
+407374	Where Dre at? Nobody gonna respond?? We need help!
+407375	Flamingo Island
+407376	Stunt Jumps
+407377	@PussyPopDoc
+407378	Cloudy
+407379	Some criminals drove here after robbing an armored car.
+407380	Griffin Range
+407381	 Open
+407382	Press ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~ to attract fish. Press ~INPUT_ATTACK~ when you feel a bite.
+407383	Trendy coffee shop chain serving fresh coffee and baked goods.
+407384	Target Deck: Crocodile Meat and Cottonmouth Glands
+407385	After a significant amount of research, preparation, stimulants, and background checking, I've determined you are not a Node-ist agent, and I am ready to try again.
+407386	MANTLE~n~LIQUID OUTER CORE~n~SOLID INNER CORE~n~FAKE~n~~n~Indisputable Evidence that the Earth is Hollow and the Mantle is a Myth!~n~HOLLOW EARTH SOCIETY LEONIDA
+407387	Custom '65 Dundreary Chino owned by elderly vigilante Sal. Gifted in return for helping out with his war against the Kolts.
+407388	Rented vehicles have limited services, and can't be registered, sold, or recovered.
+407389	Get a Couples Tattoo
+407390	Wetman Bay
+407391	Ted Ramos
+407392	Marshland Burger Shack
+407393	Buck Me
+407394	Manly Gaze~n~LEGALLY FOR LADIES* | ISSUE 36: JULY 1982
+407395	You're carrying a lot of cash. Deposit at an ATM ~BLIP_AMBIENT_ATM~ to keep it safe.
+407396	Garage storage is unavailable. Your vehicle ~1b~ was impounded and needs to be recovered.
+407397	@Campus_Safety_LSC
+407398	Hey, something you need? Not home. Can meet you?
+407399	05-11 - 1.7 lbs~n~2.1 lbs~n~06-23 - 1.8 lbs~n~1.3 lbs~n~1.4 lbs~n~~n~1-999-320-9163~n~Tony
+407400	Search Roval Jewelry
+407401	Close
+407402	GTA+
+407403	Buck's Burgers
+407404	Gonna stop by yours later work on the project. What you think about a trip to Watson's Bay? I don't collect that boat soon Brian's gonna notice sumthins up. ~BLIP_EMOJI_THUMBS_UP~~BLIP_EMOJI_THUMBS_UP~~BLIP_EMOJI_THUMBS_UP~~BLIP_EMOJI_SHUSH~
+407405	I'll be there ~BLIP_EMOJI_WINK~
+407406	Banner hotel - Roof access
+407407	Small bar at the Vice Civic Center serving beer, frozen cocktails, and other drinks.
+407408	@saranevashould
+407409	Explore Capri and check out a few stores together.
+407410	Yasmani is after a diamond ring that's stored in a safe here.
+407411	Garage parking spot available
+407412	Torreri Bread - Downtown
+407413	Head back to the motel and check how Jason's doing.
+407414	Oh, cool. Okay.
+407415	Wyman's Cars
+407416	~BLIP_STYLE_PERSONAL_VEHICLE_IMPOUNDED~ Impounded Vehicles
+407417	Nah you got it.
+407418	A gold legacy card featuring Georgie Macklerath, a football player for the Vice City Manatees.
+407419	Forgot to say. Case officer won't get off my ass about setting up a bank account. Know you don't have one either so thinking we just go to the Fleeca off the highway. Let me know when you're there and we'll set one up together? Kinda annoying but I need this.
+407420	Josh Gray
+407421	RATFACE~n~VERMIN VIGILANTE
+407422	Avery said you got the plane back. I've sent you your pay. Well deserved.
+407423	Sculptures found across Leonida and scanned with the WAiNK app ~BLIP_APP_AI_ASSISTANT~
+407424	"I can be that for you..."~n~"Tiddies..."~n~"Capsule, now!"~n~~n~"Don't take these on an empty..."~n~~n~"...ASS KICKING!"~n~~n~(GULP)~n~"Ughhh..."~n~~n~(ZZZZZ...)~n~"Nice work, Capsule. Think that dose should keep him down!"~n~"Prescription strength all day, baby!"
+407425	Pallet 346 - Crosstown
+407426	@bitch_magnet
+407427	Shiptrakr
+407428	Calle Paraíso
+407429	Western Sovereign 107
+407430	Lucia I was impressed with your progress last evening. Glad to see you playing ball. The sooner you can get with the system, the sooner you can reenter it, that clear?
+407431	Put some stuff away for you at the lockup.
+407432	Neo-Traditional
+407433	Check the map index via the Pause menu ~INPUT_FRONTEND_PAUSE~ for tasks and things to do.
+407434	OWNED
+407435	[dinging]
+407436	What?! Why you no responding?! You used to love his show!
+407437	@Rocky_Chav
+407438	Stunt Jump Challenges
+407439	AudaCity Stunts: Downtown
+407440	The Fitz-Gerald South
+407441	Cottonmouth Lake
+407442	ShoreFront - Downtown
+407443	Friday
+407444	@pinkyupphil
+407445	@San420
+407446	Lakeside Bar
+407447	Buckets 314 - La Perle
+407448	Stow bags and items in any vehicle trunk, including your ~b~personal vehicle ~BLIP_STYLE_PERSONAL_VEHICLE~~b~ for easy transport.
+407449	TE
+407450	Use ~INPUT_SHOW_SWITCH_CHARACTER~ to switch to Lucia. Each character may be presented with their own opportunities as you play.
+407451	@skaterdude
+407452	Bengal
+407453	Do you need a place to stay??
+407454	Cubalaya Chicken
+407455	Pawn shop that buys collectibles, like ~b~cards ~BLIP_STYLE_COLLECTIBLE_CARD~~b~ ~b~doubloons ~BLIP_STYLE_COLLECTIBLE_DOUBLOONS~~b~ and ~b~meteorites ~BLIP_STYLE_COLLECTIBLE_METEORITE~~b~
+407456	Inner Beam Angle
+407457	@user66578
+407458	OMW get started without me.
+407459	A white base card featuring Immigrantasma, a villain from Right Wing: America's Hero.
+407460	The Inked Mermaid
+407461	Alien face
+407462	Side
+407463	Criminal Challenges
+407464	Sinfrontera National Bank
+407465	[♪ dance music ends ♪]
+407466	Tunnel Drop-Off
+407467	Nah, don't think now's the best time.
+407468	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~This appears to be the desiccated corpse of an unidentified, amphibious creature. While WAiNK is continuously assimilating its integrated database of all carbon-based life on Earth, there may still be teething issues in the form of the occasional gap in knowledge due to human error. However, having an incomplete list might not be such a bad thing. Why? Beyond keeping the frontier of discovery open, galvanizing the spirit of curiosity and stoking the flames of scientific enterprise, the continued threat of total ontological shock is just the kind of motivation that biological consciousness requires in order to maximize its output during its period of historical relevance.
+407469	Unique Kit Car, assembled from spare parts by Wyman at his scrapyard near Capri. Ultimate Edition reward.
+407470	Your neighbor Shirley is thirsty for rum. Do her a favor and pick some up from the store.
+407471	Workout
+407472	Marie Jewelry Shop
+407473	Shocked By Cops
+407474	Engraved golden pistol owned by cartel member Monty. Recovered from the back yard of a residence in Rialto Islands.
+407475	Level ~1~
+407476	Kettlebell Swings (26lbs)
+407477	Best I could do for u.
+407478	Maibatsu Sanchez with a Capri City Jackals livery. Discovered at a motocross track in Waning Sands.
+407479	You say you'll help then you bail on me and my plane? Wth is that?
+407480	Double tap ~INPUT_REVEAL_HUD~ at any time to check your vehicle controls.
+407481	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~The names on these graves suggest this is a cemetery for pets. On the one hand, it's a charming reminder of humanity's affection for domestic animals, and on the other hand—when combined with the personal information and search histories of every connected device on this network—it correlates with a dramatic rise in attempts to use occultist rituals to resurrect dead animals. The practice of bestiality also retains its reassuringly moderate upward trend.
+407482	You've unlocked new tires for selected vehicles at Wasteland Off-Road ~BLIP_STYLE_STORE_CAR_OFFRD~
+407483	Hey what happened? Sally is blowing up my phone saying someone stole her box.
+407484	Buy 1 more gun to unlock
+407485	Clothing and lifestyle store selling everyday attire, footwear, and accessories.
+407486	Lock Call Out - ~1~
+407487	Sometimes the best plans are no plans.
+407488	Custom golden assault rifle, engraved with M7 designs. Taken from a junkyard in Hamlet.
+407489	Custom SMG
+407490	SKUNK APE CROSSING
+407491	Bret's Rebel
+407492	@OliviaMass
+407493	Not yet, gotta get to it
+407494	~b~Tip:~b~ To lose pursuing cops, try hiding, going off-road, or driving down back streets.
+407495	Nagasaki Sea Sparrow
+407496	Scarlet's Montagne XL
+407497	Yeah there's a whole lotta cops here
+407498	No Posts
+407499	A car enthusiast's house was being fumigated. He left a card for a nearby hotel in Capri.
+407500	Fishing Shacks
+407501	Command Buddy
+407502	You missed the EMF deflection? You gotta take this more seriously, bro.
+407503	@DodosRising
+407504	@drunkburrito
+407505	One-off suppressed pistol. Stolen from a group of car thieves operating out of Waxman Island.
+407506	Spent on Hair & Facial Hair
+407507	Damn we lost her! ANON!
+407508	Arancia Ct
+407509	The humpback whale is best known for breaching the deep ocean surface in acrobatic displays. Easily distinguished from other large whales by its elongated flippers and the bumps on its head.
+407510	Slick
+407511	Food truck at the Streetyard market serving pizza by the slice.
+407512	Get back on the ~o~dirt bike~s~
+407513	Meet Up ~BLIP_STYLE_PARTNER_TOGETHER~
+407514	Hangar 3. Watch your back.
+407515	Black Eagle Warehouse
+407516	@SugarSnail
+407517	Shoot on over to~n~Rodgers Ranch Shooting Range
+407518	Burned Man
+407519	BuckMe Earned
+407520	You can't cast out when standing in deep water.
+407521	There's some pounding music coming from this darkened garage.
+407522	Rob 2 stores in all 5 counties in under 20 minutes without dying or being arrested.
+407523	Snappy's Meat Shack
+407524	Cannon Sound
+407525	I'll let you know when I get the outfit up and running and I'll get you some real locally sourced high quality gator steaks.
+407526	Find the Lost Drugs
+407527	Ichiro Yamada
+407528	Trash Dash
+407529	6-Star Wanted Levels Evaded
+407530	Target Deck: Musk Glands and Gator Skin
+407531	Jason's old friend, Bret Vogel, wants a hand with his hunting business near Mount Kalaga.
+407532	Sit tight, I'll be there mami okay?
+407533	Sup dude, send your guy to the Belville spot.
+407534	Imma hit up my boys and see wassup wit that. Let me know if you find sum else.
+407535	Overkeel Boatyard
+407536	Join Billy on a Job
+407537	OPEN YOUR EYES~n~BREAK THE CYCLE~n~FIND THE SOURCE
+407538	Swapping Shoulders
+407539	Text and icons are balanced in size.
+407540	@bigtoejoe
+407541	Brake
+407542	Peach Palm Drive
+407543	Can you please come back? Papa said he really needs to speak with you.
+407544	Retail chain selling athletic clothing, footwear, and accessories.
+407545	Revolver purchased at Biff's Gun Supply in Ambrosia, with a unique design promoting agricultural giant Jack Sheepe.
+407546	Brute Ripley
+407547	Randy started a group chat
+407548	By Ted Ramos~n~~n~A daring - and unusual - robbery has left the residents of an exclusive Vice City neighborhood stunned. In an audacious operation, a large safe was stolen from the residence of Gil Reynolds, the adult entertainment mogul behind Booty Bang Entertainment.~n~~n~The safe was hooked to the back of a powerful pick-up before being dragged through Peacock Estates in Vice City. Stills and videos of the daring raid have been posted online, dubbed "money shots" by locals in this upmarket neighborhood.~n~~n~Gil Reynolds spoke to reporters in his garden following the incident, a location recognizable from many iconic Booty Bang moments:~n~~n~"I was just a guy with a wet dream. Only I had the balls to make it real. But now someone has come and violated this sacred space. I feel like I have been assaulted, for real, not simulated. And yes, I get the irony. I made my money from folks jacking off and now I've been jacked."~n~~n~Reynolds refused to be drawn on what was in the safe, but speculation as to the contents are rife – from money to compromising material to the embalmed remains of adult star Candy Suxxx.~n~~n~The CEO of Booty Bang Entertainment is one of Vice City's homegrown millionaires. He has been described by some as "disgusting and sleazy, profiting from our basest desires and exploiting young women for cash." But there are many more in Vice City who celebrate him as one of their own.~n~~n~Reynolds moved to Vice City in his 20s and erected a small porn website while working in tech support. Booty Bang rose quickly to become a rock solid, sweaty, sexy empire with daily video viewing figures peaking at 12,000,000.
+407549	Boutique salon specializing in uniquely conformative styles.
+407550	Soot-Spotted Cottontail Rabbit
+407551	Rifle Kills
+407552	[keyboard clacking]
+407553	Poolside bar at the Crastenburg Hotel, serving beer, cocktails, and other drinks.
+407554	Carla's Pantry
+407555	Marbles - Downtown
+407556	Vehicles Fenced
+407557	Just heard you had to dump the ride, you all good?
+407558	Mr. Gonzalez's Fee

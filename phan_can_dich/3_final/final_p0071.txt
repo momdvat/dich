@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan final_p0071 | 350 dong | id 227326-227676
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0071_ban_dich.tsv
+# --- nhom 0xc11ebd63d0a3bdd6 ---
+227326	Tyrone's W-10 SMG
+227328	Turnt Nipper .38 Pistol
+227329	Dumpster K17 MCD Pistol
+227330	Duval Signature ES9 Pistol
+227331	Honky Tonk Mustang .357 Revolver
+227332	Twin's Laird 350 Sniper
+227333	Compatible with lights.
+227334	Mahi Nipper .38 Pistol
+227335	Compatible with lights and foregrips.
+227336	26" Standard
+227337	Little Cuba Hind Assault Rifle
+227338	Final Chapter KVGA-12
+227339	A unique variant exclusive to Vice City Gun & Pawn.
+227340	Chronic Vatra
+227341	Chromium W-10 SMG
+227342	Treadbound Tactical
+227343	A unique variant exclusive to Barrage Gun Supply.
+227344	Iron & Oak WCR1 Revolver
+227345	13" Short
+227346	A unique variant exclusive to Rodgers Ranch.
+227347	14.5" Short
+227348	Goodwin Flash Hider
+227349	12.5" Short
+227350	Darknite Drifter
+227351	5-Round
+227352	Island Poacher FF-50
+227353	Final Chapter KVGA-12 Shotgun
+227354	18" Long
+227355	A unique variant exclusive to Griffin Shooting Range.
+227356	Caminos Signature K17
+227357	14.5" Carbine
+227358	Kingfishers Laird 350 Sniper
+227359	Kingpin Heathen Assault Rifle
+227360	A unique variant exclusive to Iron & Oak.
+227361	Nightmare KZ-59 Assault Rifle
+227362	Tallaloko Knife
+227363	14" Short
+227364	Raul's 1922 Pistol
+227365	Deever Tech Muzzle Brake
+227366	Jack Sheepe H&L .38 Revolver
+227367	Furry DW-9
+227368	Convert Micro
+227369	Military
+227370	Scrapper VF5C SMG
+227371	CPD Moreland 850 Shotgun
+227372	Raul's Heist 556
+227373	Backdoor Hobo
+227374	A unique variant exclusive to Gellhorn Outfitters.
+227375	14" Carbine
+227376	Pete's KZ-59 Assault Rifle
+227377	Shark Knife
+227378	Padded Wood
+227379	Stoner K17 MCD Pistol
+227380	18" Short
+227381	Cruel Huntsman's SM-69 Sniper
+227382	PTT Youngin$ K17 Pistol
+227383	Bruiser Super400 Shotgun
+227384	Brian's 1922 Pistol
+227385	A unique variant exclusive to Vice City Firearms.
+227386	A unique variant exclusive to Tequesta Guns & Ammo.
+227387	6" Standard
+227388	30-Round Metal
+227389	Throttler Verro
+227390	Girardi Compensator
+227391	Cold War 556 Assault Rifle
+227392	Dirty Drifter Shotgun
+227393	FIB SM-69 Sniper
+227394	Monty's 1922
+227395	Flexor Red Dot
+227396	Martha's 1922 Pistol
+227397	Money Bag 1922
+227398	10-Round Metal
+227399	5.5" Short
+227400	A unique variant exclusive to Zenon's Pawn Shop.
+227401	PTT Youngin$ K17
+227402	12" Carbine
+227403	Fincredible Laird 350 Sniper
+227404	Deever Tech Tactical
+227405	11" Standard
+227406	Bae-Luxe's W-10
+227407	Gun Nut SMS-01
+227408	Francisco's LMG 6
+227409	Raul's CQB 556 Assault Rifle
+227410	Black Eagle Import Kalinga .50
+227411	Mister Mangrove Laird 350
+227412	Crabshack VF5
+227413	Aftermath Muzzle Brake
+227414	Dumpster K17 MCD
+227415	Mister Mangrove Laird 350 Sniper
+227416	La Polilla Negra VF-G1
+227417	Gutterball Moreland 850
+227418	28" Standard
+227419	26" Long
+227420	Forced zoom while aiming, adjust with ~INPUTGROUP_SNIPER_ZOOM_SECONDARY~
+227421	Thread Cap
+227422	Mossy Mediator Rifle
+227423	Unpacked Comshot 12
+227424	Toggle view with ~INPUT_ACCURATE_AIM~ and adjust with ~INPUTGROUP_SNIPER_ZOOM_SECONDARY~
+227425	Light
+227426	A unique variant exclusive to Richardson Hunting Supplies.
+227427	Convict Kalinga .50 Pistol
+227428	Caminos Signature K17 Pistol
+227429	LAB Compensator
+227430	Deadringer 1922
+227431	Swamp Bait Akulus Revolver
+227432	CPD Moreland 850
+227433	16" Standard
+227434	The Guardian ES18
+227435	Vice City Heathen Assault Rifle
+227436	24" Standard
+227437	Twin's Laird 350
+227438	Money Bag 1922 Pistol
+227439	IAA SMS-01 Sniper
+227440	Assassin Nipper .38
+227441	Cheek Riser
+227442	Killtelligence SM-69 Sniper
+227443	Backdoor Hobo Shotgun
+227444	Lyle's H&L .38
+227445	Resin
+227446	Long
+227447	Midlife Crisis VF5 SMG
+227448	Spangled Vatra SMG
+227449	Brighthour Compact
+227450	10-Round
+227451	Cursed Knife
+227452	Flexor 3× Fixed Zoom
+227453	Girardi Foregrip
+227454	Kingfishers Akulus Revolver
+227455	La Polilla Negra VF-G1 Assault Rifle
+227456	La Polilla Negra KZ-59 Assault Rifle
+227457	Riser Polymer
+227458	Sand Storm ES9 Pistol
+227459	Brighthour Micro
+227460	AdB Flash Hider
+227461	17-Round
+227462	Duke Flash Hider
+227463	Removal
+227464	Pocketblast DSG SMG
+227465	Double Cross Vatra
+227466	18" Standard
+227467	La Polilla Negra KZ-59
+227468	Little Friend W-10 SMG
+227469	Black Eagle Import Kalinga .50 Pistol
+227470	San4San K17
+227471	Gutterball Moreland 850 Shotgun
+227472	Night Glow
+227473	Slight zoom when aiming without optics.
+227474	A unique variant exclusive to Jackson Firearms.
+227475	7" Short
+227476	Firebreak SM-69 Sniper
+227477	Donnie's H&L .38 Revolver
+227478	Chronic Vatra SMG
+227479	Moneymaker W-10 SMG
+227480	33-Round
+227481	Kingfishers Akulus
+227482	12" Sawed
+227483	A unique variant exclusive to Prestige Firearms.
+227484	Wortham Flash Hider
+227485	Cockroach Xtreme 556
+227486	Cruel Huntsman's SM-69
+227487	Standard Choke
+227488	7.5" Long
+227489	Watcher Pro Moreland 850 Shotgun
+227490	Donnie's H&L .38
+227491	Black Eagle Import M306 TMR
+227492	Marabunta Grande Hobo
+227493	Woodhatch Longshot
+227494	Unpacked Comshot 12 Shotgun
+227495	Brian's 1922
+227496	Little Cuba Hind
+227497	Buntosaurus Bat
+227498	4.5" Standard
+227499	Modified Choke
+227500	Redneck W-22
+227501	Vom Feuer Muzzle Brake
+227502	Guardia Brothers VF5 SMG
+227503	Nite Raptor K17 Pistol
+227504	Ride Free H&L .38
+227505	8.5" Short
+227506	A unique variant exclusive to Quickscope.
+227507	Island Poacher FF-50 Sniper
+227508	Black Eagle Import M306 TMR Rifle
+227509	Brighthour Tactical
+227510	Zodiac Nipper .38 Pistol
+227511	A unique variant exclusive to Tactical Outlet Guns.
+227512	Crabshack VF5 SMG
+227513	DWNPLY's K17 Pistol
+227514	Copperheads W-14 Rifle
+227515	Midlife Crisis VF5
+227516	20-Round Polymer
+227517	Toggle view with ~INPUT_ACCURATE_AIM~ while aiming.
+227518	Guardia Brothers FRA
+227519	Scrapper VF5C
+227520	40-Round
+227521	14" Sawed
+227522	Bae-Luxe's W-10 SMG
+227523	Turnt Nipper .38
+227524	San4San KZ-59
+227525	Russo's 1922
+227526	Final Chapter Shortstraw
+227527	Toggle with ~INPUT_WEAPON_SPECIAL~ while aiming.
+227528	36-Round
+227529	Jack Sheepe H&L .38
+227530	Adds rail for lights.
+227531	22.5" Long
+227532	Klose Compensator
+227533	16" Long
+227534	Internal Affairs FF-SR
+227535	A unique variant exclusive to Rusty Willis Jr. Hunting Supplies.
+227536	100-Round
+227537	Drug Mule KZ-59
+227538	GRX 556 Assault Rifle
+227539	Hellspawn Comshot 12
+227540	Convert Compact
+227541	Quarter Mile ES9 Pistol
+227542	Darknite Drifter Shotgun
+227543	Smuggler Gorse 425
+227544	17" Standard
+227545	40-Round Polymer
+227546	Folding
+227547	3" Short
+227548	Killtelligence SM-69
+227549	6" Pistol
+227550	Guardia Brothers FRA Assault Rifle
+227551	Oversized Polymer
+227552	20-Round
+227553	Low Point Nipper .38
+227554	Conspiracist Type 9
+227555	IAA SMS-01
+227556	Quarter Mile ES9
+227557	The Patriarch DRX
+227558	A unique variant exclusive to Biff's Gun Supply.
+227559	10" Standard
+227560	Standard Resin
+227561	Shack Attack W-14 Rifle
+227562	Watcher Pro Moreland 850
+227563	Compensator
+227564	Convert 4-12× Variable Zoom
+227565	Nitepower AZ1200
+227566	San4San KZ-59 Assault Rifle
+227567	20" Standard
+227568	Marabunta Grande Type 9
+# --- nhom 0x7611fb94b155eee4 ---
+227569	In Spanish: You probably would've ruined it.
+227570	Ah! You stupid fucker!
+227571	In Spanish: Look, look.
+227572	What's your fucking issue?
+227573	In Spanish: This one's out.
+227574	Eat that motherfucker's heart!
+227575	Fuck did you say?
+227576	In Spanish: The Beast spared you!
+227577	You want?
+227578	Fine! I don't fucking care!
+227579	You can't fuck with us!
+227580	In Spanish: 'Ey! Don't go!
+227581	In Spanish: He's a zombie, man...
+227582	I'll call the cops so they can watch you die!
+227583	In Spanish: The food for the Beast just arrived...
+227584	You see this fucker?
+227585	Pull it!
+227586	Move your bitch ass.
+227587	He's next! This hijueputa right here!
+227588	Shoot on three, c'mon!
+227589	¡Jueputa! Look at my fucking ride!
+227590	Yo! You! We got Sevens everywhere in here! It's a fucking slot machine, my friend!
+227591	~sl:0:3.63~In Spanish: Remember when I hit that fucker with a bat?~sl:0.87:1.62~I fucked up my shoulder up bad!~sl:0.79~You gotta remind me to stretch next time, dude.
+227592	Okay. Go. But you've been marked.
+227593	Get the fuck off the farm!
+227594	I'll drink from your skull!
+227595	'Ey! You wanna do this?
+227596	You're gonna die!
+227597	'Ey! You think I can't hit a moving target?
+227598	'Ey, fuck's your problem?
+227599	Hit back!
+227600	Kill me!
+227601	She just got herself killed talking like that...
+227602	There's a fucker over here!
+227603	In Spanish: I don't know where I got these eyes from. My old man can't see for shit...
+227604	You're just gonna walk. You don't have it in you.
+227605	I'll feed all of you to the beast! C'mon!
+227606	No way! Why the fuck didn't you tell me about this shit?
+227607	So is this your barrio?
+227608	In Spanish: Shit's getting ugly over here!
+227609	Hm. Keep joking, my friend. Keep joking.
+227610	Enough! You been marked.
+227611	I'll die for my fucking homeboys!
+227612	Out already!
+227613	In Spanish: You come with me.
+227614	In Spanish: Come look at this!
+227615	Here we go! Here! We! Go!
+227616	Fucker hit my arm! Do it again!
+227617	In Spanish: Be on alert!
+227618	In Spanish: People got issues, bro...
+227619	I knew you were pussy!
+227620	In Spanish: Get the fuck away!
+227621	I got your dumb ass!
+227622	If you can take this off me, it's yours.
+227623	Let's go shot for shot!
+227624	No jodás. I won't even get stripes for fucking you up.
+227625	In Spanish: Bunch of idiots!
+227626	Who you fucking with? This M7 all day, fucker!
+227627	I want my fucking rematch!
+227628	Make your choice!
+227629	In Spanish: 'Ey! It doesn't count if there's no blood!
+227630	Off this fucker!
+227631	In Spanish: Let's back off for a minute!
+227632	~sl:0:3~In Spanish: I never heard a dog that loud! A little fucker, too!~sl:0.44:3.48~In Spanish: Like, c'mon! I'm in here giving you a new bone to chew on!~sl:0~In Spanish: Shut the fuck up!
+227633	In Spanish: Look at these idiots.
+227634	Shit, alright.
+227635	Ah! Lucky hit!
+227636	In Spanish: Get close, c'mon, let's talk.
+227637	'Ey. What the fuck happened?
+227638	In Spanish: Chill.
+227639	Don't eat this one, they took something...
+227640	Go back to your pussy-ass life...
+227641	Put that shit in your side pocket!
+227642	You're dead, girl!
+227643	In Spanish: They gotta be here.
+227644	These fuckers, man.
+227645	She stole some shit!
+227646	Protect our shit!
+227647	In Spanish: This is not a game, shit face!
+227648	In Spanish: Eat shit, idiot.
+227649	In Spanish: These fuckers are never here. Then they try to blame!
+227650	Your boy's gonna get chopped up...
+227651	'Ey! Hit me, fucker!
+227652	I got my papers on me.
+227653	I'll fuck your dumbass up too, bro.
+227654	In Spanish: Watch it, bitch.
+227655	In Spanish: She's probably out with that boyfriend.
+227656	You wanna fucking die?
+227657	I can't find the fucker!
+227658	Enough! Get back to your fucking barrio, assholes!
+227659	In Spanish: Cut me in line? Bruh! Don't let this dog food fool you, the Beast is still hungry.
+227660	Salute or shoot, bitch, I don't give a fuck which, but get to it.
+227661	I live for the hunt!
+227662	Out! I eat your heart!
+227663	The Beast has you now!
+227664	In Spanish: Go search!
+227665	The fuck... you're not gonna stand fight like a man, what are you? Fucking nothing. Get outta here.
+227666	Let's do it then...
+227667	I'll cut your ass in half!
+227668	What's your stupid ass doing?
+227669	Share that shit!
+227670	In Spanish: Let's get the fuck outta here!
+227671	Mi hyna gonna cut your titties off, girl...
+227672	¡Sacrificio!
+227673	In Spanish: Leave her dumb ass alone. Fight me!
+227674	In Spanish: No! You gotta take their will to live.
+227675	In Spanish: I don't want this shit.
+227676	In Spanish: 'Ey, look, there's more!

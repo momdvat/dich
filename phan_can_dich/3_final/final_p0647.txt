@@ -1,0 +1,189 @@
+# GTA6 VIET HOA | phan final_p0647 | 185 dong | id 408645-408829
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 185 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0647_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+408645	30~n~~n~Safe at last!~n~You and your new boyfriend, the captain of the football team who is also now the prom king, Chett Manly, embrace. The embers of the burning school flutter down like snowy hellfire. You ignore the wild blaze of the building behind you, and the distant screams of your peers, and kiss feverishly. Chett promises that he'll give you his letterman jacket if you give him your head right there in the parking lot... It is prom night after all. Mishearing him, you get to your knees, but a splitting pain fills you before your vision turns red. Chett brings down a heavy axe to your skull.~n~~n~INSTANT DEATH.
+408646	Schools betting on kids' futures
+408647	Valdemar on the River
+408648	You're not currently able to start ~b~keyless vehicles~b~ ~BLIP_STYLE_VEH_STAT_KEYLESS_OFF~
+408649	Pollo Diablo Drive-Thru
+408650	1071 - Rockridge to Virginia Key~n~1050 - Balsero to Washington Beach
+408651	Ok, guess I'll see you at the OB Marina.
+408652	Still working on it.
+408653	Slice City
+408654	A maroon base card featuring iFred, a character from The Legends of Ratface.
+408655	By Maria Estanando~n~~n~The lavish home of disgraced hip-hop mogul Dante Fresh has been broken into, and the outcast star says that items of great personal and financial value have been taken.~n~~n~Sympathy from the hip-hop community has been thin on the ground, with former backing singer Tamika O'Neal one of Fresh's most vocal accusers. "I want to know if the thieves managed to locate Dante's memory, seeing as how he seems to have forgotten where he was or what he did in the past 12 months," said O'Neal.~n~~n~With police proving slow to investigate the burglary, former prosecutor and legal commentator Marvin Taylor said that Vice City Police Department (VCPD) likely wants to put some distance between itself and Fresh.~n~~n~"It's funny. Dante and the VCPD used to be close. But I guess with all the misconduct allegations, these guys don't want to talk about being joined at the hip anymore. I'm also guessing that Dante himself isn't that keen on having cops dusting the tables and combing the carpets in case they find a little more than pizza crumbs," said Taylor.
+408656	New livery available ~BLIP_ITEM_UNLOCKED~
+408657	Yo, KD throwing a party. I'ma pull up on him. Tired of waiting. Need that meeting with Royce. You rolling?
+408658	Buy cosmetic upgrades for 5 sidearms and 5 longarms at Ammu-Nation.
+408659	[shutters close]
+408660	A bronze legacy card featuring Rider Butler, a football player for the Los Santos Pounders.
+408661	Fastest Speed: ~1~
+408662	Sleek and elegant, the trumpeter swan can mostly be sighted on ornamental ponds and lakes. Known for its elaborate mating dances and for harassing curious humans.
+408663	Get back in Jason's ~o~car~s~
+408664	@SpeedoPete56
+408665	NW 11th & Del Rio
+408666	Summon Personal Vehicle
+408667	Sports Bike Mod Shop
+408668	Yeah, truly incredible. Proud of you mom.
+408669	Coming!!
+408670	Belville Topiary
+408671	~b~San4San~b~ are using this old auto body shop as a front for their weed operation, importing large quantities by truck for storage and distribution around Vice City.
+408672	One-off tactical SMG with a unique camo finish, purchased from Iron & Oak in Stockyard.
+408673	Kitty Litter Operation Shut Down
+408674	Shit, I can't.
+408675	@35mm_seb
+408676	You can't rent this vehicle while wanted.
+408677	D
+408678	~1~ Installed
+408679	Curbside food truck serving authentic Mexican food and drinks.
+408680	Hit the coast guard's Property Recovery Center.
+408681	PRE-PAID
+408682	Stamina buffed ~BLIP_STYLE_PSI_STAMINA_BUFFED~
+408683	Store n' Bolt Storage Lock Up, Willow Ave, Ambrosia #5. Whatever's left is all yours biiiiiitch. Thanks for the tip.
+408684	PILOT WANTED
+408685	Gimme a sec. I gotta talk to my mom.
+408686	@EsmereldaBill
+408687	You Drive ~1b~
+408688	Luxury sports cars with exceptional speed and acceleration.
+408689	I gotchu
+408690	Moonstone Hwy
+408691	~b~Jewelry~b~ can be sold at Dunk's trailer ~1b~ and any other available drop-offs.
+408692	The Shores Poolside Bar
+408693	@SirToddBancroft
+408694	You have gained Gang Heat. This gang will be more likely to be aggressive toward you now.
+408695	Headliners
+408696	@corprule
+408697	No Content
+408698	Fuck I hope it wasn't Rhonda.
+408699	'95 Grotti Cheetah
+408700	Hold ~INPUT_SCRIPT_LT~ and ~INPUT_SCRIPT_RT~ to swing the kettlebell up and release at the top of the rep to lower.
+408701	Hot Skidz Go-Karting
+408702	Meet Jason at the pick-up location.
+408703	I don't like this. We're callin it off.
+408704	STAKS~n~~n~RATFACE~n~SUPERHERO~n~~n~ED COMICS
+408705	Current Route
+408706	Squat
+408707	Maison Estaque
+408708	Pennywort St
+408709	Blips On/Off
+408710	Riverview Dr
+408711	Roadside souvenir store selling accessories and summer wear.
+408712	Fishing spot for redfin pickerel, where unusually large specimens can be found.
+408713	He right here
+408714	Gale St
+408715	I'll get that lure and a bigger fish. Sit tight!
+408716	Adds body armor to your loadout.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_DOWN~
+408717	NINE1NINE Bar
+408718	Underwater Discoveries Found
+408719	The hell was that? You better not be joy ridin. Take the car to the Pay n Spray in Payton's Scrap Yard then drop it off in my garage behind the aircon place. On Palmetto. Text me when you're done.
+408720	~BLIP_STYLE_PERSON_WEAPON_LOCKER~ Storing Weapons
+408721	Meet the Navarros at the Megamundo HQ and help deal with Rafa's kidnappers.
+408722	Kalaga River
+408723	Upstairs Safe
+408724	Locate and explore unusual sights on the ocean floor.
+408725	@jaredcares
+408726	Cowling & Sons Welding
+408727	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~This cellular tower in Key Lento is particularly notable for its hurricane-proof concrete cladding, which provides high durability protection to critical communications infrastructure. It is also the subject of conspiracy theories surrounding its "true" purpose, ranging from the ludicrous (experiments in retrocausal propagation) to the merely false (using electromagnetic radiation to induce bowel movements so that residents' excrement may be harvested for DNA). Badger phone and internet service providers have not publicly commented on either claim.
+408728	Car Parts
+408729	Giorgio's Maverick
+408730	40th Floor
+408731	Return to the warehouse NOW please.
+408732	Equipped (~1~/~2~)
+408733	Souvenir Shop
+408734	Drop stash bags in the car trunk ~BLIP_STYLE_FENCE_VEHICLE~ to sell to Yasmani. A cut will be taken for delivery.
+408735	Oh well. Thanks for the cash.
+408736	Reno Auto Choice
+408737	Dem junkies he hang wit got a camp across from Aline's too. NW 11th and Del Rio. Nigga might be up in there
+408738	@HappyHeller32
+408739	Join Yago at a meeting with a local drug dealer. He's waiting at the restaurant.
+408740	@BelleButterfly
+408741	Use the shower or sink at your safehouse ~BLIP_STYLE_SAFEHOUSE~ to restore and temporarily buff your ~b~focus~b~.~n~~n~You can also ~b~freshen up~b~ in restrooms or stores around Leonida.~n~~n~~b~Tip:~b~ Having bloodstains on you may raise suspicion from the cops. You can shower to clean yourself up.
+408742	Let me see what I can do
+408743	Lucia just made the best financial decision of either of your lives! Decentralized blockchain assets are the future! Anyone who says otherwise is a doubter and will die poor and assetless! Prepare yourselves for yield!
+408744	Busted & Wasted
+408745	One-of-a-kind vehicles in every shade of pink.
+408746	Rallycross Loop
+408747	Hole 12 - Flown the Coop
+408748	Wyman suggested searching garages on Rialto Islands.
+408749	@WhiteyB
+408750	Photo Ops, Jason, Cal
+408751	Welcome to~n~LIBERTY CITY~n~~n~ROOKIE~n~ASHER RODRIGUEZ~n~~n~LOB DUNKS
+408752	~BLIP_EMOJI_RELATIONSHIP_03_ANIMATED~ Crazy in Love (3/4)
+408753	@TrulyTrudy999
+408754	Stash Bag Value Lost
+408755	Miss him.
+408756	By Nana Tokui~n~~n~Leonida citizens are now able to bequeath more than jewelry and paintings when they die. The Leonida Health Organization has introduced a new organ donor scheme that allows people to donate their cosmetic implants, fillers and body fat, which can be suctioned from the bodies of willing donors and put in cold storage until a match is found.~n~~n~State Director of Health Gillian Hoggert said that cosmetic surgery can be so much more than just an expensive and lengthy medical procedure, it can also be a work of art. "Why would you let something as wonderful as a perfect pair of sculpted buttocks, filled with belly and thigh fat, be buried or cremated?"~n~~n~Hoggert said the new donor scheme is an opportunity for the so called "wealthy elite" to show their compassionate side. "We always get called selfish in Leonida – that we're just obsessed with how big our houses are. Well now we can show the rest of America that we care about the little people. Why shouldn't someone less fortunate – let's say an alcoholic living in a tent – have the opportunity to experience oversized lips and a butt that just won't give up?"
+408757	Gulf Coast Sheep
+408758	Approach the ~e~guard~s~ from behind
+408759	Robert Gray & Travis Cole~n~ORCA~n~A WHOLE DIFFERENT ANIMAL
+408760	Kowaachobee Village
+408761	Atlantic Ave - O
+408762	Payin you back.
+408763	Fishing spot for black drums, where unusually large specimens can be found.
+408764	Pawn City
+408765	after everythin I did for u inside r u serious!!!!
+408766	The Boss
+408767	Investigate Wetman Bay
+408768	Hey, hope you ok? Handed off the stuff to Raul's guy Felipe, he says he's got to trash Brian's truck but maybe for the best. Gonna call Raul now. Speak later.
+408769	@dinocikkynuggy
+408770	Small bank with marked bills on site. A viable robbery target now that you have a ~b~dye pack jammer~b~.
+408771	Delivered ~BLIP_EMOJI_TEMPERAMENT_VERY_POSITIVE~
+408772	You're about to play the ~b~story finale~b~.~n~~n~Your actions and choices up to this point will be locked in until the story completes. Are you ready to finish this?
+408773	February
+408774	What are you doing ?
+408775	Glitter Flip
+408776	Shift-E
+408777	Kowalski
+408778	The eastern diamondback is recognizable by its signature rattle, often heard in forests. Its venom can be deadly, and hunters should exercise caution and restraint for best results.
+408779	Fitness
+408780	Suddenly, a Tyrannosaurus rex sprang from the trees, barreling toward her on all fours. It bared its teeth, frothing at the mouth as it unhinged its jaw to take a bite. Just then, a spear whizzed by her, lodging into the beast's side. Nathalia watched in horror as the Tyrannosaurus rex fell to the ground, bleeding profusely from the wound. When she turned around, she was met with those brown eyes. Fabian had saved her yet again.~n~~n~"Ooga booga," she said with gratitude.~n~~n~"Booga ooga ooga," he replied with a soft smile, "ooga unga?"~n~~n~For the next few hours, Nathalia relayed everything to her savior; how she had refused to perform 'The Caveman shuffle' with Jarc before breeding with him, resulting in the banishment from her tribe. He hung on every word as she sobbed into his furry shoulder. When she was finished, she looked up at him. Maybe it was a moment of weakness, or maybe it was those eyes, but she couldn't help herself anymore.~n~~n~"Ooga—" she didn't even finish her command before Fabian began humping her leg with such fervor, she was sure it would spark flames. For the first time, she wasn't thinking about what her father would say. It was her body, and she had made her choice: she was going to fuck the Neanderthal.
+408781	@Lucille18471
+408782	@PeggyGoose9586
+408783	Workout window closing...
+408784	~COLOR_METER_FILL_VEHICLE_LOW~~1~~s~ broken down
+408785	@Only4u
+408786	Meet Vinny
+408787	A special orange card featuring retired basketball legend Otis Adams, a former player for the Vice City Narcos.
+408788	Collect cash from completed jobs from your mailbox ~BLIP_STYLE_MAILBOX_COLLECT_MONEY~
+408789	Yo. Where ol boy at?
+408790	Peewees Billboards
+408791	NW 16th Ave - B
+408792	Hole 8
+408793	J said we're going to the Rusty Anchor?
+408794	Lucia mentioned the abandoned bowling alley in Port Gellhorn as a potential target to hit.~n~~n~It's been taken over by Kolt & Associates and should have plenty of cash and narcotics worth stealing.
+408795	Calm
+408796	Alpha Gas Station
+408797	The sanderling is a small wading bird found in sandy coastal areas across Leonida. It has mottled gray-white plumage and a pointed, elongated bill which it uses to hunt buried prey.
+408798	Ey hope u good man. Heard about what went down from Cal. Rest up n recover. I got a few wrecks lined up for when u feelin better but focus on ur health first. Treasures can wait!
+408799	Cloud CCTV
+408800	Can't afford the buy-in
+408801	Grasshook Tattoo
+408802	Emergency
+408803	You can't use the drive-thru in this vehicle.
+408804	Young studs ONLY.
+408805	Little Hardin Island
+408806	LADIES NIGHT~n~The Full Package
+408807	Ok. Just gotta figure it out.
+408808	Hey, I just stopped by Watson Bay.
+408809	Go back to the ~o~location~s~
+408810	Lucretia Law Group
+408811	Hold up, I'm headed to you.
+408812	Kill 7 unalerted enemies using a scoped sniper rifle without dying or being arrested.
+408813	@LairLuke
+408814	By Greg Beaumont~n~~n~Environmental activists Dodos Rising staged an audacious stunt yesterday, freeing a polar bear that was being transported to Marshland Animal Park.~n~~n~With Mariana County Sheriff's Department saying it was a miracle that no-one was hurt, officers have warned the public to stay away from the polar bear, which is described as "curious and playful but, above all else, 1,600 pounds of fur and sharp teeth".~n~~n~Staff and visitors had been preparing to give a warm welcome to the cold-loving animal when Dodos Rising members blocked the path of the truck carrying the bear. Despite the heroic efforts of the park's transit team, the eco-radicals were able to release the animal from the vehicle. The bear then escaped into the surrounding area.~n~~n~Marshland Animal Park Conservation Director Thelma Benson condemned the mindless act of environmental insurgency. "It ensured this was a day the park's transit staff would never forget. Thankfully, the only thing that was damaged was the pride of our transit team and the state of their underpants."~n~~n~With Dodos Rising vowing to free more wild animals, Benson added: "Surely the savage beasts that most deserve to be in captivity are these so-called peaceful activists. Come on Leonida, time to make these Dodos extinct again."
+408815	Senator Fuentes demands NOOSE be let loose
+408816	Captain's Whistle
+408817	[distant gunshots continues]
+408818	Safe code: ~1~~2~~3~~4~
+408819	Using Cover
+408820	Shipwrecks Cleared
+408821	Custom '79 Bravado Youga XL, spray-painted with fantasy artwork. Discovered outside a party house near Gellhorn Raceway.
+408822	Home now – where you at? Bout to pass tf out. Long fkn day. ~BLIP_EMOJI_KISS~if I don't see you.
+408823	DR. PLACEBO~n~~n~RX-MEN~n~SUPERVILLAIN~n~~n~ED COMICS
+408824	Carter Mining Boathouse
+408825	Code Required
+408826	@Ouachita224
+408827	Range
+408828	A special pink card featuring retired baseball legend Elias Delgado, a former player for the Vice City Flamingos.
+408829	A fishing magazine said this is a good spot to catch large yellowfin tuna.

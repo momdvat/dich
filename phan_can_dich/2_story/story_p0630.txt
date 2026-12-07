@@ -1,0 +1,319 @@
+# GTA6 VIET HOA | phan story_p0630 | 313 dong | id 198941-199253
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 313 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0630_ban_dich.tsv
+# --- nhom 0x453d42b754513773 ---
+198941	~sl:0.47:3.14~Looking good, Juice! Now you know what to do, bro.~sl:0.32~Go hit the stations and work on that symmetry.
+198942	Show no love... love will get you killed.
+198943	Yo, Juice!
+198944	~sl:0:3.62~Check it out, bro. I got you a locker with your name on it.~sl:0.08~What are swolemates for, right?
+198945	Nah, why? You a cop?
+198946	My own locker? Way to make a girl feel special. Thanks, Bozo.
+198947	Yo, you born and raised Vice City?
+198948	Yo, hit the stations. Posing time's later.
+198949	Aw shit, that's nothin'. I got you.
+198950	Them weights don't bite Juice. Go at 'em.
+198951	Your locker's over by the door you came in.
+# --- nhom 0xb6dc83a57346467b ---
+198952	Lot of cash...
+198953	I think we're by that spot Dunk told us about.
+198954	C'mon, Jay. What're you waiting for?
+198955	Try not to let anyone see.
+198956	That car Randy wants is out here.
+198957	Hey, right here.
+198958	Down to hit it?
+198959	Alright. Let's get it back to Moses.
+198960	Hey Lu, check it out.
+198961	Lu. Lets get this over with.
+198962	That looks like everything. Let's go.
+198963	I think that car Randy wants is out this way.
+198964	There's the van.
+198965	Probably around the back.
+198966	I think we're near the spot Moses told us about.
+198967	What's up, Lu? We gonna find that stash?
+198968	That spot Dunk told us about is around here.
+198969	That place Dunk told us about is near here.
+198970	Shit, you know what? I think that car Randy wants is around here somewhere.
+198971	You wanna grab it?
+198972	Right here, Lu. We got it.
+198973	C'mon. Let's get it back to Randy.
+198974	Lu, check it out!
+198975	You think we should grab that car?
+198976	Shit. We should try to find the keycode.
+198977	That Buggy Moses told us about is around here.
+198978	Jay, look!
+198979	Jay. Inside.
+198980	You know what? I'm pretty sure that car Randy wants is around here.
+198981	You wanna hit it?
+198982	Wanna check it out?
+198983	Hey, we're near the spot Moses told us about.
+198984	Hey, Lu. Look.
+198985	That car Moses told us about is around here.
+198986	We gonna hit this place, or what?
+198987	Should we hit it?
+198988	You wanna grab that car?
+198989	Okay, back to Moses.
+198990	Okay, back to Randy.
+198991	Right here, Lu.
+198992	What're you waitin' for, Lu?
+198993	Okay, that's it. Let's get out of here.
+198994	Let's try to be quiet.
+198995	Inside, Lu.
+198996	Let's be chill.
+198997	Jay. We going after this van?
+198998	Wanna hit it?
+198999	Alright, I think that's it. Let's go.
+199000	You know what, Lu? That spot Tyrone told us about is around here.
+199001	Let's go. I think we got it all.
+199002	We hittin' this place, or what?
+199003	What's up, Lu? We gonna get this car or not?
+199004	What's up Lu? We doing this...?
+199005	That'd be a lot of cash...
+199006	Look. Van's right there.
+199007	Damn. Keycode's gotta be around here.
+199008	We're close to that place Dook told us about.
+199009	That spot Yasmani told us about is near here.
+199010	Hey, that place Dunk told us about is around here.
+199011	Don't let anyone see.
+199012	That security van Yasmani was talking about might be around here.
+199013	Oh, Jay. That spot Tyrone told us about is around here.
+199014	Fuck. There's a dog.
+199015	Might wanna check around back.
+199016	We goin' after this van, Lu?
+199017	You think we should grab it?
+199018	Alright. Let's looks after this thing.
+199019	I'm pretty sure that spot Yasmani told us about is near here.
+199020	Should we grab it?
+199021	So... We getting this for Yasmani, or what?
+199022	Pretty sure that car Moses told us about is around here.
+199023	Check it out, Jay.
+199024	Let's keep our heads down.
+199025	I think we're near the spot Moses told us about with the buggy.
+199026	Hey. We getting this for Yasmani, or what?
+199027	We should keep things quiet.
+199028	I think that's all of it. Let's go.
+199029	We getting this for Moses or what?
+199030	Yo! Look.
+199031	Shit. This is the spot Yasmani mentioned.
+199032	That place Dook told us about is around here.
+199033	This is that spot Yasmani tipped us off to.
+199034	Jay... Right here!
+199035	That's everything. C'mon. Let's get outta here.
+199036	'Kay. Let's try not to crash it too much.
+199037	You wanna check it out?
+199038	Jay. We gonna find that stash, or what?
+199039	Hey, that security van Yasmani was talking about could be around here.
+199040	Shit. There's a dog.
+199041	You wanna try to find it?
+# --- nhom 0xe6fd81eb25930e8f ---
+199042	W-what is this?
+199043	We gotta work all that out. First step to a new life.
+199044	and this dude really gets my journey.
+199045	Is that me?
+199046	Help sounds good.
+199047	Lucia, Jason, come take a seat.
+199048	Yeah, baby, you snooze you lose!
+199049	~t~In Spanish: Shit! We got a problem!
+199050	~sl:1.72:1.07~Time to fly.
+199051	Lady, take the shot!
+199052	~t~In Spanish: Where are you going?
+199053	So, Val, I know it's a party, but we are working, right?~n~~m~The job is Andrés de León.
+199054	~t~In Spanish: Get off him, pig!
+199055	Andrés, they take you up?
+199056	I'm okay! I'm okay, baby, I'm okay.
+199057	~t~~sl:1.6:2.06~In Spanish: Now I got you, girlie.
+199058	~t~~sl:0:1.13~Alright, fuck this.~sl:0.25~In Spanish: This piece of shit gets it.
+199059	Who am I gonna call? I'm not stupid.
+199060	~t~~sl:0:1.77~In Spanish: You're weak!
+199061	~sl:0:1.95~Hey, speaking of networking opportunities...~lr:0.33:3.27~I'm all about you networking with a couple of those Nine One Nine baddies~sl:0:1.98~when we're done at this snoozathon, bro.
+199062	These two kids did everything.
+199063	~t~~sl:0:1.28~In Spanish: Come here, bitch.
+199064	But we all did this together.
+199065	~t~In Spanish: Motherfucker, fucking fuck!
+199066	~t~In Spanish: Goddammit.
+199067	Ah, man, it's been non-stop.
+199068	Party's over, pal!
+199069	~sl:0:1.63~Drop it! Drop the fuckin' gun!
+199070	Perfect. Let's go freshen up, bro.
+199071	I don't know about the rest of you, but I am ready for a cocktail.
+199072	Oh! Big rooster! Big rooster! 'Ey, 'ey, yo, stop!
+199073	Oh, shit, okay.~n~~m~Hey, driver,
+199074	He's been helping me with some of the big picture shit-
+199075	Yo, everyone, just shut up. Shut up, everyone just shut up, wait, shh!
+199076	It's an easy job, really.
+199077	~t~In Spanish: Get the gringo!
+199078	opening of Megamundo's first corporate headquarters on American soil.
+199079	Trust me, these are good people for you to know.
+199080	~sl:0:4~Oh, oh, oh, oh, fuck! Jesus, watch it, bro!
+199081	~sl:0.93:1~You done?~sl:0.19~Stay the fuck down! You motherfucking fake douche fuck!
+199082	So- so maybe the money just hasn't transferred yet?
+199083	Yo, I'm starting to think someone don't care about my vitamin levels.
+199084	Hey! Just leave that shit, man.
+199085	Alright, let's go. Here. Knock this back.
+199086	Okay, okay. Keep walking that way, someone will look after you.
+199087	I'll talk to him, papá.
+199088	Smart dude, knows a lot of people.~n~~m~I do.
+199089	Alright- what do you mean, maybe?
+199090	This was meant to be a triumph, a celebration, now, look at it.
+199091	~t~In Spanish: Spin the wheel. Go, get them!
+199092	Protect him, but keep him in line.
+199093	Welcome. How was your flight, sir?
+199094	I should've done more to protect us.
+199095	Don't say I'm not good to you people.
+199096	How's this? You're checked into the Y as Mr. and Mrs. Walker.
+199097	Party floor's locked down. We got this.
+199098	~sl:0:0.9~Yo, I don't know, man.~sl:0~I dunno if I can handle a room full of fuckin' people on zero buzz, bro.
+199099	~sl:0:1.51~You're Abe Gonzalez's people.~sl:0.26:2.56~~rp~The Gonz's got his pot plants under NDA. And,~sl:0.01~~rp~his actually work! Airtight. Bulletproof.
+199100	Sorry, guys, I'm a hugger.
+199101	Say yes to everything, but keep him out of trouble.
+199102	~sl:0:1.86~I know what you're talking about.
+199103	I would help, but... I'm scared of blood.
+199104	Ugh... okay.
+199105	Over there! They're still back there.
+199106	Hi, guys. How's it going down there?
+199107	~t~In Spanish: What is the fruit that laughs the most?
+199108	You really fucking pushed us!
+199109	Are you gonna get us outta here?
+199110	~t~In Spanish: I know! Don't worry. We'll do it.
+199111	~sl:0:1~The fuck?~sl:2.28:1.04~Ah! You!
+199112	Turn the fuck around.
+199113	Yeah! Hey, 'ey! Ooh.
+199114	Are you going to deal, steal, or spin the wheel?~tone~ [laughs] ~tone~
+199115	You're the boss.
+199116	~tone~ [coughs] ~tone~Oh, fuck.
+199117	Stay pleasant and invisible. That's all they want.
+199118	Yeah, yeah, got it.
+199119	~sl:0:0.74~Aw, fuck.~sl:1.6~Night, night.
+199120	Let's do it. Woo!
+199121	Yo, you better call your boy Abe. Get these cops off our ass.
+199122	~sl:0:3.13~Hey, hey, hey, I- I got some sweet NFTs, bro. They- They're yours.~sl:0~They're fucking yours, man!
+199123	I mean, my team needs total-~n~~m~Your team? Where was your team?
+199124	As a family!
+199125	~sl:0:1~Oh, fuck.
+199126	No bathroom breaks! No fucking bathroom breaks!
+199127	Okay, this is my floor.
+199128	~sl:0:2.78~Sure, man. And hey, don't worry.~sl:0.26~Everyone's okay. Just a little shaken up.
+199129	Yes, we met on a video call at three AM this morning, remember?
+199130	~t~~sl:0:1.66~In Spanish: I don't think so, bitch!
+199131	Oh, wait, hang on,
+199132	I'm ready for "a" party,
+199133	What's happening? Is everybody okay?
+199134	~sl:0:1.93~Whatever this “business hang” thing is,~sl:0.18~I want him down at the party for the speeches. Okay? Understood?
+199135	Vice City!
+199136	~sl:0:4.27~Yeah, sorry, nah, hard pass. We're on a roll here, you know?~sl:0~Frontal cortex is in overdrive, I mean,
+199137	Let's turn this shit up!
+199138	Hey, hey, hey, hey! Give me the phone.
+199139	~sl:0:1.48~Bro, ~rp~where the fuck you goin'?~rp~~sl:0.22~Now I gotta cancel my jugos, man, we're never gonna make it now. Shit.
+199140	The dude is pissed. I gotta find him before he does somethin'.
+199141	Hands on your fucking head, now!
+199142	Thank you. Thank you. All good? ~n~~m~Mmm.
+199143	Sit down, you idiot!
+199144	~sl:0.91~They should have some humidifiers in this place, it's so dry!
+199145	Yo, give me a big one this time.
+199146	~sl:0:2.99~Ah, c'mon, man! We're gonna be there in, like, two seconds, bro.~sl:0~And we're gonna party, before the party. Don't you worry about that.
+199147	They're okay. They're on their way down.
+199148	We- we- we'll check with you all next week, huh?
+199149	but my daughter tells me that I'm obliged to say a few words.
+199150	~t~In Spanish: I already lived this in one of my movies.
+199151	Elevator, Jay.
+199152	Beautiful, beautiful. Yes. Gorgeous.
+199153	Look at me! This is not-
+199154	You better have.
+199155	Upper level's clear. Headed down.
+199156	Yes, it's all ready for you, twenty-fourth floor executive conference room.
+199157	Do it quiet, if you can.
+199158	~sl:1.22:4.65~I can't fuckin' hold man, fuck, shit. I don't wanna die!
+199159	Gas him up. Boost his ego. Make him feel good about himself.
+199160	~sl:0.65~They're hostages! What are you doing?
+199161	Ah, a couple of unavoidable business calls.
+199162	~t~~sl:1.51:3.1~In Spanish: I loved you before your long-lost twin sister~sl:0~assumed your identity and married me.
+199163	Look out! There's more of them!
+199164	~t~~sl:0:1.73~In Spanish: I don't know. It wasn't the plan.~sl:0.27~Something went wrong. This job is fucked.
+199165	Okay. I'll check on the others.
+199166	They've made threats, but they've never gone this far.
+199167	Careful! I heard someone!
+199168	Holy shit! Woah, fuck!
+199169	~t~In Spanish: Girl, crazy party, eh?
+199170	Go fix this shit right now! Go!
+199171	I don't know, man! They don't tell me shit!~tone~ [panicked breathing] ~tone~
+199172	Sorry, dude. You started it.~tone~ [pained groaning] ~tone~
+199173	Sorry to interrupt, I'm gonna need statements from you all.
+199174	~sl:0:1.86~Do you think you could evasive maneuver this ride~sl:0:2.73~over to the corner of Tercera y Cuarta in Little Cuba?~lr:0.04~I just texted in an order at the juice bar, bro.
+199175	Alright, they're in here.
+199176	~t~In Spanish: Be quiet. Shut your damn mouth, bro.
+199177	Let him go! Let him go!
+199178	~sl:0:1.36~Whoa, whoa, hey, hey, it's okay, it's okay,~sl:0:1.23~he's my guy, he's my guy, he's my guy.~sl:0.24:1.22~Hey, buddy, just uh...
+199179	Alright. Valentina should be inside.
+199180	Lu, I'm following Elonzo.
+199181	~t~~sl:3.96:4.21~Oh, shit. Petra. Petra. And César!~sl:0:3.05~That f- motherfucker wouldn't help me.~sl:0:2.82~In Spanish: Motherfucker, son of a bitch! Asshole!
+199182	and we're going to do a deep-dive into my creative roadmap.
+199183	~sl:0:2.2~Fuck! César's gonna kill me if I get arrested~sl:0.02~before another one of his fucking parties, dog.
+199184	Does your partner know where the hell Andrés is?
+199185	Absolutely. It's an honor to meet you, man.
+199186	I can turn those into real identities, passports, socials, the works.
+199187	Oh no, the pleasure is all mine.~n~~m~What did I tell you?
+199188	Easy, guys.
+199189	~t~In Spanish: We're going to drain your blood, dickface.
+199190	~sl:0.45~I think I shit myself!
+199191	~sl:0.93:1.3~You think that's right, right?~sl:0.15:2.53~I mean, like, that sounds like a good idea to you, right?
+199192	and I will be announcing some exciting new partnerships, that will make
+199193	Can we get moving, please?
+199194	~sl:0:1.92~Ah, ~rp~bro, c'mon, we gotta go, man.~lr:0:2.09~This is like a- you know, it's a big night.~lr:0:2.33~Plus, it's like a real big networking opportunity.~lr:0.44~Ah, c'mon, man!
+199195	~t~In Spanish: What a beautiful show! How beautiful!
+199196	~t~In Spanish: Thank you, beautiful.
+199197	~sl:0.69:1.29~J-Dog!
+199198	For real, I'm down. ~rp~But soon as we're done, though, yeah?
+199199	Psst, Lucia? Go!
+199200	Bro, half of that shit is on your shirt.
+199201	Nice! You got me, bro. I like you! ~rp~Let's ditch these losers.
+199202	Six months to plan for this job and you fucked it up in twenty minutes.
+199203	~sl:0:4.25~Oh, fuck. Oh, shit. Oh shit, shit, shit. Oh, shit, shit.
+199204	~t~In Spanish: Andrés is an idiot.
+199205	~t~~sl:0:1.21~In Spanish: We got the old man.~sl:0.34~He's in a safe room with some of the others.
+199206	You! How do we get in the panic room?
+199207	You'll be driving Andrés' car,
+199208	The party, to the party, to the party.
+199209	"Revolutionaries." They're full of shit.
+199210	~t~~sl:0:0.79~In Spanish: I'm so scared.~sl:0.28~Get me outta here, please.
+199211	Ugh... fuck.~tone~ [pained groaning] ~tone~
+199212	Bro! 'Ey, bro! You missed it!
+199213	Okay, keep me posted.
+199214	Bro! Chopper goes on the helipad!
+199215	Lu. Lu? Fuck.
+199216	Maybe the Walkers have a kid, I dunno.
+199217	Someone tell César I'm about to throw his son-in-law off the roof.
+199218	~sl:0.61~Yeah, bro, they're in! Your boys are in!
+199219	You okay, bro? We got a party to get to.
+199220	~sl:0:1.87~I don't care if you're Donatello Lambrini.~sl:0.09~You do what the fuck we say, or you get shot!
+199221	I believe it, bro. I believe it.
+199222	~t~~sl:0:3.08~In Spanish: I loved you then...~sl:0.38:2.53~And I love you now.
+199223	~sl:1.43:6.5~This unisex bathroom thing is kind of... weird... and cool. Right?
+199224	~sl:0:2.38~Keep 'em focused on metallurgy, and not, like,~sl:0.15~creative guys and their hot latin tempers, you know what I mean?
+199225	Yes, no problem.
+199226	Andrés! It's been forever, how is everything?
+199227	Alright. Adios! Oof. Damn.~n~~m~Mm-hmm.
+199228	Sir, we need to take a look at protocols.
+199229	I can't shit without it, dog. Bottoms up, baby!
+199230	They're still out there!
+199231	~sl:5.08~Ahh!
+199232	Can you fucking drive us now, please? Alright, dale!
+199233	Excuse me. I've got an event to run.
+199234	Papá! No, no, no, papá!
+199235	The flight attendants? Yes, of course.~n~~m~NDA'd after the fact.
+199236	Yo, driver man. ~rp~What's it, again? Johnny?
+199237	~t~In Spanish: Die, capitalist!
+199238	alright, they're- they're brand new, right?
+199239	~t~~sl:0:1.62~In Spanish: I need a team on twenty four.~sl:0.35~Find out why we haven't heard from them.
+199240	Don't let it go to waste. Get that shit, get that shit.
+199241	There's someone here you might wanna talk to.
+199242	~t~~sl:0:1.52~In Spanish: You're fucked!
+199243	I just wanna go home!
+199244	'Ey, 'ey, ~rp~as a married man, I'm spectator only. ~rp~Lookie, no touchie.
+199245	I thought you were gonna get out?
+199246	Working late?
+199247	~sl:0:1~Time to fly.
+199248	~t~In Spanish: James? James? What was that?
+199249	~sl:1.11~Bro! Bro!
+199250	a valet will take yours back to the Y.
+199251	I can't shit without it. Alright, bottoms up, baby!
+199252	Hey, honey, so couple of Elonzo's producers friends are in town
+199253	Ah, come on!~n~~m~Alright.

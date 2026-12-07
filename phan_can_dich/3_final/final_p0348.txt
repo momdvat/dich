@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan final_p0348 | 350 dong | id 318975-319324
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0348_ban_dich.tsv
+# --- nhom 0x464d680849abc702 ---
+318975	Penny Loafers
+318976	Crowex Octane 'Midas'
+318977	Cherry Red
+318978	Creepy Woman Mask
+318979	White Heather Melange & Red
+318980	Hardy Wheels T-Shirt
+318981	Pointed Toe Court Shoes
+318982	Black Suede & White
+318983	Blue & White Stripes
+318984	Dark Blue & Orange
+318985	Russet Suede
+318986	Side Stripe Harrington Jacket
+318987	Gold Satin
+318988	777 Hoodie
+318989	Zkee Cutouts Mini Dress
+318990	Plaid Shirt & Utility Pants
+318991	Rib Knit Beanie
+318992	Long Sleeve Crew Neck
+318993	Titanium & Blue
+318994	Faded Charcoal
+318995	Vintage Denim Jacket
+318996	White, Gray Blue & Gray
+318997	Watson Bay Crawfish T-Shirt
+318998	Eris Basics T-Shirt
+318999	Midnight Blue
+319000	Adorn Desert Race T-Shirt
+319001	Fern Green
+319002	Slinger Skinny Jeans
+319003	Cross Front Halter Bra Top
+319004	Kneepad Utility Cargos
+319005	Dark Teal & Palm Stripe
+319006	Leonida State College Joggers
+319007	Large Opal Pendant
+319008	SN Tied Thong Bikini Bottoms
+319009	Black & White Stitching
+319010	Santo Capra Sports Bra
+319011	White, Gray & Light Blue
+319012	Almond
+319013	Bright Teal, Pink & White
+319014	Orange-Teal Ombré
+319015	Black Crocodile
+319016	Beige & Green Camo
+319017	White, Plum & Red
+319018	Yellow & Black
+319019	Slinger Regular Fit Jeans
+319020	Snakeskin & Brown Leather
+319021	Taupe U.S. Army
+319022	Drip Drops Tag Crop Top
+319023	Slim Stretch Chinos
+319024	Teal & Orange Brushstroke
+319025	Gray Moss & Cream
+319026	Hollow Earth Cap
+319027	Collared Bomber Jacket
+319028	Long Sleeve Satin Blouse
+319029	247 Truck T-Shirt
+319030	Retro Pixelated
+319031	Heat Baseball Cap
+319032	Eris Strife 90 Scribble
+319033	Multicolor Botanical
+319034	Halterneck Crop Top
+319035	Stained Storm Gray
+319036	Olive Small Text
+319037	Square Thick Rim Shades
+319038	Soft Blue & Navy
+319039	Charcoal Gun Paisley
+319040	U.S.A.M. No Snakes T-Shirt
+319041	White Bleach Wash
+319042	Aqua
+319043	Wraparound Shades
+319044	Double Strap Sandals
+319045	Winged Lightning T-Shirt & Shorts
+319046	Adorn Tied Headscarf
+319047	Vibrant Blue Sequin
+319048	Orange, Green & Navy
+319049	Cloudy Gray
+319050	U.S.A.M. Combat School T-Shirt
+319051	Drip Drops Pullover Hoodie
+319052	Muted Red & Ivory
+319053	Two-Tone Green & White
+319054	Teal Palms
+319055	Metallic Stars
+319056	Curved Brim Visor
+319057	Light Bleach Wash
+319058	Teal Green Checkered
+319059	Drawstring Crop Top
+319060	Red Satin Diamanté
+319061	Off-White Mono
+319062	Black Print
+319063	Sandstone & Black
+319064	Contrast Ringer Tank
+319065	Gray & White Striped
+319066	VC Flamingos Cap
+319067	Earlobe Giant Hoop Set
+319068	Black Cotton Pinstripe
+319069	Black Weave
+319070	Distressed Brown Leather
+319071	LC Penetrators Shorts
+319072	Bigness Mask
+319073	Open Denim Cutoffs
+319074	Red & Yellow
+319075	Grass Green
+319076	Natural with Maroon Band
+319077	Gray, Brown & Pink Plaid
+319078	Short Cutoffs
+319079	Slinger Logo Tank
+319080	Signet Ring
+319081	Faded Light Indigo
+319082	Short Sarong
+319083	Cream Suede
+319084	Gray & Red
+319085	Taupe Pinstripe
+319086	Multicolor Skull
+319087	Green, Red & Blue
+319088	Stacha Short Sleeve Shirt
+319089	Baddie Cropped Denim Jacket
+319090	Pastel Pink Paisley
+319091	Gray & Aquamarine
+319092	Russet Linen
+319093	Pink & Blue
+319094	He's My Swolemate T-Shirt
+319095	Light Gold
+319096	Black, Aquamarine & Fuchsia
+319097	Pastel Blue
+319098	Stained Slate Gray
+319099	Moss Green
+319100	Pale Blue Tropical Print
+319101	Ugglies
+319102	Classic Biker Jacket
+319103	Saute Shorts
+319104	Gray Heather Melange
+319105	Space Gray
+319106	Shodi T-Shirt
+319107	Black & White Sunburst
+319108	Liberty City Wrath Track Pants
+319109	Stanley Engines Cap
+319110	Gill Joy Graphic Tank
+319111	AAA Smoke T-Shirt
+319112	Tall Beanie
+319113	Old VC Super Raceway Tank
+319114	Zipped Leather Hot Pants
+319115	Eris Elite Bomber Jacket
+319116	Tuff Baseball Cap
+319117	Quarters Crop Top
+319118	Gold & Yellow
+319119	Used Marcus 69 Jersey
+319120	Sage Gray & Ivory Stripes
+319121	Green Gun Pattern
+319122	Red Floral Line
+319123	White & Gum
+319124	Gold & Blue
+319125	Peewees x Mr Enigma Onesie
+319126	Cyan & White
+319127	Indigo Denim
+319128	Torque Bangle
+319129	Gray Olive Gingham
+319130	Dark Blue & Red
+319131	Dipped Waistband Leggings
+319132	Brown Raffia
+319133	Bravado Gauntlet T-Shirt
+319134	Burgundy & Cream
+319135	Blue & Purple Plaid
+319136	Vice Vinyl Sweatshirt
+319137	Worn Black
+319138	White, Tonight We Funk
+319139	Tiger Print Sequin
+319140	Hiking Boots
+319141	Seersucker & Lace Strip Cami
+319142	Charcoal & Gray Paisley
+319143	Gray Tortoiseshell & Yellow
+319144	Brown Botanical
+319145	Orange & Gold
+319146	White Seersucker
+319147	Key Lento Tourist Tank
+319148	LS Pounders Visor
+319149	Double Chain Identity Bracelet
+319150	Eris Elite Gear
+319151	Thick Retro Shades
+319152	Off-White & Cyan
+319153	'J' Baseball Cap
+319154	White Heather Melange & Navy
+319155	Scarf Crop Top
+319156	Golden Yellow
+319157	Stone Suede & Green Fade
+319158	Camo & Orange Text
+319159	Ecru Studded
+319160	Drip Drops Mascot T-Shirt
+319161	Silver Embossed
+319162	Hot Pink-Coral Ombré
+319163	White & Light Pink
+319164	Light Teal & Powder Blue
+319165	Moss Canvas
+319166	Yellow Gold & Green
+319167	Black & Blue Lens
+319168	Paint Splatter Denim Jacket
+319169	Liberty City Wrath Sweatshirt
+319170	Underwire Clasped Bikini Top
+319171	White, Blue & Red
+319172	Black, Pink & Yellow
+319173	Blue Tropical Huts
+319174	White Lace
+319175	Fitted Suit Jacket
+319176	Checkered Flame
+319177	Sun-Bleached Terracotta
+319178	Beige & Green
+319179	Blue, Red & White Plaid
+319180	Second-Hand Crop Top
+319181	Vice City Flamingos Shorts
+319182	Bright Teal
+319183	Small Double Pendant
+319184	Vice City Flamingos Sneakers
+319185	Orange & Cyan
+319186	Muted Brown Leather
+319187	Eris Basics Cuffed Sweatpants
+319188	White & Faded Red
+319189	Aquamarine Paisley Print
+319190	Gray Suede
+319191	Capri City Jackals T-Shirt
+319192	Pair of Cherries T-Shirt
+319193	Eris Basics Regular Tank
+319194	Black & White Spikes
+319195	White & Pink Striped
+319196	US Flag Cap
+319197	Cream Linen
+319198	Quickscope Cap
+319199	Vintage Straight Jeans
+319200	Stained Navy
+319201	Stone Gray & Black Stitching
+319202	Earthy Green Linen
+319203	Dark Red & White
+319204	Lost Alien Top
+319205	Warm Brown Canvas
+319206	Slinger Slim Fit Jeans
+319207	Heat T-Shirt
+319208	Pressed Crease Chino Shorts
+319209	Leonida Lovin' Crop Top
+319210	Liberty City Beavers Sweatshirt
+319211	Worn Beige
+319212	Black Munch Más
+319213	Silver & Clear
+319214	Swig Baseball Cap
+319215	Scorpio Nipper .38 Tank
+319216	Black & Black Acrylic
+319217	Dark Brown Leopard Print
+319218	Black & Almond
+319219	Black & White Checkered
+319220	Visor Wrap Shades
+319221	MID Slouch Beanie
+319222	Flat Top Aviators
+319223	Taupe Leather
+319224	Navy Gothic Script
+319225	Black Botanical
+319226	White Studded
+319227	Eris Elite Cutout Bra
+319228	White & Green Camo Heel Tab
+319229	Black, White & Peach
+319230	Light Gray Wash
+319231	Distressed Amber
+319232	Neon Pink
+319233	U.S.A.M. Just The Tip T-Shirt
+319234	Cleon Peterson T-Shirt
+319235	Vice City Stylized Top
+319236	American Aromatherapy Tank
+319237	Bead Choker
+319238	Olive & Orange
+319239	Flying Bravo Pullover Hoodie
+319240	Clear Red & Blue
+319241	Rose Gold & Turquoise Stone
+319242	Silk Headscarf
+319243	Deep Green
+319244	Black Mesh & White
+319245	Low Top Skate Shoes
+319246	Khaki Camo & Red
+319247	Blue & Black
+319248	Black-Gray Slanted Checkered
+319249	Light Blue Glitter
+319250	Crystal Wave Graphic T-Shirt
+319251	White & Brown Striped
+319252	We Are Not Alone Graphic
+319253	Black Mesh & White Logo
+319254	COC No Regrets T-Shirt
+319255	Ecru & Pink
+319256	1 Hole Ski Mask
+319257	SC Wide Visor Shades
+319258	Eris Basics Slides
+319259	Black Mono
+319260	Coral & Blue
+319261	Almond & Gray Striped
+319262	White Pierced Skull
+319263	Light with Navy Band
+319264	Yellow Lion Fish
+319265	Mr Enigma x Peewees Cap
+319266	Black Distressed Leather
+319267	Mink
+319268	Bigness Popper Joggers
+319269	Multi Buckle Sandals
+319270	Chunky Beaded Bracelet
+319271	Royal Blue
+319272	White & Cream
+319273	Silver Diamanté
+319274	Hickory Denim
+319275	Gold & Brown Leather
+319276	Red Paisley
+319277	Heat Zipped Hoodie
+319278	Cat Print & Black Lace
+319279	Eris Baseball Jacket
+319280	White & Autumn Leaves
+319281	Eris Rook 1 High Customs
+319282	Cross Strap Bikini & Joggers
+319283	Quarters Sweatpants
+319284	Silver & Smoky
+319285	Clef Earbuds
+319286	Stained Gray & Black
+319287	Anthracite Snakeskin
+319288	Oyster
+319289	Faded Indigo
+319290	Side Stripe Track Shorts
+319291	ARM Visor
+319292	Wide Leg Dress Pants
+319293	Deep Green Viscose
+319294	Island Dreams Swimsuit
+319295	Steel & Opaline Salmon
+319296	MID Energy Short Sleeve Shirt
+319297	She's My Swolemate T-Shirt
+319298	Let's Get Loaded Tank
+319299	Green Gator Print
+319300	Light Gray Melange & Red
+319301	White & Gray Sole Detail
+319302	Alpha Gas Graphic T-Shirt
+319303	Olive Linen
+319304	Dark Brown Leather
+319305	Black & White Marbled
+319306	Ferruccio Tucci Mini Dress
+319307	Full Respirator
+319308	Warm Brown Suede
+319309	Retro Canvas Slip-Ons
+319310	Vice Vinyl T-Shirt
+319311	Mack Jr. 7 Jersey
+319312	Slinger Tank
+319313	Gray & Gold
+319314	Leather Work Boots
+319315	Forest Green & Taupe
+319316	Gellhorn Raceway Cap
+319317	Slim Second-Hand Cargos
+319318	Navy, White & Gold Bands
+319319	Eris Elite Dipped Leggings
+319320	White & Cyan
+319321	US Flag Aviators
+319322	Leopard Star T-Shirt
+319323	Angel and the Knight T-Shirt
+319324	Brown Disheveled

@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0067 | 350 dong | id 225924-226273
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0067_ban_dich.tsv
+# --- nhom 0x7c6d0815779ca282 ---
+225924	Help! I hate to be annoying, but I think I'm dying!
+225925	Hey now, cut that out please!
+225926	Why are you being like that?
+225927	Hello, police? I'm good, well actually I'm being robbed, can you get down here?
+225928	Hey, you gotta stop there.
+225929	So you got nothing, or what?
+225930	Oh my goodness..
+225931	Oh, whoops, staff only in there!
+225932	Well, thanks
+225933	I don't know if I like what you're up to over there.
+225934	I'll get that for you.
+225935	Ohh! Okay! You like me!
+225936	Oh, please don't do that!
+225937	You- You know what? No. We ain't doing this. I'm going home!
+225938	You are a fuckhead, sweetheart!
+225939	Rita here!
+225940	Ow... Ow... Ow...
+225941	So, need something for self defense? Or just for fun?
+225942	Have a great rest of your day.
+225943	You about bought the whole store!
+225944	No! Not today! No thank you! Outside please!
+225945	I will call the police!
+225946	Oh come on! I'm just trynna let off some steam for once! Let momma get her freak on!
+225947	Excuse me, come from over there, please?
+225948	Oh no, ow, ow, ow, oh getting stabbed hurts!
+225949	Police, yes, I need your help with an unruly customer...
+225950	Whoa, whoa, stop, I'm gonna barf!
+225951	Jeez! What the hell?
+225952	Someone please help me! I'm being harassed!
+225953	~sl:0:4.1~I decided, if people are robbing me, they need to be nice about it.~sl:0.04:4.5~If I hear “Gimme the cash, bitch!” I will be taking my sweet time.~sl:0:3.3~But if I hear “Please can I have the money?”~sl:0.09~I'll give you the secret stuff the boss hides.
+225954	Here! Here! Take it!
+225955	You know, I mean this in a loving way, sweetheart, but you have a very robbable face. You're just so scared-looking. I feel like I could rob you right now.
+225956	Why? Who hurt you?
+225957	They went that way! That way!
+225958	I'm sorry, what do you think you're doing?
+225959	Enjoy that, sugar.
+225960	You know... One man's trash...
+225961	Excuse me? I'm talking to you.
+225962	Well that's crazy.
+225963	Oh son of a fuck, that's coming out of my paycheck...
+225964	Hey, you...
+225965	Oh, hi friend.
+225966	Um, what's that for?
+225967	That just ain't right...
+225968	Really showing feet for all the freaks around here, huh?
+225969	Oh my- Hello?
+225970	I don't like doing this, but I will call security
+225971	So sorry... my register's empty...
+225972	Okay, talk to you later, sweetie.
+225973	What can I do you for?
+225974	Could you knock it off?
+225975	There's no reason to be rude, sweetheart.
+225976	Hey, y'all, let me know if you need anything.
+225977	Oh sorry, you mind scooching an inch?
+225978	Let me know if you need anything!
+225979	Oh please just leave me alone!
+225980	Sorry, think it's best if you stayed outside...
+225981	I ain't even do nothing! Life ain't fair!
+225982	I'm sorry you feel that way.
+225983	Okay, no. I'm not doing this. I'm walking away!
+225984	Security! Help, please!
+225985	Whoa now, watch your step now...
+225986	Gimme a second please, a few folks called in today...
+225987	I've got your back!
+225988	Please step back.
+225989	Sorry, sweetie, but I know you're the one out here on a little crime spree. I don't think I can let you in. Nothing against you.
+225990	Hey now, erm – don't you come any closer!
+225991	Some people just can't be nice...
+225992	I'll call the cops, I'm serious! Ain't the first time I've had a gun in my face...
+225993	Sorry! I'm late!
+225994	Please, I'm a part of this community, no need for this...
+225995	Uh, so sorry, I didn't see nothing...
+225996	Can I get you something today?
+225997	Don't ignore me! That is so rude!
+225998	That is not nice, sweetheart! Don't be an asshole!
+225999	Well, see you...
+226000	Aren't we sick of this always happening? We're allowed to say no once in a while!
+226001	Oh wow, alright.
+226002	And don't even think about coming back!
+226003	What? Do I have something on my face?
+226004	My feet hurt...
+226005	Last warning before I pick up the phone and dial the police!
+226006	Well, that wasn't very nice!
+226007	Alright, let's just put that ugliness behind us.
+226008	Gimme one sec.
+226009	The more the merrier.
+226010	Good, now it would be nice if you'd leave now.
+226011	Just such an unpleasant way to die...
+226012	To hell with this! You're being an asshole, sweetheart.
+226013	Who's that young man that's always on the pills with the green hair and the rat tattoo on his face? Well, he was sleeping in a dumpster out back, so I'mma give him a minute before I take the trash out.
+226014	Ah! Excuse yourself, please...
+226015	Oh fuck, I don't wanna die! No!
+226016	Okay, if you don't put the weapon away I'll have no choice! I'll call the cops...
+226017	Alrighty..
+226018	So sorry...
+226019	Oh, sorry, dear.
+226020	I'm sorry! I surrender!
+226021	Never a dull moment!
+226022	I'd love to take that off your hands.
+226023	Oh my! Excuse me?
+226024	I'm not gonna lay down and take this!
+226025	No, I'm feeling pretty shitty, sweetheart.
+226026	What the... hey!
+226027	Ow! Why'd you do that?
+226028	Okay, fuck this. I'm taking a day off!
+226029	Looks great! Just keep it clean!
+226030	You got anything shiny for me?
+226031	Umm, hi?
+226032	Someone's feeling flush! Good for you.
+226033	Yeah... What's your point?
+226034	You having a rough day?
+226035	There has to be a nicer thing we can call tweakers. “Tweaker” is just so mean. Maybe “amphetamine fan”? Nah, that's too long. What about “entrepreneur”? They always have big ideas. I'll keep working on it...
+226036	That was uncalled for...
+226037	Okay okay! Take whatever you want from the back. Anything at all!
+226038	Okay...apology accepted...
+226039	I'll give you whatever you want if you promise not to hurt anybody
+226040	Can you stop picking on people! It's mean!
+226041	Fuck it! I don't get paid nearly enough for this!
+226042	I mean this with love, sweetie, but you look like you rolled in trash.
+226043	N-no! I'm not doing that!
+226044	Gracious...
+226045	Well, thank you...
+226046	I guarantee it.
+226047	Please leave me alone
+226048	I've had enough... stop right this instant!
+226049	Oh, sorry- You need something?
+226050	Listen, I'm armed too! Don't make me use it!
+226051	Wha- Why? I can't afford to fix that!
+226052	Please can you just behave yourself?
+226053	You got anything? Cause I'm buying.
+226054	Hey! What is your problem?!
+226055	Oh. Whoops.
+226056	You... Please leave... leave!
+226057	It cost nothing to be nice, sweetheart!
+226058	Did I... I locked the store up, right?...
+226059	Thank you very much!
+226060	Stop being this kinda way, sweetheart!
+226061	Hey, y'all!
+226062	Yeah?! What do you want?
+226063	What! Why would you do that?
+226064	Please, just let me live, please! I'm begging you!
+226065	Have a beautiful day, sweetie.
+226066	Please just leave me alone!
+226067	Okay, I hear you...
+226068	It costs nothing to be nice, sweetheart.
+226069	No worries, I'm here if you change your mind.
+226070	Oh no! No no no. Not again.
+226071	Just go, okay? And try to be nicer.
+226072	Oh, hold just one second for me please...
+226073	You know, I will call the police... I will...
+226074	You should really listen to him.
+226075	Well aren't you sweet.
+226076	Please no, I don't wanna die!
+226077	Look, I see what you're up to, but trust me, there's nothing worth stealin' here.
+226078	Now, that's everything! I promise!
+226079	Whatever we've got is in the register. You just help yourself!
+226080	I'm done. I don't have the patience for this today
+226081	So mean spirited to murder me like this...
+226082	No please, I have nothing more!
+226083	Hey cutiepie! I bet your lips are real soft...
+226084	Couldn't get enough? I'm just kiddin'.
+226085	Hi, yes, what'cha need?
+226086	Yep, yep, yep.
+226087	Sorry, you mind? You're a little close, sweetheart.
+226088	Please, don't do this...
+226089	You know, I don't know.
+226090	Aw, you know I'm gonna have to clean that up?
+226091	Be a nicer person, you fuck!
+226092	What's going on? Hello?
+226093	Oh, pardon you...
+226094	Why are you back, sweetheart, you got it all.
+226095	Cops are on the way, you better leave now!
+226096	C'mon! This is crazy! Take whatever you want!
+226097	One second, I'll be right there..
+226098	You know what, I'm removing myself from this situation
+226099	Oh my goodness. Y'all okay? They take some bad pills?
+226100	Oh goodness... Okay... Take whatever you need!
+226101	Here you are, enjoy.
+226102	The heck even am I?
+226103	Leave something behind?
+226104	Aww, damn...
+226105	Police? Yeah, I have a shoplifter here...
+226106	Oh, sweetie, that's not gonna work.
+226107	Hello? How can I help ya?
+226108	Oh you know it.
+226109	Take 'em, please!
+226110	Oh Lordy...
+226111	Yeah! We're not gonna stand for this bullying!
+226112	Dang alarm, always tripping...
+226113	What do we do?!
+226114	Oh, ow...I really hate this...I should've been nicer...
+226115	Well what in the...
+226116	Coming right up for ya.
+226117	So sorry, I actually can't help with that...
+226118	Um, hello, that's not called for!
+226119	No manners...
+226120	Just calm down, okay, sweetie?
+226121	Police? Yes, please come quick, I have a trespasser here...
+226122	Please stop! I will call the police!
+226123	Hello, I need you to come from over there, that area is off limits to customers...
+226124	Careful! You're gonna hurt yourself.
+226125	Oh God! What is wrong with you?
+226126	It's okay, you're okay, everything's okay...
+226127	How're you doing today?
+226128	What in the world was that for?
+226129	Excuse me, you really can't be here...
+226130	Yeah, I'll make it...
+226131	Motherfucker, you're gonna regret that!
+226132	Get down from there! You're gonna get hurt!
+226133	~sl:0:4.59~Y'know, I saw one of those nice junkies napping with an iguana the other day.~sl:0:2.16~That just warms your heart, doesn't it?~sl:0:2.89~I went back and left them a little care package.~sl:0~Snacks, wet wipes and some salad for the iguana.
+226134	Oh sorry, you can't be back here.
+226135	Need anyhting?
+226136	Sorry, Lord, I sinned...
+226137	I'm sorry but I'm gonna pass on that.
+226138	Don't you just look darling! Go out and enjoy it!
+226139	You got any requests? Or should I just wing it?
+226140	I... No... I'm going away from you now!
+226141	Wow. Spending money puts you in a bad mood, huh?
+226142	Okay, don't do anything crazy...
+226143	Oh goodness.
+226144	Sorry, but I can't let you in like that.
+226145	If you just talk to them right over there, they'll be able to help you...
+226146	Please go!
+226147	Let's all just stay calm and we probably won't die...
+226148	You back off, before you really piss me off! I mean it!
+226149	Not nice, back off!
+226150	Okay, wait! There's a safe in the back!
+226151	Take it all.
+226152	Excuse me! This needs to stop! I've said it nice once, I won't again.
+226153	I actually, I think I'm just gonna go. You have a nice day, alright...
+226154	No, come on. Let's just give 'em whatever they want. They probably need it for all their addictions.
+226155	Oh God, please stop, what are you doing?
+226156	Please, you're-you're frightening me! Just-just go!
+226157	You know what, whatever...
+# --- nhom 0x433a1c21ceff8cb7 ---
+226158	Nearly!
+226159	You Got This!
+226160	You're Fast
+226161	Shit Yourself?
+226162	Go Bitch!
+226163	Good Shot
+226164	You're Slow
+226165	So Close!
+226166	Looked Fun
+226167	Got Him
+226168	Don't Resist
+226169	Textbook
+226170	Stings...
+226171	Ouch
+226172	Good Work
+226173	Have Your Car?
+226174	Good Save
+# --- nhom 0x9897ff604913bb6c ---
+226175	Hey, don't fuckin' touch her!
+226176	Tell me you didn't just say that shit. Tell me you didn't just say that shit!
+226177	Let's just get outta here...
+226178	Hey! Get your fucking hands off me!
+226179	You wanna deal with the fucking cops? I'll call 'em!
+226180	Uh, yeah, isn't it obvious? Help a bro out....
+226181	I'm about to fuck you up, c'mon!
+226182	Yeah, I know, I'm crushing it...
+226183	Whoa, shit! Chill out, bro!
+226184	That's right! No one fucks with me!
+226185	You gotta fucking go!
+226186	How about you and I figure this shit out, huh?
+226187	Let's go, pussy!
+226188	I fucking swear...
+226189	Whoa, bro, bro... bro!
+226190	You fucking dumb or something? Cuz we're ready to wreck your shit if you keep this up...
+226191	Oh you made a big fucking mistake...
+226192	You're so fucked...
+226193	Bro, why're you being such a little bitch right now?
+226194	Y'all see this? Ha, pussy!
+226195	Yo, I'm gonna... I'm gonna peace out now...
+226196	Dealing with your ass blows so fucking hard, I'm done with this...
+226197	You wanna start some shit or what?
+226198	Man, you're such a little bitch, it wouldn't even be fun to fuck you up...
+226199	I'm just trying to chill right now, 'kay?
+226200	You wanna get fucked, huh?
+226201	Whoa, hey, hey, no need for that!
+226202	Alright, peace!
+226203	I swear I'm gonna fuck you up if you keep following me...
+226204	You better not be ignoring me...
+226205	Stop staring at me creep, I don't like that shit!
+226206	Who the fuck are you, get outta here!
+226207	Damn, bro, what's up?
+226208	Hey! No one says shit like that to me, you understand?
+226209	What the hell are you looking at?
+226210	Yo, can we help you or what?
+226211	Fucking... get off me!
+226212	I don't know about y'all, but I'm not gonna get pushed around by some chick!
+226213	What? Are you fucking serious right now?
+226214	Oh so you're a pussy, is that it?
+226215	This is pussy shit right here! Pussy! Shit You hear me?
+226216	What the fuck? Great, I fucking lost count, too! Better hope you didn't break something...
+226217	Hey! Fucking acknowledge me, I'm talking to you, pussy!
+226218	Psh, fuckin' females...
+226219	Ahh fuck! Okay! Okay! Fuck bro...
+226220	Whoa, hey, maybe we call this shit, k?
+226221	Hey asshole, stop this shit right now, or I'll fucking drop you!
+226222	You follow me a second time, you're gonna get knocked the fuck out..
+226223	Hey, that dude didn't do shit, back off!
+226224	Don't make me come out there and kick your fucking ass!
+226225	I'm ready to end you bro, just give me the reason...
+226226	Dude what the fuck?
+226227	Police? Yo, shit's nuts down here, man! Send some cops!
+226228	Ah, that's pussy shit right there!
+226229	If you make me late, I'm gonna fucking kill you!
+226230	Do I have to fuck you up? Go!
+226231	'Kay, peace...
+226232	You still wanna start shit, bro? Huh?
+226233	Yeah, this is some weak shit right here, I'm out...
+226234	I thought this chick had potential, too...
+226235	What the fuck, that's my car!
+226236	Uhh, how 'bout you eat shit instead...
+226237	Sup, yeah, yeah, it's me...
+226238	This shit blows, I'm over it...
+226239	Hey! Back up!
+226240	That's right! Goddamn pussy!
+226241	Um... what?
+226242	Just fuckin' crushing it, you know?
+226243	Is there something here you don't get? I'll do it!
+226244	I don't give a shit! Ugh, fucking loser!
+226245	I will fucking do it bro!
+226246	Wait, bro, bro, bro... we're chill, okay? We're chill...
+226247	The fuck was that shit?
+226248	Oh, you're back. What's up?
+226249	Hey! Bitch move!
+226250	Hey! Don't ignore me...
+226251	Shit, what's eating your ass, bro?
+226252	If you don't want me to start some shit, get fucking lost...
+226253	We're sick of you hanging around, so leave or get your ass beat, what'll it be?
+226254	That's weak shit right there...
+226255	Ay, the fuck's your problem?
+226256	You serious, bro? You wanna start shit?
+226257	Did you not hear me? 'Cause you're really pissing me off!
+226258	That's fucking right! Woo!
+226259	You're really harshing the vibe, just fuck off already...
+226260	Whatever, anyway...
+226261	How about I call the cops, huh, what do you think about that?
+226262	What the fuck bro? What the fuck?
+226263	Hey, don't fuck with us!
+226264	Hey! Off my car, asshole!
+226265	Trying to turn that eight-pack into a sixteen-pack, you know?
+226266	Yo, I'm getting mad loser vibes from this weirdo, let's not...
+226267	I knew you'd bitch out!
+226268	Whatever, I don't give a fuck...
+226269	Shit, where's your boyfriend? Someone claim this psycho!
+226270	Stop fucking following me!
+226271	Whoa, whoa, whoa, what'd you just say?
+226272	Go, asshole!
+226273	Don't even fucking try it...

@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0250 | 350 dong | id 286745-287094
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0250_ban_dich.tsv
+# --- nhom 0x3c9225e498dad638 ---
+286745	Oh so you don't hear me, motherfucker?
+286746	Listen up, you want to die today?
+286747	You know what, I'm walking away!
+286748	Gone silent? Whatever. You're a lunatic, I'm done...
+286749	Hold on, miss, let me handle this for you...
+286750	You're in my way...
+286751	Hello, officer, I've got a perp here, you want me to engage?
+286752	You're a real piece of work, you know that? Lucky I don't hit women no more...
+286753	The fucking people in this town...
+286754	Fucking child...
+286755	Hey, miss...
+286756	Now, walk away asshole!
+286757	No need to mess around with this clown, y'all. We're done here.
+286758	You're a real piece of work, you know that? Say something!
+286759	See, in any other town, you'd probably look real tough...
+286760	Oh hey, you again.
+286761	Missy, what the hell is up your ass?
+286762	Can't speak now huh? Figures!
+286763	Y'alright? Stay put and apply pressure!
+286764	Actually, yes!
+286765	I think you can put that away now...
+286766	Fucking scumbag!
+286767	I don't wanna have to use this but I will...
+286768	I'm about to fuckin lose it! I swear to god!
+286769	You're shit scared, ain'tcha? I can see it in your eyes...
+286770	Come on, keep following me, I know exactly how to handle freaks like you...
+286771	I got all day motherfucker...
+286772	You know, you ain't  even worth it, I'm out...
+286773	Now, what?
+286774	Sorry, bud...
+286775	That's it, I'm getting the cops down here!
+286776	Enough! Do not fuck with me!
+286777	You must think I'm playing, and I ain't!
+286778	Fuck you staring at me for?
+286779	Uh huh, keep moving!
+286780	Hey that's my car you jackass!
+286781	You tryin' to start something here?
+286782	Mhm, hello.
+286783	I will shoot you, if you don't leave us be...
+# --- nhom 0x00b7304184dc7c5a ---
+286784	JOSÉ...?
+286785	Give Dossier
+# --- nhom 0x6a09f12b48f19516 ---
+286786	Press ~INPUT_VEH_PLANE_THROTTLE_DOWN~ to slow down. Hold ~INPUT_VEH_PLANE_YAW_LEFT~ or ~INPUT_VEH_PLANE_YAW_RIGHT~ to yaw left or right.
+286787	Fly around the ~o~golf course~s~
+286788	DCTY hit a new ATH at $2.25
+286789	Parachute onto the ~o~yacht~s~
+286790	Hold ~INPUT_SELECT_RADAR_MODE~ and press ~INPUT_CINEMATIC_CAM~ to enter ~b~cinematic camera~b~.
+286791	The plane was grounded.
+286792	Fly around ~o~Tequesta Retreat~s~
+286793	You missed the yacht.
+286794	Keep the plane steady
+286795	Fly steady along the ~o~beach~s~
+286796	Papa Audacity fell off the plane.
+286797	Fly to the ~o~beach~s~
+286798	DCTY hit a new ATH at $2.41
+286799	Perform flying stunts around the harbor
+286800	DCTY hit a new ATH at $2.67
+286801	Perform stunts around the ~o~harbor~s~
+286802	Gain altitude
+286803	Fly to the ~o~harbor~s~
+286804	Fly to the ~o~courthouse~s~
+286805	DCTY hit a new ATH at $2.92
+286806	Fly around the ~o~cruise ship~s~
+286807	DCTY hit a new ATH at $3.18
+286808	You injured a potential investor.
+286809	Hold ~INPUT_VEH_PLANE_ATTACK~ to release smoke.
+286810	DCTY hit a new ATH at $1.98
+# --- nhom 0x6ce006eb87059727 ---
+286811	Practice self-discipline! Mind over matter!
+286812	Wish they made that look in my size.
+286813	My lawyers will have a field day with you!
+286814	Oh don't be obstinate! Debate me!
+286815	Don't even think about killing me!
+286816	Survival of the fittest!
+286817	Criminal incompetence!
+286818	Forget it, I'm late for omakase.
+286819	I'm a black belt, let me handle this.
+286820	Oh, so you want a handout? Sorry, effective altruists don't give money to worthless bums.
+286821	Just leave and we'll forget this ever happened
+286822	Huh... you again... What social cue am I missing?
+286823	Weird, but okay...
+286824	Ugh! Barbarian!
+286825	Again? I'm a modern-day Prometheus! Doomed to suffer!
+286826	Um okay, you swim along now.
+286827	Ouch, kill shot.
+286828	I'll mow you down!
+286829	Alright, stud, go forth and conquer.
+286830	Go home and clean your room!
+286831	Fine, let's just get this over with.
+286832	Oh! No thank you!
+286833	Foot on the brake, foot on the brake, Jesus stop!
+286834	Pfft... You think that makes you an alpha?
+286835	Divine automobile... simply divine.
+286836	Time comes for us all, little lady.
+286837	So that's how you address your betters? That explains quite a bit.
+286838	Ugh, why did I leave my powered exoskeleton in San Fierro? I'd squash you like a bug!
+286839	Were you raised by wolves? Go away.
+286840	Hey! Is this some kind of sick joke?
+286841	Sadly, yes.
+286842	Gah! The baby gays are so cruel.
+286843	Fuck you, I'm mid-thought!
+286844	Finally! Make a citizen's arrest this instant!
+286845	Hey, don't tread on him!
+286846	No, you don't interrupt me, I interrupt you!
+286847	She's my queen, and my queen gets what she wants
+286848	Walk away. Do it!
+286849	Cease that!
+286850	Whoa, hey, are you injured?
+286851	Unless you're a waiter with my daquiri, keep it moving.
+286852	Jesus, how are you alive?
+286853	Why am I even consorting with this beta?
+286854	Shut up! People pay good money to hear me speak.
+286855	What else? This meeting is over.
+286856	Can you believe this insecure bag of slop?
+286857	Well, good. You saw the error of your ways.
+286858	I can understand antagonizing a human, but I draw the line at besmirching a dog. Have you no sense of decency?
+286859	My dog likes your style...Beatrice is a real label whore
+286860	Ahh! Leave my Beatrice alone!
+286861	No... are you shitting me?
+286862	Go away! Go!
+286863	Yup, under-developed prefrontal cortex.
+286864	Buy a self-driving car!
+286865	Hey, dearie, how about a sponge bath?
+286866	You want to try me?
+286867	Keep six feet back, at least.
+286868	Enough! I'm an Ubermensch! I'm beyond this!
+286869	Argh help! Aquatic manslaughter!
+286870	Don't touch me! God knows the carnivorous microbes covering your skin.
+286871	Unless you're my interior designer, I don't have the bandwidth.
+286872	Oh brava! Brava indeed!
+286873	Get 'em Beatrice! Go on, girl!
+286874	Cute outfit.
+286875	So derivative.
+286876	Uh... How's it going?
+286877	Hey stud, be my concubine?
+286878	I'm just... going to take my exit.
+286879	Enough! We're leaving.
+286880	This isn't a joke you, you menace!
+286881	The rules apply to everyone but me!
+286882	Remarkable! You could have killed me. Killed me dead!
+286883	Carotene infusions, keeps my skin taught.
+286884	Leave or-or I'm liable to shoot!
+286885	You're unnerving me...
+286886	I uh, got a shareholder meeting, so...
+286887	Wait... I'm worth millions, okay? I won't be treated in this manner!
+286888	Um, hello? Blink twice if you're having an aneurism.
+286889	Watch out. Beatrice is a former military dog – black ops.
+286890	I certainly hope the police state works as we designed it to!
+286891	Mm... The trade of it all.
+286892	Look at yourself! Dreadfully tacky!
+286893	Hey! Think you can get through to this neanderthal?
+286894	We have important business to attend to, okay?
+286895	Oh don't be a shrew.
+286896	This area is mine. Exclusively.
+286897	Oh you want attention? Then do what I do and hire a prostitute!
+286898	Hi, pal!
+286899	Shh shh...Beatrice is training for her canine beauty pageant
+286900	You better pay for that body work!
+286901	Enough is enough, police time.
+286902	Do you know who you're talking to? I invented the video pop up ad!
+286903	Rare that you see a woman cultivate an appreciation for elite vehicles.
+286904	Uh... was that salutation directed at me?
+286905	Mmhm. Look at those firm supple buttocks!
+286906	Well... good! Now be gone with you!
+286907	Get real, handsome, we've all sucked cock for lunch money.
+286908	I'm dead serious here!
+286909	I'm on a tight schedule.
+286910	The tragedy is, you're hot! I'd invite you to my Capri orgy if you weren't such a vile personality.
+286911	Glad I'm not your insurance rep.
+286912	Don't you dare follow me!
+286913	C'mon, let's pull the plug.
+286914	You'll pay for that! You'll pay!
+286915	Hey, we um, have that investor conference, right?
+286916	Yeah, no, I'm more of a lone wolf anyway.
+286917	Go on, Beatrice! Rip 'em to shreds!
+286918	My car, shit! Look what you did!
+286919	No! I tell people like you what to do, not the other way around!
+286920	Be logical! Spare me!
+286921	I'll fight my own battles, thank you.
+286922	Once and for all, leave us alone!
+286923	I'll have you know I look fabulous for my age! All my assistants say so! You meanwhile are about as sexy as a bed sore!
+286924	My car has GPS, idiot! I'll hunt you down!
+286925	Follow me on Snapmatic! Not in the real world!
+286926	Jesus... wow okay...
+286927	You deserve your miserable lot in life!
+286928	Nice shit-bucket!
+286929	Oh, how I wish I was a brain in a jar with no ability to look at you!
+286930	Here's a little life hack, don't mess with me.
+286931	C'mon! Let's go... anywhere else.
+286932	My dog loves a daddy bear...
+286933	Until you pass a background check, no petting
+286934	Lousy degenerate.
+286935	No, no don't! Be reasonable!
+286936	I still believe in love... and second chances.
+286937	Go! Enlightened society has no place for you!
+286938	Uh, watch it?
+286939	You know what? I'm boarding my Buckingham Luxor and heading back to San Fierro!
+286940	Thanks, pal.
+286941	Move it, slug!
+286942	Leave the fairer sex alone!
+286943	I don't need a witty retort! I'm worth millions!
+286944	Pick that up this instant.
+286945	Go ahead, shower her with love
+286946	Time is money! Let's go!
+286947	Huh, okay, what do you want?
+286948	Do you know what that car is worth to me? Nothing!
+286949	Ahh no! Are you an assassin?
+286950	Look, just because you're a hot piece of ass doesn't give you the right to trample social norms! In my world, pretty boys like you obey their elders.
+286951	You are a non-entity! Human flotsam!
+286952	Should I call 911? The police work for people like me!
+286953	Go to community college, learn something!
+286954	Umm... Who goes there?
+286955	Again? God, you're like human malware.
+286956	What'd I do?
+286957	You win... I'll acquiesce.
+286958	Here's a little game theory, shut the fuck up.
+286959	Jesus, you have no right! We're important people!
+286960	I want nothing to do with you!
+286961	Ungodly manners.
+286962	I could not be more clear. I refuse to speak with you.
+286963	You give masculinists a bad name!
+286964	You are intolerable! Intolerable!
+286965	We're through with you! Go!
+286966	My lawyers will find you! Mark my words!
+286967	No, get away from me.
+286968	You know, I'm a self-loathing homosexual, but women like you make me glad the conversion therapy didn't work!
+286969	You're worse than the government regulators! I'm over it!
+286970	Um, this is our breakout 'sesh.
+286971	Hey! That phone is in beta!
+286972	Point, counterpoint! Debate me!
+286973	Hey, hry! I just had that shipped from San Fierro!
+286974	Take care, freak!
+286975	A fine way to behave in public!
+286976	Goddamn plebian!
+286977	One sec, okay, what's so important?
+286978	You're a menace! Get off the road!
+286979	Really, sir?
+286980	You have three seconds before I summon the authorities.
+286981	Careful! I have a photographic memory and I never forget an asshole!
+286982	Let me guess, you have a problem with my wealth? Is that it?
+286983	Not on my watch, prick!
+286984	Absolutely not, I'm incredibly busy.
+286985	Vile! Vile human being!
+286986	Well then..
+286987	Who gave you permission to make eye contact?
+286988	Gross. I despise wetness.
+286989	Criminy! What happened?
+286990	Ugh! Just vile! A vile meat-sack you are!
+286991	Even for a woman, you're remarkably stupid.
+286992	What an ugly little boy you turned out to be... take care
+286993	You call that parking?
+286994	Yeah okay, bye.
+286995	That's it, what's your game, huh?
+286996	Priss.
+286997	Fascinating piece, I collect eighteenth century firearms myself.
+286998	What is this farce? Did government regulators send you?
+286999	You're so beneath me!
+287000	Gorgeous firearm, I collect antiquarian pistols myself.
+287001	Wait... Are you trying to assassinate me?
+287002	Just-just take my phone. It's fine, I own the factory that makes them.
+287003	Calm down, Beatrice! Did you take you dog CBD today?
+287004	Don't give me the cold shoulder! Darling, you're breaking my heart.
+287005	Shut it down. I'm done.
+287006	Listen, what I said, that was just uh...friendly banter! We're friends, right?
+287007	We should just sue. Absolutely.
+287008	You know... innovating, disrupting
+287009	Stop! Stop the madness!
+287010	Listen, you can't mug me! My cash is all in non-fungible tokens.
+287011	Hey, man... adore the ride.
+287012	Control your vehicle!
+287013	Wrong team, sweetie.
+287014	Fine, dimwit.
+287015	I'll be straightforward, we're done.
+287016	Hey, pal, I am worth hundreds of millions! Show some respect!
+287017	Pick on someone in your own tax bracket
+287018	Ahh! I'm germophobic!
+287019	Oh, what? Beyond the pale!
+287020	I'd rather you compliment my intellect than my swimsuit, but thanks anyway.
+287021	Don't pick on beta males. This poor guy has clearly been estrogenated by female society; he's suffered enough.
+287022	Exhausted your vocabulary? No surprise there.
+287023	Lick my taint!
+287024	Shut up already!
+287025	Whoa hey, why so prissy?
+287026	Ugh! My dog will sue you silly!
+287027	Screw it! Enjoy mediocrity!
+287028	Gangway, please.
+287029	It's terrible, just terrible, to even have to look at you! Your grotesque birthing hips, pendulous bosom, ass the size of a single engine plane! My god, the female form is repulsive.
+287030	We need to leave. Now.
+287031	Let's close the book on this; enjoy languishing in obscurity.
+287032	We'll live our lives, and you can go on screwing up yours, okay?
+287033	Oh, I'm just a harmless old pervert.
+287034	What? How the hell did you get in here?
+287035	The Chinese markets close in ten minutes and I'm wasting my time on you.
+287036	Don't intrude on us again! Understood?
+287037	Hey, this is your own business, so...
+287038	Out! All you people, whoever you are!
+287039	After what I pay in taxes? Fuck you.
+287040	I'm a libertarian! I carry!
+287041	Stop... What could you possibly want from me?
+287042	The huddled masses, so gruff.
+287043	Twat!
+287044	You just received the last compliment I will ever give.
+287045	Hi, yes, send a squad car... yeah, trust me.
+287046	This is why I've proposed legislation to make dissing me illegal.
+287047	Leave now or... or face my wrath!
+287048	That's it! I'm going back to San Fierro!
+287049	In the near future, they'll send people like you to forced labor camps on Mars! And good riddance!
+287050	Ugh! I so don't need this.
+287051	Uh, what? I don't do subtext.
+287052	Hey! My private equity firm owns this parking spot!
+287053	See? Women's suffrage was a mistake!
+287054	The indignity!
+287055	Alright, I'm off to invent a flying car, you go squeeze out a couple more babies.
+287056	Drink piss!
+287057	I'm drawing a blank.
+287058	Uh, privacy?
+287059	Well, I should hope.
+287060	No eye contact! Avert your gaze!
+287061	You just crossed the red line, buster! Out!
+287062	And after all that, slack-jawed silence... Predictable.
+287063	He owed me money anyway.
+287064	I'll have you know, Beatrice is insured for half a million dollars. American. What's your pathetic life worth?
+287065	Oh man, is it ever time to go?
+287066	Oh, and when VC sinks into the ocean, my mega yacht will sail over your bloated corpse.
+287067	Take it, it's all insured, just leave us be.
+287068	Do you even know who I am? Busy! That's who!
+287069	Hey! I'm germophobic!
+287070	You people are all incompetent! Drive!
+287071	What? You want a handout? Like every other loser in this country?
+287072	Did my enemies send you to fuck with me? Corporate espionage! I won't fall for it!
+287073	Curl up and die!
+287074	Mm, girl... if I wasn't an irrepressible homophile.
+287075	Is this a joke?
+287076	No touching!
+287077	Why can't you be an internet troll like a normal asshole?
+287078	Oh no, the prodigal bitch returns!
+287079	911? Yes, I'll have you know I'm being burglarized.
+287080	Nice. Clean up these streets.
+287081	Forfeit! You forfeited! Loser!
+287082	I play squash with the THE and he'll be hearing about this!
+287083	Nice minivan, breeder.
+287084	That's it, you just crossed the line! Happy?
+287085	Excuse me. A little privacy?
+287086	Don't, don't you dare!
+287087	Oh diva, yes.
+287088	Easy... let's “ctrl, alt, delete” this interaction, okay?
+287089	Whoa... no need to get triggered and offended.
+287090	See, these people get it! They know I'm genetically superior!
+287091	Whoa, what's the point of that?
+287092	Fine, fine! I hope you're proud of yourself.
+287093	The police are en route, so...
+287094	Do you mind? This is an internal company matter.

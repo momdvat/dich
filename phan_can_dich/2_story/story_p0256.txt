@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan story_p0256 | 350 dong | id 83760-84109
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0256_ban_dich.tsv
+# --- nhom 0x28a4962f16d8c7df ---
+83760	Excuse me! Yeah sorry, you can't be there!
+83761	Yeah... we're done here. You're a lost cause.
+83762	Yeah okay, but you still need to leave.
+83763	There's more stuff in the back! It's all yours! Take it!
+83764	Hey hey, I will, okay! I will!
+83765	Of course, hon.
+83766	Oh gosh, here!
+83767	Vermin...
+83768	Don't kill me! What would be the point?
+83769	Wow... just wow.
+83770	Excuse me, hon.
+83771	Hmm... okay?
+83772	I'll still call the cops! That's a promise!
+83773	Of course, whatever you say!
+83774	I know you can hear me! I wasn't born yesterday!
+83775	Sorry, if you want to murder me you're going to have to try a little harder.
+83776	Dang it!
+83777	We're cash only, hon, but there's an ATM right over there.
+83778	Ow! You could've broken something!
+83779	Whatever... run off and live your life.
+83780	Whatever it is you're doing... don't!
+83781	Wow, really? You're a joke.
+83782	If you need me to testify against this nutjob, it would be my pleasure.
+83783	No don't!
+83784	What more do you want? Seriously! Just go!
+83785	Why? Why-why-why?
+83786	Oh my gosh... that was something...
+83787	This area is clearly off limits...
+83788	Ow! I could've slipped a disc!
+83789	Are you allowed to be back here?
+83790	Rude! Yeah! You're rude!
+83791	You have the wrong woman! I swear!
+83792	Oh! Oh my God!
+83793	Mm-hmm. This is exactly why I only work at places with bullet proof glass.
+83794	So! Can I get you something?
+83795	Well then. Okay.
+83796	Oh my God, oh my God! Stop! Stop it! Let me go!
+83797	Clean up your emotional hygiene! You are emotionally filthy!
+83798	Security! Help!
+83799	You need to mind your manners and take this nonsense outside!
+83800	Shall I call the cops? Huh?
+83801	You don't have the clearance to be over here.
+83802	Pardon me!
+83803	I'm opening it! Calm down, it's happening!
+83804	Walk away... you don't need to do this!
+# --- nhom 0xbf2dede329cbe03b ---
+83805	C'mon, turn the fuck around.
+83806	Oh you having fun, huh? Turn the fuck around!
+83807	Uhh, you can't get us there any faster?
+83808	Let's talk about it later, Jason.
+83809	Oh, now that's just fuckin' perfect, Jason.
+83810	And who are you? Wait. I don't care.
+83811	What're you waitin' for? Get a move on.
+83812	Get up in there!
+83813	Are you fuckin' kiddin' me?
+83814	~sl:0:1.96~Why the oh, ah, ah! Oh...~sl:1.27~What kinda MyWays bullshit you on, son?
+83815	Okay, good. Now take us to the airfield. Hope he's still there.
+83816	Oh hell, I just got this car detailed!
+83817	Yeah, your mind better be on the road drivin' like this.
+83818	Now, where you going? The airfield! We heading to the airfield.
+83819	You dumb shit!
+83820	We're gonna have cops on us real soon.
+83821	Me! Me, I should've drove. I should've fuckin' drove!
+83822	Man, get back in here and drive.
+83823	Jesus, the f- What the fuck are you doing?
+83824	You always drive this slow in a rush?
+83825	If you die I'm gonna be pissed!
+83826	Oh, goddamn!
+83827	What the hell're you doin'?
+83828	Now where they escape from?
+83829	It's right up there!
+83830	Fuckin' cops, man...
+83831	Damn! What's going on with you? You high or something?
+83832	Whoa, shit, mama. This ain't the eighties no more, you gotta chill out.
+83833	Hey, hey. I said let's go, jackass.
+83834	Whatever, man. Whatever.
+83835	Alright. Guess we're walkin'.
+83836	No, whoa. Whoa, whoa, whoa!
+83837	Christ. Again? Stop fuckin' around on my time.
+83838	Aw fuck! Get over here!
+83839	Jay and Lu. Right on.
+83840	You're all fucked!
+83841	Fuckin' cover me!
+83842	Agh! You gotta be shittin' me.
+83843	Hey, let's get the radio goin'. I'm all talked out.
+83844	You're fucked buddy!
+83845	Let's get a move on.
+83846	Alright, Lucia. I'm gonna check out for a bit.
+83847	~sl:0:1.74~Ow, hey! Hey what?~sl:0.63~What the fuck are you doin'?
+83848	Tsk, what the fuck?
+83849	You got to eat on my time?
+83850	Oh... man... my fuckin' head...
+83851	Holy shit, hot rod. Easy on the gas, huh bud?
+83852	I'm runnin' low over here! You hear me?
+83853	Oh, you fuckin' asshole!
+83854	Who the fuck taught you how to drive?
+83855	Ah! That's how it's gonna be?
+83856	Back up, they on top of us!
+83857	Always gettin' into some shit, huh?
+83858	You had me worried there for a second.
+83859	That's fuckin' nice!
+83860	What the fuck're you doin'?
+83861	Cops, man. Never gets old.
+83862	This ain't my vibe, man, can we change this?
+83863	Here, need any more ammo?
+83864	What are you tryin' to do, draw attention? Goddamn.
+83865	Tsk, son of a bitch.
+83866	I guess the cops want some too!
+83867	What's this detour shit? Go to the airfield.
+83868	Don't let up, Lu!
+83869	Ah, fucker!
+83870	Hey! Hang in there!
+83871	Oh shit, thank God.
+83872	Sometimes you gotta spoil yourself.
+83873	The fuck? Put that thing away!
+83874	Yeah, go do your thing, we're all set here.
+83875	That's it, brother!
+83876	Whoa, whoa! Take it easy.
+83877	Get outta the way, please.
+83878	Excuse me? You wanna repeat that?
+83879	~sl:0:3.1~Ooh, I'm lookin' forward to gettin' home.~sl:0.27:3.23~Throw the floaty in the pool. Take a couple of hits.~sl:0~Pass out. Get some good zzz's in.
+83880	Fuck me, they all over us!
+83881	Ah! Well this fuckin' sucks!
+83882	Shit, how ya doin'?
+83883	Thank you. Goddamn, kid.
+83884	Fuck! I'm almost out!
+83885	Nah, it's too fast, jus- slow down a little! Just had this truck serviced.
+83886	Aw, get fucked!
+83887	Put that thing away!
+83888	Here, don't miss!
+83889	Uh, I mean, what were we talkin' about?
+83890	Some fuckin' people...
+83891	Whoa! Not chill, slow the fuck down.
+83892	So what's up? You alright?
+83893	Can you stay on the goddamn road, please?
+83894	Hey! What's up? We're on a schedule here.
+83895	Argh! You motherfucker!
+83896	Can you pick it up? I'm aging over here!
+83897	Hey, little fuckin' help!
+83898	Fuckin' A, this is how you get around?
+83899	Hey! The hell you shooting at? Cut the shit.
+83900	Ah, different day, same shit.
+83901	Finish that and let's get on with it.
+83902	Shit, man. That was close.
+83903	That's it, pick it up some more. C'mon.
+83904	Shit, fall back!
+83905	You trying to get us killed waving that thing around?
+83906	Shit, I'm hit!
+83907	Ah... This ain't fuckin' good...
+83908	The hell did you just say?
+83909	C'mon, move! We tryin' to get there today.
+83910	Yeah, no more right now. We're done.
+83911	Motherfucker, that hurts!
+83912	Stick around if you want but I'm off the clock.
+83913	Ah, stoppin' for the essentials I see.
+83914	Shit, they on us!
+83915	Wait, the fuck?
+83916	Do me a favor, crack the window.
+83917	Here, I gotcha!
+83918	Jesus fuckin' Christ!
+83919	I ain't got the slightest clue.
+83920	Wrong way, Jason! The hell are ya doin'?
+83921	Okay, okay. A little too much gas there.
+83922	Yeah. Yeah that'll work.
+83923	That's comin' outta your paycheck, kid!
+83924	Hey, how 'bout we get the radio goin'?
+83925	Something up? This ain't no time for a pitstop.
+83926	Look, man, you got the cops on us?
+83927	Goddamn cops! We don't need this shit right now!
+83928	You wanna play with the boys?
+83929	You're drivin' like an idiot.
+83930	Ugh! You damn bitch!
+83931	Mm! Motherfucker!
+83932	Yeah, 'scuse us.
+83933	Argh! The last thing we need right now are the fuckin' cops.
+83934	The fuck they do?
+83935	No! Not chill, man! Not chill! I'm outta here, man!
+83936	Be seeing ya.
+83937	Ah, you know how it goes.
+83938	Pick up the speed. Pete can't circle forever.
+83939	Oh fuck! Bail, man! Bail!
+83940	I ain't doin' so good over here...
+83941	That's it. I'm done. Stop the car.
+83942	Well, shit. Anyway.
+83943	Alright. They're off us.
+83944	Now you're finally getting it.
+83945	You know what, can you let me be in my own head for a bit?
+83946	Oh baby, you're a lifesaver!
+83947	~sl:0:3.14~Yeah, Lori wants to check out a strip club but I'm...~sl:0.05~I dunno, I'm all stripped out to be honest.
+83948	Couple a more drinks and I'll be on that stage doin' some karaoke.
+83949	Fuckin' take- Here!
+83950	I ain't feelin' too hot over here.
+83951	You need somethin'? We can hang out later.
+83952	Yeah maybe later, cowboy. I got things to do.
+83953	Eat this shit!
+83954	No, shit, get down!
+83955	Hey, where in the blue hell are you going?
+83956	You done? Can we go?
+83957	There we go, there we go!
+83958	Y'ello.
+83959	Thanks, thanks!
+83960	Fuckin' hang on!
+83961	The hell? Stop that! This a low-profile operation.
+83962	Tsk. The fuck was that?
+83963	We're going entirely the wrong way, Jason.
+83964	Ah! Fuck me!
+83965	Lose the damn cops! We were here to do something, now we're doing this.
+83966	C'mon, you gonna move or what?
+83967	Alright, you got your shit. Let's go.
+83968	Fuckin' A. You just like driving on anything, huh?
+83969	Hey, back up, back up, will ya? Fuck I look like?
+83970	Which way you going now? We gotta get there.
+83971	Watch the goddamn road!
+83972	Cover me, I'm reloading!
+83973	Go get that motherfucker!
+83974	You're fuckin' done now!
+83975	Hey. I wanna be here as much as you but we got shit to do.
+83976	Hey, you're off the clock, now. Get outta here.
+83977	You really know how to fuckin' piss me off!
+83978	I'm right behind ya!
+83979	Fuck me! Christ! You got a death wish?
+83980	Yo, whoa! What the fuck're you doin'? You're gonna mess up my hair, man.
+83981	~sl:0:5.51~You know what they need to serve here is some of them... carne asada fries, man.~sl:0~I had those out in Los Santos. Blew me away.
+83982	What's with the dilly dally? Put your foot on it. We gotta get there.
+83983	Lucia. How you doin'?
+83984	I need some damn back up!
+83985	You gonna get it!
+83986	Come on, man. Give it some gas.
+83987	What the hell were you saying?
+83988	Whoa- whoa- whoa! Slow down! You always drive so crazy?
+83989	What? Am I supposed to sit in your fuckin' lap? C'mon.
+83990	Fuckin' asshole!
+83991	Gimme some time y'all. Maybe later.
+83992	Lose the damn cops!
+83993	Okay. It's go time.
+83994	How, how 'bout the radio? I got to ruminate.
+83995	Fuck, I could use a pick me up.
+83996	C'mon, now. Do this shit on your own time.
+83997	C'mon, Doris, put your foot down. Let's move.
+83998	Hm. Alright.
+83999	What, are you blind?
+84000	Nice, all good.
+84001	Eat my lead, boy!
+84002	'Ey. Will you give me some goddamn space?
+84003	These guys are gonna be waiting on me, Jason. Don't embarrass me.
+84004	Hey, we got a problem?
+84005	Pfft. Bullshit.
+84006	~sl:0:2.94~Ay, whoa, whoa, whoa! What the fuck are you doin'?~sl:0.3~Don't do anything dumb with me in the car...
+84007	Hey! I said stop the fuckin' car!
+84008	You know you're goin' the wrong way, right?
+84009	Why you inching along, let's move!
+84010	Now that's how you shoot!
+84011	Hola!
+84012	C'mon... get us back on track. We don't even know if Cal's figured out where Arnold is yet.
+84013	Oh, I'll kill you!
+84014	That's it! That's it, Lucia!
+84015	Goddamn it, the fuck is goin' on?
+84016	They're armored up!
+84017	Yeah, yeah. Very funny. Very funny. Let me the fuck in.
+84018	Shit never gets old.
+84019	Okay, okay, that's enough. No bueno.
+84020	You get all hostile like that they'll think we're here for war.
+84021	The cops? You fuckin' kiddin' me, man?
+84022	You can hang around if you want. This is my chill time.
+84023	'Ey, can we help you?
+84024	Hey! Quit horsing around.
+84025	Am... I losin' it, or are we goin' the wrong way?
+84026	Tch, little shit has no idea...
+84027	'Ey! Do your dumb shit without me. Put that away.
+84028	I think we lost 'em!
+84029	God, when it rains, it pours.
+84030	You like that, sister?
+84031	~sl:0.54~Got that son of a bitch!
+84032	Sorry guys, can't right now.
+84033	Light those suckers up, Jay!
+84034	Ah, you... you better get it together.
+84035	~sl:0:3.78~I always say Vice City's got the best views in the world.~sl:0~Even better if you got a couple of million dollars lyin' around.
+84036	Now, where you think you're going? This ain't the way.
+84037	AH! Fuck! Someone! Help! Help me, goddamn it!
+84038	Hey! You tryin' to draw attention to us or what?
+84039	Jesus, you fittin' to get us killed?
+84040	The cops are gonna be on our fuckin' asses.
+84041	~sl:0:0.81~Man...~sl:0.84~Take a fuckin' hike.
+84042	Wrong way! Flip this bitch.
+84043	If we die out here, I'm gonna be pissed!
+84044	Oh, Christ, you gonna pay for that?
+84045	Fuck, where'd they go?
+84046	Well, alright then.
+84047	C'mon, not gonna drive myself there!
+84048	Why don't you say that again?
+84049	Okay, we gotta get this shit over with.
+84050	Really? Really, you wanna make this a problem?
+84051	You know who you're fuckin' with?
+84052	Goddamn it, will you stop screwin' around?
+84053	Here, you- You look a little beat up.
+84054	Wrong guy, asshole.
+84055	C'mon, eh.
+84056	Jesus, put that away.
+84057	~sl:0.37~Watch your head!
+84058	Let's go. Let's go.
+84059	Put the phone down! What the hell are you thinkin'?
+84060	~sl:0:3.34~Yeah, we gotta check out that KOD fight on pay per view, man.~sl:0:2.38~I-I-I got money on uh...~sl:0.28~Oh what the fuck's his name? One of 'em.
+84061	Okay, let's lay off the radio for a bit.
+84062	Okay. Whatever.
+84063	De nada.
+84064	Shit's nasty.
+84065	The hell are you callin' me for?
+84066	Now we gotta deal with this shit and the Kingfishers too?
+84067	This ain't a shortcut kid, turn around!
+84068	Let's see how this fuckin' goes.
+84069	Alright uh... where was I?
+84070	Hey, hey! Slow down!
+84071	Would you just turn around. You're headin' the wrong way.
+84072	Huh. Okay then.
+84073	~sl:0:1~Huh, wha-~sl:0.37~The hell was I...
+84074	Fuck, there's more of 'em!
+84075	If you're thinking of calling Donnie, don't bother.
+84076	Alright, let's speed this up, grandma.
+84077	~sl:0:2.25~Hey. You broken?~sl:0.08~Let's get this road on the show!
+84078	Fuck it! I'm outta here! I'd rather walk.
+84079	We're done here. Come on.
+84080	Fuck are you doin'?
+84081	Fuckin'... fuckin' son of a... son of a bitch...
+84082	Okay. Ridin' in style today.
+84083	Don't you got stuff to do?
+84084	Jason, what's goin' on?
+84085	What? The hell are you doin'? Where the fuck are we?
+84086	Fuck, that- that's a dent right there!
+84087	Jay, pay attention.
+84088	You are fucked!
+84089	Don't even sweat it.
+84090	It's kicking off!
+84091	You don't wanna do this, trust me!
+84092	Would you stop fuckin' around and let me in?
+84093	Tsk, will you watch it?
+84094	God, I should've put on some sunscreen today. Lori's gonna kill me...
+84095	You wanna get behind the wheel, fucker?
+84096	You don't need any more fuckin' clothes. Let's go
+84097	C'mon now.
+84098	Well, we made it in one piece. Look at that.
+84099	Oh for Christ's sake, do you know where you're goin'?
+84100	It's all over for you, fucker!
+84101	Slow up! You're fittin' to kill us!
+84102	The hell are you waitin' for? Keep drivin'.
+84103	That's the wrong way.
+84104	Tsk, one sec, hang on.
+84105	Dammit, I'm sending you a bill for that.
+84106	Go on, tap out.
+84107	Shit, help me out!
+84108	Okay, man. Now what?
+84109	Alright, let's move.

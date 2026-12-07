@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0012 | 350 dong | id 208115-208465
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0012_ban_dich.tsv
+# --- nhom 0x1472fb5e40dbc642 ---
+208115	I swear to God, I will fight you again.
+208116	Why are you bothering me?
+208117	Oh! I am texting with girls on this!
+208118	Do not do this, habibi!
+208119	Stop, stop, stop!
+208120	Idiot! I fight with MMA champions.
+208121	Ridiculous. My girlfriends keep me young.
+208122	You are afraid now! Good! I am done.
+208123	Why are you scared to talk now?
+208124	I must go. I have reservation with spa.
+208125	Join me at nightclub, habibi.
+208126	You do not know me.
+208127	Ay! You are making big mistake, my friend.
+208128	Yes, it's okay!
+208129	Why are you so close?
+# --- nhom 0x03a7c15aa9adcd9d ---
+208130	Charles escaped
+208131	Approach ~o~Charles~s~
+208132	Search the building for Charles
+208133	Find out where Charles is
+208134	Bribe ($20)
+208135	Search Charles' ~o~body~s~
+208136	Go to Charles' ~o~apartment~s~
+208137	Body
+208138	Return to the ~o~homeless camp~s~
+208139	Intimidate
+208141	Return to the ~o~apartment complex~s~
+208142	Go to the ~o~camp~s~ in La Perle
+208143	Search
+208144	Chase after ~o~Charles~s~
+# --- nhom 0xf1bbf6b2dc9c5712 ---
+208145	Yeah, don't make me get my belt out!
+208146	'Ey, if you gon' do somethin' you betta make it quick.
+208147	Yeah, show 'em how we get it down out here.
+208148	You 'on't wan play this game, I can tell ya that right now.
+208149	You can't be doin' that!
+208150	You 'bout'a have a tire on yo' face you keep playin'!
+208151	'Ey, we just gon' get up outta here, alright?
+208152	What's that gon' do? Tsh.
+208153	Yeah, now what'chu gon' do?
+208154	You betta get right wit' God 'fore you step to me.
+208155	In Creole: Thought you could mess wit' me!
+208156	Oh goddamn, you just broke my fuckin' nose! You got brass knuckles or some shit what the hell?
+208157	Tsh. You ain't nothin' no way.
+208158	What'chu still doin' here? Get'cho ass on!
+208159	Hol' up now.
+208160	'Ey, who you tellin'...
+208161	Ho-hol 'up... what'chu, what'chu want? I know you see me talkin'...
+208162	In Creole: Yeah, yeah.
+208163	Turn yo' ass around and stop starin' at me.
+208164	'Ey, don't be comin' back around here!
+208165	Yeah, go on now!
+208166	'Ey, you right about that.
+208167	Oh! Goddamnit!
+208168	Get'cho knucklehead ass out the way!
+208169	That ain't how this 'bout to play out!
+208170	You 'on't know who you dealin' wit, do you?
+208171	You need to let them drugs go, y'heard?
+208172	You gotta let me go...
+208173	Nah, we done wit' this shit. In Creole: That's it.
+208174	Nah, girl, I'mma let you go on back to whatever gutter you came from.
+208175	Oh, you ain't sayin' nothin' now, huh? Yeah, that's exactly how it be.
+208176	In Creole: I'mma tear you up!
+208177	You know what? You gon' learn one day... watch...
+208178	'Ey, look, I'mma do you a favor, and get outta here.
+208179	I'on't think you want no bullet holes in yo' ass now do you?
+208180	Nah, don't freeze up now!
+208181	Go on! And don't let me catch you 'round here again!
+208182	Tsh. Got me messin' wit these clown-ass mo'fuckers, go on 'head.
+208183	We done wit this, let's go!
+208184	'Ey, stop all that shit!
+208185	Tsh... you know what, I ain't goin' to jail again... 'specially not over you...
+208186	You ain't shit... you ain't neva gon' be shit!
+208187	Keep on actin' like you can't hear me! See what's gon' happen!
+208188	The fuck you gon' do now!
+208189	What we doin'!
+208190	In Creole: It's no problem.
+208191	We 'on't, we 'on't, look, look, look, get on up outta here.
+208192	In Creole: My friend! You all over the place, ain'tchu?
+208193	'Ey, man, don't tell me you got some female out here gettin' yo' head all messed up.
+208194	In Creole: Go!
+208195	Yeah... mmhmm.
+208196	Get'cho ass down, ain't nobody playin' wit'chu!
+208197	I'll take yo' ass up and down this block... don't play wit' me.
+208198	Put that back where you had it...
+208199	'Ey that's the... last thing you wanna do!
+208200	I ain't playin' wit'cho stupid ass no more.
+208201	Yeah we puttin' on a show now! Uh-huh!
+208202	Alright, now, wit'cho pretty self.
+208203	Psh... nah I ain't even carryin' on wit'chu...
+208204	In Creole: Smelly pussy...
+208205	Yeah, you know what, keep that mouth shut.
+208206	'Ey, 'ey, let the man breathe, damn!
+208207	'Scu me real quick.
+208208	You can run ya mouth all you want. You ain't gon' try me doe is you. Mmhmm.
+208209	What's goin' on.
+208210	'Ey! Don't keep me waitin' now!
+208211	Tsh. Yeah, alright.
+208212	Ey hol' up, wait a min... what'chu say?
+208213	'Ey, who you tellin'?
+208214	Yeah alright... let this been back in the day, you be lucky you still had teeth in yo' mouth.
+208215	Uh... yeah, yeah...
+208216	Ey, 'scuse us, we just passin' through.
+208217	Get on now! Go!
+208218	Now, I know you ain't just gon' sit here all day!
+208219	Fuck yo' bum-ass!
+208220	'Ey, no the hell you won't.
+208221	This ain't even happen, alright? So just go.
+208222	'Ey, we ain't the ones, cause you gon' get dealt wit'.
+208223	In Creole: Am I trippin'? I could'a sworn...
+208224	Yo' mouth movin' but them hands ain't! Wassup?
+208225	Yeah, wassup!
+208226	Next time there ain't gon' be no next time!
+208227	I'on't got time for this...
+208228	Oh, now you can't do nothin'?
+208229	I'm gettin' up outta here.
+208230	'Ey, you 'bout to get on my last nerve you keep followin' me!
+208231	Yes indeed.
+208232	Who da hell?
+208233	'Ey, when I'm talkin' you listen.
+208234	'Ey, hello? We need a couple officers over here.
+208235	In Creole: Fuck you, then!
+208236	In Creole: Wow, man...
+208237	Cops gon' set you straight. Just you wait.
+208238	Don't even trip. I'mma let'chu handle that.
+208239	I'm through wit' this mess.
+208240	In Creole: You scared?
+208241	I said I'm done! Don't make me say it again!
+208242	Hol' up, you said somethin'?
+208243	Oh, I know I don't see you out here runnin'!
+208244	Y'all gon' have to stop wit all that!
+208245	'Ey, what's wrong with you, boy?
+208246	'Ey, don't touch me.
+208247	Ey, just keep it movin', alright?
+208248	Wha... What'chu doin' 'round this way?
+208249	Go somewhere wit' all that.
+208250	This 'bout to be a situation, you don't stop...
+208251	'Ey, baby.
+208252	Alright, alright, that was funny, I'll give you that one.
+208253	Come on, get up out there, talk to me right here.
+208254	Tsh! Yeah, just like I thought, you ain't 'bout nothin'.
+208255	In Creole: Fuck your mother!
+208256	Don't be all scared now! Get'cho ass out!
+208257	What'chu hangin' around us for?
+208258	Yeah, you know what, just sit there and shut'cho ass up, you doin' us all a goddamn favor.
+208259	'Ey, we see you alright? Stop playin'.
+208260	Oh, you motherfuckin'... oh, fuck!
+208261	You in some shit right now, I'mma tell you that much.
+208262	You gon' land yo' ass on a T-shirt in a minute.
+208263	We don't know nothin' so get on outta here.
+208264	Nah don't get all quiet wit me now, come on.
+208265	Yo... don't fuck wit' me now...
+208266	In Creole: Yeah, I'm right here wit' it.
+208267	'Ey, go on now! Ain't nobody messin' wit'chu.
+208268	'Ey, how you doin'.
+208269	I'll call them cops up so damn quick yo' damn head gon' spin, don't play wit' me.
+208270	'Ey, well you take it easy, alright?
+208271	Why the hell you keep comin' back?
+208272	In Creole: Nah see that's one a them zombies, let's go.
+208273	Yeah, so what?
+208274	Y'all get into a fight? Shoot, guess we know who won...
+208275	Ah! Them cops gon' light'cho ass up!
+208276	She ain't even do nothin', so why you trippin' like that!
+208277	In Creole: Oh shit!
+208278	In Creole: The hell is goin' on?
+208279	Let's go, get out!
+208280	Tsh. I ain't even gon' waste my time wit'chu no more...
+208281	We 'on't got time for all that.
+208282	'Ey, you lucky I got my tools at home.
+208283	Get'cho ass out the way!
+208284	Get'cho silly ass off my car!
+208285	Fuck you! And ya mama!
+208286	You can keep followin' me but you ain't gon' like what happens.
+208287	You sure know how to run that damn mouth, don'tchu? That ain't gon' getchu far fuckin' wit me...
+208288	'Ey, I don't like you all around me like that. Go on somewhere.
+208289	Nah, I got some pussy waitin' on me.
+208290	'Ey, who the fuck is you?
+208291	I hope you waitin' around like that for a reason.
+208292	Get out 'fore I snatch you out this, motherfucker!
+208293	You better watch who the fuck you talkin' to!
+208294	Ah, shit, don't be out here sucker punchin' that ain't no fair fight!
+208295	What I tell you! You should'a known better...
+208296	In Creole: Aww, Lord... shit...
+208297	Oh alright!
+208298	'Ey, I ain't tryna sit here all day, I got people waitin' on me.
+208299	What'chu waitin' for!
+208300	Now look what'chu done did.
+208301	You lucky I ain't call my people up!
+208302	That's what'chu on?
+208303	You too damn close!
+208304	Shit. You goin' through it, ain'tchu?
+208305	The fuck you finna do!
+208306	'Ey, 'ey, 'ey, 'ey, 'ey... 'ey! Don't even do that!
+208307	'Ey, 'ey! The hell you think you doin' up in here?
+208308	What kinda man you think you is. You ain't even worth my damn time.
+208309	When you gon' leave us the hell alone?
+208310	What'chu want, since you lookin' so hard?
+208311	I'on't even wan' look at'chu no more, yo' sorry-ass...
+208312	Get from off'a me!
+208313	It's like that?
+208314	'Preciate that...
+208315	In Creole: Fuck your mother.
+208316	I said don't be touchin' on me like that!
+208317	Say it so I can hear you now, speak up.
+208318	I'll drop yo' ass right here! Then what!
+208319	Get up off me!
+208320	In Creole: What's that noise?
+208321	In Creole: 'Ey, fuck you!
+208322	'Ey, I know one thing, you ain't gon' keep followin' me.
+208323	'Ey, you alright?
+208324	You know you ain't s'posed to be up there!
+208325	'Ey, 'ey, 'ey, I'on't play that 'round here, wassup?
+208326	In Creole: Shut your mouth! Tired a' all that damn talkin'!
+208327	Better stop playin'...
+208328	'Ey, 'ey! What'chu doin'?
+208329	Don't even trip baby, lemme get this.
+208330	Nah, you ain't gon' get me!
+208331	In Creole: Nah, what's goin' on over there?
+208332	Why I gotta be the one to deal wit' this, man...
+208333	I ain't even playin' wit'chu!
+208334	Get it goin'! Let's go!
+208335	That lil' BB gun you got ain't gon' do shit...
+208336	Calm yo' happy ass down... what's wrong wit'chu?
+208337	Let's do it! You or me, wassup?
+208338	That ain't gon' happen.
+208339	Think you so big and bad, show me, then!
+208340	Fuck up outta here!
+208341	Ey hol' on, now!
+208342	Make my fuckin' day!
+208343	I'm bout'a tear yo' shit up you don't move!
+208344	What'chu out here actin' like a damn fool?
+208345	Got, damn...
+208346	In Creole: You just a lil' pussy, anyway.
+208347	Yeah, you stay right there!
+208348	Who you lookin' at?
+208349	Hol' on... what'chu need?
+208350	In Creole: Uh-uh, sweetheart, you ain't gon' get no man actin' like that.
+208351	Don't make me light'chu up. I'll put a hole in you quick.
+208352	You gon' have to get back.
+208353	Wit'cho non-drivin' ass!
+208354	Nah, this light work for a player like me.
+208355	What'chu doin' back here wit'cho simple self.
+208356	'Ey, come on wit' all that.
+208357	You think I'm s'posed to be scared a you? Chillin' 'round here like that?
+208358	Wai'minute is you on somethin'?
+208359	'Ey, big dawg.
+208360	What'cho nosy ass want?
+208361	'Ey, you 'on't gotta tell me!
+208362	I ain't gon' turn down no help... do ya thing.
+208363	Hit me. Do it! Wassup?
+208364	You gon' come across the wrong one you keep playin'...
+208365	'Ey, help me out real quick! Mo'fucker ridin' me like a damn rodeo...
+208366	You 'bout to make me call the cops on yo' ass!
+208367	The fuck is you doin'?
+208368	This 'bout the dumbest thing you could do.
+208369	I 'preciate that.
+208370	Come on, we try'na see what you can do.
+208371	I ain't runnin' no more... what'chu want...
+208372	We need to get up outta here anyway...
+208373	'Ey, man, sit this one out.
+208374	'Ey, you wan' get into wit us that ain't no problem.
+208375	The hell goin' on wit'chu man?
+208376	'Ey, I gotta get through.
+208377	We 'on't even gotta waste our time here no more.
+208378	It's 'bout to be me and you!
+208379	Don't come lookin' for trouble 'cause you gone find it, y'heard?
+208380	You know what!
+208381	Oh, we doin' this, I can tell...
+208382	Who da hell let'cho ass get behind the wheel!
+208383	Don'tchu even try it.
+208384	'Ey! Stop! Stop!
+208385	If you don't get up out my face wit' that! The fuck you tal'bout!
+208386	Don't make me say it again!
+208387	Why you steppin' to me like that girl?
+208388	'Ey, trust me... you might as well just go on somewhere else.
+208389	Keep playin', just keep playin'...
+208390	You 'on't even know me!
+208391	You can't touch me... you know how much I'm worth?
+208392	You ain't hear what I just said?
+208393	Yeah I'mma let you go this time... lucky we ain't back in the day, I woulda put them hands on you quick.
+208394	In Creole: What I tell you 'bout them damn crackheads?
+208395	'Ey, I ain't just talkin' for my health.
+208396	'Ey, look at this one... out here just fiendin'...
+208397	'Ey sweetheart...
+208398	Oh, oh, oh, hol' on, hol on'... who the fuck you talkin' to?
+208399	'Ey, do we got some kinda problem here?
+208400	If you don't leave me the hell alone!
+208401	I ain't gon' tell you again! Get off!
+208402	Wassup, I'll put'chu on a nice T-shirt and hang that shit up in my closet...
+208403	Nah... I ain't wastin' another damn second wit'chu.
+208404	You ain't cut out for all this, anybody can see that... how 'bout you just go on home...
+208405	See, nah, lemme get in here for you get hurt.
+208406	'Ey, don't think you all that now 'cause you got lucky!
+208407	Don'tchu do it... 'cause I'll let freedom ring up in this bitch... yeah we all gon' get a history lesson today...
+208408	'Ey, 'ey, 'ey, ey, what the hell you doin'?
+208409	'Ey, I'm out, alright?
+208410	You betta go somewhere 'fore you get hurt!
+208411	How I'm s'posed to pick up bitches wit' my shit lookin' like this?
+208412	You got damn...
+208413	You ain't shit.
+208414	Aww hell nah... you better tell me what you just said.
+208415	Yeah, lemme just get up outta here...
+208416	'Ey, fuck all this!
+208417	Nah, I'mma show you how we get it down out here!
+208418	We ain't got nothin' but time and space, come on!
+208419	Shoot, I 'on't even know my damn self...
+208420	I told you don't play wit' me!
+208421	You need to tell me what the fuck is wrong wit'chu.
+208422	You can get the hell on outta here if you just gon' piss me off.
+208423	Oh! To hell wit' this!
+208424	Fuck you! In Creole: Shut your mouth!
+208425	Nah, you ain't gon' play me like that. I'm done wit' all this.
+208426	Pfft... I don't know you.
+208427	Alright! Alright, cool!!
+208428	See... ooh, you know what that's exactly why I don't be playin' witchall out here... got me fucked up...
+208429	Try it! Let's go!
+208430	What'chu chasin' me for!
+208431	You see me! I ain't goin' nowhere!
+208432	'Ey look I'm done! We'on't even gotta do all this!
+208433	Uh, where I know you from?
+208434	I'm right here! Wassup!
+208435	'Ey, you hurt?
+208436	Yeah, get'cho ass on!
+208437	'Ey, get off!
+208438	You gon' have to get from behind me, I'on't play that.
+208439	C'mere, lemme talk to you real quick.
+208440	Hey! You betta pick that up!
+208441	Nah, somethin' ain't right wit'chu... you can have all that.
+208442	Takin' it one day at a time, baby.
+208443	Alright, hol' up wait, wait, wait, that's... hey.
+208444	'Ey, cut that out!
+208445	Now look what'chu done did!
+208446	You ain't just do that! Ain't no way!
+208447	'Ey, we done wit'chu! So just go!
+208448	In Creole: Look at this pile of shit.
+208449	Tshh... a'ight.
+208450	In Creole: What's up?
+208451	I ain't stickin' around for this bullshit!
+208452	Yeah, you ain't ready for that, was you?
+208453	'Ey! Mo'fucker stole my shit!
+208454	You got 'bout five seconds to get the fuck out the way!
+208455	'Ey, I think the fuck you won't!
+208456	What's goin' on wit'cha man.
+# --- nhom 0x0be6c8a39b41f7aa ---
+208457	I like when they give me shit.
+208458	In Spanish: Look where you're going, idiot!
+208459	You all need to be somewhere else. Soon.
+208460	You! Out! Let's go!
+208461	In Spanish: Don't get mixed up in men's business.
+208462	I don't think you have a reason to be here, friend...
+208463	In Spanish: Call out if you find her!
+208464	Okay! Okay! I'm done!
+208465	We won't forget you...

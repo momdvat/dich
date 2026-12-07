@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0175 | 350 dong | id 59290-59640
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0175_ban_dich.tsv
+# --- nhom 0x654e891ac94f1663 ---
+59290	Wait... you're annoyed that I like your dog?
+59291	Can't hide forever.
+59292	Maybe we could find something for Bret?
+59293	Hey, you from around here? I heard someone was making Kitty Litter in this neighborhood...
+59294	Yeah we got enough goin' on...
+59295	Nice to catch our breath for a minute, huh?
+59296	Fuck. Already?
+59297	Have a nice day!
+59298	What the hell was that about?
+59299	Yo they're in cover!
+59300	If this dude spits on me, I swear to God...
+59301	Hey, is that smoke? That smells nasty... You know where it's coming from?
+59302	That bed looks so good right now...
+59303	You guys come in pairs?
+59304	It's okay, I'm cool.
+59305	Okay, I'll take that.
+59306	Know what would fix this? Getting mugged.
+59307	Whatever. Forget it.
+59308	Good luck!
+59309	What are you fuckin' panic eating?
+59310	Sorry, I can't believe I'm talking about the weather.
+59311	Yo, you do that shit on your own time.
+59312	Take out the boat!
+59313	You're not goin' anywhere, girl.
+59314	Let's move, now!
+59315	Just walk away, okay?
+59316	Beach day!
+59317	Okay, my bad...
+59318	Oh I didn't know I was on camera.
+59319	Anyway. How about I rob you?
+59320	Shit, okay, we're good.
+59321	Relax, it isn't broken
+59322	We got 'em, don't stop!
+59323	This is nice...
+59324	Alright, relax...learn to take a joke.
+59325	Watch it, watch it!
+59326	I knew it. Smoking does make you look cool, huh?
+59327	Come on then bitch!
+59328	Jay, I really think something died in the fridge.
+59329	Shit they brought dogs!
+59330	Dude, no offense, you gotta work on your opener.
+59331	Nah you're right you're right, let's go.
+59332	Eh, I've seen better.
+59333	Oh my God... Ow...
+59334	Hey, you guys!
+59335	Alright, now we go see Boobie.
+59336	You just made things so much worse.
+59337	You just gonna take it?
+59338	I bet you think you got style, too.
+59339	But we're having so much fun!
+59340	Let's hit the Pay 'n' Spray. The cops are looking for us...
+59341	Yeah, had a good time.
+59342	Okay, get those registers open! I want cash! Money!
+59343	I think we should split up, mess with the cops, right?
+59344	I don't know. Might hit the beach instead.
+59345	Hey! C'mere!
+59346	That podcast gonna teach you how to dress?
+59348	Chill...
+59349	C'mon, this tune is lit!
+59350	Perfect timing! Come on!
+59351	Let's go let's go, hand over the cash!
+59352	Why don't you both go do something else?
+59353	Bitch. Please.
+59354	Pass. Thanks.
+59355	You guys are that couple, huh?
+59356	Just gotta get through it!
+59357	Boy, you are rockin' that birthday suit.
+59358	It's me.
+59359	That was a lot, man.
+59360	How 'bout we hit that to-do list, babe?
+59361	'Sup? Demon dog.
+59362	I'd say get out of Hamlet, but I think it's too late.
+59363	Head's up, there's more!
+59364	Two for the first nine holes please.
+59365	Drawers open! Now! Move your asses!
+59366	Open? Thank you.
+59367	I need this, get out.
+59368	Nuh-uh, fuck you!
+59369	Hey, hey, chill.
+59370	Don't come near me, okay?
+59371	Nope. Nope, nope, nope.
+59372	What ya feelin'?
+59373	Yo, if you don't get that the fuck out of my face...
+59374	Yeah, well I got places to be!
+59375	Hey, we haven't grabbed a drink in a while.
+59376	So are you like the hoochie in the saloon or something?
+59377	I'll do whatever the fuck I want.
+59378	Hi sorry I don't like you.
+59379	Oh girl you are ready.
+59380	See ya. Don't throw any ragers in here without me.
+59381	Lil' bitch...
+59382	Boy, you better wake up out here!
+59383	Aha, beat you!
+59384	Okay! You wanna see what this can do?
+59385	Stay back! I'll do it!
+59386	Oh, I'm so sorry, officer.
+59387	Babe, I'm a little fucked up.
+59388	Huh? What's she want?
+59389	Gators, man... This is their house.
+59390	Oh, oh, oh!
+59391	Cool! Hope you fucking crash!
+59392	So that's it? You're done? Pathetic.
+59393	Oh please, you think I care about your man?
+59394	Hey. Least they get free food, right?
+59395	Smartest shit you've done so far.
+59396	Jay! Faster!
+59397	Yo looking for me!
+59398	I'm gonna make this simple: Money! Now!
+59399	Oh go fucking cry about it.
+59400	Don't fuckin' touch him.
+59401	Should've took a car, bitch!
+59402	And fuck you.
+59403	You should be happy that I'm happy.
+59404	Jay, for real, this is the wrong way...
+59405	Oh yeah? Then what?
+59406	Alright, stay chill.
+59407	Intriguing...
+59408	Hey, stop a sec!
+59409	Eh. I'm good.
+59410	Dock this thing!
+59411	Hey, look at that he thought twice...
+59412	Sorry! You just remind me of my really annoying tia...
+59413	Ew... oh wow.
+59414	I don't know... two hundred dollars?
+59415	Where the fuck did you come from?
+59416	Relax, could've been worse! For you!
+59417	Nah, I can't deal with that tomorrow.
+59418	What's the fuckin' code?
+59419	Get the fuck off me.
+59420	Oh, I'm right behind you.
+59421	Sounds good, babe.
+59422	Hey, so can I use you for target practice?
+59423	Yeah, smart, they're not looking for this one.
+59424	And how'd that go?
+59425	Dude, this is definitely the wrong way.
+59426	Flashbangs!
+59427	Wow, you are a real waste of skin, aren't you?
+59428	Cops are looking for this ride...
+59429	This breeze though!
+59430	Makes sense you're dancing in this shithole.
+59431	Officer, chill!
+59432	Yo, you know how stupid you all look?
+59433	Okay, bitch...
+59434	See? Now you get to live.
+59435	Hey relax, just passing through.
+59436	I got another bullet right here!
+59437	If you're gonna wear that, at least be at a beach.
+59438	Dude. Don't take it so seriously.
+59439	Can we eat? I'm starving.
+59440	Yeah I need this bike.
+59441	Oh you want some of this?!
+59442	We got more coming in!
+59443	Some sloppy shit right there.
+59444	Hoo... goddamn.
+59445	Okay. Whatever you gotta do, babe.
+59446	Whoa, whoa, you're not serious, right?
+59447	I don't even know what the fuck that was.
+59448	Oh... shit.
+59449	Out of sight, out of mind...
+59450	Uh, are you gonna change, or....
+59451	Oh well... let's get into it then...
+59452	You gonna mind your own business now?
+59453	Hey man, you know anybody with Kitty Litter around here?
+59454	I'm just gonna... yup.
+59455	Try that again, bitch!
+59456	Yeah, okay! Hit me up.
+59457	That's all you had to say, I'm gone.
+59458	Yeah, you smell like shit.
+59459	Oh this is crazy...
+59460	Look what I got...
+59461	Hey, girl! Fuck off.
+59462	Ooh you're so fuckin' hot.
+59463	There's more pullin' up!
+59464	Wow. You guys are so loyal.
+59465	Bitch, don't you dare.
+59466	Don't even start, Jay.
+59467	Hell yeah, I got FOMO.
+59468	Hey, put it back!
+59469	Want me to bring anything?
+59470	Oh come on, don't be like that!
+59471	Jay, we got the whole force outside!
+59472	Yes, babe, yes!
+59473	Okay. Someone hit the jewelry store.
+59474	Ugh look. Cops...
+59475	Just go then if you're going.
+59476	For real, I'm getting kinda pervy vibe off of you.
+59477	Really? Cops right now?
+59478	Hey, morning person.
+59479	Like it?
+59480	Not helping him, girl.
+59481	And don't try to be somebody!
+59482	Goin' out tonight?
+59483	We don't have time for the scenic route, Jay. Other way.
+59484	Yo, you in here?
+59485	Fuck yeah, we did. See ya later?
+59486	Oh just give me your wallet, ya little bitch.
+59487	Mm, the rain smells so good.
+59488	Your body? Crazy.
+59489	Chill, it's not a race.
+59490	It'll be worth it in the end.
+59491	Don't make me shoot you.
+59492	Hi, papi.
+59493	Hey. Look at this.
+59494	Do yourself a favor and back down.
+59495	Yeah okay, let's get it done.
+59496	Oh shit! Think I found the code.
+59497	No way they're gonna hear us out...
+59498	You didn't like 'em anyway right?
+59499	Who let you in here?
+59500	Oh, holy shit!
+59501	Later bitches!
+59502	I'm not walkin', bro.
+59503	What. Wow.
+59504	It was an accident. Jesus.
+59505	Can we get two tickets? Just for the first half of the course.
+59506	You're a real one, babe, you can go.
+59507	Yeah, that was a joke.
+59508	No way. This is it?
+59509	Hey, guys, fuck you.
+59510	Alright, lock in bro. You know what a robbery is?
+59511	Give me a fucking second.
+59512	You might wanna put that away now.
+59513	'Kay, telling you right now, I don't know anything.
+59514	Rude-ass dog.
+59515	Oh so you think we're just gonna drop it?
+59516	I'm just messin' with you.
+59517	Okay, then... What were you talking about?
+59518	You see the vein in his head?
+59519	Aww, don't make him cry...
+59520	Fuck is that noise?
+59521	Aw, you gonna fix my sink?
+59522	Let's check out that spot Randy mentioned...
+59523	'Kay. Sorry.
+59524	Don't hate. I like it.
+59525	Guess there's no point thinking like that.
+59526	Are you done? 'Cause you two gotta go.
+59527	Swaggy...
+59528	Let's land up here.
+59529	Cut the shit, Jay! You're gonna get us caught.
+59530	Bet that smoke's taking the edge off.
+59531	That's right, mama, just brush it off.
+59532	Shit you're tall.
+59533	Oh we back!
+59534	Okay. Now I'm definitely going to follow you.
+59535	Okay, I'll do whatever.
+59536	My God, how much Kitty Litter are these fuckers making?
+59537	You know what'd be good right now? A ride.
+59538	Yeah, this shit is dicey.
+59539	What the fuck are you guys talking about?
+59540	I'm goin' for it!
+59541	They're all dead unless I get some cash right now!
+59542	You're good, I got you!
+59543	Did you get the shot?
+59544	What up, dummies?
+59545	Alright, now what?
+59546	Ugh, I feel like you gotta try to get that dirty.
+59547	How the fuck you pull him?
+59548	They got eyes on our ride...
+59549	My bad, have fun smokin meth.
+59550	Don't you assholes have somewhere to be?
+59551	You go.
+59552	I can't!
+59553	Bro, move!
+59554	All good, I got stuff to do. See you later!
+59555	Port Gellhorn born and bred, right?
+59556	It sounds like you wanna see it.
+59557	Hey, shit, I hadn't even fucked with you yet.
+59558	At least shit made some sense in there.
+59559	Don't worry, got you.
+59560	Yeah, bro! Fuck yeah!
+59561	Well damn, Jay!
+59562	Actually I'm good. Thanks.
+59563	Hey, you're a good story teller!
+59564	So... We goin' in?
+59565	~sl:0:2.45~Hey, the cops in this neighborhood have a description of us.~sl:0.16~Maybe we switch a few things?
+59566	You're just here to see some tits, aren't you?
+59567	Fucking cops! I got 'em!
+59568	Huh. Whole new Jay.
+59569	Hell yeah, live it up!
+59570	Oh come on! I'm just a goof, I swear!
+59571	Alright, alright, chill.
+59572	Girl, you need to take a breath.
+59573	My friend's got the same ones.
+59574	Yeah! Fuck your bike, bitch!
+59575	Later you guys.
+59576	Hey, not your problem, right?
+59577	They're still on us...
+59578	Night then, girl.
+59579	Wow, that's not very nice.
+59580	Mmm. Okay!
+59581	Alright, somebody's gotta do it to you. Gimme your shit.
+59582	You been waiting to bust that one out.
+59583	She's cute, better hope you don't go broke.
+59584	Ugh we left so much back there.
+59585	I wanna go here instead.
+59586	Great, yeah, well me fuckin' too.
+59587	Okay, no problem.
+59588	Didn't they recall that model for faulty brakes?
+59589	No problem, babe. Call me later.
+59590	Stick to street racing, fuckin' bitches.
+59591	Now pedal that stanky ass away!
+59592	Damn I missed your face.
+59593	How the fuck do you even cope with this noise?
+59594	Shit, is the battery dead?
+59595	Yeah, bitch.
+59596	I can see your split ends from here.
+59597	So FYI, it's on fire...
+59598	Whatever you're thinking, girl, don't.
+59599	Pfff. Man fuck these clouds right?
+59600	Fuck... The bag!
+59601	How have they not fired your ass?
+59602	She really thought she had you.
+59603	You think we're safe here?
+59604	Mm, don't be a hero, Jay. That was bad.
+59605	Uh, we got a car I don't know about?
+59606	Wow, where's the sense of humor?
+59607	Easy, Jay.
+59608	Hey, found a safe.
+59609	Long day I bet.
+59610	Know what, I'm a VIP type today.
+59611	Hey, maybe chill with the gun?
+59612	I could always just shoot you!
+59613	You wanna dance for us?
+59614	Just came to show some love.
+59615	Get on the floor, right now!
+59616	Sorryyyyy
+59617	Oh great. Capri cops...
+59618	Oh shit... you seeing this?
+59619	You sleeping?
+59620	Whoa, this was too easy.
+59621	Never mind, bye!
+59622	Yup, do your thing.
+59623	Do you want them to call the cops?
+59624	You mad, bro?
+59625	Mm... No thanks.
+59626	Guys we're all good now!
+59627	You were pissed.
+59628	Relax, okay? Relax.
+59629	So, that could've went better.
+59630	Ah, you know...
+59631	Life's short, Jay....
+59632	Okay, don't be mad.
+59633	Kinda need a weapon here.
+59634	Ugh, shut up.
+59635	Jay, they're comin' in!
+59636	Babe you, okay?
+59637	Don't stop for me, this is too good...
+59638	Feels good to chill for a sec...
+59639	Okay, fuck you!
+59640	What point do you think you're making?

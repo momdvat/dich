@@ -1,0 +1,282 @@
+# GTA6 VIET HOA | phan story_p0021 | 276 dong | id 8608-8884
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 276 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0021_ban_dich.tsv
+# --- nhom 0x8cad417feb9c883c ---
+8608	Grab some cover now!
+8609	They got out! We're gonna pay for that.
+8610	My foot's asleep, I got pins and needles.
+8611	Great, now get back to the vault.
+8612	Are we going out there?~n~~m~Can't stay here.
+8613	Is there a plan?
+8614	Moving!
+8615	Fuckin' burning through clips, here.
+8616	Real subtle, Jason.
+# --- nhom 0x091d8580972b00a1 ---
+8617	Hey, babe, I'm about to fuck some people up.
+8618	~sl:0:2.29~Yo. I'm seeing something interesting.~sl:0.38~You wanna come meet me, we'll can check it out together?
+8619	~sl:0:1.74~Nope, I ain't doing shit.~sl:0~I'm over in southside. Dropping you a pin right now.
+8620	Yeah, yeah. I'll be there in a sec.
+8621	Yo, Lu, you free to chill?
+8622	I see you, on my way.
+8623	Hey, I could use a little help with something, can you meet me?
+8624	~sl:0:3.59~Whew! Yeah, I'm good. Dropping you a pin.~sl:1.12:1.39~Motherfuckers!
+8625	Man friend? Yeah, okay. I'm in Stockyard, come pick me up.
+8626	Yeah, I'm free. I'm in Crosstown, come get me.
+8627	Hi, wanna hang out?
+8628	Hey, where you at? It's no fun out here on my own.
+8629	Hang tight, I'm on my way.
+8630	~sl:0:1.94~Hey, babe, we could use a break.~sl:0.18~You wanna have a little fun?
+8631	Hey, Lu, I'm out here all on my lonesome. Wanna meet up?
+8632	Jay, where you at? I got in some shit.
+8633	Sure, I'm down, I'll be right there.
+8634	Oh, hell yeah. Hold on, I'll come to you.
+8635	Hey, babe, where you at? Wanna hang out?
+8636	~sl:0:3.99~Hey, babe, I think I got us a fast money situation here.~sl:0.25~Could use some backup.
+8637	I'll grab a car.
+8638	Cool, just sit tight, I'm on my way.
+8639	Hey, this is Jason. Can't talk right now. Hit me back if you need something.
+8640	Yeah sure, hang on, I'll be right there.
+8641	Hey, babe, found us a little datey date... Come meet me?
+8642	Always. Come get me.
+8643	Hell yeah, I'm down. I'm at home. Come pick me up.
+8644	~sl:0:2.42~Hey, I may have ruffled a few feathers.~sl:0~You free to help a girl out?
+8645	Alright, I'm in Stockyard, come grab me.
+8646	I'll grab our ride.
+8647	Hey, babe, you busy? Where you at?
+8648	Yo, babe, I think I found something good here... Seems like easy money.
+8649	Hey, babe, where you at? You wanna hang?
+8650	Hey, Jay, what you getting into? Anything fun?
+8651	Hey, babe, wanna hang out?
+8652	Hey, lady, what you up to? Wanna do something?
+8653	~sl:1.09:1.93~Sounds like you had a head start.~sl:0.24~Hold on, meet me here. I'll drop a pin.
+8654	Yeah, alright. I'll start making my way.
+8655	Hey, dude, what you doing? Wanna chill?
+8656	Yo, where you at? I ain't doing jack shit right now.
+8657	Yeah, sit tight, I'm on my way.
+8658	Yo, Lu, I'm pulling up on some operation, you want in?
+8659	Now we're talking. I'll come to you.
+8660	Yo, I'm clear, you clear?
+8661	Let me guess, you're missing my ass?
+8662	Oh yeah, coming, heading to my ride now.
+8663	Hey what you doing? Wanna hang?
+8664	~sl:0:2.1~Uh, I think I'm in Hamlet?~sl:0.35~Near there, at least. I'll just share my location.
+8665	Okay. I'm in Crosstown, come get me.
+8666	Yo, what's up? You feel like getting into some trouble?
+8667	Say less, I'm on my way.
+8668	Where you at? We got stuff to do.
+8669	~sl:0:3.81~Lu... baby, where you at? Lets hang out.~sl:0.39~Come out, we're drinking.
+8670	Hey, babe, wanna kick it?
+8671	Aww. I'm just kicking it at the hotel, come pick me up.
+8672	Yo, what you getting into? You want some company?
+8673	Hey, mami, how 'bout you drop what you're doin' and come see me, huh?
+8674	Hey, babe, you wanna meet me? I'm kinda far away though.
+8675	Hey, come meet me? We got stuff to do.
+8676	Hey, Lu, where you at? You wanna hang out or something?
+8677	I got you, babe! I'm on my way.
+8678	I could chill out a little.
+8679	Hey, babe, I think I've found us a business opportunity.
+8680	Hey, Jay, where you at? Wanna get together?
+8681	Yeah sure, I'll send you where I'm at.
+8682	~sl:2.12~Since you put it like that. I'll be right over.
+8683	Drinks? Hell yeah. You read my mind.
+8684	Hey, what you got goin' on? Wanna meet?
+8685	Hey, what you doing? Wanna hang out?
+8686	Damn, you close? I need some back up.
+8687	~sl:0:1.55~Hey, Caminos.~sl:0.76:1.41~C'mon, we're getting drunk.
+8688	Hey! Yeah, I'm out in Ocean Beach. Come meet me.
+8689	~sl:0:2.68~Hey, Lu, how you doing? You doing good?~sl:0.62~I was just thinking about you.
+8690	Hey, how's it going? Wanna link up?
+8691	Hey. Come meet me? We should probably do that thing...
+8692	Hey, wanna kick it?
+8693	Hey, pretty lady. Where you at? I'll come pick you up.
+8694	Aw fuck, yeah, I'm close. On my way!
+8695	~sl:0:1~Hey, you wanna come meet me?~sl:0.38~Got something for us to check out.
+8696	Yo, babe. I lost them. You clear?
+8697	I'm down. Hold up, I'll come to you.
+8698	Ugh... what time is it?
+8699	Sure, I got hands. I'll come your way.
+8700	Oh shit yeah, the thing! Don't worry, I'm on my way.
+8701	If you're gonna call me papi, sure, why not?
+8702	Yeah, I could hang, come get me.
+8703	Hey, babe, you busy? Wanna hang out?
+8704	Yeah, all good, I shook 'em. I'll drop you a pin.
+8705	Oh hey, babe, I might have started some shit.
+8706	For sure. On my way.
+8707	Lu, where you at? I'm in some shit out here.
+8708	Yeah, I'm down. I'm around Hamlet. Come grab me.
+8709	Yo, babe. Wanna help us make some money?
+8710	Yo, what you doing? Wanna hang?
+8711	Here, I'll send you my location.
+8712	I'll drop my pin.
+8713	Uh, yeah. I'm down. Swing by, pick me up.
+8714	Hey, papi, how 'bout you get off your lazy ass and come meet me.
+8715	I'm there, baby.
+8716	Oh I'm down. I'm coming to you.
+8717	Yeah, come pick me up. I'm back at our spot.
+8718	Yo, let's do something. Where you at? I'll come get ya.
+8719	~sl:0:2.1~Nah, I'm just at the motel.~sl:0.35~Come grab me, we'll find something.
+8720	Sure, swing by our place, I'll come out and meet ya.
+8721	Hey, Lu, what's going on? Wanna meet up?
+8722	Hey, you free? I could use a hand with something...
+8723	Yo, can you come meet me? We got some shit we gotta do.
+8724	Yeah, I'm down, coming to you.
+8725	Hell yeah. Sit tight, I'll come to you.
+8726	~sl:0.75:3.31~Yo, babe, I've kind of got an escalating problem out here.~sl:0~You nearby?
+8727	I woke you up?
+8728	Oh, yeah? I'll come to you.
+8729	You got it, be there in a sec!
+8730	Hey, babe, wanna do something?
+8731	Hey, babe, what you doing? You busy?
+8732	Yeah, I'm down. Come grab me, I'll drop a pin.
+8733	~sl:0:1.66~Yeah, sure, I'm at the apartment.~sl:0.17~Give me a sec, I'll meet you downstairs.
+8734	Hey, wanna hang?
+8735	Yo, Duval, we're hanging out, where you at?
+8736	I'm down. Coming to you.
+8737	Hey, wanna do something?
+8738	~sl:1.13~You seriously drunk dialing me right now?
+8739	~sl:1.19~Let's do it!
+8740	Shit, babe, I need you!
+8741	Yeah, drop me a pin.
+8742	You wanna do something?
+8743	Yo, mami, you wanna hang out?
+8744	Cool, when we hang up I'll text you the place.
+8745	Ah fuck, coming to you now.
+8746	~sl:0.87~You been hitting the sauce, huh? Sounds good, babe.
+8747	~sl:0:1.11~Yeah, sure I'm down.~sl:0.64:2.59~Wow, what are you doing all the way out there?~sl:0.61~Alright, I'm on my way.
+8748	Yo, you busy? You wanna do something?
+8749	Yeah, yeah. I'm comin'.
+8750	Hey baby, what you doing?
+8751	Hey, Lu, what you doing? Wanna link up?
+8752	~sl:0:1.85~What? No.~sl:0.95~Where you at?
+8753	Yo, Lu, I got into some shit out here.
+8754	Yo, I got us a little somethin' somethin', good money.
+8755	Yeah, I'm down. In Southside. Dropping you a pin right now.
+8756	~sl:0:1.23~Yeah, yeah. I'm clear.~sl:0.42:1.96~Damn, they bird-dogged me pretty good there.~sl:0.31~I'll text you where I'm at.
+8757	~sl:0:3.28~I'm down. Wow, you are far out there, huh?~sl:0.41~Okay, I'm coming.
+8758	Always. Coming to you.
+8759	Lu, I could use a hand out here.
+8760	Hey, lady, you wanna meet up?
+8761	Hey, babe... what you doing? Wanna do it over here?
+8762	Hey, you free? Wanna chill out, have some fun?
+8763	Hey, what you getting into?
+8764	Yo, what you doing? Wanna cruise around a little?
+8765	Yeah, that got out of hand, huh? Come get me.
+8766	Hey, you got Lucia's phone. I'm not picking up, so, you know, deal with it. Bye!
+8767	Hey Lu, you around?
+8768	Got you. I'm coming.
+8769	Had a few huh? Hey, I'm nearby, come to me.
+8770	Yeah, I'll come bail your ass out, sit tight.
+8771	Yeah, let me just figure out where. I'll text you.
+8772	Hey, what you doing? Wanna have a little fun?
+8773	Hey, girl. C'mon, let's get into something.
+8774	I'm down for a late night hang, let's get into some shit.
+8775	A little tipsy, huh? Lets have some fun.
+8776	Yo, babe. What's good? We doing something or what?
+8777	Yo, wanna take a break, have a little fun?
+8778	Lu, I could use a little back up.
+8779	~sl:0:1.26~Eh, not much.~sl:0.3~I'm downtown, come get me, we'll find something.
+8780	Hey, you good? You clear?
+8781	Yeah, okay. I'm at the crib, come pick me up.
+8782	Ugh, I was sleeping, lets hang tomorrow, huh?
+8783	Yo, you free? Let's kick it.
+8784	I'm around, come grab me.
+8785	Oh, I'm down. Come pick me up.
+8786	Uh, yeah, I'm down for something. Come pick me up.
+8787	I'm around.
+8788	Hey, man-friend, feel like getting together?
+8789	Sure, I'm in Ocean Beach, sharing my location right now.
+8790	Babe, what you doing? I miss you. Why you so far away?
+8791	Yo, babe. You wanna come meet me? Have a little, uh, PG fun?
+8792	Hey, Lu, you wanna hang out? I'm a little ways out though.
+8793	Yeah, I like fun. Let's do it!
+8794	~sl:0:1.29~Yeah, I'm downtown.~sl:0.45~I'll shoot you my exact location, one sec.
+8795	Oh, I'm down.
+8796	I could do something. I'm at the apartment, come get me.
+8797	Hey, Lu, you wanna hang out?
+8798	Yeah, cool. I'm at the hotel, come grab me.
+8799	Hey, Jay. Tonight's a vibe, where you at?
+8800	Okay. I'm at the penthouse, pull up.
+8801	Oh, fuck yeah, I'll be right there.
+8802	Ooh, coming to you.
+8803	Hey. Oh shit, wow, you really are. I'll meet you there.
+8804	Yo, I got us an opportunity here, you want in?
+8805	~sl:0:1~Yeah, I'm down.~sl:0.08~Come to the penthouse. I'll meet you downstairs.
+8806	Yeah, I'm in. I'm at the motel. Come get me.
+8807	Hey, babe, where you at?
+8808	Hey, Lu, shit's kicking off here, you want a piece of this action?
+8809	Yup, coming.
+8810	Yeah, you know it, come pick me up.
+8811	Oh yeah, coming right now.
+8812	Maybe a little. Get over here.
+8813	Yeah okay, come grab me, I'll drop a pin.
+8814	Hold tight, I'm on my way.
+# --- nhom 0x0ecddb2fc9bcdd2a ---
+8816	Whoa, I let fear limit me for a second, but I've completely removed it now.
+8817	Okay. We're here. Go time.
+8818	Okay, maybe we add the survival of the vehicle to our goals until we get to the pitch?
+8819	I hope when you do a post-mortem on this interaction you realize you were a dick!
+8820	This is reckless, and not in an innovative way!
+8821	Success is at our fingertips and you give up just like that? Fine, fine, I'll get out.
+8822	Okay, hey, can we renegotiate here?
+8823	Let's go ahead and translate our determination to succeed into more miles per hour.
+8824	Not going is actually causing me physical pain, can we please go now?
+8825	Shit, shit, shit, shit.
+8826	Whoa, it's alright, you're keeping it moving.
+8827	Fuck you! That's nonproductive!
+8828	I don't think I can innovate a place to sit in this thing. We might need something else.
+8829	Oh fuck... Shit... Not easy staying positive...
+8830	Hey, no, stay focused! Now is not the time to pivot! Get back in!
+8831	Perfect! Let me in and nothing can stop us!
+8832	Let's increase our success potential by increasing our speed a little, okay?
+8833	Just... find a new... opportunity...
+8834	~sl:0:4.67~Wow, silence is where the doubt lives, and I am starting to hear some doubts.~sl:0~How about we turn on some music?
+8835	Nothing you do will hurt worse than failure!
+8836	We're nearly there. I can tell from my heart rate.
+8837	This is not how you build good fucking business relationships!
+8838	~sl:0:3.62~Sorry, I'm running through the pitch in my head and the radio is distracting me.~sl:0~Think you can turn it off?
+8839	Fuck it, yeah! Do not let them steal success from us!
+8840	Whoa, holy shit!
+8841	I respect everyone has their own process, but I kinda need you clear headed for this pitch.
+8842	Look, hesitation is the enemy of success, so we need to strangle hesitation to death right now and go!
+8843	Oh what the fuck? This really limits my opportunities...
+8844	Get lost with your fear mindset!
+8845	Uh, shit! Hey! You need to pivot!
+8846	I love your drive, but this is definitely the wrong way.
+8847	You don't believe in your own success, I don't have time for that.
+8848	~sl:0:2.26~Holy fuck, another one?~sl:0~Are these normal losses for your average drive? Just... gauging the success rate here...
+8849	~sl:0:3.7~Please, killing me won't kill your self-doubt!~sl:0:6.3~Take that homicidal energy and turn it on the voice in your head that says you can't!~sl:0~But not the voice in your head that says don't kill me. Listen to that one.
+8850	I do not accept the terms! I'm not doing it!
+8851	Ugh, did we nail the pitch?
+8852	Whoa hey, no, no, no, no, no! That's my car! And also my house sometimes!
+8853	I like the innovative approach to driving, just remember crashing is nonproductive...
+8854	Thank you for the opportunity to practice telling a visionless asshole to fuck off!
+8855	Wow, first my car, now this? I'm starting to think the vehicles have it out for us!
+8856	~sl:0:1.48~Is this a motivation thing?~sl:0:3.44~You're imagining all those people as people who doubted you and~sl:0~flipping them off? I love it.
+8857	~sl:0:2.73~Could we change the music to something more motivating?~sl:0:2.94~I sometimes listen to the sounds of war to stay focused.~sl:0~Maybe something like that?
+8858	Please, I have so many more opportunities to live for!
+8859	Oh fuck! Out now!
+8860	Work on yourself, asshole!
+8861	Fuck! Maybe we can learn from this? Hitting cars is a blocker of our success going forward.
+8862	Do we need to turn this aggressive negotiation physical? I'm ready!
+8863	I don't want to work with you anymore!
+8864	They'll be plenty of time to text about our success after we get there. For now, let's put the phone down.
+8865	This is the perfect music for us right now. Driving, engaging, horny. Except what we're horny for is success.
+8866	I was sure we'd covered that staying in the car is our best chance to succeed here!
+8867	No, please, death is the ultimate failure!
+8868	Ohh, huh?
+8869	Son of a bitch- No, it's fine. Turn shit into fertilizer.
+8870	~sl:0:5.32~Come on! Put the phone down! Multitasking is doing two things poorly!~sl:0~Do one thing well, like driving!
+8871	Whoa, okay, uh, do we need to reset?
+8872	Hey, there's no such thing as too much motivation, but there is such a thing as too fast. Slow down a little.
+8873	Huh... Nontraditional thinking. I like it.
+8874	Hey, look, we can find a way for us both to feel successful here! I get to live and you get to feel powerful!
+8875	Hey, smoke if you need to. Whatever gets you in the success headspace.
+8876	Shit No! Don't fall into a negativity spiral....
+8877	We're done professionally!
+8878	Okay, staying on topic, where was I?
+8879	Really like the innovative thinking, but you've innovated too far, this thing won't work.
+8880	Maybe we can embrace established successes in driving by not innovating so hard on the traffic laws.
+8881	Holy shit! That was a person! It's okay, sometimes you have to hurt some people to change the world...
+8882	~sl:0:4.41~Beautiful car. Drive the car you believe you can one day afford.~sl:0:1.22~You know who said that?~sl:0~Me, and one day that will mean something.
+8883	Yes. This fucked up ride will remind us where we came from. The smell will make us long for the smell of success.
+8884	Respectfully, please fuck off!

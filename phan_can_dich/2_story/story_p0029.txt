@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan story_p0029 | 350 dong | id 10684-11043
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0029_ban_dich.tsv
+# --- nhom 0xc969f2a86a8233d2 ---
+10684	Ooh, I've been waiting for this!
+10685	Woosh!
+10686	Get off Jimmy!
+10687	No! My angel! My beautiful girl!
+10688	Shit
+10689	Argh... Jimmy's stranded... foundered!
+10690	I got better shit to do...
+10691	Fuck the hell off!
+10692	Bye... mwah!
+10693	You leave me alone!
+10695	Whoa what?
+10696	I don't give a crap.
+10697	Whoa wait, wait!
+10698	How about a harpoon up ya? Huh?
+10699	You disrespectful piece of shit!
+10700	Last breath!
+10701	Argh! Shots fired!
+10702	Shitfuck!
+10703	Disrespectful piece of shit.
+10704	Whoa... crazy shit...
+10705	So you wanna fight Jimmy, huh? Jimmy can fight!
+10706	Help! I need a margarita!
+10707	Hell's heart!
+10708	What bullshit!
+10709	Urgh fuck, it's a bad day...
+10710	You like that? Huh? You like that?
+10711	Jimmy's going... Jimmy's going...
+10712	If I see you again, I'll shoot you right up the ass.
+10713	Damn tourists...
+10714	No beg! Never beg! Argh!
+10715	Just you get outta here.
+10716	Yeah, yeah  yeah, fine...
+10717	Stop! Abandon ship!
+# --- nhom 0x764da0da6783f823 ---
+10718	What's Your Problem?
+10719	You'll Get It
+10720	We're Leaving ASAP
+10721	Installments?
+10722	You can withdraw your money at the nearby ATM ~BLIP_AMBIENT_ATM~ to pay your rent in cash.
+10723	Not Cool
+10724	Retrieved Tomás Pendant
+10725	Retrieved Boxing Glove Pendant
+10726	Pay Rent (~1$~)
+10727	You In Trouble?
+10728	Ambulance...?
+10729	Pay Rent
+10730	Chill Out
+10731	We'll See
+# --- nhom 0x1a76d883af07d414 ---
+10732	You believe this guy?
+10733	Yeah, just take it nice and slow!
+10734	Vault is this way!
+10735	Ah, who cares?
+10736	Okay, make a left.
+10737	Ooh, he's smooth with it.
+10738	Should I do it?
+10739	Oh, really?
+10740	Oh! We're going over here!
+10741	I'll run ahead and find Mattia. Just come down when you're done, okay?
+10744	Yeah, he's been about. Don't know where he's at, though.
+10746	~sl:0:2.75~Jason's way overqualified for what he does.~sl:0.29~Did Kat tell you he was in the army?
+10747	Come on. Let's go, let's go!
+10748	I will catch you at the end!
+10749	I like that dress.
+10750	Yes yes, you have to!
+10751	Come to our table!
+10752	~sl:0:2.73~When he sees we're on it he's gonna think we've sprouted scales or something.~sl:0.46~Hey, get a picture, will you?
+10753	Yo, over here, this is ours.
+10754	~sl:0:0.97~I know.~sl:0.71~Mm-hmm.
+10755	Careful by the edge, babe.
+10756	Can we get you anything?
+10757	~t~~sl:0:2.61~In Italian: Okay, let's go, Lucia!~sl:0.12~Take us to the yacht!
+10758	Okay, pour it out, pour it out!
+10759	Come, watch me beat you!
+10760	~sl:0.32~Hoo-yah.
+10761	~sl:0:3.47~Aww, what you say? Fore!~sl:2.7~Shut up!
+10762	I know. Oh, man, look who I found.
+10763	Just stopped for a refuel.~tone~ [laughs] ~tone~
+10764	~sl:0:2.12~You go to school for this or something?
+10765	~sl:0:2.35~No orange jumpsuit, though.
+10766	I just sent you a pin for the Rico, okay?
+10767	Oh hell yeah!
+10768	Andiamo, Lucia. We are missing the party!
+10769	~t~In Italian: ~tone~ [laughs] ~tone~Okay guys, let's go.
+10770	Just don't wanna get killed. What are you worried about?
+10771	~sl:0:3.65~Hey man. Why everybody up in my DMs asking for that pink yay?~sl:0.39~Look here, I can be a lot of things, but I'm not your local drug dealer.
+10772	Are you sure? These are really nice.~n~~m~Sure, please.
+10773	Excuse me a second.~n~~m~♪ I can change your whole life ♪
+10774	You happy?
+10775	You hear me, babe? Come on, take a picture.
+10776	Out of the water, babe, c'mon.
+10777	Where are we going next?
+10778	Damn.~n~~m~Choose whichever you want.
+10779	~t~In Italian: Sick! 'Cause we just getting started!~tone~ [sniffs] ~tone~
+10781	Where'd you go? You still heading back to the yacht?
+10782	Right, right.
+10783	Now this is the good stuff, okay?
+10784	Think he's downstairs. But stop!
+10785	Uh-huh, it's giving star power! Come on, now.
+10786	What's wrong? You know how to drive it?
+10787	Did we check the dance floor?
+10788	So, I've been thinking. You asked me for work.
+10789	Girl, I'm doing great. Thanks for all this.
+10790	Uh-oh. You hear that?
+10791	You're a natural, babe.
+10792	Don't tell mamma, but we gonna be a little naughty tonight.
+10793	And thank God for that.
+10794	I mean, people.
+10795	You got to teach me how to do this, Jay.
+10796	~sl:0.49~I got it!
+10797	No, over here!
+10798	~sl:0:1.5~You think I ain't gonna see that shit?~sl:0.66~It is my job to use my eyes, all up and down the field.
+10799	Why'd you jump out?
+10800	He's around here somewhere. How are you doing?
+10801	Uh, but...
+10802	That's so funny. Same wavelength. Same wavelength.
+10803	How the fuck the cops ever catch you, huh?
+10804	~sl:0.23~You takin' it all in?
+10805	Yeah, you look good driving one of these.
+10806	Mattia, papi, good to see you, bro.
+10807	I'll be over here by the stairs, alright?
+10808	Come on. Let's find our guy.
+10809	Trust me, Burim is the best at these things.
+10810	What's goin' on in there?
+10811	No, no, no, no, no, no, no, no, we keep going, we keep going.
+10812	I'm comin' for all of you!
+10813	Hey. Come here.
+10814	Bet, bet. This for your dad's...
+10815	~sl:0:1.54~'Cause if you go too far with that...~sl:1.17~I'll fuckin' kill you.
+10816	Let's go have fun, huh?
+10817	Hey! Stay with us!
+10818	Looking for you, dumbass!~tone~ [laughs] ~tone~
+10819	Think I saw him downstairs?
+10820	You wanna go for one of these ramps?
+10821	I need to straighten the fuck out.
+10822	~sl:0:1.73~Yeah, to start.~sl:0.43~You're too humble, Jay.
+10823	You can still catch 'em, Lu.
+10824	Nah, girl, you got that gift, you know what I'm saying?
+10825	What? Uh, nah. Sorry.
+10826	Alright, come on. Let's see what you're gonna wear.~n~~m~Oh, no, no, no, not me. I chose a sweatsuit.
+10827	You better watch it, bro.
+10828	♪ Vice got a price, all day, bitch ♪
+10829	Oh, woah. No thank you. No thank you... Okay. Bye.
+10830	Fuck. Too fast.
+10831	Up!
+10832	~sl:0.29~Oh, um, can I borrow that for a sec?
+10834	Ah, I should have been filming...
+10835	~sl:0:1.04~I know, right?
+10836	Attenzione, I'm right behind you!
+10837	I was gonna let you drive.
+10838	Hey!~n~~m~Your girl.
+10839	Your ass will look amazing.
+10840	~t~In Italian: Yo! Hey, hey! Alex! Come here, come here!~n~~m~Well...
+10841	Same place as everything else. Eyestream.
+10842	Wow, you look... wow.
+10843	Trust me, I know. All the up and down, it's too much for me.
+10844	Nah, I'm not gonna lie, shit's been on fire.
+10845	He says this is an index for psychopaths.
+10846	I think so.
+10847	You don't need work anymore?~n~~m~We need it.
+10848	Yes, go. Have some fun, Lucia.
+10849	~t~~sl:0:1.08~Come on. Come on.~sl:0.37~In Italian: Oh, my God, these girls.
+10850	~sl:0:1.91~I run shipments for this guy in the Keys.~sl:0.77~You know, these days, I do collections for him, too.
+10851	Ciao!
+10852	Hey, that's fine by me!
+10853	Mmhmm. Mmhmm. Yes. That's perfect, that's perfect.
+10854	Okay, I'm feelin' the sequins.
+10855	Oh no, Lu, you're all dressed up.
+10856	Oh!~n~~m~Ah, shit. Urgh.
+10857	Ready to leave yet?
+10858	Hey mama. Sure, no problem.
+10859	Go. I will not get you in trouble.
+10860	Are you having fun?
+10861	~sl:0:2.93~Did Kat not tell you? Yeah I live up there!~sl:0.06~My boss, he takes good care of me.
+10862	Can you drive?
+10863	Nah, I don't think so.
+10864	Watch your back, bro!
+10865	Okay, here we go!
+10866	'Spetta, not this way.
+10867	~sl:0.44~Dài, I'm the host. Let's go!
+10868	~sl:0:1.33~Thanks, babe.
+10869	I need practice.
+10870	~sl:0:1.42~I hit it? I hit it!
+10871	I gotta see the football comin' from all directions, right?
+10872	~sl:0:2.85~Now look, it's a bit of a drive to where the yacht is parked, but...~sl:0.24~look what we driving in...
+10874	Okay, okay! Nice and slow!
+10876	Watch this tunnel up here.
+10877	Ugh, I love that.
+10878	That's nice.
+10879	Oh, good call, good call.
+10880	You think he's dancing?
+10881	You look super hot in all of them.
+10882	I could use a refill.
+10883	What's it look like?
+10884	Go to the left, towards the city.
+10885	Come here.
+10886	Hey, hey, hey, too slow!
+10887	Everything working okay?
+10888	~tone~ [crying] ~tone~
+10889	My nuts...
+10890	Yo, who was that?
+10891	Jay, where you at?
+10892	Why don't you head into the house and grab a beer and get comfortable.
+10893	Okay.~n~~m~Come on! Lucia, let's go!
+10894	Mm-hmm. What can you do?
+10895	~sl:0:2.99~Nah, nah. Out of town. It's these three, and the other three over there.~sl:0.27~And this is for you.
+10896	Whoo! I was flowin'.
+10897	Shit, you good?
+10898	Yo-ho, you are lethal!
+10899	~sl:0:2.19~He says this is an index for psychopaths.
+10900	Where the hell did he go?
+10901	Getting a little close to the edge, there.
+10902	Not yet. This boat's huge.
+10903	Oh, where did you go? You were supposed to follow me!
+10904	Did she just give you those glasses?
+10905	Psst! Get the fuck outta here bro. Before I put hands on you for real.
+10906	More! Go faster!
+10907	Here, Lucia! Cazzo, it's so fuckin' loud!
+10908	Just dropped you a pin. Last one to the club pays the drinks, motherfucker.
+10909	Where you been?
+10910	Kat will lose her shit when she sees you.
+10911	I think I hear Mattia.
+10912	Huh... what's with the bears?
+10913	Don't worry, I'll catch up.
+10914	That's it! Single shots!
+10915	Nah, yeah, it's all good. It's all good.
+10916	They here yet?
+10917	Just down here. I take this one, man.
+10918	Jason! Lucia!
+10919	You see Mattia anywhere?
+10920	Hey, you. Let's dance.
+10921	Shit, the car!
+10922	♪ Vice got a price and I'll pay it ♪~n~~m~Woo!
+10923	Uh, you're welcome.
+10924	Yeah. Thanks anyway, man.
+10925	Here! This is the exit.
+10926	Gonna go check out the bar, okay?
+10927	You see those private rooms?
+10928	I know. Oh man, look who I found. Your girl!
+10929	Not exactly how my day started.
+10930	So who's gonna be on this yacht?
+10931	You think he has insurance?
+10932	~sl:0.8~You are almost better than me!
+10933	So, what do you think?
+10934	Wassup, bro?
+10935	This way, this way!
+10936	Nah, bro. I want my own.~n~~m~Hey!
+10937	C'mon, you got it!
+10938	Aww, shit, bro. Lay it on me.
+10939	You could say that.
+10940	I'll message Yaya.
+10941	Alright, ladies, come on, give me something.
+10942	Our boat is faster, c'mon!
+10944	No, agh! I know this shit!
+10945	If anything goes off, I will call you.
+10946	Gonna remember you turning me down!
+10947	~sl:0:2.55~I didn't ask for this, and now I'm lowkey jetset homeless?~sl:0.13~It's just like, I wanna be out there doing shit for me.
+10948	~t~~sl:0:0.63~To the yacht!~sl:0.18~In Italian: Let's go, everyone!
+10949	Oh, guys, you know what? Let's do one over there.
+10950	Okay, go to the right!
+10951	Mmhmm. Here.
+10952	The yacht's this way!
+10953	Yeah, aww, poor daddy... Shut the fuck up.
+10954	I think I met her in Ibiza.
+10955	We'll go once around the island, okay?
+10956	and he parks in your driveway with the monitor,
+10957	Ho!
+10958	Yo, I'm starting to see how cops managed to grab your ass.
+10959	Mmm... so what? White yay not good enough for you freaks, huh?
+10960	You wanna try some? It's chill, try.
+10961	Oh, it's like that?
+10962	Once you experience VIP, you'll never do the club another way.
+10963	~t~Unknown Language: Oh yeah?
+10964	~sl:0.13~Yo, this is private!
+10965	Come on, you need a drink.
+10966	Hey. Get a picture of me with these.
+10967	Guys! Over here!
+10968	It's okay, I can't sleep. Did you find Mattia?
+10969	So good to see you. I'll join you for a drink later?~n~~m~So good to see you. Sounds good, baby.
+10970	Hey, Maleek! How's it feel to play for a decent team for once?
+10971	~sl:1.94:1.43~Oh my God.~sl:1.25~Cuba, yeah. For sure, papa. Come on.
+10972	Are you ready yet? I want to go back.
+10973	Hey uh, you seen Mattia?
+10974	Hey, I'm still holdin' back.
+10975	Yup, just taking it in.
+10976	Is Gigi coming in?
+10977	Don't hold back, babe, come on.
+10978	Shit, the Italian dude? I think he's downstairs.
+10979	Ho! Last night was fucking crazy, right?
+10980	I got a feeling he's by the DJ.
+10981	Is that statue making you homesick?
+10982	Alright, time's up. I've got things to do.
+10983	Oh, oh!~n~~m~Oh, Mattia.
+10984	Ah, well, we wouldn't want that...
+10985	Ah, close!
+10986	~sl:0:1.49~Let's have some fun, ah?~sl:0.56~Can you do that?
+10987	Yo, where you been? Come on, come on. We going!
+10988	Be careful in the tunnel.
+10989	Girl, you okay?
+10990	~sl:0:2.14~That's FLAM, the art museum.~sl:0.08~Those stupid bears must be a new exhibit.
+10991	~sl:0:0.68~What about you, bro?~sl:0.01~What do you do for work?
+10992	~sl:0:1.64~Yeah, baby.~sl:4.67:1.94~Again! Again!
+10993	No, I mean it!
+10994	Woah, shit!~n~~m~Nice.
+10995	Come on. We're not holding back tonight.
+10996	We have a good time, we meet some people.
+10997	You do your socials yet?
+10998	Where'd they go?
+10999	~sl:0.92~~tone~ [laughs] ~tone~Somebody's happy to be free, ah?
+11000	Scusa, the yacht is the other way!
+11001	Is that him by the DJ?
+11002	~sl:0.14~Did you need something else? 'Cause this conversation's classified.
+11003	~sl:0:4.05~No! Looking at you, I never would have guessed this.~sl:0.28:2.48~You're so... relaxed, you know?~sl:0~But you must be very capable, ah?
+11004	You think he knows all these people?
+11005	I'm happy.
+11006	Oh yeah, this is the move. I like the back.
+11007	Kick their asses, Lucia!
+11008	Nah, wouldn't be as fun by myself!
+11009	 Damn, there's no keys in the ignition.
+11010	Oh yes, come on. Let's do it, let's do it!
+11011	Uh... maybe?
+11012	Yeah, I don't know, man, we just had a run in with Lu's PO.
+11013	I'm driving.
+11015	Yeah, pour it!
+11016	~sl:0.19~Gotta be. They're all over her.
+11017	~sl:1:1.24~My man!
+11018	Thanks, yo.
+11019	Hey, shorty. Slow down. Come over here. What's your deal?
+11020	~sl:0:2.83~Nah, it's gotta be a member of my family, and like,~sl:0.32:3.09~you know, my sister's busy doing her movie shit, and my brother,~sl:0~my dad does not trust Jake, so...
+11021	Whose car is this again?
+11022	~sl:0:0.98~Come on.~sl:0.48:3.68~Let's go. First we get the table, there's time to look later.~sl:0.43~Come on. This way. Andiamo.
+11023	Assholes- 1. Grandma- nothing.
+11024	Yeah... you know, I wouldn't have done any better.
+11025	Come on. This is gonna be fun.
+11026	Stop screwin' around, Lu, get back in the boat.
+11027	~sl:0~Give it here.
+11028	~sl:2.07~We can't change the world.
+11029	Babe...
+11030	~sl:0.6~Shit.
+11031	Don't give up now!
+11032	Don't get shy now. C'mere.
+11033	Very nice.
+11034	Well, they ain't getting me again.
+11035	Now, go under the next bridge.
+11036	Oh my God. Do you know what this reminds me of?
+11037	~sl:0:0.98~Come on.~sl:0.48~First we get the table, there's time to look later. Come on. This way. Andiamo.
+11038	Oh, guys! Let's race back to the yacht.
+11039	~sl:0:1.46~Oh, baby!~tone~ [laughs] ~tone~
+11040	Hey we'll be right back.
+11041	Just stay out of my wake!
+11042	Mm... maybe next time.
+11043	Hey, can I see that?

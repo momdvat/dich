@@ -1,0 +1,228 @@
+# GTA6 VIET HOA | phan final_p0713 | 224 dong | id 421851-422074
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 224 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0713_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+421851	This vehicle has a military tracker ~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~ installed. Cops will always be able to locate it.
+421852	If you had to commit multiple homicide today, would you know what to do?! If your answer is no then what are you waiting for? Get on down to Rodgers Ranch today!~n~Out of towners mostly welcome!~n~No pronouns~n~To facilitate your shooting experience a full waiver of all your legal rights must be signed for a nominal fee.
+421853	Hold ~INPUT_VEH_PLANE_YAW_LEFT~ or ~INPUT_VEH_PLANE_YAW_RIGHT~ to yaw left or right.
+421854	@K3liz_B3liz
+421855	Where the fuck you at? You got my money? Get back over to Big Mikes with my shit now! Got me fucked up fr fr
+421856	Gellhorn Community Center
+421857	VC FERRIES~n~~n~Validation Ticket
+421858	~BLIP_PICKER_LUCIA~ Wardrobe
+421859	Move the Ambulance
+421860	Los Bollos - Peacock Bay
+421861	You overheard a guard talking about a shipment headed for the ~b~Guardia Brothers~b~.
+421862	yooooo how u doin bro?
+421863	Polar bear dies in eco terrorist raid
+421864	Meet with the Watch Dealer
+421865	Yo, come find me when you're done.
+421866	Blinged Up
+421867	By Sully Khan~n~~n~Life is sweet again in Ambrosia as the town's major employer, Allied Crystal, announced its sugar refinery was back up and running.~n~~n~A criminal gang of dirt bikers had been terrorizing businesses throughout Leonida in a series of daring raids and dangerous chases. Then they had the misfortune to encounter the Final Chapter motorcycle club when the gang attempted to rob the Ambrosia Raceway 'Demolition Destructothon', an event to raise money for the local police department. After a rogue car drove onto the raceway, dirt bikers snuck into the office and stole the prize fund. Thankfully, vigilant Final Chapter brothers pursued the gang as they tried to escape to the nearby Allied Crystal refinery.~n~~n~Allied Crystal said that the ensuing gun battle had put its plant equipment at risk but "thanks to the selfless actions of the crusading Final Chapter bikers, our good work bringing sugar to the world can continue".~n~~n~The Final Chapter has been called everything from "Ambrosia's second police force" to "our knights on bikes" as they help to keep the peace. Local resident Coral Bethel said she always feels safe when she hears revving bike engines: "That sound is like a choir of angels. Except these ones have got tattoos and can handle themselves in a bar fight."
+421868	~BLIP_PICKER_MULTI~ Deli
+421869	@StuntHopp
+421870	NE 13th St
+421871	~BLIP_EMOJI_RELATIONSHIP_FROSTY~ Sleep
+421872	Northern Red Snapper
+421873	Humpback Whale
+421874	About to pull up.
+421875	@JOELinSNAPMATIC
+421876	Street Food
+421877	You have some found eyewear, which can be lost. Save it to your wardrobe to keep it.
+421878	@KevvieLoser82
+421879	PICK YOUR PATH: WESTERN
+421880	Buy a waiver from the shop ~1b~ to use the facilities.
+421881	@TysonisKing!
+421882	Police say crime couple on the run will trip up soon
+421883	Just finished with some processing, got some time for a pick up if you need.
+421884	SR-32
+421885	~b~Tip:~b~ Shoot gate controls to open them in a hurry.
+421886	Unique Races Won
+421887	TO MY TRAILER! Comprendo?
+421888	Your heat in Leonida was cleared. You're free to leave the tower and see Abe ~1b~ when you're ready.
+421889	Ambrosia bank bailed by biker bounty
+421890	Guess you're busy. I'm gonna head out.
+421891	[case shuts]
+421892	come on mannn I gotta do something.
+421893	Key Lento Police Impound
+421894	Andy needs some Cellerica products delivered to Waning Sands.
+421895	Draper Refinery
+421896	Interact with each of the ~o~targets~s~
+421897	No stored vehicles
+421898	Becky the Gator
+421899	COMPLETE
+421900	You'd crash it before you got there. I'll give you a call.
+421901	@PattyMake
+421902	Dropped off scuba to yuh boat man. Happy hunting!
+421903	Running 24/7, this chop shop in Salton has several vehicle bays for breaking down multiple stolen vehicles at once for rare parts and cash.
+421904	Raul wants more details about the hard drive. Head to the storage locker to pick it up.
+421905	SCHLAMM
+421906	@TreeLickers
+421907	[doors creaking]
+421908	You're lucky I'm so fucking hungover or I'd be getting my shit back. Enjoy it, dickhead. We're done.
+421909	legendary night. all yall that bailed fucked up
+421910	Outdoor souvenir kiosk selling sunglasses.
+421911	Shooting Range - Free Fire Range
+421912	POUNDERS~n~~n~UNBREAKABLE~n~~n~PRIMO~n~~n~RIDER BUTLER
+421913	Kenton has locked up due to a disturbance. Come back when things cool down.
+421914	LESSON ONE~n~There are rights and wrongs when it comes to reaching nirvana, and the only right way is to be pro-aging, anti-death, pro-retail therapy, anti-poison, pro-sex and anti-sadness. Immortality is a choice.~n~~n~LESSON TWO~n~Being over the hill doesn't necessarily mean having nothing left to live for. In fact, contrary to popular opinion, it can often mean possessing vast and untapped reserves of wisdom, flexibility, tantric strength and 401k assets.~n~~n~LESSON THREE~n~The third eye is not an abstract concept. It is physical, it is sacred, it resides between the legs of every human. Just as your first and second eye look forward and above, your third looks back and below. Inhale deeply.~n~~n~LESSON FOUR~n~In my time here at Dwindle Wood, I have learned that with the right combination of muscle elongation, mindful meditation, wealth relocation and posterior pelvic thrusting, even the most withering snowbird can fly.
+421915	Hamlet Pharmacy
+421916	NW 13th St
+421917	CF
+421918	Adds a parachute to your loadout.~n~~n~~b~To unlock:~b~ Complete 50 skydives or base jumps from 91.5 meters or higher.
+421919	FRIDAY
+421920	~BLIP_AMBIENT_ACTIVITY_FISHING|COLOR_PURPLE~~s~ ~1~ (~2$~)
+421921	Neighborhood bodega at Warren Thacker Manor, selling snacks, drinks, and smokes.
+421922	Well lucky I went clothes shopping. Check bags in bedroom.
+421923	Bring in some money by any means necessary while Lucia deals with her community service.
+421924	@MarsaiFisher
+421925	14th Floor
+421926	You've unlocked new rear window decals for selected vehicles at Euroform Automotive ~BLIP_STYLE_STORE_CAR_HIGHEND~ and Vice Auto Customs ~BLIP_STYLE_STORE_MOD_CAR_STREET~
+421927	@AngieDubby
+421928	Adelphia Jewelry
+421929	Free Scooter Bros Premium upgrade
+421930	The laptop ~BLIP_AMBIENT_COMPUTER~ shows the current heist progress and all the necessary prep equipment.
+421931	Seafarer Boat Sales
+421932	Destroyed Synthetics Lab
+421933	RF
+421934	Press ~INPUT_AIM|PromptId=CTX_AIM,Gutter~ to grip the rod
+421935	NARCOS~n~VICE CITY~n~~n~LOB DUNKS~n~~n~ANTOINE BELLO
+421936	52nd Floor
+421937	Cash Drawer
+421938	[♪ montage music ends ♪]
+421939	[gurney clanks]
+421940	SW 10th Ave - C
+421941	[plane juddering]
+421942	[alligator growls]
+421943	Travel 8 kilometers on foot in a day.
+421944	Work together to rob Delights during ladies' night.
+421945	plus Im scared of clones
+421946	A labrador humorously decorated with a marker pen.
+421947	Abandoned Site
+421948	Tragedy shines a light on the sexy struggles of Port Gellhorn strip clubs
+421949	[handcuffs click]
+421950	Ah well what are you waiting for? You can't live in my penthouse forever ~BLIP_EMOJI_MISCHIEVOUS~
+421951	Finish setup?
+421952	Bodybuilder arrested for assaulting competition judge
+421953	K. I won't ask.
+421954	Permanently extend your focus bar ~BLIP_STYLE_PSI_SPECIAL_ABILITY~ with activities that require concentration or mindfulness. These include:~n~~n~~BLIP_AMBIENT_ACTIVITY_SHOOTING_RANGE~ Shooting ranges~n~~BLIP_AMBIENT_ACTIVITY_GOLF~ Golf putting~n~~BLIP_AMBIENT_ACTIVITY_POOL~ Pool~n~~BLIP_STYLE_ACTIVITY_FISHING~ Catching fish~n~~n~~b~Tip:~b~ Depending on your current criminal profile, incapacitations or headshots against enemies can increase your focus.
+421955	Bar on the beach serving beer, cocktails, and other drinks.
+421956	CR 62
+421957	Stanley
+421958	@LowballersCustoms
+421959	HIGH ROLLERZ MAGAZINE~n~~n~A SLICE OF VICE~n~Photography Special
+421960	Can't right now babe
+421961	Land the jump with distance over ~b~350ft~b~
+421962	@triggerhappymagazine
+421963	~1~ Parked
+421964	Yeah, dude, it's all yours! There's a garage behind the kayak place on Sunbelt you can keep it in if you want. Couldn't find any high school weed dealers to sell it to, and I figured why not give it to the pro fisherman. It's a car for someone who knows how to work a rod.
+421965	LOB DUNKS~n~~n~LIBERTY CITY PENETRATORS~n~~n~WENYEN DENG~n~LIBERTY CITY PENETRATORS~n~PPG | 10.3~n~3P% | 34.6~n~BLK | 0.9~n~REB | 12.2~n~POSITION: C~n~NUMBER: 13~n~~n~OFFICIAL PARTNERS OF LOB | PRIMO
+421966	F2
+421967	Unmarked Cruiser
+421968	FLAMER~n~~n~Strength | 62~n~Patriotism | 76~n~Bigotry | 00~n~Speed | 99
+421969	Yo come back and finish my reading bitch.
+421970	~b~Tip:~b~ You can retry a checkpoint or restart a mission at any time from the Options menu.
+421971	Hunting Gear
+421972	@devlyn
+421973	Dynasty
+421974	Wsg family. Got a couple more spots yall could pay a visit if you need some paper. Its a crew shippin roids outta Chemtrail over in Balsero. And somebody makin it snow down in Southside. Might have to take you a lil ski trip.
+421975	Listen you help me I help you. Why don't y'all go ahead and hold on to that Sultan I been working on? It's right next door. You wanna pay to register it, it's all yours.
+421976	Fridge 136 - La Perle
+421977	LTD Gas Station
+421978	@LezzzGo
+421979	Miller & Sons Tailor
+421980	Knick Knack Paddle Shack
+421981	Scarred Tattoo
+421982	Casanova Island Bridge
+421983	About to take over the city you feel me?!! Turn us up!
+421984	LOB DUNKS~n~~n~LOS SANTOS PANIC~n~~n~LLOYD ROBINSON~n~LOS SANTOS PANIC~n~PPG | 25.2~n~3P% | 38.2~n~BLK | 0.3~n~REB | 4.5~n~POSITION: PG~n~NUMBER: 12~n~~n~OFFICIAL PARTNERS OF LOB | PRIMO
+421985	Where the fuck you going? You're gonna fuck this thing up.
+421986	Angry Guy
+421987	@FlexyLexy_80085
+421988	Hotels
+421989	I'm in the back watchin car videos ~BLIP_EMOJI_JOY~
+421990	Sure thing man
+421991	By Yasmin Delgado~n~~n~Leonida's Drug Observation Agency (DOA) has warned that the use of the synthetic drug known as 'Kitty Litter' is on the rise in the state.~n~~n~The DOA believes the drug has increased in popularity due both to its low price and its highly addictive properties. It is the latest in a long line of synthetic drugs to blight the state, such as Toilet Cleaner which, when smoked, can induce users to consume feces.~n~~n~Kitty Litter first hit the club scene in Vice City three months ago with conflicting theories as to how it earned its name. Some say it is a reference to the dead-eyed, inscrutable look which heavy users of the drug possess, which has been likened to that of a cat. Others believe the name comes from the smell of pink crystals when they are being heated, or 'cooked', said to be reminiscent of a cat's toilet.~n~~n~Whatever the downsides of the drug, they have not dented its popularity among users. Police say groups of Kitty Litter addicts have been congregating in derelict houses and abandoned shopping malls across Vice City, dubbed 'Cat's Cradles' or, less generously, 'Litter Trays'.~n~~n~The DOA has some unlikely allies in its fight against the spread of Kitty Litter: traditional drug dealers. One supplier in Downtown said the drug "had no class" and was turning his clientele into "drooling zombies". These sentiments were echoed by others who said they want to restore some dignity to Vice City's drug users, with one Waning Sands-based dealer commenting: "There's so much variety and old-school fun to be had in cocaine, crack, ecstasy and even meth."
+421992	Ticked Checkbox
+421993	Reminders (~1~)
+421994	@ledgendkevin
+421995	Modern and provocative for 2007.
+421996	[♪ upbeat rock music ♪]
+421997	~BLIP_STYLE_SAFEHOUSE_MISSION_STORY~ 2nd Floor
+421998	ON ALERT
+421999	Grill Seekers Bar & Grill
+422000	Sorry, got cut off there. I'm a friend of Cal's. He said you could help with my car? I kinda totaled it.
+422001	Hijak
+422002	A gold legacy card featuring Robbie Stine, a football player for the Liberty City Wrath.
+422003	Purple Drank Emerus
+422004	Applies a pinhole camera filter.~n~~n~~b~To unlock:~b~ Clear 25 gang operations with your partner.
+422005	A special pink card featuring Christel, one of the dancers at the Jack of Hearts.
+422006	Dick pic deception: woman sues man over use of intimate filters
+422007	damn u got a lot goin bro ~BLIP_EMOJI_JOY~ all good but we gotta back in there. been too long, hombre.
+422008	LIBERTY CITY SWINGERS~n~~n~GARTH BUXTON
+422009	Hang on a sec. I'll come with you
+422010	@MicheleClearlake
+422011	@KareemYaPants
+422012	Maritime Disputes
+422013	You in the mood for some pool?
+422014	Jules Shopping
+422015	BuckMe Family Savings
+422016	Not required
+422017	Markings Found
+422018	Jump out of an aircraft from a height of 0.8 kilometers or more, and parachute into the Vice City Oceanarium orca tank or dolphin tank without dying.
+422019	Fr? The fuck he doin all up in this shit?
+422020	Raccoon
+422021	Cone 162 - Ocean Beach
+422022	A long-legged wading bird with distinctive spotted plumage, the spotted sandpiper can be seen dashing across sandy coastal areas.
+422023	A van of ~b~Kolt Associates~b~ arrived at this crumbling hotel.
+422024	Babe!!?
+422025	Delphino Cir - A
+422026	Alright let's get this Kit Car out the way!
+422027	Police Granger 3600LX
+422028	Return as ~1~ to sell the custom jewelry to Yasmani ~2b~
+422029	Hold and release ~INPUT_SHOW_SWITCH_CHARACTER~ and ask ~1~ to distract the cops while you escape.
+422030	CHRISTEL~n~~n~JOH
+422031	You abandoned the plane.
+422032	SAT
+422033	Finally, just stopped shitting blood!!
+422034	@JewelyLee_
+422035	Steal a Grotti Itali RSX and sell it to Randy at Leonida Auto World.
+422036	Information Booth
+422037	Hey Lucia! We gettin to the money eh? Thats probably a piece of meteorite. They're all over. I'll buy what u find. There's people on Lifeinvader Marketplace pay GOOD money for them. Supposed to boost ur vitality. Probably bullshit but the $$$ is real, yuh know? And I'll take any doubloons yuh find on wrecks too don't forget.
+422038	Rockstar Games Legal Terms & Policies
+422039	Oh that's nice hon. aren't you a little old for that?? ~BLIP_EMOJI_WINK~
+422040	~b~Tip:~b~ Well-planned bank jobs are more likely to succeed. Case the location, choose your loadout, and prepare an escape route.
+422041	He's gonna kiss your ass for this.
+422042	Maybe. Since you've been gone the ladies have been getting desperate.
+422043	Dark Mirror
+422044	I think you mean Brian's plane
+422045	Mod shop known for its custom rims and interiors. Part of the Ultimate Edition.
+422046	Reflector
+422047	AXIS LZ
+422048	Mm mm that sweet oil. Cash delivered.
+422049	@woodcock_natemar
+422050	Moses has his eye on a Canis Crawler and pays Lucia to steal it for him.
+422051	1071 - Rockridge to Virginia Key~n~LC - Crosstown to Little Cuba~n~1050 - Balsero to Washington Beach
+422052	Warning
+422053	least it's something.
+422054	Whered you go?? YOU NEED THE PACKAGES????
+422055	Danger Zone
+422056	Tourist Trap
+422057	@pearpyscho
+422058	A silver legacy card featuring Pricilla Pace, one of the dancers at the Jack of Hearts.
+422059	INVEST IN OUR PAST~n~by Teddy Kurtwang,~n~Investigative Features Editor
+422060	SW 9th St
+422061	Basic Beach - Washington Beach
+422062	Thanks. Good luck with the dick burns.
+422063	Land the jump ~b~over~b~ the abandoned barn
+422064	G. Gemstone Plaza
+422065	Pool - Rusty Anchor
+422066	Sprawling penthouse apartment with stunning views, belongs to Giorgio Gallo.
+422067	PGUP
+422068	You landed in a restricted area.
+422069	Bravado Dorado
+422070	Break in to the ~COLOR_MISSION_SIDE~~1~~s~
+422071	Fridge 187 - Peacock Bay
+422072	@Kurts_Barbers
+422073	For sure. Thanks again.
+422074	'65 Albany Buccaneer

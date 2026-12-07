@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0384 | 350 dong | id 329504-329853
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0384_ban_dich.tsv
+# --- nhom 0x87a643e3a25bd6f5 ---
+329504	Target is under the bridge.
+329505	I have a visual on the target again.
+329506	Still looking. Still looking.
+329507	Pilot. Ground the aircraft now.
+329508	Following target.
+329509	Target is stationary. Possibly stuck.
+329510	Good copy.
+329511	Stay where you are. You have nowhere to go.
+329512	Exit the vehicle immediately.
+329513	Leave this airspace now. You may be fired upon.
+329514	We're gonna need to kick this up soon, this is taking some time out here.
+329515	Target abandoned the boat.
+329516	Roger. We're still looking...
+329517	10-4. Taking up egress heading to RTB...
+329518	Do it. Do it now.
+329519	Shit, unit down!
+329520	We have shots fired. No visual on shooter.
+329521	Target is jumping. Target is jumping.
+329522	Target is exiting their vehicle.
+329523	Yes, affirmative.
+329524	Driver, exit the vehicle.
+329525	Target going west.
+329526	Land now. You will be fired upon.
+329527	Agh, shit, I'm losing her, we're going down!
+329528	Weapons free. Let's go...
+329529	Mayday, mayday, we're going down.
+329530	We're burning rings in the sky here. Anyone have a visual?
+329531	We are cleared to engage. Leave this airspace now.
+329532	I'm engaging.
+329533	Taking heavy fire. Where's it coming from?
+329534	All stations, we still have eyes on the target.
+329535	Target is out of the boat.
+329536	Roger. Starting egress to RTB...
+329537	All stations. Possible hostile contact approaching. Change security posture to threat con delta.
+329538	Pilot. You are entering restricted airspace. Change course heading one eighty.
+329539	We're taking fire. Who has eyes on the hostile?
+329540	Target is driving into the crowd!
+329541	Multiple targets. Hispanic female and white male.
+329542	Now. Do it now.
+329543	Target spotted on IR.
+329544	Target is entering a Rhino. Repeat, target's got a Rhino.
+329545	All stations, I have visual on the target. Getting low...
+329546	Got a lock on the hostile.
+329547	Target is out of the vehicle.
+329548	Target's aircraft is looking damaged...
+329549	They're taking a Lazer.
+329550	I'm tally on target.
+329551	We have eyes on mover.
+329552	No longer have eyes on targets...
+329553	Where's our support?
+329554	We're close here.
+329555	Can't keep up with mover.
+329556	Breaking contact. Lost visual in this weather.
+329557	I'm hit! Shit...
+329558	Argh! I'm hit!
+329559	Ground units, the target is to your front. Should have visual soon.
+329560	We need triple A support up here.
+329561	Got our target at the tree line.
+329562	Target is eastbound.
+329563	Cleared hot.
+329564	Driver and all passengers, exit the vehicle.
+329565	Ground units, infrared shows target to your front. You should have eyes on soon.
+329566	Target is now in a vehicle.
+329567	Roger. Requesting a description of the vehicle.
+329568	Still no visual. We'll keep orbiting.
+329569	We're going into orbit. Searching for the target.
+329570	All stations, lost visual on targets...
+329571	Do not move. We are cleared to engage.
+329572	En route from the north.
+329573	They just downed one of ours!
+329574	Target is going south.
+329575	Target jumped out of the aircraft.
+329576	Visual on movers.
+329577	Vehicle is disabled. It's done...
+329578	All stations. Losing target. Could be out of range soon.
+329579	Driver, exit the vehicle. Passengers, exit the vehicle.
+329580	Stop right there. Don't move.
+329581	Still on them...
+329582	Target's aircraft has taken damage...
+329583	Roger. Searching for the vehicle.
+329584	You all need to follow instructions.
+329585	Target is a white male.
+329586	Targets spotted.
+329587	Target confirmed on infrared.
+329588	All stations, can't keep up with the target.
+329589	Requesting immediate triple A support.
+329590	Not losing this one...
+329591	Do not move. Stay where you are.
+329592	Tally. We have the target.
+329593	Do not move. All of you need to stop now.
+329594	Moving to a better position.
+329595	Vehicle has been disabled...
+329596	All stations, we have target on infrared to the front of ground units.
+329597	Shit! Collision!
+329598	Tally. Multiple targets.
+329599	Lost eyes on the target.
+329600	Waiting for target to land, standby...
+329601	Target is a Hispanic female.
+329602	Taking fire from multiple angles up here, who's got eyes on the hostile contacts?
+329603	Clearing for triple A.
+329604	Increasing standoff!
+329605	Engaging hostile.
+329606	Target is in the vegetation.
+329607	Target has entered a guntruck.
+329608	All stations, target is under canopy.
+329609	Hey. Need some separation up here.
+329610	All stations, we have a possible hostile contact approaching. Go to threat con delta.
+329611	Falling back, you're clear on the ground.
+329612	Target has crashed their vehicle.
+329613	Still have eyes on target. Waiting for them to land.
+329614	We need to increase standoff!
+329615	Multiple hostile contacts. Taking fire.
+329616	We are en route from the east.
+329617	Where are those shots coming from?
+329618	Copy all. Inbound to the officer down.
+329619	No visual on disturbance. Please advise.
+329620	Lost visual on our target's vehicle...
+329621	Copy, inbound. Possible gang involvement. Please advise on number of targets.
+329622	Still no visual. Heading up. Gonna try to get eyes on...
+329623	Target's headed north.
+329624	Does anyone have eyes on target?
+329625	Boat has been disabled...
+329626	Target's vehicle appears to be stuck
+329627	En route from the south.
+329628	Targets are lost. Return to base. This is over.
+329629	Boat is looking damaged...
+329630	All stations, IR has target ahead of ground units. Should have visual soon.
+329631	I need a little help up here.
+329632	We are taking fire from multiple hostiles.
+329633	Aborting search. Returning to base. We're done out here.
+329634	Got a lock.
+329635	No visual. We're pulling up. See if we can get eyes...
+329636	Target is commandeering a Valkyrie.
+329637	Ground units, tell us what you need to get this under control.
+329638	Pilot. This is restricted airspace. Change course heading one eighty.
+329639	Target has abandoned their vehicle.
+329640	Still have eyes on mover.
+329641	We gotta break away!
+329642	Target's trying to pilot a Cargobob.
+329643	Looks like a hostile contact to me...
+329644	Taking enemy fire up here, we gotta bugout.
+329645	10-4. Let the guards know to sit tight. We're inbound.
+329646	Still have a visual on target.
+329647	Holy shit, goddamn psycho.
+329648	That boat is done...
+329649	We're tally on target.
+329650	Be ready. We're closing.
+329651	Confirming target is still on the move! Do we have anyone else inbound?
+329652	Yeah, I don't think we'll have a problem with this one.
+329653	Target is entering an aircraft.
+329654	Check your distance.
+329655	Exit the vehicle now.
+329656	Taking the shot.
+329657	Damn. One of our guys went down!
+329658	Copy. We're here. Circling the area.
+329659	Shit, barely fucking missed us.
+329660	Target vehicle has taken damage...
+329661	All of you need to stop. Stop now.
+329662	Tally. Eyes on target.
+329663	Target got a boat.
+329664	Target is in that building. Lock down entry and exit points.
+329665	Taking fire, we're falling back.
+329666	Reacquired. I've got eyes on the target again.
+329667	Circling now. Trying to get a visual.
+329668	All stations, confirmed on that active shooter. We're inbound...
+329669	Target is entering an APC.
+329670	Roger on the multiple officers down, we are inbound and cleared to engage.
+329671	Vehicle is looking damaged...
+329672	All stations, I'm breaking off.
+329673	Breaking away!
+329674	Heads on swivels. Target is still out there...
+329675	Mayday, we are going down.
+329676	Roger. Going into an orbit. We're ready up here.
+329677	Stop now. We're cleared to engage.
+# --- nhom 0x25b43886b5f04353 ---
+329678	You need me to save your ass?
+329679	Who you think you're fucking with?
+329680	Come out of the building now!
+329681	You know you're done!
+329682	Is that her? Stand by...
+329683	Come on! How'd you think this was gonna go?
+329684	Last chance... stop the vehicle!
+329685	I got eyes on him! Moving in!
+329686	They're running, go!
+329687	You're done! Give up! We got you!
+329688	Shit... here! Here!
+329689	Heading downstairs.
+329690	Damn it, I lost mine!
+329691	Let's get this over with!
+329692	Hey asshole...
+329693	You had a good run, Jason!
+329694	Coming at 'em from the side!
+329695	Banger!
+329696	Police! Piece of shit!
+329697	Got someone else over here!
+329698	Box this motherfucker in, let's go!
+329699	Shit... I can't get to 'em!
+329700	I'm going right.
+329701	Move in on me, okay? Let's go...
+329702	Hey, it's not all bad! They're gonna put you on a T-shirt!
+329703	Confirmed, that's our target!
+329704	I need this building surrounded, now!
+329705	We're gonna find your ass! You can't run forever!
+329706	Target's gettin' in a vehicle!
+329707	I got this room!
+329708	Hey, listen! Hear that?
+329709	Crack that fuckin' head open!
+329710	Get in there, c'mon!
+329711	Hold up... might have our guy here...
+329712	We got you surrounded!
+329713	We got all the exits?
+329714	Gotta be close...
+329715	C'mon guys... where you at?
+329716	Okay, guys, I'm here.
+329717	Come out, let's talk...
+329718	Got a runner! Get him!
+329719	Do what you're fuckin' told!
+329720	They just got on a boat!
+329721	Heading upstairs.
+329722	Got you, fucker!
+329723	Officer down! Hey! Officer fucking down!
+329724	Got one coming out!
+329725	You saw that, right?
+329726	Agh... asshole!
+329727	Nowhere to run, Lucia!
+329728	If any of you want to live you gotta give it up now!
+329729	That's her! Get her!
+329730	I'm losing patience here!
+329731	Just come out and say hi, guys...
+329732	Wait, wait, don't! You can just walk away!
+329733	It's over, bro!
+329734	This one's mine, you take the other!
+329735	Come out! Hands in the air!
+# --- nhom 0x3663400cba163bf1 ---
+329736	Ayo, ma! What's your fine ass up to?
+329737	In Spanish: Okay, go ahead.
+329738	I got shit to do, yo!
+329739	In Spanish: Back up, bro.
+329740	Uh? Fuck out my face.
+329741	We doing this shit?
+329742	Keep yo' bitch in check!
+329743	Bitch, quit frontin'!
+329744	This bitch tripping.
+329745	Oh, we running it back!
+329746	Get off there!
+329747	Oh, someone's fucking hungry!
+329748	Ah! Okay, bro!
+329749	Just another pussy acting like a bitch!
+329750	Move, yo!
+329751	Rip that bitch up!
+329752	Yeah, fuck outta here.
+329753	Ayo! Stop 'em!
+329754	Dale, catch you later.
+329755	Stop fucking around, yo! Where'd y'all go?
+329756	Why you asking? Just look that shit up.
+329757	In Spanish: Get the fuck on! Now!
+329758	Yo! Let me go!
+329759	Better back up off her!
+329760	Ay! Don't fucking move!
+329761	'Sup with you now?
+329762	So, what's up, bitch?
+329763	Good... Fuck off.
+329764	Fuck off before I pop off, lil man.
+329765	Yo, help me find this bitch.
+329766	He got our shit!
+329767	Titi! This guy! Really?
+329768	See... all this time... I'm just right here...
+329769	Pft. Just get to stepping.
+329770	You just fuckin' walk around here like you don't give a shit, huh? Man...
+329771	Okay! 'Sup then?
+329772	How many shots you think you get off, huh?
+329773	Shit's taking too long.
+329774	Oye, everyone dipped out?
+329775	Yo... this place look open to you?
+329776	Check everywhere!
+329777	Yeah, okay. You take your chance and walk, okay?
+329778	Ey! Someone here!
+329779	Fuck out the whip!
+329780	Oh, I knew you was on that bitch shit!
+329781	How that bitch get away?
+329782	Fucked up, bitch!
+329783	Yo, G!
+329784	Oye, there's one here!
+329785	In Spanish: Yo, again? You don't learn! Fuck off!
+329786	Ay, chill, chill...
+329787	In Spanish: Hi there, bro.
+329788	Ayo! There!
+329789	S'up, G?
+329790	Being dead ass!
+329791	Yo, hook it up.
+329792	In Spanish: Drive on outta here, go go!
+329793	Do you, fuck all this...
+329794	Yo? Fuck outta here!
+329795	I don't like desperate bitches anyway.
+329796	Quit being pussy!
+329797	This bitch lost her damn mind.
+329798	All you, G.
+329799	Yo, 'sup gangster?
+329800	Gotta lock this down! ¡Vamos!
+329801	Pinga! Need backup!
+329802	Man, fuck you. What's good?
+329803	Don't try me, bitch, fucking walk. Ha!
+329804	What you think...
+329805	Oye! They right here!
+329806	Fuck you and your mama!
+329807	Oh, I see... you trynna get that ass beat!
+329808	Ay y'all, we out.
+329809	¡Ya cojone! Walk!
+329810	Yeah? Smell them?
+329811	Faster, bitch! Let's go.
+329812	Whatever, get outta here.
+329813	Where you going, bitch?
+329814	Yo. Look up some better fuckin' directions. You lost.
+329815	Don't be all obvious, stupid.
+329816	Welp! You don't get no ass.
+329817	Punk-ass pussy!
+329818	I ain't feeling friendly today.
+329819	In Spanish: Hear what the song says: Get out!
+329820	That's how you treat a G.
+329821	Get moving, fucker!
+329822	You trynna die out here?
+329823	Shit look like a joke?
+329824	Get outta my face, yo!
+329825	You in the way, stupid!
+329826	Chilling, man.
+329827	'Sup with you? Huh?
+329828	Oye, this all me.
+329829	Yo! Come through!
+329830	Hey...You good, G...
+329831	Get my shit.
+329832	In Spanish: Niña! Stop all that sketchy shit. What would you mother say?
+329833	Yo, lemme hook you up.
+329834	Oye, heard that?
+329835	Someone rolling up with a heater!
+329836	These crackheads be doing the most...
+329837	Mm, clean as fuck.
+329838	Don't be doing that crazy shit here.
+329839	Chill out, mami. Get outta here.
+329840	'Sup, mamichula? Pull up to the pad, dale.
+329841	'Sup, now?
+329842	You smell like pussy, bro...
+329843	Don't be touching me, bro!
+329844	Nah, everyone strap up.
+329845	Chichi, baby... go back to Ocean Beach, huh? That's where girls like you belong...
+329846	You not shit!
+329847	Motherfuckers gotta stop testing me...
+329848	Bro, y'all see these fools?
+329849	So, you bitching out?
+329850	She stays slacking...
+329851	Hold up... What?
+329852	Ain't no way this bitch coming for us.
+329853	I think she's horny or something, yo!

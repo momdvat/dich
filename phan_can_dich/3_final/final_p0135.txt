@@ -1,0 +1,360 @@
+# GTA6 VIET HOA | phan final_p0135 | 350 dong | id 248730-249079
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0135_ban_dich.tsv
+# --- nhom 0xfac90d39c131d6d7 ---
+248730	What? In Filipino: Fuck you!
+248731	In Filipino: Ay! Come look at this!
+248732	In Filipino: Rocky said this might happen!
+248733	In Filipino: I can tell they are close...
+248734	I told you to fuck off!
+248735	You really fucked up!
+248736	In Filipino: Ay! Ay! Another one!
+248737	In Filipino: That's so funny.
+248738	Who are you people? How are you here?
+248739	In Filipino: I know they're here somewhere...
+248740	No! You can't be here!
+248741	In Filipino: No, no, no! Lost them...
+248742	Probably just another junkie...
+248743	You should run while you still have feet.
+248744	In Filipino: Careful! You'll blow us all to hell!
+248745	In Filipino: Run after them!
+248746	Go now! Listen to me!
+248747	In Filipino: Get this junkie out of here! Now!
+248748	Someone's coming in! Armed!
+248749	I don't give a fuck. Go.
+248750	You all die, right now!
+248751	In Filipino: Lock it down! No one gets out!
+248752	In Filipino: Go after them!
+248753	You leave, you live.
+248754	In Filipino: Does this shithead just want a fucking fix?
+248755	In Filipino: Spread out! Find them!
+248756	You want this now?
+248757	In Filipino: Ay! What?
+248758	In Filipino: Over here! Got them!
+248759	In Filipino: I've got a situation I'm dealing with.
+248760	What the fuck you waiting for?
+248761	You not hear me? Leave!
+248762	In Filipino: I need people here with me!
+248763	In Filipino: I just heard something...
+248764	Hey! How you get in here?
+248765	In Filipino: No, no, no...
+248766	In Filipino: Don't let them drive off!
+248767	Someone's over here!
+248768	Out! All of you!
+248769	This can be very bad for you...
+248770	In Filipino: Did you see where they went?
+# --- nhom 0xe159a3f56c17fc61 ---
+248771	Garage Door
+248772	Gate
+# --- nhom 0x46c77d4908291c3d ---
+248773	Leave when ready
+248774	Return the groceries to your ~o~house~s~
+248775	Retrieve the ~o~groceries~s~
+248776	Leave the store
+248777	Come back when you have enough money to buy groceries.
+248778	Buy some ~o~groceries~s~
+248779	Flow Task - Buy Food
+248780	Convenience Store
+# --- nhom 0x6d7a59fade4e5adb ---
+248781	Inspect
+248782	Pigs
+248783	Hold off the ~e~Kingfishers~s~
+248784	You can't shoot at Doug and risk hurting Lori.
+248785	Look
+248786	Rescue ~o~Lori~s~
+248787	You can't shoot the airboat and risk hurting Lori.
+248788	Destroy the ~e~truck~s~
+248789	You abandoned Lori.
+248790	Get into the ~o~helicopter~s~
+248791	You abandoned Brian and Lori.
+248792	Park near the ~o~trailer~s~
+248793	The Kingfishers were alerted by the cops.
+248794	You trespassed.
+248795	The Kingfishers were alerted.
+248796	The airboat was destroyed.
+248797	Go to the ~o~Kingfishers camp~s~
+248798	Mention Brian's Retirement
+248799	Punch
+248800	Escape with ~o~Brian~s~
+248801	The helicopter was destroyed.
+248802	Drop off Lori
+248803	The truck was destroyed.
+248804	Get to ~o~Lori~s~ with Brian
+248805	You lost Lori.
+248806	Lori died.
+# --- nhom 0xaad68e90674cd62d ---
+248807	Stop the vehicle to let the ~o~man~s~ out
+248808	Drop-Off
+248809	Drive the man to the ~o~location~s~
+248810	Offer Ride
+248811	Wait for the ~o~man~s~
+# --- nhom 0x859cbb292e8ff2fc ---
+248812	Shoot the ~o~target~s~
+248813	good luck!
+248814	TARGET PRACTICE?
+248815	Coming With
+248816	Tagging along
+248817	Slow Day?
+248818	Looks Bad
+248819	Hobby?
+# --- nhom 0xc71e3ded1222cb92 ---
+248820	Fuck, suspect has a shocker!
+248821	Shock them now!
+248822	Motherfucker! No!
+248823	Goddamn it! Dispatch, lost 'em. Fuck!
+248824	Police! Stop!
+248825	Hey. Cut it the fuck out.
+248826	You! Get outta here!
+248827	Wh- Fuck! Stop right now!
+248828	Officer down... officer down!
+248829	I don't see him! I got no visual!
+248830	Don't move! Lemme see your hands!
+248831	Found you, fool!
+248832	Enough, show me your hands!
+248833	Keep talkin'. You earned the cuffs now. Believe that.
+248834	Dispatch, might've got eyes on our suspect.
+248835	Move it! Gotta get outta here!
+248836	I'm serious. Cut that shit out.
+248837	ASAP, buddy. Move it.
+248838	Never mind. It isn't them. My bad.
+248839	Uh huh... You're acting kinda suspicious.
+248840	He can't go nowhere!
+248841	People need to mind their business.
+248842	Someone's actin' weird, either it's our perp or some other asshole we gotta deal with. Checking it out.
+248843	Fuck! Here! Police!
+248844	Nothin yet. Still lookin' for the suspect.
+248845	You don't want to do this... surrender now!
+248846	Stop the vehicle! Stop it, now!
+248847	No sign of anything. Gonna head out.
+248848	Yeah, that's it. Approaching.
+248849	Dispatch! Send air support! Now!
+248850	Keep pushin'...
+248851	A'ight. Enough. Get out!
+248852	Hey! You can't do that inside. C'mon, you should know that.
+248853	Don't shoot! Please! I'm not even that into this shit!
+248854	You really fucked up. Whole squad's on yo' ass soon.
+248855	Dispatch, we've found another crime scene.
+248856	No more vehicle, suspect's on foot!
+248857	Keep your hands where I can see them or I might fear for my life.
+248858	You want something from us or what?
+248859	Police! Approach with your hands up!
+248860	ASAP! Right now!
+248861	Fuck this... Perp's a fuckin' marathon runner or some shit...
+248862	You over there!
+248863	Whatever. Just watch it...
+248864	What the fuck? How we ain't got 'em?
+248865	Hey! Hey! No. Stop right there.
+248866	Looking for her now.
+248867	Pay attention... we got 'em!
+248868	Move along. Ain't worth it.
+248869	Yo, fuck you doin'? Get off of me!
+248870	Lost sight of 'em, still looking.
+248871	Yeah, sure, if you really want one.
+248872	I know you heard me. Leave!
+248873	Cut it out now!
+248874	Hey! Fool thinks he can rob us!
+248875	Stop the vehicle, asshole!
+248876	Stop or I use the stun gun!
+248877	Hey! You can't be here, leave!
+248878	Hands up, approach us slowly!
+248879	I'm not gonna say it again... leave!
+248880	Okay! No sudden movements! No sudden movements!
+248881	Fuck! Shots fired!
+248882	Fuck! How'd we lose 'em?
+248883	Show me your paws! Show me your fucking paws!
+248884	Dispatch, I'm here too.
+248885	Confirmed. Those are the perps. Approaching.
+248886	Just shut up. Fuck.
+248887	Stay down! Stop resisting!
+248888	Now! Stop it!
+248889	Hey, I need backup ASAP.
+248890	There... Got you, furry bitch!
+248891	Need everyone to clear out now!
+248892	Keep it movin', a'ight?
+248893	Suspect's making a run for it!
+248894	She's there! I got her!
+248895	Get her hands! Don't let her pull nothing!
+248896	Hey, get outta there now!
+248897	Not gonna say it again! Drop the gun!
+248898	Hey! Lock it down!
+248899	Dispatch, K9 is out. Repeat, dogs are active.
+248900	Cut it out or get shocked!
+248901	Hey! Drop it now!
+248902	Gonna take out their tires!
+248903	Anybody see these fools?
+248904	Dispatch, possible furry in vicinity. Currently trying to locate a tail.
+248905	You need to relax. You're bothering people.
+248906	Well, that's it I guess.
+248907	Clear out! Clear out!
+248908	You got 'em... get his hands!
+248909	Someone help me! Fuck!
+248910	Hey punk, back to cause more shit?
+248911	Hey! Back on up outta here!
+248912	Hello? Yeah you need to leave. Now.
+248913	Dispatch, we're on the scene.
+248914	Send backup now!
+248915	Fuck, they runnin'!
+248916	Told ya to move along. Now you gotta come with me.
+248917	Sorry. On the clock.
+248918	Dispatch, we got someone followin' us.
+248919	Gotta take her down!
+248920	They're comin' in the back!
+248921	Don't you dare! I'll drop you!
+248922	Request to disengage, dispatch... this is over...
+248923	Police! Want to talk to you.
+248924	Hey, this is off-limits.
+248925	Dispatch, got multiple injuries at the scene. Need medical ASAP.
+248926	Heard worse. Believe that.
+248927	Never mind, dispatch, not the vehicle.
+248928	Gimme the vehicle description again.
+248929	Think I got somethin'... stand by.
+248930	Gimme your hands! Now!
+248931	Don't move... Show me your paws! Paws up!
+248932	I need some help! Fuck!
+248933	In position...
+248934	You don't respect me, I don't respect you.
+248935	Shit! I fucking lost 'em. Now searching.
+248936	Again, again! Hit 'em again!
+248937	Relax and he'll let you go!
+248938	Got multiple suspects making a run for it!
+248939	C'mon, stop running! It just makes us angry!
+248940	I repeat, do not move!
+248941	Don't move. We need to talk. Maybe with you in handcuffs.
+248942	Hey, hey put that camera away. Leave! Now!
+248943	Who has visual?
+248944	Anyone see this guy?
+248945	Gotta be somewhere, c'mon!
+248946	Enough of this shit! Hands up! Fuck!
+248947	Hey! Move along, a'ight?
+248948	He's around here, he's gotta be.
+248949	Don't move, hands behind your back!
+248950	I got visual on them!
+248951	Fuck they go? Could be anywhere now...
+248952	I don't think there's shit here. Let's head out.
+248953	This is the police! Hands up and come out slowly!
+248954	Don't see her anywhere!
+248955	Get off the bike, a'ight?
+248956	Stop the fucking vehicle, now!
+248957	Stop running! Don't make this worse!
+248958	Suspect attacked Pumpkin! Open fire!
+248959	It ain't that serious. Go about ya business.
+248960	Anyone have eyes?
+248961	Police business, sir. Keep it movin'.
+248962	They swapped vehicles!
+248963	Ay, cops don't like being followed.
+248964	Dispatch, I'm on the scene.
+248965	Got wounded, we need paramedics here ASAP!
+248966	Suspect's hopped on the train!
+248967	Ay, don't do this.
+248968	Anything for you, beautiful.
+248969	Hey lady, police business. Move along.
+248970	Need to see those hands!
+248971	Dispatch, cannot see the shooter. I repeat, cannot see 'em.
+248972	Can't see shit! Moving to search!
+248973	Dispatch, got a vehicle that matches the description. Running it now.
+248974	C'mon, really? Cut that shit out.
+248975	Need SWAT down here ASAP!
+248976	Shit, I lost 'em!
+248977	Hey, how the fuck you get here?
+248978	I'mma just go, a'ight? My shift's pretty much over anyway.
+248979	I need backup now!
+248980	Confirmed. It's our suspect. Approaching.
+248981	Got 'em pinned down!
+248982	Dispatch, furry vehicle confirmed. Repeat, furry vehicle! Need immediate backup!
+248983	Fuck! Hey! Hey! Police!
+248984	Uh, negative, dispatch.
+248985	Not now. On duty.
+248986	Protect and serve and look good!
+248987	Hands! Now! Lemme see your hands!
+248988	Stop! I'll shoot!
+248989	Okay. Okay. Keep making this easy for me.
+248990	Stop fucking resisting!
+248991	Last chance... move it!
+248992	Dispatch, I'm on my way.
+248993	Where is she! Anyone got her?
+248994	C'mon, you can't walk around like that, put it away.
+248995	Stay right there. Don't do anything crazy. You look like you wanna do something crazy. Don't.
+248996	Gonna need some space.
+248997	Whatever, start acting right and we won't have any problems.
+248998	Dispatch, they're here! Engaging now...
+248999	Surrender now and we'll go easy on ya!
+249000	Shit. Dispatch, I think this is a dead body.
+249001	You trying to look cool with that mask?
+249002	Hey! Stop right there and go back!
+249003	Police! Stay right there. Don't move! The fuck were you doing here?
+249004	Dispatch, positive ID, I need additional units!
+249005	Do what we say! Drop it!
+249006	They went that way! Over there!
+249007	Got another shooter here!
+249008	We're good. Move along though. Don't get in the way.
+249009	Got a traffic incident.
+249010	Motherfucker! Fuck around again and see what happens!
+249011	Move the vehicle ASAP!
+249012	Dispatch, suspect's gone... can't find 'em.
+249013	Police! Guess I found my suspects for this, didn't I?
+249014	Drop the gun now!
+249015	Move it now!
+249016	Yeah, my paycheck ain't big enough to deal with that.
+249017	A'ight! Stay still. Don't decide to be stupid now.
+249018	Off the scooter now!
+249019	Police! Drop it! Hands up!
+249020	Ayo stop! Turn around now!
+249021	Hey man, you see anything suspicious?
+249022	She's got a weapon in her hand!
+249023	Shit, hey!
+249024	No visual on suspect.
+249025	Keep it moving, keep it moving!
+249026	Y'all been here for a while? See anything I should know about?
+249027	Fuck, suspect's getting violent!
+249028	Eh, lucky for you, you're not worth my time, so I'mma drop it.
+249029	Dispatch, need back up now!
+249030	Back! Everybody get back!
+249031	Hey, hey, might be our suspect... standby.
+249032	Hey, maybe you can help me out. You see anything?
+249033	Knock it off and clear out, ASAP.
+249034	Eyes up! Cover your angles!
+249035	Fuck, fuck! You psycho! Don't fucking move.
+249036	Goddamn. Got a serious vehicular incident here.
+249037	Hey. I know you heard me the first time...
+249038	Put it down! Now!
+249039	No visual, repeat, no visual.
+249040	Shit, here we are again! Don't fuckin' move!
+249041	Hey! You need to move right now. Right now!
+249042	Hey, buddy, time for me and you to talk.
+249043	They're around here, I know it.
+249044	Hey! No running! Chill out.
+249045	I'm not going to ask nicely again. Leave now!
+249046	All units set up the perimeter! Let's go!
+249047	Come out now before we send the dogs.
+249048	Step out of the vehicle, slowly.
+249049	Shut up or we gonna have problems...
+249050	Don't do something you're gonna regret.
+249051	I lost visual, but they're in there!
+249052	Gonna need ya to step aside, thanks.
+249053	Suspect's not slowing!
+249054	Jesus Christ... Dispatch, multiple bodies. Fuck.
+249055	Dispatch, additional wounded here!
+249056	You see what happened here, lady?
+249057	Dispatch, K9 unit now active.
+249058	Come to us before we have to come to you!
+249059	I know you're still here, you animal fuck!
+249060	Perp's tryin' to run!
+249061	Put them down!
+249062	Fuck. We've been robbed!
+249063	Hey. You. We need to have a little talk.
+249064	Confirmed, dispatch. Furry spotted. Send additional units!
+249065	Push in, let's go!
+249066	Don't make me use the shocker!
+249067	C'mon, just do what we say.
+249068	Hold up, can't you tell this is police business?
+249069	Fall back! Now!
+249070	Hands? You're under arrest!
+249071	Stop it, a'ight?
+249072	Pleadin' the fifth already?
+249073	Make a perimeter, c'mon!
+249074	Moving in! Moving in!
+249075	Dispatch, furry spotted, furry spotted!
+249076	She's gotta be here, she ain't that fast.
+249077	No, no, get that shit out of here! Leave!
+249078	Fuck! Dispatch? Our truck's been taken.
+249079	No sudden movements. Don't give me a reason.

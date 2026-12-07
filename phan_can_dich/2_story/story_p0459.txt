@@ -1,0 +1,331 @@
+# GTA6 VIET HOA | phan story_p0459 | 321 dong | id 146699-147019
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 321 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0459_ban_dich.tsv
+# --- nhom 0x369de8e1cdb4fcf1 ---
+146699	You got a hearing problem, sweetheart? Too many loud bangy noises, huh?
+146700	But, y'know,
+146701	I've had all kinds through that door, honey, and they all pay upfront. That's the rule.
+146702	So... just... hanging around here? No wonder you're broke...
+146703	Look, we're not going anywhere, I'll get you the money, just... not today.
+146704	You have yourself a lovely day.
+146705	~sl:0.36:3.02~~tone~ [scoffs] ~tone~Oh, honey... installments?~sl:0.19:3.22~What do you think you're paying for here, a used car?
+146706	For being late, and another ten,
+146707	~sl:0:0.70~Fine.~sl:0.25~But I'm getting that back. Okay?
+146708	I would love to trust you, I really would.
+146709	The crap I have to put up with...
+146710	Are you serious?~n~~m~Oh, I am dead serious.
+146711	Arriving late at night, “boyfriend”'s a no-show, we're not taking any chances here.
+146712	It's ten percent.
+146713	~sl:0:0.52~Uh huh.~sl:0.74~Just bring me my money and don't keep me waiting...
+146714	~sl:0:0.75~Look...~sl:0.75:4.45~I would love to trust you, I really would, but I'm gonna need some collateral,~sl:0.22~until you have all the funds.
+146715	~sl:0.22:1.02~Sweetheart,~sl:0.19:3.6~if I'd seen you dragging that ass in here looking for a room...~sl:0~Well, I know what I would've said.
+146716	I'm sure you have something productive you could be doing...
+146717	Well, since you didn't pay, I assumed you'd left.
+146718	But I'm gonna need some collateral.
+146719	You really gonna disappoint Shanese like that?
+146720	Hey, we're not done here.
+146721	Look, we've been busy, and I-
+146722	Yes you are.
+146723	That's a pretty necklace, isn't it?
+146724	~sl:0:4.51~Well that's a pretty necklace. Why don't I hold onto that for you?~sl:0~And then you can get it when you hand over your rent.
+146725	Chester, you can go.
+146726	so don't keep me waiting.
+146727	Well, I mean, it's kind of important to me, so...
+146728	That is exactly my business.
+146729	But I need it back.~n~~m~Uh-huh.
+146730	and not paying my rent.
+146731	Fucking bitch.
+146732	Thanks for the warm welcome...
+146733	You don't have to do that.
+146734	See, I just don't think you want all that fuss.
+146735	Fuckin' bitch...
+146736	to one of my friends in the county sheriff's department.
+# --- nhom 0xa6cfb88c0736fde0 ---
+146737	Busy Day?
+146738	That's a Relief
+146739	Just You
+146740	Civil?
+146741	Being Friendly?
+146742	My Bad
+146743	Nice Place...
+146744	Keeping Busy?
+146745	None of Your Business
+146746	Get Rid of Her?
+146747	That a Threat?
+146748	You're the Manager?
+146749	Give Him a Break
+146750	Okay
+146751	It Was Me
+# --- nhom 0xc4ce04c8b3bdab9d ---
+146752	~sl:0:1.3~Lu. That water tower.~sl:0.15:3.29~Wasn't that in that photo from the missing persons case?~sl:0.95~It was a trailer park just like this.
+146753	Uh, okay? Anyway, yeah, I found another. In the abandoned trailer park, under the floor in a trailer.
+146754	~sl:0:4.33~Wait. This trailer park, isn't it the one from the creepy ass photos?~sl:0.28~The missing tourists case? There's the water tower and everything.
+146755	Oh. Okay well, yeah, I think I found another one. Under the floor in a trailer, in the abandoned trailer park.
+146756	They're dead, in this trailer in the abandoned trailer park, under the floorboards...
+146757	Man... Looks like they've been there a while...
+146758	Hey, yeah, it was.
+146759	Oh shit, yeah...
+146760	They're in a trailer in the abandoned trailer park. Under the floorboards.
+146761	The things you find in Port Gellhorn, huh?
+146762	~sl:0:2.76~Hey, I'm calling about the missing people from the posters.~sl:0.37~I think I found one of them.
+# --- nhom 0x8c4ba86ac3f2c2b8 ---
+146763	Gimme all you got! Gimme all you got!
+146764	Come and join me and Officer Whiskers,
+# --- nhom 0xdc90902bfcd42d78 ---
+146765	Probably a long list of things.
+146766	Hey! That's the dealership's property!
+146767	Oh fuck! What the hell?
+146768	I guess you showed him?
+146769	Yo, are you fucking listening to me, man? I'm not behind on no payments! I'm telling you, it's a mistake!
+146770	Relax. You can just rent another one.
+146771	You only wail on fat repo guys, or...?
+146772	What'd I fucking say? I don't have to pay shit! I don't have to pay shit! Nothing!
+146773	Whoa, whoa, whoa, whoa, whoa! You gotta stop. You are fucking with my day.
+146774	Fuck you, the dealership! It's mine, singao! Get the fuck out!
+146775	~t~In Spanish: Fuck! Fuck! My fucking car!
+146776	You want some too?
+146777	Okay! You wanna go too? I'm good for that!
+146778	Don't try anything. It's hard to pretend you're rich if you're dead.
+146779	Someone had to do it.
+146780	Go, go call 'em. I'm taking the car.
+146781	Your job sucks, bro.
+146782	~t~In Spanish: Oh fuck... who the fuck... you fucking pussy... too scared to fight me, huh? Fuck...
+146783	We're stepping in, huh? Alright.
+146784	Big mistake, bro! Big mistake!
+146785	Not you... man. The fucking dealership!
+146786	I'll find you! This ain't over!
+146787	No, no, no, no, no, no, fuck your job, Motherfucker!
+146788	Guess the car's available now.
+146789	With this job, you should be used to getting punched by now.
+146790	Bitch, I told you! Huh?
+146791	Shit. That's one way to shut him up.
+146792	I bet you get punched a lot, don't you?
+146793	Nice car. I get why he wanted to keep it.
+146794	You fucking pussy!
+146795	'Oy, what the fuck? You trying to die right now?
+146796	You should probably put some ice on your face.
+146797	Not a fan of repo guys, huh?
+146798	You do not call the shots here! Fuck your payment schedule, man!
+146799	You like that? Huh? You like the show?
+146800	Holy shit, thank you! I think he was about to kill me.
+146801	Hey, hey, hey! Fuckin look at me! I'm talking to you!
+146802	Just chill out. Get yourself another rental.
+146803	You ain't taking shit!
+146804	We gonna do something with the car?
+146805	Yeah, well, don't! I got this!
+146806	Check it out. Repo man. Now that's a shitty job.
+146807	Hey! Stop, stop! Relax!
+146808	Relax. I was getting it down for you.
+146809	You really don't like repo guys, do you?
+146810	The hell is wrong these guys?
+146811	You hate these repo bitches too, huh? Okay...
+146812	Ooh. Knew that was coming. Damn.
+146813	I am gonna swing by Ajax today, I am gonna pick up some thirsty bitches, and it is gonna be in this fucking car.
+146814	I don't know, but the drugs weren't helping.
+146815	In Spanish: Oh! You fucking got that, pussy.
+146816	Oh come on! Stop!
+146817	Get the fuck off my car!
+146818	Oh yeah? What's up? Point it at me, bitch! Let's see what you got!
+146819	A win's a win, bro! Now back up!
+146820	Yeah, I figured I'd take it... since you can't afford it.
+146821	There's your payment right there, bitch!
+146822	Yeah, you don't seem like a guy who'd miss his payments...
+146823	That's what you get for nearly fucking up my plans.
+146824	Hey, lady! That car belongs to the dealership!
+146825	I'm not behind on no payments! I'm telling you, it's a mistake!
+146826	Can't punch your way out of being broke.
+146827	Yeah, well, let's see someone try to steal your car and see if you take it up the ass! Huh?
+146828	Hey! You're gonna fuck up my car!
+146829	Hey, back the fuck up.
+146830	Bitches don't wait! And neither do I!
+146831	Let's see how you do against someone who throws a punch...
+146832	Hey! Don't touch my car!
+146833	Might wanna put some ice on that.
+146834	I don't make mistakes.
+146835	Who the hell is this guy?
+146836	Do you think it's possible you're overreacting?
+146837	Relax. Enjoy your little victory.
+146838	Alright, I'm done. You done? 'Cause I'm gonna go do my job.
+146839	Shit, look, I'm done, alright? I'm done!
+146840	Did you not see what happens to bitches who fuck with my car?
+146841	The hell? Get out of the truck, lady!
+146842	Think we did a better job repossessing than the repo man.
+146843	Fuck you! You want this? Huh?
+146844	Bro... you look like shit, huh?
+146845	~t~In Spanish: Fuck! My car!
+146846	Eh, who doesn't hate repo guys...
+146847	He wasn't stealing your car, but I am.
+146848	What the fuck? I'm done, I'm out!
+146849	Shit, okay, I gotta get this car back to the dealership.
+146850	Calm down! Take your little car and go.
+146851	Guess we're getting involved.
+146852	Damn. Guess he's done with the car now.
+146853	See I'm not a repo guy, but I am gonna take your car.
+146854	Shit. Saw that coming. Ow.
+146855	Eh. Asshole had it coming.
+146856	Oh shit, thank God!
+146857	Occupational hazard, bro.
+146858	Okay... can we put the phone down a sec? This is kinda urgent.
+146859	~t~In Spanish: Fuck that, it belongs to me!
+146860	Jeez... what the hell happened to you?
+146861	Getting it down for you, bro...
+146862	Try anything and you never drive a car you can't afford again.
+146863	Okay! Dale! I was just getting started!
+146864	Hey! Don't record this shit!
+146865	You seeing this? No one likes to see the repo man coming.
+146866	Yeah, but it's not really your car anymore, is it?
+146867	Nice. I like him better like that.
+146868	'Oy, who the fuck are you?
+146869	Thanks again.
+146870	Hey, get out of my car! You're gonna fuck it up!
+# --- nhom 0xce82fec1b2190a59 ---
+146871	Huh? Naw, I wasn't calling you crazy, just like, your drivin',
+146872	What's wrong with you?~n~~m~What's up? You wanna go?
+146873	Oh... oh, shit. 'Ey, somebody- somebody call an ambulance!
+146874	Uh, fuck no! Now will you get yo' ass down! What's wrong wit' you, girl?
+146875	Really?~n~~m~Get the fuck out!
+146876	You okay?~n~~m~Oh no, that really hurt...
+146877	Don't you walk away from me!
+146878	Oh girl, you wouldn't believe it. My grandma's condo just caught on fire.
+146879	Ow! Oh God, ow!~n~~m~'Ey, 'ey, you got her right where you want her, bro!
+146880	Oh, shit! Hey, firemen, help me, firemen, please!
+146881	Don't act like you don't hear me talkin' to you, you funky bitch!
+146882	'Ey, somebody save me!
+146883	Hell to the no, I didn't see shit!
+146884	You're my little tour guide, right?~n~~m~Yeah, yeah, whatever.
+146885	Oh my God! Somebody save me!
+146886	I just hate when people call me crazy.
+146887	There's some suddenly tragic shit goin' down, I gotta go to-
+146888	Then I'll jump!
+146889	You need to go back to whatever nuthouse you escaped from!
+146890	No, 'ey! Girl, what are you doing?
+146891	Did you see what happened?
+146892	You got me fucked up. I ain't saying no shit like that, man. Just get down.
+146893	'Bout to give you these hands!
+146894	So you jogging?
+146895	Don't you ever talk to another chick again in your life.
+146896	How did you get your doctor's car?
+146897	and pointin' guns, and threatening to kill people and shit.
+146898	Oh, so you was lyin'?
+146899	'Ey, you better duck, man! Oh my God.~n~~m~Headbutt!
+146900	Ma'am!~n~~m~Just run, bro!
+146901	What the? 'Ey, 'ey, chill out!
+146902	Oh, it's not my car. It's my doctor's.~n~~m~Your doctor's?
+146903	I'm your woman now.
+146904	Yeah, yeah, let's jump her ass!~n~~m~Oh shit, goddamn!
+146905	Plus, they got a dress code, we all sweaty.
+146906	You ever thought about just ending it all? Making all the pain go away?
+146907	Ma'am!~n~~m~This ain't lookin' good for you, G!
+146908	Hey, wait!~n~~m~C'mon, OG!
+146909	Bro, what you doin'? Help me! Shit, I helped you out!
+146910	So you love me? I like that.
+146911	That's so sad...~n~~m~Yeah...
+146912	That's what they called me in the hospital.
+146913	You want crazy? I'll show you crazy!
+146914	But, you still got all the same views here, so,
+146915	Yeah. C'mon, show me the place.
+146916	Crazy! Yeah, I called you crazy! You crazy!~n~~m~No!
+146917	I can't- Oh, shit!~n~~m~Yeah, c'mon man, hold her.
+146918	Really? Oh, she is beatin' you ass!
+146919	y'know, just look around and shit.
+146920	Oh my God, that ass is jiggly.
+146921	Oh! I am so excited!
+146922	I just got a text. With big-ass emojis on it.
+146923	Okay, great. Let's go!
+146924	I'm still shook the fuck up, that's what's wrong.
+146925	Oh my God, ooo!
+146926	'Ey, she's beatin' my-
+146927	Look at your car. You done fucked your shit up, girl.
+146928	No-no, T. Stay focused.
+146929	I kinda love you. A little bit. I guess.
+146930	Okay, what is the matter with you? It's like your whole mood changed.
+146931	Get your ass off him! Oh my God, that ass is soft!
+146932	I stole it.~n~~m~What?
+146933	Oh, and an email, shit... lemme check this missed call too.
+146934	Oh, so fun.~n~~m~Pull this motherfucker over.
+146935	What did you say? Did you just call me crazy?
+146936	Get away, man, hurry up!~n~~m~Get the fuck off me!
+146937	Okay, I love you. Kinda...
+146938	Oh my God, you might've just killed her right there!
+146939	Yo, okay, over there. Yeah, right there. That's Effluvia.
+146940	Lemme see- lemme see this real quick.
+146941	Quit bringin' up old shit, that was a long time ago!
+146942	Hurry up, man. She's- oh, no! Man, she's fuckin' me up!
+146943	Get me out this bitch.
+146944	Well, get your hand game up, man! Do someth-
+146945	You was drivin' crazy back there. Shit was terrifying, not gonna lie.
+146946	Okay, okay, wait, wait! Don't jump, just...
+146947	You here on vacation?
+146948	'Cause you was standing on the fuckin' ledge!
+146949	Hey, how y'all doin'?~n~~m~Hey, we doin' good.
+146950	Self defense!
+146951	Um, never. Damn, what's wrong with you?
+146952	'Ey, you ain't that crazy, I apologize!
+146953	Oh my God!~n~~m~Is she good? Is she alright?
+146954	You want more?~n~~m~Hey, bro.
+146955	Oh no, that ho didn't!~n~~m~What?
+146956	'Ey, 'ey, the place is right here to the left.
+146957	But you told me you loved me!
+146958	So when do I move in?
+146959	Aw, no!~n~~m~Ma'am!
+146960	What's up? My name is Tyrone.
+146961	I'm sorry, miss...
+146962	Who are you calling crazy, bitch?
+146963	You talkin' to my man, bitch?~n~~m~She's just bein' polite.
+146964	You from around here or are you on vacation?~n~~m~Oh...
+146965	God, please! I'm sorry!
+146966	Hold up, that's the phone. That's the phone on vibrate,
+146967	Yeah, right here, pull over. Damn.
+146968	You are my man!
+146969	Oh, shit! She's beating my ass up!
+146970	I could be your little tour guide.
+146971	Get on, get outta here!~n~~m~You ain't shit, man!
+146972	Hospital? Oh, a-actually... y'know what?
+146973	Just... please save me from this crazy-
+146974	That's how it starts. First, it's "hi," and then she goes and... fucks you!
+146975	I take some of that crazy back! You just a little crazy!
+146976	Hold on, I'll hold her!
+146977	Man, I'm outta here.
+146978	Oh shit, she lockin' in, bro!
+146979	I'll never try to smash another white girl in my life!
+146980	They can't save you.~n~~m~Hey, hey, what's going on here?
+146981	Ain't never seen you before.
+146982	I'm not your man, and all she said was hi!
+146983	You were the one who mentioned marriage and kids at the beach!
+146984	Oh, I thought you just wanted to see it.
+146985	Oh, shit! 'Ey! Oh!
+146986	We need to get away from this broad, man. We gotta run!
+146987	We can't, like, go. They're real funny over there about who they let in.
+146988	Now just get down, stop trippin'!
+146989	Damn, this bitch got hands!~n~~m~You just gotta run, man.
+146990	No! I am not coming down until you tell me you love me.
+146991	Who cares about the big, jiggly cheeks?
+# --- nhom 0xffa511b17bae07c7 ---
+146992	No, I don't think anything's gonna stop you.
+146993	But it's nice to hear you have a good feeling about things.
+146994	You can't do that shit. I thought I was gonna watch you get shot.
+146995	I'm just saying... At the end of the day, he's still a guy.
+146996	Don't come asking for one of my kidneys though if it goes wrong.
+146997	You got lucky.
+146998	So we're all walking through an inch of toilet water...
+146999	Shit man, I wouldn't do it.
+147000	I guess you read that dude right though.
+147001	That's just how you are.
+147002	so we're all walking through an inch of toilet water,
+147003	Yeah, you're way more fun than a warzone.
+147004	So what, you just had a feeling it wasn't loaded? And you just ran with that?
+147005	It ain't your job to know how shit seems. I handle that.
+147006	I did more in my first week with you than I did on my first deployment.
+147007	The guards decided to do a search and a new girl tried to flush something and the toilet backed up
+147008	Man, what the fuck you mean “something seems off?”
+147009	He could have like three side pieces by now. How would you know?
+147010	Once you get out, everything's gonna happen.
+147011	I'm glad to hear that.
+147012	If a girl I match with on Pester is too hot I assume she's an organ trafficker or something trying to get my supple kidneys.
+147013	If you feel good about him, then I feel good about him.
+147014	But you gotta trust your gut, bro.
+147015	Just, keep a piece close, alright?
+147016	But... do you feel good about him?
+147017	If it says go for it. Go for it.
+147018	What's he been doing this whole time? You were gone for a minute.
+147019	but it's nice to hear you have a good feeling about things.

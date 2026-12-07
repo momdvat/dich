@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0248 | 350 dong | id 286045-286394
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0248_ban_dich.tsv
+# --- nhom 0x3697cea466d657cb ---
+286045	Damn it, got away!
+286046	I know you now!
+286047	Now your friend there, he needs to hush up.
+286048	Got somethin'?
+286049	Fuckin dumbass.
+286050	One adult male...
+286051	Body here. Smells dead.
+286052	Shh. You hear that?  It's your heart...
+286053	Got this one, get the other!
+286054	Glad you're back, fucker!
+286055	Huh? He still gone?
+286056	I know you now! I'll find you!
+286057	You like the Grassrivers, miss? I like em...
+286058	Son of a bitch got away.
+286059	Finger slipped.
+286060	I want some too.
+286061	We lost 'em. Shit!
+286062	Ohh! Now he's steppin' up!
+286063	I won't hurt you...
+286064	Get the fuck away from her.
+286065	Miss, I suggest you play it off...
+286066	How fast can you run?
+286067	It's just me today then? Assholes...
+# --- nhom 0x1b00ca9f08b795d9 ---
+286068	Come on, don't do this!
+286069	I see you following me.
+286070	Uh, it's kinda rude to listen in...
+286071	Look what did I even do to you?
+286072	I'm gone, okay? I'm gone.
+286073	Why are you being such an ass?
+286074	Think you're real funny, don't you?
+286075	I'm calling the cops, don't test me!
+286076	I know I look good, but you don't have to stare.
+286077	Look ,just leave us alone!
+286078	Don't take that! You don't have to take it!
+286079	Pathetic. Pathetic!
+286080	Let's quit while we're ahead, okay?
+286081	Uh, do you mind? We're talking here.
+286082	Oh, God. I'm gonna shit myself.
+286083	We don't need to do this.
+286084	To hell with this, we're leaving!
+286085	Exactly. You messed with the wrong lady!
+286086	Get out! You don't belong here!
+286087	Hey! Hello!
+286088	Thanks for ruining my vacation!
+286089	You had your fun. You can go now.
+286090	Really? You again?
+286091	Nope! Time to go, time to go!
+286092	That means move your ass!
+286093	Get off my car!
+286094	Yeah, That's what I thought!
+286095	What was I? Oh.
+286096	You're a bit close.
+286097	Fucking psycho! I'm done with you.
+286098	Alright, where were we.
+286099	Welp! Time for me to get into some trouble. See ya!
+286100	Not listening. Bye.
+286101	Are you dead? Fuck, fuck!
+286102	Err, you need something?
+286103	If you won't leave, then I will!
+286104	I wouldn't try your luck with this asshole.
+286105	Huh? Get outta here, what the hell?
+286106	No way, screw this!
+286107	Huh, well, I didn't see whatever's happening here.
+286108	Hello? Send a cop. Send two cops!
+286109	Okay, screw this. I'm leaving.
+286110	Don't try that again!
+286111	Know what? I don't wanna die today, screw this.
+286112	Okay, guys, we're running late for karaoke, so.
+286113	Hey, stop it! Leave her alone!
+286114	Leave him alone, he's cute!
+286115	Fuck this! I'm calling the cops!
+286116	Lady! Leave! You're ruining the mood.
+286117	Oh, ooh, ouch.
+286118	We-we- we can see you back there.
+286119	No! That's my car!
+286120	Sir, you can go now!
+286121	Is this guy serious?
+286122	Uh, I thought we were having fun.
+286123	Well, you can suck my left tit.
+286124	Sir, are you insane?
+286125	Don't push your luck!
+286126	Well, okay, sweetie.
+286127	Coastin', baby. Coastin'.
+286128	What's your damn problem?
+286129	Good luck! I'm not drunk enough to deal with this.
+286130	I don't have a clue.
+286131	Well, bye now.
+286132	Thanks, sweetie.
+286133	Time to get going, don't you think?
+286134	Leave! Get off the road!
+286135	Look, whatever this is, I don't want it.
+286136	Jesus! Get away from me!
+286137	Ugh, just don't let it happen again.
+286138	No! Get away!
+286139	Is there something I can help you with?
+286140	Can't talk, sorry, got places to be.
+286141	What? Like what you see?
+286142	Wait, wait. What did you just say?
+286143	Hey, that's my drinking buddy, leave 'em alone!
+286144	Fucking weirdo!
+286145	Yeah, I'm in this now!
+286146	Shit, are you alright?
+286147	Tramp.
+286148	Hmm. Alright.
+286149	Are you shitting me? Again?
+286150	Shitstain.
+286151	Dammit, get down! I'm serious!
+286152	Lady, what is wrong with you?
+286153	I got better things to do.
+286154	Hey. Back for more, I see.
+286155	Fine! Forget this! I'm on vacation.
+286156	Hey! That's my phone, Goddammit!
+286157	Dammit, dammit, dammit!
+286158	I am not in the mood for this.
+286159	Okay! Fuck this.
+286160	Really? Ugh.
+286161	Well. It's time for me to, uh, get going.
+286162	The hell? Fucker!
+286163	Aww, come on! My car!
+286164	Seriously. Out. Now.
+286165	Oh. You again.
+286166	Thanks. You're sweet.
+286167	Ugh! I've wasted enough time on you.
+286168	Um, no. I'm not doing this.
+286169	Uh, we're busy, you can't see that?
+286170	Assface!
+286171	Hey! Little help, here?
+286172	Uh, not my business. Carry on.
+286173	Alright, well. There's a Duke 40 with my name on it.
+286174	Hey. Let's work this out.
+286175	Oh God. Again?
+286176	What the hell? What are you doing here?
+286177	Fuck off, thanks!
+286178	Screw this and screw you!
+286179	You know what? Just leave me alone.
+286180	This'll make a good story at the bar later.
+286181	It's all good, I gotcha!
+286182	Stop! Just leave me alone!
+286183	Fuck off, alright?
+286184	Hello? You can't hear me?
+286185	Don't do something you'll regret.
+286186	Uh-uh! Fuck you!
+286187	What did you do to my car?
+286188	Oh, is this what we're doing?
+286189	Actually, you know what, you're not gonna mess up my good time.
+286190	Whatever, screw this.
+286191	Whatever. I don't have time for this!
+286192	What's your problem, asshole?
+286193	Shit, shit, shit! Take it easy!
+286194	I-I- I, I was, was just leaving.
+286195	Not a good time, alright?
+286196	Well? What's it gonna be, big man?
+286197	I can't! Stop!
+286198	Uh, sorry, are you talking to me?
+286199	I'll shoot! I will!
+286200	Again? You're coming on a little strong.
+286201	Whatever you want, whatever you want.
+286202	Find someone else to screw with, we're busy.
+286203	What the hell? Why are you being like this?
+286204	We're leaving. We were never here.
+286205	Whatever. I have better things to do.
+286206	Oh! Oh my God, what are you doing?
+286207	Last chance, we can still walk away from this!
+286208	Shit, dammit!
+286209	I don't even know you!
+286210	Oh shit, shit, are we doing this?
+286211	No. I've had enough of your shit, okay?
+286212	Shit, do they need help?
+286213	Uh, not right now, hon.
+286214	Don't make me do this!!
+286215	Don't! I'll shoot!
+286216	I have had it!
+286217	Hey we're having a good time. Let's relax.
+286218	No, my God! Fuck! Fuck!
+286219	Just you wait! Cops'll deal with you any minute!
+286220	Something you need us for?
+286221	Just let me go, okay? Please!
+286222	I don't think you should be up there.
+286223	Uh, did you not hear me or something?
+286224	Watch it! Are you drunk, or something?
+286225	You are not gonna mess with me!
+286226	Stop it, you ass!
+286227	Oh, come on, already!
+286228	Please! Please, don't!
+286229	Okay. This is weird.
+286230	Hmm. What was that?
+286231	Ugh! I'm gonna let the cops deal with you.
+286232	We're done with you. Bye.
+286233	Okay, see ya later.
+286234	Some people just can't take it easy.
+286235	Alright. Ugh!
+286236	Hey! Get away from him!
+# --- nhom 0x92afab28194034a8 ---
+286237	I don't even care anyway...
+286238	Yeah, well my dog looks better than you and that bitch is ugly!
+286239	I'll let the cops get goin' with you. I'm outta here.
+286240	That ain't cool, man!
+286241	Is this some kinda sick joke?
+286242	You're actin' like a bitch, lemme handle this.
+286243	You just, you just said somethin' bout me, didn't you?
+286244	Real funny.
+286245	Come on,hit me! I'll let ya get one in for free!
+286246	Yeah, I knew you weren't gone do nothin'.
+286247	Hey... whoa! I had my fun, I'm leavin...
+286248	She don't bite or nothin'. Might ride your leg a bit though.
+286249	Guess you're havin' a bad day!
+286250	You gotta be kiddin' me man...
+286251	Yap, yap, fuckity yap... Jeez! This how you spend your time?
+286252	Nah, you started this shit, let's finish it!
+286253	Lemme go! You can't do this!
+286254	Make some fuckin' room!
+286255	You're lucky I gotta be somewhere!
+286256	So what? We got a problem here?
+286257	Suck my dick! And the balls too!
+286258	We ain't even get to the good part yet!
+286259	I don't know you... do I?
+286260	What I tell you 'bout these ones?
+286261	Make a move, pussy!
+286262	You're gonna be this close, you better be ready to swing...
+286263	I don't know what the hell is wrong with you but I'm out, alright? I'm gone.
+286264	Nah, fuck this, I'm fuckin' done with you.
+286265	Don't even try it, shitstack.
+286266	Whoa what the hell got into you?
+286267	Pick that up before I get mad!
+286268	Wha? Wait are you listenin' to us? Fuckin' freak?
+286269	Watch out, we're comin' through.
+286270	You're headed for a bad time, followin' me!
+286271	Ohp! I think she likes you. Prolly smell like me.
+286272	Mm. Hey.
+286273	You're outta your mind, man. I'm through with this.
+286274	Screw this... I can't run no more...
+286275	Stop ridin' my ass! Go somewhere already!
+286276	Uhh, who the hell are you?
+286277	Yeah, I don't know 'bout this one.
+286278	Eat it!
+286279	Just leave and I'll forget all about this, alright?
+286280	What you wanna get into, huh?
+286281	We don't got time for you. Get lost.
+286282	Don't touch me, fuckin' weirdo!
+286283	You don't got somewhere to be?
+286284	You ain't... goin nowhere!
+286285	Hey! Hey! Get... off!
+286286	Just get outta here! We ain't gonna say nothin'!
+286287	Shit! Relax, man, alright? Be cool.
+286288	Pfff, you ain't even fun to mess with anymore. I'm outta here.
+286289	Look at that! Dead, dead, dead! Dumbass!
+286290	The hell even was that...
+286291	What are you doin', stupid?
+286292	That was cheap!
+286293	Oh my God, what the hell! Goddammit!
+286294	Can't talk, ol' girl here's a runner.
+286295	Don't just sit there and look stupid! Answer me!
+286296	To hell with this! We're done here, let's go!
+286297	I wanna go. So, let's do that.
+286298	'Ey! You kiddin' me?
+286299	Don't get comfortable motherfucker, get out!
+286300	Hey! You tryin' to get me goin' or somethin'?
+286301	Aw, yeah, she's really somethin'. Best muddin' buddy you could ask for!
+286302	Hey maybe try not bein' a dumbass!
+286303	What? You scared?
+286304	I don't like bein' followed.
+286305	I don't got all day, motherfucker, Move!
+286306	Who the hell's this lady?
+286307	You clearly ain't cut out for this, lady.
+286308	What the? What is that?
+286309	Lemme get a few hits in!
+286310	Blah, blah, blah! Shut the fuck up!
+286311	The hell you waitin' for?
+286312	You don't hear me talkin' to you?
+286313	Get the hell offa my car!
+286314	Let's do this again some time, eh?
+286315	You're sad, man! Just sad!
+286316	I got this man, I been wantin' to fuck somebody's day up.
+286317	Well damn, what'd he do?
+286318	Get outta here! You're pissin' me off!
+286319	Beat 'em down!
+286320	The cops are gonna be all over this!
+286321	Think that gun makes you tough?
+286322	The hell do you think you're doin'?
+286323	Hey, hey, man! What are you doin' with that?
+286324	Whoa, no, no, no!
+286325	You gonna stand around or you gonna do somethin'?
+286326	I'll beat you down!
+286327	I don't believe this shit! You really came back for more?
+286328	You're in over your head...
+286329	You hard a hearin'? Get. Lost.
+286330	Fuckin' say somethin' before I get really mad!
+286331	I'll put the cops on your ass real quick. Don't think I won't.
+286332	Get some!
+286333	You ain't no fun.
+286334	Hey, don't... don't fuck with me!
+286335	Oh you're smart huh? Let's see how far that gets ya...
+286336	You fuckin'!
+286337	You can pet her.
+286338	Why you tryin; to get all pissy with me?
+286339	Uhh, I dunno.
+286340	This ain't funny, man. Put it away.
+286341	Yeah! Come on!
+286342	You know what, fine, don't do nothin'. You're just savin' me the trouble.
+286343	Calm down before you get hurt.
+286344	I ain't gone tell you again!
+286345	Hol' up... What? This better be good.
+286346	Hey I'm the only one that fucks with my buddies!
+286347	'Ey you can't go where we're goin'.
+286348	Scared shitless, huh? Yeah, you better stay that way...
+286349	Hello? Yeah send a few cops down here, would ya?
+286350	You ain't shit, you know that?
+286351	Wackjob...
+286352	I know how to use this!
+286353	You better think twice...
+286354	Find somebody else to fuck with!
+286355	This some kinda joke?
+286356	I got'chu pissin' your panties...
+286357	You think you're real fuckin' funny don't you?
+286358	I done had enougha you weird motherfuckers. I'm out.
+286359	Ahh, you... you broke my goddamn nose!
+286360	You can't drive for shit!
+286361	Nope. Don't even bother.
+286362	Okay, okay! You made your point!
+286363	Don't be stupid, man!
+286364	I'll take care of this!
+286365	The hell you up to, waitin' around like that?
+286366	Yeah that's what I thought.
+286367	This ain't a fair fight. You couldn't hurt me if you tried, lady.
+286368	Go home. Now.
+286369	Now look at you!
+286370	You? Nah, man, we ain't doin' this again!
+286371	That don't sound too good.
+286372	I know you fuckin' hear me!
+286373	You ain't movin' fast enough! Go!
+286374	Oh. I guess Princess wants to say 'hello'...
+286375	Ah, you know, livin' fast, fuckin' faster.
+286376	Can y'all shut, up?
+286377	You gonna keep us waitin'? Huh?
+286378	Ya right about that.
+286379	I can't do that man, no!
+286380	This ain't no fuckin' playground we'll put you down!
+286381	Hit me! What you waiting for?
+286382	Hey man! 'Ey!
+286383	Yeah! Stay down!
+286384	You think you're a real badass, don't ya?
+286385	Hey, the hell?
+286386	Looks like we found ourselves a dumbass, boys.
+286387	Uh, thanks. I think.
+286388	My car! Ya fuckin' idiot!
+286389	Hell yeah, nice gun, miss.
+286390	Ahh, man, come on! I wasn't ready!
+286391	I-I don't even know what I'm doin' here, fuck this.
+286392	Know what? Fuck it. I ain't even got time...
+286393	Get the hell out here, I wanna punch somethin'!
+286394	Hell nah, let's go.

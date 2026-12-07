@@ -1,0 +1,352 @@
+# GTA6 VIET HOA | phan final_p0018 | 345 dong | id 210159-210505
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 345 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0018_ban_dich.tsv
+# --- nhom 0xe3f9895229a599dd ---
+210159	Apparently, I'm the first person to fail the physical exam eleven times before finally making it in. But that's just the kinda guy I am... resilient.
+210160	Glad that didn't get too crazy...
+210161	Dispatch, I lost visual. Gonna keep searching.
+210162	C'mon, just let me go...
+210163	Don't move, stay right there.
+210164	Dispatch, can I get our perp's vehicle description?
+210165	Hold on, did you just say what I think you said?
+210166	That's them alright, dispatch, confirmed. I'm moving in...
+210167	Hey, hey, stop right there!
+210168	Comply! Drop the gun!
+210169	No sign of our guy, still looking!
+210170	Yup, that's affirmative dispatch.
+210171	Ugh, just bunch of little whiners...
+210172	Hey! I need you gone! Right now!
+210173	Turn around! Right now!
+210174	Police! Show me those hands!
+210175	You guys are just making things worse for yourselves! You need to give it up!
+210176	Hey, get outta here, come on! And you better delete that!
+210177	Watch that gun!
+210178	299, K9 unit has been released.
+210179	Knuckleheads everywhere...
+210180	Damn, it's not ours...
+210181	Hey, move! That's a police order!
+210182	Whatever, you're lucky my break's about to start.
+210183	Right now! Drop it!
+210184	I'm this close to takin' you in!
+210185	Ooh, that really cuts deep...
+210186	299, suspect is running, they're on foot.
+210187	Whoops! Looks like you hurt yourself there. You can go now.
+210188	Just trying to get through the day without running.
+210189	Watch for movement!
+210190	No, never mind, dispatch. Not our perp...
+210191	Oh shit... Hey! Stop right there!
+210192	Look at this one. Definitely scared of us
+210193	299, I'm headed that way.
+210194	Man, that hotdog from earlier's really movin' and shakin' in my stomach. Lot goin' on in there. If we get a runner, I might need to let the bullets do the chasing today.
+210195	Does anyone have a visual?
+210196	Whatever, I don't even care. What were we doin'?
+210197	Okay, okay, enough of that...
+210198	They've got nowhere to go!
+210199	Again, do it again!
+210200	Crap, we got a runner!
+210201	Don't resist!
+210202	Come on! Put those hands up!
+210203	I won't say it again, go! Now!
+210204	I don't got eyes on her!
+210205	Come out now, or I'm sending the dog in!
+210206	Oh man, new sandwich shop? I gotta patrol over there...
+210207	C'mon... just come out!
+210208	Watch out, they've got a stun gun!
+210209	How the hell did we lose 'em?
+210210	Hey, let me chat with you for a sec...
+210211	There! I see 'em!
+210212	Hey, I already told you, shut your mouth!
+210213	Hold on, dispatch, I really think that's our perp!
+210214	Just, just don't call me again!
+210215	You've gotta listen to us, that's how this works...
+210216	'Scuse me, sir? Mind telling me what's going on here today?
+210217	Oh, what do you know, that was almost clever!
+210218	I have to get back to some, uh, official police business, so just... be careful.
+210219	No. No. Too busy to talk.
+210220	Just don't go, uh... shooting anyone with that, alright?
+210221	We got a weapon!
+210222	They're not stopping!
+210223	Wow, that looked bad, are you good?
+210224	Runners! We got runners!
+210225	Wow. That's considered dancing these days? Huh.
+210226	Ah, never mind dispatch. It was nothin'...
+210227	Hey! Stay right there!
+210228	Make a perimeter, let's lock this area down!
+210229	Not now, okay?
+210230	Come on, do it!
+210231	I've got no visual
+210232	Shit, hey! Here!
+210233	Hey! You can't be filming this! Delete that!
+210234	What? Yeah, hi...
+210235	Yup, we're on it, dispatch...
+210236	Oh shit! They're right here!
+210237	Not my fault people respect and admire me.
+210238	Sir? I'm gonna need you to move it along..
+210239	Proceed with caution, suspect appears armed!
+210240	Move it! And clean up your act!
+210241	Dispatch, K9 unit is active on the scene.
+210242	Stop resisting! He's not gonna let up until I tell him to!
+210243	Crap, they're running!
+210244	No, not again! Stop!
+210245	That's it, time for you to leave...
+210246	Police! Put down the gun!
+210247	299, god... Dispatch, we got a body.
+210248	There's nowhere to go, give it up!
+210249	Come on, that's enough.
+210250	Comply or you're getting shocked!
+210251	Hey, you need cool off. You're gonna stay right here until I say you can go.
+210252	Oh shit, the dog, take 'em down! Take 'em down!
+210253	Step out! Right now!
+210254	Let me see those hands!
+210255	Look, err... let's just... Yeah. I think I'm done here.
+210256	I got eyes on him!
+210257	Last chance, come out now or we're coming in!
+210258	Stop, immediately!
+210259	Keep your eye on her, she's got a weapon!
+210260	You know following an officer's one of the dumbest things you can do...
+210261	Oh, visual! I have visual!
+210262	Dispatch, I think I see our perp...
+210263	I hate when junkies talk to me...
+210264	Hey, shut it, okay?
+210265	Yeah dispatch, there's nothing here.
+210266	Enough outta you, just move along
+210267	Okay, that's enough from you! You're coming with me!
+210268	Enjoy your freedom while you can, I see you again, I'll find something to arrest you for.
+210269	Stay right there! Stay right there!
+210270	You think you can leave? No, you're a threat to public safety. Look at you, you're still angry.
+210271	Hands behind your back, nice and easy...
+210272	Alright, ma'am, time to go, let's move it along...
+210273	Confirmed, that's our perp! Send additional units!
+210274	That's enough, just put your hands up!
+210275	299, got someone acting a bit unusual here, could be our suspect...
+210276	Nothin' to see, keep it movin'...
+210277	Argh, what're you doing, stop!
+210278	Let's just call this a warning, alright? You should feel lucky I'm being nice.
+210279	Hey, c'mon, you don't wanna do this!
+210280	Oh crap oh crap oh crap...
+210281	299, I think I got a visual as well...
+210282	Dispatch, we got more wounded here!
+210283	Hey, watch yourself...
+210284	Oh wow. Wow...
+210285	No visual
+210286	Back up for me, please...
+210287	Keep your hands up!
+210288	Okay, well fuck you!
+210289	~sl:0:2.95~You guys ever crap yourself during a foot chase?~sl:0:4.93~'Cause, uhh... I haven't... 'cause I haven't, but-but, I heard it's normal, actually.~sl:0.09:3.23~Soldiers do it all the time. I'm basically a soldier.~sl:0~Not that I've crapped myself.
+210290	Come on now, let's clear the area!
+210291	Quit driving like an idiot!
+210292	He couldn't've gotten too far!
+210293	Hold on, you trying to interrupt me doing my job?
+210294	Hey, quit being annoying or you're gonna get arrested!
+210295	Belville PD, I need you to come out where we can see you and surrender, nice and easy!
+210296	Hey, that's enough!
+210297	She's pinned!
+210298	Searching for suspect!
+210299	You ever look at the parking citation people and just think, that's the life right there? I mean, they uphold the law, they serve justice, and they don't get shot at or ever have to run.
+210300	299, lost visual, gonna keep lookin'...
+210301	Can one of you guys tell me what's going on here?
+210302	Let's just keep things calm...
+210303	Back off, now!
+210304	Perp's definitely still here, right?
+210305	It's time to give up, come out!
+210306	Hey, off the bike!
+210307	299 on scene.
+210308	Hey! Impeding an investigation, verbally assaulting an officer, you're rackin' up some charges right now.
+210309	299, we need backup!
+210310	Hey! I need you to leave the area, right now...
+210311	Comply or you get the stun gun, okay?
+210312	Ugh, what is it this time?
+210313	Leave! I'm not gonna say it again!
+210314	Whoa, shit – suspect's got a stun gun!
+210315	Dispatch is that backup comin' or what?
+210316	~sl:0:2.39~I'm so sick of perps disrespecting us.~sl:0:3.17~I was chasing this shoplifter, and I got a little winded,~sl:0.07:4.88~so I lie down to catch my breath, and he comes over like, “You good, officer?”~sl:0.51~I had to stun gun the hell out of him after that.
+210317	We got an injured officer here!
+210318	Too close, gimme some space...
+210319	Gotta stay ready, come on...
+210320	Wait, no, dispatch! I'm positive that's our suspect!
+210321	Wait, wait, if you let me live, I won't say a thing! I don't give a crap about my duty or whatever! Please!
+210322	Come on, put that away...
+210323	Dispatch, I might have eyes on our suspect...
+210324	I have eyes on our suspect, proceeding with caution!
+210325	You're just making it worse!
+210326	God... shit. Stop! Stop running!
+210327	Give me your hands, come on!
+210328	Oh, I got you! Freeze!
+210329	Why're they so friendly?
+210330	Watch his hands!
+210331	Yeah, okay, now no sudden movements...
+210332	Hey, hey! That is police property, what are you doing?
+210333	Confirmed, it's our suspect. Moving in...
+210334	That's them, confirmed! Moving in!
+210335	What are you doing back here? If you're not gonna obey the rules, then you and I are gonna have to chat...
+210336	Oh god, there's wounded here, dispatch...
+210337	Suspect has entered a vehicle!
+210338	God damn...
+210339	299, might've got eyes on our suspect...
+210340	Well, we should probably look busy...
+210341	Oh, wow, big talk from someone who I could make shit their pants with my stun-gun.
+210342	I think we can consider this situation over, right? I'm good...
+210343	Come on, we can find her...
+210344	Hey there, you from around here? Need directions or something?
+210345	I need you to clear outta here, let's go...
+210346	~sl:0:2.51~It's quiet so far. I like that.~sl:0:4.4~One time I accidentally turned my radio off and had the best day of my career.~sl:0.41:4.23~Just driving around eating food with police discounts.~sl:0.07~Maybe we “accidentally” turn it off again today?
+210347	Weird mask. What's it for?
+210348	Yeah, sure. Just part of the job...
+210349	Don't you just hate it when the dispatch lady is super vague? Like “hispanic female,” okay, that's half the city. Give me something to work with. Petite, curvy, busty, bottom heavy? Paint me a picture, dispatch.
+210350	I need you to put the gun away...
+210351	All this morbid curiosity... Kinda messed up.
+210352	Oh dear God, what did you do, you freak?
+210353	Anyone have eyes on?
+210354	299, on scene!
+210355	You gotta put the weapon down.
+210356	Hey, you don't know what you're doin', let the police handle this...
+210357	Glad that ended when it did...
+210358	Stop or I'll... I'll shoot!
+210359	Dispatch, someone just, they jacked my vehicle!
+210360	Hey there, you guys behavin' yourselves?
+210361	Jesus Christ... dispatch, we got multiple bodies, I repeat, multiple bodies!
+210362	Okay, let's just keep it moving...
+210363	I might have something...
+210364	What now? Trying to figure out if hittin' me would be a felony? There's one way to find out ...
+210365	Okay! Now just stay where you are!
+210366	Stupid idiots...
+210367	Oh shit, is that me? Who filmed that?
+210368	Hell no, fuck that!
+210369	You need to come out into the open where we can see you!
+210370	Dispatch, officer down! Fuck... I think they're dead...
+210371	Yeah, sure
+210372	Keep eyes on her!
+210373	Would you just stop the vehicle already?
+210374	You think you get to walk away after that? Nope, I'm not done with you.
+210375	He's got a weapon, use caution!
+210376	Dispatch... I can't, dispatch... Perp's an athlete or something...
+210377	Like this so much why don't you just sign up?
+210378	Think you gotta teach this one a lesson.
+210379	Move the vehicle, now!
+210380	Think I just saw our suspect, gonna check it out...
+210381	Woah, hey...
+210382	Hey! You can't be doin' that around here, move along!
+210383	Got one exiting!
+210384	They're switching vehicles!
+210385	Hey, let's go, gotta clear out...
+210386	Yeah, I did that.
+210387	Whoa, wait, please... I'm just gonna walk away and forget all of this, okay? You're good...
+210388	Great, that cut into my break...
+210389	Okay, so, yeah...
+210390	What am I lookin' at here?
+210391	Gah, someone get me some help! Come on!
+210392	Alright, let's start setting up a perimeter!
+210393	~sl:0:2.91~God, I hate the fabric on these uniform pants.~sl:0.4:4.33~Like, you wouldn't get this, but the level of ball sweat is unacceptable.~sl:0:1.62~I can feel 'em dripping.~sl:0.82~Yup, there's another drop down my leg. You ladies have it so easy.
+210394	I need you all to settle down!
+210395	Jeez, you alright?
+210396	Vice City Police! You need to approach us with your hands above your head, no funny crap!
+210397	Whoa, what the-? Step away from that body!
+210398	Never mind on that last one, dispatch...
+210399	Crap, hey! Hey!
+210400	Fuck! I need some help!
+210401	Oh shit! God damn it, they're running!
+210402	If you don't comply things are gonna get a lot worse!
+210403	Okay, good, just stay right there...
+210404	You messed up!
+210405	This is serious stuff, you're interfering with our work!
+210406	Think we got a cop-hater here.
+210407	Gotta keep this area clear, people, let's go!
+210408	Let's stay calm, we're just gonna have a chat back at the station, okay?
+210409	Buddy, how's it goin'?
+210410	You either leave right now or you get arrested. Those are the options.
+210411	Okay, what were you sayin'?
+210412	Whoa, whoa, hey stop! Stop!
+210413	Hope you enjoyed driving while you could, 'cause you're done now!
+210414	Shit, I'm cramping! Cramping bad, fuck!
+210415	This is the Hamlet Police Department! You need to surrender, and approach us with your hands above your head!
+210416	Alright, yeah, I'll do it.
+210417	Ugh, whatever, anyway...
+210418	That's enough, alright?
+210419	This is your last warning! Do. Not. Move!
+210420	Hey, hi, you wanna fill me in on what's going on here, ma'am?
+210421	Oh, nice...
+210422	Did you hear me? I said move it, let's go!
+210423	299, we need air support!
+210424	Uhh, you need somethin' else?
+210425	Hey, better leave him alone!
+210426	Stop right now or you're getting the stun-gun!
+210427	Go ahead. Let's see how bad this can get for you.
+210428	Last chance, stop the vehicle!
+210429	Don't shoot, please! I give up!
+210430	Cover all the exits!
+210431	Hi there, wanna tell me what's going on here?
+210432	Just stay where you are, okay?
+210433	Hold on, what's going on?
+210434	Hey, important police work happening here, move along...
+210435	Hey, what's goin' on here?
+210436	You are obstructing an officer! Move!
+210437	Alright! Now remain calm, don't try anything!
+210438	Dispatch...  they slipped us...
+210439	Hey! What are you doing? You can't be here!
+210440	Hey, calm down now or you'll be calming down with cuffs on!
+210441	Stop! Right now!
+210442	Step off the scooter!
+210443	Hey, we'll let you go, no questions asked! Right guys? They all agree, I promise...
+210444	Oh! Alright!
+210445	Just stay where you are, we can take care of this nice and easy...
+210446	Wait, I'm one of the good ones!
+210447	299, we need SWAT officers down here!
+210448	Last chance! Drop the gun!
+210449	Come on, you can talk to me here or in the back of my cruiser...
+210450	Uhh, hey, what's going on with your buddy, there?
+210451	Hey! You almost HIT me!
+210452	I'm gonna need you to turn around
+# --- nhom 0x44df86558b1d9b7f ---
+210453	Attack the penthouse
+210454	Choose weapons and leave the ~o~area~s~
+210455	Distract the ~e~helicopter~s~
+210456	Defend ~o~Lucia~s~
+210457	Run to the ~o~garage~s~
+210458	Help Lucia
+210459	Get back to Giorgio's ~o~office~s~
+210460	Jump
+210461	Take the elevator to the ~o~first floor~s~
+210462	Balcony
+210463	Escape from the helicopter
+210464	Use the ~o~computer~s~
+210465	Cover ~o~Jason~s~
+210466	Get to ~o~Lucia~s~
+210467	Retrieve the ~o~hard drive~s~
+210468	Find a way to ~o~Giorgio's office~s~
+210469	Find a way out
+210470	The hard drive was destroyed.
+210471	Select Rifle and leave the ~o~area~s~
+210472	Climb the ~o~car~s~
+210473	Take out the ~e~enemies~s~ on the balcony
+210474	Rescue ~o~Lucia~s~
+210475	Evade the ~e~helicopter~s~
+210476	The computer was destroyed.
+# --- nhom 0x65edd141ebabd0a6 ---
+210477	Smash up the gang member's ~o~property~s~
+210478	Save ~o~Mia~s~
+210479	Clear the ~o~junk~s~ from the front lawn
+210481	Pull the mattress from the pool
+210482	Hold ~INPUT_CONTEXT_LT~ ~INPUT_CONTEXT_RT~ to pull the mattress
+210483	Mia was spooked by the cops.
+210485	Mia's car was destroyed.
+210486	Get in the ~o~excavator~s~
+210487	Drive to Mia's ~o~office~s~
+210488	The excavator was destroyed.
+210489	Examine
+210490	Throw
+210491	Help ~o~Mia~s~
+210492	Throw the junk at the ~o~house~s~
+210493	Drive to the ~o~house~s~
+210494	Find the source of the noises
+210495	Get in Mia's ~o~car~s~
+210496	Grab the ~o~mattress~s~
+210497	Mami Knows Best
+210498	Press ~INPUT_ATTACK~ to throw the junk into the ~o~dumpster~s~
+210499	Wait for ~o~Mia~s~
+210500	Pull
+210501	Explore the ~o~house~s~
+# --- nhom 0x67ad2ed87b3275c0 ---
+210502	Dude, what the hell? Did you hack my location or something?
+210503	Trespassing is fucking serious, bitch. You can go to jail for two months, trust me.
+210504	Will you stop fucking following me, loser? I don't have any money! My dad locked my fucking account, okay?
+210505	What do you want, fuck-twat?

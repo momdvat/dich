@@ -1,0 +1,196 @@
+# GTA6 VIET HOA | phan final_p0730 | 192 dong | id 425308-425499
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 192 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0730_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+425308	You just wanna get pinned by those cheerleader legs ~BLIP_EMOJI_FLEX~
+425309	Hold ~INPUT_AIM~ to aim a grenade and other explosives.~n~~n~Press ~INPUT_ATTACK~ to throw a grenade, or hold ~INPUT_ATTACK~ to pull the pin and prime it before throwing.~n~~n~~b~Tip:~b~ While aiming a firearm, you can hold ~INPUT_QUICK_THROW_AIM~ to quickly throw your last equipped explosive.
+425310	Pay attention to your surroundings and look out for anything unusual. Investigating strange noises, confrontations, and accidents may lead to new opportunities.~n~~n~To interact with anyone, press ~INPUT_INTERACT_LOCKON~ while looking at them. While in a vehicle, hold and release ~INPUT_INTERACT_LOCKON_VEH~ to interact with people.~n~~n~You can also focus ~INPUT_SPECIAL_ABILITY~ to slow time, highlight nearby items, and to pick up on the direction of unusual noises.~n~~n~~b~Tip:~b~ Press ~INPUT_INTERACT_LOCKON~ then press ~INPUT_AMBIENT_INSPECT~ to more closely inspect your surroundings.
+425311	Mutated American Herring Gull
+425312	@tory_travels
+425313	Griffin - Hook Range - Beginner Challenge
+425314	Dominoe St
+425315	DJ Dicky attempts exorcism on evil neighbor
+425316	You done yet? Just saw one of them leave the gym.
+425317	TREASURE HUNTING
+425318	Reggie & Don~n~Vice Squad~n~'82
+425319	Rizzler
+425320	@MadPants_2
+425321	M7 Recruit
+425322	A special green card featuring Anthony Ross, a football player for the Vice City Manatees.
+425323	Trip canceled
+425324	Drank.
+425325	LC - Crosstown to Little Cuba
+425326	Injured on the job – can I sue Sahara?
+425327	@KalebRider
+425328	Not now
+425329	Basketball Rookie
+425330	DECK HEDZ~n~~n~Most DOMINANT~n~~n~AMERICA'S NEXT TOP HOOKER~n~~n~BEVERLY~n~TITLE CHAMPION '14
+425331	Leonida Point
+425332	Your personal vehicles can be delivered using the Scooter Bros app. Open the app on your cell phone to request delivery.
+425333	War hero turned maverick fitness guru Nolan Crockett solves obesity epidemic
+425334	Vapid Montagne XL
+425335	Throw Snack (x ~2~)
+425336	Complete more workouts to unlock heavier weights.
+425337	Don't bring those cops to the dropoff! Lose them!
+425338	~BLIP_AMBIENT_WARDROBE~ Wardrobe
+425339	Raul is planning a major bank job. He said to hit some smaller branches first to sharpen your skills.
+425340	Requires restoration
+425341	@ChucksTackleAndShot
+425342	Hey just saw this, think this was the hotel party we were at! You don't think it's got anything to do with Mattia putting us on hold?
+425343	@thomasbing
+425344	[case thuds]
+425345	Wait for me, I'm coming with you.
+425346	Mission Blip: Cal
+425347	Mission Blip: Fix Up the House
+425348	NW 7th Ave
+425349	By Jaylen Taylor~n~~n~Volunteers at a community center in La Perle were delighted when former singer and actress turned Leonida Senator Camila Fuentes made an unscheduled visit.~n~~n~The senator explained that she'd asked the car to stop after recognizing the crab shack where she shot the video for the number one single, Street Romeo. Fuentes showed that she could still pull off her signature "triple time twerk", much to the enjoyment of the volunteers.~n~~n~However, the mood became serious when the senator said that times had changed in La Perle since Street Romeo, and that gang violence was out of control. Fuentes promised that with her tough stance on law and order, local communities in Vice City would once again feel safe and be able to "twerk wherever, and whenever, they choose".
+425350	@STOCKYARDWALLS
+425351	@fussyhussy
+425352	You can store Lucia's clothes in your vehicle to take when you meet her.
+425353	Santino, the Y Hotel concierge, wants to speak in the hotel lobby.
+425354	OMG Jason are you OK? I just saw your house!
+425355	Adds texture to the image.
+425356	@MartenTooSmooth
+425357	An ex-military group are using a Leonida Carrier warehouse to export illegal firearms.
+425358	Hey, at the antique store. Gonna try and find Halifax. Want to meet me?
+425359	LATER, BACK AT GENERAL DREK'S COMPOUND. THE T.A.R.D.S REGROUP AFTER THEIR DEFEAT...~n~"Total Annihilation Rampage Death Squad, my ass! You aren't T.A.R.D.S at all!"~n~"You let them win like everyone does! I'll make sure the next T.A.R.D.S are real T.A.R.D.S! You're all fired!"~n~"Their super sympathy was too powerful!"~n~~n~GO SPECIAL FRIENDS FORCE, GO!~n~~n~JOIN US NEXT ISSUE: ATTACK OF THE SPECTRUMITES!
+425360	Alleyway Coffee
+425361	RON Car Wash - Bayside
+425362	Thanks man! I'll keep that in mind
+425363	Promotional Invetero Coquette, found on display outside the police HQ in Capri.
+425364	Abe, Jason, Lucia
+425365	@KikingItUp
+425366	Legendary Jewelry
+425367	Black Hole Wrecks
+425368	Thompson Ct
+425369	Tell me your alive.
+425370	Kelly River Railroad East
+425371	MORE was a typo. I of course meant ANY trouble. L.
+425372	@fuckpeterloser
+425373	Vehicles Recharged
+425374	An enduringly popular domestic breed, the blotched tabby is found everywhere, and thrives both as a housecat and a stray.
+425375	Jay they've got a chopper out here
+425376	@RustyDoucheman
+425377	That's what I'm talking abouttttt!!!
+425378	Vapid Stanier G2
+425379	107~n~~n~CONGRATULATIONS.~n~~n~You have found a way to balance the titanic scale of your physical and mental prowess with a humble, likeable demeanor and lifelong devotion to issues of deep significance to every creature in the universe, while quietly insisting that your understanding of those issues is uniquely penetrating and insightful, and overcoming personal challenges more complex than anyone else can begin to understand.~n~As you weave your way effortlessly through the asteroid belt your Nebuloid girlfriend raises her head from your lap to catch her breath.~n~~n~YOU WIN.
+425380	Reply Positively
+425381	Roxy's Penumbra
+425382	Uhh what was I doin again?? ~BLIP_EMOJI_FACE_HEARTS~
+425383	Aircraft Tips
+425384	Westbrook Dr - B
+425385	You hear from Vale? She just got in touch. Auction is moving forward, but she says it's slow. I feel like we could push her to speed it up. If we wanna...
+425386	STAKS~n~~n~1B | CHRISTIAN FREEMAN~n~LIBERTY CITY SWINGERS~n~~n~Swingers
+425387	@4K_choppalite
+425388	Speak to Yasmani for Work
+425389	Stylish condo bar overlooking Catalan Bay serving beer, cocktails, and other drinks.
+425390	Playlist
+425391	Check this out. Inside that place in Gellhorn. All different people's stuff. Think there's blood on some of it. Old photos. Really bad vibes.
+425392	LOB DUNKS EXCLUSIVE~n~~n~LOS SANTOS PANIC~n~~n~BRICK BALLER~n~~n~PANIC~n~PLAYER OF ALL TIME~n~~n~LOB DUNKS~n~~n~DAMARION CARTER
+425393	Vineyard Dr - C
+425394	Not yet, will check in with the guy I met. He knows a guy who has them. The doctor.
+425395	~1$~ base rate, plus ~2$~ for delivery distance.
+425396	By Isaac Chopra~n~~n~Accusations of impropriety are being leveled at hip-hop mogul Dante Fresh.~n~~n~The accusations come from both fans and former collaborators of the musician, with one former backing dancer, Tamika O'Neal, alleging that she was given a drink by the rapper and left with no memory of an entire evening.~n~~n~Dante Fresh's lawyer said the rapper denies all allegations, despite many of the complaints being supported by multiple witnesses and, in some cases, video footage. Vice City Police Department said in a press statement that it was not currently investigating the star: "We will not jump every time someone points a finger. Mr. Fresh is a model citizen and has supported many good causes in our city, including a sizable donation to the VCPD officers' benevolent fund."
+425397	SE 2nd St
+425398	Peacock Bay Condominiums
+425399	You brought the cops?? Fuck you I'm out of here. Left the hard drive under a seat in the stands.
+425400	@FreshNudesDaily
+425401	Nice! Once you're truly zen, the gunshots and dicks won't even faze you.
+425402	@Baelynn
+425403	Waste Transfer Services South
+425404	Beanie
+425405	Then we'll just have to get her out.
+425406	Brenton Marshall~n~Leonida Echo Bestselling Author
+425407	Kalaga Ramp
+425408	@skylinamargeaux00
+425409	[spraying]
+425410	Hey man, it's Jason. Starting a chat here with Lucia. Lu this guy's gonna pay us to break into his compound. Should be fun.
+425411	Globe Oil Gas - Watson Bay
+425412	@AudaCityCitizen
+425413	@SeirraSnap
+425414	@Paeony_Daniels
+425415	Azelia St - B
+425416	Bring an additional sidearm
+425417	Friars Cafe
+425418	Rapper fails to start feuds with anyone
+425419	Meant to say the baggy Charles had on him had a picture of a pink cat on it. Might be something.
+425420	Nightclubs
+425421	there's a lot of reasons actually.
+425422	Kalaga River Mouth
+425423	Alderney Joe's - Waning Sands
+425424	Longarms get moved to your trunk ~BLIP_STYLE_PERSONAL_VEHICLE~ after you die in a populated area.
+425425	HELLO SAILOR~n~Your Cruise Departs From Liberty City~n~~n~GIRLS GUIDE~n~Tips on Getting Ahead in the Workplace~n~~n~*In Compliance with Leonida Law (Bill SC-869)~n~~n~HUNDREDS OF HANDSOME HUNKS ALL IN FULL COLOR
+425426	PICK YOUR PATH: FANTASY
+425427	~b~Tip:~b~ ~b~Focus ~INPUT_SPECIAL_ABILITY~~b~ to spot if any cops are nearby.
+425428	Geographies of Trash - Containers
+425429	Yo. Yall ever need more firepower its a place yall can hit in Balsero. Crew out there runnin some Jack Howitzer type shit thru a warehouse on Criollo and 27th
+425430	Ok fine ~BLIP_EMOJI_OK_HAND~
+425431	Cellerica Van
+425432	@Quinton_misteraxxxe
+425433	@zay_xwv2
+425434	Striking Pfister Comet S2 belonging to a real estate agent. Found outside a motel in Salton.
+425435	@liz_fakeaf
+425436	Plush
+425437	CONTENTS
+425438	Improve your focus with activities that require concentration, like basketball, fishing, or meditation.~n~~n~Non-lethal incapacitations will improve your focus if your criminal profile is ~b~professional~b~ or ~b~hardened~b~.~n~~n~Headshots will improve it if your profile is ~b~violent~b~ or ~b~psycho~b~.~n~~n~Eventually it will permanently level up.
+425439	I am literally shaking rn bro. This is IT. Legit the biggest thing that's ever happened.
+425440	~1b~ Won't take vehicles stolen nearby
+425441	~BLIP_CASH_BAG|COLOR_PERSONAL~ Take Stash Bag
+425442	@BaileyYoo347
+425443	Invetero Coquette D10
+425444	This is who I was talking about. Connected to all the right people. Could be some opportunities there. Said she'll come visit as soon as I'm out. She wasn't full of shit after all. This is her snapmatic.
+425445	Sugar Hook'd
+425446	Grady's Slamvan
+425447	Vape and Smoke Shop started a group chat
+425448	A bronze legacy card featuring Julia, one of the dancers at NINE1NINE.
+425449	Mamma Cita's Cafe - Tequesta
+425450	Vice City Hall
+425451	Yeah, shit. We're gonna do it. First thing!
+425452	Restart Mission
+425453	My bad. Almost there.
+425454	~BLIP_STYLE_HEAT_CCTV_ACTIVE~~BLIP_STYLE_HEAT_CCTV_CLOUD~ CCTV
+425455	Waiting at Moses' place.
+425456	THE LEGENDS OF RATFACE~n~~n~STAKS~n~~n~THE DIDDLER
+425457	A retro card featuring retired baseball legend Steven Kendricks, a former player for the Liberty City Swingers.
+425458	Hamlet Traders
+425459	Jason's vehicle ~1b~ was recognized by the cops and impounded. Check the ~b~map~b~ via the Pause menu ~INPUT_FRONTEND_PAUSE~ to locate it.
+425460	Jason and Lucia's criminal profiles are affected by their behavior. If they avoid violence and complete objectives cleanly, this will push their profiles toward ~b~professional ~BLIP_EMOJI_TEMPERAMENT_04~~b~~n~~n~Using extreme violence can have the opposite effect, pushing their criminal profiles toward violent ~BLIP_EMOJI_TEMPERAMENT_02~ or even psycho ~BLIP_EMOJI_TEMPERAMENT_01~ ~n~~n~~b~Tip:~b~ Jason and Lucia's profiles are separate, but their actions can influence each other when together.
+425461	So you put yourself through that for a couple hundred bucks? the real money was in the safe.
+425462	Preacher
+425463	The silver-scaled permit can be identified by its bulbous profile and scythe-shaped dorsal fin, and is found throughout Leonida's oceans.
+425464	Electric Scooter
+425465	Repair & Add ~1~
+425466	Gloriana Opossum
+425467	~b~Kolt & Associates~b~ have a pill operation hidden in the abandoned Kingpin Bowling alley.
+425468	Goal
+425469	Still prefer Sprunk.
+425470	Switch Lanes Right
+425471	Abandoned gas station in Shoeless Keys.
+425472	@blakebeedy
+425473	YOUR OWN BRAIN-FREEDOM TRUCKER HAT~n~~n~Designed to block authorities intercepting your private brainwaves and give your medial prefrontal cortex the privacy it needs.~n~~n~Order now and receive a FREE Bandana with the same technology!~n~~n~For an additional $25 receive the Computer Cape, an easy-to-throw-on garment to create an instant brain-block when using Snapmatic or sending emails.~n~~n~POST TO: PO Box XYZ137, Liberty City, LC USA~n~TRUCKER HAT($50) | BANDANA(FREE) | COMPUTER CAPE(+$25)~n~ENCLOSED IS $ _____~n~NAME ______________~n~ADDRESS ___________~n~CITY ______________~n~STATE ____ ZIP ____~n~~n~PARIETAL LOBE SECURITY GUARANTEED~n~GOVERNMENT SIGNAL BLOCKING
+425474	Remember to send me pics so I can confirm delivery
+425475	Visit a salon to get styles longer than your current cut.
+425476	Bus Tickets
+425477	@LeslieKW
+425478	The intensity of color isolation.
+425479	Most Ammu-Nations ~BLIP_STYLE_STORE_GUN~ have a weapon locker.~n~~n~Use it to recover owned weapons, manage your loadout, or select weapon variants ~BLIP_STYLE_PICKUP_WEAPON_COLLECTIBLE~~n~~n~~b~Tip:~b~ You can also move weapons to your personal vehicle's trunk ~BLIP_STYLE_PERSONAL_VEHICLE~ for easier access on the go.
+425480	Fuel critically low ~BLIP_STYLE_VEH_STAT_FUEL_LOW~
+425481	I better see u at this next race, bro! we have motion now we gotta keep it, right??
+425482	Terrace
+425483	Not Enough Cash
+425484	Attend the Dodos Rising protest at the chimp sanctuary.
+425485	Vapid Dominator ASP
+425486	Luxury showroom and a haven for car enthusiasts and high-end buyers.
+425487	Coriolis Vice City
+425488	Loop - Intermediate
+425489	The American Yorkshire pig is a staple of the Leonida barnyard. Rotund, pink, and voraciously hungry, it will eat anything.
+425490	Wrecked Submarine
+425491	Giorgio's Vitello
+425492	Atlantic Ave - E
+425493	By Matías Alfonso~n~~n~Safety concerns have been raised after a deadly explosion ripped through the Pelican Valley Shale Extraction Facility on the outskirts of Watson Bay. With eco group Dodos Rising believed to have broken into the facility and deactivated safety measures, Globe Oil released a statement saying that although there were two fatalities, "the bodies have been identified as the eco protestors, so who cares".~n~~n~A local environmentalist praised Dodos Rising's actions and said she was delighted by the destruction of the plant: "Sure, there have been oil leaks from the ruptured well that have seeped into the surrounding ground, making the water quality even worse, as well as badly damaging local marine life. And yes, there have been fatalities and the local economy is also going to be hurting following the closure of the plant. But apart from that, it's a great day for the planet!"
+425494	74~n~~n~You take stock and look around. You are outnumbered: a hundred sweaty hairy Scotsmen to one dainty freshly shaven woman. There is only one way to establish dominance in this bothy. You repeat the words the old hag told you. "It's time tae skelp some erses."~n~~n~Skelp 5 erses~n~Turn to 109~n~Skelp 10 erses~n~Turn to 233~n~Skelp all the erses~n~Turn to 76
+425495	Discount Sunglasses
+425496	A silver card featuring retired basketball legend Quinton Allen, a former player for the Los Santos Panic.
+425497	Mod shop offering a range of custom parts and retro cosmetics.
+425498	A special silver card featuring Christian Yee, a football player for the Liberty City Wrath.
+425499	@femliterature92

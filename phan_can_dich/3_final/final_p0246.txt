@@ -1,0 +1,339 @@
+# GTA6 VIET HOA | phan final_p0246 | 333 dong | id 285362-285694
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 333 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0246_ban_dich.tsv
+# --- nhom 0xfa32b2dc1b0914af ---
+285362	Hey! He can't fight no good, c'mon!
+285363	Tch... Get the fuck outta here! Who needs you?
+285364	Yeah, fuck the streetlights!
+285365	Yeah! It ain't fun is it?
+285366	Whoa... haha... whatever, man!
+285367	Yeah, fuck all the way off.
+285368	Mph... you gonna make me call the fuckin' police?
+285369	~sl:0:3.29~I used to work there. You know, what? All through high school.~sl:0:2.93~And I know how fuckin' easy it is to put sauce in bags.~sl:0:2.86~Sometimes I'd put sauce in the bag, even when they asked me not to!~sl:0~That's how I got fired... for over-saucing!
+285370	Yeah here, I'm sick of this one.
+285371	What, you got a problem with a guy sunnin' his nuts? Grow up.
+285372	Aw, man... not you again.
+285373	We're waitin' on you. Do somethin', ya bitch.
+285374	Tch... fuckin' nepo hires.
+285375	Shh, shh, shh. Shut your fuckin' mouth hole.
+285376	I ain't even that smart and I know you look stupid doin' that.
+285377	Urgh, I'mma need a new dick!
+285378	Hmph. Okay.
+285379	Looks like your friend can't handle their shit...
+285380	Uh... the fuck you saying?
+285381	Still drives! Fuck you!
+285382	The fucker's all yours.
+285383	Ain't right...
+285384	Do I look like I like to talk?
+285385	Think we should go.
+285386	Don't fuck with her, dipshit!
+285387	This is where following me gets you, shit stick.
+285388	When I say stop, you stop!
+285389	Leave me out of your bullshit, man. I got real shit to do.
+# --- nhom 0x7c5174b3a738aa22 ---
+285390	My Cut?
+285391	My Share?
+285392	Am I Interrupting?
+285393	This Is Shady...
+285394	Suspicious...
+285395	What's In The Bag?
+# --- nhom 0x27f91ce29010c77f ---
+285396	Asshole, that's my car!
+285397	Ah fuck! My goddamn nose!
+285398	You bein' serious right now?
+285399	Ohh, big shot with the gun! Yeah right... you've got that shit, 'cause you're a pussy, I know it!
+285400	Can you quit lookin at me?
+285401	Hey, you can't be here!
+285402	Stop fuckin' with us, we're sick of your ass!
+285403	I'm done with this shit! Fuck it!
+285404	All outta shit to say? Figures... asshole.
+285405	Alright, I've had enough of your shit, you gotta go.
+285406	Get the fuck outta here asshole, go!
+285407	Come on, get the fuck off!
+285408	Hey, hey, didn't think about that, huh?
+285409	You stupid fuck! You better hope you don't ever see me again!
+285410	Okay. What're you hangin' around for?
+285411	Gah, whatever, fuck this, fuck you...
+285412	Don't even think about startin' shit with us, got it?
+285413	Yeah, this asshole won't stop fucking with me! You wanna take a crack?
+285414	Man, people around here are nuts.
+285415	Hey, get fucked, asshole!
+285416	You're in the goddamn way!
+285417	Hey, what're you doin', fuck!
+285418	You wanna fuckin' rumble or somethin'? Come on, then...
+285419	Hey, uh, everythin' good?
+285420	Yeah I need some cops down here, got a real bad fucker, might be a serial killer for all I know. Just hurry over!
+285421	What the hell do you think you're doing here?
+285422	You tryin' to grind on me or somethin', get away from me!
+285423	Shit, you serious?
+285424	Eh, whatever. I knew you were a little shit...
+285425	Yeah, say what you want, I've heard it all before...
+285426	Alright lady, you better be grateful I'm walking away instead of beating your ass into the ground right now!
+285427	Ohh you fucked up now!
+285428	Wait, you're serious? Come on now... no need for that...
+285429	Alright you little shit stain, you got a problem?
+285430	Just a bunch of bullshit...
+285431	Oh what, you didn't hear me? How about now, fucker?
+285432	Oh fuck, c'mon go, go, go!
+285433	I think it's time for us to go, so... let's go...
+285434	You wanna follow my ass again? Guess you're fuckin' dumb then...
+285435	Uh-uh, nope...
+285436	Goddamn loser.
+285437	Ohh-ho-ho-ho okay, now I'm pissed!
+285438	Know what? You're lucky... if I wasn't hungover as shit right now I'd have whooped your ass!
+285439	Are you sayin' somethin'?
+285440	I'll do it ya know! I don't even care!
+285441	What're you hangin' around for, huh? Think you gonna get the jump on me? Try it, then... try it...
+285442	Some dumbass shit right here...
+285443	You act real tough for someone who looks like they eat shit all day...
+285444	You wanna deal with security? That it?
+285445	Ugh, this shit's dumb...
+285446	You're fucked now, ya little shit!
+285447	Why are you talkin' to me?
+285448	Your dumbass wanna deal with the cops? 'Cause I'll call 'em!
+285449	That's right... now just fuck off, got it?
+285450	Get your ass out of the car!
+285451	I can't hear you! C'mon!
+285452	You sure talk a buncha shit, don't you? Well don't stop there, what else you got?
+285453	Agh! That's it, I'm gettin' the cops on your ass!
+285454	Alright how about I fuck you up too!
+285455	Okay, know what? I'm sick of all this. I'm outta here, you can go fuck yourself...
+285456	We've had just about enough of your bullshit, it's time for you to fuck off...
+285457	Either you fuck off and let us go, or I'll shoot you down right here...
+285458	Shit ain't so hot no more, huh?
+285459	Ay, what the fuck was that about?
+285460	Goddamn pussy!
+285461	Shit, you all good?
+285462	That's bullshit right there!
+285463	Shit! Alright, goddamn it!
+285464	What's your problem, ya freak?
+285465	What the hell're you doing? Get off the goddam road!
+285466	Your car sucks, asshole!
+285467	C'mon! Are we doin' this or what?
+285468	Hey, dumbass, I'm busy!
+285469	You're just a sad little dude, man... it ain't worth kicking your ass...
+285470	Hey! Get outta there right now, you're gonna get me fired!
+285471	Nope, we ain't doin' this shit. We're leaving...
+285472	Cops are comin'. Could've solved all this real easy. But nope... now you're fucked
+285473	Pussy! Keep goin' you little fuck...
+285474	You hear me, you gotta fuckin' go!
+285475	Don't even try to pull that shit!
+285476	I ain't ready to die... I ain't even had my Kitty Litter today!
+285477	We're mindin' our business, okay? No need for all this bullshit...
+285478	We gonna let this goddamn ass-eater push us around like this? Uh-uh, not us!
+285479	Go eat shit, shit-eater!
+285480	That's it you fuck!
+285481	You goddamn piece of shit!
+285482	You can't be here, nuh-uh...
+285483	Well that's enough of that...
+285484	Fuck all of this! Fuck it!
+285485	Hey, don't start shit with me...
+285486	You wanna fuck this whole operation up here or what?
+285487	You not hear me? I said quit it!
+285488	Hey, wait, wait, how 'bout we call it...
+285489	Just quit fuckin' around, okay?
+285490	Huh? What'd you just say?
+285491	Nope, they don't pay enough for this shit...
+285492	You got some kinda problem with us or somethin', that it?
+285493	Hey! Hands off of me!
+285494	Hey! Stop it with that shit! Not while I'm workin'...
+285495	Oh fuck this, come on!
+285496	Wait a sec, what're you doing, what do you want?
+285497	Come on, I'm serious, move your ass!
+285498	Hey! Shut your fuckin' hole you lil' shit!
+285499	C'mon, let's leave...
+285500	You don't pull this shit around here, you understand?
+285501	Hey! Don't ignore me!
+285502	Why don't you say some shit, huh, c'mon...
+285503	Alright, anyways...
+285504	Goddamn it, we're leavin'! C'mon!
+285505	Oh yeah? And how's bein' a little government hand-out bitch workin' out for ya?
+285506	Hey, come on, can you cool it?
+285507	You don't think I mean it? Oh I mean it!
+285508	Hey, help a guy out, I'm getting harassed over here!
+285509	This is some pathetic shit right here, I'm taggin' in!
+285510	Fine! I don't give a shit...
+285511	Outta the goddamn car!
+285512	Cops are gonna kill you! I've seen 'em do it before. Ha, you're fucked...
+285513	Just... get the fuck back!
+285514	Real fuckin' asshole back that way...
+285515	Let me get in here, I want a crack at your ass!
+285516	You wanna get this close, I could fuckin' piss on you! Ha! I bet you'd like that, too. What, don't like that? Do somethin' then...
+285517	Shit, what'd you do?
+285518	Nah, fuck you, get outta here!
+285519	Why the hell're you lookin' at me?
+285520	Sure, yeah, follow me! See how that goes for you, fucker...
+285521	Could be a good show for all you people if this fuck doesn't pussy out first!
+285522	Come on! Do somethin' already!
+285523	That's right! Eat! My! Dirty! Ass!
+285524	Well the cops around here hate my fuckin' guts, so I'm not stickin' around. You have fun though!
+285525	Hey, I said stop!
+285526	Nice van asshole! You probably never been fucked as long as you've been driving it, huh?
+285527	Yeah, no shit
+285528	Goddamn it! I should beat your ass for that shit!
+285529	Come on! It doesn't need to go like this!
+285530	We doin' this or what, huh?
+285531	Oh yeah, let's do this shit!
+285532	Well, thanks...
+285533	Hey, no need for that, come on!
+285534	Nuh-uh, don't pull that shit!
+285535	I hope the cops whoop your stupid ass when they get here.
+285536	Yeah, I'm done with this shit...
+285537	What, shit got your tongue, huh? Fuckin' pathetic...
+285538	Goddamn it would you leave me the fuck alone already? I mean, shit!
+285539	That's right, go on! You're lucky I didn't put your ass down, you lil' shit!
+285540	Fuckin' bullshit, that's what that is...
+285541	Oh fuck me sideways, you're back?
+285542	This's your last shot, walk away...
+285543	Can you just fuck off and do that shit somewhere else?
+285544	Okay look, I was bullshittin', alright? Just don't shoot me...
+285545	Oh, huh, you again...
+285546	Hey. Wherever you think you've seen me before, you haven't... got it? So stop staring...
+285547	Uh, what's happening right now?
+285548	Good luck buffin' that shit out!
+285549	I've been here too long, I've gotta move...
+285550	How 'bout this... I'm gonna go now. Sound good? Good...
+285551	I ain't sayin' it again, go asshole!
+285552	Hey, quit it with that shit...
+285553	Better watch out. They don't want you to have that thing, you know?
+285554	This doesn't need to be a whole thing, alright? Let's just talk...
+285555	Hey, whatever, not my problem...
+285556	C'mon, don't get your ass beat this time!
+285557	C'mon you chicken shit, let's do it!
+285558	What? What? What? You got a lot to say, huh? Well I don't give a shit!
+285559	Your friend looks fucked up...
+285560	Well, hey there!
+285561	Go on, I got this!
+285562	I'll hit ya! I ain't afraid!
+285563	Cut the shit or I call the cops!
+285564	Bunch of bullshit, that's what this is...
+285565	Ugh, whatever, you fuckin' suck! Kiss my ass, loser!
+285566	C'mon, just stop, you already got your ass beat three times this week, you gotta cool it!
+285567	Lady with a gun, alright!
+285568	Just leave me the fuck alone, will ya?
+285569	Uhh, what'd you just say to me?
+285570	Huh. The hell is that?
+285571	God damn it, move!
+285572	Goddamn chicken shit...
+285573	Wait, huh? You serious?
+285574	I'm just bullshittin', no need for all this...
+285575	Ohh okay, okay. Say somethin' else, c'mon...
+285576	Enough of this shit, fuck this asshole!
+285577	Whoa, fuckin' bullshit...
+285578	Are you fucking kidding me, asshole? How am I supposed to get to work? Goddamn it, fuck!
+285579	Last goddamn chance, what's it gonna be?
+285580	Knock this fucker out!
+285581	Fuck, am I hearing things again? What is that?
+285582	I should push you off that thing, asshole!
+285583	Yeah, I think we've been here too long, let's go...
+285584	Sure, whatever. It's all bullshit anyways...
+285585	Forget this bullshit...
+285586	Enough of that, okay?
+285587	C'mon! I said stop!
+285588	Jesus, man, what's wrong with you?
+285589	Wait a sec, you seriously following us?
+285590	Yeah I'm out! Good luck y'all...
+285591	I mean it! Fuckin' stop!
+285592	You fuckin' chicken shit ass eatin' pussy! That's what you are!
+285593	Oh you got a lotta shit comin' outta your mouth, why's that? You eat it? You a shit eater? You shit eatin' fuck!
+285594	Oh real tough shit, huh? Your shit's so tough, come on, let's see then! Let's see your shit!
+285595	I'm about to hand your ass right back to you, you little shit!
+285596	Come on, you little shit, I'm waiting for you to do something already!
+285597	Wait a goddamn sec, what'd you just say?
+285598	Alright, lady, let me show you how it's done...
+285599	What the fuck you waitin' for? Walk away, asshole!
+285600	Ehh, I don't care about you...
+285601	Oh your ass again, huh? Last time was a fluke, you got that?
+285602	Now, fuck off!
+285603	Let's just fucking go already, shit...
+285604	Yeah, uh... this's weird, I'm leaving...
+285605	Well look at you, lady!
+285606	Now you're gonna pretend like you didn't hear me, well I know you did!
+285607	That's it! Enough of your shit, you're done!
+285608	I don't know about y'all, but I am not getting robbed by a lady...
+285609	Hey! Fuckin' stop!
+285610	Goddamn, what'd she do to you?
+285611	Fuck this... I'm not doing this shit...
+285612	Goddamn, lady, why're you like this?
+285613	Hey, wait, c'mon... you had your fun, okay? Just let me be...
+285614	Yeah, I've reached my limit on bullshit today!
+285615	Well, you're getting shittier by the minute, so I'm just gonna leave...
+285616	What're you hangin' around for?
+285617	How 'bout I say it a bit more clear, fuck off.
+285618	Stop with your bullshit, okay?
+285619	That's fucking right! Eat our shit!
+285620	I knew you were a little chicken shit!
+285621	Hey, I'm not some chicken shit coward, I can handle this!
+285622	Okay, that went over my head a little, but I know you're being an asshole, and I don't like it!
+285623	You fucking suck, I'm not doing this!
+285624	No, fuck! Goddamn you!
+285625	Ahh fuck all this, you ain't worth it...
+285626	Well shit in my goddamn mouth, you're back for more?
+285627	Come 'ere!
+285628	Shit, you better not be following me...
+285629	Come on, I'm sick of waitin', take a shot already!
+285630	Yep, yep, sure.
+285631	Hey, wait, wait.
+285632	Wow, you're scared! You're a scared little baby, huh?
+285633	Yep, that one, right there.
+285634	Rough this asshole up a bit for me.
+285635	Hey, knock that shit off.
+285636	Woo! Eat my crusty ass, you fuck!
+285637	Who even are you? Get outta here, we're busy.
+285638	Look at this little shit...
+285639	Mmhmm
+285640	I've had enough of this bullshit, just leave me alone!
+285641	What the hell're you doing?
+285642	We're not gonna let these chicken-shits tell us what to do, that's for sure!
+285643	Police, yeah I got some dumbass trespassin' over here.
+285644	Ugh, fine! If you're gonna be lame as fuckin' shit then whatever, I don't even care!
+285645	Hey! Quit being a little shit and stop!
+285646	Oh shit, what'd he do?
+285647	Get the fuck out! Right now!
+285648	Ooh baby, I cannot wait to kick you in the goddamn teeth...
+285649	Outta my way...
+285650	What're you waiting for, get outta here!
+285651	Just give up, I know you're here!
+285652	Stop following me, goddamn! I mean, shit...
+285653	Shit, that was nuts...
+285654	You think we know you? We don't.
+285655	Outta the road, you fuck!
+285656	I'm this close to calling the cops on your stupid ass!
+285657	Agh! The hell? Fuck all this...
+285658	What the fuck asshole, I support your rights but not to do that!
+285659	You look like shit, you know? You a tweaker? I eat fuckin tweakers!
+285660	Fuck! You coulda killed me, asshole!
+285661	Goddamn asshole!
+285662	Get the fuck outta here, right now!
+285663	What're you lingerin' around for, you think somethin's gonna happen? 'Cause we ain't doin' shit...
+285664	This the police? You should probably come deal with this shit...
+285665	What the fuck, get off me!
+285666	Man you suck at this shit. I got you...
+285667	You can go ahead and keep spewin' your bullshit, but we're done. Done with you! Got it?
+285668	What the hell is it this time?
+285669	And fuck you too, with a goddamn stick!
+285670	You gonna keep pretending you're some tough fuck or you gonna show us what you got?
+285671	Whoa, hold up right there!
+285672	Come on, goddamn it, get down from there!
+285673	Alright, your ass is outta here...
+285674	Fine dumbass, I'm over this...
+285675	Lay off or I'll fuck you up extra good...
+285676	Be careful, buddy, there's a whole mob of ass-eaters out there who wanna take our guns.
+285677	Oh what, you think that's it? Nah, you opened up a can of worms, fucker, now you gotta eat 'em!
+285678	Hey, you! Let me talk to ya...
+285679	Ah, fuck, what the hell was that? I wasn't ready, asshole!
+285680	Jesus how long're you gonna make me wait? Do something already, fuck!
+285681	Hey, what's all this?
+285682	Uhh, what the fuck are you doin' here?
+285683	Wait, huh? Little shit...
+285684	Fuck off, we're done with you!
+285685	You think I got it all, or did I miss a spot?
+285686	Hey, stop! Get off!
+285687	Fuck off and die, bitch!
+285688	That's right, you little fuck! You like that?
+285689	I don't wanna deal with this...
+285690	What're you doin', move...
+285691	Have fun with this one...
+285692	I'll put one in ya right here, is that what you want?
+285693	Eat my dirty ass, you fuck!
+285694	Hell no! Fuck that and fuck you!

@@ -1,0 +1,202 @@
+# GTA6 VIET HOA | phan minigame_p0002 | 196 dong | id 329-525
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 196 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: minigame_p0002_ban_dich.tsv
+# --- nhom 0xdb4b40362092af63 ---
+329	leaving but one path ahead... to pursue the light.
+# --- nhom 0x8b258a3721bc8e23 ---
+330	Scav
+331	Demon
+332	Chronos
+333	Zeitman
+334	Soldier
+335	The Other Man
+336	Merc
+337	Marine
+338	Kala
+339	The Man on the Phone
+340	Computer
+341	Jack Hoffman
+343	Scav lord
+344	Narrator
+345	Announcer
+346	The Man
+347	Enforcer
+348	Wells
+349	Zoe
+350	Radio
+351	Oil Baron
+# --- nhom 0x4f80fceb8692ce94 ---
+352	You did it. Just don't waste it.
+353	~sl:0:4.92~Rejoice, for the veil of reality is torn asunder~sl:0.01:5.01~and the rot that was always present beneath this wretched creation~sl:0.06~now forever walks the earth.
+354	You know the drill by now...
+355	Damn, I still can't get over the size of those things, I mean what the fuck?
+356	~sl:0:0.92~Weather update:~sl:0:4.06~it's a beautiful day out there in freedom city, sunshine all day.~sl:0~Happy hunting!
+357	You are nothing.
+358	~sl:0:3.54~The only medically recognised cure for infection thus far,~sl:0:2.76~has been a well place bullet to the brain stem.~sl:0.07~We will keep you updated accordingly.
+359	One does not simply land a chopper in Freedom City... Don't be absurd.
+360	Your world is a carcass. I am merely its rightful heir.
+361	You know Freedom City used to be... loud. Just in a different way.
+362	All geared up, now get to the lift and we are out of this place!
+363	Another gear, real handy that they are scattered about the city like this.
+364	You will not escape!
+365	~sl:0:2.29~But, seriously...~sl:0.06:2.38~Who are you, mystery man?~sl:0.31:2.8~Just a word... anything?~sl:0.42~Okay, the usual silent treatment it is.
+366	~sl:0:1.73~The virus has now mutated.~sl:0.07:2.54~I repeat, the virus has now mutated.~sl:0.36~In order to slow the spread of the ongoing infection,
+367	At this point I'm just here for moral support; you know what to do.
+368	~sl:0:1.81~Freedom City is officially gone.~sl:0.03:2.54~High-Rise extraction is your only option.~sl:0.33~All citizens should head there for immediate evac.
+369	~sl:0:2.78~I guess it's worth a try, but trust me,~sl:0.12~that thing isn't going anywhere without those gears.
+370	Another day, another attempt...
+371	~sl:0:5.3~Erm... I guess now we have skeletons... because that seems legit... ~sl:0.39~Hold on, how are they even running without muscle fibres?
+372	~sl:0:2.97~Welcome to your Freedom City weather update...~sl:0.08~Yeah, looks like it's going to be raining cats and dogs.
+373	Let's call that a learning experience.
+374	You won't last like that, better get healed.
+375	Weather out there looks like a good chance of rain...
+376	Yeah! Die zombie freaks!
+377	~sl:0:2.63~Turn back, quit.~sl:0.04~Go make a sandwich, touch grass... just stop this foolish attempt now!
+378	Well... that didn't quite go to plan.
+379	Hold steady, you can do this!
+380	My minions shall consume you!
+381	You know, I've been thinking now the world has fully gone to shit,
+382	Your refusal to accept the inevitable is almost charming.
+383	One more thing... you're on the clock here.
+384	~sl:0:2.93~You made a terrible mistake back there,~sl:0:3.74~you have no chance of survival this time.~sl:0.26~Why not abort now and end your suffering?
+385	~sl:0:2.86~Your only option for escape is to get the High-Rise~sl:0~at what used to be the quarantine zone.
+386	~sl:0:4.83~Abandon hope, pitiful architects of your own undoing.~sl:0~Your kind built the door. I merely stepped through.
+387	Nuke incoming, better luck next time!
+388	You did well. Let's build on that.
+389	Clocks ticking, find those gears and let's get you out of here.
+390	The virus... or whatever it is must be mutating to be creating monsters like that.
+391	You almost had it there, let's go again, just one more time!
+392	~sl:0:3.69~This, however, does not change the recommended health procedure response~sl:0~of bludgeoning the prefrontal cortex until unresponsive
+393	~sl:0:3~And still the cycle persists;~sl:0.01:6.19~Pitiful sapient, you believe you can break the wheel of torment.~sl:0~Your efforts are but futile. Abandon all hope.
+394	~sl:0:1.78~After quarantining the area failed,~sl:0:5.53~the top brass decided the only option was to wipe Freedom City off the map.~sl:0.34~I guess that ought to put a spring in your step.
+395	Give up, pathetic wretch!
+396	~sl:0:1.48~Maybe they were right.~sl:0.06:4.2~Perhaps it's not even a virus, maybe it's a curse....~sl:0.32~No don't be stupid, there has to be a rational explanation.
+397	~sl:0:1.37~Attention residents:~sl:0.01~smiling has been clinically proven to increase the spread of Korax-66.
+398	Weather update: better get that sun block on, it's going to be a hot one.
+399	Pathetic whelp!
+400	Holy fucking shit... what is that thing?
+401	Gears, High-Rise, Chopper, you know the drill.
+402	I enjoyed that attempt. You are but a plaything for my own amusement.
+403	Looks like you have some heavy rain coming in today.
+404	~sl:0:1.34~You got another one!~sl:0.01:4.67~No idea why they are strategically placed around the city like this~sl:0.03~rather than all in one place.
+405	We're close to securing a landing, hold them off just a little longer!
+406	Walk away.... end this folly, immediately!
+407	Lift's going nowhere without those gears.
+408	~sl:0:2.44~You just carry on doing your thing I guess,~sl:0~I'll keep on with the various remarks of encouragement and positive reinforcement.
+409	This time you look like you're ready for this...
+410	~sl:0:3.1~I almost admire your persistence!~sl:0.09~Perhaps I had misjudged humanity as merely a stain upon exitance itself.
+411	~sl:0:3~Don't you have friends, family, pets?~sl:0.02:1.87~I'm sure they need your attention,~sl:0~maybe you should consider quitting?
+412	~sl:0:2.94~Why doesn't the heli just come pick you up?~sl:0.08:1.68~Easier said than done.~sl:0.25:3.24~The last rescue dispatches turned into zombie lunch,~sl:0.12~you're just going to have to reach that high-rise.
+413	You did great, maybe tomorrow you'll do even better.
+414	~sl:0:3.03~You know this is getting strangely therapeutic at this point;~sl:0~I'm way beyond embarrassment or frustration.
+415	~sl:0:3.52~Korax-66 has recently been reclassified from~sl:0:3.93~'public health concern' to 'lifestyle adjustment.'~sl:0~Thank you for your ongoing attention and flexibility.
+416	~sl:0:2.48~This used to be the quarantine zone.~sl:0.08~We thought he had things under control; I guess we miscalculated.
+417	Looking pretty good down there!
+418	Another big motherfucker heading your way!
+419	No... you're getting too close, it's impossible.
+420	You mistake your persistence for progress, pathetic wretch!
+421	Standing still won't save you.
+422	Expect rain out there today.
+423	~sl:0.3:2.03~AI generated they said.~sl:0.11~A scheme cooked up by the Global Financial Elite... give me a break.
+424	Not much time left... grab those gears and get to the lift.
+425	or remove the infected individuals head entirely.
+426	Oh, how I do enjoy watching you suffer!
+427	Weather update: cloudy with a strong chance of zombie.
+428	Weather update: low visibility. Good for hiding... bad for surviving.
+429	~sl:0:3.12~No wonder people were asking so many questions.~sl:0.29~Too bad they were always asking the wrong questions.
+430	You're going to have to clear the rooftop before we can even consider landing.
+431	Because nothing says apocalypse like skeletons rising from their grave... I guess.
+432	Good... now comes the hard part.
+433	Extraction procedures are now operational.
+434	You're improving. Slowly.
+435	Just gotta find one more and you're outta here.
+436	Clear that rooftop of infected, you got this.
+437	find those gears and reach the roof top before that thing hits zero.
+438	You know you're just wasting your time here, might as well quit!
+439	It's just you and me now it seems. Locked in this hell... forever.
+440	~sl:0:2.32~All remaining non infected residents are advised~sl:0~that evacuation measures are now in process,
+441	Different day. Same instructions. Strangely comforting, isn't it?
+442	That version of you had potential... too bad your flesh was torn asunder.
+443	You keep doing the surviving, I'll keep doing the talking.
+444	You were never meant to reach this threshold.
+445	Remember this place is getting nuked when that timer expires, step to it.
+446	See, I knew you could salvage something, just five more left to find.
+447	~sl:0:1.99~Here's where the quarantine measures failed.~sl:0.09:2.35~We still don't know how the virus is transmitted.~sl:0:2.3~To be honest, we don't even know if it is a virus...~sl:0.5~All we know is we couldn't contain it...
+448	So close! I've got a feeling you can do this!
+449	Nuclear warheads armed and ready, sorry it had to be like this.
+450	Standing still isn't going to get you extracted.
+451	Cloud and overcast, perfect zombie killing conditions!
+452	~sl:0:1.52~You're on fire down there,~sl:0~keep blasting and we will secure a landing in no time!
+453	~sl:0:2.57~We had considering landing at ground level,~sl:0~but that's far too dangerous and you had been classified as disposable.
+454	You cling to victory like a distant myth, yet there is no hope here!
+455	~sl:0:4.44~Power is out at the high-rise, so manual override of the elevator is necessary,~sl:0.15~find gears around the city to get it working again.
+456	I can just tell you're gearing up for something awesome here.
+457	A premature finish... probably not your first either.
+458	One small hitch, power is out at the high rise.
+459	~sl:0:4.38~Freedom City residents are reminded that the best way to remain six feet apart~sl:0.08~is by putting them six feet under. Have a pleasant day.
+460	~sl:0:3.33~regardless of how convincing the packaging appears or~sl:0.03~what your favorite influencer claims they've had incredible results with.
+461	~sl:0:3.89~A zombie apocalypse, I mean... really.~sl:0.16~It still sounds ridiculous when I say it out loud and yet... here we are.
+462	There's potential here.
+463	Great, now where's that last one at?
+464	Looks like there's a heavy fog rolling in... expect poor visibility.
+465	Gear number two, you're on a roll here!
+466	Power's out, find those gears and let's get this thing moving.
+467	~sl:0:4.02~You believe you stand a chance against me and my minions?~sl:0.02~Try all you wish, mortal!
+468	~sl:0:3.6~Just one problem, there's no power at the High-Rise.~sl:0.06:2.84~Solution, manual elevator override.~sl:0~You'll need six gears and a whole lot of luck.
+469	And so, the cycle corrects itself.
+470	Expect some heavy rain today.
+471	That's all six, now move it to the evac point.
+472	You're onto something. Let's go again!
+473	Please remove any jewellery and extract any fillings prior to disposal.
+474	Oh, great. Skeletons again...
+475	~sl:0:3.71~head to the High-Rise in the quarantine camp for immediate extraction.~sl:0.39~Your ongoing compliance is greatly appreciated.
+476	~sl:0:4.88~I'm beginning to think, we both died and this endless loop is our punishment.~sl:0.62~Perhaps you can prove me wrong, though.
+477	You don't have time to stand around down there!
+478	please refer to our 'Your Partner Has Turned, So What Next?' leaflet.
+479	Big bird coming in hot, hold out till we can land.
+480	That's all six. Now get to that lift.
+481	~sl:0:3.06~Back for another bout of suffering?~sl:0.07:3.2~An act of bravery and resistance perhaps?~sl:0.19~Or more likely, vain indolent stupidity.
+482	~sl:0:3.45~There's no light at the end of this tunnel,~sl:0:4.25~no great rewards, no prizes or accolades,~sl:0~you might as well exit and uninstall now.
+483	~sl:0:2.08~Probably time to get a move on down there,~sl:0~I can't delay that military intervention.
+484	Residents are reminded that the infected were also once people.
+485	Get some health fast!
+486	Nice, just five more to go...
+487	You really don't talk, do you? Don't know why I'm waiting for a response.
+488	Nice, just one more left!
+489	Different run. Same script. Sorta comforting, isn't it?
+490	~sl:0:5.9~Let it be known that I am Lord Koraxadon Vavhexshemesh;~sl:0.11:4.47~Sovereign of the ninth realm, supreme architect~sl:0~of the invented garden of eternal pestilence.
+491	~sl:0:3.58~The last heli that attempted landing at ground level didn't make it back.~sl:0.06~That high-rise is your only option.
+492	~sl:0:3.52~Citizens are reminded that "just a quick look outside"~sl:0~has resulted in over sixty-six percent of all recent infection incidents.
+493	Nice, a second gear!
+494	~sl:0:3.58~You know, they never actually isolate Korax-66.~sl:0.09~It's all just modelling and the name Korax-66 was patented years before first case.
+495	Congratulations. Now comes the hard part...
+496	Be consumed.
+497	Looks like another one of those monstrosities!
+498	~sl:0:1.75~Pitiful human,~sl:0.05:4.04~so vain and prideful that you believe you~sl:0~can overthrow the eternal cycle of horror and agony!
+499	Let it be known; the gates did not break. It's your kind that opened them.
+500	Accept that you are here forever... with me!
+501	Well... don't say I didn't warn you. Goodbye Freedom City.
+502	~sl:0:2.44~Despite the dead walking the earth and all that,~sl:0~I still can't get over these damn skeletons!
+503	~sl:0:3.01~You ever notice how this always starts the same way?~sl:0.03:2.79~Me with the simple instructions followed by you~sl:0.04~getting consumed by hordes of the infected undead.
+504	So... I get the sense you're not much of a talker... that's fine... I respect that.
+505	Welcome back to eternity, your pathetic wretch!
+506	Bow to me, human!
+507	This outcome is not permitted!
+508	Your suffering here shall be the legendary!
+509	Amazing, you should be proud of that one!
+510	Come on, try not bleed out again.
+511	~sl:0:1.88~Still standing? Good.~sl:0.08:4.55~The high-rise is waiting for you, grab those gears and let's proceed with evacuation.~sl:0~Step to it, clock is ticking.
+512	~sl:0:4.08~You know, we never figured out the transition vector for Korax-66,~sl:0.18~airborne, touch, droplets. All our containment operations failed.
+513	Looks like you're about to become a dead guy's lunch... again.
+514	Nice run, but you have better in you I'm sure of it.
+515	~sl:0:1.77~Not one for small talk, huh?~sl:0.07~I guess you have more important things on your mind.
+516	Repetition builds character. So, you must be fascinating by now.
+517	~sl:0:1.35~All gears collected,~sl:0~now reach that high-rise and you can hitch a ride to freedom.
+518	Chopper is incoming, hold that rooftop till we can land.
+519	~sl:0:2.86~Elevator isn't going nowhere without those gears.~sl:0.03~Keep searching the city and head back once you have them.
+520	~sl:0:4.36~Extensive studies confirm that 6F wireless frequencies~sl:0~are incapable of reanimating dead tissue, altering brain function,
+521	~sl:0:2.32~Despite ongoing misinformation,~sl:0~I should remind all citizens that the zombie apocalypse is not an AI generated hoax.
+522	You're persistent, I'll give you that.
+523	And you naively believe you can break my reign in this realm.
+524	Just one more. Try not to panic.
+525	~sl:0:2.92~The world before seems like a distant memory,~sl:0.42~I had a life before all this, you know...

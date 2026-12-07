@@ -1,0 +1,361 @@
+# GTA6 VIET HOA | phan final_p0284 | 350 dong | id 298055-298404
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0284_ban_dich.tsv
+# --- nhom 0xb5dadb7ad1a78bc3 ---
+298055	Whatever, I've gotta get back to my patrol...
+298056	Hey! Stop the damn vehicle!
+298057	The longer you evade arrest, the worse things get for you!
+298058	There! I see you, you animal!
+298059	I need everyone to clear the area!
+298060	Furry confirmed! Dispatch, I need additional units down here now!
+298061	Damn, nothing. Guess you're good...
+298062	Dispatch, requesting backup, now!
+298063	That thing is totaled. Hope you learn a lesson form this.
+298064	Okay, I gotta get back to keeping this place safe...
+298065	Show me those paws or I shoot!
+298066	What're you gonna do, huh? You wanna hit me, add a felony to the list, huh? C'mon...
+298067	Hi there... I need you to tell me what's going on here...
+298068	I really don't like your attitude. And I'm allowed to arrest people for that.
+298069	Comply or get shocked!
+298070	I have visual on 'em!
+298071	Hey! Hey! That was a red light!
+298072	Your disrespect isn't going to get to me. I'm done with you.
+298073	Alright, if you edit that picture to make me look like a pig I'll find you and arrest you, okay? Have a good one.
+298074	Oh, this is so illegal! Stop!
+298075	Copy, here as well, dispatch.
+298076	We need this area clear! That means move it, people!
+298077	Hey! Visual! I have visual!
+298078	That's it, you're done! Leave, now!
+298079	Damn it... dispatch, we got a runner!
+298080	This is unacceptable...
+298081	I need you to put both hands at your sides and lift one leg for me, you understand?
+298082	We're moving in. No mistakes!
+298083	Injured officer! Injured officer!
+298084	I need that gun put away now.
+298085	You're out of options! Surrender, now!
+298086	That's good, that's good. Tag the precinct! We're trying to improve our image after all the...well, you know...
+298087	Ma'am, I need you to clear the area. Now...
+298088	Hey, you guys aren't causing any trouble, right?
+298089	You know you can't hide your face from an officer, right? It's obstruction...
+298090	Police! Stop! Don't move!
+298091	They're going for the K9, open fire!
+298092	Dispatch, 715 here, I have possible visual on our vehicle of interest...
+298093	Now you keep those hands in the air, you understand me?
+298094	You need to leave him alone!
+298095	Hey! That is police property!
+298096	Control her, c'mon, control her!
+298097	What do these people think they're gonna see, huh? Makes me sick...
+298098	Hey, they alright? They don't look too good...
+298099	I'm pinned down over here! Help me, now, that's an order!
+298100	715, K9's out and searching...
+298101	You better have a permit for that thing...
+298102	Oh, you want a picture with the best cop on the force, yeah, let's do it. Gotta be quick though, I'm on duty...
+298103	The more you resist, the harder he bites!
+298104	Stop, or you're getting the stun gun!
+298105	Shit, shit... officer down!
+298106	I told you to shut up! You do what I say!
+298107	I need you to move along...
+298108	Oh God, grow up, you lowlife!
+298109	Wait, wait... is there a reason you're disrespecting, no, harassing an officer on duty right now?
+298110	I need you to leave the area immediately!
+298111	Police! Somebody better tell me what's going on here!
+298112	You realize how bad I can make things go for you? Go ahead!
+298113	Maintain control, you're in charge here!
+298114	We gotta keep the flow of traffic moving, what's going on?
+298115	Agh, wait, wait, don't do this! I'm a cop, you have to do what I say!
+298116	Dispatch, my vehicle's been stolen, we have a stolen police vehicle on the streets!
+298117	This is your final warning... stop your vehicle!
+298118	Lost sight of her!
+298119	715, taking fire! Can't see the shooter!
+298120	Last chance! Drop the gun or I will shoot!
+298121	You wanna disrespect me? I can ruin your life right now!
+298122	Hey, hey, hey, drop it! Drop it!
+298123	Hey! I'm a cop! You do what I say! Move!
+298124	Hey! This area's closed to civilians, you need to leave!
+298125	Damn it, damn it! Dispatch, suspect slipped us!
+298126	I'm watching you! I've got eyes all over!
+298127	Okay, you just crossed a line, hope you like your cuffs extra tight, scumbag!
+298128	Dispatch, with all due respect, I think this might be our suspect.
+298129	Get outta here, gotta keep the area clear...
+298130	Screw it. Screw it... oh God, I might puke...
+298131	Suspect's exiting!
+298132	So, I'm gonna have to write you a ticket...
+298133	Whoa, hey, uncalled for!
+298134	I'm an officer of the law, don't you dare ignore me!
+298135	Stop! I order you to stop!
+298136	Secure his hands!
+298137	You're trash!
+298138	Never mind, dispatch. Everything's under control...
+298139	Wait, I hear something
+298140	Back up or I will shock you!
+298141	Comply! Drop the weapon!
+298142	Blow into the mouthpiece for me...
+298143	Hey, can't have that out here, put it away...
+298144	You need to stop or you're leaving here in cuffs, do I make myself clear?
+298145	No one's gotta get shot today, okay? I'm just gonna forget this ever happened...
+# --- nhom 0x25cc1c53c6a03094 ---
+298146	Someone get them! I can't do it!
+298147	Chase this prick!
+298148	How many are there?
+298149	They have a vest on!
+298150	Unknown Language: I've been hit! I've been hit!
+298151	Target located!
+298152	Unknown Language: No survivors!
+298153	Wait, there's another one!
+298154	Does anyone see the man?
+298155	Unknown Language: Make it hurt!
+298156	Don't give him options!
+298157	Unknown Language: Hmph. As predicted!
+298158	Where's the female?
+298159	Kreshnik, don't be a pussy! Push up!
+298160	Unknown Language: Bastard!
+298161	Push in!
+298162	Hurt them!
+298163	No, no, no! I lost them!
+298164	Unknown Language: Here we go!
+298165	Don't let them drive away!
+298166	Unknown Language: Argh... That hurts...
+298167	Hunt him down!
+298168	Idiots! I'll find this asshole!
+298169	That one! Take that one!
+298170	Unknown Language: This is getting crazy.
+298171	Unknown Language: What happened?
+298172	Be a man, brother! Take it!
+298173	He's going to make a break for it... that way!
+298174	Unknown Language: Hello? Am I dreaming?
+298175	Guys, come on!
+298176	No! You don't kill me!
+298177	I don't see mine! Do you see yours?
+298178	C'mon! Now you beg!
+298179	You asked for this, lady!
+298180	The targets have escaped.
+298181	~sl:2.04~My lungs!
+298182	Unknown Language: Come! Come help me!
+298183	If she runs, stay on her!
+298184	This one's dealt with. Take out the other!
+298185	Too slow. No fun.
+298186	Surrender! We go easy on you!
+298187	Yes! That's it! Nearly there!
+298188	Stick to the plan! Don't give her room to move!
+298189	Argh... Fuck... you!
+298190	Hey, hey! You! Cover me!
+# --- nhom 0x36db2fbbefefe036 ---
+298191	We got you!
+298192	Yes! Here!
+298193	Get him! Go!
+298194	Stupid fucks... Stupid! Mngh...
+298195	Urgh, hello?
+298196	You having trouble here?
+298197	Cover Jona!
+298198	Unknown Language: You! Move up!
+298199	What the fuck is this? Come on!
+298200	The girl, the girl... take her down!
+298201	Unknown Language: Shit! They got away!
+298202	We don't have much longer!
+298203	Don't let her go!
+298204	Get your fucking head down!
+298205	Yes, get in!
+298206	Unknown Language: Watch your back!
+298207	I don't see them?
+298208	You haven't got the fucking balls!
+298209	Idiotët!
+298210	Mnrgh... Fuck...
+298211	Stop them! Go get my car, get my car!
+298212	How many? Where?
+298213	Unknown Language: We'll find you! Anywhere!
+298214	Fucking... c'mere!
+298215	The guy, the guy... take him out!
+298216	Where's the fucking guy?
+298217	Unknown Language: Give me a grenade!
+298218	Unknown Language: Body armor! Aim for the head!
+298219	Do it, do it, finish it!
+298220	Get the guy!
+298221	Where's Ervin?
+298222	Hey! You got nowhere to go!
+298223	That's them! There!
+298224	Unknown Language: I'm hit, I'm hit!
+298225	Unknown Language: Don't let them go that way!
+298226	Unknown Language: I lost this one! Fuck!
+298227	Where's the girl?
+298228	Can't wait forever, my friend!
+298229	You're crazy, huh, woman?
+298230	Just let it happen, brother!
+298231	Unknown Language: Fuck!
+298232	You see anyone?
+298233	I'll let you take the other one!
+298234	We got the other one here!
+298235	Unknown Language: No! Fuck! This is bullshit!
+298236	Lock it all down! No one in, no one out!
+298237	Where are the others?
+298238	Unknown Language: Came a long way for you!
+298239	That one! There!
+298240	Unknown Language: You ready to die?
+298241	Stay fucking focused!
+298242	Get the girl!
+298243	They're gone! Fuck!
+298244	Unknown Language: Where are they? What the hell?
+# --- nhom 0x34b0668e0adfab15 ---
+298245	Just Visiting
+298246	Clear
+298247	Not Your Business
+298248	Officer Down
+298249	More Assholes...
+# --- nhom 0x7b55495e27631b46 ---
+298250	You alerted the cops.
+298251	The motel is closed.
+298252	Meet ~o~Jason~s~ at the motel
+298253	You alerted Raina.
+298254	Meet ~o~Lucia~s~ at the motel
+298255	You didn't get the photographs.
+298256	Get out of the vehicle
+298257	Speak to ~o~Nate~s~
+298258	Take a photo of ~o~Raina~s~
+298259	Choose a ~o~vantage point~s~
+298260	Continue taking photographs or leave
+298261	Park in the ~o~alley~s~
+298262	You didn't get an invite to the heist.
+298263	Approach the ~o~Velvet Palm Motel~s~
+298264	Go to the ~o~Velvet Palm Motel~s~
+298265	Meet Nate at the ~o~pool~s~
+# --- nhom 0x22e9c4c619ff8a17 ---
+298266	Go back to the ~o~bench~s~
+298267	You brought law enforcement to the gym.
+298268	Park the vehicle near the ~o~gym~s~
+298269	Return to the ~o~vehicle~s~
+298270	Wait for directions
+298271	You brought Francisco to the Y Hotel safehouse.
+298272	Regroup with ~o~Francisco~s~
+298273	Omar died.
+298274	Threaten ~o~Judd~s~
+298275	Wait for Francisco to be in position
+298276	The Coochie Camper got away.
+298277	Search ~o~Judd~s~ for cash
+298278	Wait for ~o~Francisco~s~ to get the money
+298279	You compromised the pick-up location.
+298280	Go to the ~o~pick-up location~s~
+298281	Leave the ~o~pick-up area~s~
+298282	Wait on the ~o~bench~s~
+298283	You lost Francisco's trust.
+298284	Give the cash to ~o~Francisco~s~
+298285	Wait for the Coochie Camper
+298286	Judd got away.
+298287	Force ~o~Judd~s~ out of the Coochie Camper
+298288	Ajax Gym is on lockdown.
+298289	Stop the ~o~Coochie Camper~s~
+298290	Wait for ~o~Francisco~s~
+298291	Park Francisco's car at his ~o~spot~s~
+298292	You brought law enforcement to the pick-up location.
+298293	Drop off Francisco at the back of the ~o~Ajax Gym~s~
+298294	Law enforcement reached the area.
+298295	You brought Francisco to the planning room.
+298296	Change outfit at the ~o~locker~s~
+298297	You abandoned Francisco.
+298298	Park the vehicle near the ~o~pick-up location~s~
+298299	Go to Francisco's ~o~car~s~
+# --- nhom 0x116ad575c8dce798 ---
+298300	Argh, fuck! Fuck!
+298301	Take care of the girl first!
+298302	Argh! We lost all of them!
+298303	Unknown Language: My turn!
+298304	Finish it! Go!
+298305	Unknown Language: Fine!
+298306	The guy! Where is he?
+298307	No, stay there, stay there!
+298308	Focus on the guy!
+298309	Unknown Language: Keep this one busy!
+298310	Shit! Gone!
+298311	Unknown Language: Where did you... ugh...
+298312	Unknown Language: Ha! Got you! Here!
+298313	What the fuck are you gonna do? Huh?
+298314	C'mon, you know you can't run!
+298315	Focus on the girl!
+298316	Wearing a vest!
+298317	Unknown Language: Where are you?
+298318	Right here, my friend!
+298319	Not making this easy, lady!
+298320	Unknown Language: I need help! Anybody!
+298321	Unknown Language: Just fucking shoot!
+298322	Unknown Language: I see them! Look!
+298323	Unknown Language: You're dead!
+298324	You have eyes? I lost sight!
+298325	How much longer do we have?
+298326	No one gets out!
+298327	You got a shot?
+298328	Unknown Language: Bitch!
+298329	I got this one, you get that one!
+298330	What's the plan now uh?
+298331	Take the guy down... now!
+298332	Unknown Language: No!
+298333	We'll find you!
+298334	Unknown Language: I can't breathe!
+298335	Did you fall asleep over there?
+298336	Move around there!
+298337	Are you out?
+298338	Unknown Language: Stay focused... don't get distracted!
+298339	Unknown Language: Fuck! Shit!
+298340	One more! Over here!
+298341	Unknown Language: Ow! Fuck you...
+298342	Unknown Language: Don't worry about that... go, go, go!
+298343	Lay down some fire!
+298344	Unknown Language: They're driving!
+298345	Unknown Language: Get on the other side!
+298346	Did you check over there?
+298347	Unknown Language: Wait, is Imir dead?
+298348	Show me where!
+298349	You stay on that one!
+298350	The girl! Does anyone see the girl?
+# --- nhom 0x971dc2e2ad022320 ---
+298351	Where'd that asshole go?
+298352	Hey c'mon, you don't wanna do this!
+298353	Yeah, stay here 'til I'm done with you!
+298354	Stop or get stopped!
+298355	You just keep fucking up your life more, Caminos!
+298356	I'm going left.
+298357	Got no visual here!
+298358	It's fucking over, bitch!
+298359	You can't take it?
+298360	Looking downstairs.
+298361	You fucked up, girl!
+298362	Might have him... hold on.
+298363	Move in! Let's go!
+298364	Oh, it's like that then?
+298365	Fuck, I lost one of 'em!
+298366	Target's on a boat!
+298367	Get them! Let's go!
+298368	Lost visual.
+298369	Come on, I wanna hear something break!
+298370	You're surrounded! It's fucking over!
+298371	Targets confirmed! Take them out!
+298372	Time to give this shit up! Surrender!
+298373	I'm looking upstairs.
+298374	Move! Take 'em down!
+298375	Should've just died overseas, Duval!
+298376	Where the fuck are you, asshole?
+298377	Your music fuckin' sucks, just so you know!
+298378	Sweeping the room!
+298379	Target approaching!
+298380	Hold up... you hear that?
+298381	You're running out of time!
+298382	Just come out when you're ready to end this, guys.
+298383	Set a fucking perimeter! We gotta keep 'em right here!
+298384	Confirmed! That's her! Moving in!
+298385	Y'all are some stupid motherfuckers.
+298386	You're trapped! We got you!
+298387	Checking the stairwell.
+298388	Fuck! Got 'em!
+298389	Come here, you dumb fuck!
+298390	Hold up... think I got something.
+298391	Out of the building, let's go!
+298392	Comply, asshole!
+298393	Take the building! Cover the exits!
+298394	Closing in...
+298395	Hey! Drop the fucking gun!
+298396	Give this motherfucker some brain damage!
+298397	You saw that, too, right?
+298398	Police! Get your ass out here! C'mon!
+298399	Wait... was that her?
+298400	Fucking do it!
+298401	It's over! Come on out!
+298402	I can't fucking see 'em!
+298403	Keep pushing, let's go.
+298404	Target confirmed, gonna move on 'em!

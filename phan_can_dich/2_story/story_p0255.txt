@@ -1,0 +1,343 @@
+# GTA6 VIET HOA | phan story_p0255 | 336 dong | id 83424-83759
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 336 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0255_ban_dich.tsv
+# --- nhom 0xebc544fdc92a2b2a ---
+83424	~sl:0:1.29~Might not be the brightest bulbs,~sl:0.03:2.67~but they're definitely scary, so, just sayin'.~sl:0~We should be really careful.
+83425	~sl:0:1~Depends.~sl:0.14~Do you normally knock on people's doors begging for drugs?
+83426	If Dunk is there he's gonna bail as soon as he sees who's chasing us.
+83427	As you can see, he's got some PTSD from the war.
+83428	Yeah, that's the salon I go to when I need to clean myself up before work.
+83429	Well, it's like, you think these kinda dudes are extinct, you know?
+83430	Eight...
+83431	~sl:0:2.3~You were freaking out about a few Zombix.~sl:0.26~These guys sprinkle 'em with shady-ass shit, alright?
+83432	We'll try that, then. Let's go.
+83433	~sl:0:1.16~Wouldn't keep her waiting.~sl:0.28~She's kind of a bitch.
+83434	Well, well, well, turns out princess perfect isn't so perfect after all.
+83435	It was... Now we're gonna have to take yours. You got one, right?
+83436	Okay yeah, yeah, this is getting weird.
+83437	~sl:0:0.87~Oh, yeah.~sl:0.19:2.3~Dunk does most of his deals out of the car wash.~sl:0.06~He'll be posted up there for a while.
+83438	~sl:0:1.17~He's kind of a mess,~sl:0.04:3.07~but he picks up from a real doctor, and trust me...~sl:0.18:1.81~that's the best option around here.
+83439	~sl:0:2.17~Look, just tip him out now, okay?~sl:0.03~I'm tryin' to keep the peace around here.
+83440	Dunk, chill.
+83441	Great. Now they're gonna be all pissed off at us.
+83442	~sl:0.66~Fuckos...
+83443	Urgh, so sorry about that.
+83444	Let's move, man!
+83445	Nobody's begging. Fifty bucks.
+83446	~sl:0:4.28~Ain't nothin' in my pockets, darlin'! I don't get paid until next week.~sl:3.43~Mm, there you go.
+83447	Fine, I got it.
+83448	It's not gonna work, Frankie. It has rabies, or something.
+83449	Yeah, that's the least you could do for a vet like me.
+83450	Oh, shit... That's yours?
+83451	~sl:0.7~How?
+83452	C'mon honey, earn that scampi. Push.
+83453	~sl:0:2.11~when actually, you're lucky we dance long enough~sl:0.04~to keep the damn lights on in here.
+83454	You want me to split a Zombix?
+83455	Yeah, that salon's my go-to when I need to clean myself up before work.
+83456	You done doing whatever?
+83457	Not awesome.
+83458	Wait, who did that to my car?
+83459	~sl:0:2.91~Hey, hey, hey, hey, hey, hey, hey! Easy with that. Easy with that.~sl:0.87:3.88~I told you, one swig. One! That's all you need.
+83460	Mind your business before you get hurt!
+83461	~sl:0:2.19~No, you don't get it. The Kolts hate his guts.~sl:0.26~We gotta lose 'em, first.
+83462	Let's hit the road, crazy lady.
+83463	~sl:0:1.15~They just wanna sell cheap,~sl:0.04~they don't care if they kill all their customers.
+83464	~sl:0:1.07~See that pawn shop?~sl:0.39~That's where I go whenever I pull a watch or something at Delights.
+83465	Here, fifty bucks.
+83466	~sl:0:4.78~What? Woah, plot twist. Okay, I have a million questions, but hold on-~sl:0.37~First, a promise is a promise.
+83467	~sl:0:1.42~Woah...~sl:1.4~Who's your friend?
+83468	Left right here.
+83469	Now, how are they gonna tell us where he is, huh?
+83470	~sl:0:1.7~She's stayin' at her grandma's.~sl:0.48~I'll get the drugs. Make yourself at home, or whatever.
+83471	'Ey. You think I won't fuck up some white trash for my man? Please.
+83472	How 'bout a little audition, honey?
+83473	Oh, shit. That's yours?
+83474	You girls done already?
+83475	No! Damn. No. I just got out of prison. My aunt has him until we're back on our feet.
+83476	~sl:0:2.17~After I'm done tipping out Martin's useless ass,~sl:0:2.19~I'm gonna tip out the bar, and then I'm gonna tip out the waitress,~sl:0:2.54~I'm gonna tip out the DJ, tip out the doorman.
+83477	Okay, turn here.
+83478	~sl:0:3.25~So you can blow me, princess fucking perfect!~sl:3.52:2.01~~tone~ [coughs] ~tone~~sl:0.47~Okay, maybe just a little bit of weed, but that doesn't count...
+83479	I mean it, honey. Tonight. All yours.
+83480	I thought you were all fired up?
+83481	~sl:0.69~Tsk. Alright. Just come in for a second.
+83482	Not yet, working on it.
+83483	Dunk, listen. This is Lucia. She's a very nice lady.~n~~m~I am?
+83484	And then... pow! Drove right into Marky! His whole face! Gone!
+83485	You talk shit about our pills, then nobody wants our fucking pills.
+83486	Seriously, what the fuck?
+83487	That's how you wanna handle this?
+83488	See you tonight, Vicki.
+83489	Wait, we're just leaving my car?
+83490	Nah, but you could drop me off in town.
+83491	Shit! C'mon, start, start!
+83492	Ah I already ran through one of those.
+83493	You take care of it?
+83494	~sl:0.31~Crazy cunt!
+83495	~sl:0:1.55~Not sure what you expected.~sl:0.12~We're dealing with degenerates, here.
+83496	~sl:3.28:4.01~It's not gonna work, Frankie! It has rabies or something.
+83497	He's at the car wash.
+83498	No, why?
+83499	Trust me, you want this to be a drive-by.
+83500	Uh, let me drive.
+83501	Hey, sorry to bother you. It's Vicki, right?
+83502	Always was.
+83503	'Kay, I think we can head back over to the car wash.
+83504	~sl:1.22~What you need? Bet I could help you out.
+83505	He's good for it, he's just stupid.
+83506	They're not gonna forget that.
+83507	Oh, that's right, fuck...
+83508	Hello, do you want these?
+83509	~sl:0:2.24~Alright, so, um...~sl:0.22~You're gonna like, leave the area, or... whatever?
+83510	Is there a kid in here?
+83511	Hey. Can't bring that gun in here.
+83512	~sl:0:1.36~Yeah, really.~sl:0.25~And I have no problem fuckin' up some white boys for my man.
+83513	And there it is. He crashed.
+83514	Hmm. His car's not here.
+83515	I get it. I have one, too. Tommy.
+83516	Wait, he died?
+83517	Wait, don't shoot!
+83518	Come on, hard part's over.
+83519	~sl:0.79:3.67~So, we gotta take a little ride downtown. What do you say?~sl:0.05:2.44~But can you drive? 'Cause I'm a little...~tone~ [whistle] ~tone~
+83520	Yo, these work. You just gotta believe.
+83521	They have a bunch of stash houses around here, so yeah, wouldn't ring any doorbells if I were you.
+83522	Oh shit! Go get 'em, boy!
+83523	Way to go, psycho. You scared 'em all off.
+83524	Shit's crazy.
+83525	~sl:0:0.49~~tone~ [whistles] ~tone~~sl:0.13~Come on. This is not a drive-thru.
+83526	I guess we're gonna have to take yours. You got one, right?
+83527	No, I would in a heartbeat, but I have Jordy. I need the money.
+83528	Fuck Martin.
+83529	Hey, how 'bout you get main stage tonight and earn yourself a little bonus?
+# --- nhom 0x01d57bc258e4ef52 ---
+83530	Next lap, here we go!
+83531	Impact trauma!
+83532	I don't think anyone's broken a bone, yet! Come on y'all, are you even trying out there?
+83533	Little bit of air, alright!
+83534	Hell yeah! And the winner is... that asshole!
+83535	Woo! Good thing they got helmets on!
+83536	Now someone's just showin' off!
+83537	Woo! TMC, baby! Let's go!
+83538	And coming in the rear! This loser!
+83539	Let's hear it for 'em, y'all!
+83540	Lil' TMC love tap there!
+83541	Get up there, baby!
+83542	Shit! Y'all see that?
+83543	Woo! I dunno 'bout y'all, but I'm hyped for the next race!
+83544	Look at that crash! They goin' home sore!
+83545	Y'all can get higher than that!
+83546	Good race, y'all! Good race!
+83547	Just a reminder, anyone who wants to sign up for the next race better do it quick.
+83548	~sl:0:3.63~Kings and queens of the dirt track, y'all. Look at 'em!~sl:0.22~Makes you feel... Makes you feel proud of your damn country.
+83549	Damn! It takes a certain I-don't-give-a-fuck to bust tricks durin' a race, lemme tell ya!
+83550	They're off!
+83551	There ya go, that's your place, now!
+83552	Winner!
+83553	New lap, time to get it.
+83554	Oh! You know they pissed each other off.
+83555	That's the race, y'all. Next one's startin' in just a bit!
+83556	Okay, that's a wrap! For now!
+83557	They tryin' to get up there.
+83558	Goddamn! That was nice!
+83559	Goddamn! I can hear those engines from here!
+83560	Leaving 'em behind, let's go!
+83561	Hell yeah, y'all see that?
+83562	Alright, another lap.
+83563	Just getting to know each other there!
+83564	Gettin' some air out there.
+83565	Oh, they hit each other good.
+83566	And the top dog crosses the line!
+83567	Look at that air!
+83568	Oh, guess someone don't know where to go. Must be their first time.
+83569	Final lap, let's take it home!
+83570	Oh, they 'bout to kick it up at the moto track!
+83571	Woo! How's the air up there?
+83572	Better turn around, genius!
+83573	Alright! We have a winner!
+83574	Okay, tip for the racers on the track. Try and go fast, y'all! Kinda the point!
+83575	Nice overtake there!
+83576	Slick work, moving on up!
+83577	Some strong performers today.
+83578	We're going! Turn up the volume, y'all!
+83579	~sl:0:5.63~I count at least four flat out drunks and two filthy stoners out there today!~sl:0.15:3.59~You know who you are! Good job y'all! Represent!~sl:0.66~Stoner down.
+83580	Hot damn, y'all! This is taking longer than rush hour in Vice City!
+83581	Aw, man, they're out! Better luck on the next one.
+83582	Alright, final lap.
+83583	Hey, someone's gotta come last! And today that is you!
+83584	Moving up the pack!
+83585	There ya go! Just don't give a fuck, that's the way!
+83586	'Nother lap, 'nother chance!
+83587	And here comes last place! Pity clap, y'all!
+83588	There ya go! New lap!
+83589	Last lap, baby. Let's get it!
+83590	Look at that mud fly, woo! You gotta love it!
+83591	Well, not everyone finishes what they start, I guess.
+83592	Lights out! We're moving!
+83593	God, I love me the sound of mud and gasoline!
+83594	Oh, shit! C'mon! Someone couldn't even finish the race?
+83595	Man, did somebody die down there? That why y'all are so slow, this a funeral procession?
+83596	Last lap!
+83597	Oh, shit! Looks like someone needs a map!
+83598	Booom! Let's duke it out!
+83599	Good shit out there, y'all! Good race!
+83600	I wanna take this time to remind our spectators not to wander out on the track.
+83601	Hot damn! One of our riders just gave physics the finger!
+83602	Oh, that was a crash!
+83603	Final lap, now!
+83604	Next lap, keep it up!
+83605	Got someone moving up the field!
+83606	Ooh! You gon' take that from him?
+83607	Oh, they passin 'em up!
+83608	Whoa! You know their butthole's puckered!
+83609	Hell of a race! That's what we like to see.
+83610	Okay! Final lap!
+83611	Now I want a nice, dirty race, y'all!
+83612	Okay! That's a wrap! Till next time!
+83613	Hey, if we got any streakers, there's a dirt track race going on, now's your chance...
+83614	Get ready, you psychos!
+83615	C'mon, churn that track up!
+83616	Oh- oh, they're pullin' ahead!
+83617	Woo! Look at that motherfucker fly!
+83618	~sl:0:2.69~I always said if aliens land, I want 'em to land~sl:0.08:3.07~square in the middle of a TMC dirt track race.~sl:0.03~Now, that's a first impression!
+83619	New lap! Come on, now!
+83620	Damn! They hit each other hard!
+83621	And boom!
+83622	~sl:0:2.2~Okay, dead man's corner coming up!~sl:0.09:2.65~I mean they all pretty much dead man's corners these days, but yeah!~sl:0.24~Let's see who makes it today!
+83623	Shit, look at that overtake!
+# --- nhom 0x6a000688ed843869 ---
+83624	Oh wow, you're not dead?
+83625	'Ey, you tryin' to steal our shit?
+83626	Think they left something.
+83627	You guys okay?
+83628	'Ey! 'Ey! This PTT, nigga, we out here with this shit...
+83629	What you finna do, gimme a ticket? Dumb-ahh ho!
+83630	Hell yeah! We gotta let niggas know!
+83631	'Ey, you sound lame as shit!
+83632	Nobody told you guys not to stream and drive?
+83633	Look at this shit, bruh!
+83634	Looks like they left something.
+83635	Still streamin', huh? That's dedication.
+83636	We straight! You know what the fuck we on!
+83637	I don't think you can park there, man.
+83638	'Ey, why this ho got that pole on her?
+83639	That's... not how you make a U-turn.
+83640	Oh shit, let's go!
+83641	Anything for those views, huh?
+83642	Good luck with the brain damage.
+83643	'Ey! 'Ey! 'Ey!
+83644	We chillin', we ain't like these weak-ahh niggas out here.
+83645	What about the bag?
+83646	'Ey, PTT bitch, you know what the fuck goin' on!
+83647	Get yo' lame-ass, safety-first-lookin'-ass on!
+83648	Man, fuck the bag!
+83649	'Kay, I know I'm on my phone a lot, but damn.
+83650	Light work!
+83651	Yeah a'ight, pussy, we still runnin' shit out here!
+83652	Enjoy that concussion, man. Gonna sleep real good.
+83653	'Ey, it's police!
+83654	White boy think he hard, he got a pole on him!
+83655	Uh-oh, he got that fight on him!
+83656	This ain't nothin'. We do this shit on the regular.
+83657	Oh she 'bout that life! Aww shit!
+83658	Everybody alright?
+# --- nhom 0x28a4962f16d8c7df ---
+83659	Last chance, hon. Put away the weapon.
+83660	Appreciate the business!
+83661	Umm... yeah, yeah.
+83662	You're kidding! You must be kidding! Again?
+83663	I'm a mature woman and I won't take this treatment... I'm leaving!
+83664	Ahh! No! I'm out of here!
+83665	~sl:1.09~Did that just happen?
+83666	Oh my God! Please tell me that wasn't on purpose!
+83667	Sorry, we don't do “IOUs” here.
+83668	You got the wrong milf, I swear!
+83669	No! This is a nightmare!
+83670	You're no longer welcome here! You got that?
+83671	Sorry, I'm going to have to ask you to leave.
+83672	Well. Take care. Bye.
+83673	Can I give you a hand?
+83674	No! No! My God! No!
+83675	Fine! What? What is this?
+83676	Still thinking? Take your time!
+83677	Just wow! Why do I even bother?
+83678	If that's how you want to be...
+83679	You know I'm going to find you!
+83680	I should call security. I really should.
+83681	Get out of my life! Oh my gosh, enough!
+83682	Excuse me! Yeah, you can't be there!
+83683	I have no idea.
+83684	Go to hell you-you demon!
+83685	So uh, leave! Let's go!
+83686	We're cashless! I'm so sorry! It wasn't my decision!
+83687	The cops are going to have fun with you.
+83688	Take all our money! It's in the register!
+83689	This is terrible...
+83690	I mean it! Skedaddle! Let's go!
+83691	I suppose.
+83692	Excuse me! I need some support!
+83693	That is so mean! Why say that?
+83694	~sl:0.9~Sure, it's fine.
+83695	Someone's in a hurry.
+83696	One sec! I'll be right with you!
+83697	Please tell me this isn't happening...
+83698	Hi again, everything okay?
+83699	Where do these jerks keep coming from?
+83700	Oh, uh... Hi there.
+83701	I need to bullet journal about this.
+83702	Ugh! You're a joke!
+83703	Here! It's all yours!
+83704	You really should get down!
+83705	Uh... no! Who do you think I am?
+83706	I just don't understand you at all!
+83707	No, sorry, I can't, not right now.
+83708	Burn in hell!
+83709	Why are you like this? Why?
+83710	This day...
+83711	I see my life flashing before my eyes... my God I was a hot little number... you go, girl...
+83712	Sure, sure, okay, I'm cooperating!
+83713	You can't treat me like dirt! I won't allow it!
+83714	No! No please! I'm in the wrong place at the wrong time!
+83715	I'm too old and sexy for a job like this...
+83716	Woah!
+83717	Um, do we know each other?
+83718	Hi there! Welcome!
+83719	Can't help hon, sorry.
+83720	You got everything, I swear!
+83721	Have a wonderful day!
+83722	Uh, hi! Hi, is this 911? Help! Help me! Come here and shoot this person!
+83723	Oh no, oh my gosh... Okay! Go ahead! But let's not do anything violent!
+83724	No! You took it all! I swear on my rhinoplasty! We're cleaned out!
+83725	Wait, what are you up to over there?
+83726	How about I call the cops? Hmm?
+83727	Who? Who did that?
+83728	Would you listen for once?
+83729	Would you just-just get outta here!
+83730	So I'm leaving... yeah, sorry to disappoint.
+83731	Ahh, I mean it! Let go! Stop!
+83732	Don't! Just stop!
+83733	I'm not an animal in a zoo, back up.
+83734	Oh no! No!
+83735	Don't hit me!
+83736	Ahh, take that!
+83737	Okay that's it, you're too much.
+83738	Oh, uh, hi?
+83739	Alright, enough is enough! Want the cops to come?
+83740	I'm perimenopausal you-you jerk! I'm going as fast as I can!
+83741	How about you leave me alone?
+83742	Judicious! You do you!
+83743	How about you don't?
+83744	That's it, boundary drawn. We're done here.
+83745	Mm-hmm, I'd expect nothing less from you.
+83746	Just leave me alone! My God!
+83747	It's called personal space?
+83748	Okay... appreciate it.
+83749	Oh! Oh God!
+83750	What? Shouldn't you be fleeing?
+83751	Get over yourself!
+83752	Yes hi, I'm truly being robbed... yes, as we speak...
+83753	Excuse me! Excuse me!
+83754	~sl:0.83~I've been shot! Holy shit!
+83755	~sl:0:3.09~Help! Please! I need medical help!~sl:0:2.35~None of that holistic bullshit either!~sl:0~I need real doctors and real drugs!
+83756	I know you! Back so soon?
+83757	That's them, yup, right there!
+83758	Yes hello, I need police assistance... well for one, I'm being harassed at my place of work!
+83759	Oh great, you're a repeat customer.

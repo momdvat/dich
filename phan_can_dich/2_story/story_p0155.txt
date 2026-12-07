@@ -1,0 +1,299 @@
+# GTA6 VIET HOA | phan story_p0155 | 295 dong | id 52390-52687
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 295 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0155_ban_dich.tsv
+# --- nhom 0x211eb21aff76bfa3 ---
+52390	~sl:1.6:3.04~First thing I'm thinkin' is what a way to go out.~sl:0.26~And then I'm thinkin' wait, is this shit gonna fall back on me?
+52391	Everything still in one piece?
+52392	Gonna put on somethin good?
+52393	Don't go makin' trouble with that thing.
+52394	There's the happy couple.
+52395	Ugh. Who wants to look at that?
+52396	Yeah. That one might take a while.
+52397	You heard about what went down in the laundry room?
+52398	Not the time, alright?
+52399	Guess you're a real local now.
+52400	That one had a little kick...
+52401	Well, hey... it ain't a day off, but I'll take it...
+52402	~sl:0:3.78~Hey look, I know how you feel about me gettin' up on ladders and what not,~sl:0:4.2~but somethin's been gettin' up on the roof and chewin' on the satellite dish.~sl:0.41~How 'bout you let me handle it?
+52403	Didn't have you down as the SUV type. You taking the kids to soccer?
+52404	~sl:0:1.77~Ah, forgot to tell you.~sl:0.19:3.28~I finally figured out what was goin' on with the truck I been fixin' up.~sl:0.87:3.75~Intake cam phaser rattles every so often on a cold start.
+52405	Oh, hell...
+52406	Yeah, I think we should get goin'...
+52407	When you're done actin' like that, let me know...
+52408	Now that's wild!
+52409	You're drivin' around in that?
+52410	Good night so far?
+52411	Yeah... gotta follow up on that...
+52412	Hey, Wyman.
+52413	You're really makin' a mess out here.
+52414	We're kinda in the middle of somethin'.
+52415	~sl:0:4.86~Seems like every other day someone's gettin' a rat stuck in their toilet,~sl:0.16:3.47~or tradin' their room key for a lapdance at Delights.~sl:0.36~Keeps me busy, I guess...
+52416	Look, you wanna cause a problem, do it somewhere else.
+52417	Lookin' good! Guess you went shoppin'.
+52418	~sl:0:1~Hmm...~sl:0.22:3.05~Y'know one of these days we should make it down to the raceway.~sl:0.22:3.41~Used to do a little bit of riding back in the day, believe it or not.
+52419	I know I'm havin' a good hair day, but come on...
+52420	Lookin pretty good, man!
+52421	The fuck was all that...
+52422	Guess y'all got two different ideas of fashion, huh? That's cool.
+52423	Oh, hold on, I gotta take this.
+52424	What, Zach?
+52425	This might put a dent on things...
+52426	Fuckin' hell!
+52427	Gimme a break...
+52428	You in some kinda mood, huh, Lucia?
+52429	Well shit, what happened? Everything okay?
+52430	There he is.
+52431	Again with this? You don't got a... hobby or somethin'?
+52432	Wonder what everybody's up to tonight...
+52433	Uh, I think that spot's kinda reserved...
+52434	Back up. You're too close.
+52435	The guy in room twelve tried to dig a tunnel from there to his room.
+52436	Just keep truckin' man...
+52437	Awww, man...
+52438	Hey. Good to see ya again.
+52439	Oh, boy...
+52440	Somethin' I wouldn't go for again personally.
+52441	'Scuse me?
+52442	Look, you don't wanna do this.
+52443	You could take home a dog for all I care.
+52444	Oh, Lucia not around?
+52445	Yah... We gotta set some new ground rules around here. Till then? Well... ya get what ya get.
+52446	Jason! Dude...
+52447	Sounds like you could use one of these.
+52448	~sl:0:3.43~You know, sometimes... I'm thinkin' I should go on a little solo tour.~sl:0:2.9~Rent me a van, head up and down Leonida...~sl:0.47:1.9~play at a few dive bars, I dunno.~sl:0.44:2.13~I just need to shake things up a bit, you know?~sl:0.31:1.9~Get the ol' juices flowin' again.
+52449	Ah, here they come...
+52450	~sl:0:3.11~I thought it was mainly a thing back on the older models~sl:0:2.1~before they switched up in 2000,~sl:0.27:2.6~but I guess they had a few more models rollin' off the lot~sl:0:1.44~with that same issue.
+52451	Agh...
+52452	I mean it. You gotta get outta here.
+52453	Well, look who's back.
+52454	I gotta tell you again?
+52455	Hey. If it gets you through the day.
+52456	Holy hell...
+52457	Hey, you're kinda blockin' my spot. You mind?
+52458	Need some help? You alright?
+52459	You gotta go. Right now, come on.
+52460	Ugh. You again.
+52461	What was all that about?
+52462	Scooter. Huh. Well that's uh... efficient.
+52463	~sl:0:3.57~Had to pull another family of raccoons outta the vending machine the other day.~sl:0.62~Must be puttin' crack into those Meteorite bars again...
+52464	Ridiculous.
+52465	That's a hell of a ride.
+52466	Can't say I'm not used it by now...
+52467	What more could you want?
+52468	Oh, please...
+52469	Nice necklace, Lucia. Suits you well.
+52470	Nice bike. Wonder what she tops out at.
+52471	Lemme get the hell outta here.
+52472	Hold on, hold on, she did what?
+52473	Jason, my man.
+52474	Beg your pardon.
+52475	Damn vending machine took my quarters again. I can get reimbursed for that, right?
+52476	Hey. You see that?
+52477	Whoa, hold on now...
+52478	Yeah I know...
+52479	Damn shame...
+52480	Guess that could've gone worse... You okay?
+52482	Oh, great...
+52483	Look, if that's how you're gonna play it, be my guest.
+52484	What the hell are you doin'?
+52485	Out! Right now, hurry up!
+52486	Kinda looks like somethin's growin' in here...
+52487	Yeah, but look, take it from me. Some things, you know... some things are beyond fixin'. I tried. Believe me.
+52488	How the hell did I even do this?
+52489	Felt like goin for a dip, huh?
+52490	Hey, Lin.
+52491	Hey, we don't need that kinda trouble. You gotta go.
+52492	You know what, forget it.
+52493	Had about enough of that...
+52494	Wouldn't have it any other way.
+52495	Then uh... guess we're done here...
+52496	We should head out.
+52497	I gotta go. I'm just... yeah.
+52498	Whoa, how ya holdin' up? You Okay?
+52499	Stop all that.
+52500	Now would you look at that?
+52501	Aw, jeez...
+52502	Guess you're all settled in, huh?
+52503	You're gonna kill someone drivin' like that!
+52504	Hey! What the hell are you doing here?
+52505	I need a vacation...
+52506	Alright, Jason. Lucia got you by the balls or somethin'?
+52507	That is somethin' else.
+52508	Enjoyin' yourself?
+52509	How goes it?
+52510	Ha. You two look like you came straight outta Gellhorn.
+52511	Oh. 'Scuse me.
+52512	What can I say? When you got it, you got it.
+52513	ATV! Nice!
+52514	What's goin' on with you today?
+52515	Hell if I know.
+52516	Hey, I like ya but not that much.
+52517	~sl:0.97:2.07~It's a different music scene today though.~sl:0.07:3.18~Can't do anything without someone shovin' a camera in your face.~sl:0.2:2.44~Kinda takes the fun outta going to a concert,~sl:0.29:2.96~kickin' back a few drinks and goin' home with somebody~sl:0~you wouldn't be caught dead with if the lights were on.
+52518	Hey, hold up.
+52519	Good lookin' truck.
+52520	Ah, c'mon... you can pick that up.
+52521	Okay, alright, fuck it.
+52522	Yeah... still workin' on that one.
+52523	I'll let you uh... get on with that.
+52524	Just... don't mention it to Linda, alright? Then it'll be my problem. And she'll be my other problem.
+52525	Wish I had a drink right about now.
+52526	You should find someone more interestin' to hang around.
+52527	I don't even know what that was.
+52528	Real nice. That'll get ya far in life...
+52529	Relax. No need for all that.
+52530	Oh. Got some action comin your way.
+52531	Well alright, you know where to find me.
+52532	You're shittin' me.
+52533	Are you two on somethin' right now?
+52534	Hey. You new here?
+52535	You're a night owl, huh?
+52536	Shoot. Forgot all about that AC unit I gotta fix...
+52537	Fuck this, man...
+52538	Hey. Been a while.
+52539	I'm headin' out.
+52540	Uh... you wanna run that by me again?
+52541	Jesus, what'd you do to my truck?
+52542	Gettin' a workout in. Nice.
+52543	~sl:0:4.2~Heard ol' Jack finally got unbanned from Delights and went down to celebrate.~sl:0.49~And you know how that turned out...
+52544	Guess you got all sorts of friends, huh?
+52545	You waitin' on Vicki? Not sure if she's home right now.
+52546	Somethin' tells me you're up to no good.
+52547	Oh, boy. Hope you leave a note.
+52548	Might be time to start uh... tradin' up.
+52549	Yeah. That's what I get for lettin' a stripper give me stock advice.
+52550	Whoa. You look like hell.
+52551	Shit... somebody help me out!
+52552	You ain't tired of that yet?
+52553	I don't want you around us anymore.
+52554	Whoa, whoa, hey, hey, hey!
+52555	Got me there.
+52556	You gotta find somebody else...
+52557	Agh! Look what you did!
+52558	You gotta be kiddin' me...
+52559	You uh, park like that a lot?
+52560	Yeah. Gotta give this another once over.
+52561	Not the cleanest, but... it'll do...
+52562	Yeah, I figured as much. Here we go.
+52563	Nothin' I can't take care of.
+52564	Day's goin' pretty slow...
+52565	How's life been treatin' ya?
+52566	Okay, we're leavin'.
+52567	~sl:2.48:4.31~And the motherfucker keels over and faceplants right in front of the motel lobby.~sl:0.88~Turns out he was drunk the whole time.
+52568	How ya been?
+52569	Always a good time with you two.
+52570	Dealt with enough cops in my life...
+52571	Feelin' pretty mellow, huh?
+52572	Do you uh, need somethin'?
+52573	Knock it off.
+52574	Come on, I know you heard me.
+52575	God... who the hell?
+52576	But hey. You live and you learn. Next time I'm kickin' his ass for sure.
+52577	No, hey, hey!
+52578	~sl:0:1.37~Now somebody's got proof,~sl:0.36:1.96~and then they're uploading it online,~sl:0.1:3.18~and now everybody knows you went home with Kathy from accounting.~sl:0.64:3.1~My shows wouldn't go like that. No cameras and shit.
+52579	Some people gotta learn the hard way.
+52580	~sl:0:2.68~You know I heard spiders in your house track your routine?~sl:0.18:3.47~And the only reason you see them is 'cause you changed it up a bit?~sl:0.09:2.13~It's full on warfare at this point.~sl:0.31~Man versus nature.
+52581	~sl:0:2.75~I hear ya. There's only so much I can do.~sl:0.27:2.9~As if this place isn't already holding on by a thread.~sl:0.66:2.4~You know I found a backup in the main water pump?~sl:0.57:2.09~I go to check it out, and boom!~sl:0.2~There's a baby shark living in there.
+52582	Ah, jeez....
+52583	Oof... gonna smell that for a while...
+52584	What are you followin' me for?
+52585	Hey, appreciate it.
+52586	Hoo! Love me a classic.
+52587	Still in one piece, I think.
+52588	Oh. Change of plans.
+52589	~sl:0:3.51~Oh yeah, my goddamn mini fridge crapped out on me again.~sl:0.32:3.19~Had to spend a few hours takin' it apart just to find out~sl:0:3.2~it was a faulty wire that should've lasted twice as long as it did.~sl:0.42:2.53~You can't count on shit these days, I swear.
+52590	Yeah. She's got a special place in hell, that's for sure.
+52591	Those pamphlets have some good stuff in 'em if ya got time to kill.
+52592	Well okay then, when you put it like that...
+52593	Uh, you need somethin'?
+52594	Nice of you to say.
+52595	Ah, you know. Always somethin'.
+52596	Uh, no. No.
+52597	You need to back up!
+52598	Come on, let's rock n roll.
+52599	~sl:0:1.93~We're still runnin' low on rat traps, right?~sl:0.73:4.59~Might be a good time to head out with my .38 and cut out the middleman,~sl:0~don't you think?
+52600	Need somethin'?
+52601	You know I'm gonna have to clean that up, right?
+52602	What a buzzkill.
+52603	Till next time.
+52604	~sl:0:3.68~I'm talkin' sticky traps, trap traps, duct tape.~sl:0:3.19~Hell, I even lured them with my favorite song one time.~sl:0:3.92~That just tells me I gotta get smarter dealin' with the pests around here.~sl:0.19~Study them like they study me.
+52605	I ain't even surprised...
+52606	I'm hangin' in there.
+52607	Hm... gotta place another order...
+52608	Nah. Not happening.
+52609	See if I can get a new filter put in...
+52610	Oh... no paparazzi, okay?
+52611	Gotta see if that new contractor'll come out...
+52612	Now that's how you get around in style.
+52613	~sl:0:2.17~Sure got some thin walls around here.~sl:0.32:3.51~Wouldn't believe what I heard when I was makin' my rounds last night.~sl:0.15~Ol' you-know-who is back at it again.
+52614	Ah, it's nothin'.
+52615	Well yeah I gotta... take care of somethin'...
+52616	Ah, shit still gotta get those mice outta the walls... they stay any longer we're gonna need a rent check...
+52617	~sl:0:1.87~You got blood stains that just won't come out?~sl:0.41:3.64~Throw a few extra dollars my way and I'm a one man cleaning crew.~sl:0.26:1.3~And I talk to cops.
+52618	You gotta get outta here!
+52619	No place like home...
+52620	You don't do that, you hear me?
+52621	Hope there weren't any more “accidents” in here...
+52622	How the hell...
+52623	You're lookin' kinda rough. You okay?
+52624	Found your way back around, huh?
+52625	To hell with this shit.
+52626	Yeah, we're gonna head out...
+52628	Sorry, I got a uh... toilet to clog...
+52629	Know what? I ain't gettin' into this with you.
+52630	Y'know... sometimes I look at you and think... “Damn... even I can't fix that.”
+52631	Fuck's sake!
+52632	You hear me talkin' to you, right?
+52633	Jesus... you still holdin' up?
+52634	You know the fella in room nine? He needs to get out more...
+52635	Take that shit somewhere else.
+52636	Jeez... I gotta stop watchin' the clock...
+52637	You two all good?
+52638	~sl:0:1.55~Everything's cheap and replaceable.~sl:0.44:3.43~Me though? Certain amount of pride I take in a good day's work.~sl:0.47:3.17~You know how I am. If there's a rat stuck in the toilet,~sl:0.28:3.5~I'm in there with a plunger and a bat just in case things go south.
+52639	If this place doesn't kill me, these will...
+52640	Jesus, you okay?
+52641	That wasn't you I heard doin' donuts in the lot, right?
+52642	What a piece of shit.
+52643	Hey, hey, what are you doing?
+52644	You uh, take care then.
+52645	Whoa, be careful!
+52646	~sl:0:3.68~Oh, before I forget, I seen those pill dealers hangin' around,~sl:0:2.99~tryin' to offload some of their duds on us for some easy money.~sl:0.47:1.94~If they start givin' you trouble, just say the word.~sl:0.56:1.48~I know one of their moms.~sl:0.31:2~Used be real close...
+52647	Sorry, kinda busy.
+52648	You wanna be an asshole?
+52649	Okay, now you're just bein' a smartass...
+52650	Nah. What happened?
+52651	Stop messin' around!
+52652	Really pilin' this work on...
+52653	~sl:0:2.27~I mean sure, the dances are nice,~sl:0:4.07~and ya get discounts on chicken tenders at the bar, but I dunno.
+52654	Did somethin' with your hair. Looks good.
+52655	Doin' okay?
+52656	You're stirrin' up all kinds of shit.
+52657	Lucia! The hell you doin'?
+52658	Uh, I'll just go a different way.
+52659	I'm tellin' you, just cleaned me out. Woke up the next day, she was off the grid. Changed her number and everything.
+52660	Hey. You doin' alright?
+52661	Hey, you shouldn't be here.
+52662	What the hell was that? You coulda killed me!
+52664	Hey, Chester.
+52665	Puttin' a lotta trust in that water.
+52666	~sl:0:2.87~I mean... It was only a matter of time.~sl:0.31:2.25~I don't put anything past anyone.~sl:0.17:2.08~Not after that whole pool fiasco.~sl:0.16~Oh God... Pool never looked the same since then.
+52667	That two-faced motherfucker.
+52668	Not here, man, come on...
+52669	Oh. Now you wanna be nice.
+52670	What the hell is goin' on with you?
+52671	But yeah... hell of a night, lemme tell ya...
+52672	Oh, no Jason today?
+52673	Don't shit where you eat, alright?
+52674	What? You want somethin'?
+52675	You got a knack for this kinda thing, huh?
+52676	Well... see ya...
+52677	Uh... how's it goin'?
+52678	~sl:0:2.4~Hey, that fella you know in forensics,~sl:0.06~you gonna give him a call and see if he could make it out this week?
+52679	Look, whatever you do, just do it away from the motel.
+52680	Ain't been too bad so far...
+52681	~sl:0:3.2~To fix it, I'd probably have to drop the whole motor and transmission~sl:0:2.12~from underneath the car and lemme tell ya...~sl:0.11:2.79~that's a hell of a lotta work for about jack shit in payoff.~sl:0.39:1.45~Kinda like dating a stripper.
+52682	Okay... back to it...
+52683	She'll turn up sooner or later.
+52684	No worries. You're all good.
+52685	You know what? Linda can deal with this...
+52686	Not too bad...
+52687	I'll fix her right up. Just hold tight.

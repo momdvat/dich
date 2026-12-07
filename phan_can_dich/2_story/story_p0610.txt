@@ -1,0 +1,325 @@
+# GTA6 VIET HOA | phan story_p0610 | 318 dong | id 193098-193415
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 318 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0610_ban_dich.tsv
+# --- nhom 0x92433ee7261eda22 ---
+193098	~sl:0:2.28~Yeah... used to be this old man here with one leg~sl:0~who'd tell us stories for a six-pack...
+193099	~sl:0:1.52~Eh, I lived in worse.~sl:0.3~We haven't even seen a rat yet, so, that's a good sign...
+193100	~sl:0:2.6~Yeah, my uncle used to bring me up here in high school,~sl:0.27~he'd smoke while I rode my bike on the train tracks...
+193101	~sl:0:3.51~Actually, an audience for my pull-ups might be dope,~sl:0~now that I think about it...
+193102	~sl:0:3.06~Ugh. We need to get to work around here,~sl:0.19~bring down some of these property values.
+193103	~sl:0:3.39~Nah... only real flights I've ever been on were, you know...~sl:0.69~when I served. What about you?
+193104	~t~~sl:0:2.19~I mean, I haven't heard,~sl:0.14:3.15~In Spanish: “Mami, if you cook the way you walk,"~sl:0.16:2.91~In Spanish: "I'll even eat the rice that gets stuck in the pot”, you know? ~sl:0.25~Not even once...
+193105	Yeah, and they probably let you fly the plane for a little bit, too, huh?
+193106	~sl:0:1.78~Well, he always had blood on his shirt.~sl:0.6~And he didn't think there was gold in the mines.
+193107	Gotta have 'em.
+193108	We- We don't get to pick when we go, Lu.
+193109	Who likes working out with sand in their ass?
+193110	Yeah... they'd get dirty around here...
+193111	Nope. Only been on a passenger plane like, once... to come here...
+193112	~sl:0:2.64~It would've been nice to try Hanks Waffles before we robbed the place.~sl:0.48~They probably got a whole new cook on the grill now.
+193113	I think they're the same ones you can get in the store...
+193114	Oh yeah? It's up to your standards?
+193115	What, no one's hitting on you?
+193116	What? They're so cute with their little teeth...
+193117	Fuck that, I'll resuscitate you, and then I'll beat yo' ass.
+193118	Yeah? Should I become an art critic?
+193119	~sl:0:1.86~Uh-uh, they got the good shit.~sl:0.79~What else you think is in first class?
+193120	It kinda looks the same as I remember...
+193121	Shit... we're going for it...
+193122	~sl:1.19~So it's a good place to get into a fight then?
+193123	Yeah, her name's Cecilia.
+193124	~sl:0:1.82~Okay. Talk your shit.
+193125	~sl:0:2.61~Yeah, it's funny, 'cause it's like having a kid~sl:0:2.44~doesn't even seem to stop them from trying their luck.
+193126	Ma says this neighborhood's got a lot of potential.
+193127	~sl:0.98~That sounds like fun.
+193128	Well, what were you doing when you weren't at practice?
+193129	You ever fly first class?
+193130	Oh yeah, I'm good with anywhere... except, you know... Rosita's...
+193131	~sl:0:2.82~Yeah, my grandma telling me I'd never amount to anything.~sl:0.3~From day one I was ready to get outta here.
+193132	~sl:0:0.9~Count Fuckula.~sl:0.48~I don't think he's not around anymore, though...
+193133	Oh, so I guess it's been like this for a while, huh?
+193134	Yeah... What's that about?
+193135	I dunno! Ask Andy. She's really into this Cellerica stuff.
+193136	~sl:0:1.42~Sounds like a good line to me...~sl:0.63~Hey, didn't you have Tommy with you? They still said that shit?
+193137	All these ladies, they... they all look like the same person.
+193138	Guess it wouldn't have mattered if I did anyway...
+193139	Great. Well, now all you need to do is spend a fuck ton of money.
+193140	~sl:0:2.83~Convenience store is pretty good at calling the cops.~sl:0.09:1.92~Cops are pretty good at doing nothing.~sl:0.59~You know, actually, the gun store is pretty decent.
+193141	~sl:0:0.9~Give it a couple years,~sl:0~they'll turn this place into Stockyard in no time...
+193142	~sl:0:0.97~You'd be surprised.~sl:0.8~I was never slow enough to get caught, though...
+193143	Feel like grabbing a bite over here?
+193144	Playing football was about the only thing that made me stay.
+193145	~sl:0:1.89~I dunno. I think they got a mall.~sl:0.31~And a beach full of horny old people.
+193146	~sl:0:2.49~Yeah, it's called being a basic bitch.~sl:0.19~Don't tell Andy I said that, okay? She loves it here.
+193147	~sl:0:1.65~See? It's a cool setup.~sl:0.42~I used to drive out here to work out sometimes...
+193148	Oh, right. The café from when you robbed the... My bad.
+193149	~sl:0.88~Tell me about it.
+193150	For capitalism... and... war... and... shit...
+193151	You've been up here before?
+193152	Yeah, I tagged a little back in the day... only got caught once...
+193153	Barbershop if you want the same haircut every year.
+193154	Ugh. How horny we talking?
+193155	Seems like a nice little town.
+193156	~sl:0:1.65~No, like literally. You don't see it?~sl:0.48~They all got these matching haircuts?
+193157	We'll be up there soon enough to check.
+193158	No shit, me too. I mean, on the tagging part...
+193159	You're from Liberty city, you love coffee, all I'm saying...
+193160	You just want those airplane pretzels, huh?
+193161	Yeah, get your hands dirty...
+193162	Not exactly.
+193163	Yeah. It's uh... you know... A metaphor.
+193164	Exactly, it was out of a vending machine. Watch your mouth.
+193165	You could be a tour guide. What else they got?
+193166	Mmm... it's kinda busy today...
+193167	This town's weird.
+193168	Eh, well, nothing wrong with a fixer-upper.
+193169	So, what's good around here?
+193170	Oh yeah. Hey, check out the Thirsty Wolf, fight a biker. If the rodeo's going you can fight a wannabe cowboy.
+193171	~sl:0:2.47~Nah, you're good. I'm down for whatever.~sl:0.77:3.13~Shit, I'm just glad I can walk around in peace...~sl:0.48~it's so quiet now that I got you with me.
+193172	Mostly getting my ass kicked by bikers.
+193173	Oh, there's one.
+193174	Oof. That's a lot of dick pills.
+193175	What? It's exfoliating...
+193176	Oh, you know this stuff?
+193177	~sl:0:2.3~Yeah. That's the dream, you know?~sl:0.31:1.91~Make it to old age and you're still fucking.~sl:0.32~That's like the victory lap on life.
+193178	Like I said. Town's weird.
+193179	You scared of opossums?
+193180	Welcome to Hamlet. So, what's good round here?
+193181	~sl:0:1.82~What, I'm supposed to feel bad?~sl:0.42:2.16~It would've been like every other cheap diner.~sl:0.1~And besides, breakfast was on you anyway, remember?
+193182	Hm, I could live around here.
+193183	~sl:1.18~Hey, that's a father-son bonding trip right there.
+193184	You probably would've gotten a gold star from your family.
+193185	Check it out. Love me a fifty-foot gun.
+193186	There's not opossums around here, are there?
+193187	Yeah. Just about.
+193188	~sl:0:2~All the money we took, and what'd I get?~sl:0.29~A coffee out of a damn vending machine.
+193189	Ugh, they're all just in workout clothes. And... vaping...
+193190	~sl:0:1.02~She's...~sl:0.78~uh, bullshit. Don't even worry about it.
+193191	Check that out.
+193192	Oh yeah? I didn't know you were an art guy.
+193193	~sl:0.92:2.45~Like, sex on mobility scooters horny.~sl:0.33~I heard half the dick pills in Leonida are taken on Vinewood Beach.
+193194	I'm not scared of them. They're just, you know, creepy looking.
+193195	Ooh, that sounds kinda hot.
+193196	~sl:0:1.49~You got to tell me what these guys look like,~sl:0.42~then in a few years, me and Tommy'll come back together and kick their ass.
+193197	Ugh, they're all just in workout clothes. And... vaping.
+193198	Ooh, I didn't know they tagged out in bumfuck nowhere country...
+193199	What, you don't have a lot of wholesome high school memories here?
+193200	Would you prefer one of the mansions or one of the penthouses?
+193201	Oh yeah. Definitely.
+193202	~sl:1.4~Dumbass.
+193203	Ah, so real deal America.
+193204	~sl:0:1.19~I'm not that picky.~sl:0.16:2.01~Look, I'd even take one of the apartments,~sl:0.31~as long as they're on, like, the tenth floor and have an ocean view?
+193205	Huh. Where are we?
+193206	Kinda hoping that's how I die.
+193207	I don't know, but trust me, I've been trying to figure it out, too.
+193208	~sl:1.24:2.57~Just around, I guess.~sl:0.09~She said a couple of properties over here are gonna be on the market soon...
+193209	Right. Smart man.
+193210	~sl:0:3.13~Well, you're safe. I've never seen any around here.~sl:0.67~Got some nice views, though...
+193211	A chick from Liberty City hates coffee now?
+193212	Any good spots to eat?
+193213	What the fuck? Well then, what did he think was in there?
+# --- nhom 0x578ba2cc8a64ec3a ---
+193214	Do yo' thing!
+193215	Shit, well... Well, sorry man, what the fuck were you sayin'?
+193216	Y'all doin' some illegal shit, huh?
+193217	Oh God! O-Oh... F-Fuck! Fuck...
+193218	~sl:0:1.16~C'mon, man! Let's-~sl:0.13~Let's just go get some beers, man! We can do this- C'mon!
+193219	Oh shit, that's crazy...
+193220	A'ight, uh, yeah uh, fuck me, what happened?
+193221	Losing ain't easy, huh?
+193222	Uh, you tryin' to ask us somethin'?
+193223	A'ight then, J.
+193224	Fuckin' dick wad!
+193225	You been good, Lu?
+193226	Aw hell nah. They on one now...
+193227	Fuck you, yo!
+193228	Yo-o! Good looks, fam.
+193229	Look at these two.
+193230	So uh, ah... What's goin' on?
+193231	Hol' on...
+193232	Yeah, all kinds of shit been goin' on, but we up.
+193233	Look, I like yo' style, man.
+193234	Might get dumb as hell...
+193235	You higher than a motherfucker right now, ain't you?
+193236	'Ey, bruh?
+193237	'Ey, yo peep this lil' pussy!
+193238	Psh... whatever...
+193239	Yo! Yo, yo, what the fuck?
+193240	Fuck, y'all on some fucked up shit, man...
+193241	We gotta run that back soon, a'ight?
+193242	I'mma catch that dub next time.
+193243	Fuck man, shit...
+193244	Fuck, y'all got fucked up. They smacked you around good!
+193245	You switched that 'tude up quick.
+193246	Ayo, what?
+193247	Nah, what you been on?
+193248	Uh... uh-huh, a'ight...
+193249	Yeah, we can run that back whenever.
+193250	~sl:0:2.26~Nah, no more meth for me, dude.~sl:0.08:1.85~I'mma be a coke boy from now on out.~sl:0.09:3.81~Unless y'all need me to do some meth for a special occasion,~sl:0~then you know, I'm not opposed to that...
+193251	I'm fuckin' dyin' here, y'all!
+193252	Oh, lil' sketchy...
+193253	Yo, been a fat minute!
+193254	Fuck is you doin', man?
+193255	~sl:0:2.34~Y'all listen, I don't think I can date strippers no more.~sl:0:4.71~My girl came home and she had all these red handprints all over her ass, bruh.~sl:0.07:1.78~I can't tell if she's fucking other dudes or just~sl:0:1.57~killing it at work, you what I mean?~sl:0~She bringing that money in but either way, she smell like shit.
+193256	C'mon, c'mon, c'mon, c'mon...
+193257	Hol' on, what?
+193258	Peace out, Lu.
+193259	What up, fam?
+193260	Damn! Damn! You got me good!
+193261	Aw, c'mon, man...
+193262	The hell is you on?
+193263	Got rid of that stick up your ass?
+193264	Yo, fuck you doing with that ride?
+193265	Naw shit, man, shit!
+193266	No! Holy shit, man!
+193267	Hol' on, man, that ride ain't yours!
+193268	Ayo?
+193269	Argh- Get the- Ow- Ow! Get the fuck off me, bruh!
+193270	I got more L's for you, you can bet on that.
+193271	Oh fuck! 'Ey, 'ey, 'ey!
+193272	Lost your damn mind...
+193273	Definitely, man.
+193274	Uh, uh huh...
+193275	Oh fuck no you don't!
+193276	Night, man.
+193277	Yo, you been good, J?
+193278	Bruh?
+193279	Nah... C'mon, bruh...
+193280	Yo, man? Fuck.
+193281	Yeah, mm-hmm...
+193282	Man, what? What? What you want, man?
+193283	Ain't shit going on.
+193284	I ain't doin' this shit...
+193285	Yo! Yo, yo, yo, yo, yo, yo, yo, yo!
+193286	Lucia, good to see ya.
+193287	Goddamn, goddamn...
+193288	Shit, just chillin' like a villain.
+193289	Y'all get out of the way, c'mon.
+193290	A'ight y'all, be good.
+193291	~sl:0:2.35~Yo, you remember that- that dude Bong Ripper?~sl:0:1.75~Hadn't seen him in a minute.~sl:0.06:2.22~Turned out he died in the service, y'all.~sl:0.04:1.69~Salute to you, soldier.~sl:0.24~RIP Bong Ripper.
+193292	Yeah... You alright there?
+193293	Fu- I'mma fuck you up!
+193294	Yo, boy, don't get crazy with me.
+193295	Rude, but a'ight...
+193296	Damn, bruh!
+193297	~sl:0:1.32~You lit as hell, bruh!~sl:0.61~Look at his ass...
+193298	Fuck if I know...
+193299	Nah, yo! Hop outta that whip!
+193300	Y'all, what you need now?
+193301	Enough of that bullshit, man!
+193302	You fucking high?
+193303	Goddamn, man...
+193304	How y'all been?
+193305	Yo man, back up...
+193306	Hell is you on?
+193307	Shi-! Naw, aw hell naw! Aw hell naw!
+193308	So... a'ight then...
+193309	Get yo' ass off that bike now!
+193310	Ah hell nah... Shit... Shit...
+193311	Argh, argh... This shit fucking stings! Please...
+193312	Don't make it a habit.
+193313	What up, J?
+193314	Catch you later, man.
+193315	Yo, get the hell away from me!
+193316	Hm, okay!
+193317	Y'all cut that bullshit!
+193318	Nah! Hell no, that bike stays here!
+# --- nhom 0x5a8c88f2001edc31 ---
+193319	Hey! I need you to get down from there!
+193320	Stop! You need to stop now!
+193321	Down on the ground! Now!
+193322	Move! Push up!
+193323	Shots fired! Contact!
+193324	Lucky for you I have discipline. Move along...
+193325	Hey, you gonna be a problem for me, civilian?
+193326	I'm on duty...
+193327	Stop now, don't make me tell you again, civilian!
+193328	US military personnel only, understood?
+193329	We're close! We gotta put this threat down!
+193330	Help you with something?
+193331	Follow instructions civilian. Don't push it!
+193332	Get out of here now, you hear me?
+193333	Clear the area, that's an order!
+193334	We need to secure the area! Find the target now!
+193335	That's it! I'm detaining you myself!
+193336	Cover me! Come on!
+193337	Target's trying to run!
+193338	Taking fire! fall back!
+193339	You're gonna be on every government shit list they got. Good luck getting on a flight...
+193340	Keep the pressure on them!
+193341	Might've just spotted our target, moving to confirm...
+193342	Hey! I need some backup over here now!
+193343	Target just entered a vehicle!
+193344	I need you to stop, you hear me?
+193345	Quiet! Shut up, that's an order!
+193346	Hey! Shit! What are you doing?
+193347	Hey, be careful.
+193348	You can't be hanging around here. Keep it moving...
+193349	Shit! Man down, man down!
+193350	Whoa, whoa, hey! Don't!
+193351	Shit, we've got a man down!
+193352	Lost sight of the target!
+193353	Taking fire, can't change position!
+193354	I am cleared to shoot! Do not move!
+193355	That's a hit on target!
+193356	Multiple targets on the move!
+193357	Stay focused, boys!
+193358	Holy shit?
+193359	Shit, eyes on target!
+193360	You got a death-wish? Stop!
+193361	Might have a situation. Got an armed individual approaching.
+193362	Who's got a visual? Someone better have a visual on them!
+193363	Hey! You can't be over there, you aren't authorized!
+193364	You're surrounded! Surrender now!
+193365	Solider hit!
+193366	This is your last warning, leave the area, civilian!
+193367	Target spotted!
+193368	Hey! Need you to knock that off!
+193369	Don't try to get smart here!
+193370	Head down! Down!
+193371	Do as you're told!
+193372	Uh, you don't want to talk to a soldier like that.
+193373	I was ready to use some CQC on them...
+193374	Come on! We gotta lock this down now!
+193375	You picked the wrong fight!
+193376	Goddamn, shit!
+193377	Drop it now! I will not ask again!
+193378	Lost visual on the targets!
+193379	Who's got eyes on target?
+193380	Target's out of reach!
+193381	Hey, you alright? You good?
+193382	Hey! Do not try anything! You hear me?
+193383	You're good! Don't look at it! You're good!
+193384	Target went in there!
+193385	Do it! Drop the weapon!
+193386	Hey, you need to stop right there.
+193387	We're not doing this, understood? Now leave...
+193388	In position and ready!
+193389	Drop the weapon now!
+193390	Where's the fucking medic?
+193391	Hey, you need to get off my six, you hear me?
+193392	Target's wounded!
+193393	Covering! I got you!
+193394	Stop right now! You won't get another warning!
+193395	That's enough, out! Right now!
+193396	Hey, wait, wait!
+193397	Outta the vehicle, now!
+193398	Yeah, yeah, whatever. I'll be watchin' you though...
+193399	Hey! Restricted area! You need to leave right now!
+193400	Hey! Don't ignore me! That's an order!
+193401	One sec- You're not part of this, civilian.
+193402	No visual, repeat, no visual!
+193403	New vehicle! Target's changing vehicles!
+193404	What is this time, huh?
+193405	I don't deserve this shit...
+193406	Leave now or I will treat you as a threat!
+193407	Hey, hey, stop! Stop!
+# --- nhom 0x5313b48d1dce1148 ---
+193408	Yeah I thought you knew something. Tell me and we can keep this nice and friendly.
+193409	C'mon now, don't leave me hangin'...
+193410	What? I hit a nerve? Don't play dumb, it doesn't suit you.
+193411	Yo. You had anyone causing trouble around here? New faces? Setting something up?
+193412	Can we cut to the end of this, please? The part where you tell me?
+193413	You fuckin' weird, you know that? Shouldn't never of talked to you...
+193414	Hell nah, bruh!
+193415	Come on now, you pay nothin', you don't get nothing round here, let's go...

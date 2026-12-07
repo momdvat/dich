@@ -1,0 +1,221 @@
+# GTA6 VIET HOA | phan final_p0664 | 217 dong | id 412426-412642
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 217 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0664_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+412426	Your vehicle will be allowed entry into an organized race only if it has a suitable race rating. Race ratings can be improved by upgrading your vehicle at a mod shop ~BLIP_STYLE_STORE_MOD_CAR~~n~~n~~BLIP_STYLE_RACING_CLASS_STREET~ Asphalt rating~n~~BLIP_STYLE_RACING_CLASS_OFFROAD~ Off-road rating~n~~n~If the rating doesn't meet the requirements, you'll have to bring another vehicle or rent one for a fee.~n~~n~~b~Tip:~b~ Get in a vehicle then hold and release ~INPUT_PLAYER_MENU~ to reveal a vehicle's stats, including its race ratings.
+412427	Cigar Import Front
+412428	Pull-Up
+412429	Payday. Your pad.
+412430	Land the jump going over ~b~40mph~b~ using a ~b~yellow taxi~b~
+412431	ok
+412432	[panicked screaming]
+412433	NE 1st St
+412434	Military Bases
+412435	Alright well theyre here to stay until someone puts em in their place.
+412436	Raul's Mesa
+412437	@FlexMoment
+412438	Not yet bro.
+412439	THE JOHNSONS~n~HALLOWEEN SPECIAL~n~"FRANKENPEEN!"
+412440	Maze - Advanced
+412441	A pink base card featuring Diagnosis, a hero from the ED Comics Universe.
+412442	Well congratulations on that. How the fuck you been, man? It's been a minute. I'm back in Leonida, probably for a while this time. Let's grab a beer.
+412443	STAKS
+412444	frame
+412445	Overweight Athletic
+412446	Shooting Range - Multi-Level
+412447	Service
+412448	Floyd's Dominator ASP
+412449	Called it in. The guy said to come by the place in Gellhorn for a reward.
+412450	Bag is sold ~BLIP_EMOJI_CASH_BAG~ Meet up or see you at the Y?
+412451	Lacey
+412452	Beeps
+412453	Land a ~b~front flip~b~
+412454	You wanna meet a Anchortown?
+412455	Socks are not compatible with current footwear
+412456	Lost Mines Souvenirs
+412457	my mannnnn!! I've been waitin on u bro pull up ~BLIP_EMOJI_FIRE~
+412458	Gellhorn
+412459	Buckskin Swamp Southeast
+412460	@KipDrunkly
+412461	Lowered
+412462	They are two little boys running around together.
+412463	Stick Ups
+412464	Tips Paid
+412465	@Kristen_Fagle_Writes
+412466	Hold ~INPUT_SHOW_SWITCH_CHARACTER~ to ask Lucia to join you for activities like mini golf.
+412467	@SignorB
+412468	PARTNER POSE
+412469	Order a drink from a ~o~bartender~s~
+412470	uncle_Terry24
+412471	@ZekeZooted
+412472	Attack Force
+412473	Find and destroy the Kitty Litter lab in central Rockridge.
+412474	Lucky the movement has a one-man army like you.
+412475	Check Out the Car Meet
+412476	[♪ rock music on radio ♪]
+412477	Impound
+412478	Not enough cash
+412479	The intensity of light color.
+412480	Hold ~INPUT_SCRIPT_LT~ and ~INPUT_SCRIPT_RT~ to lift the bar and gradually release to lower.
+412481	~b~Focus ~INPUT_SPECIAL_ABILITY~~b~ near the launch site to see an example of how to do the jump.
+412482	Sell the Vangelico Ring
+412483	Search the Recreation Area
+412484	@lyshcorleone
+412485	Need your ass at the Marina. Got some old biddies here that need a driver.
+412486	@RandyMan
+412487	Mission Blip: Bailey
+412488	Left you a package. I got BuckMe now so you can pay me that way.
+412489	Yooo yall we got the new track set up who's down for some offroad shit lets goooooooo!!!
+412490	Cone 395 - Southside
+412491	Race Challenges
+412492	Okay smart guy when did it stop being a clone then?
+412493	June 15 | We so need to burn this logbook. Lol just saw you literally already wrote that.~n~~n~June 16 | 0302 | Smoke. Looks like Moreau. Oh god. Crazy lights in the sky???~n~~n~0305 they're tell us to evacua
+412494	You can only store one ~b~unowned weapon~b~ of each model. Your stored weapon will be lost if replaced.
+412495	Hey how you guys been? Delights is finally back open under new management. RIP Frankie... Jk fuck him.
+412496	Palmetto Ave - A
+412497	Last Watercraft
+412498	HEAT CLEARED ~1~~2~~3~
+412499	Kurt's Barber Shop
+412500	Jason suggested enjoying the view from the rooftop bar at Ocean Bay Apartments.
+412501	~COLOR_METER_FILL_VEHICLE_LOW~Knife Flight failed ~BLIP_AMBIENT_ACTIVITY_KNIFE_FLIGHT|COLOR_METER_FILL_VEHICLE_LOW~
+412502	Airgator
+412503	Make More Money
+412504	@jennysblock
+412505	Swaffelaar
+412506	Legendary Custom Jewelry
+412507	Saturday
+412508	@Kimmmberliegh
+412509	@Haroldsonasty
+412510	Metrics
+412511	Unique variants ~BLIP_AMBIENT_WEAPON|COLOR_COLLECTIBLE_UNIQUE~ are bespoke weapons discovered while exploring, and can't be modified.~n~~n~Once picked up, a unique variant is permanently unlocked for both characters.~n~~n~Switch between customizable owned weapons and any unique variants you've found at a weapon locker ~BLIP_STYLE_PERSON_WEAPON_LOCKER~~n~~n~~b~Tip:~b~ Track which unique variants you've discovered using the Weapons section of the ~b~Progress~b~ menu.
+412512	STAKS~n~~n~ELLIE BURKE~n~VICE CITY CLUB DE FÚTBOL
+412513	Ciaooooo!! ~BLIP_EMOJI_KISS~
+412514	Velvet Palm Motel SW 4th AVE.
+412515	Plant explosives on the Banner Hotel cell tower to create a distraction for the heist.
+412516	Toni's Cuban Deli
+412517	@monica_acinom
+412518	Beta Mail
+412519	Weapon Stats
+412520	Dicked Down in Deep Space: An Alien Love Saga~n~~n~Benjamin Williams
+412521	Yum
+412522	Dre'Quan suggested to check this out
+412523	Mission Blip: Vicki
+412524	Cash Cassette
+412525	After some time healing, Jason and Lucia head for breakfast waffles. After discussing their situation, the two decide to rob the restaurant, beginning a series of stick ups and robberies across rural Leonida.
+412526	Bluegrass North
+412527	Share
+412528	B. Addressing the Judge~n~Always address the judge as "Judge" or "Your Honor", unless you're granted expressed permission to use "Shawty", "Fine shyt", or "Papi/Daddy". In some instances, it is appropriate to refer to the judge as "Bro", as seen in the 2016 retrial of Harold Gonzales, who relied exclusively on the word during his defense, varying only its tone and volume, and was subsequently acquitted of all charges.~n~~n~C. Demonstrate Introspection~n~Unless you've been sentenced for embezzlement or official misconduct, the judge will want to see that you feel remorse for your actions. In many cases, simply using the following phrases will grant you considerable credibility in the eyes of the judge:~n~~n~- "I regret committing quadruple homicide in the restroom of Honkers"~n~- "I now see that yeyo is less important than human lives"~n~- "Sorry"~n~~n~In the case of Garcia v. Leonida (2019), touring Liberty City judge Kiki Jenkins was so convinced by former swimwear model Alberto Garcia's moving expressions of rehabilitation that she immediately granted him a private audience in her office and 33 minutes later he was freed.
+412529	SUE PRETTYMAN~n~~n~VICE CITY CLUB DE FÚTBOL~n~GP | 50~n~G | 31~n~A | 10~n~SHT | 40~n~~n~F 14~n~OFFICIAL PARTNERS OF ASS | STAKS
+412530	'Aight. Stay safe. Stay out.
+412531	Ambrosia Tractors
+412532	Wraps
+412533	Hiragana
+412534	Minimum
+412535	@beatmakermax
+412536	Bastion goes all in on DacityCoin
+412537	@HydrateDrake
+412538	Rock Pigeon
+412539	Jay wtf? Answer the phone!
+412540	3~n~HELP YOU HELP ME
+412541	Just took a trip to the zoo ~BLIP_EMOJI_SMILE~.
+412542	Safety Goggles
+412543	@eve_belho
+412544	How's Dolores? You keeping her fed?
+412545	Belville Landfill
+412546	Take Weapon
+412547	Vehicle Recovery Costs
+412548	Hold ~INPUT_AIM~ and pull down ~INPUT_MINIGAME_FISHING_RIGHT_AXIS_DOWN_ONLY~ to attract fish. Press ~INPUT_ATTACK~ when you feel a bite.
+412549	@nico_elbrasileiro
+412550	We should wait a while. Let him do his thing.
+412551	Milker
+412552	Last day at JOH. Throwing a little leaving party at the club. Nothing too crazy.
+412553	NW 11th St
+412554	Buying Info?
+412555	1. THE LONE BAND THEORY~n~Official Story: A trio of Cuban intelligence agents posing as a rumba band infiltrated the Lampedusa hotel and played several well-received songs before fatally shooting President Russo.~n~~n~AI Analysis: "Delving into the nuanced relationship between rumba music and the assassination of the American head of state provides crucial cultural context for any responsible historical theory. Some forum users have cited the possibility that the music came from a second, hidden rumba band, drawing on the widely perceived implausibility of trained assassins playing competent flamenco."~n~~n~Verdict: LONE BAND THEORY = FALSE~n~Official Narrative: IN RUINS
+412556	Gellhorn Pylons
+412557	Known for its mottled, brightly-colored scales, the koi was created through the selective breeding of domestic carp. Many can be found in man-made freshwater ponds, serving as status symbols for the elite.
+412558	Couldn't Delete
+412559	Take out all ~e~targets~s~
+412560	@TracksuitTommy
+412561	Press ~INPUT_SPECIAL_ABILITY|UrgentPulse~ to stop focusing
+412562	Press ~INPUT_MAP~ to open the map, then press ~INPUT_MAP_MENU_RIGHT~ to view the ~b~index~b~.~n~~n~The index shows all the tasks and locations you've discovered. Explore the different sections and hover over a task or location to learn more about it.~n~~n~Check the map regularly for new opportunities. Anything new will be marked on the index ~BLIP_STYLE_NEW_ITEM~~n~~n~~b~Tip:~b~ Hold ~INPUT_REVEAL_HUD~ to view tasks or locations nearby on the HUD.
+412563	~b~Tip:~b~ Hold ~INPUT_REVEAL_HUD~ and press ~INPUT_CINEMATIC_CAM~ to enter Cinematic Camera.
+412564	Bong
+412565	Land the jump using any stolen ~b~Bravado Bison~b~
+412566	AfroBank FM
+412567	Severely rusted SMG. Found on the ocean floor, beneath a yacht drifting off the coast of Bobcat Key.
+412568	Use ~INPUTGROUP_HUD_QUICK_SELECT_RSTICK_ANALOG_ALL~ to select pills
+412569	'92 Willard Grouse converted for demolition races, found in a garage in Ambrosia.
+412570	Capri, near the train station.
+412571	Mission Blip: Bret
+412572	Donnie's trusty revolver, found stashed in the trunk of his car in Key Lento.
+412573	Hey hey, I got all the wrecks cleared.
+412574	RANDOLPH TOPOLSKI~n~~n~PRIMO~n~~n~PRIMO AUTHENTIC AUTOGRAPH
+412575	Mission Blip: Evelyn
+412576	A bag you are holding cannot be sold.
+412577	Watercraft Destroyed
+412578	Go, take care of all your business. I will even shut off the cameras for you bad boy ~BLIP_EMOJI_WINK~ Good luck with Abraham. Arrivederci!
+412579	Hey Kyle, added Lucia here. She might be able to help out too.
+412580	@Hey_R0nni3
+412581	Let's meet up first, yeah?
+412582	Mattia has a job that could lead to high paying work. Meet Lucia and make your move.
+412583	Investments Made
+412584	Meet the lawyer Valentina has set you up with, Abraham Gonzalez.
+412585	For sparing Felipe and letting him skip town, he's left you a car parked by a chapel in Millport.
+412586	Let's get it done
+412587	Sunken Helicopter
+412588	Precious
+412589	@YaboyAnt
+412590	Yeah? He's still thinking things through and making good decisions?
+412591	@xxxKilla_Boixxx
+412592	Bombay
+412593	By Lucas Goodman~n~~n~A reception intended to mark Megamundo's arrival in Vice City was rudely interrupted when armed assailants infiltrated its new Downtown headquarters. The Spanish-language network is known for overblown melodramas, but this is taking things a little too far, even for them.~n~~n~CEO César Navarro was ushered into a secure panic room, leaving his son-in-law, has-been actor Andrés de León, fighting for his life in a helicopter. Managing to escape, De León is reportedly fine but needs time to recover, although he's sure to be enjoying seeing his name back in the headlines for something other than marrying the network boss's daughter.~n~~n~Little is currently known about the assailants, with speculation that they could be members of the Fuerzas Armadas Populares. Quite why this Colombian militia felt the need to gatecrash the party is anyone's guess. Maybe those hot-blooded communists were just pissed because they didn't get an invite.
+412594	Decent wheels ~BLIP_EMOJI_THUMBS_UP~
+412595	Atlee River
+412596	A radio transmission mentioned the date January 3rd, 1917.
+412597	@sharizfromlc
+412598	We've noticed a recent deposit of + $250,000, so here's a reminder that we pay high-value, long-term FAMILY SAVINGS customers with medium-value short-term interest payments. Poor people Buck, rich people get Bucked!
+412599	I'm pretty easy. Thanks.
+412600	No Flusher
+412601	Don't forget, if u find any good stuff u can drop it off at my place. Just throw it in the trunk of that car outside and I'll take care of the rest ~BLIP_EMOJI_ROCK_HAND~
+412602	Bayside Apartment
+412603	~COLOR_METER_FILL_VEHICLE_LOW~Water Jump failed ~BLIP_AMBIENT_STUNT_JUMPS|COLOR_METER_FILL_VEHICLE_LOW~
+412604	Racing Challenge - Swamp Run
+412605	@clipcrit
+412606	By Lacy Reid~n~~n~When she's not telling Leonidans to hide from a category five hurricane or creating sexual awakenings in bored housewives, Bianca Celestino loves to chef it up in the kitchen: "My favourite sugary treat is the Little Cuba classic, pastelitos de guayaba. Before Megamundo opens their new studio, why not try it yourself?"~n~~n~Ingredientes~n~- Cream cheese~n~- Puff pastry (you could make your own, but Tiny Frank's premade contains delicious chemicals that are hard to find elsewhere)~n~- Guava paste~n~- Mexican vanilla extract~n~- Sugar~n~~n~Receta~n~1. Beat the cream cheese and vanilla extract together. The vanilla adds some Latin excitement to the boring American cream cheese – just like Megamundo programming!~n~2. Cut the pastry into 20 even triangles, with the precision of the largest Spanish language network in the world!~n~3. Spoon the vanilla cream cheese mixture onto 10 of the triangles, and top with a slice of guava paste so it towers high – just like our new Downtown headquarters in Vice City!~n~4. Place another pastry triangle on top and seal the edges nice and tight, like my outfits on the weather report!~n~5. Chill the pastries in the freezer for thirty minutes, just enough time to watch an episode of El Destino Extiende Sus Alas, the most successful telenovela of all time!~n~6. Bake until the same golden brown as our handsome CEO, César Navarro!~n~~n~¡Buen provecho!
+412607	Premium Gloss
+412608	Under the Bridges
+412609	~b~Tip:~b~ Purchase garages from the ~b~Vice City Real Estate~b~ app ~BLIP_APP_PROPERTY~ to store extra vehicles.
+412610	The Good Plaice
+412611	[gunshot]
+412612	Chunkee
+412613	Imperial Spanish Ruins
+412614	B.A.M~n~BACKYARD AMERICAN MANIA~n~~n~KATIE K
+412615	Barbershops, salons and hair stylists can be found all over, offering a choice of classic and exclusive styles.
+412616	Despite its rarity, this silver-furred variant of the more common northern coyote can sometimes be seen prowling through forests and wetlands. Best engaged from a distance.
+412617	Smh
+412618	@nfw_tyler
+412619	[doors open]
+412620	@arnoldknows
+412621	Yasmani suggested hitting the ShoreFront HQ in Downtown.
+412622	Complete all Loop challenges
+412623	Drip Drops
+412624	Race-ready Maibatsu Manchez with a distinctly Leonidan color scheme, found at a gas station in South Kelly County.
+412625	Red White & Boom
+412626	Cherry
+412627	Dig Out
+412628	@AmrcnHro_7676
+412629	@TanasMama
+412630	Hit Avery Pawn
+412631	~b~CCTV~b~ footage ~BLIP_STYLE_HEAT_CCTV_ACTIVE~ can be destroyed if it's on site. ~b~Cloud CCTV ~BLIP_STYLE_HEAT_CCTV_CLOUD~~b~ can't be destroyed and will eventually raise an alarm.
+412632	~COLOR_WHITE~Max~s~
+412633	Rip out the ATM at this Xero Gas Station using a winched vehicle and grab the ~b~marked bills~b~ inside.
+412634	Bridge Operator
+412635	The intensity of the area glow.
+412636	Dancers will only take cash. Withdraw some at an ATM ~BLIP_AMBIENT_ATM~ to pay for any services.
+412637	Any ~b~collectible cards~b~ you sell will be removed from your collection box at your safehouse.
+412638	@Zaza_nugget
+412639	A card featuring Gerry Northgate, a soccer player for Vice City Club de Fútbol.
+412640	Nice! One more and I should be good to finish this thing.
+412641	no more boring sleep, you've had enough!
+412642	Hey bro... van's fucked. You'll have to get some new chemicals somewhere else.

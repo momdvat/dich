@@ -1,0 +1,315 @@
+# GTA6 VIET HOA | phan story_p0242 | 305 dong | id 79509-79814
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 305 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0242_ban_dich.tsv
+# --- nhom 0x76870c376dbae596 ---
+79509	God, what the fuck are you?
+79510	This looks... familiar...
+79511	Oh God. It's an alien, isn't it?
+79512	'Kay. Stay outta there...
+79513	Ohh, there is no way that's an alien.
+79514	Really? Well, shit... after you.
+79515	Wait... This is it... the building... from my dream...
+79516	Welcome to Leonida, little dude.
+79517	Shit... okay... I think we made it...
+79518	Oh, shit. We gotta go.
+79519	Containment breach detected. Gas release sequence initiated.
+79520	Let's go, Lu! Back to the elevator!
+79521	This was the place in the orb...
+79522	Get in, hurry!
+79523	Wait... This is it... from my dream...
+79524	This was in the orb...
+79525	Shit. Time to go.
+79526	C'mon, Jay! Back to the elevator!
+79527	This is some horror movie shit.
+79528	Just trust me. I'll tell you later. I gotta go.
+79529	Lu! Get in!
+79530	Alright. Later weirdo.
+79531	Yeah... it's low-key kinda creeping me out.
+79532	Lu.... Maybe... I dunno, maybe we're supposed to take it out of here...
+79533	Gotta get outta here!
+79534	Yeah, fuck this weird shit.
+79535	No shit... Alright. After you.
+79536	Yeah, fuck no. I've seen this movie.
+79537	Hey Lu, you remember that weird dream you had? About the building you wanted me to keep an eye out for?
+79538	Yeah... Cal might.
+79539	~sl:0:1.72~Whoa, what the fuck?~sl:1.18~Oh shit...
+79540	This would explain the... heavier smell of sulfur and ammonia post feeding.
+79541	Whoa, what the...
+79542	Exit to surface immediately.
+79543	Okay. Not going in there again...
+79544	Jay, I know this is weird, but... are supposed to like... take it out of here?
+79545	~sl:0:1.02~There.~sl:2.07~Oh.
+79546	Were these... cows?
+79547	Yeah. I guess we did...
+79548	~sl:0:4.02~Controlled feeding protocol: Subject NHI 01.~sl:0.19~It is possible the subject's digestive system secretes through the skin.
+79549	Okay. That's an alien, Lu...
+79550	Jay. You remember that dream you had about the-the building you wanted to find, or whatever?
+79551	~sl:0:3.15~It seems to act like some kind of drug-like substance.~sl:0.41~This would also explain the historical incidents of cattle abductions in the state.
+79552	I think... we just saved an alien...
+79553	Warning: Prolonged exposure to nerve agent is fatal.
+79554	~sl:0:7.12~Okay. I think I, uh... gotta get you outta here...~sl:2.81~Okay.
+79555	So, I found it and... you know what? I think I better just tell you in person.
+79556	God... No one's gonna believe this...
+79557	Cal might.
+79558	Yeah. Why?
+79559	Are you alive?
+79560	Yeah... I think we did.
+79561	Did we... just save an alien?
+79562	The lifeform seems to have a particular taste for milk. Unpasteurized. Non-homogenized. Raw. Cow's milk.
+79563	Fuck. We got company.
+79564	You alive?
+79565	Like... An alien though...
+79566	Can we get the fuck outta here?
+79567	What? Just tell me now.
+79568	Huh, this looks... familiar...
+79569	Okay... okay... I think we're good...
+79570	I found it and... you know what? Never mind. I better just tell you in person.
+79571	~sl:0:2.97~Electrical interferences continue to persist.~sl:0.41:3.36~Unsure if it is related to the subject's nutritional intake.~sl:0.58~Will continue to monitor.
+79572	Trust me. This is gonna be better in person. I gotta go.
+79573	What, why? Just tell me now.
+79574	It's weird... It looks abandoned but it's still operational...
+79575	Yeah, fuck that.
+# --- nhom 0x87ddefece1c10c4e ---
+79576	You can't win!
+79577	Don't touch me you, don't touch me!
+79578	Don't feed me your fuckin propaganda!
+79579	Hey, you got a problem?
+79580	Get the fuck out, lane-brain!
+79581	Look relax, maybe we got off on the wrong foot?
+79582	Fuck it! It's supposed to be my way not your way. Asshole...
+79583	Phew... shit...
+79584	Hey! I'm talkin', you're listening!
+79585	Is this about the MyWays stuff? Because look, honestly, you seem like our kinda person...
+79586	Aw boo-fuckin-hoo!
+79587	Don't pretend you don't understand!
+79588	Get away from me, you crazy fuck!
+79589	Look go tell your precious overlords, see if they care! 'Cause I don't give a fuck!
+79590	Fuck this! Fuck you! And fuck your government!
+79591	Who put you up to this huh? Who?
+79592	Pfft, that was nothing!
+79593	You're fuckin temptin' me!
+79594	Hey! Hey, hey, hey, hey!
+79595	You're in awe, ain't ya? Yeah, this is what a real man looks like.
+79596	Okay enough! Enough already...
+79597	Fuck! What're tryin' to do to me?
+79598	Nah, you're fried! I'm out!
+79599	Move your ass or I'm running you down!
+79600	Brainwashed, I'm telling you...
+79601	Know what? Fuck. You.
+79602	Fuck it! I only talk to human beings!
+79603	Godammit... god-fuckin'-dammit...
+79604	Open your fucking eyes!
+79605	Do you speak American, you fuckin robot?
+79606	You government lover!
+79607	Fuckin' coward...
+79608	Crazies everywhere!
+79609	Robot!
+79610	Urgh someone help me dammit!
+79611	Hey! Outta my way!
+79612	Whoa... yeah!
+79613	Something in the water...
+79614	My way! My way!
+79615	Urgh, Christ...
+79616	Argh, shit...motherfucker...
+79617	I'm not part of your agenda, okay? Leave me alone!
+79618	Please, I-I'm a free-thinking man! I'm a dying breed!
+79619	Deepstate ass-suckers...
+79620	Suck my balls!
+79621	Fuck, this stings like a bitch! My fucking way!
+79622	I swear to god I am about to lose my all-American shit!
+79623	Not today...
+79624	Uh, you short circuiting or what?
+79625	You piss me off again, I'll kick what's left of your brain right outta your head, you fuckin robot!
+79626	Cut that crap out!
+79627	Fuckin' deepstate orchestration...
+79628	Your brain scrambled or something?
+79629	Mnrgh! Who do you work for? What do they want?
+79630	You better back the fuck off!
+79631	The fuck... I was right there!
+79632	Kiss my balls!
+79633	Urgh... fuck... stop...
+79634	Okay, that's it. Outta the car!
+79635	I'll wake you the fuck up!
+79636	Please, c'mon, don't do this!
+79637	Robot...
+79638	I'll hand your ass to you aall day!
+79639	I've had it up to here with you fucking robots thinking you own this town! Well, I won't bow down to you!
+79640	Government wants this, don't they? Bet you're wired up. Well, I'm not playing their games!
+79641	Okay, you don't gotta be all up in my ass about it...
+79642	Okay, stop, stop! Christ...
+79643	I don't gotta listen to this!
+79644	F-fucker!
+79645	the fuck are you doing?
+79646	Ow, shit! What the hell?
+79647	Urgh... something's cracked...
+# --- nhom 0xacea167c0110f754 ---
+79648	Yeah. Nope. Only thing that came to mind was you punching a guy out.
+79649	Jason's way overqualified for what he does.
+79650	Can't focus right now.
+79651	Guess I'm not feeling that zen right now.
+79652	I don't give a shit what anybody says.
+79653	Now I'm just more stressed.
+79654	Yeah, first one to achieve inner peace wins.
+79655	Let the thought go.
+79656	Damn. Got in my head on that one.
+79657	You're not like normal people, Lu.
+79658	Just focus on breathing.
+79659	No, no, that's what it is. You don't fucking trust me.
+79660	Don't fight the thought. Just let it pass.
+79661	And how do I know you won't just run again?
+79662	Focus on right now.
+79663	Fuck up, slacker, dumb white boy. That's what other people say, not me!
+79664	Should've emptied my mind harder.
+79665	We can do that, right?
+79666	Inner peace is hard.
+79667	When I look at you I know what I see.
+79668	Stay in the moment.
+79669	I knew I needed to be better.
+79670	I just want to give him something better than what we had.
+79671	Shouldn't be too hard, we didn't have much.
+79672	Looking within is stressing me out.
+79673	Keep breathing.
+79674	Don't get lost in it.
+79675	Breathe. Handle what's in front of you.
+79676	Well maybe I could've done something if you hadn't bailed!
+79677	Clearheaded. Focused.
+79678	After you told me about little man, I don't know.
+79679	Breathe. Stay centered.
+79680	Don't let it get to you.
+79681	So, you feel enlightened?
+79682	Like life before was all just bullshit. It's time to really try.
+79683	I don't think we'd have a normal life together. I might be good with that.
+79684	Stay right here.
+79685	I don't know. Ask me something only an enlightened person would know.
+79686	Stay unbothered.
+79687	You're too humble, Jay.
+79688	Let it pass. Calm. Collected.
+79689	You don't have to say it I see it on your face.
+79690	~sl:0.64~Listen, if we're gonna do this, you do exactly what I say, when I say it.
+79691	Be steady.
+79692	Maybe that's it.
+79693	At peace. Unfazed.
+79694	I feel good though. I think we can do this, Lu.
+79695	I don't know how this is supposed to go.
+79696	Meditation is kinda pissing me off.
+79697	Not achieving enlightenment like that.
+79698	Uh, what's the meaning of life?
+79699	Alright, thoughts, you win this round.
+# --- nhom 0xc41397209997a5e6 ---
+79700	There you fuckin' go! Top dollar, baby!
+79701	You gon' have learn how to drive better than that, you gonna mess around out here.
+79702	The mud oval ain't just drivin' in a circle, there's ramps in that bitch, too!
+79703	Okay! Another mud oval champ! Go get yourself a beer!
+79704	Well, that's a helluva choice of wheels. Let's see how this goes.
+79705	Come set a record in the mud oval! See how fast you can get around this bad boy!
+79706	Hell yeah! Pretty good!
+79707	That is what I'm talkin' 'bout, baby! That's what I like to see!
+79708	TMC Mud oval baby! Play with yourself! Play with others! And get dirty while you do it!
+79709	Ooh, you were right there! That's more disappointin' than getting dumped by your cousin.
+79710	Ha! If you really wanna try in that, go right ahead. It's a free country.
+79711	The mud oval's where you wanna fuckin' be and I put that on my fuckin' momma. Get ya some!
+79712	The oval's where it's at! If you ain't here, you can suck it!
+79713	Not bad! Not bad!
+79714	Woo! The oval is fuckin' hyped!
+79715	You better hit that pedal!
+79716	You tried!
+79717	Man. You suck.
+79718	Stop pussyfootin'! Hit the gas, baby!
+79719	Aww, you need to give it another go, 'cause you can't go out like that.
+79720	Welp. Can't win 'em all, right? I know I can't.
+79721	Yo, c'mon- get down here to the mud oval!
+79722	Woo! You gotta be drivin' drunk to wreck that big!
+79723	You feel like drivin' in a circle with too many other drunk people, then I got good news: the mud oval is the fuckin' place to be. Woo!
+79724	Oh, shit! Someone mighta hurt themselves down at the oval! Get your phones ready!
+79725	Check out the mud oval! See how many circles you can drive in before you throw up your beer!
+79726	Yo! See how fast you can tear around the mud oval! Let's go!
+79727	Ooh! You walk away from that, you deserve a whole-ass pitcher of beer!
+79728	Looks like another quitter just left.
+79729	T! M! C! Mud oval! Woo!
+79730	Yo, what the hell is takin' so long down there? It's a circle!
+79731	Yo! If y'all ain't doin' shit, come over to mud oval, we need some racers!
+79732	Hey! You can't run away from all your problems!
+79733	Okay! On a scale of one to ten, I'd say that's about a five.
+79734	Anyone feel like racin' the mud oval, down that beer and get on over!
+79735	Aww! So close! Get a couple beers in ya and give it another shot.
+79736	Sure are takin' your sweet time, down there.
+79737	Alright, you get a little bit better at drivin', you'll be at the top in no time.
+79738	See that? We got people leavin' the oval, 'cause it's just too damn much for 'em!
+79739	Hell yeah. Pretty good!
+79740	Hey! The mud oval is lookin' for racers! Get over here and let's see what ya got!
+79741	Aww, shit. Better luck next time, I guess.
+79742	Did you get lost out there, or somethin'?
+79743	Hey, everyone! Get over to the mud oval! Look at what this crazy sumbitch's drivin'!
+79744	Go! What you waitin' for?
+79745	Shit, I don't care what anyone says, you did your damn thing out there.
+# --- nhom 0xf3cb7d382c769a34 ---
+79746	~sl:0:2.62~Yeah, man, I'd love to stay but...~sl:0.56~too many goddamn memories up in this motherfucker, you feel me?
+79747	Y'all ain't done much in the way of redecorating...
+79748	~sl:1.2~It's not like we're gonna retire here.
+79749	~sl:0.38:2.65~'Ey, alright, look, tell Loony I came and hollered at you, man.~sl:0.13:1.11~'Ey, good to have you here...~sl:0.19~my brother.
+79750	~sl:0:1.25~It's good to be here, man.~sl:0.55~Hey, thank you.
+79751	~sl:0.0:1.0:1~Bet.
+# --- nhom 0xd516db545e26b638 ---
+79752	Uh, is-is everything okay, officers?
+79753	Now I count... One, two, three... four... five... six.
+79754	a motherfucking crime scene.
+79755	Now check this out.
+79756	Six cop cars in a nigga's driveway.
+79757	'Ey, is everything okay, officers?
+79758	'Ey, baby, wassup? You good over there? Alright, alright.
+79759	I know... I bought it.
+79760	You have a lovely home.
+79761	Goddammit, I kno. 'Ey, we'll get a drink.
+79762	'Ey, wassup- 'ey, girl you got-
+79763	Looking like a, motherfucking...
+# --- nhom 0x8c9ee108e9048941 ---
+79764	Yeah. I thought you were a goner after that bike exploded.
+79765	~sl:0:2.82~Alright, I've got the footage from your helmet cam.~sl:0.16~Let's see how mind-blowing it is.
+79766	Don't get too close. Can't spoil the surprise. Lucia, how's the helmet? Doesn't smell weird, does it?
+79767	Oh, please. I'm a professional. I always know when to bail.
+79768	You guys like Tennis?
+79769	Oh, thank you, Lucia. I wish I had you around the first time this happened.
+79770	I got it. We'll go higher.
+79771	'Sup, Pap! I'm here for the marketing event.
+79772	I need you to keep your eyes on me the entire way down,
+79773	~tone~ [under breath] ~tone~Jesus Christ.
+79774	~sl:0:3.46~Ooh, clean landing! Have you done this before?~sl:0.1~This is great footage of my, you know, less than clean landing.
+79775	Nah, it'll be you that gets scammed. I don't get scammed.
+79776	You drive, Lucia! We still got a news helicopter on us, let's use it! Ow...
+79778	It really helps selling in the decentralized space if people don't think about physical harm or violence.
+79779	Go. Go!~n~~m~Get that psycho outta here!
+79780	Okay, that's what we got.
+79781	I'll send you and Jason more stunts to do. Let's keep this going!
+79782	~sl:0:2.69~That's how we get them begging to get on the blockchain.~sl:0~I got some other stunt ideas I'll send you and Jason. Stay ready!
+79783	in the Courtland Park Tennis Complex.
+79784	Yeah, you can help us by not talking.
+79785	I got concrete scrapes on my junk, so just add that to the list of injuries.
+79786	Okay. Alright. Watch this.
+79787	Alright, Jason. Gain some altitude and get us over the south side of the stadium.
+79788	In perpetuity...
+79789	Send security! Get up there!
+79790	~sl:0.1~That news helicopter should have a good angle on us now.
+79791	Thought you were a goner after that bike explosion.
+79792	Hey Jay, I think I'm at the spot where that Papa Audacity guy wants to meet.
+79793	Oh, hey.~n~~m~Hi.
+79794	Stay with me! Let's leave them wanting more!
+79795	Sell your house! Sell your house!~n~~m~Sell your house! Sell your house!
+79796	we need to risk our lives to break through people's doubts and reason so they get into the AudaCity ecosystem,
+79797	Sucking them right into the blockchain ecosystem. This is the suck point, Lucia.
+79798	Yeah alright, but if he tries to get us to record an AudaCity dance or something, I'm fuckin' out.
+79799	I'll think of some more stunts for you guys to do, too.
+79800	~sl:0:3.64~You'll have a special account, already way ahead of all the newcomers.~sl:0.03~Your non-fungible fortune starts today.
+79801	~sl:0:1.57~Crypto has been up and down so many times,~sl:0:3.86~we have to show people we're willing to die for AudaCity~sl:0.04~to break through their doubts and reason.
+79802	~sl:0.58:1.36~Woo!~sl:2.5~No, no, not again!
+79803	Don't think so.
+79804	Don't get in your head now, Lu! Jump!
+79805	Looks like the news is headed back. Show's over.
+79806	What happened back there, Lucia?
+79807	then parachute in and get ourselves in front of the camera.
+79808	Move to AudaCity!
+79809	Come on, we're here, let's head up.
+79810	Thought you were a goner after that bike exploded.
+79811	I kinda wanted to figure out what kinda scam he was running...
+79812	~sl:0:2.92~Alright, Brooks Healthcare Medical Center in Southside,~sl:0.21:2.26~on the corner of Joven and South West Third Ave.~sl:0:0.89~Get us there.
+79813	Don't fall behind! Unless you're getting good footage of something!
+79814	~sl:0:2.46~This helmet, it's a symbol, okay?~sl:0:3.17~We kill our own aesthetic and we replace it with AudaCity's.~sl:0.02:5.22~More importantly, it's duplicatable, it's recognizable, and... it's iconic.

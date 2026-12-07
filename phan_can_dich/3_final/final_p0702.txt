@@ -1,0 +1,182 @@
+# GTA6 VIET HOA | phan final_p0702 | 178 dong | id 419703-419880
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 178 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0702_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+419703	~INPUT_VEH_MOVE_LR~ Control vehicle in air~n~~INPUT_VEH_SLOWMO_UD~ Change camera speed~n~~INPUT_STUNT_JUMP_CANCEL_CINEMATIC_CAMERA~ Exit cinematic camera
+419704	Catalina
+419705	Jason retrieves a package Donnie mistakenly dropped out in the Grassrivers when he was drunk.
+419706	VC Oceanarium
+419707	Rule #74. Another violation and you'll be kicked out.
+419708	~BLIP_STYLE_COLLECTIBLE_CARD~ Collectible Cards
+419709	Billboard Found
+419710	We'll be there soon man.
+419711	Del Perro Scorcher
+419712	Home. Heading to bed soon. So over today for real. Love you.
+419713	Hang the bag
+419714	Vulcar
+419715	I haven't been this excited since my Princess Robot Bubblegum dakimakura arrived in the mail
+419716	Watch the Real Dimez
+419717	Steal an Ascot Paragon and sell it to Randy at Leonida Auto World.
+419718	Hillside Winery House
+419719	Howitzer released from prison for new movie release
+419720	Cpt. O'Malley Marina
+419721	Karin Vivanite
+419722	STAKS~n~RC~n~~n~HOTSHOT ROOKIE~n~~n~SAMMY WOODSWORTH~n~VICE CITY FLAMINGOS
+419723	Lethal ~BLIP_EMOJI_TEMPERAMENT_SMALL_NEGATIVE~
+419724	Yo. Outside the club. Wya?
+419725	Confirm setup and start the game.
+419726	Dive bar and grill in Little Cuba, serving cheap burgers and beer.
+419727	A special orange card featuring Beck R. Heffer, a basketball player for the Vice City Narcos.
+419728	Stash bags you're carrying or any in your trunk ~BLIP_STYLE_PERSONAL_VEHICLE~ may be lost if you don't escape the cops after hitting a location.
+419729	@holasoyelman
+419730	Short Loop CCW
+419731	Felipe started a group chat
+419732	Uncle Jack's Liquor - Tequesta
+419733	Discard Item
+419734	Sounds good, thanks Randy.
+419735	car
+419736	Right here, on the beach, off of Shore Drive.
+419737	OK. I'll do it.
+419738	@CAPRICLASSIC
+419739	Yeah, why not
+419740	STAKS | RC~n~~n~THE WHIZZ-KID~n~SUE PRETTYMAN (F)
+419741	Xero Food Mart - Buckskin Swamp
+419742	Thrillbilly Mud Club - Oval
+419743	1B
+419744	+~1~ More Cars
+419745	Sure...?
+419746	Play the Compound Range
+419747	Hangar Services Vice
+419748	Accessible in trunk
+419749	You good, Jay? You took whatever that stuff was and then started telling me you needed to be alone to challenge the pretender then just you ran off.
+419750	MS But 7
+419751	Capacity
+419752	Gift
+419753	Airboat Tour
+419754	Granny
+419755	Where'd you go? Raul's pissed off. Come back or we blow it now
+419756	Delicately engraved sawed-off shotgun, taken from a couple of M7 guys in a warehouse in Hamlet.
+419757	Washington Beach Footbridge
+419758	Good idea, I'm headed back too.
+419759	Press ~INPUT_SPECIAL_ABILITY~ to focus and look for any animal ~b~trails~b~. If you find one, press ~ACTION_INTERACT~ while looking at it to track the animal.~n~~n~~b~Tip:~b~ Press ~INPUT_DUCK~ to crouch and move slowly so you don't spook your prey. Wearing camo gear will also make you harder to detect.
+419760	Some criminals are not affiliated with a gang, but still have valuable compounds to raid. Find and explore all these compounds across Leonida.
+419761	Meditate at this spot in Camp Moonflower. Meditation can help improve your ~b~focus~b~.
+419762	~b~Collectible cards~b~ can be sold at pawn shops ~1b~
+419763	Elysian Creek
+419764	Attracts small saltwater fish species.
+419765	Story Recap
+419766	Vice City Casino
+419767	Find the laptop password
+419768	~1~ What you got going on?
+419769	CALC
+419770	1 Seater
+419771	@NeatPistle
+419772	LOB DUNKS~n~Homegrown~n~~n~LOB DUNKS EXCLUSIVE~n~~n~LOS SANTOS PANIC~n~~n~CHIBUIKE BELLO
+419773	@BrodeGrail578
+419774	Cal started a group chat
+419775	Gray skull
+419776	You can't use the planning room with a disturbance nearby. Come back when it's safe.
+419777	Spacious vehicles used for transporting small loads and passengers.
+419778	@HumanStatue
+419779	For the flu meds.
+419780	Motel Room Safe
+419781	One-of-a-kind Western Zombie Bobber found outside a cabin near Mount Kalaga. Customized with extra-thick tires for off-roading.
+419782	Roadside stand in Hamlet selling freshly squeezed fruit juices to go.
+419783	Shooting Range - Hunting
+419784	A silver legacy card featuring Meghan, one of the dancers at NINE1NINE.
+419785	Betty
+419786	ms
+419787	Credit Check
+419788	FUNNY BONES~n~~n~FUNNY BONES~n~SUPERHERO~n~~n~ED COMICS
+419789	Access Safe - Abandoned Wash House
+419790	A blue base card featuring Vaccerine, a hero from the ED Comics Universe.
+419791	@RichardSmith1968
+419792	I know, I'm on it.
+419793	Vehicle discovered
+419794	Time will tell.
+419795	Stunt flights can't be completed under open bridges, try again when it's closed.
+419796	Finish the House...
+419797	Finally got a hit on the Thrax. Dalton Island. My contact tells me the owner has a cheap tracker on it. Idiot lol. Take the ferry on Waxman to get there.
+419798	Yessss Lucia, u make my day! Let's get some ~BLIP_EMOJI_MONEY~
+419799	Todd Bancroft
+419800	Yo Tea I just heard that crazy lady up in Grayson is your AUNTIE???
+419801	Downtown, 5th St.
+419802	Hey, just got to Abe's. I'll wait for you outside.
+419803	Rooftop bar at the High Tide Hotel with ocean views.
+419804	Adds current game effects.
+419805	Forget it. They took off. Calling it a night.
+419806	hey babe still waitin on that BuckMe! sorry for being annoying but it's such a good opportunity and I really wouldn't want you to miss out!!!
+419807	Ardler House
+419808	@xx_tyler_xx3
+419809	RON Gas - Bayside
+419810	Search All That Glitters
+419811	When both characters are available, hold ~INPUT_SHOW_SWITCH_CHARACTER~ and press ~INPUT_SWITCH_CHARACTER~ to switch between them.~n~~n~Jason and Lucia will sometimes have their own tasks, which require you to switch characters.~n~~n~~b~Tip:~b~ Missions that have ~BLIP_AMBIENT_JASON~ or ~BLIP_AMBIENT_LUCIA~ on the map indicate that they are available for Jason or Lucia only, and require you to start them solo.
+419812	Locals
+419813	You can always come stay with me you know?
+419814	This abandoned warehouse is used by the ~b~PTT Youngin$~b~ to store all their stolen goods.
+419815	@thaispy
+419816	ESCAPED SEARCH AREA ~1~~2~
+419817	Jason and Lucia bring Raul the hard drive. Raul's latest plan is to rob a rival crew lead by a bodybuilder he worked with a long time ago called Kordell Grant. Raul believes Kordell's crew are planning a heist of their own and wants Jason and Lucia to gather some intelligence on them at Ajax Gym. They tail the gang and figure out their upcoming heist has something to do with Vice City International Airport. In the meantime, Karim has discovered that the hard drive belonged to Bilgeco shipping heir, Giorgio Gallo.
+419818	Final Chapter Compound
+419819	Your vehicle was identified by the cops and impounded ~1b~ You can try to steal it back from the lot.
+419820	@yamami4ever
+419821	Good shit Jason. There's a dude with a clipboard. When u win moon em for us.
+419822	Hey, I'm home. Don't wanna keep saying it but we really gotta open those bank accounts. I know this case officer guy is gonna be right up my ass about it again tomorrow. Just want to get it done.
+419823	Vice City Airport Central
+419824	[♪ upbeat electronic music ends ♪]
+419825	Spawns a Vapid Stanier G2 Taxi at your current location.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_LEFT~
+419826	Hello Lucia, this is Cecilia. I wanted to reach out personally with this favor. A Cellerica van full of products was stolen a few days ago. Our products are expensive, so we have trackers in all of our vans.
+419827	Ocean Sound Road
+419828	meemaw~n~~n~So, if there isn't a core, is the Earth just empty? ~BLIP_EMOJI_OK_HAND~~BLIP_EMOJI_OK_HAND~~BLIP_EMOJI_OK_HAND~~BLIP_EMOJI_OK_HAND~~BLIP_EMOJI_OK_HAND~~n~~n~I've already told you a million times, the preferred term is HOLLOW not "empty"~n~~n~Sorry! And you're saying there's something inside it?~n~~n~the question isn't whether there is or not the question is WHAT~n~~n~What ~BLIP_EMOJI_SHOCKED~~BLIP_EMOJI_SHOCKED~~BLIP_EMOJI_SHOCKED~~BLIP_EMOJI_SHOCKED~~BLIP_EMOJI_SHOCKED~~BLIP_EMOJI_SHOCKED~~BLIP_EMOJI_SHOCKED~~n~~n~exactly. what are they hiding? And plz stop with the emojis.~n~Who's hiding something? ~BLIP_EMOJI_WORRY~~BLIP_EMOJI_WORRY~~BLIP_EMOJI_WORRY~~BLIP_EMOJI_WORRY~~BLIP_EMOJI_WORRY~~n~~n~BIG GEOLOGY GRANDMA!! WAKE UP!!!
+419829	Found a lab at a trailer park. All good now.
+419830	A special teal card featuring retired basketball legend Otis Adams, a former player for the Vice City Narcos.
+419831	Bayside Lofts Condos
+419832	Use the ~b~Scooter Bros~b~ app ~BLIP_APP_VEHICLE_MANAGEMENT~ or check the engine to tow and repair your vehicle.
+419833	Antique, WW2-era armored car. Fires explosive shells from a rotating turret.
+419834	I'm just gonna sell this shit. Text you later
+419835	When Lucia is released from prison, Jason takes her to the Rusty Anchor to celebrate with some friends. Lucia's old cellmate Kat arrives with her rich boyfriend, Mattia. Lucia wants Jason to work with Mattia, but a fight breaks up their evening. Jason and Lucia go home to bed.
+419836	You're gonna wanna see this crocodile.
+419837	Had a thought. Head to Capri and get the statue back from Halifax.
+419838	See what Eddie Acosta has to offer at his rooftop party.
+419839	@leonidalife
+419840	~b~Stockyard Speedshop~b~ offers exclusive builds to style and tune vehicles into hot rods ~BLIP_STYLE_STORE_MOD_CAR_HOTROD~
+419841	Quentin Felz
+419842	Wait for your ~f~companions~s~
+419843	Hey, deposited that money from KG.
+419844	@trinamolina
+419845	Dogwood St
+419846	Buckets
+419847	Hotel Room
+419848	Rent a selection of off-road vehicles.
+419849	[tarp rustles]
+419850	Yasmani will only buy this necklace in person. Take it to his smoke shop.
+419851	@_gh0sstt
+419852	Longarms get moved to your weapon locker ~BLIP_STYLE_PERSON_WEAPON_LOCKER~ after you die in a populated area.
+419853	Deliver the vehicle to Moses to complete the job.
+419854	A card featuring Armando Ibarra Jr., a football player for the Liberty City Wrath.
+419855	A long-necked seabird with white plumage and black wing tips, the northern gannet can be spotted hunting for fish in bodies of water around Leonida.
+419856	Included
+419857	Yo. Meet me on the balcony.
+419858	I mean, a clone WOULD say that...
+419859	Finish Up
+419860	Geographies of Trash
+419861	@Alpadan4278
+419862	Tucker's Citrus Farms Cafe
+419863	Robbie Stine
+419864	Refill (Unavailable)
+419865	Basketball hoops are everywhere in Leonida. Keep an eye out for opportunities to test your skills in courts, parks, and private residences.
+419866	i texted you separately Marta, unrelated to this
+419867	The call drop? Wtf? I know that wasn't me. You have Whiz Mobile or some shit? Whatever. I'll send the key cloner now. The car has an advanced tracker that pings the cops if you drive slow so... don't drive slow.
+419868	Charred Toros
+419869	Lucia and Kordell go to an underground fight club where he recruits bodies to help with the heist. Kordell is suspicious of Lucia but saves her when she gets stuck in the fight club. He then takes her to meet Raul, who Cisco has been tailing. After a tense stand off, Raul walks away and Lucia's cover remains intact.
+419870	Unlock the ~o~safe~s~
+419871	Kindly Way
+419872	Capri Medical Center
+419873	Hey, it's Larry Fry, inventor of the Finbuster!! Thanks for saving my ass that time. Now listen, this is crazy, but I got a buddy who works for this defense contractor. They specialize in amphibious operations and guess what? THEY BOUGHT THE FINBUSTER. BIG MONEY CONTRACT. I'm locked onto Uncle Sam's teat now! Couldn't have done it without you!
+419874	GIVING IT TO YOU STRAIGHT~n~—~n~Manly Gaze is brought to you in full accordance with the Stomcock Act of 1872 and Leonida Statute 869 regarding obscene, unnatural or lascivious materials. The contents of this magazine are intended for strictly heterosexual consumption, and any deviation from that intent will be regarded by the Editor-in-Chief as extremely naughty.~n~~n~LEGALLY FOR LADIES~n~—~n~Our readers may legally be ladies, but they aren't always ladylike... You might be tall or short, smooth or hairy, buff or dainty... Maybe you have a massive surprise waiting for your man under the covers! Legally speaking, if you're here for some morally impeccable heterosexual hijinks, you're welcome.~n~~n~NO LOOSE CANNONS~n~—~n~Our staff would like to reassure the FIB, NOOSE, Leonida State Legislature and federal Postal Service that every effort has been made to ensure that this magazine only finds its way into the hands of respectable Leonida women! Agency staff seeking reassurance of our content's uprightness may review our back catalog with our Federal Employees bulk discount.
+419875	By Matías Alfonso~n~~n~Congressman Daniel Smithson has pledged more funding for the farming communities of Leonida following his visit to Kelly County. Smithson was taken on a guided tour by Wendy Bradford, the much-loved Ambrosia council woman who also runs Ambrosia Livestock Farm in Frogswater.~n~~n~The tour was conducted with the help of Ronny, Wendy's husband, who drove the congressman around the pastures surrounding Ambrosia in his tractor. Ronny is a much-loved figure in the community, singing in the local choir and dressing as Santa Claus to raise money for worthy causes during the holiday period. When asked by Smithson if he was embarrassed to be "beneath his wife", Ronny laughed and said that "Wendy can be quite the bossy pants at home".~n~~n~Congressman Smithson described Wendy and Ronny as "pillars of the community" in Ambrosia, adding that it was "upstanding Americans like Mrs. Bradford" who kept the country going. About to return to the farm, Bradford told her husband that "someone had been very naughty and was in need of discipline," before realizing that reporters were still present. "And by that I mean cattle. Always running off."
+419876	By Sacha Jacobs~n~~n~When asked to conjure an image of the Leonidan art scene, the average Liberty City gallerist might envision gator skin curios, graffiti on a dilapidated storm wall, or perhaps an infected tramp stamp masquerading as 'living body art'. But for a state that's not known for high culture, Leonida is at long last attempting to make a name for itself with Vice City Art Oregano.~n~~n~More party circuit than contemporary art festival, Vice City Oregano attracts the world's foremost living artists, curators and gallerists. It then subjects them to a week of grueling humidity, rampant street crime and only the most meaningless conversations.~n~~n~No one better embodies the shallow vanity of the Vice City art market than Ilarus (pictured), an art dealer who prioritizes the promotion of their personal brand over gaining any knowledge of contemporary painters.~n~~n~When asked why they skipped critic Hans Friedling's keynote lecture on Contemporary Soft Sculpture, Ilarus replies: "Well darling, art is everywhere, is it not? So, I decided to snort ketamine in the men's room."
+419877	Jason just made the best financial decision of either of your lives! Decentralized blockchain assets are the future! Anyone who says otherwise is a doubter and will die poor and assetless! Prepare yourselves for YIELD!
+419878	Race up the winding slopes of Mount Kalaga before reaching the highest point in Leonida.
+419879	Atlantic Ave - T
+419880	[♪ Go Easy – Dua Lipa ♪]

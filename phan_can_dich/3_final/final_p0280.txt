@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0280 | 350 dong | id 296760-297109
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0280_ban_dich.tsv
+# --- nhom 0x3dd73b95823a3651 ---
+296760	Yeah, yeah, I'm a melanated goddess, I know.
+296761	Your choice, diva!
+# --- nhom 0x740758eb4521a262 ---
+296762	12th
+296763	~BLIP_PICKER_LUCIA~ Scored a Double Bogey
+296764	Take your shot
+296765	Par ~1~
+296766	16th
+296767	Total Shots
+296768	~BLIP_PICKER_LUCIA~ Scored a Birdie
+296769	Double Bogey
+296770	Complete a mini golf game to win the reward for ~b~King Gator Adventure~b~.
+296771	Out of Bounds (+1 Stroke)
+296772	~1~ Strokes
+296773	No more strokes
+296774	Wait for ~c~Lucia~s~
+296775	Return Club
+296776	~BLIP_PICKER_JASON~ Out of Bounds (+1 Stroke)
+296777	Hole
+296778	~BLIP_PICKER_JASON~ Scored a Birdie
+296779	Hold ~INPUT_AIM|PromptId=CTX_AIM,Gutter~ to grip the putter
+296780	13th
+296781	Full Course (~1$~)
+296782	Bad Shot
+296783	Bogey
+296784	Front Nine (~1$~)
+296785	~BLIP_PICKER_LUCIA~ Scored a Bogey
+296786	~BLIP_PICKER_LUCIA~ Scored a Quadruple Bogey
+296787	Complete
+296788	~BLIP_PICKER_LUCIA~ Out of Bounds (+1 Stroke)
+296789	10th
+296790	~BLIP_PICKER_JASON~ Scored a Double Bogey
+296791	You can't afford to play mini golf.
+296792	17th
+296793	~BLIP_PICKER_JASON~ Scored an Eagle
+296794	Triple Bogey
+296795	Use ~INPUT_MOVE_UP_ONLY~ to hit the ball
+296796	Wait for ~c~Jason~s~
+296797	Draw
+296798	Leave space for ~c~Lucia~s~ to play
+296799	5th
+296800	Press ~INPUT_AIM|PromptId=CTX_AIM,Gutter~ to grip the putter
+296801	Complete a mini golf game to win the reward for ~b~Frontier Adventure~b~.
+296802	Move Ball
+296803	~BLIP_PICKER_JASON~ Scored a Bogey
+296804	8th
+296805	Strokes (Par ~1~)
+296806	Before taking your shot, press ~INPUT_SPECIAL_ABILITY~ to see the contours of the green.
+296807	You Lost
+296808	~BLIP_PICKER_JASON~ Scored a Hole in One
+296809	~BLIP_PICKER_LUCIA~ Scored a Triple Bogey
+296810	9th
+296811	Hole in One
+296812	18th
+296813	~BLIP_PICKER_MULTI~ Courses
+296814	~BLIP_PICKER_LUCIA~ Scored an Eagle
+296815	Birdie
+296816	~BLIP_PICKER_LUCIA~ Scored a Par
+296817	14th
+296818	~1~ - Par ~2~
+296819	~BLIP_PICKER_LUCIA~ Scored a Hole in One
+296820	Pay for a course at ~BLIP_STYLE_ACTIVITY_GOLF~ to play mini golf.
+296821	Scorecard
+296822	Par
+296823	4th
+296824	~BLIP_PICKER_JASON~ No more strokes
+296825	~BLIP_PICKER_LUCIA~ No more strokes
+296826	7th
+296827	King Gator Adventure Golf
+296828	15th
+296829	~BLIP_PICKER_LUCIA~ Scored an Albatross
+296830	Player Camera
+296831	Equip the golf club from your loadout
+296832	~BLIP_PICKER_JASON~ Scored a Par
+296833	Leave space for ~c~Jason~s~ to play
+296834	Pick up the ~o~golf club~s~
+296835	6th
+296836	You can take a maximum of 6 shots at each hole. This is your final shot.
+296837	Use ~INPUTGROUP_MOVE~ to move the ball
+296838	Go to your ~o~last shot~s~
+296839	~1b~ Clerk
+296840	~BLIP_PICKER_LUCIA~ Scored a Condor
+296841	Go to the ~o~tee~s~
+296842	Go to the ~o~ball~s~
+296843	Place Ball
+296844	Hole Camera
+296845	11th
+296846	~BLIP_PICKER_JASON~ Scored a Condor
+296847	~BLIP_PICKER_JASON~ Scored a Triple Bogey
+296848	~BLIP_PICKER_JASON~ Scored an Albatross
+296849	Quadruple Bogey
+296850	Ball Camera
+296851	Back Nine (~1$~)
+296852	Hold ~INPUT_ATTACK|PromptId=CTX_SWING,Gutter~ to swing the putter
+296853	You Won
+296854	~BLIP_PICKER_JASON~ Scored a Quadruple Bogey
+296855	Release ~INPUT_ATTACK|PromptId=CTX_SWING,Gutter~ to hit the ball
+296856	Swap Turn
+# --- nhom 0xc0a71e21b19c6bd1 ---
+296857	Second Date...
+296858	No Fun
+296859	My Reward
+296860	Dating Apps...
+296861	First Date?
+296862	Mine Now
+296863	Uncuff
+# --- nhom 0x21f475d46e3bb89b ---
+296864	Man... I swear to God!
+296865	What is your deal, man? Dang!
+296866	My work here is done!
+296867	Look, I'm gone. I wasn't even here, okay?
+296868	Alright, well I'll catch you later.
+296869	~sl:1.86~'Sup with you girl?
+296870	Time out! I'm on time out.
+296871	Y'all wanna go buy a bunch of shirts and cut the sleeves off 'em? C'mon, let's go.
+296872	What the fuck ever, bro!
+296873	Aww! Come back, pussy!
+296874	I hope you ain't listenin' to us.
+296875	See ya, baby. Haha.
+296876	What the... Who are you?
+296877	That's my fuckin' phone, man!
+296878	Yeah... I knew it, man.
+296879	Yeah, I can't.
+296880	Yo! Can you drive right, bro?
+296881	~sl:1.41~Bitch... ass!
+296882	Punk-ass!
+296883	Oh fuck, bro.
+296884	Dude! Leave me Alone! God!
+296885	Again? Man, I swear you better stop!
+296886	Man... man fuck you! That shit fuckin' hurt and I didn't even do anything!
+296887	Seriously, I-I-I'm not fuckin' around.
+296888	From this moment on, you are a fart in the wind. Fuck you and goodbye!
+296889	Fuck, run!
+296890	Hey, uh. you can't be here.
+296891	They're gonna take your ass to jail!
+296892	Dude, fuck you, okay?
+296893	Goddamn, I seen people covered in mud and piss that look better than you!
+296894	Nah! Hell no! We're past apologies! Actions are what matter! Sayin' sorry don't mean shit!
+296895	Whatever, dude. I don't fuckin' care! I don't need validation! I'm fine! I got self-esteem!
+296896	Hey... You... you better leave him alone...
+296897	I am gonna be late to Krav Maga!
+296898	Oh... nah!
+296899	'Ey... My fingers are sensitive!
+296900	Shit... and people call me fragile. Go to the damn hospital!
+296901	Move along. We got enough in the group.
+296902	You remind me of every asshole in high school who thought it was fun to fuck with me. Not anymore!
+296903	Asshole! Crazy asshole!
+296904	You like that? Hmm? I told you!
+296905	Uh... fuckin', duh.
+296906	Don't be no pussy about it!
+296907	Yo! Can you come handle this before I pop off?
+296908	I don't know why you can't just use your words, bro. Fuck!
+296909	Oh just tryin' to see what's up with these ladies, naw-mean?
+296910	Nah! Don't walk away now, baby! We're just gettin' started!
+296911	You wanna die or what?
+296912	Go somewhere else and do that shit!
+296913	I can't wait to watch you get arrested!
+296914	Okay, dude, what are you lookin' at?
+296915	You ain't even worth my time, asshole. I'm done!
+296916	Well, what the fuck am I doin' here if you ain't gonna do shit?
+296917	Whatever! I'm tellin' my brother exactly what you look like!
+296918	Ah. What the hell?
+296919	Uh... yeah, what's up?
+296920	I'm not a kid anymore, okay? I am a legend! And legends don't stand around and take shit!
+296921	Nine-one-one? Somone's bullying me again!... No, it's not my brothers!
+296922	Bro, again? Leave me alone!
+296923	I'm good. I'm sure they ain't as strong as my brothers.
+296924	Oh, you pickin' up our conversation with them big ass ears?
+296925	Yo! Get off my damn car!
+296926	Don't touch me, dude... the fuck?
+296927	I finally won a fight...
+296928	Don't fuckin' push me, bro!
+296929	Okay, what the fuck, bro?
+296930	Nah, I know a liar when I see one! Fuck off!
+296931	Can... we help you?
+296932	You ain't fuckin' with us like that!
+296933	Yeah... you're actually lucky you didn't pick on me! Now that would'a been a mistake!
+296934	Yeah, whatever, creep.
+296935	Well c'mon, c'mon, then. Promise you don't want it!
+296936	How you gonna try to pick on a legend like me when you're just some douchebag, fuckin' loser? Think about it!
+296937	What are you followin' us for, bro? Like, for real!
+296938	Stop! Why?
+296939	Will you just fuckin' stop already?
+296940	C'mon... you know it ain't right... just let us go...
+296941	Swear to God... On bible, man...
+296942	'Ey, thanks!
+296943	Oh, c'mon, bro, come up with some other shit!
+296944	Yo, can... can you stop?
+296945	Okay, I-I'm out. You know what, uh, you are lucky I don't even wanna beat your ass right now.
+296946	Nah, ask someone else.
+296947	No, I need that car!
+296948	What'd I do? My brothers put you up to this? Huh?
+296949	What the fuck, man? Why?
+296950	You stupid-ass bitch, you see what you did?
+296951	Hey! Fuck you, man... don't talk while I'm talking!
+296952	Fuckin' scared you silent, fucking... motherfucker?
+296953	Man, shut the hell up. Dang. Annoying.
+296954	I'll tell you this right now... You found the right person on the wrong day...
+296955	Hey. Check that out, over there.
+296956	You proved your point... I'm down, man. I'm down.
+296957	Shit... uh... I'm headin' out...
+296958	Nobody else better not jump in!
+296959	Why are you followin' me?
+296960	Is this what you want? Hmm? ... I'll fuckin' do it!
+296961	Excuse you, shit!
+296962	Uh... Do I know you?
+296963	Goddamn. What the hell you all wet for?
+296964	Okay... I think we can handle this...
+296965	Know what? Nah... I'm done.
+296966	Yeah, you better get up outta here!
+296967	Man... fuck off!
+296968	Yeah! Don't talk, bitch! That's right...
+296969	Nah, fuck it, dude. If you won't leave then I will!
+296970	Yo, I swear to God you're a fuckin' loser. That's the only explanation for it. Just like my fuckin' brothers. Ugh.
+296971	Okay? Like, what the fuck do you want? Do you like me or somethin'? You gotta crush?
+296972	Man... get down!
+296973	Get 'em! Fuck 'em up!
+296974	You like me or somethin'?
+296975	I'm tryin' to fuckin' drive here!
+296976	That's it! You're pushing me too far! I'm gonna....I'm gonna get real fucking mad!
+296977	Uh, yeah... I can't with this motherfucker. You handle it before I get mad.
+296978	Oh... um... my bad...
+296979	The fuck outta here!
+296980	Big deal! You got nicer clothes than me! Everyone has nicer clothes than me, bitch! Now what?
+296981	Say hello to the internet you fuckin' punk-ass. Go 'head! Hit me so I got it on camera, pussy!
+296982	Yo, you really gonna be that type of asshole? We were mindin' our own business, man... honestly, we ain't even nothin'...
+296983	Yo, bruh, can you back up?
+296984	Don't do this... I'll do anything you want!
+296985	Fuck it! Do I look like I give a fuck? 'Cause I don't give a fuck!
+296986	Ah... Why?
+296987	What? You wanna kiss?
+296988	Man, you hit like a bitch.
+296989	Okay! Yeah, I'll do it! Okay!
+296990	Oh, you fuckin suck! You know that? You suck! You suck balls!
+296991	Yeah... See ya...
+296992	I can't wait to see you cryin' like a bitch, bro!
+296993	Can't stand bein' around your creepy ass silent types, anyway!
+296994	~sl:0:4.31~Honestly, fuck you! Don't come at me, in my space!~sl:0:3.9~You ain't a bully, bro! And I won't be bullied!~sl:0:3.83~You know why? 'Cause I ain't in fuckin' high school,~sl:0~and you ain't my brothers!
+296995	You slap like a girl... shit hurts...
+296996	You know what? How about you find out just how much of an annoying little bitch I can be! Oh yeah!
+296997	The fuck you even doin', bro?
+296998	Ugh... Fuckin' asshole, dude!
+296999	Just like everyone in high school...
+297000	Come on then! Come at me then!
+297001	You're lucky! I don't care about that phone anyway.
+297002	No thanks, loser.
+297003	~sl:0:3.73~Lemme tell you somethin'! This isn't high school!~sl:0:5.15~You are not my brothers. I hold back on people 'cause- 'cause I know them.~sl:0~But I don't know you. Next time, I'mma back it up with these hands, baby!
+297004	This is bullshit! I'm too much for a little piece of shit like you anyway, naw-mean?
+297005	Hey! Ain't you gonna apologize?
+297006	Man, let's get the fuck outta here.
+297007	Don't bring your uppity ass in here, smellin' like  air freshener, thinkin' you can treat people whatever way you want!
+297008	No, I wanna know... the fuck is your problem?
+297009	I'll remember you! On God, I'mma haunt you!
+297010	Yo! What up?
+297011	Oh, shit... please.
+297012	Oh shit. Oh shit! M-maybe go to a hospital?
+297013	Move your ass, bro, c'mon!
+297014	I. Will. Remember. You.
+297015	Alright, well I'mma head out!
+297016	What? No f-f-f-fuck no!
+297017	Yo! That's my buddy, you asshole.
+297018	Alright then... Glad I didn't have to take it further. Trust me...
+297019	You ain't just gonna start shit with a country boy and get away with it! I'm not like these other ones! I am built different!
+297020	Yo, what the fuck was that? I'm not in high school anymore, okay? I'm not scared.
+297021	'Ey... you're goin' all over Snapmatic, all over Eyestream! I'mma let the world know I found the biggest douche!
+297022	Yeah, that's what I thought... you are lucky!
+297023	Man, let's, uh, get outta here.
+297024	I'm done! I gotta go home and make some chili, anyway!
+297025	I told you, I am for real!
+297026	Yo! Watch out, man, that shit hurt!
+297027	Okay, you again? bro, what?
+297028	I bet my fuckin' brothers put you up to this! You seem like the exact same type of asshole!
+297029	Why? I thought we were good... oh fuck!
+297030	Nah... c'mon! We're gettin' the hell outta here!
+297031	You get off on this don't you? Everyone watchin' you get humiliated! I bet it gets you rock hard!
+297032	Oh... dude... say that again!
+297033	People like you are such fuckin' garbage, bro. I had to deal with assholes like you in high school!
+297034	Fuck no! I'm not doin' this shit again! Stay away from me!
+297035	Man, I know y'all don't like me, but I need you to come arrest someone!
+297036	Man, the fuck you doin'?
+297037	The fu... 'Ey!
+297038	Goddamn, bro... if you got a problem with us do somethin' about it or move the fuck along. Dang!
+297039	Lucky I didn't fuck you up!
+297040	What is up, my freakin' boy?
+297041	Dang. You okay?
+297042	I knew you were scared, pussy. Get outta here!
+297043	This is my brother's! He's gonna kill me!
+297044	Man, I know.
+297045	~sl:0:5.27~I am ignorin' you now, motherfucker! And let me tell you somethin'...~sl:0:4.44~It's gonna be like you never even fuckin' existed.~sl:0:3.81~There ain't a single thing you can do from this point on that's gonna bother me.~sl:0~Fuckhead.
+297046	'Ey, yo, bro!
+297047	Hey! Don't step up to me!
+297048	~sl:0:3.12~It's lil' fuckin' pussies like you why I don't even bother!~sl:0:2.66~You just- you act just like my asshole brothers!~sl:0:2.13~Talkin' all this shit then ignorin' me!~sl:0:3.36~What's next? You gonna take my girlfriend, too?~sl:0.59~You better not!
+297049	You ain't even worth it, bruh.
+297050	Would you leave me alone? Dang, man.
+297051	'Ey... whyn't you go hang out somewhere else...
+297052	Not again. Please, I-I'm a bitch... I'll be your bitch.
+297053	No one's on your side you fuckin' loser! Look at everyone! They don't give a fuck about you!
+297054	C'mon, man! Please! I'm still learnin' Krav Maga...
+297055	Man... I gotta hit the bushes anyway...
+297056	Yeah, keep walkin', pussy!
+297057	Suck my dick, you fuckin' douche.
+297058	Oh, my God! What're you lookin' at?
+297059	You're lucky my hands hurt, otherwise I would've fucked you up!
+297060	'Ey, bother some other folks.
+297061	'Ey... the hell you doin', bruh?
+297062	Damn... uh... we actually gotta hit up the quads...
+297063	Can you just stop fucking with me?
+297064	Bro! What'd you do?
+297065	The cops are comin' for you asshole!
+297066	Please, bro... please, please just leave me alone...
+297067	I said move. Dang it!
+297068	I've heard worse.
+297069	Oh, shit, what's up, girl?
+297070	Oh... my God, dude... fuck, fuck, fuck...
+297071	Yo... get away from us, dude, dang!
+297072	Yeah! Walk away you ugly piece of shit!
+297073	Dumbass dude...
+297074	Bro, don't fuckin' come any closer!
+297075	That's right. Shut your quiet ass up!
+297076	Yo, I know you're followin' me!
+297077	C'mon! Say somethin'! Don't get all quiet on me now! You can't just fuck with me and act like you didn't, bruh!
+297078	Man... bruh... Whatever! Go to hell!
+297079	Tell me you heard that...
+297080	Cool! You think you're the shit! Now leave us the fuck alone, naw-I'm-sayin'?
+297081	Watch out, damn.
+297082	Keep your mouth shut when I'm talkin' to you!
+297083	Man. You are so fuckin' lucky I gotta count my tools!
+297084	I don't need friends anyway...
+297085	Ah, man! Time out, time out!
+297086	We're out. You're never gonna see us again...
+297087	Pussy-ass loser!
+297088	I know you ain't deaf so what the fuck?
+297089	Thank you! Oh... sweet... fuck... thank you!
+297090	Hey! She is a lady!
+297091	Nah, I'm standin' up for myself for once... fuck this, man!
+297092	Don't mess with us again!
+297093	Oh, you from outta town, huh?
+297094	Not again, bro! Why?
+297095	What's up then, huh?
+297096	We are done with this, bro. Let's hit the mud.
+297097	Hang on... man, what?
+297098	Look at this piece of shit.
+297099	What'd you just say?
+297100	Yo... walk away... for real...
+297101	Ugh... Back up!
+297102	Don't touch my dude!
+297103	Leave us alone, bro! Dang it!
+297104	You got mud water in your ears? Cat got your tongue, pussy?
+297105	Got it back, fuck you!
+297106	Really... chill out, I'm cool... like, I don't got any problems with you...
+297107	Man... get outta here already!
+297108	Man, you need to pipe down, for real...
+297109	Ugh... Fuck you, man! I am outta here!

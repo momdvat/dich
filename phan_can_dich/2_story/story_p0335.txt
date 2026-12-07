@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan story_p0335 | 350 dong | id 108832-109181
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0335_ban_dich.tsv
+# --- nhom 0x0e9ab102163c65d1 ---
+108832	Really? People complain?
+108833	~sl:0:1.72~They just make stuff up!~sl:0:2.96~Like the place is, is drowning in garbage,~sl:0.01~full of creeps, the pool is a biohazard.
+108834	You're in a good mood today. What's up?
+108835	Thanks again for paying in advance. I'm so glad we're on the same page... You never can be too sure.
+108836	Biohazard? I kinda like the smell...
+108837	That a threat?
+108838	Hm. My bad.
+108839	Message received.
+108840	A threat? My goodness no. A recommendation.
+108841	Yeah. That's a relief.
+108842	~sl:0:1~The humidity!~sl:0.54~I mean, sorry, if humidity's a problem, you're in the wrong goddamn state.
+108843	Hm. Quiet one aren't you?
+108844	Would you stop?
+108845	Hm. Well, I sure hope he's back on his feet. You take care now.
+108846	'Kay... My bad.
+108847	Sure. Thanks.
+108848	Always happy to see you, Linda.
+108849	Oh hello, Jason. And how are you today?
+108850	Well if you do, tell Danny. And then tell him to do his job.
+108851	No, really?
+108852	Well. Have a nice day, honey.
+108853	If I thought that, you'd be outta here already.
+108854	What are they complaining about?
+108855	Okay, when you're friendly it creeps me out.
+108856	Maye it's bots... I heard the Chinese have bots...
+108857	Uhh, maybe?
+108858	Oh, she returns...
+108859	Good... Good. I'll have to check in on him.
+108860	Well there you go. You try to be civil and that's how you're treated...
+108861	Hey. You see any roaches?
+108862	If I find out who they are, I'll sue...
+108863	Linda! Highlight of my day...
+108864	Hm. Have a wonderful day.
+108865	See, this is why people complain...
+108866	Just deal with it.
+108867	Okay, well bye-bye...
+108868	And you must be “the boyfriend” in Room Six...
+108869	Oh hello, you two. And how are you today?
+108870	You better stop that right now!
+108871	Alright, well. I got my eye on you, honey...
+108872	C'mon. Give the guy a break.
+108873	Civil. Yeah. You're just civil all over.
+108874	Wow, I am shocked...
+108875	I just can't think what they'd complain about...
+108876	Would you cut that out, I am tryin' to talk to you.
+108877	Well you just tell Danny here where it– hey! You better not mean what I think you mean!
+108878	Real nice place you got here...
+108879	Wait. I thought this place was five-stars?
+108880	So what are they complaining about?
+108881	Hey! Stop harassing me!
+108882	No. No she was not.
+108883	Hey, c'mon. Don't do that.
+108884	~sl:0:1.63~Well, it's a free country...~sl:0.17~You keep quiet, pay your bills, we'll get along just fine.
+108885	Quiet today. For once. How nice.
+108886	So those reviews? They're me. All of 'em.
+108887	Thanks for not being a bitch about it.
+108888	Well you just tell Danny here if you see one and maybe he'll do his goddamn job for once.
+108889	So what do I have to pay you to get rid of her?
+108890	Well well. You must be “the boyfriend” in Room Six... Feeling better?
+108891	Welp... enjoy that.
+108892	Pfff. Well at least leave a good review!
+108893	Lucia wasn't kidding about you, was she?
+108894	Excuse me, we're tryin' to have a staff meeting here...
+108895	FYI, don't try and be friendly. It doesn't suit you.
+108896	Well, not you. Anymore! Unless you'd like to donate to the Starlet Motel Charity Fund for getting me the fuck out of here. Nope?
+108897	Okay, well, have a wonderful day.
+108898	You wanna do me a favor, leave a good review...
+# --- nhom 0xcbfc19ef1067962c ---
+108899	Hey, nice.
+108900	We goin', bro?
+108901	Go get the stuff.
+108902	~t~In Spanish: Yago is here, boss. With some white guy.
+108903	~t~In Spanish: Fucking kill him!
+108904	No, Jason!
+108905	I don't fuckin' like you, Yago.
+108906	You take mine.
+108907	It's fucking stuck...
+108908	I didn't mind playing everyone else,
+108909	Just keep it movin', OK?
+108910	Sorry. No piki English.
+108911	just show up here with anybody.
+108912	Yeah, get fucked, bro!
+108913	When they sent me undercover,
+108914	Show me.
+108915	~t~In Spanish: Shit, bro! This thing's gotta make it there.
+108916	Come on, man. Get the bag!
+108917	~sl:3.2~You are fuckin' nuts, dude.
+108918	~t~In Spanish: Nah, bro, it gotta sting that Yusmila's already with somebody.
+108919	Yago. I lost you.
+108920	even though you can't fuckin' drive.
+108921	I knew I didn't like this motherfucker!
+108922	So what do you need me for?
+108923	'Ey, you're weird.
+108924	~t~In Spanish: Chill, dude, he's Jason. You know him.
+108925	We're not gonna have any problems, right?
+108926	~t~In Spanish: C'mon, man, hurry up!
+108927	Just, not meeting a brother...
+108928	Stay on me through here, bro!
+108929	but I couldn't set you up, man.
+108930	Not today, motherfucker!
+108931	Grab the bag, bro!
+108932	That's not supposed to happen.
+108933	You just fuckin' left me, back there!
+108934	~sl:0:1.01~Stop.~sl:0.46:1.19~Stop!~sl:0.96~Just take the money, and take my car.
+108935	That was the dumbest thing I've ever seen, man.
+108936	Jay! Don't leave me, bro!
+108937	You and Yago tight? Why?
+108938	I just hope you know what you're walking into here.
+108939	Hey, good shit, bro.
+108940	I'll never forget you, Jason!
+108941	Look, we got the money.
+108942	Just take it and run. Don't let this be for nothing.
+108943	~sl:0:1.24~~tone~ [coughing] ~tone~
+108944	Let's go, Jason, get in!
+108945	Yo this car is fuckin fast, bro!
+108946	~sl:0:1.83~Alright, look. I gotta get outta here.~sl:0.34~Your buddies will be here soon. They'll get you out.
+108947	I've been waiting for this shit, man!
+108948	Man, you are fuckin' nuts.
+108949	We gotta get back on the road, bro!
+108950	Okay, follow me. I'll get us out of here.
+108951	~t~In Spanish: Yeah, yeah. He'll be sending songs and doing all that gay shit later
+108952	In Spanish: It's all good.
+108953	Look, this is my treat for you. Just chill out here.
+108954	or falling in love with him.
+108955	You don't talk.
+108956	~t~In spanish: Don't let them leave!
+108957	My fuckin' brothers cared more about the Guardias than they ever did about me, their real brother.
+108958	Parking lot... La Perle...
+108959	Shit, there's cops up there! Make a right!
+108960	I don't like how you move.
+108961	Jay, man, stop walkin' off!
+108962	Bro, stop, you're gonna fuck this whole thing up!
+108963	~t~In Spanish: What the fuck is going on, man?
+108964	I know, just meet me at the shipyard in La Perle.
+108965	~sl:0:3.8~I'm sorry, bro. Just take the money and take my car.~sl:0.07:2.14~I-if you win even one race in it,~sl:0.16~maybe you'll forgive me.
+108966	Gonna have to put all those lessons together to get through this shit, bro!
+108967	~t~In Spanish: Do you speak Spanish?
+108968	Nothin' crazy, bro. I would never get you into something like that. You trust me, right?
+108969	But nobody trusts you. You're fuckin' weak.
+108970	Ah, stop!
+108971	~t~In Spanish: Shit, bro, no! Jason! Jason!
+108972	~t~In Spanish: Let him act tough.
+108973	~sl:1.29:1.66~I hit the turn perfect...~sl:0.95~Just didn't fuckin' see the curb.
+108974	Where? Are you okay?
+108975	they prepped me for a lot of shit.
+108976	Wassup? I thought I was a pussy?
+108977	~t~In Spanish: Fuck, this guy's fucking crazy!
+108978	What else you got, assholes?
+108979	You back out of this now, you're dead!
+108980	Just get there fast, man! We don't have a lot of time.
+108981	Whoa, what the fuck are you talking about?
+108982	~t~In Spanish: We did it, bro! I'm in.
+108983	'Ey, stick with us, bro!
+108984	Let's get you out.
+108985	Get me out, Jason, please!
+108986	~t~In Spanish: Just fuckin' shoot them!
+108987	I don't like how you suddenly like racing,
+108988	~t~In Spanish: You trashed it, bro! Fuck...
+108989	'Ey, bury this fuckin' guy!
+108990	Put him down, bro, now!
+108991	~t~In Spanish: C'mon, bro, just get us there.
+108992	Good luck, I guess.
+108993	C'mon just take my car, bro.
+108994	~t~In Spanish: Ah I was just kiddin', bro. I know it's not like that.
+108995	Bro, why'd you do that for?~n~~m~Chill.
+108996	I'm gonna make your white ass a real Cubano.
+108997	In Spanish: Stupid fuck! You hit my car!
+108998	Nothin'.
+108999	~t~In Spanish: Guy's just fucking standing here.
+109000	I love you, man.
+109001	Alright, think we're good now. Let's just make it to the fuckin' deal, man.
+109002	Mm-hmm. Emilio did a good job.
+109003	~t~In Spanish: Laugh now, Manny!
+109004	Oh, God, pussy.
+109005	~t~In Spanish: Bro, I don't wanna be late. It's not a good look.
+109006	~t~In Spanish: Fuck you sayin', bro?
+109007	~t~In Spanish: Bro! Get back in here!
+109008	Bro, we can't pull up with these cops on us!
+109009	This is a long time comin', assholes!
+109010	No way we're driving this now, bro.
+109011	We gonna do this, or are you just fuckin' around?
+109012	Come on, we're going in.
+109013	But hey, must be doing pretty good, right? Those mods aren't cheap.
+109014	Nah, I don't like you.
+109015	~t~In Spanish: Can someone come get this weirdo?
+109016	I don't wanna die bro, please!
+109017	In Spanish: Damn, bro. Your ride is lookin crazy, Manuel.
+109018	We had some really good times, right?
+109019	~t~In Spanishl: Fuck! What the fuck!
+109020	You're not having second thoughts, right?
+109021	Go take a walk, bro.
+109022	Yago!
+109023	Plus, you got my back, right?
+109024	So, you guys just sell your shit right outta one of these stands, or?
+109025	Yeah, but we got a little time to kill before the deal,
+109026	~t~In Spanish: If you see them, shoot!
+109027	Yago, come on, man.
+109028	~t~In Spanish: What, bro? Whatchu doing?
+109029	~t~In Spanish: Well. Boss is gonna be pissed.
+109030	~t~In Spanish: What's up, guys?
+109031	In Spanish: Bro, we gotta stay together!
+109032	~t~In Spanish: Bro. Move.
+109033	~t~In Spanish: Kill them, now! Both of them!
+109034	Deal's off!
+109035	Life goes by real quick. At a hundred miles an hour.
+109036	Get in the car, man, it's time to go!
+109037	Come on, man, they're waiting for us.
+109038	Yago. What the fuck happened back there, man?
+109039	Fuck, fuck this thing...
+109040	Fuck, Yago!
+109041	Fuck you, guys!
+109042	All units, please respond. UC is evading in a high-speed vehicle.
+109043	~sl:0:0.61~~tone~ [scoffs] ~tone~~sl:0.02~Sí, Yago. Right out of the stands...
+109044	I'm fucking stuck, bro, I need help!
+109045	~sl:0:1.78~If you win even one race in it, ~sl:0.13~maybe you'll forgive me.
+109046	Who the fuck let you in here, man?
+109047	Of all the fuckin cars, bro...
+109048	They always treated me like a joke, you know?
+109049	~sl:1.69~Good luck, I guess.
+109050	Yo, man, the car!
+109051	No, Yago!
+109052	~t~In Spanish: Yeah, we'll see.
+109053	In Spanish: Where you at, Jay? Keep up! Go!
+109054	~t~In Spanish: You gotta suck my dick!
+109055	Coño, who the fuck is this?
+109056	~sl:0.84~Fucking kidding me?
+109057	Sure, man.
+109058	Currently traveling eastbound and has requested additional support.
+109059	Okay, this baby was in the shop all morning, so let's open her up on the way.
+109060	Stop. Listen to me.
+109061	What, you think you can just fuckin' run?
+109062	Don't mention it. So what's going on?
+109063	And it's all thanks to you, bro.
+109064	~t~In Spanish: Fuck, bro. The cops are comin' for us.
+109065	Shit. Yago, what the fuck?
+109066	~sl:1.2~Hey, at least we made some memories, right?
+109067	~t~In Spanish: Me? Not at all.
+109068	Where you think you're goin', man?
+109069	Holy shit, Yago!
+109070	Oye, thanks again for doing this, man. You always come through.
+109071	Yago, lemme see your bitch ass!
+109072	I don't know you.
+109073	~t~In Spanish: Sorry, we are closed. Closed.
+109074	Please get me out, man.
+109075	~t~In Spanish: Fucking stop him already!
+109076	Agh, this thing's done.
+109077	Guess those races spoke for themselves, 'cause this time when I asked the Guardias for work,
+109078	Besides, I'm gonna handle everything. I want them to see that I got this shit under control.
+109079	Cut through the gas station!
+109080	Make a right!
+109081	No, I can't...
+109082	~t~In Spanish: 'Sup, buttercup. Who the fuck is this one?
+109083	~t~In Spanish: Bunch of pussies!
+109084	Let's finish this fucker off already, man!
+109085	On me! C'mon!
+109086	My dick.
+109087	Oye! Come back, what- what about the deal?
+109088	This isn't gonna make it.
+109089	Fuck, that was dumb.
+109090	~t~In Spanish: Let me speak.
+109091	What are we gonna do about these cops, Jay?
+109092	they fucking said yes!
+109093	Yago! Fuck!
+109094	You're outta your fuckin' mind, Yago.
+109095	Why the hell would you do that, bro?
+109096	~sl:0:0.66~~tone~ [laughs] ~tone~~sl:0:1.26~Oh, I know.~sl:0.47~Just make sure you're heading towards the flea market.
+109097	It's all gonna be different now, though. Now I'm a part of this.
+109098	Come back tomorrow, please.
+109099	Jason. I'm a cop.
+109100	What? Who?
+109101	Wassup bro?
+109102	I waited for you to let it rip.
+109103	I can't let you go down for this, man.~n~~m~What?
+109104	Not getting there in this.
+109105	Slow the fuck down!
+109106	~t~In Spanish: Shit! Don't bail on me now, come on!
+109107	'Bout time we put you down, Yago!
+109108	This is Jason. He's teachin' me some driving stuff.
+109109	Yago, we're gonna drink your blood, bitch!
+109110	Jay, I think the cops are on us, bro.
+109111	so I was gonna run in the back and make me a sandwich.
+109112	Yeah, but, you sure that's cool? Doesn't really sound like a plus-one type deal.
+109113	Now it's really like a movie, bro!
+109114	You lookin' for somebody?
+109115	Hold on, let me fuckin'...
+109116	No, Jason! What the fuck?
+109117	I'm happy for you.
+109118	~t~In Spanish: I want the gringo!
+109119	Now we got the fuckin' cops chasing us, man!
+109120	~t~In Spanish: Bro, what are you doing? Just park.
+109121	~sl:0:1.12~Fuck!~sl:0.35~No...
+109122	~t~In Spanish: Idiots.
+109123	~t~In Spanish: Come on, bro, you can't get cold feet now.
+109124	Yo Jay, where you goin'?
+109125	Alright. Ready to go?
+109126	What? You wanna say something?
+109127	Ey, Yago.
+109128	It's fuckin' over!
+109129	Hey, look, I'm just trying to-
+109130	~t~In Spanish: Hey, stupid. Don't be wandering off.
+109131	No-no- no. We changed our minds.
+109132	~t~In Spanish: Who's this guy?
+109133	Finally gonna start smokin' you fuckers.
+109134	that's the only reason we're doing this.
+109135	~t~In Spanish: Bro, you're gonna trash the car!
+109136	Fuckin' Yago...
+109137	Stop this, now!
+109138	Saw you at the race the other night. Hmm.
+109139	Just park bro, let's get in there.
+109140	Fuck it, I'll grab the bag! Just cover me!
+109141	Listen Jason, I gotta tell you something.
+109142	Nah, asere, it's cool. They know you from the races.
+109143	Holy shit... Yago!
+109144	They're right over there, bro, come on.
+109145	C'mon, keep up, Jason!
+109146	The fuck you doing here, man?
+109147	Uh huh. Okay.
+109148	~tone~ [pained breaths] ~tone~I was supposed to bust you, and everyone in there.
+109149	Like, maybe if I got some love in that house, I wouldn't have taken such a wrong turn.
+109150	~t~In Spanish: Look who's here.
+109151	Stay with me, Jay!
+109152	Of course you came with Yago.
+109153	Who's laughin' now, Manny?
+109154	Nah, you've been putting in the work. Sometimes that's all people need to see.
+109155	Okay then. Bro... Woo! This shit feels like a movie.
+109156	I wouldn't say no to that.
+109157	~t~In Spanish: Dude. Over here.
+109158	I'll explain later, bro. Right now, we just gotta get the fuck out of here.
+109159	Just let me do the talking.
+109160	~t~In Spanish: Fuck no! Fuck!
+109161	Who you here with, man?
+109162	Didn't know this was a fuckin' party.
+109163	~t~In Spanish: Bro, what are you doin'? We're over here.
+109164	But these assholes don't give a shit about each other.
+109165	The fuck do we do now?
+109166	Cool, won't hold back then.
+109167	~t~In Spanish: Fuck. This thing's busted, bro.
+109168	Just be cool. We're good here.
+109169	~t~In Spanish: You just help me look legit, you know?
+109170	Go park by those guys.
+109171	You're gonna fuckin' die in here!
+109172	~t~In Spanish: It's on, gang!
+109173	'cause they were fucking dicks...
+109174	Jason! I'm here!
+109175	They're bringing me in on this big coke deal and everything. Finally, man.
+109176	~t~In Spanish: Hey.
+109177	We all loved your brothers,
+109178	The cops are gonna be on their way, Jay! We gotta go!
+109179	We can't even drive this now, man!
+109180	You just be there, lookin' tough. That's all I need.
+109181	~t~In Spanish: Nah dude, fuck off.

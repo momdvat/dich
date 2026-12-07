@@ -1,0 +1,360 @@
+# GTA6 VIET HOA | phan story_p0037 | 350 dong | id 13179-13536
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0037_ban_dich.tsv
+# --- nhom 0x6357c27dcf27e83f ---
+13179	It's too late, Right Wing. He's made his announcement,
+13180	Oh, from behind? Don't mind if I do.
+13181	No. Americas about guns, and lots of them!
+13182	God, look away, son. It ain't natural!
+13183	America!
+13184	What in the? Not sure why it's doin' that.~n~~m~Gay. Gay. Gay. Gay.
+13185	Like when you whistle through the wheat fields?
+13186	You're goddamn right I am!
+13187	Back soon, kids. If I survive...
+13188	You, Sir. What gives? Have you forgotten the touch of a woman?
+13189	Rudo with me, Greg.
+13190	Confounded Gaydar!
+13191	Almost too festive.
+13192	Why look kids, it's my sidekick, Great Uncle Sam!
+13193	Oh!~n~~m~Flamer! I knew it!
+13194	What's happening? I can't see?
+13195	I don't know how baseball works for the gays,
+13196	Something's different with him, Mr. President.
+# --- nhom 0x33275aa08e92f0da ---
+13197	What the fuck are you doing? Drive forward.
+13198	Yeah. Just my luck...
+13199	Ah! What the fuck? My leg!
+13200	~sl:1.15:1~Thanks for the ride.
+13201	Okay... forget the red light. That'll do.
+13202	Do I look like a fucking tourist? Go the right way.
+13203	No music.
+13204	Drive faster.
+13205	I need you to stay calm and drive.
+13206	Goddammit. Now I need a new car... and a new driver.
+13207	~sl:0:1.06~Who the fuck are you?
+13208	Don't think too hard about it. Pick a red light and run it. Now.
+13209	Okay, here we are. Pull into that alley up ahead.
+13210	I'm sure you were.
+13211	Hmm. Okay. You know your way around.
+13212	~sl:0:1.09~Here's the situation.~sl:0.09:3.87~This car is on every traffic cam for the last five miles,~sl:0.17~with your face front and center.
+13213	Okay. There we go. Wasn't too hard now, was it?
+13214	It's Jason.
+13215	Ah-uh-uh. None of that.
+13216	Okay. I don't have time for this.
+13217	Okay. Pull in there.
+13218	Goddammit! Agh, fuck!
+13219	~sl:0:1.31~Wh-what- who the hell-?
+13220	Ignore it.
+13221	Damn, I was hoping they shot you.
+13222	I said go back!
+13223	Was hoping one of those shots was for you.
+13224	No witnesses, Lucia.
+13225	Get what you came for?
+13226	Sounds about right. Just my luck.
+13227	Stay calm. And drive.
+13228	Hello-
+13229	Just focus on the road.
+13230	I am not playing around. Drive.
+13231	I said... drive faster.
+13232	You picked the wrong fucking car.
+13233	Hey, look... chill out.
+13234	Ah, what the fuck?
+13235	And who the hell are you?
+13236	~sl:0:1.2~Ah, who are you?~sl:1.09~Okay... okay...
+13237	~sl:0:4.88~Oh... wow. That was a waste of time.
+13238	~sl:0:1.6~Yo, homie...
+13239	So what? No small talk? Gonna be a long drive...
+13240	Hey. You keep honking and you will die.
+13241	Okay, chill...
+13242	Okay... now give me the bag!
+13243	Why'd you have to pick my fucking car?
+13244	~sl:0:3.66~Okay, Jason. Harborside Park. Vice Beach.~sl:0.1~It's by the park, let's go.
+13246	Ignorance is bliss, Jason. Don't worry about it.
+13247	Okay, I want you to speed through a red light.
+13248	I told you to ignore it.
+13249	Stay calm. And drive...
+13250	Not likely.
+13251	You should have drove away, Lucia!
+13252	You get what you needed?
+13253	Understood?
+13254	What did I say?
+13255	~sl:0:2.68~Lucia. I need to borrow you for a bit.~sl:0.28~Don't worry, this won't take long. You seem like a good listener.
+13256	Good girl... What's your name?
+13257	Take it easy, okay? I meant to decline it.
+13258	Huh. Whoa, what the-?
+13259	Hey, what the fu-?
+13260	~sl:0:4.85~Okay, Lucia... Harborside Park. Vice Beach.~sl:0.32~It's by the park, let's go.
+13261	Look at that. You finally did it.
+13262	Hey, Jason?
+13263	I better get a big fucking tip.
+13264	 I won't tell you again!
+13265	~sl:0:1.54~You really think I'm fucking around?~sl:0.59~I don't think you do. Get moving.
+13266	Aww, fuck!
+13267	How do you think you're gonna do without a gun to my head?
+13268	Hey, hey, hey. Don't be stupid. We're not done yet.
+13269	I declined it.
+13270	Put the phone away.
+13271	It was an accident. Meant to decline.
+13272	Lose the cops or I kill you.
+13273	Next one's in your head. Drive.
+13274	Stay calm and drive.
+13275	Hey, take it easy, man...
+13276	Out of the way or die. Your choice.
+13277	Any red light. Let's go.
+13278	~sl:0:2.3~Now, in a couple minutes,~sl:0.63:1.73~there's gonna be a whole lot of cops here.~sl:0.9~And it won't be for a traffic violation.
+13279	Alright, Jason. Have it your way.
+13280	~sl:0:2.69~Listen to me. You have two options.~sl:0.36~Run a red light or get shot in the back of the head. It's your choice.
+13281	~tone~ [laughs] ~tone~Good one.
+13282	Hey, Lucia?
+13283	So, what? I drop you off and we're good?
+13284	Shut the fuck up. Drive.
+13285	~sl:0:1.3~Wh-what- who the hell-?
+13286	Hey, look, let's just chill out for a sec...
+13287	No more talking. Shut the fuck up.
+13288	Stop the car. Kill the engine.
+13289	~sl:0:1.05~Fuck, fuck, fuck!
+13290	I just did. No witnesses, Jason.
+13291	So... what? We're supposed to just sit here in silence until we get there?
+13292	Almost there. Take a left up ahead.
+13293	~sl:0:3.22~Oh, no, no, no. You listen to me and we're good.~sl:0.48~You drive when I say drive, you stop when I say stop.
+13294	Keep this speed.
+13295	This is why I told you to stay calm. You better hope it still drives.
+13296	Just your luck, Jason.
+13297	~sl:0:1~Good.~sl:0.19~It was going to be awkward to kill you with them after us.
+13298	You should have drove away, Jason!
+13299	Just your luck, Lucia.
+13300	Hey, man. Take it easy.
+13301	Okay. Good. Now I want you to pick up the pace.
+13302	You keep this shit up, I find a new driver.
+13303	Yeah... I'll take the bag.
+13304	~tone~ [sigh] ~tone~I better get a fuckin' five star review.
+13305	Now I have to kill you.
+13306	Wanna see how you do without a gun to my head?
+13307	No, no, no, no, no, no!
+13308	You had to pick my fucking car?
+13309	~sl:0.09~Sounds like you're saying I should get out of here...
+13310	Ah! Son of a bitch...
+13311	~sl:0:3.56~No, no, no, no. You listen to me and we're good.~sl:0.42~You drive when I say drive, you stop when I say stop.
+13312	No you won't.
+13313	So, uh... this like a hobby of yours, or?
+13314	Have it your way, Lucia.
+13315	C'mon! C'mon! Fuck!
+13316	Ow, shit!
+13317	So... we good when we get there, or what?
+13318	Wrong fucking car, man.
+13319	~sl:1.43~So sounds like you're saying I should get out of here...
+13320	~sl:0.98:1~Thanks for the ride.
+13321	Agh! Fuck, my leg!
+13322	Cops. Just be cool. You and I both know they're idiots...
+13323	Lucia. What you don't know can't hurt you.
+13324	~sl:0:1.69~~tone~ [sigh] ~tone~Trust me,~sl:0.38~you're not gonna live to see I wasn't joking...
+13325	Make a right up ahead and we're there.
+13326	Can we take this seriously now?
+13327	Keep this speed and blow through a red light.
+13328	You passed it, genius. Go back.
+13329	So, uh... you do this kind of thing often?
+13330	Good boy... What's your name?
+13331	~sl:0:3.11~Jason. I need to borrow you for a bit.~sl:0.33~Don't worry, this won't take long. You seem like a good listener.
+13332	~sl:0:1.84~Listen to me very carefully.~sl:0.57~One more fuck up and I will kill you. No further warnings.
+13333	Tick tock, the cops are coming.
+13334	~sl:1.51~So sounds like you're saying I should get out of here...
+# --- nhom 0x1cd9eb82d106773b ---
+13335	Mmm, I just love a space where the energy is violently sex positive
+13336	You've overstayed your welcome by around twenty years!
+13337	Ooh, Officer Lucky, I've been so bad...
+13338	Oh my god, I'm horny. Start already!
+13339	Mm-hmm!
+13340	Yas boys, yas!
+13341	Do better!
+13342	Lucky, is that a night stick or are you just happy to see me?
+13343	Encore! Encore!
+13344	Oh honey, no...
+13345	Yes! The new boy has moves!
+13346	Giddy-up, stud!
+13347	Frankie, baby!
+13348	Get off the stage!
+13349	C'mon now, don't be shy!
+13350	Yes, Frankie!
+13351	Lucky! Is that thing standard issue?
+13352	Woof woof!
+13353	Please, honey.
+13354	Ooh fresh meat!
+13355	Absolutely!
+13356	They're building suspense.... I quiver with anticipation.
+13357	This is a safe space! Show me some ass!
+13358	Yes, darling!
+13359	Ahh, one more! Please?
+13360	How long does it take to oil up some pecs?
+13361	Arf-arf!
+13362	Ooh, Mario! Ravage me!
+13363	Wreck me, stud!
+13364	Woo! Go off, king!
+13365	Strip, honey! Let's see it!
+13366	Mario, honey! Looking good, baby!
+13367	No one wants to see that!
+13368	Ugh, yes.
+13369	Share the love!
+13370	Martin, darling! Cute as ever.
+13371	Throw in the towel, old man!
+13372	Cowboy? More like Horseboy! Look at that thing!
+13373	In my opinion, ladies, this genuinely counts as therapy.
+13374	You pump that thing, or is that all natural?
+13375	Yes Lucky, you better work!
+# --- nhom 0x2b672e987dfc437d ---
+13376	What you bothering me for?
+13377	Lord...
+13378	Better stop that shit!
+13379	Better leave me alone...
+13380	God!
+13381	Mmhmm, thank you.
+13382	Kiss my ass.
+13383	Listen, you ain't fear nobody, you understand?
+13384	Ain't this a bitch.
+13385	Mm-mm, you too close for me.
+13386	I don't know what the fuck going on.
+13387	Need to take my ass to the house.
+13388	You- You done?
+13390	Now you sorry?
+13391	You gone and lost yo' mind
+13392	Uh, uh! Excuse me?
+13393	The hell's wrong with you?
+13394	Uh, uh...
+13395	Hm, you wanna bother an old lady like me?
+# --- nhom 0x2f899cddd919fbcf ---
+13396	♪ Look at them boys 'bout to reach the finish line! ♪
+13397	♪ Grind it out! Make some noise! ♪
+13398	♪ Down in the pit, where they're torquin' those nuts, ♪
+13399	♪ Sweatin' real good, lovin' them boys! ♪
+13400	♪ Crankin' that shaft, gettin' lubed up. ♪
+13401	♪ Good ole boys, goin' down South, ♪
+13402	♪ Gellhorn Racetrack, the engines are loud. ♪
+13403	♪ Gellhorn Racetrack! ♪
+13404	♪ Gellhorn Racetrack! Comin' hard and kickin' ass! ♪
+13405	♪ Takin' every inch, comin' from behind, ♪
+# --- nhom 0xd9c282088b10dfd4 ---
+13406	Wyman!
+13407	Car like that gonna get you into trouble.
+13408	What the f-?
+13409	Timing light one more time.
+13410	Feel it in my dawgs!
+13411	Hey, Wyman!
+13412	Thanks, Wyman.
+13413	Wyman?
+13414	Sounds like a monster.
+13415	Woo! This thing ain't a car! It's a missile!
+13416	Well, I'm gonna go back to it.
+13417	Love that fuckin' smell!
+13418	Thanks, bro.
+13419	Tappin' throttle.
+13420	Hell yeah, I did! Shit.
+13421	She even smells like a new car!
+13422	You hear that damn thing?
+13423	That's 'cause she is! Aren't ya, baby?
+13424	Seventeen hundred horses!
+13425	Don't get too excited on me now!
+13427	Yeah, she's good.
+13428	Just makin' sure.
+# --- nhom 0xcd9e2359af12b623 ---
+13429	I... I won't... I won't!
+13430	I'll be the bigger person here, I'm done.
+13431	Ugh! You singlehandedly make this whole state look bad!
+13432	No, you know what? F you! Yeah, I said it!
+13433	Wait, me? Hello?
+13434	No, not you again! Leave me alone!
+13436	You guys, what's uh... what's going on?
+13437	Okay that's it, screw you, I'm leaving!
+13438	Oh God I, uh... wow...
+13439	I swear, no one respects personal space here.
+13440	Somebody call me an ambulance, I need help!
+13441	Yeah, y-yeah! A-Anything you want!
+13442	I really don't want to do this, but I will!
+13443	No, no God, no!
+13444	What do you want? Just please don't hurt me.
+13445	What the friggin' heck was that?
+13446	Please, please, don't do this!
+13447	Just... just leave me alone!
+13449	Crazy locals, screw you!
+13450	Hey, hey! You can't touch me!
+13451	Oh jeez...
+13452	Glad I could help.
+13453	Oh, look who's back. Hi again.
+13454	Self-defense!
+13455	I'm sorry, what was that?
+13456	No, you know what, I'm not going to die on vacation, I'm done...
+13457	You're back? Not again...
+13458	Hey, hey! Stop that!
+13459	Oh yeah... thanks.
+13460	You know what? Not worth it!
+13461	Ugh, jeez...
+13462	Please stop following me...
+13463	Uh... heh... must've been a mistake. Right?
+13464	Couldn't agree more.
+13465	Are you on drugs, what the hell?
+13466	I'll call the cops! I've done it before, I'll do it again.
+13467	F you, loser!
+13468	Jesus Christ...
+13469	Oh, very nice! Anything else you want to share?
+13470	God, the people here...
+13471	Thanks a bunch.
+13472	Look... I-I don't want any part of this, okay?
+13473	Can you F off?
+13474	Step back, okay?
+13475	What the heck?
+13476	~sl:0:0.84~Oh...~sl:1.87:1.28~Oh gosh...~sl:1.79~Phew!
+13477	Argh, shit! Stop, please stop!
+13478	Oh sure, real mature...
+13479	Hm, anyway...
+13480	Whoa, whoa. Come on now.
+13481	We've got a tour to catch, so uh... let's go.
+13482	Yeah, walk away!
+13483	Police? Please send someone right away, I'm being harassed!
+13484	Am I seeing things, what is that?
+13485	Alrighty well, adios!
+13486	Oh my fucking, sh- Oh God!
+13488	Darn it!
+13489	Why the hell are you doing this?
+13490	Fine. I'm not going to let you ruin my vacation, I'm leaving.
+13491	Oh crap, hey! Hey, hey, hey!
+13492	Ah! Ah!
+13493	Yes? Is there a problem here?
+13494	Ah! God!
+13495	Seriously, get off!
+13496	Yeah... I think we're gonna need a cop down here pronto.
+13498	Oh God, get me out of here!
+13499	I just can't right now.
+13500	Please, can you stop?
+13501	Oh, um, okay.
+13502	You're going to regret this! I mean it!
+13503	Please, I-I-I'm begging you, don't do this!
+13504	You know what? I came here to enjoy myself, not deal with crap like this. I'm leaving!
+13505	What the... who are you?
+13506	Sorry, do you need something?
+13507	Hey, you can't be here! Get out!
+13508	Oh God, oh God...
+13509	Um, actually I'm kinda busy...
+13510	Okay, fine. Fine! I have better things to do!
+13511	I mean it, you need to go!
+13512	Pff, wha?
+13513	Just let me be, please!
+13514	Oh God... I got shot... I got shot!
+13515	I will not let this ruin my vacation.
+13516	Stop. Following. Me.
+13517	When the cops get here, you're screwed!
+13518	What are you doing? Stop!
+13519	Oh... Jesus, what?
+13520	Would you just F the hell off already?
+13521	Dang, I thought I lost you... can you please stop following me?
+13522	Oh, sorry.
+13523	I mean it, don't touch me!
+13524	Nope! Nope, let's go!
+13525	Um, pardon me?
+13526	No worries at all.
+13527	I need you to leave me the F alone!
+13528	Alright, where was I?
+13529	Hey, you're in the way!
+13530	Well... take care.
+13531	Jeez, is everyone down here this weird?
+13532	Okay, yeah.
+13534	You shouldn't be here, please just leave!
+13535	Jeez, the amount of crazies down here...
+13536	Let's calm down, okay?

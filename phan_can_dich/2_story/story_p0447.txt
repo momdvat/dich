@@ -1,0 +1,310 @@
+# GTA6 VIET HOA | phan story_p0447 | 305 dong | id 143111-143415
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 305 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0447_ban_dich.tsv
+# --- nhom 0x44f0316f88c6113c ---
+143111	Brian wants his rent, right? How bad you want it, huh?
+143112	You better leave before you catch these peace lovin' hands!
+143113	The rent. Now.
+143114	That wasn't so hard, was it? Now for the second part: fuck off.
+143115	~sl:0:7.01~Oh, right, I forgot this was a Donnie job. The code is 7700.
+143116	~sl:0:1.23~I-I don't have the rent!~sl:0:2.87~Just-just take the acid... it's in the backroom...~sl:0~the code is... 0420, ugh...
+143117	Go tell your King this village is free!
+143118	~sl:0:1.29~Yeah, I do!~sl:0.7~Do something about it!
+143119	Look, just think about it. Does Brian really need the money? Forget him.
+143120	~sl:0:2.2~Oh, ohh... Brian wants his rent!~sl:0.22~Okay, well, what about me? What about what I want?
+143121	Well, he didn't have the rent. Got some acid, though. That gonna cover your cut?
+143122	What's behind this door?
+143123	Stop it, man. That's not the way this works.
+143124	Okay, talk soon.
+143125	We use an honor system, bro, what'd you expect? This is a low trust society!
+143126	~sl:0:2.74~Tsk... this is freakin' bull dookie, bro.~sl:0~Tell Brian he's gotta find some other suckers, we're done.
+143127	Yeah, that's right! Run!
+143128	No way, José! You and Brian can get fucked!
+143129	Like, right now? What about...
+143130	Wait, wait! Take it easy!
+143131	Bah! Get some!
+143132	Oh, great hiding spot.
+143133	Come on. Come get the rent.
+143134	Not gonna cover it...
+143135	Nothing. Cleaning stuff.
+143136	Whoa, wait, I was just kidding!
+143137	Brian wants you to settle up and get the fuck out.
+143138	Brian. Listen man, I lost the bag.
+143139	I'm sorry, are you an employee? You're not? Then back up!
+143140	Yeah. Don't have it, dude.
+143141	You really gonna do all this for a little bit of rent money?
+143142	It's two, two, three, go fuck yourself.
+143143	Pfft! I'll turn you upside down!
+143144	~tone~ [laughs] ~tone~I'll turn you upside down!
+143145	What's wrong? You scared, land-leech?
+143146	~sl:0:1.15~Yeah. Boutique...~sl:0.25:3.75~ask those dorks how many windchimes they sold since they moved in there.~sl:0.1~It's an acid lab.
+143147	~sl:0.68~Ahh, no!
+143148	What the helly?
+143149	Hey! What do you think you're doing?
+143150	~sl:1.04:1.46~The code...~sl:0.1~The code is 0420!
+143151	Okay, just relax, we have inventory! It's all in the back room!
+143152	~sl:0:2.73~Everyone must love when you show up...~sl:0.47~Fucking minion.
+143153	Alright. Gimme Brian's rent or I kick your ass and turn this place upside down.
+143154	You better have. Get lost.
+143155	Just go back! You can take everything!
+143156	Whoa, wait, take it easy!
+143157	Ah, no!
+143158	~sl:0:3.15~I actually can't get over how much you suck, dude.~sl:0~Like, imagine being tight with fuckin' Brian? That's wild...
+143159	Okay, so how you want me to play this?
+143160	Come on, man. That's it?
+143161	Don't die on this hill, man.
+143162	~sl:0:1.43~~tone~ [sighs] ~tone~I don't know, dude.~sl:0:2.37~I didn't make any money this month, or...~sl:0.18~someone stole it from me. Make it up.
+143163	Everything okay, Jason?
+143164	Tell me how to open that fuckin' door.
+143165	Whoa! What the hells, man...
+143166	~sl:0:0.94~It better not.~sl:0.24:2.53~Now, if you do happen to find any more "product",~sl:0:1.66~go ahead and leave it in my lockup.~sl:0.23~I'll see about us getting paid.
+143167	~sl:0:3.02~Rent's just a bullshit social construct anyways, my guy.~sl:0~Point is, fuck Brian. He ain't puttin' in the work like moi.
+143168	You forgetting something, moron?
+143169	~sl:1.32~Let's do this the easy way, bro. Just give me Brian's rent and I'm gone.
+143170	~sl:0:2.46~Well, he didn't have enough cash for his rent, but...~sl:0.42~I got some acid, though. Will that cover your cut?
+143171	Playtime's over, moron. Settle up.
+143172	Hm... Gotta be the lab.
+143173	'Scuse me. I'm looking for the Moonstone Boutique.
+143174	Can have this one when I'm done... It's kinda shitty. I'll give you a deal.
+143175	Oh, right, forgot this was a Donnie job. The code is 7700.
+143176	Brian wants his rent.
+143177	Last chance! Then we dance!
+143178	Hey, how ya doin'? Brian sent me over here for the rent.
+143179	Yeah, that'll do it for now. Just drop the bag in my lockup and I'll swing by later to see if we're square.
+143180	Code's 0420, huh? Fuckin' idiots.
+143181	Nothing?
+143182	Drop it, leech. We use an honor system around here!
+143183	Hey, so I'm at that boutique.
+143184	Hey, stop looking at that!
+143185	Hm, need the code...
+143186	~sl:0.79:1.44~It'll do for now.~sl:0.32:3.79~I got a lockup next door to the Isla Tropical Private club.~sl:0.22:2.88~Head inside, put whatever you got in the strong box,~sl:0:2.74~I'll swing by later to see if we're square.
+143187	What's behind the door?
+143188	Good. Now, let's talk. You really think Brian gives a shit about you, man? Come on, you're smart.
+143189	I'm gonna be honest, man! Your energy is not matching my energy!
+143190	Okay, ready and... Bail!
+143191	Ah, stop, your hands are rough!
+143192	Brian wants his rent. Settle up get the fuck out.
+143193	Nothing for you, leech! We use an honor system around here!
+143194	Come on. Where's your class solidarity, hombre?
+143195	Lost it, huh? Have I got Donnie on the job again?
+143196	How... how about we just... try and avoid this karmic disaster, dude.
+143197	~sl:0:1.46~Stop, stop, okay!~sl:1.62:2.85~I don't have the rent. Just- just take the acid.~sl:0.04~It's in the backroom. The code is 0420... Ugh...
+143198	Fuck you, you corporate asshole!
+143199	Last chance. Gimme Brian's rent or I kick your ass and turn this place upside down.
+143200	~sl:0:1~Okay...~sl:0.57~Why?
+143201	Hey, he didn't have the rent. Had some acid, though.
+143202	Hope Brian's cool with acid instead of rent.
+143203	Place uses an honor system bro, and we're in a low trust society. What'd you expect?
+143204	That's it. Go tell your King the Flower Village is free!
+143205	Hang on, bro, just listen... Brian doesn't care about you... I do.
+143206	~sl:0:3.27~Listen, assholes. Flower Village is a peaceful place.~sl:0:4.13~If Brian thinks he can send you here to bully me, then he doesn't deserve it.~sl:0.16~You can both get fucked.
+143207	For Flower Village!
+143208	Chill out, man! Leave me alone!
+143209	You need this kind of lock for cleaning stuff? I don't think so. What's the code?
+143210	~sl:0:1.43~However you like.~sl:0:2.89~I want my cut and I want 'em out of there.~sl:0.3~I covered 'em for long enough.
+143211	Can I help you find something? A painted shell, perhaps?
+143212	That wasn't so hard, was it?
+143213	Yeah, he owes a lot of people.
+143214	~sl:0:1.69~Okay, okay, okay! Okay.~sl:0:2.99~I-I-it's 0420, man.~sl:0~It's my acid. It's good shit. That should cover the rent.
+143215	Get on my frequency, brother! Please!
+# --- nhom 0x92075e8201bc7281 ---
+143216	Nothing to see here. On your way.
+143217	Put the phone down and listen.
+143218	Oh I get it. You're the one that gets the coffee.
+143219	Let me make it up to you. Can I buy you a drink?
+143220	Fucking Taylor...
+143221	Now that's how it's done!
+143222	Shoot him, shoot him! Don't shoot me!
+143223	You think I can turn this off?
+143224	They're gonna think I hired you or something!
+143225	Okay, let's move on...
+143226	You! Stay right there! You were just accessory to a crime!
+143227	Better go handle that, handsome.
+143228	You got a great voice.
+143229	Shit! He's just fucking gone!
+143230	It wasn't me! I was kidnapped!
+143231	Okay... No!
+143232	Damn, I shoulda done that shit!
+143233	Shit! Oh, fuck. Oh, we're so fucked.
+143234	Think you're funny? Get the vehicle out of here now.
+143235	Another fuckin' Tuesday...
+143236	Hope you can handle her, officer!
+143237	Ohh my God, what is actually happening...
+143238	Bet you feel like the big man tonight, huh?
+143239	Let's just take your car, come on!
+143240	Yes, yes, ow! You're welcome.
+143241	Stop I'm gonna shoot!
+143242	What did I do? Am I being kidnapped?
+143243	Oo-wee! Now that's a nose test!
+143244	Call it in! Get his car towed! We can't lose him!
+143245	Put. The camera. Down.
+143246	Please! I'm really a good person, I swear!
+143247	Girl, you got this! Just... ahh who am I kidding...
+143248	Okay, uh, no problem... You got the car, right?
+143249	Sorry, didn't mean to interrupt this scientific test.
+143250	Great work. You think they'll give you a medal or something?
+143251	Think he's gonna be a while... might wanna pick up some coffee.
+143252	Bitch are you serious? That's my car!
+143253	Officer, one thing about me... I don't do rain.
+143254	Who fucking knows? Let's wrap this up.
+143255	Don't move, don't move!
+143256	right now and it's, like, actually affecting my body, so if you could just step off and, like...
+143257	Test was kind of a formality, huh?
+143258	Um, you should go to therapy!
+143259	Yeah, yeah. You wanna come too?
+143260	Sir, I didn't say anything about your penis, I just need to test your sobriety.
+143261	Just give me your number and my dad will send you some money.
+143262	Yeah, well... a guy like that is gonna get caught real soon, okay?
+143263	Damn, if you need help call nine one one. We're busy here.
+143264	Boom boom! Trot-trot, here come the cavalry! Make these coppers work, bro! I'm out!
+143265	You sure can pick 'em, officer...
+143266	So was that standard procedure, officer?
+143267	Hey, don't talk to him. Move away.
+143268	Shit, the fuck you been into?
+143269	Bro, why you fucking with my shit?
+143270	E-er... Go ahead.
+143271	Out of the car out of the car!
+143272	Alright, I think I've seen enough.
+143273	Oh fuck! Stay right fucking there!
+143274	Please put your hands behind your back.
+143275	I got the handcuffs off! Go, go, go!
+143276	Bro, you are fucked.
+143277	What the fuck was he on?
+143278	Quelle surprise, now is there anything else I can do for you, officer?
+143279	Um, police? Are you gonna do something about this psycho?
+143280	Stay where you are, let me see your fucking hands right now!
+143281	L-look I don't do this, but, uh... What are you doing right now?
+143282	Shit! Let's go! Let's go!
+143283	Hey... not bad!
+143284	Dude chill, I'm just kiddin' around.
+143285	What do you think you're doing? Back up.
+143286	You're not- what are you doing...
+143287	Yeah, or how about we book you too, huh?
+143288	You can step back now, we got him.
+143289	I'm just... supporting my partner.
+143290	Love at first sight, huh?
+143291	You can still get him, officer!
+143292	Thanks. You're really cool... but I don't carry cash, so...
+143293	Fuck... Vasquez... what a fucking mess...
+143294	You should come see my show!
+143295	Yeah, like that! Batteries up your ass, motherfucker, bleep, bloopity-bleep, bloop.
+143296	One-two-three four-five-six-seven-eight-nine-ten.
+143297	Oh, girl, you're going to jail.
+143298	Stop that! Test in-progress here!
+143299	Give her another shot!
+143300	Shoot her, shoot her! Don't shoot me!
+143301	No, no, not your head. Okay?
+143302	That's it. How the fuck did this go so bad?
+143303	Yeah... Alright, feet together, hands down by your sides. I'm gonna have you balance on one leg for me.
+143304	This what they teach at the academy these days?
+143305	I can't go back! I'll be even more trouble now!
+143306	Oh my God, I'm gonna get in so much trouble for this!
+143307	He's crazy, just shoot him!
+143308	~tone~ [laughs] ~tone~You are so cute.
+143309	Guess you got the shitty end of the stick tonight, huh?
+143310	You're... s-singing...
+143311	Ooh, that was embarrassing.
+143312	whole thing is, like, I actually can't concentrate...
+143313	Ooh, honey, you really gotta work on your form.
+143314	Goddamn, it's over.
+143315	What the fuck is going on? You get out of there, too!
+143316	Are you saving me? Oh my God, yes! You rock!
+143317	Trying to give you a chance here, sir. Stand on one leg for me.
+143318	Holy shit, the cruiser! Don't fucking move!
+143319	Hey, doesn't he match the description they just put out?
+143320	Don't worry, daddy'll get you out before you know it.
+143321	Sir, I will arrest you if you do not follow instructions.
+143322	I didn't kill anyone, I swear!
+143323	Fuck. I guess call it in. Someone's gonna ID that freak.
+143324	Oof. So forceful. Okay.
+143325	Had just about enough of you idiots.
+143326	Nah, nah, nah! I ain't tryin' to catch no fade!
+143327	Holy shit... Wow... That was just...
+143328	Taylor! Shit!
+143329	Wait, argh! What's happening?
+143330	Yeah, yeah, yeah, very cute.
+143331	Sir. I need you to take this seriously, or you are going to jail.
+143332	Keep talking and we'll test you too.
+143333	Yeah, that's how it starts, then you like, “I gotta test your dick's sobriety.”.
+143334	Why the fuck you up in my ride, bro?
+143335	Just doin' our job. Have a good night.
+143336	Go on, run. It'll be hilarious.
+143337	Alright, ma'am, one more test. Okay?
+143338	You passed.
+143339	Argh, too tight, too tight, bruh! Loosen 'em up, I got more moves for ya!
+143340	Alright, switch legs. Slow down.
+143341	Oh shit. Don't move!
+143342	Open this goddamn door!
+143343	Shit, girl, you talk like a robot! Beep, boop, comply!
+143344	Wee-woo wee-woo! My narc-mobile now, pig!
+143345	You gonna tip her, officer?
+143346	"A" for effort, guys...
+143347	I'm about to arrest you for interfering.
+143348	Back off. I'm not telling you again.
+143349	Perks of the job, right, officer?
+143350	Ahh come on, she almost had it!
+143351	Oh yeah, bam!
+143352	No one ever passes these, do they?
+143353	One... two... three... four... five... six-
+143354	Hey, we're doing this by the book. Now stay out of it.
+143355	Lift a leg of your choice, point your toe, and then count out loud until I tell you to stop.
+143356	What about that guy, hmm? I can smell him from here.
+143357	Shotgun not doing the paperwork.
+143358	Yes actually, there is...
+143359	Well, uh, I had planned on going drinking, but this kind of killed the mood.
+143360	Oh, shit! We got a copper dropper! Fuck!
+143361	Ah, yeah... uh. We should probably keep going...
+143362	That might be as sober as that guy gets.
+143363	Count out loud when you do it. Go ahead.
+143364	Wait, why are you going back?
+143365	Huh, I feel like we have. My daddy takes me to a lot of police charity events and stuff, so maybe...
+143366	And who's paying for that, sweetie?
+143367	Holy shit! What the hell is wrong with you?
+143368	You need to comply with my instructions, sir.
+143369	Rain couldn't wait five minutes?
+143370	Watch and learn, bitch.
+143371	Let me out! I'll pay you or whatever!
+143372	Goddamn it, he's gone.
+143373	Oh, what-?
+143374	~sl:1.7~Okay...
+143375	Hey, solid effort.
+143376	Not gonna lie, she's kinda cute...
+143377	It's cool, we know they're gonna let you keep your job even after you fuck it up so bad.
+143378	What... you get demoted from fucking traffic cop?
+143379	Hey! Hey! Drop that evidence!
+143380	One, two, three, four, five, six, seven, eight, nine, ten.
+143381	Alright. Mhm. Okay. Got it.
+143382	All under control, right, bro?
+143383	Hey. You're looking for trouble here.
+143384	I don't wanna be in this rain either! Just follow instructions!
+143385	Trust me. Girl like this? Don't even think about it.
+143386	Bro. Don't you have bigger fish to fry?
+143387	Promise?
+143388	Yeah, yeah. Nothing to see here.
+143389	I won't tell anyone what you did I promise!
+143390	You always his wingman?
+143391	Nah! I got this! Coppers ain't got shit!
+143392	Fuck! You just killed my whole shit, bro!
+143393	Uh... yup. All standard procedure.
+143394	What the fuck? You gotta get out, too!
+143395	I'd worry about yourself right now.
+143396	Put your arms down, and put your legs together.
+143397	Good luck dancing your way out of this one!
+143398	You're gonna love county. And county's gonna love you.
+143399	Oh no, officer, I'm really- I'm totally fine, like...
+143400	You got this, queen!
+143401	Don't look at me, Officer. I didn't do shit.
+143402	Yeah. I'm the priority here. That makes sense.
+143403	Classy crowd you got there, huh?
+143404	Right, arms out like this. You're gonna alternate hands and touch your nose, like this.
+143405	Okay, you can let me out now. Please?
+143406	I wanna get out, I wanna get out!
+143407	I need you to lift one leg off the ground and count, please.
+143408	Please don't be a pyscho, please don't be a pyscho, please don't be a pyscho, please don't be a pyscho.
+143409	Get him the fuck out!
+143410	Honestly, it's just like... have we met? I feel like we've met.
+143411	Look, we had that under control. But, uh... nice work.
+143412	This isn't free entertainment, okay? Let's go.
+143413	I might have to lock you up, officer.
+143414	Hey, hey, freeze!
+143415	You got this, bro?

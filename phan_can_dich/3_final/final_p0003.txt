@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0003 | 350 dong | id 205167-205517
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0003_ban_dich.tsv
+# --- nhom 0x8813c82b335a6a92 ---
+205167	Dude, what did I do to you?
+205168	We got, uh, we gotta get to a meeting. At the bar. We're late...
+205169	Look, I don't want anything more than good vibes. Comprende?
+205170	Not sayin' anything interesting, pal, okay? You can scoot.
+205171	Sorry, bud, my memory is shot. Do we know each other?
+205172	Bro, come on. I don't want to use this thing.
+205173	Uh, what can we do ya for?
+205174	Leave the dude alone, man. He's had enough.
+205175	Y'know, the old me was a real angry guy.
+205176	Sorry, bud. We got places to be.
+205177	Whoa! Not cool.
+205178	What? Just... come on!
+205179	See what I can do?
+205180	You freak! You fucking freak!
+205181	Y'all hear that?
+205182	I got no part of this, 'kay? You're the cops' problem now.
+205183	Dude, you gotta back off, okay?
+205184	Brother, you wanna cut that shit out?
+205185	Eyes off, man.
+205186	Dude! Come on. We all got a gun out here.
+205187	Hey, man, if you need surf lessons, I know a guy!
+205188	Real big of you. Real big.
+205189	Buddy, watch it!
+205190	Something's off in your cabesa, huh?
+205191	We're actually already going. So...
+205192	Yeah, go bug a tourist!
+205193	~sl:0:2.35~Nah, nah, nah, nah, I'm not playing this weird game.~sl:0.06~I got better places to be.
+205194	Hey, brother.
+205195	Dude, enough of this!
+205196	You're a real freak, dude. And not in the good way. I'm gone!
+205197	C'mon amigo, get outta the car, let's chew this thing out.
+205198	Look, we don't have to do this again, comprende?
+205199	You're 'scused.
+205200	Dude, control yourself!
+205201	Mama, you gotta cut that shit out.
+205202	Or, y'know, we can just... not do this.
+205203	What's your deal, sister?
+205204	Come on, mama.
+205205	I'll say it one more time, buddy. Back off.
+205206	Still got it, friend!
+205207	Oh, just shove it.
+205208	Whatcha gonna do?
+205209	Hey, er... don't fall! Or-or do! Could be funny.
+205210	Man, come on, I'm tryna get to the ocean.
+205211	What's happenin'?
+205212	Good choice. Good choice. Didn't wanna fight you anyway.
+205213	Buddy! Stop dicking around!
+205214	Hey, nah, fuck you!
+205215	~sl:0:3.61~How 'bout we put that down, and- and pick up a cold drink? ~sl:0.44~We can put it on my buddy's tab.
+205216	Hey, hey, hey, hey, buddy, I'm just here to party.
+205217	Nah. I'm not indulging your negativity.
+205218	Whoa! Dude, you okay?
+205219	Dude, leave us alone!
+205220	We don't want a problem, amigo.
+205221	You know what? You do you, I do I.
+205222	You do your thing. I'm just gonna go.
+205223	God... okay... I can't... you can't...
+205224	Come on man! Give me back my car!
+205225	Hey, I'm talkin' to you!
+205226	~sl:0:2.15~Look, I'm a man of the people.~sl:0.1~But I will call the cops, if you keep on with this shit.
+205227	911? Look, I know we've had our issues, but I need y'all here, now!
+205228	Get off his back!
+205229	Watch me get the cops involved. Watch!
+205230	Okay, I'm calling it. We gotta go!
+205231	I am too high for this!
+205232	Dude, I came here to avoid conflict!
+205233	Hey, let me, I got this.
+205234	Dude,  you-what? What's your malfunction, man?
+205235	C'mon guys, I need a strong fucking drink.
+205236	Hey, I'm no narc, but you should come down.
+205237	Mmm, yup.
+205238	~sl:0:3.36~What do you want? I don't got much more than good vibes, but...~sl:0.1~fuck I'll do anything.
+205239	Hey, I'm just, I'm gonna go. Not your problem anymore, comprende?
+205240	Already forgiven, already forgotten.
+205241	Find me later, 'kay?
+205242	I know, ain't I a sight?
+205243	Look man, not today.
+205244	Sorry, I got water in my ears. What?
+205245	This is crazy!
+205246	Mahalo, my dude.
+205247	Look dude, I don't want trouble, okay? Leave.
+205248	She didn't do nothin' to you!
+205249	Man, man, I'm just tryna live a good life. You get that don't you? Don't you?
+205250	Yeah, dude, can you handle it? I am way too high for this.
+205251	~sl:0:4.41~I've been through enough shit to be bossed around by miserable sacks like you.~sl:0.08~I'm gonna go live, man.
+205252	I don't think you should be driving, dude!
+205253	This place used to be so chill, dude.
+205254	Hey! I don't like raising my voice, but what are you doing?
+205255	Just give us space, okay?
+205256	Fine! Come at me, brother! Like I give a damn!
+205257	Dude, you take a tumble there?
+205258	Fine man, you wanna be an ass, be an ass!
+205259	No touchy, amigo.
+205260	Come on, man, we're all tryna co-exist here.
+205261	Dude, come on! This isn't my car!
+205262	Uh, hey- hey, buddy, what's up?
+205263	Hey, quit picking fights with ladies, pal.
+205264	How 'bout you move?
+205265	Hey! I was using that!
+205266	Oh, oh, this is bad.
+205267	Grow a pair of balls, man, damn!
+205268	Brother, you gotta cut it out.
+205269	Man, I always end up taking care of other people's shit.
+205270	Aww, hey man, fuck you!
+205271	Damn! We gotta get you help, huh?
+205272	I did it. Holy shit, I did it!
+205273	Relax, lady.
+205274	Dude, come on! This is my buddy's ride!
+205275	How's it hangin'?
+205276	I'm not engaging. I am on a higher plane.
+205277	What- what're you doing?
+205278	Learn how to drive!
+205279	Hey, pal, what do you need?
+205280	Your call, amigo! What's it gonna be?
+205281	Dude, enough. I'll take one for the team, here.
+205282	Okay, kiddo...
+205283	Dude, yes!
+205284	Ah! You coulda hit a guy!
+205285	You're testin' me, man.
+205286	~sl:0:2.04~Whoa, whoa, whoa, whoa, whoa, you don't want to do this.~sl:0.04~Okay? I'm a very important guy 'round here.
+205287	Wait, say what now?
+205288	Yeah, man, we're not looking for trouble.
+205289	Man, where am I gonna get another phone?
+205290	Look dude, I used to be just like you, okay?. You gotta relax.
+205291	Don't be an ass, man.
+205292	Seriously! You gotta move!
+205293	You're kinda freaky, huh?
+205294	Sorry, missed that. What?
+205295	Hasta never.
+205296	No, no! I got morals, man. I'm not doing that!
+205297	You got a sad fucking life!
+205298	Life is too short for this shit.
+205299	You're a fuckin' headcase, dude, I am done.
+205300	Goddammit! Go to hell!
+205301	~sl:0:4.2~Okay, okay, no problem. No problem. I found 'em this way.~sl:0.14~Yeah. Yeah, that's it. No problem, yeah... Fuck.
+205302	Dude, what gives?
+205303	C'mon. C'mon!
+205304	These tourists, man.
+205305	Alright, let's vaminos.
+205306	You get off on bugging dudes like me, or what?
+205307	Come on, dude! What are you tryna prove?
+205308	Y'know, some people can't handle good vibes.
+205309	Hey, man, be a leader, not a follower.
+205310	~sl:1.42~Feel better now?
+205311	Buddy, come on! That's not the vibe round here!!
+205312	Whoa, double trouble. Y'all good?
+205313	Hey! Hey! Hey! Hey! Hey! Hey!
+205314	C'mon, neither of us want this!
+205315	Check out that square.
+205316	Hey, man, we know you're listening.
+205317	Takin' it easy?
+205318	Don't. Come on. I'm begging, man.
+205319	Y'know what? I don't need your negative shit.
+205320	Look, I'm tryna be nice, but whatever it is, the answer's no.
+205321	Whoa! Who slaps a guy?
+205322	Nah, don't sweat it. It's my business, not yours.
+205323	Just takin' it sleazy.
+205324	How ya doin', pretty lady?
+205325	Hey, we're conversating here, okay?
+205326	I'm already outski, 'kay?
+205327	Welp, I gotta make like a tree and head out.
+205328	We're just tryna live, man, back off.
+# --- nhom 0x6ffcfcc207872f5a ---
+205329	SNAP OUT OF IT
+205330	WHAT HAPPENED?
+205331	Make Sense
+205332	Anyone There?
+205333	LEAVE
+205334	GET CHECKED OUT
+205335	FIRST TIME...?
+205336	IT'S GONE
+205337	I SAW...
+205338	Retrieve the ~o~car~s~
+205339	Call Out
+# --- nhom 0xa1a3f1185b114716 ---
+205340	Get It Off
+# --- nhom 0xf7547aecb00f1130 ---
+205342	I know that's right!
+205343	Girlie, I'm tryin' to be a gentleman. Fuck your fat ass off.
+205344	Hey, you. Money, now.
+205345	Get that thieving bitch!
+205346	Hey, somethin' up?
+205347	Just fuck off before you lose your life.
+205348	These dumb fucks...
+205349	Uh... What? Say it, what?
+205350	Fuck this bullshit...
+205351	Get your ass outta here, you're pissing me off.
+205352	'Ey... 'Ey! Think I see 'em!
+205353	You wanna fucking go?
+205354	Nah, we need way more guys...
+205355	What part you ain't gettin', dumb fuck? Go!
+205356	Man, go do that shit in private, freak.
+205357	Come on, hand it over. I want whatever shit you got.
+205358	The fuck's that?
+205359	Uh huh? I ain't fucking around!
+205360	Pff, why you askin' me?
+205361	'Ey! Fuck, man!
+205362	Now get the fuck outta here!
+205363	Shh! Don't care!
+205364	Jackson's always shitting at work...
+205365	Pfff... okay, you got me, you got me. Now fuck off.
+205366	Where these pussies keep coming from?
+205367	You... uh... What you doing there?
+205368	Yeah, you tell these dumb fucks.
+205369	Nah! Shh! Shh! Shut your dumb-ass mouth!
+205370	The fuck? No! Fuck no!
+205371	Y'all're fucked!
+205372	Keep 'em off of our shit!
+205373	We fuckin' lose them?
+205374	Uhh... What you doing?
+205375	Lock your fuckin' doors, bitch!
+205376	So what's your move? Real easy to pull this!
+205377	Not so big now, huh?
+205378	Ay, cut that shit out...
+205379	Get your asses over here!
+205380	Don't let them get away!
+205381	Fuck it, you a pussy bitch!
+205382	Think you missed your exit!
+205383	Bitch, turn your ass back round.
+205384	Quit it! Fuckin' quit it!
+205385	He better not be eating my lunch, man...
+205386	That shit's only kinda funny.
+205387	You wanna head out?
+205388	Someone clipped his balls off, I can tell.
+205389	Watch out! Watch out!
+205390	You didn't listen!
+205391	Yeah... fuck outta here!
+205392	Ha! Like I'm talkin' to you!
+205393	Get this?
+205394	I'm done, man! Done!
+205395	We could bury you and no one'd fuckin' know.
+205396	We got a fuckin' thief!
+205397	Damn, that's a lot of stupid!
+205398	You know what's next, don't ya?
+205399	Need some more, or you done?
+205400	You lost, little girl?
+205401	Yeah, this is why I keep the dog hungry, let's go!
+205402	Where the fuck'd you come from?
+205403	When'd I say touch me?
+205404	Hey, we got some dumbshit out here.
+205405	You bitch! You bitch! You piss-faced bitch!
+205406	Thought I smelled pussy!
+205407	Yeah bitch! Cry about it!
+205408	You get it? You get that?
+205409	What? You know one of us?
+205410	Shh. You saw nothin', got me?
+205411	You got a death wish? Let's see it.
+205412	Close 'em in!
+205413	You lost or do you always look that stupid?
+205414	You're real fucked in the head, huh?
+205415	We got someone back here!
+205416	Oh now you want my help!
+205417	Woo! Use them teeth!
+205418	Don't got all day here...
+205419	Don't try this shit, man. Go.
+205420	Hey! Back the fuck up!
+205421	Alright, get 'em!
+205422	Who's this guy think he is?
+205423	Aww you miss me, girlie?
+205424	What I say? Did I offend you?
+205425	Shit! That's how it is then?
+205426	'Ey, don't try us.
+205427	Ay! Stop that shit!
+205428	Last chance! What you want?
+205429	That was one scared little fuck head! Would've pissed their pants if I told 'em to.
+205430	Yeah, you can fuck on off.
+205431	You wanna get off, try a strip club!
+205432	The fuck you so close for?
+205433	Hey, party ain't here. Y'all need to turn around.
+205434	Hey, dumbass! Fuck off!
+205435	Shit, got one comin' in armed.
+205436	The fuck I already tell you? Get out!
+205437	Shit, man. My B, my B. Fuck, I almost nuked your ass, man, I mean...
+205438	Hey! Fuck off! Now!
+205439	Say the word. We going?
+205440	Ooh this bitch got some big balls on her!
+205441	Uh huh... Faster!
+205442	Smartest thing you ever did. Go.
+205443	You don't wanna be here.
+205444	You tryin' to end up in the ground?
+205445	Fuck you! I fucked your mama!
+205446	Out bitch. Out now.
+205447	Pfff, alright. You got a death wish, huh...
+205448	Bull... bullshit... bullshit...
+205449	You tryin' to die, kid? Give it here.
+205450	Whoa... again now?
+205451	Get the shit out your ears and listen, dumb fuck.
+205452	Hey shitbrain, turn the fuck around.
+205453	Heh! You're all gonna fucking die!
+205454	You forget what you're doing? You're leavin', dumb fuck!
+205455	'Ey, can you believe this dumb fuck?
+205456	Now take your dumb ass outta here.
+205457	Where the fuck?
+205458	Aww come out. You a little scared?
+205459	'Ey! Don't be a dumbass.
+205460	Yeah, you're bitching out. I'm done.
+205461	Shh, I see it, I see it.
+205462	Got us a crowd...
+205463	Nah, don't even try that shit.
+205464	Heh, you look dumb as fuck holdin' that.
+205465	Whatever, buttmunch.
+205466	Yeah, you scared! You should be!
+205467	Gimme a sec, shit.
+205468	Try that shit again. Sounded like you said something real stupid.
+205469	What you think of that, huh? What?
+205470	Didn't think I'd see your ass here again.
+205471	Fuck off. Fuck off!
+205472	Go! Run, dumb fuck!
+205473	Pfft. You got me.
+205474	Put it back in your pants, bitch. Go home.
+205475	Whoa... haha... fuck that.
+205476	Hey, the fuck you hear?
+205477	Nah, you get the fuck outta here.
+205478	Baby dick...
+205479	Hell's that about?
+205480	We ain't a bunch of bitches!
+205481	Where's your balls, man?
+205482	Yeah, you better put that shit down.
+205483	Tch... watch me give a shit.
+205484	Oh you getting a little scared?
+205485	We got a break-in! Hey!
+205486	Whatever man, fuck. Can't run no more.
+205487	Hey! Grab her!
+205488	Whoa! Fuck that!
+205489	Aww you miss me?
+205490	You're testing me now, kid!
+205491	Yeah, we got trouble here!
+205492	What, you pussy or something?
+205493	Hey! Look here!
+205494	Back the fuck off.
+205495	Ah! Fuck! A body!
+205496	The dumb fucks are multiplying...
+205497	Who's this fuck?
+205498	Yeah, fuck outta here!
+205499	Man, when I find 'em, I'mma shoot 'em right between the legs.
+205500	You wanna see what I can do with this?
+205501	Why the fuck you still here, stupid?
+205502	I'm tired of these friendly fucks.
+205503	Don't look back, shitmouth!
+205504	'Ey! C'mere! Look at this!
+205505	This didn't happen, right? Right.
+205506	Ooh we got a big girl, don't we?
+205507	Lookin' lost, son!
+205508	Nah, you ain't even worth the ass beating!
+205509	You scared yet, girlie? Pissing in your panties already?
+205510	Where you think you are right now?
+205511	You! Talkin' to you! Fuck off!
+205512	Take it then!
+205513	You fucked up bad.
+205514	You know where you are, little bitch? Heh, you in danger that's where you are.
+205515	You can go faster than that! Let's go!
+205516	Had it comin', y'know...
+205517	Yeah anyway...

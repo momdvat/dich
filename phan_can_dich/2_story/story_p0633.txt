@@ -1,0 +1,299 @@
+# GTA6 VIET HOA | phan story_p0633 | 294 dong | id 199818-200111
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 294 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0633_ban_dich.tsv
+# --- nhom 0x09c55bc7ec59da77 ---
+199818	This just... helps me get to know everyone better.
+199819	Okay, Zach....
+199820	~sl:0.83~Did it hurt?
+199821	Are you peepin' on people?
+199822	Excuse me! You're disturbing the peace.
+199823	Do they really use all this stuff?
+199824	~sl:0:1.9~Bah! Oh! Hey, hey...
+199825	Maybe you'll be roadkill too, one day.
+199826	~sl:0.13~Oh! Jason! Hey...
+199827	I bet they have drugs in there, too...
+199828	Oh, like I said, the walls are real thin... in a good way though!
+199829	You're looking in our window.
+199830	Hey, I know who you are! You're the new guy!
+199831	~tone~ [elated sigh] ~tone~What a trip, huh?
+199832	~sl:0:3.13~You know way more about someone from what they throw out~sl:0.02~than what they post on Snapmatic...
+199833	~sl:1.07~What? No...
+199834	Roadkill? Seriously?
+199835	Find another hobby.
+199836	~sl:0:0.76~Ahh!~sl:0.21~Uhh... uh, hey there.
+199837	Hmm, who's is this?
+199838	Ugh, the worst taste in cereal. No wonder her daughter lives with her dad...
+199839	Fuckin' gross, dude.
+199840	~sl:0:2.74~Look... you guys came outta nowhere, okay?~sl:0.24:3.74~We don't know you, I just want to make sure you're not a couple of creeps.~sl:0~That's all...
+199841	~sl:0:1.49~Mmm, hey, excuse me!~sl:0.15~I did not give you permission to take my photo.
+199842	Mm-hmm. Well.
+199843	~sl:0:2.21~Guh! Ahh, excuse me?~sl:0.27~I am the motel's neighborhood watch.
+199844	Gimme one reason I shouldn't kick your ass, you creep.
+199845	Yo... What are you doing?
+199846	Oh! That's... that's rude! What do you know? You just got here.
+199847	Maybe, maybe...
+199848	Ay. The fuck are you doing?
+199849	Keep spying on people, you're gonna get punched.
+199850	You're freakin' weird...
+199851	~sl:0:1.1~You never know...~sl:0.4~Maybe you'll be roadkill someday.
+199852	What's up, nosy?
+199853	Uh, you're looking through our window?
+199854	~sl:0:0.75~Whoa!~sl:0.27~Hey, what the heck is wrong with you?
+199855	~sl:0:3.49~Nothin'. It's just... Chester and Shanese, just...~sl:0.43~Just making sure everything's okay!
+199856	Oh, hey! Who you callin'?
+199857	Aw, such a waste.
+199858	I know enough to know that you're a creep.
+199859	~sl:0.25~Wh-what? Nah, I'm just checking in.
+199860	Thirsty?
+199861	~sl:0:2.21~Oh! Um, you're that new girl...
+199862	Oh, hey! You're that new guy.
+199863	And if they didn't want me to, there'd be a lock on here.
+199864	I'm gonna laugh when they kick your ass... creep.
+199865	~tone~ [sighs] ~tone~'Kay... urgh...
+199866	~sl:0~Urgh! I can't with you.
+199867	~sl:0:3.92~Shh.... They're the ones doing all the weird sex stuff.~sl:0.31:2.17~With their friends and their feet?~sl:0.15~Everyone can hear it. These walls are paper thin, you know?
+199868	They got something interesting in there?
+199869	Beat it, ya gremlin.
+199870	Oh, hey you! You're the new girl.
+199871	Oh! You, uh, you okay?
+199872	Dude. Why are you looking into our room?
+199873	~sl:0:1.9~I'm Zach, you're Lucia and-~sl:0.03:2.14~Jason! That's your boyfriend...
+199874	That doesn't make it yours, you know? It's communal.
+199875	Is this really what you do all day?
+199876	Oh... What have you been up to?
+199877	What d'you find?
+199878	Pfft. Don't threaten me. That's against the rules!
+199879	Ohh, that's nice! That's very nice...
+199880	Yeah, for your own safety.
+199881	Now if you'll excuse me, I have other business to attend to.
+199882	Okay. I'm convinced.
+199883	~sl:0.14~But it looks like they cleaned up their room, since their last party...
+199884	~sl:0:1.49~I heard you talking to each other.~sl:0.04~The walls are so thin! You can just put your ear right against 'em...
+199885	~sl:0:3.01~Oh... Just uh, just-just checking on Chester and Shanese.~sl:0.21~Keeping an eye on 'em...
+199886	Couple more trash days and I'll know 'em better than they know themselves.
+199887	~sl:0:1.4~Fuck off, creep.
+199888	What? Did I say something?
+199889	~sl:0.37~Oh, just... getting to know everyone...
+199890	So... what d'you find?
+199891	I don't know why I fuckin' asked...
+199892	How the hell do you not get your ass beat more?
+199893	I wonder if there's any more of you around here.
+199894	Ugh. Why did I even ask...
+199895	~sl:0.25:2.03~Wh-what? Nah, I'm just checkin' in.
+199896	But why, though?
+199897	Wait, what did I say?
+199898	~sl:0~Oh! Lucia! Hey...
+199899	~sl:1.59~Ha, spying? No...
+199900	~sl:0:1.13~You know what they say.~sl:0.05~One man's trash is another man's bedtime reading.
+199901	Uh... I am in between things to do. Okay? Okay.
+199902	I don't want to see you doing this again.
+199903	We're safe. Stay away from our window.
+199904	Mm-hmm. Whatever, man...
+199905	~sl:0:0.9~Right...~sl:0.56~How do you know our names?
+199906	Are you... spying on people?
+199907	~sl:0.71~Oh, this is Vicki's for sure!
+199908	~sl:0:2.39~Oh! Uh, you're the new guy...
+199909	~sl:0:3.54~Nothin'. It's just... Chester and Shanese, just...~sl:0.4~Just making sure everything's okay!
+199910	Uh, you're looking through our window.
+199911	What?~tone~ [scoffs] ~tone~
+199912	~sl:0~Jesus Christ, are you okay? What's your medical history?
+199913	~sl:0:1.73~I heard you two talking to each other.~sl:0.05:1.75~The walls are so thin!~sl:0.04~You can just put your ear right against 'em...
+199914	Oh! Lucia!
+199915	Mm-hmm... Whatever.
+199916	~sl:0:0.7~Get help.
+199917	Think I don't punch guys with glasses? My favorite thing to do.
+199918	Well, sometimes when you sleep, it looks like you're dead.
+199919	Stop looking in our window.
+199920	~sl:0:0.7~What are you doing?
+199921	What? Everything dies!
+199922	But why? Urgh...
+199923	~sl:0:2.96~Oh... Just, uh, just-just checking on Chester and Shanese.~sl:0.22~Keeping an eye on 'em.
+199924	You need to go find something else to do, bro.
+199925	Hold up. How the fuck do you know our names?
+199926	~sl:0:2.26~I'm Zach! You're Jason.~sl:0.04~And Lucia? That's your girlfriend, right?
+199927	~sl:0:1.05~Umm...~sl:0.17~Do you know where I can find some painkillers? Like, good ones?
+199928	Hey! Careful.
+199929	Well, you look like a gremlin.
+199930	That's a new poster...
+199931	I, err... uh, w-well, see, I am the motel's neighborhood watch.
+199932	Me? You- you're talking to me?
+199933	You keep creeping on people, someone's gonna mess you up.
+199934	Gah! Nothing. I am not... I'm... not.
+199935	~sl:0:6.03~Oh! Well, uhh... Chester and Shanese know I watch over them, okay?~sl:0.2~I am not a "gremlin".
+199936	All safe! Now stop it.
+199937	Yeah, that's not a thing...
+199938	~sl:0:1.9~Go play in traffic, you fuckin' freak.
+199939	Oh c'mon, gimme somethin'...
+199940	Mmm, rude!
+199941	You shouldn't smoke. It's bad for you.
+199942	Were you a boy or a girl?
+199943	~sl:0:3.79~Is this... erm... what you do?
+199944	You better keep away from our window.
+199945	Yeah... that's not a thing.
+199946	I catch you here again, you're gonna eat those fucking glasses...
+199947	What's up, buddy?
+199948	Hey you look like a gremlin.
+199949	~sl:0.88~Interesting? Uhh...
+199950	~sl:0:2.33~I wouldn't have to if you left your door open.
+199951	Aww, I bet they won't be here for long...
+199952	Hey. Why are you creeping on people?
+199953	~sl:0:1.71~Bah! Oh, hey, hey, what's up?
+199954	Hmm, I wonder if you're really even a couple?
+199955	I wonder why I'm never invited...
+199956	Oh, hey! You're the new girl.
+199957	Okay, Zach...
+199958	Okay, man....
+199959	~sl:2.41~Who are you calling a creep? You don't know me, you just got here.
+199960	~tone~ [sighs] ~tone~Okay.
+199961	~sl:0:3.58~Ugh. Look, I wouldn't have to do this if you two weren't so secretive.~sl:0.14~I'm just trying to figure out if you're safe. Hmph.
+199962	You're a weird little dude.
+199963	~sl:0:0.7~Oh!~sl:0.77~Hey! Hey there...
+199964	~sl:0:1.86~Mm-hmm, they won't be able to.~sl:0.31~I'm a dragon belt. Hmph.
+199965	Uh, it's our room. It is our fucking business. So stop!
+199966	Maybe it was Danny?
+199967	How the fuck do you know our names?
+199968	Hey, relax. I'm just... keepin' an eye on things.
+199969	Better not catch you at our window...
+199970	~sl:0:2.69~Ohh, wouldn't you like to know?~sl:0.21~You find your own secrets.
+199971	Who keeps their room this clean?
+199972	Uh, you need to clean up before your kid comes over...
+199973	~sl:0:0.75~Oh!~sl:0.04~Hey... hey there.
+199974	~sl:0:1.01~Yeah...~sl:0.39~Get some help, dude.
+199975	~sl:0.38:1.06~Whatever.~sl:0.15~I'm rubber, you're glue. Mm.
+199976	~sl:0:1.24~Stay away from our window.
+199977	Don't let me catch you doing this shit again.
+199978	Uhh, nothin'? Just... nothin'.
+199979	~sl:0.72:3.17~Mmm... this is a motel service. For security!~sl:0.1~And I am not a gremlin!
+199980	Let's see what these new folks are up to...
+199981	~sl:0:0.7~Oh...~sl:0.74~You know our names?
+199982	You should treat me with respect. I'm watching out for you.
+199983	Mmm! It's rude to interrupt, you know?
+199984	Uhh... I'm afraid I don't accept people swearing at me.
+199985	Oh! Oh, hey Lucia...
+199986	~sl:0:3.98~Did you know she has trouble sleeping? That is why she has a dreamcatcher,~sl:0:2.32~and I am just making sure it catches all her dreams,~sl:0~so she doesn't have to leave.
+199987	One day I'm gonna find you in there.
+199988	Oh! What's up, babe?
+199989	Mmm, spick and span!
+199990	~sl:0:1.93~Oh! Hey, Jason...
+199991	~sl:0:2.3~Oh, looks like laundry day's comin' up...~sl:0.3:1.79~Someone's gonna need some quarters.
+199992	Pretty sure it's illegal to look like that...
+199993	Maybe I should tell them you creep on them. Mm?
+199994	Hey! Watch it.
+199995	Hey. Hey! What the heck?
+199996	~sl:0:2.67~Oh? Uh... I don't do that kinda stuff, but...~sl:0.45:3.25~Mm, there's a lovely lady called Vicki in number ten.~sl:0.07~I bet she can help you.
+199997	Who has a boombox in this day and age?
+199998	Really? Roadkill?
+199999	~sl:0:1.05~Watch out...~sl:0.29~Gonna find what's left of you in there one day.
+200000	Oh, God. That's so gross.
+200001	~sl:0:0.7~Mm-hmm?
+200002	What's up, friend?
+200003	~sl:0:2.47~Mmm... Vicki, Vicki, Vicki...~sl:0.69:2~That dreamcatcher's catching all your dreams,~sl:0~and that's why you're stuck here...
+200004	Me? Doing? Nothin'!
+200005	~sl:0:2.98~I mean... You don't know Vicki like I do, okay?~sl:0.14~I'm just making sure she's okay.
+200006	Hi. How ya doin'?
+200007	~sl:0.78~It's... spyin'? No...
+200008	You need a new hobby.
+200009	~sl:0.78~What? No...
+200010	Mmm... Let's see how Vicki's doing...
+200011	Stay away from our window.
+200012	~sl:0:1.7~Well... if you'll excuse me...~sl:0.11~I have things to attend to...
+200013	Hey. Creep.
+200014	Uhh... this? What do you mean “this”?
+200015	Me? My legitimate activities are none of your business.
+200016	What? Nothin' lives forever.
+200017	Oh! Jason.
+200018	~sl:0:2.61~You find all sorts of things people throw away.~sl:0.18:2.38~Tells you things about them they won't tell you.~sl:0.19~It's not like I'm hurting anyone!
+200019	I love when they're so... still.
+200020	Whoa! Uh, excuse me? None of your business.
+200021	Go find something else to do, man.
+200022	~sl:0:3.57~Ooh, touchy... I'm just keepin' an eye on things.~sl:0.09~I'm your friend around here.
+200023	Stupid cockroaches.
+200024	~tone~ [laughs] ~tone~Oh, they know. They like it.
+200025	Who are you two?
+200026	The hell you doing, you little creep?
+200027	~sl:0:2.3~I have tons of hobbies.~sl:0.12~You only saw me doing one of 'em.
+200028	Ahh! Uh, hey... n-nothing much.
+200029	These types never are...
+200030	I dunno either.
+200031	~sl:0:3.55~Wonder if it hurt? It looks so peaceful...
+200032	~sl:0:1.7~Ohh, that's new.
+200033	Should take a blacklight in there...
+200034	~sl:0.78~Uh-huh...
+200035	~sl:0~Whoa! Hey, don't swear at me!
+200036	~sl:1.15~What is your problem? Have some respect for the dead.
+200037	Oh, I hope they kick your ass.
+200038	If I did what they did... I'd use a motel room too.
+200039	~sl:0.03:3.12~Well... I'm just keepin' an eye on things...~sl:0.29~Last time I checked, that was called being a good citizen?
+200040	~sl:0.43~And they call me weird...
+200041	~sl:0:1.38~Uhh, "doing"?~sl:0.69~Wh-What d'you mean, "doing"?
+200042	Maybe I tell 'em about you “checkin' in” on 'em...
+200043	~sl:0.46~Pretty sure that's illegal...
+200044	~sl:0:2.89~You know, if you catch an animal as it's dying...~sl:0.04:3.24~you can see the fleas leaving?~tone~ [laughs] ~tone~~sl:0~No, no! "Fleeing" its body! How do they know?
+# --- nhom 0x873df57973791c4d ---
+200045	'Ey, 'ey. Does it look like this fuckin' place is open?
+200046	Screw you, ey, worry 'bout you and we'll worry 'bout this over here.
+200047	Nice place you got here...
+200048	What you think, dog, she a crack ho!
+200049	Hell yeah. Put them junkies to work... Wait how much they pay 'em? Better not be more than I get.
+200050	Enough, bruh!
+200051	Fuckin' tourists... Walk your ass on before someone slap that dumb look off your face...
+200052	Yeah, you talkin 'bout my girlfriend, dog.
+200053	Might wanna test that stuff first.
+200054	Nah, I'm talkin' 'bout she there at the docks when the ship sail in. Then she there at the alley when the shit get pressed.
+200055	Hey, yeah, hey what's up man, you good?
+200056	Oh. Shit. My bad. I figured you had her up in here on credit.
+200057	Nah. Doin' what?
+200058	Yeah, yeah, brother, I got it. I got it...
+200059	Then she here at the hotel for the corner boy! That's you!
+200060	Nah man... Not anymore... That's how it started, but we serious now...
+200061	Yo. Fuck you want?
+200062	So, uh... how's business?
+200063	Me? Yeah I'm good, you though? I don't know who or what the fuck you are.
+200064	What? This is your abandoned building?
+200065	I swear to God, bruh...
+200066	Okay, okay, my bad... What about Darius though?
+200067	Her and Darius?
+200068	You the bellboy?
+200069	Inflation, now get the fuck out of here.
+200070	Yo, can you send that ho over my way when she come by?
+200071	I don't give a fuck who you here for, get that money out.
+200072	Bruh. C'mon.
+200073	Ah okay, you must've... you know, wires crossed, or something. I just need to pick up, you know, it's good.
+200074	Yo, man, this cost a lot man, this a lot more than last time.
+200075	Think they ever gonna get those elevators fixed?
+200076	Which ho?
+200077	That's my girlfriend, dog.
+200078	Relax, I thought this place was abandoned?
+200079	Fuckin' junkies, man... Come on. You making it hot.
+200080	Doing what exactly?
+200081	Satisfied customer?
+200082	Nah, nah, nah. The ho. The crack ho. Lil' blonde crack ho with two teeth and grills on both of 'em, you know what I'm talking about.
+200083	You know. The crack ho who's always comin' up in here with your name in her mouth.
+200084	Alright, you're good. Go ahead.
+200085	Hey, nah, relax, brother, it's good, it's all good. I'm Dale's friend, he said I was comin'.
+200086	What about him?
+200087	Well then she suckin' his dick for free, I don't know!
+200088	You got a death wish? Go back into town and fucking stay there.
+200089	Not to me he didn't...
+200090	I just need to pick up, you know, it's good.
+200091	Yeah well, I told Drew I can't be lifting shit no more. My leg still fucked up from that bullet I took over at the docks.
+200092	Hey. Look, man. I don't know I don't give a fuck. I just seen 'em up at the Bowling Alley, that's all.
+200093	'Ey, yo, your boy let me in, I'm here for Dale?
+200094	In and out, you hear?
+200095	Ay! Who the fuck are you?
+200096	Yeah. Heard shit was crazy.
+200097	Open rela- what the fuck you talking about?
+200098	'Ey, who the fuck is you? Just walkin' your ho ass up. You fiendin' bad, huh?
+200099	Whoa, take it easy, I thought this place was abandoned.
+200100	Hang a right and keep all the way to the end of the hall. Follow the arrows.
+200101	Wait here, one at a time.
+200102	Bruh... Fucking you talkin' 'bout get 'em fixed? They got plywood over holes in the floor. Nothin' gettin' fixed.
+200103	Follow the arrows then. Get that paper out, unless you finna pay wit' that mouth.
+200104	She working down the line man! Start to finish! She been pressed more time than the fuckin pills!
+200105	Yo, you walk outta here, or they fuckin' hose you out, ya feel me?
+200106	Fuckin' girlfriend... Bruh...
+200107	Nah... Nah, you wrong, bruh.
+200108	'Ey, they told me they was gonna fix 'em. I'm just saying what I heard. I tweaked my back and shit carrying shit up them stairs.
+200109	They ain't pay them shit. They drowned.
+200110	Okay... okay I'm wrong. She ain't on his dick at the alley. She ain't on Kayden's dick at the docks, either. Or Grady's dick at the bando.
+200111	Oh. That's alright then.

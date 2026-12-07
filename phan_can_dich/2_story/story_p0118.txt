@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0118 | 350 dong | id 39955-40308
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0118_ban_dich.tsv
+# --- nhom 0x99bdfc7339dbed5e ---
+39955	Lucia's outside with something for you.
+39956	Cool dog.
+39957	You're a fucking weirdo ya know that?
+39958	You talk a whole lot of shit.
+39959	How 'bout we take a look around? That might be fun.
+39960	Cool... good talk.
+39961	Yeah look at us, goin' places...
+39962	Sorry, what? I zoned out for a second there.
+39963	No, I think we're gonna talk.
+39964	Better than your fuckin' tramp stamp.
+39965	Now that's a car...
+39966	Think it's time for a little withdrawal...
+39967	Bad luck, people! This a robbery.
+39968	You're driving.
+39969	Oh hey, man.
+39970	Yeah lot goin' on...
+39971	Hey, it's the star of the show.
+39972	Anybody's game.
+39973	Next one I'm aiming at you...
+39974	Don't have all day, sorry!
+39975	I'm not judging... you just- You seem like a porn person.
+39976	Alright, get the safe. I'll keep watch.
+39977	I can stand wherever I want.
+39978	Guess I'll just go then.
+39979	Okay, take it easy, I get it this time, alright?
+39981	Gun store.
+39982	You know. I might have to buy a boat.
+39983	You shootin' with your eyes closed?
+39984	Which way?
+39985	Lady, that's how you run?
+39986	Ahh, you know. It had its time.
+39987	Think I'm fuckin' scared of you?
+39988	Oh you want something to freak out about?
+39989	Better call for backup.
+39990	Uh, well where'd you learn that move?
+39991	You can be alive or dead, I get what I want either way.
+39992	Pop the register!
+39993	Really, a selfie? Of that?
+39994	~sl:0.47~No way.
+39995	~sl:0:1.42~Hey, hey...~sl:1.06:0.74~You good?
+39996	Lu! C'mon!
+39997	Come on, get in!
+39998	Oh look at you.
+39999	The fuck did you just say to her?
+40000	Yeah, just had some stuff to take care of.
+40001	The freaks come out here when the sun's down.
+40002	She's down!
+40003	Okay, you made your point, now wrap it up.
+40004	I'm warning you, lady, this isn't worth it.
+40005	Dog could do better though.
+40006	Well you can both fuck off.
+40007	You want me to stop, make me.
+40008	Get the money!
+40009	I'll just grab one too.
+40010	That's better.
+40011	My fucking car!
+40012	Fuck sake.
+40013	There's no need to be a dick.
+40014	You're gonna be buzzin' all day, huh?
+40015	Damn... Nice grip.
+40016	Drawers open! Now!
+40017	That's a lot of dog!
+40018	You ever gonna shut up?
+40019	Got an asshole behind that vehicle!
+40020	Oh shit! Bird's down!
+40021	I'm gonna shut that big fuckin' mouth!
+40022	Fine, fuck it.
+40023	On it. Watch those doors.
+40024	I think that's my new favorite outfit.
+40025	That's right, be like your buddies.
+40026	Okay, so that was our turn!
+40027	Not my fault y'all are slow as shit.
+40028	Maybe take your head outta the clouds.
+40029	You move, you die.
+40030	What'd you stop for?
+40031	Babe, you comin'?
+40032	Shit, you're really doin' this... okay...
+40033	Follow me!
+40034	Stop being so anxious!
+40035	Okay! You scare me more than he does...
+40036	He's gotta run out of air sometime...
+40037	Right there! Get 'em!
+40038	Yeah, not too bad.
+40039	You know how to really drive that thing?
+40040	My man, lemme get your wallet before you go?
+40041	Just an observation.
+40042	You don't fuckin talk!
+40043	Yeah, now you're pissed...
+40044	Not the time for that...
+40045	And what?
+40046	That outfit's something else.
+40047	You gonna... put some clothes on or?
+40048	Think you could sell this thing?
+40049	~sl:0:4.87~Hey uh, I got called out here to check on some kinda bad smell from one of these apartments.~sl:0~You know which one that would be?
+40050	Why, you a fuckin' doctor?
+40051	I'm not runnin' after you, Lu. I need a ride.
+40052	Just passin' through.
+40053	Wow. They really nailed you, huh?
+40054	Haven't hit the club in a minute. What do you think?
+40055	You'll be good man, just hold on.
+40056	I don't think you need that towel...
+40057	Go that way.
+40058	Suck it up.
+40059	Ah, you guys just missed 'em.
+40060	Oh, uh. I forget.
+40061	I think we got enough attention. Yeah, we should go.
+40062	Yeah, good times.
+40063	They're gonna zap you Lu!
+40064	Left me no choice.
+40065	You look great.
+40066	Yeah, well... Watch me pedal away!
+40067	Mm, well keep your chin up.
+40068	~sl:0.75~Easy tough guy.
+40069	That gun's gonna get us into trouble...
+40070	~sl:0:1.61~Hey, you from here?~sl:0:3.14~Heard there's been some real sketchy people setting up around here.~sl:0~You know anything about that?
+40071	How about we go out? World's our oyster now.
+40072	Did you short circuit or something?
+40073	Okay, whatever you got in here, we want it.
+40074	Just here for the money, folks!
+40075	Whoa, did you have fun?
+40076	Yeah, not doin' this. See ya.
+40077	Alright, fuck it, let's do it.
+40078	You should be happy for someone's talking to ya.
+40079	Don't start giving me any shit.
+40080	You can handle the cash, right?
+40081	Great sense of humor...
+40082	Wake up, shitheads!
+40083	Hurry it up.
+40084	All good. Let's go.
+40085	Quiet out here, huh?
+40086	Hey, I gotta cut out. Can you take care of this?
+40087	He seemed stable...
+40088	C'mon... let's go...
+40089	Uh-huh, yeah. Smart thinking.
+40090	That boat's pullin' up!
+40091	If you're gonna be like that... eesh.
+40092	You got an injury or something?
+40093	Whoa. Where'd you learn that one?
+40094	You know, I can't complain. It's easy down here.
+40095	Let's do this already.
+40096	Tighten up then.
+40097	Pass it!
+40098	Look, dude, not your problem.
+40099	We should keep this a secret.
+40100	Be cool, man. Just saying hi.
+40101	Guess it doesn't matter.
+40102	Stay out of it.
+40103	I'm leaving, fuck!
+40104	Incoming... I'll watch these cops.
+40105	And you. What do you got for me?
+40106	Yeah I try.
+40107	Damn, good thing this car is solid.
+40108	Can you let me through?
+40109	Mine now.
+40110	Oh sweet.
+40111	I don't know, you're the expert.
+40112	Eat up, pussy.
+40113	First thing's first.
+40114	Oh you waiting for a trucker to come sweep you off your feet?
+40115	Well how 'bout we go do something?
+40116	So this is what we're doin', huh? Eh, whatever...
+40117	Now don't fuckin' move.
+40118	Don't overreact, fuck.
+40119	You guys suck.
+40120	You like hotdogs?
+40121	Well if you wanted the cops you got 'em!
+40122	Now that's a fuckin' hangover.
+40123	Uh-huh, fuck off.
+40124	Knew you'd treat me right...
+40125	Okay... just, yeah let it out I guess.
+40126	What's goin on over here, huh?
+40127	Just get outta here.
+40128	Relax. Forget it, bro.
+40129	All you.
+40130	Hey! You got a death wish?
+40131	How do I open that door? What's the code?
+40132	Mm, think you might be doing that on your own...
+40133	Lu, kick her ass!
+40134	I would've done the same thing.
+40135	Oh shit, you're tall.
+40136	I think we might be wearin' out our welcome here.
+40137	~sl:1.14~Can we go now?
+40138	Okay, see you later.
+40139	We should get to it.
+40140	Bro, I could do that.
+40141	Well, that's what you're wearing? Okay. Yeah. Nice.
+40142	Okay... anyway...
+40143	Is that smell you, little guy?
+40144	Yeah so, sorry about this, man, but... I'm gonna have to take all your shit.
+40145	How 'bout the mall?
+40146	Yeah you're right. Forget it.
+40147	Just gonna run around chasin' ass?
+40148	Oh and your shit don't stink, right?
+40149	'Sup? Good vibe out here, huh?
+40150	Yeah should've stayed in school.
+40151	Good game.
+40152	Not gonna happen, lady.
+40153	Sorry for interrupting you.
+40154	Let's just call it, bro.
+40155	You alright, Lu? Where you been?
+40156	If you're gonna do it, do it.
+40157	Sorry who the fuck are you again?
+40158	You're a real piece of shit.
+40159	Let's even this out then...
+40160	Did you get a grill?
+40161	Pfft, okay...
+40162	Yes, ma'am...
+40163	How 'bout another one of those?
+40164	This thing's not gettin' much further, Lu...
+40165	Huh, thanks.
+40166	That's kinda cool.
+40167	Boys, how you doin'?
+40168	That podcast ain't gonna help, bro.
+40169	Adios.
+40170	Gonna take a load off here, alright?
+40171	Damn, was kinda hoping you'd eat shit.
+40172	Sorry, I don't know where that came from!
+40173	Alright, go ahead.
+40174	Hey. You wanna go down with me?
+40175	The fuck are you even eating?
+40176	Got a great vibe out here, bro.
+40177	Yo, you wanna race?
+40178	Well, that was pretty intense...
+40179	Should probably hose down the boat...
+40180	Damn, wonder what they got in there...
+40181	Yeah, wanted something new.
+40182	Yeah, how'd you know?
+40183	Easy... We can work this out...
+40184	You need to do that right now?
+40185	Break through that cover! Shoot 'em!
+40186	Ugh, what's all that?
+40187	Do you always talk this much?
+40188	Let me guess... peaches and cream flavor?
+40189	Yup, done.
+40190	Hey there. You busy?
+40191	Ma'am... what the fuck are you doing?
+40192	Okay, go for it, Lu!
+40193	What the? Okay...
+40194	See, you can't even take a joke.
+40195	Just pay up, lady. Doesn't have to be this way.
+40196	I'm all set, babe. See you soon.
+40197	You feeling alright? What is this? We can call it off if you want.
+40198	You should've visited a classier state. Now gimme your money.
+40199	You're not so bad yourself.
+40200	Let's check the other building.
+40201	All dressed up, but still a chode...
+40202	You don't want this.
+40203	Alright... so, what were you saying?
+40204	You got this?
+40205	Hey, don't wear it if you can't take it.
+40206	You givin' yourself a little pep-talk over there?
+40207	Lady, I wouldn't.
+40208	I didn't say talk!
+40209	Was that good for you too?
+40210	Yeah, that sounds better I guess.
+40211	The pair of you...
+40212	Careful, that dude's gonna have a heart attack.
+40213	That any of your fuckin' business?
+40214	Just let it all hang out, huh?
+40216	Woo! Damn, girl!
+40217	You still got time here. But not much.
+40218	Thanks a lot.
+40219	Well, you take care.
+40220	Yeah sorry. Just how she says 'hi.'
+40221	Hey, just give 'em a break.
+40222	You mind if handle something solo?
+40223	Always smell you before I see you, bro.
+40224	Just keep your head down.
+40225	How about now? The fuck you got?
+40226	This is bullshit, I'm not doing anything!
+40227	You really drive that thing?
+40228	Killed that boat!
+40229	Shit. Okay.
+40230	Better be worth it...
+40231	Time to go, bud.
+40232	Keep driving. We don't want anyone lookin' too long.
+40233	Hey! When's the breakup?
+40234	Jet's done!
+40235	You, stay with the rest.
+40236	Don't get sloppy now!
+40237	Cool, it's probably nothing...
+40238	You two, get on the ground.
+40239	Nope... next!
+40241	Why don't you try and hit me then?
+40242	Sorry about that, I'm done.
+40243	Got somethin' out in the ride if you wanna take a look.
+40244	Alright guys. Party's over.
+40245	The fuck did you just say?
+40246	Cool, got it.
+40247	Love the attitude.
+40248	This is not a good look for you, lady.
+40249	Oh. Yeah, just switching things up. I can always get it put back.
+40251	Take it all. Whatever we can fit.
+40252	C'mon, let's pick a ride and stick with it.
+40253	Hey, don't make this worse than it is.
+40254	This group's ready.
+40255	I don't know about you. After today, I'm gonna try stay on Raul's good side.
+40256	Sup douchebag!
+40257	Oh, you gonna pipe down now?
+40258	Hey, just forget about it, okay?
+40259	You're pathetic, you know that?
+40260	Faster, Lu, do it!
+40261	Easy, asshole. I got a lighter in my pocket.
+40262	Lady, she doesn't need your help.
+40263	Keep shooting!
+40264	No one bought you a drink yet, huh?
+40265	Enjoying yourself?
+40266	You wanna let me pass?
+40267	Yeah you got me.
+40268	Get the fuck away from there.
+40269	Ah it's just a stupid... internet thing.
+40270	Yeah Let's see you try that shit.
+40271	Think we could handle that.
+40272	Oh well you should've left sooner then.
+40273	Yeah, I got it. Go calm down, yeah?
+40274	C'mon... Piece of shit...
+40275	Yeah, needed to express myself.
+40276	Yeah, let's just chill out here.
+40277	Yeah we should re-paint the ride. Cops are looking for it round here...
+40278	At least stand up for yourself.
+40279	That way, move!
+40280	Yeah I'm hot, you're insane, anything else you wanna cover?
+40281	You're alright. Just breathe.
+40282	Hey, you mind changing the station?
+40283	I was just breakin the ice!
+40284	You heard her.
+40285	Can we all just relax?
+40286	Lady? Gotta ask you something.
+40287	Sup, idiot?
+40288	What a fucking loser.
+40289	You set?
+40290	Hey, you looking to die a hero?
+40291	You always this fuckin' soft?
+40292	Grab the drugs. Hurry.
+40293	Y'know those guys creep me out...
+40294	No? We're good here, man.
+40295	Got dark out quick.
+40296	Get down on the ground! Let's go!
+40297	How 'bout we see what's out that way...
+40298	I could use a trim. You wanna come?
+40299	Lu, no. Stop!
+40300	Empty your pockets.
+40301	Yeah, she was a psycho.
+40302	Come on, come on...
+40303	Nothing. But it was thinking about it...
+40304	Hey! Could use some help over here!
+40305	Got the cash.
+40306	Hey, chief.
+40307	What? Oh. Sure.
+40308	I err.... think it's the other way.

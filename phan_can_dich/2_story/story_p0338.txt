@@ -1,0 +1,311 @@
+# GTA6 VIET HOA | phan story_p0338 | 307 dong | id 109885-110191
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 307 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0338_ban_dich.tsv
+# --- nhom 0x102e2e403ad9e886 ---
+109885	Cartel?~n~~m~Look, don't- don't worry about it.
+109886	What you standing there for? Sit!
+109887	I'll meet you in the car.
+109888	Hey, they're turning this place upside down.
+109889	Okay, we're clear.
+109890	Do you know how to do things quiet? Fuck, lose the cops.
+109891	Maybe this wasn't obvious, but don't shoot the fuckin' car.
+109892	Okay, now get back to work.
+109893	Relax, Jay.
+109894	You just take it straight to the roof.
+109895	Yeah, alright. Just gimme a few seconds.
+109896	Pull around to the back entrance.
+109897	Fuckin' hell, man!
+109898	Yeah, yeah. You gotta know when to get off, Jason. You hear me?
+109899	Sour cream and onion.
+109900	~t~In Spanish: Guard the fuckin' car, goddamnit!
+109901	~sl:0.08:2.1~But, here's the real talk, though, okay?~sl:0.48:3.64~The guy, he- he ain't no small potatoes, he is serious,~sl:0:3.66~and there's easier ways to make a dime than, y'know,~sl:0~throwing your lot in with him.
+109902	There's no way you checked all of them. It has to be there. Yellow Scoop container. Double check.
+109903	You like it? Is he good at uh...
+109904	~sl:0:1.9~Tracker, remember?~sl:0.61:4.92~Uh... okay, it looks like they're headed to one of their compounds. I'm dropping you a pin.~sl:0.1~Heads up, okay, they don't like company.
+109905	~sl:0:2.8~I only wish I'd pulled the trigger sooner. I'm telling you,~sl:0:3.58~getting away from the mayhem and the bruhaha,~sl:0:1.48~that's where it's at, you know.
+109906	~sl:0:2.78~Yeah, it was... it was, hootin'...~sl:1.06:3.35~hollerin', the kids're watching, there was laughing. But then...~sl:0.86:2.7~it started going faster, and faster,~sl:0:2.93~and it was gettin' harder to hold on, and I said, well shit.
+109907	I got it, Jason. I'm good.
+109908	You snacking? Thought we were going to dinner.
+109909	Ma'am, unregistered vehicles are required to go to the south entrance.
+109910	Thought we had a little bit more time, but the Coast Guard got a tip-off...
+109911	Lose the cops I'll call you back.
+109912	That sounds fun.
+109913	There! Shoot!
+109914	Hey, sit down.
+109915	Relax, Jay!
+109916	What, we taking something else?
+109917	Crazy bitch! Take her out.
+109918	Is that what you were doing in there?
+109919	Wanna drive?
+109920	Feel like I haven't done anything, you know... “normal” in a minute.
+109921	~sl:0:1.64~Great, thank you.~sl:0.18~And for you, ma'am?
+109922	Nothing interesting. Definitely no car.
+109923	Hell, it was the highlight of the goddamn summer for us backwater, snot-nosed kids.
+109924	That's all of 'em.
+109925	Well, I'll walk you out, I need the ladies'.
+109926	I ever tell you about uh... the fairground that rolled into my home town when I was a kid?
+109927	Coming up on 'em!
+109928	I'll have the paella.
+109929	It's alright, calm down. I'll lose them quick!
+109930	Got a tracker on the car but radius is a little wide, that's why we're playing dress up.
+109931	Ooh, some good shit in here, though.
+109932	These containers should be sticking out like a sore thumb. Bright yellow. Says SCOOP on'em. Hurry up.
+109933	That ain't good... and I fuckin' jumped.
+109934	~sl:0:0.96~Are you sure?~sl:0.01~I got an order saying to come through this way.
+109935	Cops are on your ass. Let's go!
+109936	You can just walk right in, the elevator does the rest!
+109937	~sl:0:2.37~Uh, yeah, I think we're ready.~sl:0~Are you two?
+109938	Know what you're wearing yet?
+109939	I never get to smoke these around Lori. Thanks.
+109940	Hey, saw a spot over there.
+109941	Look, we tried laying low. It didn't work.
+109942	Nice trick.
+109943	Got past 'em.
+109944	You want this to take longer, keep talking.
+109945	~sl:0:3.54~I looked up the place we're going, it's got a nice view of the city.~sl:0.12~Very Snapmatic.
+109946	Stop right-
+109947	That girl, you know, she's a keeper.
+109948	Alright, follow them, we've still got that tracker.
+109949	Always a difficult decision.
+109950	Every container marked CO! Every single one!
+109951	Really, Lu?
+109952	Lose the heat and put the car in the fuckin' lock up.
+109953	Try and keep a low profile. We're late enough.
+109954	You looked great in what you were wearing.
+109955	~sl:0:3.54~Yeah, Coast Guard. They're just chasing another photo op.~sl:0.04~I dunno, look, maybe the Guardias didn't pay them off enough.
+109956	Just, uh...
+109957	Wow, where'd Raul find you? Lose the fuckin' cops. Then we can get back to work.
+109958	You heard her, now go back there and keep Brian company. He might just bring out the Cubans for you.
+109959	And they had this beautiful little carousel, do you know them, do you know what they are?
+109960	I ever tell you the story about the fairground that rolled into my home town when I was a kid?
+109961	Just be charming, okay?
+109962	Hmm. Mm, yeah.
+109963	Enjoy your dinner, guys.~n~~m~Mm-hmm.
+109964	The cops are going to find that car if you just leave it there.
+109965	~sl:0:2.1~Look, it's probably just kind of an insurance thing,~sl:0.5~sure Brian's got plenty of shit on me.
+109966	Thought you said we were late?
+109967	~sl:0:1.83~Oh, c'mere, give us a hug.~sl:0.65~I told Brian, I thought you two were both dead for sure.
+109968	~sl:0:3.19~He will have the surf and turf, rare.~sl:0~Just shave it, wipe its ass, and throw it on a plate.
+109969	~sl:1.49:3.3~Now, what the hell's going on here?~sl:0.38:1.95~The minute you two hightailed it out of town~sl:0:3.38~I had all manner of men breaking down my door~sl:0~asking me all sorts of questions. There was some
+109970	They're doing a sweep.
+109971	Good, now get to the car.
+109972	No, this one's pretty much empty.
+109973	And that crazy bastard, Raul? He's gonna ride his horse into a bloody sunset, mark my words.
+109974	Okay, now you gotta stop the truck.
+109975	Y'know, we're in some deep fuckin' shit.
+109976	Use the angle grinder and start opening the containers.
+109977	Yeah, let's move.
+109978	Why are you outside the vehicle?
+109979	Oh shit, you're still there.
+109980	~t~In Spanish: The car! Holy shit, she took it!
+109981	Yeah, yeah. Alright.
+109982	I don't mind.~n~~m~I-I mean, I-I...
+109983	Damn. Lost 'em.
+109984	~sl:0:0.96~~tone~[giggles] ~tone~~sl:0.12~Yes, I will.
+109985	I looked up the menu, the fish tacos look really good.
+109986	It was cool, I just... this is kinda what I'm feelin' right now.
+109987	Someone kill her!
+109988	And you look great.
+109989	Whatever. Just start cracking open containers.
+109990	Yo, what's the hold up?
+109991	what do you think?
+109992	VCPD incoming, get the fuck out!
+109993	I stole a human head.
+109994	~t~In Spanish: Stop her! She stole the car!
+109995	~sl:0:2.85~Now, look, I-I get it, you wanna get out there,~sl:0:1.63~you wanna make your nest egg,~sl:0.02:2.31~you wanna reap your reward like me and the hellcat here.~sl:1.52~~tone~ [laughs] ~tone~
+109996	Where are you, exactly?
+109997	Jason, what you standing for? Sit!
+109998	What the hell? You were right there. Go back.
+109999	Go keep the old man company. Lord knows, it's someone else's turn.
+110000	We late enough, c'mon.
+110001	Oh yeah? What we after?
+110002	You leave Brian all alone? Go keep him company.
+110003	Here. Let me see. Oh yeah, that's all natural.
+110004	~t~In Spanish: Crazy bitch!
+110005	~sl:0.97~What the fuck?
+110006	~sl:0:3.07~And don't worry about Brian. Dude's retired.~sl:0.11~Only thing he's worried about is keeping Lori happy.
+110007	Relax, Jay I got this.
+110008	I want these all opened up. Yes, that one.
+110009	Excuse me, what you're looking at is what I was doing in there.
+110010	Put it in the lock up.
+110011	Shit, alright. Run down the truck.
+110012	Shit, alright. Now after the truck.
+110013	Car?
+110014	So, what you carrying?
+110015	Okay, the other one.
+110016	Damnit.
+110017	“Low profile”, we said low profile!
+110018	Brian's doing us a favor, you know? We need this intro, Lu.
+110019	Same.
+110020	Car to the lock up.
+110021	I bought these,
+110022	but would they look that good?
+110023	Jesus. Lose the heat, then maybe we can get this done.
+110024	~tone~[playful roar] ~tone~
+110025	Yeah. I dunno.
+110026	On their ass. Guess they got a tip off too, huh?
+110027	~sl:0:2.17~I don't like not knowing why those fucks are after us.~sl:0.19~It's just a matter of time before they find us again.
+110028	~sl:0:0.59~Yeah.~sl:0.31~You guys go first.
+110029	You know, what you're wearing right now looks pretty good, so...
+110030	Watch the fuckin' car, huh?
+110031	Yeah. Sorry about that.
+110032	Hey, I think I saw a space over there.
+110033	~sl:0:1.88~Don't think that's gonna work, Jay.~sl:0.24~Cops do know how to get inside of restaurants.
+110034	You getting a drink?
+110035	Uh huh, yeah, well, one night, we snuck in and a buddy of mine, he got it workin'.
+110036	Now, between you and me, in my early twenties, I took nudes. I have never regretted it.
+110037	~tone~[soft laugh] ~tone~Yeah. Okay.
+110038	Yeah, we made a little noise. Lose 'em?
+110039	So, you worked for Raul long?
+110040	~sl:0:4.63~He filmed me. He filmed me stealing the car, then he sent me the pictures.~sl:0.26:1.33~I don't know, he must have been on some~sl:0~police cameras or satellites or something.
+110041	Any of those spaces look good.
+110042	Oh. Let's head back.
+110043	Alright, now put it in the lock up.
+110044	~t~In Spanish: The car! Fuck, watch the car!
+110045	In, I am not doing this dinner alone.
+110046	See that uniform?
+110047	Why you dragging your feet? Let's go.
+110048	Great! You look good.
+110049	~t~In Spanish: We got company! Everybody ready!
+110050	You like normal?
+110051	All that, out. Yes.. all... that... out!
+110052	Your table is ready.
+110053	Party of four, Mr. Heder.
+110054	Yeah, yeah, I'll pay for that.
+110055	~t~In Spanish: Who is this fucking bitch?
+110056	Lucia, come on...
+110057	C'mon, restaurant's a bit of a drive, Jay.
+110058	~sl:0:3.68~Yeah, look for the white Port Vice City van, center of the lot.~sl:0.33~Open the back, put in the earpiece.
+110059	What you doing's so important? C'mon!
+110060	You know, enough to get the job done.
+110061	You playing with the car?
+110062	Sure you can...
+110063	~sl:0:3.49~His name is Raul. He's a bank robber primarily, although,~sl:0~from my understanding, he'll rob just about anything if he likes the take.
+110064	Oh, that's why you all jumpy.
+110065	No, no, no. Let's go.
+110066	Stop messing around please.
+110067	Stop fuckin' around! Lose the heat and put the car in the lock up!
+110068	Jason, why you standing there all silly? C'mon.
+110069	He wants it on the quiet, hmm? He only wants one of you.
+110070	But, uh, you're gonna get the surf and turf.
+110071	We're not that late.
+110072	Wanna head out? I don't wanna be late.
+110073	~tone~[tuts, sighs] ~tone~
+110074	The waiter will take care of you at your table, sir.
+110075	All of them in that stack, c'mon!
+110076	You know, I can buy my own clothes.
+110077	You're looking for the yellow SCOOP containers, get to work.
+110078	Welcome to Effluvia, elevator's right this way.
+110079	Sit down, Jay.
+110080	Put it on, we gotta move.
+110081	Mm. I don't know. I feel like I'm missing something...
+110082	Looks like it's down there.
+110083	No. I think those Guardia Brothers came back for their car.
+110084	Here you go. Thank you.
+110085	Got that angle grinder?
+110086	~t~In Spanish: Everybody on her. Take her out!
+110087	How slow you gonna do this? Fuckin' hourly workers!
+110088	You know, Brian's real punctual.
+110089	You know, Brian wants us there for cocktails.~n~~m~Uh-huh.
+110090	~t~In Spanish: Eyes on the truck!
+110091	I can buy my own clothes, you know.
+110092	It's fine. He probably just didn't want to talk over the phone.
+110093	Well.~n~~m~Uh, you know...
+110094	Okay, so should I...
+110095	I ever tell you the story of... a fairground that rolled into my home town when I was a kid?
+110096	Car, we're looking for a car.
+110097	~t~In Spanish: Who is this bitch?
+110098	Backup incoming.
+110099	You're not trying to keep this car, are you?
+110100	The fuck? Move!
+110101	Joy riding, huh?
+110102	Am I?
+110103	Go ahead, park it, kid.
+110104	Any of those spaces are good.
+110105	What, you wanna take something else?
+110106	This Raul?~n~~m~No, no. I work for him, though.
+110107	Getting close, we should find some parking.
+110108	We thought it'd be best if you didn't know.
+110109	Oh yeah, thanks.
+110110	~sl:0:2.31~Hey, they're turning this place upside down.~sl:0.3~Everyone's got a real hard on for this car, huh?
+110111	Cops.
+110112	Head on in!
+110113	Unintentional.
+110114	Those are some luscious locks right there.
+110115	You gonna stand there all night?
+110116	How's the drink, sir?
+110117	~t~In Spanish: She's after the car.
+110118	I'm in the bedroom.
+110119	Pronto, pronto, you deaf?
+110120	That's fine. Just follow them. See where they're taking it.
+110121	Yeah... got it.
+110122	I never smoke these when Lori's around.
+110123	Yeah. We hopped on them horses, and he cranked the speed up so fast we thought we was flying. ~tone~ [laughs] ~tone~
+110124	Thats nice. Good for him.
+110125	C'mon, I wanna eat?
+110126	So, how's retirement?
+110127	~sl:0:4.15~Uh, I thought we were going for cocktails. You started early?
+110128	I'm gonna go.
+110129	So, uhm, who is this guy? You know, besides Brian's old cellmate.
+110130	Stop wandering. Go back and look for the container.
+110131	Yeah, he's sayin' the car's at the port, lemme uh...
+110132	Put it in the lock up. Now.
+110133	Ravioli looks good.
+110134	The fuck you doing? Move your ass!
+110135	Uh, the uniform...~n~~m~Heard I was supposed to be boosting a car?
+110136	Yeah, I can see you! I can see you.
+110137	~sl:0:1.5~Oh, sorry. It just came through.~sl:0.74~Head on through.
+110138	~sl:0:2.97~hell, any... any resort that has a full bar and a~sl:0:3.09~pair of beach chairs to put our feet up on, yeah...~sl:0.52~It's been like a second honeymoon.
+110139	~sl:0.2:1.42~rough-looking guys at first,~sl:0:3.22~but then they were followed by men in expensive suits,~sl:0:3.45~and I gotta tell you it was them suited bastards that scared me.
+110140	Settle down, kid.
+110141	C'mon, Lu. You look great. Let's move.
+110142	Wait, what's happening?~n~~m~Watch your heads, boys, watch your heads!
+110143	Cuban?
+110144	Good, now let's see if we can find this thing.
+110145	'Ey, I need a drink before these drinks.
+110146	You wanna walk? Now that'll make us late.
+110147	~sl:0:0.54~Barkeep!~sl:0.53~Four Mai Tais.
+110148	~sl:0:3.19~Oh! I was-I was gonna order another round of drinks.~sl:0.55~Uh, I'll just go to the bar. Jason, you wanna give me a hand, huh?
+110149	Okay. You're wound up a little tight, what's up?
+110150	Man, I'm starving.
+110151	~sl:0:4.31~Alright. I will have the surf and turf, rare.~sl:0~And the lady will have the oysters.
+110152	Join us, Jason.
+110153	Seriously? C'mon!
+110154	Oh shit, shit, Slow down, man, slow down!
+110155	To the restaurant.
+110156	Aw, shit! I'm out of ammo!
+110157	That wasn't intentional!
+110158	All this out. I wanna see straight through to the back!
+110159	Better lose them first.
+110160	Shit! They got the car. We're done. Test failed.
+110161	Little while now.
+110162	I need you to get back in there and take the car to the dropoff.
+110163	The Coast Guard get it?~n~~m~C'mon!
+110164	Lose the cops and put... the... car... in... the... lockup.
+110165	Oh... nice work.
+110166	Brian. Cocktails. C'mon!
+110167	Not bad, not bad. Look at that.
+110168	Okay... so mysterious...
+110169	Yeah, yeah, the Guardia Brothers have one at the docks.
+110170	~sl:0:4.82~So, I reached out to him, and he said he wanted a car boosted, and I said,~sl:0.14:3.76~well, you could take care of that kind of thing in your sleep, no problem.
+110171	Take your time. No rush.
+110172	~sl:0:3.89~Uh, yeah, can I get, uh, two Mai Tai's right there?~sl:0.68~Thank you.
+110173	Jay, I'm starving! C'mon!
+110174	~sl:0:2.36~Yeah, I know. He'll want the full story.~sl:0.34~The less people know, the better.
+110175	Well, if you wanted to...
+110176	A well deserved rest.
+110177	yeah, lemme give him your number. He'll be in touch when you get there.
+110178	Damn. Worth the wait.
+110179	Hey, so, uh, we were hoping to get a meeting with Raul?
+110180	Yeah, let's take in the view.
+110181	Yellow SCOOP container. GPS has it back that way.
+110182	~t~In Spanish: Let's go, let's go!
+110183	I can buy my own clothes.
+110184	Compound's up on you left there.
+110185	Alright, let's get a move on.
+110186	Okay, you're clear. Now back to the docks, back entrance. Don't fuck around this time.
+110187	Reverse out!
+110188	A little.
+110189	Here we go, finally.
+110190	What you eating, man?
+110191	Cops are on their way. Clear out of there.

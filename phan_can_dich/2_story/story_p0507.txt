@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0507 | 350 dong | id 161867-162220
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0507_ban_dich.tsv
+# --- nhom 0x0092468b541f1d6d ---
+161867	Oop, work phone.
+161868	Suspects confirmed! Moving to arrest!
+161869	Not dying today!
+161870	Hands! Hands! Show me your hands!
+161871	I lost them!
+161872	C'mon, get a shot and take them out! Do your jobs!
+161873	Careful. Things don't go well for people with that kinda attitude.
+161874	No, you're done. Go home, and don't show your face around here again.
+161875	Uh-uh. You're not going anywhere. I'm not done with you.
+161876	Get those hands!
+161877	People like you don't last long here. Wanna find out why?
+161878	Get out! Out!
+161879	Clear out, or I will move you myself.
+161880	Shit! Suspect is getting violent!
+161881	Suspect's approaching!
+161882	Dispatch, I have a vehicle that matches the description.
+161883	Ignoring police orders is a serious offense. Let's go, I'm taking you in.
+161884	We have work to do, come on.
+161885	EMS is heading out.
+161886	Can you explain what happened to your friend here?
+161887	Look. At. That.
+161888	Sir, you need to move along.
+161889	Go ahead. Do it. See what happens.
+161890	Suspect got in a vehicle!
+161891	Hands behind... Hands behind your back!
+161892	Move back! Move back!
+161893	You're worthless!
+161894	I need to put this scumbag down already!
+161895	You raise that gun, you will get put down!
+161896	Not in my town. Put that way.
+161897	You punk!
+161898	Just don't kill me... okay? Okay?
+161899	Hope we find this one. I'm ready to administer justice.
+161900	Stop filming. Delete the footage. Go.
+161901	Move the vehicle!
+161902	On it! Got you!
+161903	~sl:0:1~Stay right there.~sl:0.44~Try to leave, and you'll become a suspect.
+161904	Out of the way, before you're a person of interest.
+161905	619, I see 'em too.
+161906	When we tell you to move, you move!
+161907	Letting you off with a warning.
+161908	Police! Hey! Don't you dare!
+161909	We have shots fired!
+161910	~sl:1.34~You're a cop... a survivor... they can't kill you...
+161911	~sl:0:3.53~You guys see the list of questionable individuals we got from the HOA?~sl:1.24:1.92~Got some renters we need to look into.~sl:0.44~We should just make renting illegal. That's how they infiltrate.
+161912	Come out here, hands up!
+161913	Cancel, dispatch.
+161914	On the ground! Now!
+161915	Zero tolerance.
+161916	Put that gun away.
+161917	Turn around! Turn around!
+161918	You need to get down!
+161919	Stop right there! Hands where I can see them!
+161920	Do it! Drop it!
+161921	Okay. I'm done with you. Get out of here.
+161922	I'll shock you!
+161923	That's not gonna fly here...
+161924	Okay, I'll be watching you.
+161925	I don't see her! Who's got a visual?
+161926	Dispatch, I think I have a situation here.
+161927	~sl:0:2.43~How do you guys handle restaurant workers taking breaks?~sl:0.46:2.4~No one wants to see them suckin' down cigarettes.~sl:0.17:4.32~We need little closed-off areas for them. Be easier to keep 'em in line, too.
+161928	We're not gonna keep asking you! Surrender now!
+161929	You did this to yourself!
+161930	~sl:0.4~Argh... oh shit... hurts so much...
+161931	Well, well! Gotcha!
+161932	What's your status? Are you hurt?
+161933	Spotted!
+161934	We don't like civilians hiding their faces here. And that mask doesn't match the aesthetic.
+161935	You are assaulting an officer!
+161936	I need to know what's going on here.
+161937	You'll need to file an official complaint.
+161938	Hey! No, you- you can't do that! Stop!
+161939	Any updates?
+161940	This is a matter for law enforcement, step back.
+161941	Get ready to put him down!
+161942	Dispatch! I'm pinned here!
+161943	So now you're harassing an officer? Noted.
+161944	Hey, hey... this is a nice town. Let's all just be nice.
+161945	Not telling you again. Go!
+161946	I need to administer some justice right now...
+161947	I can tell you really mean that.
+161948	Step away from the woman!
+161949	Now we're watching you...
+161950	This town's lucky to have me...
+161951	There's still room on the list. Let's find some lawbreakers...
+161952	~sl:0:1.79~We're finally cleared to treat rollerbladers at the~sl:0:2.05~same threat level of skateboarders.~sl:0.31~I've always said, rollerblading is just skateboarding for sexual deviants.
+161953	Lost visual, dispatch! Searching now!
+161954	Move and I'll shoot!
+161955	Be a good little dirtbag and come out here now...
+161956	Hold on that cancel, dispatch. This might be our suspect. Stand by.
+161957	Deviants can't hide for long. Just give it time...
+161958	~sl:1.53~No...
+161959	Got an officer down!
+161960	We can do all of them if we need to.
+161961	Dispatch, some dirtbag just stole my vehicle. Need to stop them now.
+161962	I'm stuck! I'm stuck!
+161963	Get away from the body!
+161964	That's right. Don't you move an inch...
+161965	No, no, can't let scum like that walk around.
+161966	We are not messing around! Stop now!
+161967	Pff... okay?
+161968	Oh I got you!
+161969	Smart. But I'm still keeping an eye on you.
+161970	I could put you on the list for that.
+161971	You little shit.
+161972	Dispatch, can I get a description of the vehicle?
+161973	You need to do as you're told.
+161974	The law requires you answer my questions.
+161975	'Ey! Here!
+161976	Watch the knife!
+161977	Not telling you again. Out. Now.
+161978	Hey. You speak when spoken to.
+161979	Get on the ground! Get down!
+161980	Hold on... I think that might be our suspect.
+161981	~sl:0:2.09~You gotta work on your appearance.~sl:0.22:2.03~It's a good thing you're on this side of the badge.~sl:0.31:2.61~If I saw you on the streets as a civilian,~sl:0.13:2.36~I'd kick you outta town at a minimum.
+161982	619... viewing unstable behavior... probably on drugs, might be our suspect... moving in now.
+161983	I can't get 'em!
+161984	Out. Now!
+161985	Suspect went that way!
+161986	Officer down here!
+161987	I'm out! Reloading!
+161988	Final warning! Drop the gun!
+161989	This is a waste of manpower, dispatch. Request to disengage...
+161990	One second... You're disturbing the peace.
+161991	Are you looking?
+161992	Suspect's feeling that!
+161993	Okay. I'll let you walk away. But we're watching you now.
+161994	Whoa! What is happening?
+161995	Always watching.
+161996	Yeah... hi.
+161997	Don't push it or we'll have to deal with you.
+161998	You want me to arrest you?
+161999	You want the stun gun?
+162000	Comply or get the stun gun.
+162001	The hell are you trying to do?
+162002	Cancel, dispatch. Doesn't match.
+162003	It's all part of the job.
+162004	There! Got you!
+162005	Yuss!
+162006	Yeah, what's it look like?
+162007	Don't move. You're a person of interest now. We need to talk.
+162008	You don't wanna be a problem here. Move.
+162009	Cancel that, dispatch. Keeping an eye, but this isn't our perp.
+162010	Put your hands up now!
+162011	You! Over here. I just wanna talk.
+162012	Suspect boarded a train!
+162013	I need assistance here!
+162014	Useless piece of shit!
+162015	Attempted murder of a police officer!
+162016	I'm not gonna tell you again, I'm just gonna do what I want to do.
+162017	Suspect confirmed! Moving in!
+162018	We have the suspect's vehicle!
+162019	I'm supposed to get backup! I need backup!
+162020	What did I tell you? Move. Now.
+162021	Suspect has a stun gun!
+162022	Yeah... Letting you off with a warning...
+162023	~sl:0:1.8~You hear a homeless guy snuck into town?~sl:0.3:2.75~I've been saying for years, if someone becomes homeless,~sl:0:2.06~we gotta put a shock collar on 'em.~sl:0.15~Zap 'em whenever they go somewhere they shouldn't.
+162024	Back to our duties...
+162025	Let's keep an eye on that one...
+162026	Hold up! Let me check something...
+162027	They're all over me! I'm pinned!
+162028	Vaping indoors. I'll put you on a ventilator for that.
+162029	Keep watching.
+162030	This town needs us more than they know.
+162031	I have real work to do, but we'll get to you soon enough.
+162032	Let's keep the streets clean.
+162033	~sl:0:1.15~Keep an eye on the fountain...~sl:0.77:1.76~People keep throwing change into it,~sl:0.04~and throwing change is essentially littering.
+162034	I don't have a visual, dispatch!
+162035	Engage!
+162036	Come on... come on!
+162037	Hey! You are obstructing an officer's duties!
+162038	She's armed!
+162039	Going on the list for that one...
+162040	Keep moving, we're busy here.
+162041	Hey, stop! Back it up!
+162042	You're gonna regret that!
+162043	Sir, mind telling me what's happening here?
+162044	Do not run. Do not struggle. We're gonna have a conversation.
+162045	I don't like that attitude...
+162046	Fuck! Fuck! Fuck!
+162047	Oh, yeah, and your point is?
+162048	Got another!
+162049	~sl:0:2.14~Saw some guy riding through town on a bicycle.~sl:0:3.63~No racing helmet, no polarized sunglasses, no spandex.~sl:0:2~Clearly biking out of necessity.~sl:0.37~Non-recreational bicyclists all gotta go.
+162050	Alright, back to work.
+162051	Off the scooter, c'mon.
+162052	Do not obstruct police operations. Put the phone down.
+162053	Do you realize what you just did?
+162054	Now I'm pissed...
+162055	Hmph. Yeah, you could say that.
+162056	That's illegal...
+162057	Dispatch, we're trapped!
+162058	No. I'm busy.
+162059	Stop! Turn around!
+162060	Suspect is armed!
+162061	Hold it. Gotta check on something.
+162062	Gotta find them and finish this...
+162063	Don't worry, I didn't forget you.
+162064	They're wounded!
+162065	Stop there! Ugh... the fuck am I looking at?
+162066	We got it from here. How 'bout you take a break?
+162067	Where you trying to go? Just stop!
+162068	No one would care if that one was gone...
+162069	Don't touch police.
+162070	Hey! Stop that now.
+162071	I don't have a visual!
+162072	I... I'm tapping out, dispatch. Can't keep this up... Suspect must be on drugs or something...
+162073	You're a real problem, aren't you? You want to find out what happens to problems?
+162074	Bet you're wishing you were a cop right now, huh?
+162075	Are you injured?
+162076	Oh shit... How is this happening? We're in control...
+162077	Keep following me. See what happens.
+162078	You need to stop now!
+162079	Oh, this is a big mistake!
+162080	You hit my leg!
+162081	Get in! Sit down!
+162082	I have eyes on the suspects!
+162083	Hey! Can't do that here!
+162084	When we say move, you move.
+162085	Give me your hands. That's an order.
+162086	Backup, dispatch. Send backup!
+162087	Just maintaining order.
+162088	FD just departed.
+162089	I don't remember what we were talking about.
+162090	Hold her down!
+162091	Who has eyes on?
+162093	What was that? Pitiful...
+162094	Drop it! Now!
+162095	Go ahead. Fight back. I want you to do it.
+162096	Fuck! Damn it!
+162097	You speak when I tell you to. It's not optional.
+162098	~sl:1.41~You get what you deserve...
+162099	Now let's clean up these streets.
+162100	Affirmative...
+162101	One bad move, it's over! I'm watching you!
+162102	Now don't move! Don't move!
+162103	That's enough! You need to stop this right now.
+162104	That is city property!
+162105	~sl:3.55:1~Goddammit!
+162106	Stay right there. I'm watching you.
+162107	He's trying to break loose!
+162108	Suspects are trying to run!
+162109	Everyone needs to move along!
+162110	Stop or I'll stop you myself!
+162111	Hey, no hard feelings, right? Right?
+162112	You guys been hanging around here long? See anything?
+162113	You act like that and I can do whatever I want to restore order!
+162114	Officer hit! Officer hit!
+162115	I'll shoot you! I will shoot you!
+162116	Police! Gun on the ground!
+162117	You're clearly mentally impaired, so I'll let you walk away.
+162118	We said drop it!
+162119	Let's get rid of some trash...
+162120	Officer down! A cop got killed!
+162121	What are you doing? Besides looking suspicious.
+162122	Keep those hands in the air!
+162123	Stop! Stop it! Stop right now!
+162124	They're coming out!
+162125	What... what the hell?
+162126	Police! Looks like I caught you.
+162127	You're never driving again. Come with me.
+162128	Go about your day.
+162129	Might have eyes on our problem, dispatch...
+162130	We're done. This is done.
+162131	That hit her!
+162132	Shut up. I do the talking here.
+162133	EMS just arrived.
+162134	Keep me updated on the situation.
+162135	We can't move here!
+162136	Argh! I'm hit! Taking fire!
+162137	Get back! Now!
+162138	I say go for a gut shot. Make it slow.
+162139	Stay out of our town!
+162140	You're not from Capri, are you?
+162141	~sl:0.66:0.7~Hey!
+162142	Okay... I have real problems to fix right now, but don't worry. We're not done with you.
+162143	Drop the weapon! Drop it!
+162145	Stop! I told you to stop!
+162146	Call the paramedics... I need help!
+162147	What the- No! Hey! No!
+162148	Yeah, approaching them now!
+162149	619, suspect fleeing on foot!
+162150	Come on... Don't die... We have to defend this town...
+162151	The longer this takes, the worse we all look...
+162152	Come on! Make this easy or it'll get even worse for you!
+162153	Let's hear that again.
+162154	Backup, dispatch! Send backup!
+162155	Hey! Take cover! C'mon!
+162156	You're getting off easy, you piece of shit.
+162158	You listening to me? You're done.
+162159	Stop the vehicle! Now!
+162160	Lost visual... but I'll find them!
+162161	Vehicle confirmed. Moving in to arrest.
+162162	Let us know if you can't handle it.
+162163	Need to get more aggressive out here...
+162164	No... that's not how we do things around here.
+162165	Police! Look what you all did.
+162166	Asking the wrong guy.
+162167	You heard me!
+162168	Capri PD... Surrender with your hands up!
+162169	We don't like scum carrying weapons around here. We're watching you.
+162170	Lost the suspect, dispatch. Should've dropped them sooner...
+162171	Those piercings are bordering on a misdemeanor...
+162172	Taking fire! Shooter location unknown!
+162173	Shots fired! I'm hit!
+162174	You gotta move, ma'am. Police order.
+162175	~sl:0:3.63~Can you let your fellow females know that this is what a real man looks like?~sl:0.2:4.11~I'm out here maintaining societal order and all the responses I get on Pester~sl:0:2.49~are females saying I look like I kick dogs.
+162176	Do I have to break that jaw? Shut up!
+162177	Get my back!
+162178	That's right. Now get out of my town.
+162179	So you like to cause trouble, huh?
+162180	Copy, dispatch.
+162181	Well that was stupid...
+162182	Do you need to get stun gunned?
+162183	These fucking leeches...
+162184	Suspect's trying to run!
+162185	That's him! Moving in!
+162186	Stop! I will shoot!
+162187	The longer you hide, the worse it'll get!
+162188	Yeah, that's her!
+162189	Might have something...
+162190	You, go, now!
+162191	Freeze! Don't move!
+162192	Don't do this... Don't... You're scum, you can't do this...
+162193	You good? Gotta be at the ready.
+162194	You need to comply!
+162195	A used car? Gotta arrest them.
+162196	Everyone, clear out!
+162197	It's you! Don't move! Freeze!
+162198	No eyes on suspect!
+162199	Confirmed! Send additional units!
+162200	Hands up! Hands up!
+162201	This one gonna be a problem?
+162203	Enough! Stop running!
+162204	I see you around here again, you won't be walking away.
+162205	Turn and face me.
+162206	Ma'am, I need you to tell me what's going on.
+162207	Do I need to deploy the shocker on you?
+162208	Ah... Argh!
+162209	Waste of life...
+162210	I can't die... I can't die...
+162211	Not gonna comment on that...
+162212	Out of the vehicle, now!
+162213	Lost eyes on suspect!
+162214	I don't have eyes on him!
+162215	Anyone have a visual?
+162216	You can't be here! Move it!
+162217	No excuses. Find 'em!
+162218	I'm gonna keep this professional...
+162219	You better watch yourself. Because we'll be watching you.
+162220	Clear out, now!

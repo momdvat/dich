@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan final_p0136 | 350 dong | id 249080-249429
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0136_ban_dich.tsv
+# --- nhom 0xc71e3ded1222cb92 ---
+249080	Yeah, no, you're done driving. Come on. Let's go.
+249081	Dispatch, unit's ready.
+249082	There's nowhere to go, c'mon, use your brain!
+249083	Stop that vehicle! Do it now!
+249084	Gonna flank 'em!
+249085	Dispatch, found one of these furry freaks!
+249086	C'mon, move in.
+249087	Oh God. Officer down! Officer down! Fuck...
+249088	I-I'll let you get away with that one. But don't try that shit again.
+249089	Gimme your hands. No sudden movements.
+249090	Last warning... Stop it!
+249091	Dispatch, where's back up? Don't leave me hanging!
+249092	I can search for a while! I'm already getting OT for this!
+249093	Our vehicle's fucked! We're screwed!
+249094	Last fucking chance... put it down!
+249095	Dispatch, confirmed, that's him! Approaching...
+249096	Everyone out! Let's move it!
+249097	Do we gotta problem here?
+249098	Goddamn it! C'mon, you're done, let's go.
+249099	Yeah, dispatch, I got her here! Moving to approach...
+249100	Stop or I'll-I'll shoot!
+249101	Stop it or we will engage!
+249102	Nice. Here, tag my unit.
+249103	Put the gun away. Now!
+249104	You're just showing that thing off, right? Don't do anything with it.
+249105	Dispatch, might have our suspect here!
+249106	Are you trying to piss us off here?
+249107	Final warning or we'll use force!
+249108	The hell? You bold talkin' to an officer like that.
+249109	Oh you want to cause problems huh?
+249110	Be better for all of us if you shut up.
+249111	She stayin' right there!
+249112	On the scene in search of the guy.
+249113	A'ight! Just stay right there!
+249114	You, get out of there! ASAP!
+249115	Hey, hey stop it!
+249116	Lost 'em, still looking.
+# --- nhom 0xc690cd1bbaa169a2 ---
+249117	This it, homie.
+249118	I think you read your map wrong, bro...
+249119	Yeah? Now what?
+249120	Wannabe hard but they gonna regret it.
+249121	In Spanish: Ay-ay... somethin' ain't right.
+249122	I'm not your friend, bruh.
+249123	In Spanish: Good luck if you run into my cousins, or my Grandma.
+249124	In Spanish: Search! Gotta be here!
+249125	Leave now!
+249126	Okay? Fuck you too then...
+249127	In Spanish: Closer!
+249128	Get goin' coño.
+249129	In Spanish: Fuck, they're taking the transport!
+249130	Fuck outta here, bro.
+249131	Got so much shit goin' on, you know how it is...
+249132	In Spanish: Let me do it.
+249133	In Spanish: My bro.
+249134	Funny. Now get outta here.
+249135	In Spanish: She looks so ghetto.
+249136	In Spanish: Hey, come here!
+249137	In Spanish: Look at these motherfuckers.
+249138	Eh, fine...
+249139	Motherfucker! Ay! Ay!
+249140	You know them or somethin'?
+249141	Uh, what you say?
+249142	In Spanish: Catch him!
+249143	What's this gonna be, huh?
+249144	In Spanish: These people are in the raffle for a bitch-slap.
+249145	Don't fuck with me, man.
+249146	Get off of me fool!
+249147	Fuck it, what? What?
+249148	In Spanish: Anybody sees them?
+249149	Fuck you gonna do anyway?
+249150	In Spanish: Here, here!
+249151	Do what you want, then...
+249152	How's that feel, bitch?
+249153	Nothin' here for you, man.
+249154	In Spanish: What is this, how did they get in?
+249155	We don't know you, bro.
+249156	In Spanish: C'mon, where are you?
+249157	Get the fuck on! In Spanish: Now!
+249158	You good, bruh, or what?
+249159	Put that shit away. Act smart. Even if you ain't.
+249160	Bro, just like that... ain't got shit to say.
+249161	Okay, that's it, baby. You had your lil' experience. Go on and tell the group chat all about it...
+249162	In Spanish: What was that, what was that?
+249163	We ain't doin' this shit. Okay?
+249164	Uh? Something wrong with you, bro.
+249165	Next time I call mis primos and we run a train on your ass, yeah we nasty.
+249166	She so lucky she look good 'cause she woulda been dead if not.
+249167	In Spanish: Ay! Here!
+249168	We're done. You ain't shit.
+249169	You need to leave, adios.
+249170	Let your girl explore. People got open minds these days.
+249171	That's it bitch, run.
+249172	He's gone, I don't know what happened!
+249173	Y'all ain't serious... not round here...
+249174	Ay, come here, come here, lemme help ya out.
+249175	Fuck you think you doing here?
+249176	In Spanish: Dude what are you waiting for?
+249177	Ayo, come handle this motherfucker with me!
+249178	Bro stupid as fuck bein' out here alone...
+249179	That's what I like to see...
+249180	Yeah. Chill, tata. It was never that serious.
+249181	In Spanish: Hello? Ay people!
+249182	In Spanish: Thief! Stop her!
+249183	Oye! Let's jump this fucker!
+249184	I'm in, homie!
+249185	In Spanish: People, this doesn't look good.
+249186	In Spanish: Fucking go. Stop fucking with me.
+249187	You ain't gonna do shit. Now fuck off.
+249188	You fucked up. Get outta the car before I fuck you up further.
+249189	Whatever, bro. Do what you gonna do. Shoot me in the back since you an asshole.
+249190	And I ain't scared to use it, homie...
+249191	You sneaky bitch!
+249192	In Spanish: If I catch you I'm going to wreck you.
+249193	Bro, you think 'cause you cute you can just get away with anything, huh...
+249194	I'm done, bitch. What don't you understand?
+249195	This is not your business, bro.
+249196	Let's do this then, man.
+249197	Enough. Be quiet. Leave.
+249198	In Spanish: Focus on this!
+249199	This between us dudes, mimi, sorry.
+249200	In Spanish: Bro, only cash.
+249201	I told you this ain't a game, bro!
+249202	Okay, fool.
+249203	Ayo, you want this?
+249204	Pfft, you a bitch.
+249205	You? Nah, let's go!
+249206	Step out the vehicle, man.
+249207	You ain't goin' nowhere, best say your prayers now!
+249208	In Spanish: Squeal bitch!
+249209	Naw. Somethin' funny...
+249210	Cut that shit out, homie.
+249211	In Spanish: Fuck you doin'? Come with me!
+249212	Fuck you, bro. You know how much my head hurt right now?
+249213	Naw. You ain't even worth it.
+249214	In Spanish: We expectin' company?
+249215	Bitch think she cute, bro...
+249216	Better not be playin' games with me, homie.
+249217	In Spanish: Need bodies here! Now!
+249218	Nah. You a stranger, bruh.
+249219	Okay. In your own time, bro...
+249220	Either you do something, bro, or you keep walking.
+249221	Baby baby baby... why you do this to yourself? In this neighborhood you a seven out of ten, baby, go back to the beach.
+249222	In Spanish: Dude! You can't just wander anywhere around here man...
+249223	In Spanish: I'm coming, bro, don't get nervous.
+249224	She really lonely, bro.
+249225	Somebody call you for services or somethin'?
+249226	In Spanish: What you barkin' at?
+249227	I'm out, bruh.
+249228	Okay, bro! Damn! Okay...
+249229	You like Cuban food huh, bro? You want us to fuckin' rumba for you too?
+249230	In Spanish: People.
+249231	Fuck you all tryin' to prove?
+249232	In Spanish: Go go.
+249233	They pussy and wet...
+249234	Yo, you out here looking for a good Cafecito, huh? The real authentic shit...
+249235	In Spanish: Seriously? I see you, bro.
+249236	Motherfuckers fuckin' around.
+249237	In Spanish: It's nothing, man.
+249238	You weak, bro.
+249239	Lemme guess, he got gringo money, but a gringo dick so you cheat all the time.
+249240	Better keep your mouth shut.
+249241	Leave now. Take your ass to bed.
+249242	That's an innocent woman, bitch.
+249243	Don't push me, man.
+249244	In Spanish: Goddamnit.
+249245	You think this a game? Get goin'!
+249246	Yo stop!
+249247	Take that shit somewhere else!
+249248	In Spanish: Do what we say before it's too late.
+249249	He's back! Fuck!
+249250	You the feds or somethin'?
+249251	Who the... somebody broke in!
+249252	She Cuban, bro? She crazy as fuck and her family crazy too, leave that shit to me.
+249253	Yo, you should really knock, bro.
+249254	You feel me now?
+249255	Baby! Nena! This a dangerous part of town for a beautiful girl...
+249256	In Spanish: Drive off, motherfucker!
+249257	In Spanish: Careful, don't break your leg.
+249258	Tssk, watch yourself.
+249259	Bro! Get down!
+249260	You don't need shit from us.
+249261	Funny. Now scram.
+249262	You all alone out here. You think I'm all alone?
+249263	Get off of me! Is you crazy?
+249264	Hello! I see you fool!
+249265	In Spanish: Shut up before I make you eat a dick!
+249266	Get the fuck outta here, homie!
+249267	Come back again!
+249268	Just like I trained you.
+249269	In Spanish: Right fucking here!
+249270	In Spanish: This guy gotta be one of those incels.
+249271	We don't fuck around, bro!
+249272	Don't come back or it's over for you!
+249273	Whatever, fuck this.
+249274	In Spanish: Now?
+249275	You messed up with the weakest bitch you could find, but now I'm comin'.
+249276	In Spanish: Damn, eyes up.
+249277	Dock's closed, homie.
+249278	You know the whole neighborhood about to come down on your ass, right?
+249279	In Spanish: Shit! They killed one of us.
+249280	In Spanish: You're out of moves!
+249281	Fuck it. I'm gone, bro.
+249282	Fuck kinda shit you on...
+249283	Eyes, man... the fuck?
+249284	Oye! You don't hear me?
+249285	In Spanish: Gang! Somebody rollin' up and they armed!
+249286	Talking to you... time to go.
+249287	In Spanish: Ay-ehm... I'm blind, I saw nothing.
+249288	What? Okay, okay, chill homie!
+249289	Put that shit back. Now.
+249290	I'll call my cousin. He Leonida State PD.
+249291	Give me that shit or I start shootin'!
+249292	In Spanish: Don't be a bitch bro, take it.
+249293	Oh, you want more?
+249294	Does it look like I wanna talk to you?
+249295	You ain't never pulled the trigger a day in your life.
+249296	Bro, where your sugar baby, man? I think I just saw her with my cousin!
+249297	He don't deserve this shit.
+249298	Come here... come take this shit!
+249299	Bro? Get outta here!
+249300	You can do so much better, Mami. I'd never even let you walk anywhere if you were with me.
+249301	Ooh, and you can take a joke, you the perfect woman.
+249302	Ooh, you messy!
+249303	Oh, I see. You frustrated, huh?
+249304	I'm fucking talking to you...
+249305	Private dock. Fuck you think this is?
+249306	Takin' his sweet ass time.
+249307	Hey! Fuck you think you doin'?
+249308	In Spanish: Shit, where the fuck they go?
+249309	Baby if you're Cuban, speak up, serious.
+249310	So how is this gonna go, man?
+249311	In Spanish: Couldn't handle everything?
+249312	There go another one!
+249313	Nice fit, Papi.
+249314	Messing with the wrong motherfucker!
+249315	Go off on these bitches!
+249316	Y'all see this motherfucker?
+249317	In Spanish Catch her!
+249318	Fuck outta here, fool!
+249319	Yeah. Be grateful for life, homie.
+249320	In Spanish: Ay, one of you come here a second.
+249321	In Spanish: Come on bro, finish this idiot.
+249322	Where you goin'? I thought we was cool?
+249323	In Spanish: What you got?
+249324	In Spanish: Shh! I got it, damn.
+249325	Fuck it. This a waste of my fucking time.
+249326	In Spanish: Bro. You heard that?
+249327	In Spanish: Everybody with me, now!
+249328	We got someone here, bro!
+249329	You like to push your luck, huh?
+249330	Exactly. Ain't shit to say. Go home.
+249331	You don't even know, I could change your life!
+249332	In Spanish: Shit. Who sees 'em?
+249333	In Spanish: Where the fuck she go?
+249334	In Spanish: Bro, VC girls are down bad for Cubans... they're addicted to us...
+249335	Coño mija, why don't we meet you at the club instead? More fun there...
+249336	Bros.
+249337	Get off my ass, I'm telling you.
+249338	Don't she got somebody at home who love her.
+249339	Naw. They with me, fool.
+249340	You fucked up, bro!
+249341	In Spanish: What else you want, a kiss?
+249342	Fuck outta here! Dale!
+249343	Not tellin' you again, get outta here, bro!
+249344	Compadre, shut the fuck up.
+249345	This look like a fuckin' tourist spot, bro...
+249346	In Spanish: Ohh, this dude is dangerous. Better watch out!
+249347	In Spanish: They can't take anything!
+249348	In Spanish: Come with me, don't wanna see you goofing around.
+249349	Childish, man...
+249350	Known a lot of guys like you, bro. A lot.
+249351	I got that good shit.
+249352	What you playin' for?
+249353	Oh you're dead now, homie!
+249354	Yeah, you need to chill, bro... 'cause shit was about to go down.
+249355	In Spanish: Go, hurry.
+249356	In Spanish: See you never.
+249357	In Spanish: Bro, move.
+249358	Mami, you should see my Gallivanter.
+249359	In Spanish: Run after them!
+249360	'Bout to end you, you know that right?
+249361	So wassup, homie...
+249362	Who's this motherfucker?
+249363	So what now, homie?
+249364	In Spanish: You guys see him?
+249365	Tata, lemme show you a good time in Lil' Cuba!
+249366	Okay... thank you.
+249367	Okay. This is that place, homie...
+249368	In Spanish: Enough, let's go someplace else.
+249369	You fucked around and found out.
+249370	You tryin' to do this or what, homie?
+249371	Time to walk, bitch.
+249372	I don't give a fuck, homie.
+249373	Walk away, bitch.
+249374	Man, quit it. Just get outta here.
+249375	Fuck you doin', fool?
+249376	If you don't fucking move, man!
+249377	What you don't understand, bro? Get the fuck outta here.
+249378	Man?
+249379	You tell your girl she can't make new friends?
+249380	Be cool, man...
+249381	Come see this new car I got mi primo customizing.
+249382	She'd ruin your life anyway, bro.
+249383	In Spanish: Yo, come here, I got someone trying to act tough.
+249384	Oh, we got a gangsta girl here.
+249385	In Spanish: You guys see her?
+249386	Everybody out here got my back, what you got?
+249387	What are you still doin' here, fool?
+249388	What? You tryin' to hurt my feelings?
+249389	What's wrong with your man? He racist or somethin'?
+249390	Mira, mira... Someone looking for a Cuban sandwich and got lost, bro.
+249391	Get back! Chill the fuck out before you regret shit!
+249392	In Spanish: Pick it up before my cousins find out.
+249393	I know you ain't from around here cause shit ain't a game.
+249394	Tell him this none of his business.
+249395	Shoulda walked away... You still here though...
+249396	In Spanish: The fuck he go?
+249397	In Spanish: Bro, move!
+249398	No time for games.
+249399	Nah, nah... listen, chill. Take a breath. Think about what you wanna do...
+249400	You all don't know who you talkin' to, it's crazy.
+249401	Yo... ay, need someone here!
+249402	In Spanish: Bro you never learn.
+249403	Nah, I must've not heard you right...
+249404	Uh? Fuck it.
+249405	In Spanish: Weird.
+249406	Come here, come get it!
+249407	I want everything you got! Now! Let's go!
+249408	Thank yuh.
+249409	Lemme protect you out here, other men are dogs!
+249410	Fuck you doin' here, bro?
+249411	What? Try me!
+249412	In Spanish: My pleasure, now walk.
+249413	A'ight, shit just fun, mima, like you know what it is...
+249414	Time is tickin', homie.
+249415	You out here tryin' way too much. Just sad, bro.
+249416	Stop! Fuck!
+249417	He'll bleed like a bitch and it's that time of the month.
+249418	She's gone, bro.
+249419	You like anybody that don't want you.
+249420	Bro. Everybody got a gun around here, man.
+249421	Yeah? So wassup?
+249422	Ain't no way a Mamacita like that hangin' with you unless you payin'!
+249423	Go home, titi! Dream about me. Cause I'mma dream about you.
+249424	In Spanish: Yo, enough!
+249425	In Spanish: End it, homie.
+249426	One fucker down, get the other! Dale.
+249427	Not gonna lie, you look good as fuck. So... I'm gonna let you leave.
+249428	In Spanish: Fuckin' cuckold...
+249429	That reminds me, I have a motherfucker to beat up too, I gotta go.

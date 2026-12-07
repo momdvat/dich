@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan story_p0594 | 350 dong | id 188043-188397
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0594_ban_dich.tsv
+# --- nhom 0x8835f7f685328203 ---
+188043	Ah! Yo! Can you believe this bitch?
+188044	Yo, fuck all this noise, bro. I'll just get a RydeMe.
+188045	You do this and you're so fucked...
+188046	In Spanish: Tsk... dumbass.
+188047	Pssh... Okay, all good. I ain't trying to die before the party anyway.
+188048	Tsk... the fuck is going on? You're gonna fuck up my fit!
+188049	Yo, what's taking so long, man? You drive like mi abuelita, bro.
+188050	In Spanish: Ah... bro...
+188051	Whoa... the fuck is this?
+188052	Yo, put something on, let's see what these Vice City radio stations are like.
+188053	What's up, you trying to get friendly?
+188054	Oh shit! Oh shit. Yo, say it was their fault.
+188055	Oh shit! We're about to pull up!
+188056	Ay, yo, yo. Cut the radio. Shit's distracting.
+188057	Mm... motherfucker...
+188058	What the fuck? Yo, did you pregame before the party? Goddamn!
+188059	The fuck? Stop!
+188060	Bro, bro, bro! You have precious cargo!
+188061	Yo! Get on the fucking road before you fuck up my hair, man! What?
+188062	~sl:0:2.31~Alright, alright. Look, I'm done. I c- I can't-~sl:0:2.09~I can't take it with your fucking driving, okay?~sl:0~I can't. Let me out.
+188063	Okay... what the fuck?
+188064	You forgot how to drive or some shit?
+188065	Ay, ay, ay! Enough! I think the city heard you.
+188066	Alright, fuck you! Fuck you!
+188067	Whoa! I was just about to invite them to the party.
+188068	Ridiculous, bro...
+188069	Hm. I'll catch you later...
+188070	Mm... shit!
+188071	In Spanish: Motherfuckers!
+188072	I'm the wrong fucking guy!
+188073	Ha... you stupid motherfucker!
+188074	Oh shit, someone call the vet!
+188075	~sl:0:1.23~In Spanish: Goddamn.~sl:0~Yo, it's like south of the border with these fucking bumps.
+188076	Yeah you're fucking dead, you hear me?
+188077	Yo... what kind of security are you? Get back in here. Let's go!
+188078	Texting and driving while on the clock? The fuck is this?
+188079	In Spanish: C'mon, motherfucker!
+188080	See? That's what happens when you let those little fuckers run around.
+188081	~sl:0:1.19~Hey! What's up?~sl:0.24~In Spanish: Everything good?
+188082	C'mon, you fuck!
+188083	Uh... I'm not trying to pull up in this fucking thing, the fuck?
+188084	Ay, throw on some music or some shit.
+188085	You're so fucked! You're so fucked you don't even know it! Ha! Ha!
+188086	Ay, yo, why we stop?
+188087	Ah! Get those motherfuckers! Don't let them hit us!
+188088	Oye, for real, bro. Pay attention to the road. I'm trying to get to this party in one piece.
+188089	Bro. I thought we were going to a party? Where the fuck are we?
+188090	Mm... Fuck! Fuck you!
+188091	Ay, yo. Your driving's making me nervous, bro. I'm not trying to get all sweaty before the party, man.
+188092	Can you back up some?
+188093	~sl:0:0.96~In Spanish: Don't fuck with me,~sl:0~I gotta ride this piece of shit? I thought I was in Vice City...
+188094	Ay... right there's good.
+188095	C'mon! We got a party to get to!
+188096	Fuck you, you fucking piece of shit!
+188097	Ha, yeah. All good.
+188098	Yo... you trying to get fucked up?
+188099	In Spanish: Son of a bitch! You got us stuck!
+188100	Mm... bitch... fucking... bitch...
+188101	~sl:0:3.32~Yeah, yeah, yeah, yeah, yeah, yeah, yo, fuck it. We... We can walk from here.~sl:0~We got legs, right? Yeah!
+188102	I don't know h- Yo! I don't know how the fuck you got hired, bro. For real!
+188103	Ay, driver's got a lead foot. I like it.
+# --- nhom 0xa695f57233a3c41b ---
+188104	Liberty City Wrath
+188105	White
+188106	Gray
+188107	Doubloons
+188108	Body Hair
+188109	Velvet
+188110	ED Comics Universe
+188111	Unique
+188112	Base Layers
+188113	Bandeaus
+188114	Covers
+188115	Liveries
+188116	Faces & Heads
+188117	Merch
+188118	Round
+188119	Graphic Crop Tops
+188120	Los Santos Panic
+188121	Tube Tops
+188122	Tennis
+188123	Gaiters
+188124	Meteorites
+188125	Camisoles
+188126	Brands
+188127	Visors
+188128	Pink
+188129	Lounge Shorts
+188130	NINE1NINE Dancers
+188131	Tactical
+188132	Bespoke
+188133	Plain
+188135	Delights Dancers
+188137	Mementos
+188138	T-Shirt Dresses
+188139	Rally
+188140	Bucket Hats
+188141	Collectible Items
+188142	Designs
+188143	Award
+188144	Vice City Manatees
+188145	Sports Bras
+188146	Fedoras
+188147	Sport
+188148	Square
+188149	Jumpsuits
+188150	Paddle
+188151	Orange
+188152	Wrap
+188153	Octagonal
+188154	Beanies
+188156	Patterned
+188157	Earrings
+188158	Purple
+188159	Slogan
+188160	Heels
+188161	Beige
+188163	Corsets
+188164	Motorbike
+188165	Gloves
+188166	Front Tint
+188167	Graphic T-Shirts
+188168	Collectible Cards
+188169	Suede
+188170	Ski Masks
+188171	Sweatshirts
+188172	BodyCheck T-Shirt
+188173	Sandals
+188174	Swimsuits
+188175	Boots
+188176	Graphic Tank Tops
+188177	All-Terrain
+188178	Vice City Narcos
+188179	Velvet Flip
+188180	Hoodies
+188181	Special Nails
+188182	Patterns & Designs
+188183	Found Headwear
+188184	Bikini Bottoms
+188185	Extreme
+188186	Personal Necklaces
+188187	Henley Tops
+188188	Boonie Hats
+188189	Bralettes
+188190	Bonus
+188191	Twin Bun & Headband
+188192	Yellow
+188193	Willie's Creations
+188194	Overalls
+188195	Tops
+188196	Los Santos Corkers
+188197	Leather Shorts
+188198	Sand
+188199	Wraparound
+188200	Black
+188201	Track
+188202	Plaid
+188203	Current Found Eyewear
+188204	Earring
+188205	Slippers
+188206	Headscarves
+188207	Curated Wraps
+188208	Vice City Flamingos
+188209	Liberty City Swingers
+188210	Smart Shoes
+188211	Shrug Tops
+188212	Headsets
+188213	Cardigans
+188214	Hockey Masks
+188215	Bikini Tops
+188216	Swim Shorts
+188217	Equipment
+188218	Pre-Loved Sneakers
+188219	Scarf Tops
+188221	Helmets
+188222	Off-Shoulder Tops
+188223	Ammo
+188224	Upper Ear
+188225	Vice City Club de Fútbol
+188226	Pawn & Gun
+188227	Athletic
+188228	Weapons
+188229	Bustiers
+188230	The Legends of Ratface
+188231	Socks
+188232	Cowboy Hats
+188233	Cateye
+188234	Butterfly Dagger
+188235	Browline
+188236	Flats
+188237	Found Eyewear
+188238	Bodysuits
+188239	Outdoor
+188240	Respirators
+188241	Slides
+188242	Sports Jerseys
+188243	Headbands
+188244	Frame Materials
+188245	Rectangle
+188246	Watches
+188247	Right Wing: America's Hero
+188248	High Tops
+188249	Neckwear
+188250	Bottoms
+188251	Military Headwear
+188252	Jack Of Hearts Dancers
+188253	Flip Flops
+188254	Los Santos Pounders
+188255	America's Next Top Hooker
+188256	Current Found Headwear
+188257	Sell Collectibles
+188258	Lingerie
+188259	Slip-Ons
+188260	Long Sleeve Tops
+188261	Sun Hats
+188262	Liberty City Penetrators
+188263	Espadrilles
+188264	Polo Shirts
+188265	Low Tops
+188266	Wristwear
+# --- nhom 0xe6b5a1374d5e4bd2 ---
+188267	“Do the world a favor and jump”. Yo, man, what the? Tell that to the subs!
+188268	~sl:0.51~Yeah, I'm serious! This pic could be, like, a tier-two fan reward!
+188269	What you waiting for? Get up there, let's make you Snapmatic famous.
+188270	~sl:0:0.7~Alright...~sl:1.34:0.7~Here.
+188271	Way to steal my clout, bro.
+188272	Oh God. You're... a crazy person aren't you?
+188273	So... how you doin'?
+188274	~sl:0:2.8~I will... beg...~sl:1.1:3.33~I'll beg on my way down! What's up, cars?
+188275	Man, nobodies gonna believe this...
+188276	Grab my hand! Quick!
+188277	Wait, that's-that's my bike!
+188278	Wow, shit. Not gonna lie, thought you were a psycho...
+188279	You see what I did there?
+188280	Oh shit, I'm slipping...
+188281	Ugh, I can't keep this up. Forget it, just help me!
+188282	That's insane! Just get up here and help me!
+188283	~sl:0:2.79~Hey, hey! Shoutout VC!~sl:0.49:6.29~Downtown, Crosstown, honk at ya boy, Caden O, whoop, whoop!~sl:0.58:0.7~Whoa!
+188284	Oh... sick, yeah. You just wait!
+188285	Uh-huh. You got some muscle, huh?
+188286	~sl:0:0.7~Oh, my phone...
+188287	Is that that fire department!? I'm saved! Oh, shit...
+188288	And steal that guy's two followers? Nah, I couldn't...
+188289	You motherfucker, get off my bike!
+188290	Thanks but, did I even scratch my arms?
+188291	Priorities, man. C'mon.
+188292	Okay, fine. Just pull me up!
+188293	~sl:0:3.44~I mean, don't make me beg, c'mon... 'cause I, uh...~sl:0.93~I'll beg!
+188294	Shit, I need some evidence or something...
+188295	Like me now before I'm famous!
+188296	Fuck... you fucking asshole!
+188297	Help! Wah!
+188298	~sl:0:2.95~Oh, s-s... I'm sorry... I don't even...~sl:0.44~I don't even want you to see my face... it's just...
+188299	Y'know it's not too far. Just roll when you hit the asphalt.
+188300	Y'know I-woah!
+188301	Hey! Hey! Pull me up!
+188302	~tone~ [exclaims] ~tone~Gonna go viral, baby!
+188303	No-no, wait, wait, wait, take a pic!
+188304	~sl:0:2.58~just soak it up! Okay... soak it up!~sl:0.25:2.14~Hit that donate button, baby, huh?~sl:0.18~Ping, ping, ping, ping, ping, ping, ping, ping! Donate!
+188305	Huh. You seeing that guy up there?
+188306	That pic's insane, man.
+188307	~sl:0:4.75~Can't believe that happened. Holy shit...~tone~ [relieved panting] ~tone~
+188308	Maybe I'll just find another bridge.
+188309	Land on your head next time.
+188310	Just glad you're in one piece.
+188311	You're that desperate for attention?
+188312	Sent.
+188313	Get your phone and take the pic already!
+188314	What the hell? Are you trying to catch me with that?
+188315	No! I'm too empathetic to die!
+188316	C'mon, focus. I'm the main event here!
+188317	~sl:0:1.82~Alright.. ooh, God!~sl:0.1:2.64~Ah! Alright, now, now y'all, all y'all, y'all...~sl:0~y-y'all freakin' out in the chat... yeah j-just chill!
+188318	Yeah, that's how we do it in the biz!
+188319	Can't wait to watch your next vid, “Jackass Moron Dies Doing Dumb Shit”.
+188320	I-I saw you! Can you, can you help?... Please?
+188321	Shit brother, you okay?
+188322	Yeehaw! Oh, your boy's... startin' to sweat up here!
+188323	Ooh... damn.
+188324	Wait till my subs hear about this...
+188325	~sl:0.59:0.7~Come on...
+188326	You-you bring that back! No...
+188327	~sl:0:1.34~Woo! Ooh... okay... alright.
+188328	Forget the clout, let's get you up.
+188329	Man, that was a good, good prank.
+188330	Hey, good job buddy! Walk it off.
+188331	Man, that view's really something, huh?
+188332	H-Hello? Hello? Shit...
+188333	No! No! Shit. That's my bike...
+188334	What's up? You out of data?
+188335	Walking with my feet like some nobody...
+188336	Newbies, what's good? Welcome, welcome. Respect you. Love you.
+188337	~sl:0.23:3.36~imagined it, and it was just... it was really hard to think about...~sl:0.36~It hurts too much, you know? It hurts too much...
+188338	~sl:0:3.46~Ahh... Fuck, oh no! Argh-uh!
+188339	Damn. Nearly had one less idiot in the world.
+188340	Ooh, your boy... we sweatin' up here, man. We sweatin' up here... whoa!
+188341	You showing Snapmatic what an attention whore is?
+188342	~sl:0:3.42~Okay, now, yo, yo, yo... all you new viewers out there,~sl:0.56:1.08~you like what you see?
+188343	Wow, you think so? Fuck yeah...
+188344	Oh, no!
+188345	Hey, it was, y'know. It was inevitable...
+188346	Okay? I'm awesome! Wait till I show my viewers the mad bruises. They're gonna eat this up!
+188347	We making it to 50K today, baby. I feel it. You feel it?
+188348	Wait... you can't just leave me here!
+188349	Don't do it again though...
+188350	Hey. What you doin up there?
+188351	Nah way. My followers are gonna go crazy when I post about this! Falling off that bridge is the smartest thing I ever done.
+188352	Gonna call it, “Insane Sexy Daredevil Dies Almost – Scary”.
+188353	Well, it's definitely... content.
+188354	Way to steal my clout, girl.
+188355	It's the maternal instinct! C'mon, take it quick. I'm not even acting! It'll look so real...
+188356	~sl:0:2.39~I come up here to get perspective, you know?~sl:0.33:2.97~Now, I gotta get perspective, see the big picture, right?~sl:0.24:0.79~We're talking, like...
+188357	No, don't you dare! Don't you–Ugh, shit!
+188358	Ow, shit, ow, fuck...
+188359	Can't resist a pic, huh? Wait, let me take my shirt off... Woah!
+188360	No, don't–don't go!
+188361	That's my bike!
+188362	It's not that hard!
+188363	~sl:3.01:2.77~Uh-oh, mama, baby boy's in trouble!
+188364	How will my fans freak if they can't even see me?
+188365	Wow, that's mean. I mean like, mean, mean.
+188366	I was about to hit 50k.
+188367	Wish I had my bike though...
+188368	~sl:0:3.08~I put my heart on the line for you everyday! Whoa...~sl:0.12~Right? That's where I'm truly vulnerable.
+188369	Wait, are you leaving?
+188370	I gotta check my Snapmatic...
+188371	You like what you see? Lemme know, chat!
+188372	Couldn't have got it without you!
+188373	Woah, what are you doing? That's not funny! That's not funny!
+188374	Got the shot!
+188375	Shit ,man, Great drop, terrible dismount. I give it a five point five.
+188376	They won't believe I'm alive.
+188377	Ugh, whatever, just hurry!
+188378	Just take another. And get me in it this time!
+188379	Content, that's what. Pure, top-tier content.
+188380	I dunno man, I don't wanna get in the way of natural selection...
+188381	Gotta admire that upper body strength, brother.
+188382	Yo, and shoot me that pic.
+188383	~sl:0:4.61~A-ah, la- ladies, but don't-don't you worry, don't worry...~sl:0:2.49~whoa, don't panic, don't panic...
+188384	You're not even pointing it at me!
+188385	Oh God, was that my bike?
+188386	~sl:0:0.88~Holy crap...~sl:0.82~Seriously, I'm two inches from certain death.
+188387	~sl:0:2.82~we're talking like forty five K on my last post, like, what...~sl:0.19~Okay, okay, whoa...
+188388	Seriously? I can't post that shit.
+188389	Y'know what'd go really viral? Some moron falling off a bridge.
+188390	Thanks for the help...
+188391	Yeah, okay. Enjoy the clout, bro.
+188392	Wow, congrats on not dying!
+188393	Where you at, Vice City girls? Hoping to catch a glimpse of you lovely ladies.
+188394	It's all for you, baby! Mm, mm, it's all for you!
+188395	Please tell me you didn't delete it?
+188396	~sl:0:2.29~Come on, man! Yeah, whoa... t-~sl:0.82~two inches from certain death!
+188397	Fuck you, you fucking made me fall!!

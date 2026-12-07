@@ -1,0 +1,284 @@
+# GTA6 VIET HOA | phan final_p0336 | 280 dong | id 314976-315255
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 280 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0336_ban_dich.tsv
+# --- nhom 0x260f103c8ed87f72 ---
+314976	Luxury sedan designed for a comfortable ride. Recognizable by its sharp, angular profile.
+314977	Airport tug used for towing long baggage trains. Compact and heavy, with plenty of pulling power.
+314978	Classic muscle truck with a long pickup bed, often protected by modern security features.
+314979	Convertible sports car that rose to prominence as a status symbol in the 1980~case_lower~s~case_end~.
+314980	Large, flat-bottomed freight barge used for transporting heavy cargo.
+314981	Multipurpose midsize truck, used in many commercial sectors. May be protected by modern security features.
+314982	'97 Penumbra FF
+314983	Popular luxury sedan with a modern, sporty design and plenty of passenger space.
+314984	Spreader
+314985	Light helicopter with a stretched cabin to accommodate more passengers. A common sight in the region's skies.
+314986	Low-slung, aerodynamic, 1990~case_lower~s~case_end~ sports coupe. Sometimes has modern security features.
+314987	'99 Stockade
+314988	'72 Picador
+314989	Police Valkyrie
+314990	Montagne XL
+314991	Spacious modern sedan, popular for its comfort and reliability.
+314992	Aerobike
+314993	'81 Walton
+314994	Effortlessly stylish muscle car with plenty under the hood. Sometimes protected by modern security.
+314995	'70 Reclaimer
+314996	'68 Stallion
+314997	MB2-10
+314998	Como
+314999	'72 Deviant
+315000	1960~case_lower~s~case_end~-inspired sports bike. Rugged yet stylish, with an aggressive posture.
+315001	'82 Ruiner
+315002	Small rigid inflatable boat used by the cops. Protected by advanced security features.
+315003	Sea Sparrow
+315004	Packer
+315005	Powerful, twin-engine catamaran speedboat. Best suited to open water.
+315006	Vivanite
+315007	Classic 1980~case_lower~s~case_end~ truck with a long bed. Its durability and rugged design have stood the test of time.
+315008	Advert Trailer
+315009	Sporty, luxurious SUV with an aggressive posture. Likely to have modern security features.
+315010	Biff
+315011	Retro van with a rounded, 1970~case_lower~s~case_end~ silhouette. Practicality meets nostalgia.
+315012	'80 Impaler
+315013	Freight '86
+315014	Guardian TX2
+315015	BMX
+315016	Compact modern truck with a tall, sturdy profile. May be protected by modern security features.
+315017	Airtug
+315018	Police Como
+315019	Stylish 1970~case_lower~s~case_end~ muscle car with bulging curves and a bold, aggressive posture. Ultimate Edition reward.
+315020	Compact SUV from the turn of the century. What it lacks in heft, it makes up for in maneuverability.
+315021	Zombie Bobber
+315022	Police Verus
+315023	Freight Car Flatbed
+315024	Compact sedan. Nimble and versatile, and may have modern security features.
+315025	'99 Fieldmaster
+315026	Small, three-door hatchback. Nimble and aerodynamic, with a low profile.
+315027	Luxury superyacht with roomy crew quarters. A status symbol usually protected by advanced security.
+315028	'83 Moocher
+315029	Fire truck equipped with a powerful water cannon. Fitted with advanced security measures.
+315030	Erode
+315031	Rhino Tank
+315032	Police sedan used for patrol, pursuit, and incident response. Has advanced security features.
+315033	Police Blast
+315034	Tipper
+315035	Police Sandking XT
+315036	Well-appointed compact yacht. Sleek, sporty, and elegant.
+315037	Astron
+315038	Tao
+315039	Minivan Taxi
+315040	Luxury sports coupe with a contoured, organic profile.
+315041	Vectre
+315042	Distinctive muscle pickup. Classic 1950~case_lower~s~case_end~ styling, sometimes protected by modern security.
+315043	'90 Lasso
+315044	L20S
+315045	PMP 700
+315046	Compact, muscular chopper with an extra-thick rear wheel. Fast and heavy.
+315047	A classic symbol of 1980~case_lower~s~case_end~ America. Recognizable by its broad silhouette and bold, angular design.
+315048	Modern SUV that combines luxury and practicality in a robust package. May come with modern security.
+315049	'84 Rebel
+315050	Lowline
+315051	Lifeguard Verus
+315052	High-performance superbike. Sleek, loud, and incredibly fast. May come with modern security features.
+315053	Massive vessel used for transporting heavy loads such as vehicles and cargo containers.
+315054	Luxury motorhome, popular for its spacious living quarters. Ideal for exploring in comfort and may have modern security.
+315055	Digger Bucket Mod
+315056	Heavy 1980~case_lower~s~case_end~ RV, with generous living quarters and an angular design typical of the era. May have modern security.
+315057	Heavy bulldozer used for demolition. Slow but tough, with enormous horsepower.
+315058	Compact, aerodynamic SUV, well-suited to both urban trips and rougher terrain.
+315059	Slim modern pickup, often protected by modern security features. Agile but tough.
+315060	Caddy
+315061	Windsor Drop
+315062	'73 Injection
+315063	Police Montagne
+315064	Compact and sporty, ideal for navigating crowded, inner-city streets.
+315065	Crake
+315066	Tailgater S
+315067	Quad Trailer
+315068	Jubilee
+315069	High-end personal watercraft with ample seating and power to spare.
+315070	Mallard
+315071	Iconic 1980~case_lower~s~case_end~ pickup, easily recognizable by its tall, angular profile and thick wheels.
+315072	'85 Blista
+315073	Luxury Italian supercar, recognizable by its large hood vents. Fast, agile, and usually has advanced security.
+315074	TH42 Telehandler
+315075	Voyager
+315076	'64 Mamba GT
+315077	'97 Benson
+315078	Metromule
+315079	Torlan
+315080	'56 Slamvan
+315081	High-end modern coupe with a sleek, aerodynamic profile. Agile and responsive.
+315082	Roomy SUV that blends comfort and luxury with size and practicality. May be fitted with modern security.
+315083	'93 Arcturus
+315084	Mountain bike designed for negotiating challenging off-road routes.
+315085	Mule
+315086	Cavalcade XL
+315087	Banshee
+315088	Sporty, compact SUV with a smooth, rounded silhouette. Likely to have modern security.
+315089	Dependable commerical van with a fully-enclosed cargo bay and a range of commerical uses.
+315090	Robust commercial van, popular since the 1970~case_lower~s~case_end~ for its durability and ease of use.
+315091	Baller
+315092	Midsize jet, often used for privately chartered flights. A favorite of Leonida's wealthiest for decades.
+315093	Angular 1970~case_lower~s~case_end~ muscle car, recognizable by its clean, straight lines and aggressive posture.
+315094	'78 Tulip M-100
+315095	1990~case_lower~s~case_end~ coupe with a sleek profile and a longer wheelbase than many cars in its class.
+315096	Classic BMX, perfect for tricks and stunts.
+315097	Modern convertible muscle car. Powerful, with a dominating profile. Likely to have modern security.
+315098	Airport Bus
+315099	Dorado '00
+315100	Classic sports coupe. Aggressively styled with low ground clearance.
+315101	Sleek 1990~case_lower~s~case_end~ sedan with a distinctive wedge-shaped silhouette. Comfortable and spacious.
+315102	Modern luxury sedan with a clean, rounded profile. Spacious, comfortable, and dependable.
+315103	Luxurious SUV with a solid, authoritative profile. Often comes fitted with advanced security features.
+315104	APOC
+315105	'77 Phoenix
+315106	Inflatable Flamingo
+315107	Cypher
+315108	Classic 1990~case_lower~s~case_end~ SUV with a simple, rugged design and raised suspension. Equally at home both on and off-road.
+315109	Fast, nimble, and uncommonly spacious for a powerboat of its size.
+315110	Heavy-duty military helicopter, capable of lifting massive loads. Protected by advanced security features.
+315111	Modern, heavy-duty truck with a broad, bullish silhouette and a large bed. May have modern security features.
+315112	Heavy-duty pickup with dual rear wheels and large bed. Often protected by modern security.
+315113	Police Lowline
+315114	Powerful superbike manufactured around the turn of the century, ideal for track racing.
+315115	'55 Bobcat 500
+315116	Small rental bus, used by institutions including churches, hospitals, and prisons.
+315117	Wheelchair
+315118	'61 Sungrazer
+315119	Bicycle available for rental at locations around Leonida as part of a public transit programme.
+315120	'07 Buffalo
+315121	015A
+315122	High-performance personal watercraft, ideal for traversing narrow channels at speed.
+315123	Speedo
+315124	Amphibious helicopter capable of landing on water. Recognizable by its distinctive bubble cockpit.
+315125	Triathlon bicycle designed for speed, with an aerodynamic frame to minimize wind resistance.
+315126	Nightblade
+315127	Light helicopter used by the cops for search and pursuit. Comes with advanced security features.
+315128	Sprayer
+315129	Furia
+315130	'65 Chino
+315131	Bus
+315132	'74 Youga
+315133	Maneuverable light helicopter used by the military for several decades. Comes with advanced security.
+315134	Trailers Container
+315135	Luxury catamaran yacht. Spacious and elegant, with a sizeable aft deck. Typically has advanced security features.
+315136	Antique motorcycle with a classic 1970~case_lower~s~case_end~ design. Handles well, both off-road and on asphalt.
+315137	Kit Car
+315138	Luxury coupe. Powerful and stylish, and may come with advanced security features.
+315139	Antique 1950~case_lower~s~case_end~ pickup with muscle and heft to spare. Sometimes protected by modern security.
+315140	Compact off-road vehicle used by lifeguards to patrol the beach. Ideal for sand.
+315141	AML 205
+315142	Buzzard Military
+315143	Agile Italian superbike with plenty of power, and enough maneuverability to keep it in check.
+315144	AML C2
+315145	An icon of 1950~case_lower~s~case_end~ Americana. Flamboyant and stylish. May have modern security features.
+315146	Nimble cart designed for transporting golfers and their clubs around the course.
+315147	Nepa
+315148	Animus
+315149	Massive jumbo jet used by commercial airlines. Has two passenger decks for extra capacity.
+315150	Akane
+315151	Long-serving cart, used to ferry passengers around Leonida's golf courses since the 1980~case_lower~s~case_end~.
+315152	Compact, sturdy SUV that excels on challenging, uneven terrain. Versatile, practical, and agile.
+315153	'92 Grouse
+315154	Enduringly popular 1970~case_lower~s~case_end~ muscle car. Sleek and powerful. Sometimes has modern security.
+315155	Dashound
+315156	Schafter V12
+315157	'95 Impaler SZ
+315158	'85 Hemming
+315159	Durable SUV with a rounded profile and raised suspension for more challenging terrain.
+315160	Midsize commercial van, popular with small businesses and contractors. Spacious and reliable.
+315161	Chavos XS
+315162	Retro muscle car with smooth curves and low clearance. Often protected by modern security.
+315163	Twin-engine light passenger helicopter with a sleek, streamlined fuselage.
+315164	Chic, compact sedan with an unmistakably 1960~case_lower~s~case_end~ silhouette. Sometimes has modern security features.
+315165	'70 Riata
+315166	Dominator
+315167	Dominator ASP
+315168	Highly versatile heavy-duty truck, used in a huge range of commercial and industrial roles. May have modern security features.
+315169	Riata
+315170	Antique muscle truck designed with distinctively clean lines. May have modern security.
+315171	Blast
+315172	Pure 1970~case_lower~s~case_end~ style. Sleek, straight lines with a bold, elongated hood and a spacious trunk.
+315173	Large, robust SUV with ample horsepower and plenty of space. Suitable for a broad range of roles.
+315174	'67 Dominator Buggy
+315175	300-H
+315176	Compact car converted for off-roading. Its signature curves sit over raised suspension.
+315177	Popular pickup with lifted suspension and oversize wheels for handling uneven terrain.
+315178	Trailers Box
+315179	FR36
+315180	Adaptable midsize truck, with uses ranging from trash collection to freight.
+315181	Seacab
+315182	'95 Bison
+315183	Street Blazer
+315184	Light motor scooter, ideal for navigating crowded city streets and tight alleyways.
+315185	Pneumatic forklift used for lifting and moving heavy loads. Often seen in warehouses.
+315186	Penumbra
+315187	Stanier G2 Taxi
+315188	Granger 3600LX
+315189	Large sedan that achieved popularity in the 1980~case_lower~s~case_end~, with an angular design typical of the era.
+315190	Heavy-duty ambulance often dispatched to serious incidents. Has advanced security features.
+315191	Emerus
+315192	A modern update on a classic sports car, retaining the signature curves of its ancestor. May have advanced security.
+315193	Nimbus
+315194	Caracara 4x4
+315195	Modern commerical van with rear and side cargo bay doors. Practical and versatile.
+315196	Raiden
+315197	Timeless American classic with elegant curves. Some may have modern security features.
+315198	Compact mini truck, able to transport heavy loads to destinations inaccessible by bulkier vehicles.
+315199	Wyman Trailer
+315200	Elegant twin-engine jet with space for small passenger groups. Typically used for private charter by Leonida's elite.
+315201	P-996 LAZER
+315202	Gauntlet Hellfire
+315203	'71 Parkland
+315204	Dependable midsize SUV that can meet the demands of a broad range of roles. Solid and spacious.
+315205	Powerful, aggressively designed sedan with the looks of a touring car. Usually protected by modern security.
+315206	Shamal
+315207	Rumpo
+315208	Mesa
+315209	Nimbe
+315210	Rhode
+315211	Chunky sports sedan. Fast, agile, and versatile, with more space than most cars in its class.
+315212	'95 Trotter
+315213	Multipurpose vehicle designed for transporting small groups of passengers.
+315214	Modern battle tank capable of launching explosive shells in a 360 degree arc. Extremely durable.
+315215	Popular light aircraft used by private pilots across Leonida to move cargo and passengers.
+315216	Cruiser
+315217	Large sedan, popular with law enforcement agencies. Equipped with advanced security measures.
+315218	Iconic coupe with unmistakable 1980~case_lower~s~case_end~ design and pop-up headlights.
+315219	Trailers Tanker
+315220	Cabover semi-truck with a flat nose, and the engine positioned beneath the driver. Sturdy and resilient.
+315221	Roomy modern sedan, designed with comfort and versatility in mind.
+315222	'85 Futo
+315223	Roomy, multipurpose SUV that doesn't compromise on luxury or power. Likely to have modern security.
+315224	Classic 1990~case_lower~s~case_end~ supercar. Its laid-back demeanor belies its power. Typically comes with advanced security.
+315225	Powerful, sporty SUV with ample interior space. Often comes with modern security.
+315226	Lombike
+315227	Carbon RS
+315228	High-performance rigid inflatable boat, often used by the coast guard for patrol and rescue operations. Typically has advanced security.
+315229	Sporty, responsive coupe with modern styling. May have modern security features.
+315230	Smooth, streamlined, luxury SUV blending style with performance. Often has modern security features.
+315231	Cutting-edge supercar with a sleek silhouette designed for optimum aerodynamics. Often has advanced security.
+315232	Modern, thick-framed mountain bike, well-suited to uneven terrain and steep inclines.
+315233	Track-ready supercar easily recognized by its massive spoiler. Blisteringly fast, and usually has advanced security.
+315234	Jugular
+315235	'92 Patriot
+315236	Iconic 1990~case_lower~s~case_end~ supercar, recognizable by its signature scissor doors. Likely to have advanced security.
+315237	Full-size SUV with a long wheelbase and unparalleled interior space. Comfortable and versatile.
+315238	'85 Woodland
+315239	Sojourn
+315240	Robust ATV. Used by the cops for patrol and pursuit on rough or enclosed terrain.
+315241	Compact yacht, ideal for leisure trips and relaxation. Small but luxurious.
+315242	'19 Buffalo
+315243	'78 Journey
+315244	Rubble
+315245	Antique 1950~case_lower~s~case_end~ fishing vessel that has stood the test of time. Surprisingly versatile.
+315246	Large 1990~case_lower~s~case_end~ sedan with a spacious interior and a design typical of the period.
+315247	Submersible
+315248	'85 Emperor
+315249	Modern muscle car with retro styling. Likely to come with modern security features.
+315250	Aerodynamic, twin-engine speedboat manufactured by Clarion. Its narrow profile is ideal for racing.
+315251	Shasa
+315252	Heavy-duty police chopper, often used for highway patrol. Usually has advanced security.
+315253	Cretacean
+315254	High-end, midsize helicopter. Its wide body gives it capacity for multiple passengers.
+315255	Commercial passenger jet used to fly passengers to domestic and foreign destinations.

@@ -1,0 +1,359 @@
+# GTA6 VIET HOA | phan final_p0855 | 350 dong | id 459729-460078
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0855_ban_dich.tsv
+# --- nhom 0x650350781620e47b ---
+459729	Man, we make minimum fuckin' wage, let's give up all the cash and go home for the rest of the day. You know that sounds better than this shit!
+459730	Uhh, 'scuse me...
+459731	This is off-limits. You can't be here.
+459732	Look, there's some random bullshit in the back, take whatever you want...
+459733	Oh, you look like shit!
+459734	Man, I'm not doin' this shit today. Nope...
+459735	What is with you, huh?
+459736	Wait, don't kill me! I got so much potential! I'm gonna be a famous country singer! I'm good too! See?  “Well my truck”... Sorry, that was a little off, I'm just kinda scared...
+459737	Uh, that's locked for a reason, you know?
+459738	Whoa, hey, just calm down, okay?
+459739	Don't pretend you didn't hear me...
+459740	If you don't listen to me I'm gonna have to get security over here...
+459741	Fine, you know what? I don't need this bullshit...
+459742	You think I'm dumb? I ain't gettin' robbed like that last motherfucker...
+459743	Goddamnit, look, I see you, okay?
+459744	You know the faster you leave the faster I can take my goddamn break...
+459745	Uhh, okay then...
+459746	You Goddamn asshole!
+459747	I'll... I'll call the cops. I will...
+459748	Hey! I'll... I'll fuck you up! Swear to God!
+459749	What can I get for ya?
+459750	Shit, give me a sec...
+459751	Quit fuckin' around, get off!
+459752	Yeah, yeah, everyone tells me that shit...
+459753	Uh, thanks I guess...
+459754	It's just a job, buddy, I don't give two shits about it...
+459755	Fine then! Fuck this!
+459756	Nah, fuck that, shut your fuckin' mouth!
+459757	Keep tryin' dumbass, that shit's secure...
+459758	Lick my taint motherfucker!
+459759	Alright. Back to the grind I guess...
+459760	You know, same ol' shit...
+459761	We got nothin', alright? Been a slow day...
+459762	You know, I don't even smoke that much! Just when I'm stressed, or upset, or bored, or trying to look cool...
+459763	You can keep yappin', I don't care, I'm done with you...
+459764	Damn it, just leave me alone...
+459765	Some people, I swear...
+459766	Ah God, I don't know, do I still have all my teeth? Or, at least all the ones I had before?
+459767	I think we're all done here, 'kay? You can move along now...
+459768	Oh, uh, hey, you need somethin'?
+459769	Not interested, alright?
+459770	Ugh... what now?
+459771	Whoa, hey, you're not allowed over there...
+459772	There you go! You got a date with the police, now...
+459773	Alright... now get the fuck out!
+459774	C'mon, just let me do my thing...
+459775	Oh Goddamnit, okay, okay...
+459776	Why you gotta act like that, huh? Shitty-ass way to be.
+459777	Cash is in the register, knock yourself out...
+459778	Police? Yeah I got some fuckin' trespasser, you wanna send someone?
+459779	Sure, whatever you say...
+459780	Hey, why you hangin' around?
+459781	C'mon, just do what you're told!
+459782	Real piece of work...
+459783	You need help findin' somethin' or... you just bein' weird?
+459784	Jesus, really?
+459785	Now what the fuck's all that?
+459786	Oh c'mon, shouldn't you be like, makin' your getaway or somethin'?
+459787	Whatever, I'm not gettin' involved in all this...
+459788	Police, yeah we got a robbery goin' down right now, get the fuck over here!
+459789	Can you go somewhere else? You're weirdin' me out!
+459790	Uhh, what the fuck...
+459791	C'mon now, no, you can't come in here like that...
+459792	Uhh. Yeah...
+459793	Oh my God, I can't believe you think that looks good!
+459794	Get your fuckin' shit together!
+459795	You ain't allowed over there!
+459796	Uhh, we met before?
+459797	I mean it, get your ass outta there...
+459798	Don't play stupid now...
+459799	The fuck did I do you, buddy? Damn.
+459800	That's right, walk right on outta here...
+459801	Found you, dumbass!
+459802	I'm... I'm not doin' this. I'm leavin'...
+459803	That's it, dumbass!
+459804	Yeah, I'm not dealin' with that...
+459805	Yeah, take what you're gonna take, we don't get paid enough to care...
+# --- nhom 0xbf83349e8e6831d7 ---
+459806	~1~, Checkbox, ~2~
+459807	Item ~1~ of ~2~
+459808	~1~ (Hold), ~2~, Unavailable
+459809	~1~, ~2~ switch tabs
+459810	Slider
+459811	~1~ ~2~, button
+459812	Radio Button
+459813	Checked
+459814	Selected
+459815	~1~. Tab ~2~ of ~3~
+459816	Button
+459817	Unchecked
+459818	~1~, Section
+459819	Press ~1~ to enable screen narration. Screen Narration (Off)
+459820	~1~ (Hold), ~2~
+459821	Unselected
+459822	Left/Right adjust.
+459823	~1~, ~2~, Unavailable
+459824	Tab ~1~ of ~2~
+# --- nhom 0x725e6d0a5faefc99 ---
+459825	Tow the ~o~van~s~ out of the mud
+459826	Why you here?
+459827	Push the ~o~van~s~ out of the mud
+459828	Clear the path of the ~o~van~s~
+# --- nhom 0x3bf2abbe6bd5cad3 ---
+459829	Lure Fish
+459830	Throw Back
+459831	~BLIP_APP_TEXT_MESSENGER~ Take Photo For Cal
+459832	Pull Back
+459833	Grip
+459834	Reel In
+459835	Fish ~1~ / ~2~
+459836	Reset Cast
+459837	Control
+459838	Hook Fish
+459839	Cut Line
+# --- nhom 0x02323300666d4e05 ---
+459840	We're going in...
+459841	Target lost. Aborting search. Returning to base.
+459842	Target is going north.
+459843	Target is losing altitude.
+459844	All stations, go to threat con delta, hostile contact incoming.
+459845	All stations, ground units are approaching target's position.
+459846	Copy on officer down. We're inbound.
+459847	Copy. We're inbound to armed robbery. Please advise on enemy equipment.
+459848	Still have no visual here.
+459849	All stations, target is a Hispanic female.
+459850	Tally on target.
+459851	We have visual on mover.
+459852	Still in an orbit. Anyone have eyes on?
+459853	Damn it, unit down!
+459854	Engaging.
+459855	Target's in the building. Lock it down.
+459856	Get ready, we're engaging...
+459857	Exit the vehicle right now.
+459858	Mayday, mayday. Going down.
+459859	Ground units, target is to your front. You'll have eyes on soon.
+459860	Chasing mover. Closing distance.
+459861	We're pulling up to try and get a visual.
+459862	Target appears to be stuck.
+459863	Can't get eyes on in this weather.
+459864	Boat has taken some damage.
+459865	Copy all. Inbound to active shooter.
+459866	We're engaging hostile.
+459867	Moving to a better position, standby...
+459868	All stations, we lost visual on movers.
+459869	I'm tally on multiple targets.
+459870	Spotted target on IR.
+459871	You all need to comply.
+459872	Gonna go up to try to get a visual...
+459873	Tally on target...
+459874	Clearing for Triple A.
+459875	Taking fire here. Multiple hostiles.
+459876	Staying on target.
+459877	All stations, losing the target...
+459878	Do as you're told. All of you.
+459879	No visual on targets.
+459880	Good copy, we're circling. Ready for you guys.
+459881	Target visible on IR.
+459882	Land the aircraft. We will engage.
+459883	Watch out. Get some distance.
+459884	Target has ditched the boat.
+459885	Target has entered a vehicle.
+459886	All stations, target is a white male.
+459887	Giving you guys some room to fire.
+459888	Looking for where the target lands...
+459889	Taking up tight orbit, searching for target...
+459890	All of you need to stop there.
+459891	I need some support here.
+459892	All stations, can't keep up. Losing the tail.
+459893	Update status, what are you guys doing down there?
+459894	Get some separation.
+459895	Locked on target.
+459896	Target has a tank. Target has a tank.
+459897	En route from the south, dispatch.
+459898	We have lost visual.
+459899	Still have visual. Looking for where target lands...
+459900	Ugh, I'm fucking hit!
+459901	All stations, we don't have eyes on target, we're gonna have to increase standoff.
+459902	Got 'em. We have eyes.
+459903	Oh shit, fucking knife fight.
+459904	Gonna circle the area, trying to get a visual...
+459905	Still have eyes on target.
+459906	Pilot, exit this airspace. We are cleared to engage.
+459907	We're breaking away!
+459908	Driver and all the passengers, get out of the vehicle.
+459909	They're entering a Lazer.
+459910	All of you need to do it now.
+459911	Anyone have eyes on where that came from?
+459912	Stop, now. Stop right there.
+459913	Still no visual. We're just burning rings up here.
+459914	Got the target on infrared.
+459915	We're good. Weapons free...
+459916	We have eyes on.
+459917	Shit, got pretty close.
+459918	Copy all. Inbound to armored car. Please advise on number of targets.
+459919	All stations, heads on swivel. Target is still in area.
+459920	Pilot, exit this airspace now. Change course heading one eighty.
+459921	Lost visual on target.
+459922	Target's aircraft is going down.
+459923	Taking fire, taking fire, multiple hostiles.
+459924	All stations, taking fire. Anyone have visual on shooter?
+459925	Target is driving through the crowd.
+459926	Target is still moving. Please advise, do we need to engage?
+459927	Stay there. There's nowhere to go.
+459928	Break, break, taking enemy fire. Who has a visual?
+459929	Target's taking a Barrage.
+459930	Target is southbound.
+459931	All stations, we have no visual on targets. They're gone. Need to increase standoff.
+459932	Air unit down!
+459933	Target is exiting vehicle, now on foot.
+459934	Firing now!
+459935	Let's ground 'em...
+459936	En route from the east.
+459937	I'm taking heavy fire here. Who has a visual?
+459938	All stations, security posture to threat con delta, hostile contact on base.
+459939	Multiple enemy shooters. Who has eyes on?
+459940	I have eyes on the targets.
+459941	Target vehicle has crashed.
+459942	Vehicle has taken damage...
+459943	Do it now. Right now.
+459944	Targets have gone to ground. We lost them. Returning to base.
+459945	Gah, damn it, I'm hit...
+459946	We don't have eyes on target's vehicle.
+459947	Break, break, taking fire from multiple contacts. Anyone got visual on the shooters?
+459948	Pilot, we will engage. Leave this airspace.
+459949	Have visual on movers.
+459950	Target is jumping.
+459951	Have visual on target's vehicle.
+459952	Target's vehicle is damaged...
+459953	Target jumped. Target just jumped.
+459954	Do what you're told. Now.
+459955	We are going down. Mayday.
+459956	Lost visual on target entering building.
+459957	All stations, we have target on IR to the front of ground units.
+459958	Target is now on a boat.
+459959	Target jumped. Target is out of the aircraft.
+459960	Copy. We're gonna RTB. Taking up egress heading...
+459961	Need immediate triple A on this hostile!
+459962	Requesting support here.
+459963	Target's at the tree line.
+459964	Taking enemy fire. Increasing standoff.
+459965	Do not move. Do not move.
+459966	We lost one of ours out here!
+459967	Need to break away!
+459968	Driver, passenger, you need to exit the vehicle.
+459969	All stations, I'm breaking off...
+459970	Gonna try to get a better position...
+459971	Gotta increase standoff!
+459972	We still have visual.
+459973	I have visual. Target trying to enter a red zone.
+459974	All stations, we have visual. Getting low...
+459975	All stations, does anyone have a visual?
+459976	Still no visual. Target may have gone to ground...
+459977	Roger. Please advise on vehicle description.
+459978	Driver, out of the vehicle now.
+459979	Vehicle is immobilized...
+459980	Need to break off...
+459981	Lost the tail. Can't get a visual in this weather.
+459982	Please advise, does anyone have a visual?
+459983	Eyes on target in vegetation.
+459984	Who has eyes on target? Who has eyes?
+459985	Firing on hostile!
+459986	Target is headed west.
+459987	Still trying to get clear!
+459988	Got a visual, gonna get low...
+459989	We are cleared to engage. Do not move.
+459990	Driver, exit the vehicle now.
+459991	Nearly done here.
+459992	Target ditched their vehicle.
+459993	We're taking fire and need to fall back.
+459994	That's a lock on the hostile.
+459995	Following the mover.
+459996	Seeing a lot of damage on the target's aircraft...
+459997	Taking too long. We need to engage here.
+459998	Target is taking a guntruck.
+459999	Ground units, I have the target on infrared to your front.
+460000	Ground units, need some triple A support here.
+460001	I can't hold on! We're goin' down!
+460002	Shit, shit, going down. Mayday.
+460003	You need to do it right now.
+460004	Copy all. Inbound to multiple officers down. Cleared to engage hostiles.
+460005	Stop right now. We are cleared to engage.
+460006	All stations, we're inbound to possible gang activity. Please advise on threat conditions.
+460007	Roger, taking up a tight orbit. We're ready.
+460008	Ugh! I can't keep this up!
+460009	Target is out of their vehicle.
+460010	Target is headed east.
+460011	Good copy, starting search for vehicle.
+460012	We have shots fired. No eyes on shooter.
+460013	Target is trying to pilot an aircraft.
+460014	Target is under canopy. Still have eyes on.
+460015	Description on targets is Hispanic female and white male.
+460016	Target's about to go down.
+460017	Pilot, you have entered restricted airspace. Change course heading. Exit now.
+460018	Target's vehicle is disabled...
+460019	We're staying on 'em.
+460020	Target's vehicle looks stuck.
+460021	We're taking fire, gotta fall back.
+460022	Pilot, land the aircraft now.
+460023	Affirmative on that.
+460024	Target's boat is dead in the water.
+460025	Stop now. You have nowhere to go.
+460026	I have eyes on target again.
+460027	Roger. Gonna start egress to RTB...
+460028	Closing distance on target.
+460029	You all need to stop where you are. Do not move.
+460030	Goddamn. Mayday, going down.
+460031	Break, break, taking heavy fire. No visual on shooter.
+460032	Ground the aircraft. We are cleared to engage.
+460033	Reacquired visual on target.
+460034	Pilot, leave this airspace now. Change course heading.
+460035	Target's taking a helo.
+460036	Target's off the boat.
+460037	Target's boat is damaged.
+460038	Pilot, you need to ground the aircraft now.
+460039	Pilot, you're entering restricted airspace. Change course heading one eighty.
+460040	Target is entering a Cargobob.
+460041	Target's boat is done.
+460042	Tally. Have eyes on target.
+# --- nhom 0x546a96147813a4f9 ---
+460043	Donnie has fled.
+460044	Land at the ~o~airstrip~s~
+460045	Talk to ~o~Brian~s~
+460046	Jason abandoned Brian's task.
+460047	Taxi the plane into the ~o~water~s~
+460048	Brian's plane got stuck.
+460049	Jason abandoned Donnie.
+460050	Hold off the ~e~Final Chapter~s~
+460051	Pilot Pete died.
+460052	Defend the plane
+460053	The deal is off.
+460054	Brian's plane was destroyed.
+460055	Return to the ~o~airstrip~s~
+460056	The law has been alerted.
+460057	Fly to the next ~o~airstrip~s~
+460058	Return to ~o~Donnie~s~
+460059	Find ~o~Donnie~s~
+460060	The contact died.
+460061	Taxi the plane into ~o~position~s~
+460062	Catch up to Donnie
+460063	Jason abandoned the plane.
+460064	Remain in the air
+460065	Catch up to Pilot Pete's ~o~plane~s~
+460066	Brian has fled.
+460067	Pilot Pete's plane was destroyed.
+460068	Jason abandoned the deal.
+460069	Wait Until Afternoon
+460070	Fly to the ~o~intercept point~s~
+460071	Meet ~o~Donnie~s~
+460072	Follow ~o~Donnie~s~
+460073	Rescue Donnie again
+460074	Press ~INPUT_VEH_QUICK_ABILITY_TAP~ to control the landing gear for a smoother landing.
+460075	Escort the ~o~plane~s~ to the landing strip
+460076	Press ~INPUT_VEHICLE_MELEE~ to kick.
+460077	Escape with ~o~Donnie~s~
+460078	Rescue ~o~Donnie~s~ again

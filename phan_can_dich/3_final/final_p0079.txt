@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan final_p0079 | 350 dong | id 230008-230357
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0079_ban_dich.tsv
+# --- nhom 0x853f26453dc5940e ---
+230008	Bye bye, little blob.
+230009	That's not yours, fuckhead!
+230010	Who... Are you here for me?
+230011	Go away, demon!
+230012	I'll fucking kill you, you fucking goblin bastard.
+230013	You could get killed today, and you'd die wearing that outfit. Why take a risk like that?
+230014	I don't... I don't like it here no more.
+230015	Fucking, okay! I don't care about any of this shit.
+230016	It don't matter.
+230017	What? Hello.
+230018	You fucking stink! I gotta get... making me crazy!
+# --- nhom 0xb7cd6226e9e3cdbf ---
+230019	In Filipino: Go! He's getting away!
+230020	Stop hiding! I just want to talk!
+230021	In Filipino: Oh shit! Motherfucker's right there!
+230022	Okay... you listen now.
+230023	I told you! go!
+230024	You think you smart? Huh?
+230025	In Filipino: Go in! Go in!
+230026	In Filipino: Come on... Come on....
+230027	Next thing... I fucking hurt you.
+230028	Get the fuck out of here! Junkie!
+230029	In Filipino: What was I doing?
+230030	Ay! How you get in here?
+230031	Turn around. Fuck you.
+230032	In Filipino: Are we having party?
+230033	Go! Or you want to die?
+230034	You stay here, you get hurt...
+230035	In Filipino: What the fuck is this American talking about... Fuck off!
+230036	In Filipino: Ay! Help over here!
+230037	You die for some fucking drugs? Huh?
+230038	In Filipino: This one's down! You take the other one!
+230039	In Filipino: A situation over here.
+230040	In Filipino: Ay! Ay! They're right here!
+230041	Ay, ay, no! This private! Fuck off!
+230042	In Filipino: How are they that fast?
+230043	In Filipino: Someone's coming... with a gun!
+230044	In Filipino: Wake up and help me look for this asshole!
+230045	In Filipino: We got someone over here!
+230046	In Filipino: Where did they come from?
+230047	In Filipino: Die then!
+230048	I said now!
+230049	In Filipino: Was that... Huh...
+230050	In Filipino: That makes me feel sick.
+230051	In Filipino: Lock down all exits!
+230052	In Filipino: Get back!
+230053	Okay, fuck it.
+230054	In Filipino: Did we lose them? No, no, no!
+230055	In Filipino: I'm coming, calm down.
+230056	In Filipino: They must have gone. No one's here anymore.
+230057	In Filipino: What the fuck? You're dead!
+230058	You all fucked up. Go!
+230059	In Filipino: Keep them away from it!
+230060	No, no... you leave! Now!
+230061	In Filipino: Over here! Let's go!
+230062	In Filipino: You're done!
+230063	In Filipino: Get them out! Out!
+230064	Hold on! Stop!
+230065	In Filipino: Here! Look with me!
+230066	Hey. No hanging around here.
+230067	In Filipino: It's something. I don't like it...
+230068	In Filipino: Where are they? I lost the one I was chasing!
+230069	I knew you were a coward!
+230070	In Filipino: What the fuck? How?
+230071	In Filipino: Who is this loser?
+230072	Hey! Don't move!
+230073	Ay, what the fuck? None of you can be here!
+230074	In Filipino: Everyone, grab them!
+230075	In Filipino: Come! Something's here!
+230076	In Filipino: She's running! Go!
+230077	In Filipino: How did this asshole find us!
+230078	Ay, get over here! This dumbass needs a lesson...
+230079	In Filipino: Help! Break-in!
+230080	In Filipino: It's over! We lost all of them!
+230081	In Filipino: I want in!
+230082	In Filipino: Shout if you find them.
+230083	In Filipino: What was that sound?
+230084	Hey! You! Beat it.
+230085	In Filipino: Shit... I'm not getting paid enough for this!
+230086	In Filipino: Over here! As many of you as possible!
+230087	In Filipino: I think it was nothing. Forget about it.
+230088	In Filipino: I hate that.
+230089	In Filipino: Oh shit! What was that?
+230090	Okay... you listen now?
+230091	In Filipino: Stop the vehicle!
+230092	In Filipino: I see the intruder!
+230093	In Filipino: Good one.
+230094	We won't say it again!
+230095	In Filipino: There's another one over here!
+230096	You understand? Go!
+230097	In Filipino: Did we lose all of them?
+230098	In Filipino: Everyone go look for them!
+230099	In Filipino: Don't let them get away!
+230100	In Filipino: I swear I just saw something...
+230101	In Filipino: Ay! Come here... I need you.
+# --- nhom 0x7c39c3f2c46fbb5f ---
+230102	Target's coming out!
+230103	Sweeping this room!
+230104	It's over! Got that? Time to give up!
+230105	Stop! Not gonna tell you again!
+230106	Oh shit, that's how we doin' this then?
+230107	She's a runner! Get her!
+230108	Hey, cut that engine!
+230109	Get out here! Hands up!
+230110	I got eyes on her! Moving in!
+230111	I get why they kicked you out of the army, Jason!
+230112	Got another one here!
+230113	Gah... fine then!
+230114	Wait, might've just seen our guy...
+230115	Don't! You can't do this!
+230116	Give up now and You might get to walk out of this!
+230117	Set the box. This fuck isn't going anywhere!
+230118	Shit... fall back!
+230119	Don't drag this out!
+230120	Can't fight your way out of this, Lucia!
+230121	What, you don't wanna hang out?
+230122	Get the exits, let's go!
+230123	We're closin' in. Got it? Got it?
+230124	Bust their pretty face up!
+230125	Stop! Fucking stop!
+230126	Fuck, fuck, officer down!
+230127	They're here. Move in.
+230128	I'm lookin' at our guy right now! Going in!
+230129	You do what I say!
+230130	Push up, let's go...
+230131	You guys need to come out, you're being rude...
+230132	What are you, fucking shy?
+230133	Moving around!
+230134	This one's taken care of! Go for the other one!
+230135	They got a ride!
+230136	We just wanna chat, guys...
+230137	Just come outside with your hands up! Let's go!
+230138	Go! Move in!
+230139	Searching the stairs!
+230140	Don't let him run!
+230141	Shit, I lost 'em... you got eyes?
+230142	Alright, just got here.
+230143	Hey! They're coming out!
+230144	You fucked up bad, bro!
+230145	You're dead, you know that? Where the fuck you gonna go we won't find you?
+230146	That's them! Confirmed ID on target!
+230147	I don't see 'em, where they at?
+230148	Come out so we can finish this!
+230149	I got eyes!
+230150	Wait, where'd they go?
+230151	You're done! Nowhere to go!
+230152	Target's got a boat!
+230153	I can't get 'em from here!
+230154	Stupid fuckin' girl, this is what you get!
+230155	I got eyes on our targets!
+230156	Look around! We got you! Nowhere to run!
+230157	Think I got something over here...
+230158	Get the exits, let's go.
+230159	How much you think I can get selling your stupid fucking grills?
+230160	Checking downstairs.
+230161	I think I just saw our girl...
+230162	Last chance! Don't make us come get you!
+230163	I don't got eyes on 'em!
+230164	Moving upstairs.
+230165	Think I heard something!
+230166	They're on the move! Go!
+230167	No visual on target!
+230168	They're fucking running!
+# --- nhom 0x82b19a95010f4632 ---
+230169	Give Money (~1$~)
+# --- nhom 0x31398c74192ff6d6 ---
+230170	Yeah, who even are you?
+230171	I'm callin' this a win! I'm gonna tell everyone you pussed out!
+230172	I'm not about this human roadkill shit, man!
+230173	Okay, fine! Make a move!
+230174	Of course, of course!
+230175	I think... I think I got this. 'Preciate you, though. Why don't you follow me on Snapmatic?
+230176	I warned you! But you didn't listen!
+230177	Why aren't you... you're making me feel crazy! Ugh, I'm done!
+230178	Don't, man, don't. I got so much more to contribute to the world, man!
+230179	Can't you just leave us be? I mean, come on.
+230180	Who the hell are you? 'Cause I sure as hell know you ain't supposed to be here!
+230181	You caught me on a bad day! That's all! Yeah, if I see you again... just watch!
+230182	Oh. whoa! I'm too pretty to die, bro!
+230183	Y'all saw that too, right?
+230184	Jesus Christ! If I get a bruise, I'mma have my mama sue your ass!
+230185	Hey, I mean what I say... leave me alone.
+230186	Okay, can we go home now?
+230187	Whoa, hey, warn a guy.
+230188	Oh shit! I mean... uh, you okay?
+230189	Hey! You wanna get outta the street?
+230190	Y'all, can we just go already?
+230191	Aw, shit! Oh, God!
+230192	Yeah. So funny.
+230193	La, la, la, la, la. You can't hurt me. La, la, la, la, la.
+230194	Shit, what mess did you step in?
+230195	I don't even give a shit, man, I'm out. I'm out!
+230196	Aren't you gonna stand up for me? Damn, baby, I'm, like, helpless here.
+230197	So, anyhow...
+230198	No. No. I can't do this. I'm a pussy! Fine! I said it! I'm a pussy!
+230199	Look, I... uh... I'm not part of this.
+230200	You don't wanna mess with us, okay?
+230201	Oh, God, no! I can't keep doing this!
+230202	That's my boyfriend you're talkin' bout! You're lucky I'm afraid to fight girls!
+230203	Hey. Hey! The hell, dude? I'm talkin' to you!
+230204	Hey if you rip my shit, you're paying for it!
+230205	Ah! Just leave!
+230206	I don't wanna do this, bro! I really don't!
+230207	Um... a little help?
+230208	Please. Please! I got so much life ahead of me, man.
+230209	What a nobody...
+230210	Don't remember invitin' you to join in.
+230211	Oh, you're that nasty ass in my comments section, huh?
+230212	If you're tryin' to get a rise outta me, it ain't gonna work!
+230213	Look, I dunno how chicks talk to each other, but that seemed outta line!
+230214	Damn, bro! Dickpunch! Not cool!
+230215	Alright, I've had a lot of coffee today, let's do this.
+230216	Have a good 'un.
+230217	Bro... hey, what're, you doing?
+230218	You obsessed with me, or something?
+230219	I don't... What?
+230220	You creepy freak, we see what you're doin', eavesdropping.
+230221	You seriously got no one else to beat on?
+230222	Hey, hey! The hell was that?
+230223	I'm gonna make sure you rot in jail!
+230224	Y-yeah! And tell your friends I kicked your ass!
+230225	Get outta here! I'll fuckin' scream. Get out!
+230226	Ooh, your friends are weird!
+230227	I wish you were dead!
+230228	I can't handle this right now.
+230229	My car! Dammit, man, not my car!
+230230	Y'all can we just go already? C'mon!
+230231	Hey! What am I s'posed to do now?
+230232	Naw, y'know what? I ain't too chicken shit to run away.
+230233	Pfft. Now, that ain't how you act.
+230234	Uh! You bitch!
+230235	I'm done. Okay? So done.
+230236	Naw, man. Fuck you.
+230237	We don't want any part of this, okay? Jesus!
+230238	I know you can hear me in there!
+230239	No, y'know, normally I wouldn't let this shit slide, but, like, I slept weird and I got my shoulder thing going on... can we not?
+230240	I'm done. I'm done!
+230241	Fine. We... uh... we doing this? Is this... are we fighting?
+230242	Naw, you ain't worth gettin' my hands dirty. I'm outta here.
+230243	Sorry. I got things to do.
+230244	Whatever! Probably just jealous of me.
+230245	You targeting me, or something? I literally don't even know you, bro.
+230246	You think I give a shit? Man, I'm trying not to give a shit!
+230247	Ain't the time, okay? Damn!
+230248	Hey, if we still wanna do that photoshoot, we should get going. My mama'll be home soon, and she'll kill us if she sees us using her truck.
+230249	No. No! Not lettin' you do that again!
+230250	Hol' up... bro, the hell you doing?
+230251	Girl, this is a crazy turnoff.
+230252	Naw, naw, naw, naw!
+230253	God, who let this freak in?
+230254	Hey, uh, can I just... buddy lemme through.
+230255	Woo! I got you, bro! In spirit!
+230256	Just ignore him. He's probably just jealous.
+230257	You just gonna stop there?
+230258	Okay, I'm done. I'm so done!
+230259	Shit! I'm not sticking around to let you break my nose!
+230260	Why don't you lick my dick?
+230261	Hey, the hell you think you're doing up there?
+230262	No. Why bro?
+230263	~sl:0:0.79~Hey, police?~sl:0.25:1.47~I don't like callin' in favors, but...~sl:0.56:1.39~I'mma be famous soon,~sl:0:2.12~and it'll be good PR for y'all to come help me.~sl:0.32~I'll tag you in a Snapmatic story or something.
+230264	Don't bring me into this! Deal with your problems on your own time!
+230265	You crazy dick! What the fuck is wrong with you?
+230266	~sl:0:1.83~Welp, got a long day ahead of me.~sl:0:2.36~Gotta go down to the lake and take some selfies before the sun sets.~sl:0.16~You know... real country boy shit.
+230267	Okay, y'all have your fun, and say hi to the cops for me.
+230268	Damn, bro! What if you broke it?
+230269	We're gettin' out of here. Right? Okay, yeah, don't follow us.
+230270	Well, I hope I'll be seein' you around.
+230271	Yeah, bitch, what now? What ya gonna do?
+230272	Ah! Bro! Fuck! You're gonna leave a mark!
+230273	Oh, my God, what did he even do to you?
+230274	Eat a fat dick!
+230275	Just... if you kill me... tell them to maintain my Snapmatic page...
+230276	Like I even give a shit!
+230277	You're bullshit!
+230278	Holy shit! Holy shit! Someone take my picture!
+230279	Oh I, uh, I think I hear my mama callin'. Y'all, we better go make sure she's alright.
+230280	You tryin' to kiss me or somethin'? You ain't my type, go away.
+230281	Yeah, you tell 'em!
+230282	I can't handle this, dude. Just leave!
+230283	Just DM me later, okay?
+230284	Shit I almost pissed my pants... But I didn't. I swear! Just don't look at my crotch, okay?
+230285	Whatever. Probably better for both of us, anyway. Could've kicked your ass, you know!
+230286	Man, no one talks to me like that! No one but my mama, but she's an angel!
+230287	Screw this. Dying's bad for my brand.
+230288	Yeah, uh huh! Signature move!
+230289	Learn to drive, man!
+230290	I got you, babe. I owe you after all those times you got in fights for me.
+230291	What are we even still doing here? Come on. Come on!
+230292	Talk to me, bro.
+230293	Don't you know who I am? I got shit to do!
+230294	Look, bro. I don't wanna fight you... so I'm not gonna. But I don't like the way you're talkin' to us.
+230295	Naw, don't look back. Just run. Run!
+230296	Just... leave! How do I make you leave?
+230297	You owe me after this...
+230298	Stop! Stop! Jesus Christ, get off me!
+230299	I don't... why me, man? I don't... I don't get it.
+230300	Just can't quit me, huh?
+230301	Girl, can't we figure this out? Damn, what ya got against me?
+230302	Hey, now
+230303	I-I meant it. I really did!
+230304	Nah, you couldn't handle us.
+230305	Hey, do you mind?
+230306	Whoa, hey! What the hell, bro?
+230307	Hey, hey, hey! We don't gotta do this. You like ATVs? I got six, I'll give you one.
+230308	Ugh! Can you just let me win? It would be so much easier if I could win!
+230309	You think I just got time to waste on you? 'Cause, okay, I do got a lot of free time today, but I ain't spending it with you!
+230310	I need my space, man! Get off!
+230311	Okay, hi, yeah, I am the guy from Snapmatic. You gotta stop, though, okay? I still got a right to privacy.
+230312	You lookin' for us? What's up?
+230313	Well, hey!
+230314	You don't know whose car that is, man! Get down!
+230315	Ah! I didn't sign up for this!
+230316	Bro, come on. Enough.
+230317	Whoa, man, you do not talk about my lady like that. I can't, like, fight you, but I'm not happy.
+230318	C'mon! We can end this right now!
+230319	Watch your ass! I kinda know how to use this thing!
+230320	Heya, dick, why don't we work this out, instead?
+230321	Y'all okay? You gotta be careful round here.
+230322	The hell, man? I can't post pics in a dinged-up ride!
+230323	Oof! Jesus!
+230324	You got a problem, bro?
+230325	Hey stop! Shit, you're like the scariest chick I've ever seen.
+230326	Alright... but no more of that shit, okay?
+230327	Screw you, man, you think I'm not loaded? We're all loaded!
+230328	Aw, shit! Hey, what's up!
+230329	I dunno who you think you are, but you don't wanna pull that shit round here.
+230330	A girl? Seriously? That's so messed up.
+230331	Just out here bein' thankful, you know.
+230332	Seriously, dude, what do you want from us?
+230333	I'm not hangin' around here no more.
+230334	Hey! What if I said that shit about your boyfriend? I won't, 'cause I'm terrified of you, but, like, think about it!
+230335	Get your saggy ass out! Get out!
+230336	No. No! I ain't doing this again! Not gonna happen!
+230337	Hey, pretty girl.
+230338	Will you just stop?
+230339	Hell, no! I got a reputation, bro!
+230340	Y'all, I think we got ourselves a stalker.
+230341	And I... Hey, don't do that. What?
+230342	Stuck up asshole...
+230343	Move your shit, man!
+230344	We don't wanna do this, okay? Leave us alone!
+230345	Hey, now, we're good.
+230346	You think I won't call the cops? I'll call the cops so fast you'll be, like... “Damn that was super fast!”.
+230347	Why you doing this? Got me all freaked out, and for what? Whatever...
+230348	Hey, I got sweat on my brow, a gun in my truck, and my thirsty-ass followers just hit fifty K.
+230349	Fuck, I can't look!
+230350	Don't worry, cutie, your big strong man is here. Leave us alone!
+230351	C'mon, bro... you don't wanna do this. Seriously, don't do this...
+230352	I can't do this anymore!
+230353	I don't wanna get shot! No! No!
+230354	'Kay, well, I won't keep ya.
+230355	You say somethin'?
+230356	~sl:0:1.62~Dude, you jealous of me or something?~sl:0.28:1.77~You're never gonna look like me, okay?~sl:0.4~Quit turning your inner shit into my problem.
+230357	Bruh, you come to the country, you're gonna get guns.

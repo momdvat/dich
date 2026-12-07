@@ -1,0 +1,325 @@
+# GTA6 VIET HOA | phan final_p0008 | 317 dong | id 206823-207140
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 317 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0008_ban_dich.tsv
+# --- nhom 0x9f7d613be201fbbd ---
+206823	I take this shit serious, homie...
+206824	Let 'em know.
+206825	Use that on me, c'mon.
+206826	Got that, bitch?
+206827	Everything. Now.
+206828	'Ey! She back!
+206829	Go home...
+206830	Yeah, uh huh...
+206831	This fool gotta go...
+206832	Someone's outside.
+206833	Fuck you and your bitching!
+206834	That's right, bitch...
+206835	We on lockdown!
+206836	Keep talking.
+206837	At least you get to die together...
+206838	'Ey! Look at this!
+206839	There's nothing, c'mon...
+206840	I said walk.
+206841	C'mon. We goin'.
+206842	What, bitch? Huh?
+206843	Watch yo' girl...
+206844	'Sup with you, huh?
+206845	Some fool walkin' up...
+206846	Yo, can't fuckin' be here...
+206847	Eat up, my boy!
+206848	You listenin' to us?
+206849	You deaf?
+206850	Check your homie...
+206851	Yeah! Lil bitch!
+206852	Yo. What you want?
+206853	Fuck, lost them...
+206854	Listen good this time...
+206855	No parking, go.
+206856	Damn, you broke, broke, huh?
+206857	Nah. Get going, bitch.
+206858	Saw something...
+206859	You better run home...
+206860	C'mon, fucker!
+206861	Shouldn't be here.
+206862	Walk, just like that.
+206863	Oh, nah!
+206864	Yeah! What? Huh?
+206865	Not this fool...
+206866	What you trying to prove, homie?
+206867	She dumb as hell...
+206868	You stuck now...
+206869	Shit's stupid...
+206870	Find his ass!
+206871	'Ey! 'Ey!
+206872	He mad now!
+206873	Quit acting all tough, mami...
+206874	Uh huh! Pussy!
+206875	Lemme get the homies.
+206876	Go on, pussy!
+206877	Fine, bitch!
+206878	'Ey! You!
+# --- nhom 0x36ecebfa70801600 ---
+206879	Yago died.
+206880	Get back in the ~o~car~s~
+206881	Shipyard
+206882	Follow ~o~Manuel~s~ to the deal
+206883	Leave Yago
+206884	Wait for ~o~Yago~s~
+206885	Pick up the ~o~bag~s~
+206886	Save Yago
+206887	Pull Belt
+206888	You blew the deal.
+206889	~1~ Knock
+206890	Follow ~o~Yago~s~
+206891	Pull Door
+206892	Yago will not work with you again if you abandon the job.
+206893	Meet Yago at the ~o~shipyard~s~
+206894	Park in the ~o~space~s~
+206895	Pull Wheel
+206896	Deal
+206897	Go to ~o~Yago~s~
+206898	You lost Yago.
+206899	Yago's car was destroyed.
+206900	Drive to the ~o~deal~s~
+# --- nhom 0xeeadfff7ca4f0f16 ---
+206901	Outside
+206902	South Leonida Real Estate
+206903	Take out ~e~Viper~s~
+206904	Find ~o~Viper~s~
+206905	House
+206906	Go to the ~o~house~s~
+206907	Drive to the next ~o~property~s~
+206908	You abandoned Mia.
+206909	Mia died.
+206910	Follow the ~o~car~s~
+206911	Get back to ~o~Mia~s~
+206912	Car
+206913	The car was destroyed.
+206914	Search the ~o~building~s~ for Mia
+206915	Follow ~o~Mia~s~
+206916	Go ~o~outside~s~
+206918	Drive to the ~o~property~s~
+206919	~1~ Inspect
+206920	Protect ~o~Mia~s~
+206921	Find ~o~Mia~s~
+206922	Find Mia
+# --- nhom 0x68dabba372cb40a5 ---
+206923	Apologize
+206924	Play Stupid Games...
+206925	Delete That
+206926	Appreciate It
+206927	Show Some Respect
+206928	Kiss Ass...
+# --- nhom 0xf3de66a11a14b79a ---
+206929	~sl:0:4.76~You just put it on your skin after a toner but before a moisturizer,~sl:0.07:2.56~and you watch the years come right off.
+206930	Okay. I know jealousy when I see it.
+206931	You have legs, right? Use them!
+206932	Okay, honey I'm stealing your style!
+206933	You really disappoint me, you understand?!Even worse than my husband!
+206934	Hang on, lemme show you how it's done, sweetie.
+206935	No! None of that!
+206936	Oh my God, oh my God no!
+206937	Excuse me! You think just because I'm pretty I'm a joke?
+206938	Ah... you remind me of a younger me.
+206939	Are we just going to let some Lost Cause freak manifest this for us?
+206940	Pick that up or you're getting sued for aggravated slapping!
+206941	Cellerica bought me a private training course... I know how to turn off the safety and everything!
+206942	I look good, right? It's all natural, too.
+206943	Fuck... I can't die! I still have toxins to sweat out!
+206944	If you keep being naughty, I'm going to have get physical!
+206945	Hey! I'm a Cellerica Pillar! You will get down!
+206946	Okay, I can't deal with this anymore! You are so fucking annoying! Ugh!
+206947	You need to stay away from me. I'm not kidding!
+206948	Don't forget, I need someone to clean my pool today. Someone in a tiny swimsuit.
+206949	I've got this! Go! Tell the news about me!
+206950	~sl:0:3.01~Do any of you have a personally assigned Ten?~sl:0.48:3.81~Do you have to be especially beautiful or successful to get one?~sl:0.03:2.51~That would make sense, because this one Ten~sl:0~has been hanging around my house all the time lately. His name is
+206951	~sl:0:4.1~It's so new we're still manifesting approval to bring it to market,~sl:0.06:4.3~but I manifested a secret contact with the lab to get it early.
+206952	So delusional...
+206953	She really should do something about those stretch marks.
+206954	Yeah... anyway...
+206955	Come on. I'm going to show you age is just a number.
+206956	~sl:0:2.84~That sweet, stupid Ten is just doing his job.~sl:0.36:4.25~He's making me green smoothies with Cellerica's new power greens powder.~sl:0.43:1.72~Remind me to buy another crate of that.~sl:0.34:4.2~And of course he massages me, but only to relieve tension.
+206957	Stop! You're going to damage my skin!
+206958	Oh, I'm sorry, are you a Lost Cause? Could have fooled me!
+206959	Oh... fuck! Not you again!
+206960	Go manifuck yourself!
+206961	Let's go! I need to de-stress!
+206962	¡Ay por favor! Do not ignore me, okay?
+206963	That's right! People with perfect skin have rights too!
+206964	Um... excuse me!
+206965	Hey! I was checking my husband's location!
+206966	Move out of my way! I need my power green juice!
+206967	Cecilia is watching! She's always watching!
+206968	Leave! Me! Alone! ¡Por favor!
+206969	Agh! My nose! My naturally perfect nose!
+206970	Yes I am! How about you handle it since you also want to be in my business?
+206971	You'll be hearing from my attorney!
+206972	You'll be hearing from my attorneys! You'll be hearing from Cellerica!
+206973	Fifty's the new thirty. Let's go.
+206974	Leave him alone, you monster!
+206975	You are emotionally immature...
+206976	No, you're not a part of our journey. Go away.
+206977	~sl:0.1:3.05~and I'm going to have at least forty thousand pieces of evidence~sl:0:2.75~in neatly labelled forensic bags,~sl:0:3.85~and we're not going to stop until every single one has been shown in court,~sl:0.02~including the photographs of him getting pegged by
+206978	No, no, that's it. This is not what I manifested for myself today.
+206979	Ugh. Do you know what a towel is?
+206980	¡Coño! What the hell?
+206981	Wow... what did you just say?
+206982	Please give me a reason to use my expensive lawyer...
+206983	Mm... you're too kind.
+206984	You think you can do this? You think the upper class won't defend herself?
+206985	Oh, fuck, not you again...
+206986	I told you, didn't I? Did I lie?
+206987	Hey! Are you insane? Get off the road!
+206988	Be careful... my Manifestick is running low...
+206989	Okay, bye! Go! Now!
+206990	Ugh. You men aren't worth the attention.
+206991	No! We're done. We're leaving!
+206992	Can you swim over there? The oil from your bad skin is getting close to me.
+206993	Ugh... I think I just aged five years... Ugh...
+206994	Freeze right now, you lowlife!
+206995	Oop! Touch me again I might have to break those cute little fingers!
+206996	Do we look like a joke now? Hm?
+206997	Do not touch her!
+206998	Okay, come on. I think it's time we leave now.
+206999	You don't mind if I? Do you?
+207000	In Spanish: Say that again! Go!
+207001	And I'm fifty! Don't seem like it, huh?
+207002	No... no we need to leave.
+207003	Guys... okay, guys, let's go.
+207004	I... honestly... honestly... I want nothing to do with this...
+207005	You are getting on my last nerve! Get away from me!
+207006	~sl:0.16:3.69~I asked my husband if he minded having another man around the house so often,~sl:0.06:2.88~and he had no idea what I was talking about.~sl:0.41:3.07~He's in Vice City almost every day.~sl:0.47:3.63~I'm not cheating on my husband. He's cheating on me though.
+207007	Excuse me. This is an A and B conversation. C your way out of here, por favor.
+207008	No... you do not treat my friends that way!
+207009	Yes... I guess...
+207010	Ah... are you talking to me?
+207011	Oh, wow! You should sue!
+207012	In Spanish: Go die!
+207013	Hey... it's honestly toxic that you're listening to us, you know?
+207014	I'm afraid I don't have time for your toxic positivity sweetie.
+207015	Hey, okay... can I help you?
+207016	~sl:0:4.1~So, what do you say? Can I put you down for a bottle? Or six?~sl:0.08:3.17~You know what, let's just make it a crate.~sl:0.07:2.75~You'll thank me later, if you can still talk.~sl:0.06:2.95~Sometimes, with the teeth loss, and the de-aging,~sl:0~all you can do is babble and coo.
+207017	Oh dear. If I have to spank you till you get CTE, I will!
+207018	Just so you know, that gun makes you look toxic.
+207019	Okay... what are you still doing here with your wrinkles and blotched skin?
+207020	He looks like he pays to get his prostate massaged.
+207021	Trust me... honestly... you will regret it if you go that way.
+207022	Ah... yes, I know.
+207023	Ah... yes?
+207024	Uh-oh! Do I need to repeat myself?
+207025	~sl:0:4.35~covers the mainland United States, and force him into a life of exile,~sl:0.22:3.7~poverty and everlasting public shame.~sl:2.22~But until then, I'm not having an affair.
+207026	Seriously? You want to do this again?
+207027	~sl:0:2.24~That really motivates a sale.~sl:0.51:3.17~Anyway, so now I have my own Ten, I guess,~sl:0:4.57~and my floors have never been cleaner, my hedges have never been more trimmed,~sl:0:3.69~and I have never been more thoroughly massaged.
+207028	Um... shoo? Please?
+207029	Babe, you're such a boss driving that. Keep it up.
+207030	¡Coño'e tu madre! Get off my car. Now!
+207031	~sl:0:6.56~No, ten! I would have the skin, glow, and energy of a newborn baby.~sl:0.09:3.47~Luckily, I think I caught you just in time.
+207032	I need a spa day...
+207033	You idiot! Do you know who that is?
+207034	What? How dare you!
+207035	You manifested a stone-cold bitch, right?
+207036	Drive your car! Come on!
+207037	You're toxic! Toxic!
+207038	You can't be here! This is Cellerica property!
+207039	Oh, sweetie... I don't know why you think I'd know...
+207040	I will sue you for assault! Twice!
+207041	Mami, you must tell me what you're manifesting! You're absolutely radiant!
+207042	They are eating the rich! We can't let them do this, people!
+207043	Fr-Freeze! Freeze right there!
+207044	~sl:0:2.73~Our founder, Cecilia Richardson,~sl:0.26:4.08~uses the serum on her face every day, and she's perfect.~sl:0.35:4.53~Obviously we'll never be as perfect as her, but we can get close!
+207045	I wish I had a wiener for you to suck!
+207046	How are you? Are you here for the open Ten spot?
+207047	I'm fine. I did not survive this long by being scared of anything.
+207048	Stop that! Stop! What if Cecilia sees?
+207049	Look. I'm not manifesting this conversation... for either of us.
+207050	No, I know a Lost Cause when I see one.
+207051	All this masculine energy is toxic! I need a she-tox.
+207052	You fucking psycho! What do you want?
+207053	~sl:0.11:4.97~And I slip them into their bag or their pocket. Or even better, I whisper,~sl:0.31:4.71~“Buy the face cream or watch your face rot like fruit”,~sl:0.27:1.65~into their ear when we hug.
+207054	Was that supposed to be some kind of joke?
+207055	Um... excuse me... what are you doing?
+207056	What is going on? Move!
+207057	Okay, you know what? I'm a Cellerica Pillar. This is beneath me.
+207058	Ah... hold on... What do you want? You know it's rude to interrupt people more enlightened than you?
+207059	How are you? You doing okay?
+207060	~sl:0:5.39~Not at all. I'm all natural. It's about... lifestyle choices,~sl:0:3.65~and I want to tell you about something I wish I found sooner.~sl:0.45:4.55~I mean, if I had found this earlier, I would look twenty. No, fifteen.
+207061	Don't make me shoot you, okay? That would ruin my detox.
+207062	Okay, we're done! We're done!
+207063	Get back! Don't touch me!
+207064	Babe, be happy that I just feel sorry for you.
+207065	~sl:0:3.84~and that I never put a bladed weapon of any kind in anyone's mouth.~sl:0.34:2.53~You know... you can never be too careful!~sl:2.24:4.27~And one day, I'm going to initiate court proceedings,
+207066	I'm done! I'm done!
+207067	I hope you drown in lotion!
+207068	Ah, por favor? Do you mind?
+207069	I'll see you, okay?
+207070	I can give you a list of things to meditate on, if you like!
+207071	I'm leaving. FYI... people like you are why I never had kids.
+207072	Oh... go die!
+207073	Look, we... we know how to keep our mouth shut, I swear it on Cecilia Richardson, I swear!
+207074	Oh... you think you're special?
+207075	Can you even drive?
+207076	Oh, my God... I know right?
+207077	What a waste of time. Lost Cause!
+207078	I know. I'm not too old for anything.
+207079	Wow... a walking advertisement for sunscreen.
+207080	Oh my God! Get down!
+207081	Excuse yourself, hazme el favor.
+207082	Are you kidding me? My body is a temple!
+207083	Wow. I haven't seen anything that long since college.
+207084	Yeah, go back to your minimum wage job!
+207085	Yes... why not?
+207086	~sl:0:4.54~will ruin their lives. I write cute little messages for them like,~sl:0.32:3.21~“You will wither and no one will love you.”~sl:0.13:4.9~Or, “Your husband is having sex with an administrative assistant right now.”
+207087	Good... die!
+207088	I've been married twenty-five years, you think I can't handle a manchild like you?
+207089	That's it! You pissed all over the wrong woman! Get out right now!
+207090	Okay! You are a disappointment! Super disappointing!
+207091	I'll manifest for you!
+207092	Please... don't be stupid.
+207093	No... no, I got this...
+207094	Aw... you should go make your own friends, okay, sweetie?
+207095	He needs mental help... or a Cellerica magnesium enema... whichever is faster...
+207096	Are you manifesting?! Huh? Tell me! Tell me what you're manifesting! Look into my eyes and manifest!
+207097	If you keep following me I might have an oopsie and break your shins.
+207098	Uh-oh! Mommy's feeling the red mist!
+207099	Hey! Get outta here! This better not be some eat the rich thing!
+207100	Oh... uh... hi...
+207101	Okay... this is getting... do you want to get sued for stalking?
+207102	My beautiful baby! What is wrong with you?
+207103	Honestly... like... honestly... who even are you? Like, seriously.
+207104	Ugh, Lost Cause.
+207105	You're next, motherfucker! Get out here!
+207106	Honestly... honestly! Whatever...
+207107	You need to get out of here right now!
+207108	Excuse me, you're in my general poolside space?
+207109	Hey, Celleri-sister.
+207110	If I paid you, would you be my personal chauffeur? We'd look great in that together.
+207111	What is wrong with you? What kind of game is this?
+207112	Okay... no more!
+207113	Wow... I have to tell the girls about this...
+207114	Good. Yes. Good male.
+207115	~sl:0:6.25~It's just my body regenerating, pushing out the toxins of age.
+207116	~sl:0:3.34~And I have signed affidavits from seven hundred and forty-two~sl:0:2.09~of the women he's had intercourse with,~sl:0.11:2.55~and then a second set of signed affidavits~sl:0:3.7~swearing that the first set of affidavits were not procured~sl:0~under extreme physical duress,
+207117	You know what?! I don't even care!
+207118	I'm... hungry... I'm going to get a green smoothie...
+207119	No... I will not let the poor eat the rich...
+207120	You wanna get into it? 'Cause we can. I need to de-stress!
+207121	Ugh... this isn't Vespucci Beach. Find a new bathing suit.
+207122	I am so at peace!
+207123	~sl:0:2.51~My skin is baby smooth.~sl:0:3.62~My hair, falling out, my teeth, falling out.~sl:0.03:4.67~Because babies don't have hair and teeth, understand?
+207124	Keep manifesting, sweetie! Your Pillar days are coming!
+207125	Agh! I just got a facial!
+207126	Okay... that's enough, por favor!
+207127	Okay, honestly... we're not who you want to mess with.
+207128	Aha. You want my skincare routine. One word: Cellerica.
+207129	No... no! Don't F me! F you!
+207130	Okay... Not manifesting this energy for me...
+207131	Oh dear. I'm starting to manifest snapping your neck.
+207132	Can you deal with this? I just applied a hand mask and can't get them dirty for another half hour.
+207133	I said get the F out!
+207134	You are trespassing! Are you a Lost Cause? You need to go!
+207135	Okay, fuck this. I'm not about to get another PEACH for bad behavior. I'm no Lost Cause, you are.
+207136	Ah... my God! Are you crazy?
+207137	Here... this is for your face!
+207138	You're really filling out that shirt. As instructed. Good.
+207139	They must have been embarrassed, people are so judgmental... and their skin looked so dry.
+207140	Yeah, we don't like whatever perverted thing you're trying. Okay thank you!

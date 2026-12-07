@@ -1,0 +1,321 @@
+# GTA6 VIET HOA | phan story_p0040 | 314 dong | id 14197-14513
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 314 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0040_ban_dich.tsv
+# --- nhom 0xe77eb6d886d452f1 ---
+14197	Fuck, he's all over the place. Just stay hidden.
+14198	How long till we get the rest?
+14199	I don't like how close you're getting, man.
+14200	C'mon! Catch it, catch it!
+14201	No, we're getting too far away!
+14202	~sl:0:2.65~Why is it every time that we have a drink,~sl:0~you think that I'm saying something mildly racist?
+14203	Whatever you can do for us will help.
+14204	Ready to go?~n~~m~Yeah.
+14205	Why the fuck d'you talk like that, man?
+14206	Wow!~tone~ [laughs] ~tone~
+14207	C'mon, what're we doing?
+14208	Ah shit, dude, get out of his way! Try the kitchen.
+14209	Fly it over here, where're you going?
+14210	No. Too slow, hide.
+14211	Put those on.
+14212	"What?" Think! You ring his bell and what happens?
+14213	So, we're looking for a rat?
+14214	What a fuckin' piece.
+14215	I'm just saying.
+14216	~sl:0.17~Wait, what? Me? Why me?
+14217	~sl:1.23~Okay, okay, one second, mi amor, espérate.
+14218	What're you doing here?~n~~m~Raul told me to be here.
+14219	Dude, do you know how hard it is to get in here?
+14220	Can you believe it?~n~~m~Uh oh, party foul!
+14221	Bro, then what the fuck are we... fuck!
+14222	~sl:0:2.9~Uh, uh, f-field? My field? I told you.~sl:0~They wanna get buff, not run a fuckin' marathon.
+14223	~sl:1.16:0.88~C'mon.
+14224	Get moving, let's go.
+14225	Cisco?
+14226	You can't get too far, man. You gotta stay close.
+14227	Guy by the door, that's who we're looking for, right?
+14228	~sl:0:1.88~Yeah, so, they're all over at Calique.~sl:0.11:1.99~It's a rooftop bar just behind us.~sl:0.16~We should be able to spot 'em easy enough.
+14229	You don't wanna be so far.
+14230	Where're you flying to, bro?
+14231	What in the fuck?
+14232	Don't you vote? She's your senator.
+14233	Like what?
+14234	Well, we're about to find out, huh? Fly it close, we'll still hear 'em.
+14235	Keep going up, you'll see the open window.
+14236	Hey, don't get distracted.
+14237	Urgh, I don't like how close you're getting.
+14238	~sl:0.66~C'mon, man.
+14239	You're here to take care of this first.
+14240	Hurry up and find the car, bro.
+14241	Uh, you know you're just hovering there, right?
+14242	Come on, you're going off, keep up with them.
+14243	~sl:0:1.75~Just wait till he leaves the room.~sl:0.17~Hopefully, he's out of the way long enough.
+14244	Yup, that's it.
+14245	~t~~sl:0:2.68~In Spanish: Shit, mami! Let's talk!
+14246	~sl:0.14:3.1~Sure, sure! "Oh, wow, Cisco, you here?"~sl:0:4.05~"I expecting you in my home. Sure, sure, come, come."~sl:0.14~No! Okay? He no expecting nothing!
+14247	How'd it go?
+14248	I-I imagine the men in your, uh, field would want to, uh...
+14249	You really wanna mess around like this? C'mon.
+14250	Gonna need you to move, man.
+14251	Nah, don't think so. Check the next spot.
+14252	And drop a bug while we still can.
+14253	~sl:0.23~It's over here!
+14254	to auction it off to the highest bidder.
+14255	Hey, leave a bug in the wardrobe.
+14256	We'll be in touch.
+14257	Camila Fuentes.~n~~m~Camila Fuentes.
+14258	~sl:0.05~Fuck!
+14259	~sl:0:1.04~Okay, okay!
+14260	Be cool, not too close to 'em.
+14261	Don't be an asshole, let's just go.
+14262	~sl:0:1.75~We not stopping by anywhere else, okay?~sl:0.26~He's gonna be heading to work. We gotta be quick.
+14263	~sl:0.34:1.79~That means I gotta be marry with her now?~sl:0.09~I Dominican, man, I can't fuck just one bitch.
+14264	Oh, these fucking nerds. Knock it off!
+14265	And, there they come.
+14266	~sl:0:0.9~Yeah.~sl:1.12~Wonder what that bitch did that she needs to cover up so bad?
+14267	Whoa! Shit, hide the drone. They're at the door.
+14268	Ah, shit! Get out!
+14269	Bro, what're you doing? Fly it back.
+14270	~sl:0:0.9~Oh cool.~sl:0.1~You know, I'll drop you off round the corner by the Fleeca.
+14271	What do we do now?
+14272	~sl:0:1.14~Oh, come on.
+14273	You gotta get us in!
+14274	~sl:0:2.51~I'll mark areas to check out as you go.~sl:0.26:2.7~They're like, twice the size of everyone else here.~sl:0.03~Should spot 'em quick enough.
+14275	~sl:0.18~Try to get past him now.
+14276	Get it closer to them.
+14277	~sl:0:3.05~Yes and I-I can assure you it'll get them... buff.~sl:0~Now... I seriously gotta go.
+14278	Dude, you can't let 'em spot the drone. That's the whole point.
+14279	Drop the bug, dude, come on.
+14280	I wanna go. Whatever this is, it's not funny.
+14281	Used a game controller before?~n~~m~You kidding me?
+14282	Hey, quiet, man. Relax.
+14283	This might be what we're looking for.
+# --- nhom 0x50c26453527656ef ---
+14284	Watch it, lady!
+14285	~sl:0:1.34~Actually, you know what?~sl:0.52~Let's fucking go, lady.
+14286	~sl:0:1.68~Thanks again for the scooter.~sl:0.49~I'll make a couple bucks off of this.
+14287	~sl:1.5:2.48~I thought you had me for a second.
+14288	Not my baby!
+14289	Try double-clutching, bitch!
+14290	~sl:0:5.71~Hey! Sit your tight ass back on that scooter and race me for pinks!~sl:0.23~I'm gonna add your ride to my collection!
+14291	~sl:1.05~Bitch, please! Start walkin'.
+14292	Outta the way, young bloods!
+14293	~sl:0:1.2~Goddamn!~sl:0.34~Goddamn intercooler!
+14294	Not me, you old bitch!
+14295	Hey, girl! You're just in time!
+14296	~sl:0:1.95~Oh, this is comedy!~sl:0.16:5.34~First, I smoke some fine Keys white boy... and now you show up!~sl:0.2~Must be Leonida Loser Day! Got 'em!
+14297	Oh, wha? What's that you say? You give up?
+14298	Aw shit, you're a good kid. I like you!
+14299	Whatever. I hope you run over your dentures.
+14300	Oh, look who it fuckin' is!
+14301	Oh, not the cane! Not the cane!
+14302	Ow! Bitch...
+14303	Eh, fine. This time, you're going down.
+14304	~sl:0:4.27~Woo, rain! Oh, I don't give a fuck!~sl:0.16~I'll hydroplane if I gotta!
+14305	I like you! You got the killer instinct!
+14306	You want the scooter? Take it.
+14307	Whoops! Sorry!~tone~ [laughs] ~tone~
+14308	~sl:0:1.45~Better luck next time.~sl:0.35~If you're still breathin'.
+14309	Meet my third leg, bitch!
+14310	Are you idiots tryin' to slow me down? Move!
+14311	~sl:0:2.45~C'mon... get the rematch!~sl:0.19~Same as last time, scooters on the line!
+14313	~sl:0.9~I think you needed the win more than me.
+14314	Oh, my tire! You dirty cheating bitch!
+14315	~sl:0:1.24~Bottoms up!
+14316	~sl:1.81~I'mma whoop that ass!
+14318	~sl:0:1.12~Okay.~sl:0.29:2.25~Turn your tight little ass around!~sl:0.22~We're going down to the other end of the boardwalk.
+14319	Hey! Where the hell do you think you're goin'? We had a deal!
+14320	You really thought you had me, didn't you?
+14321	Hey, you! What the fuck?
+14322	~sl:0:2.39~Come on, baby! Don't tease me.~sl:0.24~Get back on the saddle!
+14323	~sl:0:1.93~Here, have a beer!
+14324	~sl:0:3.06~You. Okay, okay.~sl:0.17~Game recognize game...
+14325	Better luck next time.
+14326	These no-good, deal breakin' busters got no respect.
+14327	~sl:0:2.07~Nah, screw you!~sl:0.31~You lost and you bitched out, pussy!
+14328	~sl:0~Thief! Oh, help! Someone call the cops!
+14329	Hey! Don't be a pussy-ass cheater!
+14330	I'mma shove these rhinestones up that cute little ass!
+14331	~sl:0~On your mark! Three, two, one, go!
+14332	Hey, don't die before I kick your ass!
+14333	Shit! Man down!
+14334	Back on the saddle, baby!
+14335	Gimme some space, asshole!
+14336	Have another!
+14337	~sl:0:2.39~Oh, you want my picture?~sl:1.19~Make sure you get my good side.
+14338	~sl:1.45~Spoken like a true wet pussy!
+14339	See ya around, sucker.
+14340	~sl:0:2.89~~tone~ [laughs] ~tone~They can't handle me, bitch...~sl:0.18~and neither can you!
+14341	Ah! Those rhinestones hurt, you little shit!
+14342	You really thought you were going to smoke me, huh?
+14343	~sl:0:1.67~Nice ride, mami...~sl:0.27:2.32~Do you know how to use it?
+14344	Oh, God... what, lady?
+14345	Best believe I'm gonna soup this thing up for next time!
+14346	~sl:0:3.14~I still got it, baby! Ha-cha!
+14347	Fine. Take it.
+14348	Now come on... You wouldn't really make an old lady give you her scooter, right?
+14349	~sl:0:1.97~Cops? Oh, fuck!~sl:0.13~I'm not goin' back to Dwindlewood!
+14350	Hey! Watch the paint, dickhead!
+14351	Oh no... Watch it, fucker!
+14352	~sl:0:1~Fine...~sl:0.16~Y'know, people like you is why this country's gone down the shitter!
+14353	I'm gonna send your ass back to Dwindlewood!
+14354	Winning's winning!
+14355	Nah, I think I'm gonna keep it.
+14356	Ohh yeah!
+14357	~sl:0:4.06~Well you got some nerve, cruisin' on my fuckin' turf.~sl:0.44~You know I run shit down here?
+14358	Screw it! You're disqualified! Deuces, bitch!
+14359	Not today, lady!
+14360	Jacob Schneeman, baby!
+14361	~sl:0:4.64~This is what I live for, motherfucker!~tone~ [laughs] ~tone~
+14362	You're a little hustler, huh?
+14363	~sl:1.51~You almost had me.
+14364	~sl:0:1.32~Yes, you!~sl:0.27~Don't move. Hang on!
+14365	What the fuck is with you young'uns and your phones? Listen up!
+14366	~sl:0~Whoa! Calm down... you already won.
+14367	Hey... that ain't funny. You better take good care of it.
+14368	You knew the risk. Don't be a buster.
+14369	~sl:0:1.22~Whatever, bitch.~sl:0.15~Try not to run over your titties.
+14370	'Ey, just stick to water aerobics, okay?
+14371	~sl:0:1.57~Chickenshit!~sl:1.11:1.45~See ya 'round!
+14372	~sl:0:3.76~Aw... you sound like my pussy-ass grandkids!
+14373	~sl:0:1.22~Watch the heart rate!~sl:0.39~Can't die 'til you hand over your keys!
+14374	Ohh, that scooter's mine!
+14375	~sl:0:2.49~Go!~tone~ [laughs] ~tone~
+14376	Oh, you are so cooked, lady!
+14377	~sl:0:3.25~Fine, you know what? Your loss!~sl:0.21~You don't know what you're missing!
+14378	~sl:0:0.94~What?~sl:0.06~I'm sorry, I don't speak fuckin' loser!
+14379	~sl:0.36:2.22~Let's race for pinks!~sl:0:4~I'm takin' that scooter home, baby!~tone~ [laughs] ~tone~
+14380	~sl:0:2.41~Fuck it! I'm startin' without ya!
+14381	~sl:0:3.24~Pah! Chickenshit pussy-ass bitch!
+14382	Nah, You're good.
+14383	~sl:2.41~Where my bitches at? Where my bitches at?
+14384	Sorry, hun. You'll get 'em next time.
+14385	Yeah, the scooter's all yours. Just come and get it.
+14386	Ooh! Oh, you play dirty!
+14387	~sl:0:1.8~Okay now, on your right.~sl:0.2~We're going down to the other end of the boardwalk.
+14388	Okay, okay. Here.
+14389	~sl:0:1.84~Oh, hell no!~sl:0.46~Show's over, ladies!
+14390	~sl:0:3.06~Hey, you lost fair and square!~sl:0.24~Don't take it out on me!
+14391	Nah, it's all good, lady.
+14392	No, no, no! Come on, come on!
+14393	~sl:2.08~Hit and run, that's right!
+14394	Goddammit, me too.
+14395	I'm tellin' you, they had after-market parts.
+14396	You're a buster, swear to God!
+14397	Hey... this is between you and me!
+14398	~sl:0:2.53~Alright, alright, dead ahead.~sl:0.3~Right down to the other end of the boardwalk.
+14399	~sl:1.43~Watch it!
+14400	How about, let's have a fair race next time? Hm?
+14401	~sl:0:4.29~Shit, goddammit! Oh, she's totaled!~sl:0.32~That's it... I gotta regroup with the ladies...
+14402	I'm outta here!
+14403	We're gettin' the fuck outta here!
+14404	Hey, you would've taken mine. Start walkin'.
+14405	Wow. I knew you were a fuckin' buster.
+14406	There we go. Come to momma.
+14407	Two can play at that game, bitch!
+14408	Fine. I'm gonna kick your ass this time.
+14409	~sl:0:2.69~Oh, nice ride, ese...~sl:0.3:2.18~But do you know how to use it?
+14410	What are you, some kind of old lady gang?
+14411	Goddammit! It ain't budging! Shit!
+14412	Maybe next time we have a fair race?
+14413	~sl:0:4.53~Come on! Let's do the damn thing! We race for pinks.~sl:0.43~Or are you gonna pussy out like last time?
+14414	Here, catch.
+14415	I can't believe Dwindlewood let you assholes out of your cage!
+14416	Watch the paint!
+14417	Nos, baby! Ay, ay, ay!
+14418	Mm-hmm, yeah, this scooter's gonna make me some good money.
+14419	Hey... watch it, lady.
+14420	You cheatin' whore! This ain't a bike race!
+14421	Fuck it! I'm startin' without ya!
+14422	~sl:0~Oh fuck you! You like that?
+14423	Bitch. I bet you're racin' with after-market parts.
+14424	~sl:0:2.91~Oh, look who it fuckin' is!~sl:0.26~The spineless coward who wouldn't give up their ride!
+14425	Okay. We're haulin' ass down to the other end of the boardwalk.
+14426	~sl:0:2.66~Did Sands of Time finally set you bitches free?
+14427	~sl:1.31~You needed the win more than I do.
+14428	Don't make me call Sands of Time on your ass!
+14429	~sl:0:2.64~Hey, what do ya think you're doin'?~sl:0.14~Get back on that scooter, pussy.
+14430	Oh... wait! Stop! You're gonna kill me!
+14431	~sl:0:2.47~Come on! Throw down that pink slip!~sl:0.43:2.51~See if I don't smoke you like a fatty!
+14432	Don't get mad now. Might have a heart attack.
+14433	~sl:1.55~Fight! Fight! Fight, fight!
+14434	'Ey! Chug, chug, chug!
+14435	Hey, you know what? Let's do it, lady.
+14436	Fore!
+14437	No! You monster!
+14438	~sl:0:3.3~Good. Good on you for keeping up your end.~sl:0.11~You're a real one, not like some of the old bitches out here.
+14439	Ah, you're a sneaky one, huh?
+14440	Nah. I'm not giving this baby up.
+14441	I feel like you got some cash for me. Hand it over.
+14442	~sl:2.18:1.86~You again? Oh...~sl:0.36:3.62~You come by to lose another scooter? Snap!
+14443	Yeah, yeah, yeah. Whatever.
+14444	~sl:0:5.17~Oh, shut up and welcome to Vice City, pussy-for-brains!~sl:0.4~If everyone cheats, no one cheats! That's the only rule!
+14445	Better luck next time, lady.
+14446	Oh, you got jokes?
+14447	Uh... excuse me?
+14448	Yeah, too slow, grandma!
+14449	Wow, you really not gonna hold up your end of the deal?
+14450	~sl:0:0.79~Hey!~sl:0.35~I'm coming for ya!
+14451	You want my scooter? Maybe play fair next time.
+14452	What? Oh, you greedy little shit! Here, bitch.
+14453	Girl, I don't give prizes to cheaters.
+14454	~sl:0:2.03~Shit, okay...~sl:0.15:3.44~If you're too chickenshit to race, just say so!
+14455	Hey, pimps only! Give it back!
+14456	Now hop off the saddle, so we can scoop that puppy.
+14457	That's right! I'm the boss bitch 'round here!
+14458	~sl:0:3.22~Let's go. You lost the race.
+14459	~sl:1.06~You mad, bro?
+14460	~sl:0:3.23~Pleasure doing business with ya.~tone~ [laughs] ~tone~
+14461	Yeah, no thanks.
+14462	Don't worry! You'll be there soon enough!
+14464	~sl:0:2.44~Hell yeah! Grandma gang gang!
+14465	The hell do you want?
+14466	Now, let me take that scooter off your hands.
+14467	Let's see how you like this!
+14468	Well, you ungrateful little shit.
+14469	~sl:0:2.5~Oh, now this is comedy!~sl:0.17:4.61~First, I smoke some sweet little mamacita, and now you show up!~sl:0.38~Must be Leonida Loser Day! Got 'em!
+14470	Get outta my way!
+14471	Hey! Stop right there!
+14472	~sl:0:1.26~Hattie!~sl:0.11~You killed Hattie!
+14473	~sl:1.26:2.94~Well, you drove like a bat outta hell, baby!
+14474	Aw, that wasn't the deal!
+14475	Oh! Cheater! I'm comin' for ya!
+14476	Congrats, hun! Still undefeated!
+14477	Okay! Get back on your goddamn scooter, then!
+14478	Hey! You said I could keep it...
+14479	~sl:0:2.63~We'll remember this, asshole.~sl:0.2~You're on our shit list.
+14480	~sl:3.76:4.58~Oh, my heart! My fuckin' heart...
+14481	~sl:0:1.13~Ah shit!~sl:0.45~My pimp cane!
+14482	Hey! Get back on that scooter, dickweed!
+14483	~sl:0:1.01~Whoa!~sl:0.13~Never mind, fuck you! I'm outta here...
+14484	What are you guys? Some kind of grandma gang?
+14485	Sure. You want to race? Okay...
+14486	How you like me now?
+14487	You look like you got some cash. Hand it over.
+14488	~sl:0:2.27~Alright, now on your left.~sl:0.16~We're going down to the other end of the boardwalk.
+14489	~sl:1.25~Suck it!
+14490	Oh, you fuckin' cocktease!
+14491	Woo! Look who's winning! I am!
+14492	~sl:4.34~Goddamn it. I wonder what the fuck they got under the hood...
+14493	Okay, yeah. We can race...
+14494	Whoa! Party foul! I'm outta here!
+14495	Pussy! Just 'cause you can't beat me on a real vehicle!
+14496	~sl:0:5.32~What... you scared? Ha ha, look at you! Tremblin' like a pussyfart!~sl:1.2:1.97~Oh shit! Got 'em!
+14497	Watch your pets, people! I'm comin' through!
+14498	Oh, you about it? Okay! Follow me, let's go to the starting line.
+14499	~sl:0~Yes! Let's go...~tone~ [laughs] ~tone~
+14500	Don't worry, Hattie, baby! We got your back!
+14501	Now, look out for the rematch, fucker!
+14502	Hey! What the fuck?
+14503	That scooter's mine!
+14504	Good sport! That's what I like to see!
+# --- nhom 0xd3dbaadda7d4830a ---
+14505	Greater than machine.
+14506	Do you believe?
+14507	Greater than man.
+14508	You are about to bear witness to a higher power.
+14509	Today, we transcend our mortal boundaries,
+14510	Ladies and gentlemen...
+14511	and become immortal.
+# --- nhom 0xdd95f936bce2cb9d ---
+14512	And... action!
+14513	How long you been doing this?

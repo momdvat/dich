@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0805 | 350 dong | id 443322-443671
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0805_ban_dich.tsv
+# --- nhom 0xb28464f1f8638d9f ---
+443322	Well, look at that. We both got a gun.
+443323	The police don't play round here! Hope you like sucking pingas!
+443324	What's up with you, papo? Face 'em like a man!
+443325	Go cry to your mami, fucker!
+443326	Fucking bring it! You see me? Let's go!
+443327	In Spanish: People need me right now, asshole!
+443328	Yeah, like I thought. Full of shit.
+443329	Alright, friend, adios!
+443330	Agh! What kind of a bitch of a slap was that?
+443331	Okay, mami...
+# --- nhom 0xc65db665f20c20c7 ---
+443332	Don't, just go! Please! Leave me alone...
+443333	Hey... God, not this again...
+443334	Oh, gross...
+443335	Cops are on their way, good luck with that.
+443336	Ah... now what the hell was that for?
+443337	Could you shut your damn mouth already, jeez...
+443338	Fine, okay, okay...
+443339	Yeah, I'm not messin' around, okay?
+443340	'Kay, now... get the hell outta here!
+443341	Hi, yeah, can you send someone over, this asshole's refusing to leave...
+443342	Can I help you with somethin'?
+443343	Here, you deal with 'em...
+443344	We don't have any cash right now...
+443345	Okay asshole, enough talking!
+443346	You need to calm down, I'm going as fast as I can...
+443347	Just fucking stop already!
+443348	One sec, 'kay?
+443349	Hey, don't do that in here...
+443350	Come on, what are you doing, just stop...
+443351	Good, now get the hell out of here!
+443352	Seriously? Not again, please just go...
+443353	Police? I got this asshole in the store causin' a problem...
+443354	Nope, no way! You aren't doin' this here!
+443355	Can you cut that out?
+443356	There's a safe in the back... take whatever you want from it, take it all, I don't care, just let me go...
+443357	Okay you're really irking me!
+443358	Nope, you can't be in here...
+443359	So, what are you gonna do...
+443360	There's a robbery taking place over here, come quick!
+443361	Shit! Well, fuck you!
+443362	I mean it, you gotta stop
+443363	Hey, you can't be doing that shit in here!
+443364	Ugh, shit. Are you good?
+443365	Well, how 'bout, fuckin'... this!
+443366	'Kay, well you can leave now...
+443367	Sure, yeah, I'm fine...
+443368	Seriously, get outta here...
+443369	Don't you make me do this...!
+443370	There! You all done?
+443371	Why are you still here, just get goin' already, goddamn...
+443372	Seriously, what's with you?
+443373	Oh, fuck you...
+443374	Seems like you got somethin' fun planned.
+443375	Yeah, I got a shoplifter here...
+443376	Come on, why're you doin' that?
+443377	Let me know if y'all need somethin'...
+443378	Whatever it is you're doing, it doesn't phase me, okay? But nice try...
+443379	Hey! I've been around the block, I got one, too!
+443380	Know what? Fuck you.
+443381	Hey, enough, I'm done!
+443382	Yep?
+443383	Hey there, let me know if you need some help.
+443384	One at a time, 'kay...
+443385	Don't think for a second I won't call the cops...
+443386	I mean it. You put that away, right now.
+443387	I'll call the cops, they get here real quick...
+443388	You still lookin'?
+443389	Are you talkin' to me?
+443390	Come on, no one wants to see that.
+443391	Hey, I ain't gonna let you act like this, 'kay?
+443392	Come now, no need for all this...
+443393	You know what, I don't think you've got it in you...
+443394	Real nice...
+443395	I'm opening it, okay, give me a sec...
+443396	There's nothing else for you here, just go!
+443397	You can't just hang out in here, okay? Buy something or go...
+443398	Alright, there you go...
+443399	Welcome in, let me know if you need somethin'.
+443400	Come back soon...
+443401	Good luck! I'm done dealin' with that psycho...
+443402	Please, just stop, I can't do this...
+443403	Not enough cash. Can't help ya there...
+443404	Alright, bye now...
+443405	Aw, damn it...
+443406	You really ignorin' me?
+443407	They should be able to help you if ya need it...
+443408	'Kay, there ya go...
+443409	I said cut it out! Now!
+443410	Hey, you can't bring that in here...
+443411	Right there, that's the one...
+443412	I ain't gonna say it again, get outta there...
+443413	Come on, what the hell!
+443414	Well, I've had just about enough of this shit...
+443415	Shit! The hell was that about?
+443416	Wow, don't see many big spenders 'round here...
+443417	Alright, thank you.
+443418	God, no...
+443419	Come on, where you at...
+443420	That's it, I can't keep dealin' with this shit, goddamn it!
+443421	Just one sec...
+443422	How about we stop all the bullshit, huh?
+443423	Fine, not my problem...
+443424	You know we got cameras, right?
+443425	Is somethin' wrong with you?
+443426	Last chance... believe me, you don't want the cops round here...
+443427	You better back off, I mean that shit!
+443428	That's right, you wanna try somethin' now? Try it!
+443429	That's everything. Now can you go?
+# --- nhom 0x52dfd076f8155d4f ---
+443430	Dumbass got no idea what he's walking into.
+443431	What? I ain't speaking clear enough for you?
+443432	Argh! The fuck was that for?
+443433	You're going down.
+443434	Guys, I'm outnumbered here!
+443435	Good fucking choice!
+443436	Y'all fucked!
+443437	You don't know who you're messing with, do you?
+443438	You tryin' to get into it? You wanna do this?
+443439	Stupid-ass lady...
+443440	Hello? I'm fucking talking to you!
+443441	You bring that here so I can shove it up your ass?
+443442	Shut the hell up, lady! This don't concern you!
+443443	You want some new holes or what?
+443444	Why does it always take these women ten hours to pee? It ain't that hard!
+443445	Hey, I'll fucking use this!
+443446	Find 'em! Use that nose!
+443447	Y'all really think you're tough? You wanna test that?
+443448	This lady's got mental issues.
+443449	We're busy. Go eat some ass or something.
+443450	Okay. You wanna see mine?
+443451	That gun supposed to make you look tough? You're carryin' it wrong.
+443452	Was that code for something?
+443453	Show these little cocksuckers we mean business.
+443454	Lady, you wanna stay pretty, you need to run!
+443455	That fucking sucked!
+443456	I know they're here somewhere...
+443457	Hey, someone come hold me back!
+443458	I came here to play, not to bitch and moan!
+443459	You understand English? Fucking leave!
+443460	We're getting shot at!
+443461	Stupid dumb sack of wet shit.
+443462	Fuck me! I-I'll get help!
+443463	Fuck! They're fast as shit!
+443464	You got no idea who you're messing with.
+443465	Alright, go ahead and start runnin' like a bitch and we'll be good.
+443466	I know you ain't takin' our shit.
+443467	They're stealing our wheels!
+443468	I think we gotta teach her a lesson.
+443469	Run while you still can!
+443470	The fuck you still doing here? Go away!
+443471	These freaks ain't got one brain cell between 'em.
+443472	What ain't you gettin'?
+443473	Goddamn! Hey! They're fuckin' dead over here!
+443474	Yeah, move!
+443475	You on the wrong side of the tracks, ain't ya?
+443476	I knew you were just a little weasel!
+443477	I don't wanna talk to you.
+443478	Come on, they don't pay us to enjoy ourselves.
+443479	Ha! Dumb fuck. Someone else'll deal with you.
+443480	Yeah! I ain't fuckin' around!
+443481	Come on! You want me to ram you?
+443482	You heard 'em! Go!
+443483	Come on! Let's do this!
+443484	The fuck don't they understand?
+443485	Turn your ass around and walk.
+443486	The bastard is back!
+443487	Oh, so we're really playing now.
+443488	Alright, I ain't got nothin' better to do.
+443489	Shove a fist up your ass!
+443490	The fuck? We got a straggler...
+443491	Get outta here, shithead!
+443492	Aw fuck it, I don't wanna have to get rid of your body.
+443493	We ain't people you wanna fuck with.
+443494	That dude on the shitter again? He needs to get that checked out.
+443495	Get a cue. That's what they call the sticks. I don't know why.
+443496	Yeah, you ain't shit.
+443497	You stupid or what? You forget what I told you last time?
+443498	Got my eyes on you, don't try no shit.
+443499	Hey! Y'all better get back here! This ain't funny!
+443500	We was just getting started!
+443501	Y'all about to see hell.
+443502	We got a situation over here...
+443503	Oh we got another one!
+443504	Show me how it's done.
+443505	Fuckin'... asshole!
+443506	What? H-Hey! Get the fuck out!
+443507	Move out of the way.
+443508	We ain't nice around here. We're real mean, lady.
+443509	Keep going, coward! You're still in range!
+443510	Fuck off, right now!
+443511	Bunch of dumb fucks!
+443512	What's your problem, freak?
+443513	Fuck off. And don't bother tellin' the cops either.
+443514	Let's go... We got some uh, business to attend to...
+443515	You guys out here tryin' to get your asses beat?
+443516	You're boring. I'm over this shit!
+443517	You feeling brave now?
+443518	Get out of the car right fucking now!
+443519	I'm ready if you are.
+443520	Yeah. They saw I'm a real man and knew they needed to run.
+443521	Damn it, I'm leaving if you're not gonna play!
+443522	She's either lost or crazy...
+443523	This ain't no joke!
+443524	I'm breaking.
+443525	This ain't a place for pussies.
+443526	What the fuck? Who the hell? Get the fuck out!
+443527	Put that shit away, are you stupid?
+443528	Last fucking chance! I'm serious!
+443529	Control your woman!
+443530	The fuck do you think you're doing here?
+443531	You 'bout done yet?
+443532	What's up your ass, shithead?
+443533	Hell yeah, let's do it.
+443534	The fuck did you just say? Say it again!
+443535	Aw shit, it's your dumb fuckin' face again!
+443536	Hey, you tried. You lost, but you tried.
+443537	Back to the bullshit.
+443538	Oh shit! What the fuck you doing?
+443539	Seriously, you gotta get outta here.
+443540	You're about to get some new holes in you!
+443541	Move those fucking feet!
+443542	You're in the wrong place, turn around!
+443543	I can't see none of them!
+443544	Huh. We're not expecting no one...
+443545	Fine, one more.
+443546	Okay, that was kinda funny. You real stupid though.
+443547	Come on, quick rematch.
+443548	Yep, always down.
+443549	Shit! He got away!
+443550	Hurry up! Let's go!
+443551	You leaving? We ain't done yet!
+443552	Next time I won't go so easy on you!
+443553	You wanna keep pissing me off?
+443554	Watching someone sneak around out here.
+443555	There's the shithead!
+443556	Like, whatever.
+443557	You realizing you're fucked now? Got those balls shrinking up?
+443558	Fuck you, I ain't got the energy.
+443559	I told you! Get the fuck out!
+443560	Goddamn it! They're driving away!
+443561	Hey, you wanna play? I'll go easy on you.
+443562	You... You know what? I'm fucking over this! I will not be intimidated! I'm out!
+443563	Are you crazy? You tryin' to kill my ass?
+443564	Wait, wait... Who the fuck are you?
+443565	Lookin' kinda lost, huh...
+443566	You didn't see nothing! Scram!
+443567	Man, you don't stand a chance.
+443568	~sl:0.3:2.85~Hey, what you walkin' around for?~sl:0.25~Don't you got dicks to suck or somethin'?
+443569	Pretty fuckin' sure you don't wanna be here...
+443570	Get out before we start shooting!
+443571	Yes sir, let's do it.
+443572	Shut up and fuck off! You're just wasting my time!
+443573	~sl:1.13~You havin' fun without me?
+443574	Hey! Get the fuck down from there!
+443575	Oh, I see 'em...
+443576	No fuck you, you cocksucker!
+443577	All of y'all need to fuck off!
+443578	Why you still talkin'? Go suck dick somewhere else.
+443579	I'm getting the fuck away from you! You suck!
+443580	Agh! The hell?
+443581	He's taking our shit!
+443582	You got real lucky today.
+443583	Tell your boy to shut his trap!
+443584	Girl, you kinda fuckin' stupid, huh? You should be runnin' already.
+443585	Alright, stop! Shit! I'm all fucked up!
+443586	Brother are you dumb? We fuck people up. That's what we do.
+443587	Move on. You understand?
+443588	I got this one! You get the other!
+443589	She fuckin' robbed us!
+443590	Leave us alone, cocksucker!
+443591	~sl:1.56~I got phlegm.
+443592	Stop wastin' time. You gonna do it or do I got to?
+443593	Nah, I'm done with you, go ahead and fuck off.
+443594	Do we gotta do this? Just get out here!
+443595	Lady's got some big ol' balls.
+443596	Huh... huh.
+443597	I got this shit!
+443598	You get the fuck down from there right now!
+443599	You wanna end it now before I whoop you so hard you can never play here again? Makes sense.
+443600	Y'all dumb as shit, at least you'll die together.
+443601	Hold on, I want this one.
+443602	You wanna die? Hand it over!
+443603	Hm... What you got?
+443604	Hey! No! This is private property!
+443605	Nah, we ain't havin' a conversation. Get your freak ass outta here.
+443606	Damn it! I lost 'em!
+443607	Come on, it ain't even worth playing for that.
+443608	Oh, what the hell? You want more?
+443609	Come on, move it!
+443610	We just showing these off or we gonna do somethin'?
+443611	Chase after 'em!
+443612	Forget it! It's nothing.
+443613	Hey, whoa! You just decide to be a shithead to me?
+443614	I don't know shit about nothing.
+443615	This ain't a nice place for a nice girl...
+443616	~sl:2.25~Oh, burns so good.
+443617	Oh damn! Got someone here!
+443618	What's up, huh? What do you want from me?
+443619	You don't get it, do you? Get this piece of shit out of here.
+443620	Poor excuse of a man...
+443621	I'm ready! Safety's off!
+443622	You in the wrong place, shithead!
+443623	Go, now, or else!
+443624	Nope. Fuck this, I'm out!
+443625	I think this little shit wants to get slapped around a little.
+443626	You tryin' to get scrappy?
+443627	We see you again, you're fucked!
+443628	Fuck me... Fine.
+443629	Probably smart, I was gonna beat your ass.
+443630	How the- Who- What?
+443631	This ain't public parking, dumbass!
+443632	Yeah you. Walk your stupid ass outta here.
+443633	They must got shit for brains.
+443634	No. Fuck off! I'll kill you this time!
+443635	Found them! Over here!
+443636	Get out of here, you big pussy!
+443637	Nuh-uh, fuck this...
+443638	Did I not warn your dumb ass?
+443639	You see these freaks?
+443640	You tricked me. You look like a real loser.
+443641	Do this faster, I ain't that patient!
+443642	Shut up and fuck off before I get real angry.
+443643	Let's go again.
+443644	Come on, I know you're here somewhere...
+443645	What the hell are you waiting for?
+443646	Are you ignoring me? Don't fucking ignore me!
+443647	Move your ass! Go!
+443648	Get over here! Gonna need help gettin' rid of this body.
+443649	Seriously! Stop! Shit!
+443650	What's that shit now...
+443651	Shut up, boy! I ain't talking to you!
+443652	Here come the ass eaters! Everybody tighten your belts!
+443653	~sl:1.34:2.4~Alright, that was a good one.~sl:0.34~Now fuck off before I think too hard about it.
+443654	~sl:0.16:1.8~You know what? I'm done with you!~sl:0.15~Take your little freakshow somewhere else!
+443655	I only lost 'cause I'm drunk
+443656	Hiding is some pussy shit!
+443657	Oh, go suck some dick!
+443658	Just hit the damn thing!
+443659	You fuckin' stealing from us?
+443660	Lemme get some of that.
+443661	Good one. Tell those dumbass jokes somewhere else.
+443662	I ain't interested. You fucked in the head or something?
+443663	You wanna get a game in?
+443664	What the fuck d'you do that for?
+443665	Big guy's ready for some fun.
+443666	Agh! The fuck was that for?
+443667	They doin' fun shit without me? They know I hate that!
+443668	Whoa, hey! Calm down!
+443669	Calm down... I'll deal with this...
+443670	Turn your ass around before you get a bullet in it.
+443671	I'll give you one chance to walk away, I suggest you take it.

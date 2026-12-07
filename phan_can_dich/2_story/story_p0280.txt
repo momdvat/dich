@@ -1,0 +1,331 @@
+# GTA6 VIET HOA | phan story_p0280 | 326 dong | id 91101-91426
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 326 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0280_ban_dich.tsv
+# --- nhom 0xb6cc44ee54b05e58 ---
+91101	~sl:0:1.83~I dunno, we gonna be able to handle all this?~sl:0.08~It's a lot of ground to cover.
+91102	I'm not the technician.
+91103	Security! Y'all think this shit funny? These motherfuckers don't play!
+91104	~sl:0:0.61~Hey, dude.~sl:0.57~I need the table back.
+91105	Here we go! "See my dream... now I'm askin' true..."
+91106	~sl:0:2.91~Man, that boy ain't doing nothing up there but playing some damn songs.~sl:0.05~All he gotta do is push a damn button.
+91107	Ohh, get away! Woah, fuck off!
+91108	Royce might walk in with a couple guests, but he gonna stay out the way for the night.
+91109	Yeah, man, you already got someone cleaning the floors, someone checking the ice.
+91110	Turn it up!
+91111	You got to, or you want to?
+91112	Eh, check the ice, man. I don't want no one getting no dirty cubes, not tonight.
+91113	Listen, wait till you see the rest of it. Where Jason at?
+91114	♪ Blow in that booty nigga ♪
+91115	~sl:0:2.25~I'm saying your security won't let me pass,~sl:0:3.65~but I've already been inside, it's- it's ridiculous.~sl:0.27~Y'all got me looking crazy right now, boss.
+91116	keep an eye on 'em, alright?
+91117	Ugh, all the water done finished around here?
+91118	How's it gon' look?
+91119	Wha... wha...
+91120	What's a YN to an OG?
+91121	I got 'em.
+91122	Oh, nah, you playin' with the wrong one.
+91123	Wah, ah, ah! What you want?
+91124	Don't make me embarrass you!
+91125	The club around here, Loony.
+91126	Who, Mr Jason? You good, twin. I hear you though.
+91127	None of you losers realize how fuckin' epic this is right now?
+91128	Shit, it's like you got your work all cut out for you.
+91129	Man, I'm tryin' to find out where my bottles at!
+91130	Fuck. Dre's by himself.~n~~m~Go!
+91131	I'mma need you few more feet away from here.
+91132	Misfire Games? You do number Seven?
+91133	~sl:0:2.36~Y'know, I may not look like it, but~sl:0.09:4.03~I didn't just grow up some rich suburban kid living off my parents.~sl:0.75~I had a Black friend.
+91134	Oh no, no, we're being kicked out? W-We'll calm it down, I promise, yeah? Promise...
+91135	~sl:0:1.98~'Ey, turn up, turn up!~sl:1.21~Turn up! 'Ey, bow, bow, bow!
+91136	Man, service here is ratchet as fuck. They gotta be operating on a budget.
+91137	Just doing my job, man.
+91138	Oh yeah. I am the official photographer after all.
+91139	No more ass and titties?
+91140	I'mma even let y'all pick whatever color scheme y'all want.
+91141	That's what I like to see.
+91142	Aww, man, girl!
+91143	Nobody cleaned up?
+91144	You'd think they'd let him do one song at least.
+91145	Mmhmm, there we go! All that good shit.
+91146	~sl:0:2.28~Exactly. Niggas think you trying to be cool.~sl:0.02~No, I'm trying not to catch a seizure.
+91147	We should go find where' D's at.
+91148	Go, girls!
+91149	Yo, ya'll really tryna play me? KD? C'mon, man.
+91150	~sl:0:2.39~Over here, the money is parked on the pavement,~sl:0.11~hanging off the wrists, in the food, in the air.
+91151	This is the beginning of greatness. They building a legacy, dog!
+91152	~sl:0.64:1.73~Imagine what it's like when it's full.~sl:0:1.68~We gonna pack this bitch out.~sl:0:1.83~It's goin' off!~tone~ [laughs] ~tone~
+91153	Loony, you see Maleek at his section? Make sure he good.
+91154	It's probably just Nate. You can let him sweat a little.
+91155	Yeah, let 'em know!
+91156	Tell 'em, Jason said it's cool.
+91157	~sl:0:3.35~Take the L? Man, you must be out of your fuckin' mind!~sl:0.12:1.96~So, you're  just gonna leave me out here like that?~sl:0.61:0.96~H-h-hello?~sl:0.29:0.88~Hello?~sl:0.25:0.7~Yo!~sl:0.16~Yo!
+91158	I guess y'all really is on the come-up, huh?
+91159	'Ey Okay! Get it, Sexyy, get it, Sexyy, get it, Sexyy, get it, Sexyy!
+91160	Listen, if you got it all worked out, we're ready.
+91161	We can't be around as much.
+91162	 Hold on, I'm getting a beer.
+91163	Did you know this nigga?~n~~m~Hello?
+91164	~sl:0:1.46~You know the club been closed for a minute,~sl:0:2.75~so they want me to bring the VYB back to what it was.~sl:0.1:2.04~Bring the vibe back to VYB, you feel me?
+91165	If you from out of town, make some motherfuckin' noise right now, if you from out of town...
+91166	And play around with the smoke, pyrotechnics, all that. Lasers, all that shit, too!
+91167	Y'know it gets pretty crowded out there fast, Lu.
+91168	~sl:0:0.69~Man...~sl:0.41:1.67~Yo, Jay, don't even worry about it.~sl:0:1.77~I'mma get KD the fuck up outta here!~sl:0:1.4~I don't want him in here anyhow.~sl:0.12~Come by the green room.
+91169	Ay, man, I ain't even trippin'. I'm just tryin' to give y'all the co-sign!
+91170	Let's get in on!
+91171	No one ain't coming through here.
+91172	it's time we put the switch on a blick too!
+91173	~sl:0:0.9~See you there.
+91174	~sl:0:1.78~Ay, who them niggas tryin' to fight though,~sl:0.24:1.13~the manager or somethin'?~sl:0.07:1.45~His ass probably left the club.~sl:0.16~Soon they start pullin' out straps, that nigga been gone!
+91175	Loony, it's a little dry in the green room. Think they can get a couple bottles too?
+91176	We in Vice City, ladies and gentlemen...
+91177	RIP my brother Takeoff, make some noise for Takeoff, RIP my brother Takeoff...
+91178	It's all laid out, just play with it.
+91179	Okay.~n~~m~Let's go.
+91180	Maleek Rivers was the only confirmation we had on our list.
+91181	Now they're locked in. It's a good look.
+91182	Goddamn!~n~~m~My man right here. What's up, baby?
+91183	What? That don't mean shit!
+91184	Do you want a drink?
+91185	Hey, bud, our section ready? What're we doing here? What's going on?
+91186	You change your mind? We can stick around.
+91187	C'mon, man, you pussy?
+91188	~sl:1.46:1.99~'Ey, Loony, you too funny.~sl:0~Look, the office is just up here. Put your feet up.
+91189	I don't get it. What're we standing here for?
+91190	We gotta stop the violence, y'all! Choose love.
+91191	Who's thirsty?
+91192	'Ey, that's what I'm talkin' about!
+91193	Yo, D, Red's not too happy with her spot.
+91194	You know we in Vice City, right?
+91195	~sl:0:3.17~Yo, I dare a nigga try and flex on me. Stunt on me?~sl:0.18:1.83~It'd be the last time I tell you that.~sl:0.24:2.58~I want my section flooded. Feel me?~sl:0.3~I don't play about mine!
+91196	Hey, sorry, excuse me. Hey, man!
+91197	Anyway... can we get some bottles or somethin' in here?
+91198	~sl:0:3.12~Know y'all thinking, every time we outside some shit gotta go down,~sl:0~but I promise y'all, this our night.
+91199	Yo, is it much further?
+91200	He's on the way.
+91201	~sl:0:3.11~A'ight, you gonna see, it's gonna be fun! I'm excited for y'all too.~sl:0.16~You gonna turn 'em up for me real quick, fuck them hoes.
+91202	Let me go check with the bar.
+91203	♪ Hit this pussy like a blunt ♪
+91204	The ice? It's ice.
+91205	~sl:2.41:1.62~Get this shit out my way.~sl:0.68:1.07~C'mere!
+91206	Ay, we gotta make sure we checking in on everybody that got a section tonight, a'ight?
+91207	~sl:0:3.11~I just need you with me,. You're family, okay?~sl:0.22:2.64~From now on until sunrise, we doing it.~sl:0.38~You gotta remember it's a party, a'ight?
+91208	~sl:0:0.8~You want me to-~sl:0.29~Y-yeah, okay.
+91209	But, like, she my artist.
+91210	~sl:1.3:0.96~Motherfucker-~sl:1.99:1.79~Get... get your ass off me!~sl:0.95~Get off me!
+91211	Now, I've seen how you move, the circle you built around you.
+91212	Maybe when's he not so busy?
+91213	Miss, gotta back up from 'round here.
+91214	~sl:0:4.4~♪ Yeah, I do politik! I do politik! Yeah, I do politik! ♪~sl:0.37~♪ I do politik! I do, I do politik! I do politik! ♪
+91215	That was him. We are go on the airport. Gonna call Raul.
+91216	We wanna turn it up louder!
+91217	~sl:0:1.28~Look, now I know you thinking.~sl:0~Every time we outside, we get into something, but I promise, not tonight.
+91218	I'll fill you in on who's who.
+91219	You guys alright?
+91220	Yo, yo, you're my number one!
+91221	You guys are good here, right?
+# --- nhom 0xdec80135cf0d47d7 ---
+91222	You see that? We got another one!
+91223	Hey chill.
+91224	~sl:0.56~She's losing him.
+91225	Hold 'em off of us.
+91226	How are those cops looking, Jason?
+91227	Pick it up slow poke.
+91228	Alright, that works. Gas it.
+91229	Boat, find him a boat!
+91230	You guys did good.
+91231	How fast that thing go, huh? Two miles an hour?
+91232	~sl:1.3~Hang on!
+91233	~t~In Spanish: Damn.
+91234	Okay, got away with that one.
+91235	Alright, good. Stay close to the river now.
+91236	~t~In Spanish: Was gonna give it to you easy. Now you gonna know who I am!
+91237	~t~~sl:0:1.46~In Spanish: You're crazy!
+91238	Good, now get to the metro!
+91239	Yeah, is there a problem?
+91240	Grab her ass.
+91241	You're kidding?
+91242	Shit. Lucia!
+91243	I ran outta road, man.
+91244	They're coming down the track.
+91245	Coming right up.
+91246	~sl:0:3.21~Guardias, okay. They're not gonna, you know,~sl:0.36~wonder what my white ass is doing here asking for the keys?
+91247	Shit, ain't no problem. We switch drivers all the time.
+91248	Knock her out!
+91249	~t~In Spanish: Now take it!
+91250	~sl:0.81~Hey! Keep it together!
+91251	Done playing with her, let's lay her ass out.
+91252	~sl:1.4~Okay! Okay!
+91253	You can't pull right alongside 'em.
+91254	Alright, just stay along the river, keep them in your sights.
+91255	~sl:0:2.78~Yeah, some weird chatter on their channels.~sl:0.67~Look, let's just stick with the plan. We gotta be careful, now.
+91256	~t~In Spanish: This idiot.
+91257	These guys are in the air.
+91258	Really, bro? Don't let the Guardias see the cops.
+91259	Yo, they're backing off!
+91260	Cut your engines or your vehicle will be disabled!
+91261	Big transfer, and...
+91262	Where'd you go?
+91263	there wasn't time to keep up the, uh, the Spanish?
+91264	She'll make it.
+91265	Alright. Seems like our team's little field trip was a success.
+91266	~t~He made the call.~n~~m~In Spanish: Good, good.
+91267	Is that you?
+91268	Thanks.~n~~m~Sure.
+91269	You sure you got this?
+91270	Fuckin' helicopter, look up!
+91271	Diache, those cops better not fuck this up.
+91272	Yo! Too close!
+91273	You think we pissed them off?
+91274	Just a sec!
+91275	~t~In Spanish: Thank you very much.
+91276	They get you, we ain't coming for you, entiende?
+91277	It's at the back of the train.
+91278	Hold 'em off, Lu!
+91279	Heads up, Coast Guard heli right above us.
+91280	'Bout time!
+91281	Pineapples, you motherfucker!
+91282	Someone tell me what's going on here.
+91283	Yeah. Feel that, baby?
+91284	~t~In Spanish: Hey, what can I get you?
+91285	Ah, you know what to do. Karim, drop them a pin.
+91286	No, no, don't move. No talking.
+91287	Alright, now... try not to do that again.
+91288	You, uh, you don't speak Spanish, do you?
+91289	~sl:0.83~Well, looks like you lost them. Good work.
+91290	Yeah, yeah. You're the new driver, right?
+91291	Easy muchacha, we don't want no cops.
+91292	Give 'em a longer lead.
+91293	Railway bridge coming up. Need you to take a right, cross the river.
+91294	Waiting.
+91295	Let's clean this up, get it done.
+91296	I mean, that take couldn't have been more than what you did at the bank
+91297	Make your move quick!
+91298	Get that big boat.
+91299	~sl:0:0.35~Fuck.~sl:0.65~That's on me.
+91300	we're gonna intercept it.
+91301	Hey Raul, where we gonna drop this package?
+91302	~sl:0:1.39~Look, Raul's here.~sl:0.98~Meet up with Karim at the docks.
+91303	~sl:0:2.34~Okay, after the bridge, the tracks are gonna fork.~sl:0.12~Take the left fork into the cement plant.
+91304	Don't know, man, some pretty heavy fuckin' fire though.
+91305	What are you, taking the scenic route? Hurry up, get downstairs!
+91306	~t~In Spanish: Fucking idiot, don't fuck with me, motherfucker!
+91307	Shit, cops? You kidding me?
+91308	I can't say that.
+91309	Here it is. Heal your Keel, small boats.
+91310	~t~In Spanish: Come here bitch!
+91311	You're a long way from those boats, bro.
+91312	I understand, more or less.
+91313	~sl:0.44~These Guardias need to chill the fuck out. I'm on 'em!
+91314	Fuckin' bitch!
+91315	Lu, talk to me, you good?
+91316	Your drinks.
+91317	~t~In Spanish: There she is!
+91318	I think we have a problem.
+91319	Got the money boat.
+91320	Come at me.
+91321	Look up! We got a bird coming in!
+91322	I'm on.
+91323	Yeah, didn't feel a thing.
+91324	~sl:0.5~I thought the Navy were pussies?
+91325	I got her, she's, umm, she's riding a scooter.
+91326	Your man, Jason, should be picking up his couriers on the river.
+91327	He's on the platform.
+91328	Found her. She's on the tracks.
+91329	Hey, team, check in, what's our status?
+91330	Hey, stay on comms.
+91331	Got a bird right on top!
+91332	Lu! Take out the minigun!
+91333	~sl:0.43~Let's go!
+91334	~sl:0:1.54~Hey, you got a problem.~sl:0.32~Look, they got a whole gang of these motherfuckers waiting for you at the next station.
+91335	Why you all about pissing off these Guardia Brothers?
+91336	Drop her! Drop her ass!
+91337	Any idea how far the place is?
+91338	Quick and clean.
+91339	I'm on a schedule, so...
+91340	Board him.
+91341	~tone~[soft laugh] ~tone~Something like that.
+91342	~sl:0:0.36~Okay,~sl:0.67~you're running out of river. Must be close.
+91343	Fuck you, asshole! Come on!
+91344	~sl:0:2.4~Go on... and you better be convincing,~sl:0~or you're gonna be breathing through your fuckin' forehead. We clear?
+91345	You... you don't speak Spanish, do you?
+91346	Stay on the river.
+91347	Pineapples got some friends.
+91348	~t~In Spanish: Don't cry!
+91349	~t~In Spanish: Fuckin' bitch!
+91350	Call them right now, tell them there's been a change of driver.
+91351	Uh, hang on. Heading up.
+91352	Ahora! Do it now.
+91353	Come here, bitch!
+91354	Great. Don't lose them!
+91355	Where's your fuckin' mouth now, huh?
+91356	Lu, you see that? There's more coming up behind.
+91357	Lu! What are you doing? I need you here.
+91358	~t~In Spanish: Who is this asshole?! Kill him!
+91359	Okay, Lucia. Time to make your move. Got eyes on him?
+91360	Okay, Lucia, you're done.
+91361	~t~In Spanish: Yo mama!
+91362	Heli up top! Take 'em down!
+91363	Aah, aah, aah! Ah.
+91364	Let's go! The party boat's up ahead.
+91365	We doing this or not?
+91366	Right about now.
+91367	High up. Handles the cash.
+91368	Uh, new update... Coast Guard has just entered the chat.
+91369	Easy as that?
+91370	They got the Navy on us or something. What is this shit?
+91371	Lucia, you got eyes on our dude?
+91372	I'm fine. Not my only head injury today.
+91373	Gimme a minute!
+91374	Shit, they got some friends coming in hot.
+91375	Hey! Get to the train.
+91376	Cut the engine and place your hands on the deck!
+91377	Oh shit, Lu. You see that? They got some serious heat on us.
+91378	They're getting away from you.
+91379	Don't lose that fucking train!
+91380	He's leaving.
+91381	~t~In Spanish: You're dead!
+91382	She's not far. You'll be right under her in a minute.
+91383	Your bike's right there.
+91384	~sl:0.33~Shit.
+91385	~sl:0:0.58~Okay.~sl:0.6~See your man?
+91386	~t~~sl:0:0.74~Come at me.~sl:0.4~In Spanish: You're not leaving this alive.
+91387	We got it? We good?
+91388	Pinga, take her out!
+91389	Don't lose them, what you doing?
+91390	His men are moving some paper a little later today.
+91391	Lu, you good?
+91392	~sl:0:1.29~Woo!~sl:0.01:0.74~~tone~ [laughs] ~tone~~sl:0.03~Oh shit.
+91393	Damn, how's that helping?
+91394	Coño! Take him out!
+91395	Oh shit, we got problems. Mini-gun! Mini-gun!
+91396	Dead in the water.
+91397	Move, move, move! They're out pacing you.
+91398	Come on, these boats ain't hanging around.
+91399	That boat's done.
+91400	Stop the train? I hear you.
+91401	that's your process.
+91402	She's not gonna make it.
+91403	Slowly, slowly. Don't get made. You know where he's going.
+91404	Yeah, I see 'em.
+91405	~t~In Spanish: Come if you have the balls!
+91406	~t~In Spanish: Run, run.
+91407	But they'll hand the boats to Jason if Pineapples tells them to.
+91408	Lu! I got a boat pulled up. Get down here, quick. We gotta move.
+91409	Man, they just fucking called everybody.
+91410	Yeah, this is definitely gonna get things movin'.
+91411	Lu, what happened? Get on deck, come on!
+91412	Found her, she's running on the street.
+91413	~sl:0.77~Easy on 'em, Lu!
+91414	Take him out!
+91415	Straight to Jay. Got it.
+91416	Yep, hold it steady.
+91417	Great! Of course we do.
+91418	Did I tell you, or did I tell you?
+91419	Come on, light their bitch asses up!
+91420	Got a boat here.
+91421	Diache tigre. Why you so slow?
+91422	You alright after that fall?
+91423	Hey guys, boats are gone.
+91424	Yo, the throttle's the stick on the left, push it man.
+91425	Repeat! Stop your vessel!
+91426	~sl:1.1~I'm coming!

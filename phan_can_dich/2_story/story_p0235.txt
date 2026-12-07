@@ -1,0 +1,344 @@
+# GTA6 VIET HOA | phan story_p0235 | 333 dong | id 77312-77648
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 333 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0235_ban_dich.tsv
+# --- nhom 0xdbdf354de87bde10 ---
+77312	I mean, sometimes they really are watching, but you know, right?
+77313	You still with, uh, Doris?
+77314	Th-They're getting too damn close!
+77315	Respect.
+77316	Med kit on the wall there! Let's go!
+77317	Help me out!
+77318	~sl:0.95:3.77~Raul, man. Raul. He- he called in his chip.~sl:0.69:3.35~You think I wanna be sitting out here waiting for an arms shipment?~sl:0~No, siree. No, siree, Bob.
+# --- nhom 0x764d52dfc572337b ---
+77319	Know what... I got a lil' somethin' for ya...
+77320	Now it's all "fuck off, ya greybeard lunatic"... "Will you take our picture?", "Get your hands off me"...
+77321	Mob... Billy... Mobilly... Mobillies... Mobillies and Mobilly... Here we go...
+77322	Aww, thank you...
+77323	Tada! This? This is for you.
+77324	Bessy Mae! Bessy Mae?
+77325	Ya fucking degenerate...
+77326	My old yacht... There was a ship! And a uniform hoo-hoo... Welcome aboard...
+77327	Just a lil somethin'...
+77328	Oh... You were the best, y'hear me? The best dingy in this world... Oh I miss you...
+77329	Don't get too drunk, Jimmy, you won't be able to get your spear up...
+77330	Gotta love the Keys...
+77331	Oof yeah, that'll do it...
+77332	~sl:0:4.16~Jimmy always gets his spear up...~sl:0.25~~tone~ [laughs] ~tone~
+77333	Shh, shh, shh. It's our secret...
+77334	What Jimmy needs.... What Jimmy needs is a ... a submarine... Stay down there forever...
+77335	~sl:0:4.75~Keys, Keys, Keys... good for two things...~sl:0.28:4.35~Getting liquored up, and then liquored down...~sl:0~~tone~ [laughs] ~tone~
+77336	Lemme just...
+77337	~sl:0:1.76~You'll never take me a-!~sl:0:2.09~~tone~ [laughs]~tone~~sl:0~Oh... oh holy shit, hoo... you nearly-you nearly got a bottle in the brain... phew!
+77338	Travel... Traffic... Travel and traffic... Too much fuckin traffic... “Get out of the road Jimmy!” Stick to travel...
+77339	~sl:0:1.09~Cheers!~sl:0.56~~tone~ [laughs] ~tone~
+77340	Hey, don't drink too much, Jimmy, you won't be able to get your spear up...
+77341	Who you pointing a speargun at tonight, Jimmy?
+77342	Urgh! Damn 'skeeters... Just about the only thing suckin' me off these days...
+77343	Already... done it... Jimmy's all mugged out... All done... Thirsty now... Speargun's got a thirst...
+77344	Humph...
+77345	Ugh shit... threw up a lil' bit there...
+77346	Where is it...
+77347	Who's getting speargunned tonight, Jimmy?
+77348	The salt of the sea...
+77349	Ohh, the sea, the sea, the salt of the sea...
+77350	Shh, Jimmy... Shh... Quiet... Ears everywhere... Narcs... Don't say nothin', Jimmy...
+77351	Police. Hands up. Put the bottle back.~tone~ [laughs] ~tone~
+77352	One for the road...
+77353	Margaritas... Shimmy on down to Mile Zero, pick one up... Jimmy shimmy... Thank you.
+77354	Ahh, the Keys...
+77355	Stop. Police. Put down the bottle.
+77356	~sl:0:2.02~You'll never take me a-!~sl:0:1.86~~tone~ [laughs]~tone~~sl:0~Oh... oh holy shit, hoo... you nearly-you nearly got a bottle in the brain... phew!
+77357	Ya dirtbag.
+77358	Ahh, don't mention it...
+# --- nhom 0x7246ae89d2bd2938 ---
+77359	~sl:0:3.11~And the men at Sands of Time, honey,~sl:0.11:4.24~let me tell you, they put Dwindlewood to shame...
+77360	~sl:0:3.74~Oh...'scuse me, I think...~sl:0.23:3.45~I think I need some... just a lil' bit of...~sl:0.08~beauty sleep...
+77361	~sl:0:3.1~Ohh, you're not wrong, sweetheart!~sl:0.09~Let me tell you, that retirement village back there? New lease on life! Wild.
+77362	~sl:0:2.06~I found it on the roof.~sl:0.25~Ever since, I've felt like a new woman! Guess it's my lucky charm, huh?
+77363	It's pretty, right?
+77364	~sl:0:3.72~Oh... no I have to... I need, need to...~sl:0.03:3.82~I'm just, I'm so tired, I...
+77365	Here. Here, take this for a sec. My wrists have had a workout...
+77366	~sl:0:2.23~And the men at Sands of Time?~sl:0.06~Honey, let me tell you, they put Dwindlewood to shame.
+77367	~sl:0:1.45~Oh shit...~sl:0.43:3.58~just gotta catch my breath or... phew...~sl:0.34~or I'm gonna have a fucking heart attack...
+77368	Oh err... no thanks.
+77369	Hmph. Suit yourself...
+77370	Must be snowbird season...
+77371	Oh! Oh my goodness! Oh, no, my... rock...
+77372	Huh. Snowbird season...
+77373	Here. Here. Take this for a sec. My wrists have had a workout...
+77375	~sl:0:4.28~Am I good? Oh, sweetheart, I'm fantastic.~sl:0.18~That retirement village back there? New lease on life! Wild.
+77376	~sl:0:1.98~I found it on the roof.~sl:0.36~Ever since, I've felt like a new woman! Guess it's my lucky charm, huh?
+# --- nhom 0x69e5edfc909c4c67 ---
+77377	You a bitch!
+77378	Ay, ay, ay, c'mon, why you doing all that?
+77379	Yeah, you can't fuck with me!
+77380	Ah... fuck.
+77381	Please don't do this! Ain't no reason to go this far.
+77382	Man... eat a dick, I ain't no pussy.
+77383	What you finna do, shawty!
+77384	Yeah, you 'bout to get dropped!
+77385	C'mon then, lil' hoe!
+77386	You fucking kidding me, bitch?
+77387	~sl:0:1.33~Okay, okay, yo, yo, yo, yo, yo, yo...~sl:0.85:2.58~You know who I am, right? I can be your friend.~sl:0.53:2.08~Look, I-I'm somebody you should want as a friend.~sl:0.74~Look, don't do this!
+77388	Yo, yo, yo, I-I ain't got no smoke with you! Just leave me alone!
+77389	Shit, man.
+77390	Come on with it then!
+77391	Don't do it! Plea-please, don't do it!
+77392	Ah... fuck!
+77393	Damn, man...
+77394	Take a walk.
+77395	Yo, what the fuck? Shit, bitch. What did you do?
+77396	~sl:0:1.88~Okay, okay, please, don't... don't, don't, don't!~sl:0.74~What's the problem? I can help.
+77397	C'mon, you already won, stop!
+77398	Well come on then, let's go! I took a boxing class too! What up, bitch!
+77399	No, you ain't got shit for me!
+77400	This the best you got?
+77401	Goddamn, man.
+77402	Help me! Somebody help!
+77404	Goddamn, what the fuck, yo.
+77405	~sl:0:3.33~Ah... A'ight then, let's go then!~sl:0.31:2.37~You ain't the only one that watched some kung fu movies!
+77406	I ate that shit!
+77407	Ain't no way you can block everything!
+77408	I'm tired, man, what do you want?
+77409	Yo! The fuck you doin'? Chill!
+77410	Ay, what we doin'?
+77411	What's up then?
+77412	You think this shit a game?
+77413	'Ey, 'ey, alright, alright, le-let's just talk this out. What's the problem?
+77414	Oh so what you think I'm fucking done? Come on! Come on!
+77415	You ain't shit to me.
+77416	I'm still standing.
+77417	Look, please, just leave us alone, yo.
+77418	We're here now. It's on.
+77419	You just gonna take it lying down?
+77420	Shit, man, this shit ain't right!
+# --- nhom 0x8d08f4f9df8686e6 ---
+77421	on its large prison population.
+77422	USA, USA.
+77423	The Governor's office issued an apology for the inappropriate language.
+77424	But authorities have urged the public not to be alarmed.
+77425	Leonida has long been a state that prides itself
+77426	And while it remains to be seen whether the flood of prison releases
+77427	to a sewage leak.
+77428	But these prisoner releases never work.
+77429	Governor Jimenez has seen his approval ratings jumping up by twelve percent.
+77430	when he was secretly filmed comparing the early release of prisoners
+77431	The government forced my hand with budget cuts, what could I do?
+77432	A sewage leak of epic proportions.
+77433	Um, don't be alarmed when approached by a gentleman or lady with facial tattoos
+77434	and some, uh, rudimentary language capabilities.
+77435	It's going to be bad. It's gonna be a toxic release...
+77436	Leonida Department of Corrections free all non-violent offenders,
+77437	Due to overcrowding, a new prison release program will see
+77438	when I took a great big taco dump!~n~~m~USA! USA! USA!
+77439	number of limbs, a central nervous system,
+77440	It's going to be like this morning,
+77441	And they will be wearing ankle tags, yeah?
+77442	And, uh, will be regularly checked by probation officers. Okay?
+77443	Thank you very much! I love this country!
+77444	Governor Mike Jimenez, who is ultimately responsible
+77445	and some slightly more violent offenders.
+77446	It used to be the case that if you committed a felony, a misdemeanour,
+77447	you'd be seeing the inside of a cell,
+77448	But that's all about to change.
+77449	or even looked at a cop while being a minority...
+77450	and biting federal pillow in no time.
+77451	you can definitely count me in that twelve percent.
+77452	Tacos, anyone?
+77453	They're actually very much like us in many ways,
+77454	turns into a big old taco squat on the city,
+77455	and, uh, more eyes than teeth.
+77456	But, following the leak,
+77457	for the correctional facility, has landed himself in hot water
+# --- nhom 0x5416a0925f8fa945 ---
+77458	~sl:0.82:1.76~Sorry, not right now.
+77459	'Ey, 'ey stop! Get off of me!
+77460	~sl:2.67:1.23~Shit, shit, shit...
+77461	~sl:0:1.39~Yo, let's go, c'mon...
+77462	Uh, not right now, okay?
+77463	~sl:0.1~Oh... Come on!
+77464	Whoa, whoa... whoa... whoa, whoa-whoa-whoa, whoa!
+77465	~sl:1.71~I'm gonna go... okay?
+77466	'Ey yo, watch your step.
+77467	Police? I need some help here, right now!
+77468	~sl:0:1.88~Oh... shit!~sl:0.67:1.09~Oh, fuck...
+77469	Uh? Who are you? And what are you doing here?
+77470	No, I'm done... you're insane.
+77471	~sl:4.1:1~Holy shit...
+77472	~sl:1.87~It's okay... it's okay...
+77473	Seriously? What the fuck?
+77474	Whatever! Get outta my sight!
+77475	Well why- why would you say that?
+77476	~sl:0:2.47~Please... just let me live...~sl:0.44:1.39~Please just let me live...
+77478	Tsk, fine...
+77479	So fuckin' stupid.
+77480	Hey! W-what is wrong with you?
+77481	Whoa, what is going on?
+77482	Whoa, hey... uh-uh, w-what are you doing?
+77483	~sl:0:1~No problemo.
+77484	~sl:0:0.9~Um...~sl:0.6~Do you need something from us?
+77485	Oh God... don't shoot!
+77486	You know what, I'm outta here!
+77487	~sl:0:1~Okay...
+77488	~sl:0:2.17~Could you give me some room? Thanks...
+77489	~sl:0:2.08~Uhh... Can I help you?
+77490	~sl:0:0.9~Hey, uh...~sl:0.34~Don't make me use this!
+77491	~sl:0:1.79~Okay, police is on their way.
+77492	Hold up, what did you say?
+77493	~sl:0.66~N-no, no... no way!
+77494	~sl:0:1.21~Are you following me?
+77495	Uhh... Okay then.
+77496	Hello, uh, police? There might be a situation here...
+77497	Just move on. Just move on...
+77498	Know what? I'm done with this.
+77499	~sl:0.68:3.06~Oh... oh shit... oh shit...~sl:0.68~Oh shit... Ah...
+# --- nhom 0x259d783347415448 ---
+77500	I'm taking the day off!
+77501	She knows we can all see her, right?
+77502	Oh, what now?
+77503	Ma'am, you can't be there. Ma'am!
+77504	Um... hello?
+77505	Absolutely not!
+77506	Police? We have a trespasser situation. Uh-huh. Vice City Hospital. Thank you.
+77507	Ugh! I knew this job would kill me. God, my mom was right!
+77508	Oh God... where the fuck is my vape...
+77509	Ugh! Hey!
+77510	You don't have to do this! I told you! I'm done!
+77511	You're a piece of work, you know that?
+77512	I have to get out of here!
+77513	Give me something strong! But not too strong!
+77514	I'm gonna be sick...
+77515	Okay! Okay! L-let's stop this!
+77516	Please don't shoot!
+77517	Of course, of course! Happy to help! Whatever!
+77518	What the hell, lady?
+77519	I need a sixth coffee.
+77520	Hey! Hold on!
+77521	Officer! Officer, do something!
+77522	Move! You need to move!
+77523	When did I say I was done?
+77524	This is not the place!
+77525	Why don't we just take some breaths, okay?
+77526	Oh my God, no!
+77527	Oh, oh my God, hi!
+77528	I can't deal with this right now.
+77529	Oh, fuck no...
+77530	Oh my God, officer! You better have your fucking cuffs!
+77531	Alright, see you!
+77532	You don't actually want to do this...
+77533	Wait... wait! Think about how much paperwork this will be!
+77534	Is there something we can do?
+77535	Yeah, lady, I don't have time for you either!
+77536	I can't do this today...
+77537	So. As you were saying...
+77539	Do I need to call security?
+77540	Ma'am, I need to ask you to leave.
+77541	W-wait! Wait!
+77542	I just threw up in my mouth...
+77543	Can I get security? Security!
+77544	This area is off limits!
+77545	You're in public, lady.
+77546	Thanks a lot, lady! I could use the PTO!
+77547	Please... please, please... oh... oh fuck...
+77548	~sl:0:2.08~The pass plates better be good.~sl:0.12:2.53~I spent six hours on hold with the catering company~sl:0~because apparently the mini-wontons aren't in season.
+77549	Please don't... okay?
+77550	I don't have an answer.
+77551	Do I have to call hospital security? Get out of there!
+77552	Don't look at me!
+77553	You know what? This doesn't concern me. This isn't my problem.
+77554	You're not cleared to be here, ma'am. You need to leave!
+77555	Don't touch me! You can't touch me!
+77556	What the fuck is your problem, lady?
+77557	Can I help you, ma'am?
+77558	What is happening today?
+77559	Oh fuck! Fuck!
+77560	This whole party literally could've been an email.
+77561	What the fuck, lady?
+77562	Oh, thank you.
+77563	Want to give me some space?
+77564	Why me?
+77565	What... the fuck... is wrong with you?
+77566	Ah! Ah, ah!
+77567	I'm gonna pretend that didn't happen.
+77568	HR's gonna hear about this...
+77569	Is anyone here a doctor?
+77570	Okay... okay... Okay, okay, okay... okay... okay...
+77571	We actually have a super early morning, so... uh...
+77572	I should've quit... Oh God, I should've just quit...
+77573	I'm at work! Stop it!
+77574	Oh, I need to take this.
+77575	Ugh, I need a vacation...
+77576	The police are on their way! Got it?
+77577	Deep breaths. Deep breaths.
+77578	Oh! Oh no, no, no, no!
+77579	Ah! Ow! Oh my God, stop!
+# --- nhom 0xea5a5c6b42f88a00 ---
+77580	Let's forget about the lawsuit,
+77581	You see, these days, you have to look good in the eyes of the public.
+77582	You can't catch us!
+77583	It was a heavy read,
+77584	funny.
+77585	No, always make sure you say in your report that you issued a warning,
+77586	Shh... he's coming.
+77587	I'll bet you couldn't put it down!
+77588	This hen house is being seized by the Barnyard Blue Police Precinct.
+77589	As if this department wasn't in enough trouble,
+77590	But I see you got some good use out of it, Jackie.
+77591	and you brought Judge Screech.
+77592	Thanks for the backup.
+77593	I hereby license this hen house to play live music!
+77594	and the ending hit real hard.
+77595	Oh! A retirement party in a hen house, huh?
+77596	You see, a large book won't leave any of those tell-tale bruises.
+77597	you pick up in the jailhouse, huh?
+77598	As my grandpa used to say,
+77599	after those owlist comments about the beautiful neck I was born with.
+77600	but I'm afraid there's no money in our quarterly budget.
+77601	Did someone report a missing egg?
+77602	That's freakin' awesome!
+77603	One of the lambs laughed so hard it did a little toot.
+77604	No party?
+77605	I caught these two tickling the newborn sheep with feathers.
+77606	Today, I've learned about optics!
+77607	Maybe we don't need to use the police station...
+77608	Sorry, Collie, but we've got to shut this party down.
+77609	my copy of the Civil Rights is a real mess...
+77610	No one got their tails in a twist.
+77611	Until that's resolved, there'll be no parties in our police station.
+77612	I'm fining you for live music in an unlicensed poultry shelter.
+77613	There used to be a time I'd have caught these rascals
+77614	Barnyard Blue.
+77615	Still as pretty as the night you got arrested!
+77616	Who burped in my presence?
+77617	And speaking of how things look,
+77618	And if you had a thing for vagrant pigeons
+77619	spinning like a weathercock.
+77620	but no one witnessed it...
+77621	Probably best I'm retirin'.
+77622	the orchard,
+77623	You know, things were different when I was a rookie.
+77624	there's a whole heap of policing to be done all over his farm.
+77625	Barnyard Blue should organise a big retirement party in the police station.
+77626	If only Detective Gobble hadn't joked about Judge Screech the owl's head
+77627	if a suspect says they got pushed down the stairs,
+77628	Then, grandpa retired and moved to the country,
+77629	You're a good girl, Jackie,
+77630	Well, guess I'm going back on patrol.
+77631	No one breathing down your neck.
+77632	before you let 'em have it.
+77633	I wonder what I'll find out next time on Barnyard Blue?
+77634	Collie was a good cop, but he's old farmyard, Jackie.
+77635	In the stables,
+77636	Corporal Collie, would you care to make a speech?
+77637	Is Corporal Collie's wife really a pigeon of the night?
+77638	After you've got the confession.
+77639	from when he was in the police,
+77640	maybe they just had a fall?
+77641	Honk and Hank giving you a bit of trouble, Corporal Collie?
+77642	Well,  I'm touched.
+77643	Whiskers, you made it...
+77644	and in the fields.
+77645	but wouldn't you know it...
+77646	You want me to read this to 'em?
+77647	Unless you'd like to take a closer look at this here book of civil rights?
+77648	Now, let's get these two outlaws to the cells...

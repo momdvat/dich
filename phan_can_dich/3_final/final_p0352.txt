@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0352 | 350 dong | id 320375-320724
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0352_ban_dich.tsv
+# --- nhom 0xcac0e919f1fc1ca6 ---
+320375	Hey, you gotta clear outta here...
+320376	Dispatch, I think I'm lookin' at a goddamn furry right now... stand by...
+320377	Yo, be cool, okay? I gotta police photo shoot to get to anyway...
+320378	Lost visual on 'em!
+320379	Dispatch, I might be lookin' at our perp right now, stand by...
+320380	Uh, are you hiding or something? What's going on?
+320381	Got a wounded officer here!
+320382	Dispatch, perp slipped me somehow! Gonna keep looking...
+320383	Look, we need to have a conversation, but if you cooperate with me, this can be super easy...
+320384	For real? Ugh, 574, lost visual!
+320385	That's our girl! I'm taking her down!
+320386	Yeah, that's them alright! I'm moving in...
+320387	Cool, you can stop there.
+320388	Put down the gun or I will drop you right here!
+320389	What's up, you guys?
+320390	So? Just give me a reason...
+320391	He slipped us!
+320392	Alright, looks like you're good to go... have fun, don't party too hard.
+320393	Freeze, do not move!
+320394	Yo, hey! I'm pinned down over here!
+320395	Yeah, we're done here. You clearly don't matter to anybody.
+320396	Thanks, thanks...
+320397	Hey lady, you know what's going on here?
+320398	Okay, now don't you dare move!
+320399	Why would you come back? Now I gotta arrest you! Let's go!
+320400	574, perp's makin' a run for it!
+320401	You point that gun, you're dead!
+320402	Oh, holy... what the hell did you do?
+320403	Alright people, you gotta clear the area!
+320404	You're really pissing me off!
+320405	I got the suspect's ride here!
+320406	Know what, I don't like the attitude. You wanna show some respect or get put in a chokehold?
+320407	Oh, you're dead!
+320408	Shit... I'm stuck over here! Taking fire!
+320409	Quit hiding! C'mon!
+320410	Hey, I'll shock you! You don't want that!
+320411	Ugh, you've gotta be kidding me! We just lost 'em, dispatch!
+320412	Nothin' a rear naked chokehold couldn't fix...
+320413	I got eyes on the perp!
+320414	Okay, good... we can be chill about this, we can do this real easy...
+320415	Looks good to me!
+320416	That's enough! I need everyone to just chill!
+320417	Okay, I'm done with you! I'm takin' you in!
+320418	Are you ignoring me? I'm a cop, you can't do that!
+320419	I hear ya, dispatch.
+320420	Look, I know it sucks, but you're leavin' here with a ticket, alright? That's just how it is...
+320421	Are you like, trying to get choked out today? 'Cause I'm this close...
+320422	Shut your mouth, or I will choke you out!
+320423	Nice gun. Just be smart with that thing, you hear me?
+320424	Hey! You need to leave the area, right now!
+320425	Okay, seems like we're all good here...
+320426	Okay, put the gun away. Now.
+320427	Move back, guys... gotta keep this area clear!
+320428	Psh, look at this one. We should be allowed to arrest people for being losers...
+320429	Come on, just stop already!
+320430	Shit... here! Right here!
+320431	Hey, hey! Turn that thing around, get outta here!
+320432	That's right! Now walk away...
+320433	What is it now? Can't I just police in peace?
+320434	Hey... let the professionals handle this!
+320435	Look, how 'bout I just give you a warning and you agree to not do anymore crime. That's it.
+320436	Perp just swapped rides!
+320437	You're holding up traffic! Keep it moving!
+320438	Put your mouth right here and blow... heh...
+320439	That's them, dispatch, confirmed! Going in!
+320440	You guys been here long? Just tryin' to figure out what's goin' on, you know?
+320441	We got another one here!
+320442	Don't make us bust out the stun gun...
+320443	Time to go, lady, c'mon...
+320444	Do I gotta come out there and arrest you? Move!
+320445	Dispatch, I might have eyes on our suspect!
+320446	Alright, back to the grind!
+# --- nhom 0x88485c8e9a9bad3b ---
+320447	Take Money (~1$~)
+320448	Accept Challenge (~1$~)
+320449	Kessler
+320450	Return to the ~o~riders~s~
+320451	Get on an ~o~ATV~s~
+320452	Looks Fun
+320453	ATV
+320454	Get on the ~o~ATV~s~
+320455	Drive into ~o~position~s~
+320456	Jump over the ~o~concessions building~s~
+# --- nhom 0x71cada4a8407f56a ---
+320457	People we're leaving!
+320458	Lady are you off your meds or something?
+320459	Yeah keep walking, buddy, before I fuck you up!
+320460	Tell me a bout it...
+320461	You dang idiot, this is a rental!
+320462	Don't mention it...
+320463	Act like a man and I'll treat you like one.
+320464	Hey, lady, you okay?
+320465	Back off or you will be shot!
+320466	Real classy lady...
+320467	I'll let the authorities deal with you, I'm out!
+320468	Hey, buddy, how you doing?
+320469	Look at this asshole...
+320470	Oh shit, I didn't see a thing.
+320471	This piece of shit...
+320472	Trust me pal, you don't want to go there with me...
+320473	No, thank you, can't talk right now...
+320474	Let's go! You're tough right?
+320475	Oh... can't fight fair, huh?
+320476	I said don't touch me you piece of shit!
+320477	Goodness, I need to go change my drawers
+320478	Okay, enough of this, let's get moving...
+320479	No, sir, I'm outta here...
+320480	Hey! What did you just say to me?
+320481	I hope you bust your ass, get down from there!
+320482	Quit being a creep, we're talking here!
+320483	Oh my God! I'm going to kill you!
+320484	Oh shit, you gonna make it?
+320485	If I see you again I'm fucking you up!
+320486	Wait a sec, wait a sec... What the hell do you want?
+320487	You think you're some kinda badass? Come show me!
+320488	My man, this asshole picking on you?
+320489	I'm done with you, shithead!
+320490	Hello, ma'am...
+320491	Ok fuck this, I'm going to call the police!
+320492	Are you looking for trouble?
+320493	I'm not kidding around, move right fucking now!
+320494	You're starting to piss me off, back off!
+320495	Get off him now you maniac!
+320496	Nah, I'm not bothered at all.
+320497	I'm calling the cops ASAP!
+320498	Argh fuck! I'll be back! You wait and see!
+320499	Whoa, whoa! What the hell did you do to my car, you dickhead?
+320500	'Ey, you're going to get ran over, you idiot!
+320501	Beat it, fuck face.
+320502	Stop playing deaf, I know you hear me, I talk very loud!
+320503	Hey, you're barking up the wrong tree asshole...
+320504	Only one of us is making it home!
+320505	Well, this has been great and all, but I gotta go...
+320506	Hey, don't do it, just think for a second...
+320507	Move! Before I move you!
+320508	Quit acting like a damn fool!
+320509	Hey idiot, what's your deal? Back off!
+320510	Fuck you, moron!
+320511	You following us, pal? 'Cause we're the wrong ones to fuck with...
+320512	What the fuck? You starting trouble you piece of shit?
+320513	Thought so, shithead!
+320514	What's your deal you little prick?
+320515	Wish I could stay and chat some more, miss, but I gotta get going...
+320516	Back up! I'll use it!
+320517	Yeah, hello...
+320518	You want someone to stand on your shit? Get off that car?
+320519	You know what, I'm fucking done here.
+320520	Won't get me again, asshole!
+320521	Last warning, back off!
+320522	Whatever man...
+320523	Huh? It's been a long day pal, alright, I'm not in the mood!
+320524	Ow!! What the hell!!? This how you treat tourists?
+320525	Ohh, you idiot...
+320526	You're smarter than you look...
+320527	Lady. What the hell is wrong with you?
+320528	Fuck this, I'm outta here.
+320529	We will fuck you up, better move along!
+320530	LET – GO – YOU – PRICK
+320531	Please! I'm on vacation!
+320532	Hello? You deaf?
+320533	Shut up prick, keep it moving.
+320534	Don't test me!!
+320535	You're in my personal bubble, back off!
+320536	Same shit, my friend...
+320537	Would you like it if I followed you around? How about I knock your teeth in?
+320538	Look I'm leaving whether you like it or not, okay?
+320539	Is everyone here stupid?
+320540	Hey, cute stuff...
+320541	I've already had it today and you're really pissing me off!
+320542	Really?? Again?? You are not smart, huh???
+320543	Hey... you got it...
+320544	What the fuck are you looking at?
+320545	Ahh, motherfucker!
+320546	Give us some goddamn space! Or I'll make you!
+320547	Whoa, everybody fucking chill!
+320548	You know what, fuck you and fuck this. I'm out.
+320549	Ahh, you're going to regret that!
+320550	I've had it! I said get down!
+320551	What? You say something?
+320552	Jeez, and I thought I was in a bad mood...
+320553	Fuck is your problem, dude?
+320554	You following me? Cause that's a bad idea.
+320555	Something we can do for you, pal?
+320556	Man, that was close...
+320557	Oh fuck, let's get out of here!
+320558	Shut your fucking mouth, or I'll shut it for you!
+320559	Yeah, you better stay quiet!
+320560	Oh, whatever!
+320561	Wanna try us? You got me.
+320562	Whoa, what do you plan on doing with that?
+320563	Whoa, we got a problem chump!?
+320564	Move that ride!
+320565	You wanna see me lose my shit, pal? Huh?
+320566	You know what, you're not worth my time.
+320567	Ahh, my fucking face. I oughta kill you!
+320568	We're not ones to be fucked with!
+320569	Mess with my friend again and see what happens!
+320570	Let's go, pussy, I'm not afraid of you!
+320571	We're done here, this is bullshit.
+320572	Oh fuck, you call an ambulance yet?
+320573	Hey, you can't hear or something?
+320574	You can't hear? Get the fuck out of here!
+320575	Leave us alone will ya' pal...
+320576	Get the fuck out moron. Now!
+320577	Watch where you're going chump!
+320578	Don't take another step toward me!
+320579	Know what, my blood pressure is high enough as it is, screw it.
+320580	You inconsiderate loser, move your ass!
+320581	Come on, show me what you got, pal! What you gonna do?
+320582	Police? Yeah, I need you here right now, someone is harassing me!
+320583	You speak English? I said you better leave before I lose my shit!
+320584	Beat it, will ya? I'm trying to enjoy myself here...
+320585	I'm about to lose it pal!
+320586	Keep staring! See what I do!
+320587	If there's one thing I can't stand it's a goddam bully!
+320588	Pfft, I'm done with you.
+320589	You better run, pussy, don't let me see you around here again!
+320590	I've had it up to here!
+320591	Just know I'm letting you walk away.
+320592	Hey don't ignore me you little douchebag!
+320593	I've shot people before and I will do it again!
+320594	Hey. You wanna repeat that?
+320595	Well, I gotta head out...
+320596	Weirdo..
+320597	Oh shit, close call...
+320598	You trying to ruin my day? Cuz I will sure as hell ruin yours!
+320599	Piece of shit, do something!
+320600	Fuck this, don't start shit you can't finish!
+320601	Someone come get this asshole before there's a body on the street!
+320602	Whatever, luckily I sprung for insurance.
+320603	Quiet, you hear that?
+320604	Don't you have anything better to do? Leave us alone!
+320605	What the fuck!? You shouldn't be here. Get out now!
+320606	What's up with the people in this town?
+320607	Uh what the hell did you say to me?
+320608	Thanks for that...
+320609	You know what, fuck this, I didn't come all this way to get locked up!
+320610	Huh, thanks?
+320611	Look let me go, please, I've suffered enough on this trip!
+320612	Get your goddam hands off me!!!
+320613	Whoa, what the fuck are you doing!?
+320614	You better use that thing or put it away...
+320615	Who or what fucked you up?
+320616	You think I'm joking?
+320617	HEY. Pick that up!
+320618	She clearly doesn't want trouble back off!
+320619	Man I don't know...
+320620	Fuck this, my wife would kill me...
+320621	You got your license or not, moron!
+320622	Think you're close enough? How about some privacy?
+320623	Hey, get off of me!! What the fuck are you doing?
+320624	Do that shit to me and watch what happens!
+320625	Whatever, I'm out of here.
+320626	Watch out, I'm getting sick of people down here, let me at 'em!
+320627	Ah shit, watch yourself!
+320628	Dude is fucked...
+320629	Not sure what y'all got going, but keep it away from me...
+320630	Don't you dare! Please!
+320631	Leave us alone, we won't say shit...
+320632	You gotta go through me to get to them!
+320633	Fuck you, get hit by a truck!
+320634	We're talking here, don't be rude...
+320635	Are you fucking serious? That's your ass!
+320636	Ey, you're not getting it. Back the hell off...
+320637	'Ey, 'ey, watch the fuck out!
+320638	We're, we're leaving, okay?
+320639	I'll let this motherfucker off. Keep fucking with me...
+320640	Oh, come on, haven't you ruined my trip enough?
+320641	Okay, I guess we're done here...
+320642	Uhh, sure, yeah...
+320643	Fucker! Bring it on!
+320644	Fucking prick...
+320645	Don't fucking touch me again!
+320646	Okay, let's go, I'm not running from you! Try me!
+320647	Walk away or I'll fire, I promise you!
+320648	Don't fuck with me asshole!
+320649	Yeah, yeah, at least I don't have your ugly stupid face!
+320650	Okay, you want me to run your stupid ass over? Huh?
+320651	What? You can't hear all of a sudden?
+320652	You're gonna look somewhere else, or I'm gonna make you!!
+320653	Okay cool...
+320654	What the fuck was their problem?
+320655	For the love of god, leave me alone please, I'm just trying to enjoy myself!
+320656	Who the fuck invited this prick?
+320657	Yeah, keep quiet bitch!
+320658	Hey, moron, knock it off!
+320659	Hey, hey, you're not the only one carrying, asshole...
+320660	Get out the fucking car or I'm pulling you out!
+320661	There's something going on, be careful...
+320662	I hope the cops shoot your ass when they get here.
+320663	Oh, you wanna lay em out? Go right ahead!
+320664	You want to repeat that now!?
+320665	Well, look at that! I got one too!
+320666	Back off! They're with me!
+320667	Now what? Wanna die?
+320668	Back off, I'm warning you!
+320669	HEY. THE HELL??
+320670	You stalking us or something?
+320671	We're on vacation here you moron, leave us alone!
+320672	Touch me again and we're going to have a serious fucking problem.
+320673	Come on, watch it loser.
+320674	This asshole's asking for it...
+320675	Yeah? Well, fuck you!
+320676	Not cool, come on man, quit it!
+320677	I will knock the teeth outta your head, you hear me?
+320678	Fuck off or get dealt with!
+320679	Whatever, let me try to salvage what's left of this fucked up vacation.
+320680	We're out, y'all, this moron is pissing me the fuck off.
+320681	WHAT THE FUCK! Get out of here!
+320682	Yeah whatever, fuck you.
+320683	Are you sick in the head?
+320684	Fuck this you guys, let's go.
+320685	Okay, I'm done, I'm done!
+320686	You bitch! You almost ran me over!
+320687	Umm, we should go you guys...
+320688	You got something you wanna say? Why you staring at me?
+320689	What the... something strange is going on down here...
+320690	That's my fucking car, don't just look, somebody help!
+320691	Gimme one more reason, so I can kick your ass.
+320692	Pshh... whatever dude.
+320693	You deaf or dumb? Get. Out!
+320694	You really want to fuck with me right now?
+320695	Fuck this moron, let's go y'all.
+320696	Oh, crazy seeing you again... what's up?
+320697	We met before?
+# --- nhom 0x1351dc6d64c44b84 ---
+320698	You should've flown to the UAE to get that work done. We have the best. Yours was not the best.
+320699	Get away. Go! I'm pitiful! Pitiful!
+320700	No. No! I refuse to do this again.
+320701	Fine, fine. We all make mistakes. You specifically.
+320702	You idiot! Do you know who our lawyers are?
+320703	Lick my balls!
+320704	Look at you! How low are your standards?
+320705	Thanks? Uh... But I'm not giving you any money.
+320706	That paint job is offensive to me. It should be illegal.
+320707	You look like you're a lot of fun!
+320708	Shh. I am talking! It is illegal for you to talk when I am talking.
+320709	What do you want from me? Huh?
+320710	Want to see what I'm hiding under these, habibti?
+320711	Where is security? Security? Ugh! Just go!
+320712	No one messes with my wealthy friends!
+320713	What was that? You can't touch me!
+320714	And you're back because?
+320715	No. No! Do I have to yell?
+320716	Go anywhere else. Go on.
+320717	Now that's just bad fucking manners!
+320718	And so you know, I'll remember your face. And every time I see you, or someone who looks even a little like you, I'll spit on them and scuff their shoes. So watch your feet!
+320719	I am a man. Don't insult me like that. If I needed your help, I would already be dead.
+320720	You should apologize.
+320721	Fine! I'll just treat you like the cockroach you are.
+320722	I refuse to continue this. I have dinner reservations. With models. Six beautiful models! Redheads, all of them! And you can't fucking come!
+320723	Don't! Stop! I am not a strong swimmer!
+320724	You clearly cannot afford a personal maid! Pick that up!

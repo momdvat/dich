@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan story_p0157 | 350 dong | id 53031-53381
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0157_ban_dich.tsv
+# --- nhom 0x6650ef1f994f6cb1 ---
+53031	I advise you to get your shit together, or we're gonna have a problem.
+53032	We're closing in! Be ready to work!
+53033	Target's going that way!
+53034	Authorized personnel only...
+53035	Targets are fleeing!
+53036	Bye now...
+53037	Hold on... you're not cleared to be part of this conversation.
+53038	You need to shut that mouth.
+53039	Well alright...
+53040	Shit, I can't get to 'em!
+53041	Oh, son of a bitch!
+53042	Target's attempting to run!
+53043	Hey... what are you doing here?
+53044	Get in position! Let's go!
+53045	Gimme some cover fire!
+53046	Whoa shit, what was that?
+53047	Target looks wounded!
+53049	What are you doing, shitbag?
+53050	You're back. Why?
+53051	I got an armed individual approaching. Possible threat.
+53052	Remain in cover!
+53053	Leave the area now! Let's go!
+53054	You're not authorized to be here! You need to go!
+53055	Can I get some backup over here!
+53056	Hey, watch your flank!
+53057	In position to engage!
+53058	I will not tell you again... stop the vehicle!
+53059	Lost sight of 'em!
+53060	Target's out of their vehicle!
+53061	You're done! This is your chance to surrender!
+53062	You need to stop! Right now!
+53063	Shut your mouth and leave.
+53064	I'm not wasting my time on this...
+53065	Approaching from the side!
+53066	That's it! You're being detained, gimme those hands!
+53067	Time to work, let's go!
+53068	Do not move, that is an order!
+53069	Shit, shit... medic! Man down!
+53070	I have no visual on target!
+53071	Lost sight of target!
+53072	Hey! You over there! You're trespassing, you need to leave!
+53073	Whoa, whoa, whoa, hey!
+53074	Hold up!
+53075	Area's not secure until we find them! Keep looking!
+53076	I might have a visual... moving to confirm...
+53077	Taking fire, keep your head down!
+53078	Man down! Man... down!
+53079	Lock it down! We gotta secure the area!
+53080	You need to leave the area now!
+53081	Get it together and find the target! Come on!
+53082	Hey! What?
+53083	Hands up, now!
+53084	Threat's pinned down!
+53085	Asshole was this close to getting charged with terrorism.
+53086	Be ready!
+53087	Hey, hey, stop!
+53088	Ow! Wha?
+53089	Okay. You need to watch yourself.
+53090	Target in sight, I've got visual!
+53091	I'm busy here...
+53092	I did not give you permission to speak!
+53093	There's no point in running. I've got your height, weight, and physical description. The tech we got... we'll find you.
+53094	Hey, you listening to me? Let me hear a “yes sir”.
+53095	Leave now or you will be considered a threat!
+53096	Some civilians out here are trying to get their arms broken, I swear...
+53097	Anyone got a visual?
+53098	Get out or I will consider you a threat!
+53099	Alright, you're done. Leave.
+53100	Hey! Don't do anything or I will drop you right now!
+53101	Target just got in a vehicle!
+53102	Stop resisting or I will break something!
+53103	We got a man down!
+53104	Hey! Get off! You can't do this!
+53105	Good hit on the target!
+53106	Whoa, hey, stop there.
+53107	Hey! You're outta line, knock it off!
+53108	Do not follow me, civilian.
+53109	Drop the weapon, or we will put you down!
+53110	Be ready to engage! We're getting close!
+53111	Saw 'em go in there!
+53112	Need assistance! One of ours got hit!
+53113	Ah! Ugh!
+53114	You want to be treated as a threat? Knock it off!
+53115	Cowboy up! I got you!
+53116	Engage target!
+53117	Target's in there!
+# --- nhom 0x84f28d3e2aa68143 ---
+53118	She said Tommy's doing good.
+53119	It's just- How do you know if you're good for somebody?
+53120	She says he's stubborn. You think he got that from me or you?
+53121	I'm not worried about it.
+53122	But do you see a future for us? Do you see a future at all?
+53123	I'm still having fun.
+53124	I'm likable, right?
+53125	Whatever, man, I've met way worse dads than you.
+53126	I heard from my aunt.
+53127	No offense. Nothing wrong with that.
+53128	I don't know. Do you think he'll like me?
+53129	You don't really seem like a big picture guy to me, Jay.
+53130	But that's not you. Right?
+53131	I think Deadbeat Dad is an option to file your taxes under in Leonida.
+53132	How do you know if they're good for you?
+53133	Way worse. I've met better dads too, but that's more rare.
+53134	How'd we get here, babe?
+53135	No, I'm not doubting anything and I'm not making up problems.
+53136	I don't want to drag anybody down.
+53137	This time you really blew it, though. No offense. The stakes are so high.
+53138	You really need to meet him.
+53139	Tits up, diva... We're gonna need a miracle.
+53140	I mean you were always a mess, but you still had a way of, you know, kinda figuring it out.
+53141	Does he like candy or something? I'm gonna give him so much candy.
+# --- nhom 0x047828982fbccf69 ---
+53142	Yo, this not gonna get us there.
+53143	I'll open her up.
+53144	Cool. I'll head over. If Raul's there, we should tell him about hard drive, come clean with all of it.
+53145	Yeah.~n~~m~Wait, what thing?
+53146	I got some places to be, let's go.
+53147	Yeah I'm working on it.
+53148	It shows.
+53149	Can't switch it up right now. Stay in this.
+53150	Of course I can help.
+53151	I gotta take this.
+53152	~sl:0:3.9~Yeah, cops will be scrambling. Slower response time. Plus,~sl:0.2~you don't got to worry about cell phones on your bank civilians.
+53153	Okay, the charges are in the duffel bags.
+53154	Pull in here.
+53155	That's not gonna work for us.
+53156	No. It's locked away somewhere safe.
+53157	so choose which tower is comin' down.
+53158	What? You need something else? I'm all outta favors right now.
+53159	Yeah, we've been hearing that.
+53160	Thanks for this.
+53161	Okay, okay, okay.~n~~m~It's worth something.
+53162	Can you help us?
+53163	Fuck, yeah we can't drive this thing.
+53164	It's right there, park.
+53165	the receiver's off.
+53166	~sl:0:1.01~Whoa, and you know,~sl:0~you forget the last four digits of your social, I got those too.
+53167	Things have gotten real messed up, and...
+53168	Man, I'm ready to rob this fuckin' bank already.
+53169	Okay. Let's do it.
+53170	There's a garage at the end, pull up in front.
+53171	Okay, so, what's in it?
+53172	I think you got this?
+53173	Cops shot other cops to get this thing.
+53174	~sl:0:2.36~Hey, just about to meet Karim.~sl:0.25:3.04~If Raul's there, we should tell him about hard drive...~sl:0.19~come clean with all of it.
+53175	Uh, yeah. He's outside.
+53176	Uh, the cargo's in the van, we gotta take the van.
+53177	Oh... maybe not then.
+53178	I matched with an ammunitions guy once. Dude had seven fingers. That tells you something.
+53179	You drive, babe.
+53180	Yeah, this van's toast.
+53181	Just pull in.
+53182	It's my job.
+53183	Anything is possible in VC.
+53184	Uh can't be switching it up, we got a delivery.
+53185	Yeah, when they go boom, should take out cell service across the city.
+53186	You're doing all that in here?~n~~m~We're fine,
+53187	Once we get paid,
+53188	You see where Karim went?
+53189	Don't thank me yet.
+53190	Go on Lu, let's do it.
+53191	Open or closed?
+53192	What are you doing? Park in there.
+53193	Come in.~n~~m~Yo.
+53194	Got it.~n~~m~Thanks.
+53195	Hey, I'm the one in the back with these things. Watch the driving.
+53196	What's with the fuckin' bumper cars man, these things are right on the edge!
+53197	Slip the bag inside, close it up. No one's the wiser.
+53198	Whew! I think we're good.
+53199	~sl:0:0.94~Where we going?
+53200	Okay good, let's get this done.
+53201	Can you get back in the van, please?
+53202	Oh, that's on me.
+53203	And it's our job to shoot people, so...
+53204	He's upstairs doing the finishing touches. I'm staying down here.
+53205	That's a lot of plastic.~n~~m~Oh yeah.
+53206	Nah, yeah. We're good.~n~~m~Good.
+53207	we wanna get out,
+53208	Oh damn... what we got here?
+53209	That sounds serious.
+53210	Yup.~n~~m~'Kay, have fun.
+53211	Excellent.
+53212	We got three cell towers.
+53213	Yeah, you mentioned.
+53214	You, uh, you got it here?
+53215	Uh, Karim says he's out front with the hardware.
+53216	Cut the comms, makes sense.
+53217	I'm a pro.
+53218	Hey. You guys good? Got everything you need?
+53219	Got us a temp lock up downtown to store the van.
+53220	~tone~ [laughs] ~tone~Okay, okay. Message received.
+53221	You're in the right place.
+53222	and find a way to start again.
+53223	Come here, I want to show you somethin'.
+53224	Nice fit.
+53225	Military grade?
+53226	Yo, get back in.
+53227	You got this, right?
+53228	Yeah, grab a bag.
+53229	Right in there.
+53230	and you know the right people.
+53231	New lives, new identities.
+53232	Uh upstairs in his office, I think.
+53233	Mmm, I don't wanna drive, you do it.
+53234	Got to ask him about our exit plan, too. No one else is gonna be able to get us everything we need to disappear.
+53235	~sl:0:3.87~Downtown. I'll show you the spot, but then I gotta jet.~sl:0.3~Whole bunch of loose ends to tie up.
+53236	Okay,
+53237	What are you doing? We gotta take the van. Remember?
+53238	We have this thing. It's a hard drive, and it's worth a lot.
+53239	Well, that's the smart bit. Found a spot downtown, a cluster of cell towers.
+53240	Ooh, Karim says he's out front with the hardware.
+53241	That's it, that's it! These are gonna blow. Don't do that again.
+53242	the charge is in the duffel bag.
+53243	Get the fuck out of here, man!
+53244	In the garage Lu.
+53245	Then we take care of that one. Yeah? Does that sound good?
+53246	As long as you got the money,
+53247	Want a hand with this, or you got it?
+53248	All of that.
+53249	Sup, Jay?
+53250	Would you get back in the van?
+53251	C'mon. Let's go.
+53252	Is it to do with your son up there in Liberty State?
+53253	Oh, damn.
+53254	Hey, you seen Karim?
+53255	But you gotta tell me everything you know.
+53256	They've got these little red call boxes at the bottom of 'em.
+53257	Uh-huh. Lookin' forward to this.
+53258	One second...
+53259	But we don't know what to do with it.
+53260	Okay, have fun.
+53261	Pressure's not getting to you, is it?
+53262	Great, let's go.
+53263	Nah, nah. You know what's in the van.
+53264	~t~In Spanish: Damn.~tone~ [half laugh] ~tone~
+53265	We headin' downtown?
+53266	then I can help you.
+53267	We don't know. My buddy Cal took a look.
+53268	That sounds good.
+53269	We didn't tell you everything about us. We need your help.
+53270	Go on, you're driving.
+53271	I gotta sort this shit out. Good luck! Don't get seen.
+53272	Hmm....
+53273	Lawyers and accountants.
+53274	Nah, I got it.
+53275	You guys need a lot.
+53276	Whoa, you're doing all that in here?~n~~m~We're fine,
+53277	Alright.~n~~m~Cool.
+53278	I knew there was something.
+53279	Take it easy. Look, I'll look into it.
+53280	You go, I'll follow.~n~~m~You got it.
+53281	~tone~ [quietly] ~tone~Told you.~n~~m~That's Valentina's department.
+53282	These bombs, they can't take too many bumps, okay?
+53283	But first, we got a bank to rob.
+53284	And right up there.~n~~m~Uh-huh.
+53285	Just park her inside.
+53286	There's something we need to talk to you about.
+53287	Go on, you drive.
+53288	Get it done before Raul calls go.
+53289	You uh... you work out a lot?
+53290	But, listen. Can we take care of this job?
+53291	Hey, I don't wanna just sit on these. Let's go.
+53292	Look, these bombs, they aren't the most stable, got it?
+53293	For real? What I just say? Drive. chill.
+53294	You slip one bag in each box, close it up,
+53295	¿Ah, sí? Well, have a seat.
+53296	Okay, don't drop anything.
+53297	Names, dates, how you got it, maybe bring me this fuckin' hard drive,
+53298	A bit.
+53299	You do that again and it's game over back here!
+53300	The files are encrypted. Military grade.
+53301	Hey, we kinda out in the open, let's get to the spot.
+53302	I'm getting to it.
+53303	That is smart.
+53304	Politicians, if we need them.
+53305	Address is in the gps. Let's hit it.
+53306	Let's split up, you go first.~n~~m~Okay.
+53307	Karim, you know, that's- that's creepy.
+53308	Look out for an alleyway up ahead.
+53309	~sl:0:3.88~Alright. Bags are loaded up, ready to roll.~sl:0.35~You drive. Don't hit any bumps, yeah?
+53310	There's a lot of highly volatile materials back here, that clear?
+53311	So, you get that “thing” handled?
+53312	Open.
+53313	Yeah well, you know I maxed out “most righteous” on RS7, that was before they nerfed that shit, so...
+53314	There's something else.
+53315	Uh... Where did you go? We were in the middle of this.
+53316	Cool.~n~~m~Bye!
+53317	Can you drive, I don't feel like it.
+53318	Yeah, yeah. Grab a bag.
+53319	Yo, how's this coming along?
+53320	So we gonna head out?
+53321	It's just, uh...
+53322	I'll meet you guys in the car.~n~~m~Eh, sure.
+53323	Uh huh. I'll meet you there.
+53324	Okay, the charge is in the duffel bag.
+53325	Could be good for you...
+53326	It's getting handled. It's uh... a little private.
+53327	Try and get us a payday out of it, huh?~tone~ [soft laugh] ~tone~
+53328	Oh hi. Uh, upstairs in his office, I think.
+53329	We gotta park in the garage.
+53330	Don't Karim need you?
+53331	You know our situation, right?
+53332	Okay, it's right up here.
+53333	So, you want a hand, or you got this?
+53334	It's right there, park up.
+53335	No, no, no, no...
+53336	no one's the wiser.
+53337	Hey, Nicole, you seen Karim?
+53338	Cell towers, okay.
+53339	Did Karim say-?
+53340	Oop, my bad.
+53341	What you doing? Let's go.
+53342	Don't drop anything.
+53343	The fuckin' bombs Lu, we gotta stay in the van.
+53344	Let's go. You're driving.
+53345	the charges are in the duffel bags.
+53346	Hey, how's this coming along?~n~~m~One... second.
+53347	Oh, and... we only had enough for two,
+53348	Yeah, it's about time.
+53349	Downtown, right?
+53350	Can we do that before we get distracted, hmm?
+53351	Yeah, yeah, he's waiting for you upstairs.
+53352	In the garage, Jay.
+53353	Well, if you ever wanna join in on the fun stuff...
+53354	You practiced your safe cracking?
+53355	I'm not moving the cargo out the van, okay?
+53356	~sl:0:3.33~Yeah... Gotta ask him about our exit plan, too.~sl:0.44~No one else is gonna be able to get us everything we need to disappear.
+53357	~sl:0:4.54~Just some fuckin' asshole hardballing me on satellite headsets.~sl:0.98:3.24~You know, this is all the menial crap that goes on behind the scenes~sl:0:2.26~when you guys are just running around, blowing shit up.
+53358	Drive careful, yeah? Some live wires back here.
+53359	Oh, of course there is.
+53360	So where we planting these bombs, huh?
+53361	'Cause when we got it, some people wanted to get it back real bad.
+53362	Yeah. I'm here to help.~tone~ [laughs] ~tone~
+53363	Hey, you wanna go see Raul?~n~~m~Oh, about the thing?
+53364	Oh, and... we only had enough for one bag,
+53365	He's outside.
+53366	Hey, I'm about to pull up on Karim.
+53367	Nah, nah. Let's stick with the van.
+53368	You know, I gotta say, you two have lasted, though. Most don't.
+53369	Hey, I'm here. Open up.
+53370	Planting the bombs, huh?
+53371	Whoa, whoa, whoa.
+53372	How do you know it's worth shit if you don't even know what's in it, huh?
+53373	Hopefully will still do the trick.
+53374	Uh, try to not hit things.
+53375	Hey, aren't you forgetting something, we got work to do!
+# --- nhom 0x5df9bc6a52aae2d1 ---
+53376	This can't be happening.
+53377	Watch it, hon.
+53378	I almost died!
+53379	Hey, hey, hey, hey, hey, stop!
+53380	Phew... no, thank you.
+53381	Know what? I don't need to take your crap!

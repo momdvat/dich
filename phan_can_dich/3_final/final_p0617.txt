@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0617 | 350 dong | id 400300-400649
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0617_ban_dich.tsv
+# --- nhom 0xd9fa3b622e8e4a84 ---
+400300	Holy shit, what was that?
+400301	Hey, you know us or something?
+400302	Not right now, no thanks...
+400303	For the love of god, please, I'm trying to reason with you. Let us go!
+400304	Fuck why are we doing this?
+400305	He's got a gun....
+400306	Hey, you mind giving me a little space?
+400307	Fuck you moron!
+400308	I'm good, thanks, whatever it is...
+400309	Well that, okay! I mean! That is incredibly rude...
+400310	Hey, move it now!
+400311	I'm not sure, I'm from out of town.
+400312	Anybody up for a four-ball game, or whatever?
+400313	I don't get it, why are they fucking with us?
+400314	This isn't cool. Stop, I'm begging you!
+400315	Please, I'll do anything! Unless it's a sex thing! Actually I take that back... that's fine!
+400316	Okay, really, what's your deal?
+400317	You got yours already, alright?
+400318	Hey, uh, officer? I think I'm witnessing a crime
+400319	Don't fuck with us, we have great lawyers!
+400320	Enough! Okay! You fucking degenerate!
+400321	I'm telling you, this is it!
+400322	Wait, that's mine!
+400323	Uhh, does anyone else see she's got a gun?
+400324	Bro you're seriously tripping, what did I do?
+400325	Why are you so determined to fuck with me?
+400326	Same ol' thing, my friend, you know how it is down here.
+400327	Hey, hey, I'm a nice guy, ask anyone...
+400328	Okay, we're done here...
+400329	Hmph, bet you won't say that again. You wanna say that again?
+400330	The fuck is that, we work together!
+400331	Lady what's the beef here? We don't have any beef do we?
+400332	I don't wanna call the cops, but I will!
+400333	What's up chump!
+400334	Wha-? What did I do?
+400335	Okay, real talk, that gun's pretty badass...
+400336	No. No. I can't. Not happening.
+400337	Look this is just stupid...
+400338	Ahh, get out, get out!
+400339	Look, is there an issue here or what?
+400340	Goodness, y'all okay?
+400341	All good, shit happens.
+400342	Excuse me, we're filming!
+400343	Please, please. I'm not even from here, I was leaving tomorrow!
+400344	Hey, actually, no. I have way too much money to go back and forth with you. Okay? Yeah.
+400345	Uhh, opp...
+400346	I'm just gonna walk away, okay?
+400347	Hi, uhh, need something?
+400348	I said, no thank you... Just leave it, okay?
+400349	I don't get it, what's really the issue here?
+400350	Lady, this isn't a fight you want.
+400351	Sorry, I can't talk.
+400352	You're insane! Everyone here is insane!
+400353	I'm getting far away from you!
+400354	Very strange.
+400355	I'm saying...
+400356	Come on, no need for that...
+400357	Whatever, just let me go.
+400358	Whoa, what're you doing? Let go of me!
+400359	What a troll.
+400360	Wha-? Look I'm not doing this with you again...
+400361	Argh, goddammit!
+400362	I don't want any issues...
+400363	God help!
+400364	Fuck it, it's a rental anyway.
+# --- nhom 0x7840a78456433b36 ---
+400365	You've unlocked a new weapon kit at Griffin Shooting Range ~BLIP_STYLE_ACTIVITY_GUN_RANGE~
+400366	You've unlocked a new gun wrap at Griffin Shooting Range ~BLIP_STYLE_ACTIVITY_GUN_RANGE~
+400367	You've unlocked a new tattoo design that's available at any parlor ~BLIP_STYLE_STORE_TATTOO~
+400368	You've unlocked a new gun wrap at Rodgers Ranch ~BLIP_STYLE_ACTIVITY_GUN_RANGE~
+400369	You've gained a permanent increase to your focus ~BLIP_STYLE_PSI_SPECIAL_ABILITY~
+400370	You've unlocked a new weapon available at selected Ammu-Nations ~BLIP_STYLE_ACTIVITY_GUN_RANGE~
+400371	You've unlocked a new weapon kit at Rodgers Ranch ~BLIP_STYLE_ACTIVITY_GUN_RANGE~
+400372	You've unlocked a new material which can be bought or applied at the shooting range store ~BLIP_STYLE_ACTIVITY_GUN_RANGE~
+# --- nhom 0xea22340126edc6a3 ---
+400373	Oh, yeah? Fucking yeah?
+400374	Girlie in heat, hmm!
+400375	C'mon, girlie! Work up a sweat for us!
+400376	Come on in! See what happens!
+400377	I could keep doing this!
+400378	Leave. Not jokin'.
+400379	Dumb fucks...
+400380	Yeah, you better fuckin' drive!
+400381	No, see, fuck you!
+400382	Hey, you tailin' me?
+400383	She don't talk much, huh?
+400384	Ooh, you stick around. This gon' get good...
+400385	Eh, I don't care man.
+400386	Uh... where y'all at?
+400387	Uh-huh, fine.
+400388	Save some for me.
+400389	Better hope that ain't jammed. Happens out here...
+400390	Your hear something you like?
+400391	Fine, lady. You too pretty, anyway!
+400392	Fuckin' look at 'em...
+400393	Hey, I was hopin' you'd come back...
+400394	Come the fuck down, now.
+400395	Walt? Back on the shitter I bet.
+400396	This boy's rilin' me...
+400397	Twelve o'clock.
+400398	'Ey. You lost pretty good.
+400399	Fuckin tweakers, out here...
+400400	You got a pretty lil' mouth, you know that?
+400401	Hey, I hope y'all stick around... but y'all might disagree.
+400402	Oh! Oh, hold up, now!
+400403	Boy just felt his balls drop...
+400404	Man, what kind of question is that?
+400405	Hmm. Good.
+400406	Wait... you see something?
+400407	Mm-hmm, sure thing.
+400408	Bitch
+400409	See, I'm done!
+400410	Shut up, boy.
+400411	I reckon he weigh, what, one-eighty?
+400412	Mm-hmm... if it ain't rough, it ain't right.
+400413	I swear to God!
+400414	Get off your ass and help me find this asshole.
+400415	Okay, I'mma call this....
+400416	Hey, now, hey... Hey, now!
+400417	Lady, get your ass back to the fuckhouse...
+400418	Lil' late to be out on the water...
+400419	Can I have her?
+400420	Wrong river, my friend...
+400421	Where'd she get off to?
+400422	You even dumber than you look.
+400423	Sure you wanna be here?
+400424	Smell that?
+400425	I like the smell of you...
+400426	See, I was hopin' you'd do that...
+400427	Which one of y'all s'posed to be in charge?
+400428	You should be running...
+400429	Nah, see, you done talking.
+400430	Can't keep that head down forever!
+400431	Yeah, hiya!
+400432	You're a fuckin' problem!
+400433	Pft! You ain't foolin' nobody. Go on.
+400434	Oh! You here to die, fucker?
+400435	Joke!
+400436	C'mere... I got something to show you.
+400437	Jiggle-jiggle!
+400438	Yeah, 'bout that...
+400439	Shit! Fuck! Lost 'em...
+400440	This is good
+400441	Pft... Lucky lady...
+400442	Let's see how that booty move...
+400443	Fuckin' bait...
+400444	How come I can still see you?
+400445	Mm-hmm... be good.
+400446	We're done now.
+400447	Little lady, shut up.
+400448	Heh, nope. That there's the wrong line to cross...
+400449	Leave 'em for the gators.
+400450	I need a hit.
+400451	Look someplace else...
+400452	Nah, get your ass down.
+400453	See, right now, you already knee deep, you just don't know it...
+400454	Run that boy down!
+400455	Oo-ee! Speaky Ingles, mama?
+400456	How 'bout you leave in lil' bits...
+400457	Fucking baitfish! C'mere!
+400458	I know you hear me...
+400459	Blah... Shut up!
+400460	You need to go...
+400461	Ooh, got your scent now!
+400462	Got a scent?
+400463	Motherfucker! 'Ey! You better pay up!
+400464	Look around... fuck you doin'?
+400465	Get off of me! Off!
+400466	Gut that fish!
+400467	Uh-huh, 'sup?
+400468	Lay off her.
+400469	Alright wrap it up.
+400470	You got three seconds!
+400471	Close up, close up!
+400472	Y'all should'a stayed on the boat...
+400473	Find 'em! Let's go!
+400474	Hey! Don't you move another fuckin' inch!
+400475	Not listenin', huh? Alright, then...
+400476	Hey! You snakebit, or what?
+400477	I got one for every one of 'yall!
+400478	Hmm... you don't know us...
+400479	What we goin feed 'em to?
+400480	Shit was your type, too. We all know it.
+400481	Mmm. Yeah. Smart.
+400482	Seem like you want somethin'...
+400483	You wanna get out my face.
+400484	I think these bitches deaf...
+400485	False alarm, fuck it.
+400486	Go on! Git!
+400487	Come get my dick, then!
+400488	Oop! Missed...
+400489	I see you again, we gonna have a real session...
+400490	See, you're gonna walk when I tell you!
+400491	Lady, you gonna be some good bait for something. On ya go...
+400492	Don't let 'em drive that shit outta here!
+400493	There you go. Lemme see them glutes do some work!
+400494	I know you want this. C'mon. Lil' bite. Get your appetite goin'.
+400495	C'mon, gimme...
+400496	Intruder! Right here!
+400497	Sneaky fuck.
+400498	Mmm... sure, kid.
+400499	Heh! Where you takin' 'em?
+400500	Well ain't you two a picture, mamacita...
+400501	This where stupid gets ya.
+400502	Go on. See how far you get on your own...
+400503	Ah, hell. I got a body here!
+400504	Goddamn piece of shit.
+400505	Let's go, you know what you want.
+400506	Now, see, you stay here, you're fuckin' dead!
+400507	Pft. Fuckin' amateur shit...
+400508	I ain't never forget a face as fucked as yours...
+400509	Nah... nope... nuh-uh, man.
+400510	Boy, I smell bitch on you. If I said, "on your knees", you'd drop and get to work, huh?
+400511	Mullet fish running right now, good season.
+400512	Fuck it, trail's gone cold.
+400513	The fuck you here for, huh?
+400514	I see him...
+400515	Good. I reckon you make it at least a mile or two...
+400516	Got them pheromones... Mmm... Can't fool me, nah...
+400517	Ey! Someone bring me a hacksaw and garbage bag!
+400518	I'm okay to put one in your ass, right?
+400519	Thievin' bastard!
+400520	Want the law on your ass?
+400521	Over here, y'all!
+400522	Uh, the fuck, bitch?
+400523	Huh... motherfucker.
+400524	Well, shit, he came back!
+400525	You look like you snap real easy...
+400526	Come on! We done here!
+400527	This one's gettin' boring...
+400528	Come on out, fucker.
+400529	You wanna make a move? Make it...
+400530	Fuck you get in here?
+400531	Go put yer head in the fuckin' water!
+400532	I don't think it's sinkin' in...
+400533	Mm...okay
+400534	Look around! Ha!
+400535	We didn't nab a one?
+400536	Come back, girlie! Come back and get that sweat licked off ya!
+400537	See, I see you breathin'. Real fast. Got that heart up too, huh?
+400538	'Ey, don't you fuckin' touch me!
+400539	Well, look at this...
+400540	Boy ran off!
+400541	Hmm. I will fuck... you.
+400542	Look around, what do you see?
+400543	Sneaky, sneaky, sneaky.
+400544	Yap yappity, fuck. Who put a dollar in this bitch?
+400545	'Ey, 'ey, c'mon, we're done!
+400546	Pft. Next time, friend!
+400547	See 'em breathin'?
+400548	Look! See there!
+400549	Damn, she's quick.
+400550	Stay right there on your fuckin' knees!
+400551	You wanna talk to this fuck 'fore I cut 'em up?
+400552	They scatter?
+400553	Oh, y'all! Man...
+400554	Eyes up, y'all. Something don't smell right...
+400555	This look like we got fuckin' vacancies?
+400556	Not an invitation to stick around. Kick rocks.
+400557	She's gettin' mad...
+400558	Alright, go on, see how far ya get...
+400559	Wait... where the hell are you guys?
+400560	You can't walk for shit out here, huh?
+400561	I'm good to go...
+400562	C'mon, what you worried about?
+400563	I'mma fuckin' bite...
+400564	Turn it round, float on someplace you belong...
+400565	See now you're screwin' with me.
+400566	Hey, chick-a-dee.
+400567	I don't think I ever seen such a pretty boy out here...
+400568	Fuck kinda shit is this?
+400569	Get gone. Go on, now.
+400570	Thinkin' one in your gut?
+400571	Fuck... off...
+400572	Go be lost someplace else...
+400573	Easy, I see 'em.
+400574	I see her...
+400575	What do you reckon they weigh?
+400576	You want this smoke, huh?
+400577	Let's go! I won't shoot you in the back!
+400578	You 'bout to stay here for good...
+400579	Chop-chop! I wanna see that booty make a run for it...
+400580	Mmm, see, I like the look of you...
+400581	Yo! We're down a dog!
+400582	Bah! Get the fuck outta here.
+400583	Fuck! Fuck it...
+400584	You think you got time? Get! Now!
+400585	Heh, yup...
+400586	Motherfucker, spare me.
+400587	Boy, who the fuck are you?
+400588	You about to pay for that.
+400589	Fucker was just here...
+400590	You a fuckin' cop, you're fuckin dead...
+400591	Ahem...
+400592	Y'all get yourselves out here!
+400593	Mmm... 'preciate it.
+400594	Protect the goods.
+400595	I see you hear me...
+400596	Need a little somethin'?
+400597	Alright, get lost.
+400598	Okay... hey...
+400599	We there yet? What you think?
+400600	How you talkin'? Run!
+400601	Girlie! Come smell a real male.
+400602	I got this one...
+400603	I'm almost done here...
+400604	Well, well... you thieving?
+400605	Pft. Hell, no...
+400606	You don't know shit.
+400607	Right now good for you?
+400608	Ah, fuck this shit!
+400609	Ooh, see, that looks fun...
+400610	Hey. I said take this piece of shit on someplace.
+400611	See, your problem is, I like 'em feisty. So all this tough bitch shit just doin' it for me...
+400612	Come on out... I don't bite...
+400613	Where you at, boy?
+400614	Mmm, done took too much...
+400615	Better drive on...
+400616	Fuck is this, catch and release?
+400617	Well, now, this fucker got my attention...
+400618	He got nothin' to say for himself?
+400619	No time for you, boy...
+400620	She can smell the swamp on me! You watch. Pheromones. She gonna go feral any minute!
+400621	C'mon... lemme see you twitch...
+400622	Uh-huh... get that ass up.
+400623	Girlie, you smell like you in heat...
+400624	Flush 'em out!
+400625	Time's runnin' out...
+400626	C'mon... where you at?
+400627	See, I'm being nice!
+400628	Hey, hey! We're fuckin' done!
+400629	Boy, I ain't talking to you, was I?
+400630	Man, fuck this. Fuck you.
+400631	Ey! We got company!
+400632	Y'all really that hot to get fucked all together?
+400633	Pucker up!
+400634	Yup. Good luck...
+400635	Heh, you lost your signal out here, huh? Damn shame...
+400636	Your boy ain't helpin'...
+400637	I know you, asshole!
+400638	Someone's inside!
+400639	See, now you're fucked.
+400640	On ya go... before that booty give me ideas!
+400641	This had better be good.
+400642	Who let this fucker in here?
+400643	We look like you know us?
+400644	Oh, I'll get you!
+400645	Gimme a sec to run you over...
+400646	Go! Run after 'em!
+400647	Come on! Let's do a lil' something...
+400648	You done? Go.
+400649	Argh! No way, no way.

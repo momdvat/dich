@@ -1,0 +1,359 @@
+# GTA6 VIET HOA | phan final_p0807 | 350 dong | id 444022-444371
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0807_ban_dich.tsv
+# --- nhom 0xb6219997405e8bbd ---
+444022	Confirmed, that's her! Taking her down!
+444023	Do we have eyes on one of them at least?
+444024	That's the target, moving in!
+444025	Got one approaching!
+444026	Huh... might have something, stand by...
+444027	Take a look at your situation! You got nowhere to go!
+444028	You guys done saying your goodbyes?
+444029	Shit, target got on a boat!
+444030	Hey! Right the fuck now!
+444031	Going right.
+444032	Just keep pushing up...
+444033	Who's this? New target!
+444034	Thought you were supposed to be hard?
+444035	Wait, I might have our girl here...
+444036	Think I just saw him... trying to confirm...
+444037	Yeah, you're goin' nowhere!
+444038	Man, you are so fucked!
+444039	Shit... I got your back!
+444040	Box this motherfucker in!
+444041	Gonna check things out downstairs.
+444042	Damn it, I can't get to 'em...
+444043	Gonna search upstairs.
+444044	Checking the stairs!
+444045	Do what I say and give up now!
+444046	Thought you were ex-military, Duval!
+444047	You guys know what's about to happen. Just get out here!
+444048	Somebody grab her!
+444049	Wait, don't... I'm one of the good ones...
+444050	We got people setting the box? Get on it!
+444051	We're close. Head in the game.
+444052	You're not walkin' away from this!
+444053	Push up on 'em, let's go!
+444054	I'm about put you down, girl!
+444055	Stomp that head open!
+444056	Damn it... I lost my target! You still on yours?
+444057	Fall back, fall back now!
+444058	Surround the building! Someone at every exit!
+444059	Alright, just got here...
+444060	Ah shit... over here!
+444061	Stop hiding. It's embarrassing.
+444062	Come out here with those hands up!
+444063	Got eyes on targets, moving on 'em now!
+444064	Don't worry, I'mma fuck this one up!
+444065	One of you better still have eyes on!
+444066	What, I thought we were having fun!
+444067	You, freeze! Where's your little crew now?
+444068	Can we just do this already?
+444069	I don't have eyes on 'em!
+444070	Go get him, c'mon!
+444071	You'll never get away from this shit!
+444072	Just come out into the open so we can do this!
+444073	That's one! Take the partner!
+444074	Fuck... hey! Hey!
+# --- nhom 0x84e2f3c1e4484e33 ---
+444075	Search the ~o~house~s~
+444076	Collectible Sneakers
+# --- nhom 0x5bab6bb6f0a318c1 ---
+444077	Deliver the Thrax to the ~o~garage~s~
+444078	Return to the ~o~Dalton Island Club~s~
+444079	Steal the ~o~Thrax~s~
+444080	Search the ~o~club~s~ for the Thrax
+444081	Get in the ~o~Thrax~s~
+444082	The Thrax couldn't be delivered.
+444083	Return to the ~o~Thrax~s~
+444084	Escape to the ~o~ferry~s~
+444085	Find another way off the island
+444086	Take the ferry
+444087	Leave the garage
+# --- nhom 0x6cc6896a754a2be6 ---
+444088	Funny! Your mum said the same last time I shagged her!
+444089	Please, I'm fucking begging you, just leave me alone!
+444090	Uhh, sorry, uh, can I help you?
+444091	Okay, that girl has literally got a gun, is no one else alarmed?
+444092	Really? Do you people need to have guns literally all the time? Do you fucking shower with them too?
+444093	God, just pathetic...
+444094	Get the fuck off! Get the fuck off! Get the fuck off!
+444095	Fucking arsehole!
+444096	Oh that's nice! Really civilized that is!
+444097	No, no, no, fuck this, we're leaving
+444098	Wait, wait, wait, wait... what?
+444099	Okay, I have literally never shot this... let's keep it that way!
+444100	Mm, bit busy, sorry...
+444101	Whatever, you're not worth the bother
+444102	Yeah we're not interested, so just... move along.
+444103	Um, sorry, but do I know you, or...
+444104	Argh! Are you fucking mental? Jesus!
+444105	Hello, police? Yes, you'd better send someone over here, things are getting er, slightly mental.
+444106	Hey, why don't you just leave it alone...
+444107	That's very kind, thank you...
+444108	That's it, I'm absolutely fucking done with this...
+444109	Well I'm not sticking around. Police here are fucking terrifying...
+444110	Oh, uh... hello...
+444111	Look, I can't deal with this right now, okay?
+444112	Wait, you're fucked in the head, aren't you? Screw this...
+444113	We're done dealing with your shit, okay? Now piss off!
+444114	So now you're going to ignore me, is that it?
+444115	What an absolute numpty...
+444116	You're in the way! Move it!
+444117	Are you kidding me right now? What were you thinking?
+444118	Ugh, honestly I'd rather not with all this...
+444119	Wow. Yeah. I mean... He wasn't really my mate anyway... more of an acquaintance, I'd say.
+444120	Cheers, mate.
+444121	Mate. You got no idea.
+444122	That's it! I'm done with this shit, I'm leaving!
+444123	~sl:0:0.78~On their way!~sl:0.02~And from what I've heard, this is not gonna go well for you when they arrive!
+444124	Argh, you twat! Fuck you!
+444125	Uhh, can I help you?
+444126	Alright, gotta be off, good chat though.
+444127	Could you give me some space here?
+444128	Should we see if they wanna tag along with us tonight?
+444129	Hey, that's my mate, you prick!
+444130	Uh, can we help you, or...
+444131	What do you even want? Oh fuck...
+444132	Okay... we should probably be going...
+444133	Fucking ow! Okay, okay, whatever it is, I apologize!
+444134	Alright then, back to it...
+444135	Is that it, then? Are you all done?
+444136	Argh, what the hell was that for?
+444137	Ope, easy there.
+444138	Sure, water under the bridge...
+444139	Why does he need that?
+444140	Come on arsehole, move!
+444141	No, no, I'll be fine, I'll be fine.
+444142	Hey, what the bloody hell was that for?
+444143	You're a proper creep, you know that?
+444144	Alright, enough of all this, let's just go!
+444145	Ugh! I don't need this!
+444146	Oh, well... hello, again.
+444147	What. Is this a charity thing? 'Cause yeah, I don't do that.
+444148	Mhmm, yeah...
+444149	My phone! Have you lost your mind?
+444150	Don't do this... just let me go, please, please...
+444151	Oh come on, really? Are we doing this again?
+444152	Do you want me to call the police? I'll bloody do it!
+444153	I'm sorry, do you need something?
+444154	Do not make me fucking use this.
+444155	Can you just fucking stop?
+444156	I'll be honest with you, I'm over this.
+444157	Did you not hear me? Hello...
+444158	Of course, absolutely, whatever you want!
+444159	I am gonna fucking kick off here in a minute!
+444160	Excuse me! Get off my car!
+444161	I am about to go fucking mental, I swear to God!
+444162	We're going to leave now... okay?
+444163	Jesus Christ, mate, what are you doing?
+444164	Whoa, whoa, whoa, hey! I've got one too! You didn't expect that, did you?
+444165	Fuck yeah, let's go!
+444166	Mm, right, yes!
+444167	Hey, I think that's enough!
+444168	Look, I'd rather not, okay? Let's just drop it.
+444169	Alright, let's do this shit!
+444170	Watch it, mate!
+444171	Okay, ow? For fuck's sake! What are you doing?
+444172	Jesus, mate, you alright?
+444173	This is it, right here!
+444174	Would you just piss off already?
+444175	C'mon, mate, don't take that!
+444176	Oh fucking hell, you again? Really?
+444177	Final warning! Probably!
+444178	What did I do, just leave me alone!
+444179	Would you stop creeping around and just go already? We're done here!
+444180	God, fuck... fuck you!
+444181	What a twat!
+444182	They're fucking mental, so good luck with that...
+444183	Umm, trying to have a chat here? Would you mind pissing off?
+444184	Okay, look, look, point taken... seriously! Lesson learned...
+444185	Why don't you learn to drive, you fucking pleb?
+444186	Well. Bye...
+444187	We see you back there, you know!
+444188	You know what? This is a complete waste of my time, I'm done!
+444189	God, no, not interested in buying anything, thanks...
+444190	I love Vice City!
+444191	Hey, hey, I've got this...
+444192	What the hell? Do you have any idea how much that cost?
+444193	Ugh, sod off...
+444194	Please... I can't go on... just stop...
+444195	Okay, you... you... are a fucking bellend. End of.
+444196	Oh god... I, uh... fucking hell...
+444197	Oh god! You're fucking crazy!
+444198	Oh no, no, I can't do this again, please...
+444199	Are you really listening in on our conversation? Honestly, fucking rude.
+444200	Oh, um... right then, I'll leave you to it...
+444201	Alright well... bye now...
+444202	Oh god, um, are you okay?
+444203	Hey, hey, hey, just stop, what the hell?
+444204	Arsehole! I'm calling the police!
+444205	Oh very mature. Very mature.
+444206	Well, we're late for... something, so um, we should go...
+444207	Um, pardon me...
+444208	Girl's absolutely mental.
+444209	Fucking get in there, son!
+444210	Mm! Ohh yeah!
+444211	Um, a little personal space please...
+444212	You know what, you're a waste of space...
+444213	Oh, hm! Look at that! Over there, somewhere else!
+444214	Twat...
+444215	Whoa! Wait, wait, wait, wait, wait, please! Can we just talk this through?
+444216	Hey, prick, move your fucking car!
+444217	Psh, I've got much better things to do with my time...
+444218	Fucking tosser!
+444219	What is it? Are you from the club last night or something? Look I was completely smashed...
+444220	What the hell are you doing here? You need to leave!
+444221	I've had it! I'm done!
+444222	I said piss off!
+444223	Are you speaking to me? Um, hi!
+444224	Oh come on, again?
+444225	I'm just going to leave now, okay?
+444226	Whoa, whoa, whoa, whoa, whoa, what's this about?
+444227	Ah what are you doing? What are you doing? What are you doing?
+444228	Okay, sure, whatever...
+444229	Oh god, you can't be serious? Can't you find someone else?
+444230	Alright, mate, just piss off, just piss off!
+444231	Is this because I'm British? It is, isn't it...
+444232	Are you following me again? Unbelievable...
+444233	Well, I, uh, should probably be going...
+444234	Please, just... just leave us alone.
+444235	Uhh, I beg your pardon?
+444236	Do i know you?
+444237	Okay! Yeah, yeah! Call it quits, huh? Yeah, okay...
+444238	Ugh, what a fuckin' bellend...
+444239	Hey! I'm talking to you, don't ignore me!
+444240	Did you hear me, I said get down!
+444241	Oh god! Okay, just think about this for a second, please, don't go mental...
+444242	Fucking thriving. Unstoppable.
+444243	Well, um, thank you.
+444244	Alright, mate?
+444245	Come on, mate, I don't deserve this!
+444246	Hello, mate!
+444247	You need me to say it again, you prick? Fuckin' move!
+444248	Ugh, just the worst...
+444249	Alright, love, you've had your fun. Now piss off!
+444250	Did I shag your friend or something? I'm really sorry!
+444251	We don't want this to get out of hand, now do we?
+444252	Hey, hey, hey... don't touch me!
+444253	Holy shit. Yeah. Right. Good job. Right fucking headache, she was...
+444254	Fuck... no... what? Argh!
+444255	I've just about had enough of this, I'm leaving...
+444256	Hey arsehole, stop following me!
+444257	I can't believe this is fucking happening!
+444258	Fucking just... jog on, will you?
+444259	Whoa, hey, let's not make a fuss here...
+444260	Oh fuck, let's go! Come on, come on, come on...
+444261	Uh, what the actual fuck are you doing?
+444262	Fuck off! Arsehole!
+444263	How about you piss off and leave us alone!
+444264	Right! Right... Yeah. You guys can deal with this, right?
+444265	Fine, you know what? I've had enough of this shit, I'm done!
+444266	Uhh, what do you think you're doing here? Leave!
+444267	Shut up. You fucking. Wank stain.
+444268	Let's just... be calm, okay?
+444269	'Scuse me, a little help here?
+444270	Well, shall we head out?
+444271	Can I get a drink?
+444272	Yeah that's right, run back home! Tell your mum I said hello!
+444273	Yeah, yeah, right, right!
+444274	No, no, no, no, no, get your hands off me!
+444275	Whatever, I'll buy another! Drop in the bucket!
+444276	Ugh, you can't be serious...
+444277	Yeah, just piss off already!
+444278	Look, fuck off!
+444279	I, um... should be going...
+444280	Fine, suit yourself...
+444281	Alright then, beautiful...
+444282	You know what, be an arsehole, I don't care!
+444283	Look, find someone else to stare at! Fucking weirdo...
+444284	What the hell, that's my fucking car!
+444285	~sl:0:0.81~Is this the police?~sl:0.2~Yes, there's someone down here I'd like you to wildly overreact to please...
+444286	My finger is on the trigger! I think!
+444287	Fuck you, I swear to fucking god, you fuck!
+444288	Apologies, but uh, I have to go...
+444289	Know what? We're done here...
+444290	Yeah well, there's a lot I could say about you! But I won't, because you are... probably a psycho.
+444291	Pff, wha-?
+444292	Whoa, oh god, shit...
+444293	I can't hear shit in here!
+444294	We have literally never met you before! What the fuck?
+444295	Yeah okay. Or. Or. We just walk away? How's that sound?
+444296	What the bloody hell are you doing? Move!
+444297	Look, why are you being like this?
+444298	Beg your pardon?
+444299	What's all this, what's happening?
+444300	Oh, fuck you too!
+444301	Come on, please, just think about this...
+444302	You know what? I've had just about enough of this. I'm leaving.
+444303	Hold that thought, having a fucking conversation here! What do you want?
+444304	Wait, wait, wait, what the fuck am I doing? This is insane...
+444305	Uhh, did you say something to me?
+444306	Can you cut it out, please?
+444307	Honestly what's your problem?
+444308	Bloody hell! Go on, love!
+444309	I can't do this anymore, I just can't... I just can't...
+444310	That's enough, we're done here!
+444311	Do they need help or something?
+444312	Oh good lord, did I... oh god...
+444313	Toodles, you fucking prick!
+444314	Yeah okay, mate.
+444315	I mean it, piss off!
+444316	Oh, hello..
+444317	Guys, fucking twat alert
+444318	Hey, get your hands off him!
+444319	I'm not afraid to call the police, you know? I'll bloody well do it! Right now!
+444320	Woo! Alright!
+444321	Are you trying to kill me? Jesus!
+444322	Oh, um... okay.
+444323	Yeah sorry not a good time...
+444324	Well, shit the bed, look at you...
+444325	Hey! Do not! Piss me off!
+# --- nhom 0xa5d905af3049a268 ---
+444326	Urban Mono
+444327	Overgrowth
+444328	Bronzed
+444329	Modern Tactical
+444330	Desert Ops
+# --- nhom 0xef371b4ae80dffc4 ---
+444331	Secure the ~o~backup terminal~s~
+444332	~o~Plant~s~ the explosives
+444333	Push back the ~e~helicopter~s~
+444334	Knock out a ~e~security guard~s~
+444335	Find a way down to the ~o~basement~s~
+444336	Clear the police ~e~road block~s~
+444337	You abandoned the heist crew.
+444338	You can stand near the weapon bag to automatically refill your ammo.
+444339	Trucks, emergency vehicles, and cars with too few seats are not suitable for the heist.
+444340	Escape on the ~o~freeway~s~
+444341	Clear a path through the ~e~law~s~
+444342	You lost the heist crew.
+444343	Get in a car
+444344	Hostages
+444345	Enter the ~o~elevator~s~
+444346	SWAT Vehicle
+444347	You alerted the cops before the heist.
+444348	Pull alongside the ~o~bus~s~
+444349	~o~Drill~s~ into the vault
+444350	Loot: $
+444351	Destroy
+444352	Security Terminal
+444353	Go to the ~o~server room~s~
+444354	You abandoned the heist plan.
+444355	Go Now
+444356	You abandoned the heist.
+444357	Steal the ~o~Brigade~s~
+444358	Knock out the ~o~security guard~s~
+444359	Use ~INPUTGROUP_MOVE~ to move.
+444360	Go to the ~o~balcony~s~
+444361	Drive toward the ~o~cell towers~s~
+444362	The Brigade couldn't be driven.
+444363	Lex
+444364	The bank manager was killed before granting access to the vault.
+444365	Loot the ~o~vault~s~
+444366	Return to the ~o~vault room~s~
+444367	Catch up to the ~o~bus~s~
+444368	Deal with the SWAT team
+444369	Cover the ~o~area~s~ in smoke
+444370	Wait for ~o~Nicole~s~
+444371	Escape into the ~o~tunnel~s~

@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan final_p0039 | 350 dong | id 216508-216857
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0039_ban_dich.tsv
+# --- nhom 0x2121993dab89880c ---
+216508	Shots fired! They're shooting!
+216509	Open fire! Open fire!
+216510	Enough of that. You're out! Now!
+216511	Get out or else there's gonna be a serious problem!
+216512	Oh God... Dispatch, we got a maniac on our hands!
+216513	Ugh... Are you... Hello?
+216514	It's her! One hundred percent! Moving in!
+216515	Stop the vehicle and turn around!
+216516	That's it! No more! Put! Your! Hands! Up!
+216517	We're done here, alright? I ain't listening to another word.
+216518	Go for it. Do something. See where it gets you!
+216519	ID confirmed on suspect, I need backup right now!
+216520	I'm literally talking to you here.
+216521	Shock them! Come on!
+216522	Huh. That was easy!
+216523	There! Suspect is coming out!
+216524	Hit the brakes! You can't drive this way.
+216525	Clear! We're good!
+216526	Yep, true...
+216527	Move out the way! This is illegal probably!
+216528	You tryin' to kill a police officer?
+216529	Come on, hop off the scooter!
+216530	Here! I see them!
+216531	Can you just listen to me and just go already?
+216532	I got the cuffs ready for you. Once they're on they stay on, 'cause I lost the key.
+216533	712, I don't think I can move!
+216534	Alright, good, now go, this is already stressful enough.
+216535	No visual! I ain't seeing 'em!
+216536	Shit! Help! Help!
+216537	Weapon down!
+216538	H-hey! Settle down, please!
+216539	I told you to shut your trap!
+216540	Nuh uh! Get the hell out!
+216541	Hey! You! Get away from the body, now!
+216542	That was real stupid!
+216543	Affirmative, yeah.
+216544	Hey there. Mind telling me what's been going on?
+216545	Mmhmm, you know it!
+216546	I can't see him nowhere?
+216547	What the hell? Law enforcement vehicles deserve respect!
+216548	Hey! Hey! Whoa! Uh, I'm actually on lunch right now, I couldn't even arrest you if I wanted to...
+216549	Fall back! Let's go!
+216550	You gotta move...
+216551	Clear out please.
+216552	Goddamn! Nuh uh!
+216553	Hey! No! Stop running!
+216554	Okay, do you want to go to jail?
+216555	Hey! I don't think you can be in here! You gotta go!
+216556	Don't you dare point that at me!
+216557	Hey, don't film me, I don't like it.
+216558	Oh, uh, hey, what're you doing here?
+216559	No, no, no, now I gotta make an example out of you!
+216560	I need some help!
+216561	They've got a knife!
+216562	You should be nicer to cops. We can do whatever we want to you.
+216563	What... You see that?
+216564	Stop, stop! I'll shoot!
+216565	Keep those hands up! Keep 'em there!
+216566	Whoa, stop! Stop it!
+216567	Where's the respect? I need to use my stun gun more...
+216568	Hey! You want to get arrested?
+216569	Y'all see anything suspicious? You gotta tell me if you did.
+216570	They were right here! How the hell did we lose 'em?
+216571	Dispatch... 712... Shit, I can't do this anymore... Gotta call it... Gonna pass out...
+216572	Shit! They're on a boat?
+216573	Dispatch, I got my dog after them!
+216574	Stop! Stop it! Ow!
+216575	Hey! You can't do that to a cop!
+216576	Okay, that was mean, but I guess kinda funny.
+216577	Dispatch, um, I think I see the suspect!
+216578	Everyone go! You gotta move back!
+216579	Police! Hands up!
+216580	Ugh, dispatch, I lost visual... I'll start searching.
+# --- nhom 0xf38985b3cabc3fae ---
+216581	What yo' ass back for?
+216582	Need to fucking invite? Huh?
+216583	Came all the way here for me, niña?
+216584	You can stick around, right?
+216585	Alright, you good?
+216586	In Spanish: Fuck you doing?
+216587	Yeah? I'll trade you for your heart.
+216588	In Spanish: No one touch her! Just me!
+216589	In Spanish: Behave.
+216590	In Spanish: You'll see.
+216591	'Ey yeah? Do something!
+216592	In Spanish: Let's see where they at!
+216593	Heh. I got a feeling I'll be seeing you again...
+216594	Don't be all stingy.
+216595	In Spanish: Watch out, dudes! Someone's fucking with us...
+216596	'Ey... I'm done.... We do it now...
+216597	In Spanish: What the hell can it be?
+216598	That's your girl?
+216599	In Spanish: Blood... Beast wants blood! Blood!
+216600	We done! What else you assholes want?
+216601	I've been wanting this!
+216602	In Spanish: Never learn... Always bitchin' 'bout somethin'...
+216603	Swing! Swing! C'mon!
+216604	In Spanish: This shit left to have sex again?
+216605	I'll fucking find you!
+216606	'Ey, good to see you again!
+216607	Alright! Fuck!
+216608	In Spanish: Take an eye from each.
+216609	In Spanish: To the beast what the beast is due...
+216610	What yo' ass looking at?
+216611	You here for the delivery?
+216612	This shit's all boring...
+216613	La Bestia gonna get you...
+216614	In Spanish: Get me that bitch.
+216615	Someone out here...
+216616	I'll pull this trigger if you don't.
+216617	You wanna fuck with La Bestia?
+216618	In Spanish: 'Ey yeah, dickface? Think I'm cute? Huh?
+216619	You a pretty boy... you pretty! People like you, huh?
+216620	I need a real man who can handle all this!
+216621	In Spanish: Nobody can save you from the Seven...
+216622	In Spanish: Oye. What's your name? Your name?
+216623	Got the hook up right here.
+216624	In Spanish: What the hell, dude?
+216625	In Spanish: Fucker's been gone too long...
+216626	In Spanish: 'Ey, she's perfect...
+216627	Yeah. I see you.
+216628	Shame on you...
+216629	In Spanish: 'Ey, can't you see there's more?
+216630	See you soon maybe...
+216631	Invite them over!
+216632	Alright. I'll be sure to say hi next time I see you, cerote...
+216633	'Ey... if you want the junkyard... where's your junk?
+216634	You! Everywhere! You hear me?
+216635	Take your ass home.
+216636	In Spanish: What's up, dumbass?
+216637	In Spanish: Oy shit, motherfucker! Stop!
+216638	In Spanish: Oh, you fucked up...
+216639	Get out, bitch, let's go. I said let's go!
+216640	Nah. Go.
+216641	In Spanish: Bros. Someone rolling up, they strapped.
+216642	We'll finish this later, bitch!
+216643	In Spanish: Get your stupid asses here!
+216644	All of you. Now! Don't look at each other, look at me!
+216645	'Ey! You bitch...
+216646	Know whose block this is?
+216647	Ooh! Give it to me again!
+216648	Come in, c'mon. You was looking for us, right?
+216649	Step up, pussy!
+216650	In Spanish: See you later.
+216651	Yo, who the fuck is this narc?
+216652	'Ey, got your man in check, respect.
+216653	This what you want? Nah! This? Yeah, nah!
+216654	Go ahead! Go ahead! Go!
+216655	I'mma blast you right fucking here!
+216656	In Spanish: Check these kids...
+216657	More?
+216658	Fuck you doing all that for?
+216659	I'mma send you a video of your family...
+216660	Keep talking shit! Go ahead!
+216661	Yes? What.
+216662	I don't like you or this lil girl....
+216663	In Spanish: Who see him?
+216664	You ignoring me? Nah! Nah! Don't fuckin' do that!
+216665	Now! Now! Now!
+216666	Nah. Think again. Think about it.
+216667	Y'all know La Siete?
+216668	In Spanish: Talk! Speak!
+216669	In Spanish: You search there, we search here. Go!
+216670	No. Don't say fucking shit! Do it!
+216671	What you gonna do with that gun, huh?
+216672	In Spanish: Psh... not shit here...
+216673	'Ey! Know who I am, bitch?
+216674	Shoot. Now. Show us. Shoot!
+216675	In Spanish: This little shit's about to wake up the beast.
+216676	You not gonna go? You wanna stay? Fucking stay then!
+216677	In Spanish: I found 'em first.
+216678	Not like I fucking care...
+216679	I like this one. I like 'em, I like 'em, I like 'em.
+216680	Go get high! Go!
+216681	In Spanish: Fuckers, someone entered over here, what do we do...
+216682	Guess I'm too much, huh?
+216683	Leave, stay, whatever.
+216684	Yes! Go, go!
+216685	In Spanish: What the fuck are you waiting for? Do something.
+216686	Huh? 'Ey! 'Ey!
+216687	'Ey, wait... fuck is it?
+216688	In Spanish: Shut the fuck up, dumbass.
+216689	Nah! 'Ey! Get off me!
+216690	You talk to us like that... you talk to us like that?
+216691	Damn, you lowkey cute. Lowkey.
+216692	In Spanish: Yeah.
+216693	Look who's back!
+216694	Fucking find 'em!
+216695	In Spanish: You know this fucker?
+216696	In Spanish: Show up for the hood!
+216697	In Spanish: Yeah I know.
+216698	In Spanish: Move, you piece of shit!
+216699	You leaving?
+216700	'Ey, who trying to chop this bitch up with me?
+216701	In Spanish: 'Ey, let's go.
+216702	There's a lot we can do with you here...
+216703	In Spanish: What? Can't fucking hear?
+216704	In Spanish: Check this lil fucker out.
+216705	In Spanish: Okay! What?
+216706	You stay, they're gonna find you everywhere...
+216707	Let 'em fucking know.
+216708	Yeah, c'mon...
+216709	In Spanish: 'Ey! Got a visitor!
+216710	Fuck you doing here? Huh?
+216711	In Spanish: 'Ey, for sure.
+216712	Oh, you coming in? Let's talk!
+216713	Your girl fucking high, homie?
+216714	Fuck, they gone...
+216715	What's up? M7, motherfucker! What?
+216716	In Spanish: Dude... You got no game.
+216717	In Spanish: The beast wants to eat her!
+216718	Fuck got you tweakin'?
+216719	In Spanish: Look who it is...
+216720	I know your face... I know your face!
+216721	In Spanish: 'Ey! Gotta break in!
+216722	Ain't no one respect your bitch ass...
+216723	In Spanish: 'Ey, come through!
+216724	In Spanish: He ran off like a bitch...
+216725	Grow some nuts.
+216726	In Spanish: Son of a bitch
+216727	In Spanish: Start with the face.
+216728	In Spanish: Kill for the beast!
+216729	In Spanish: Fuck off me, motherfucker!
+216730	In Spanish: Goddamn it, they hit the dog.
+216731	Start praying in there...
+216732	In Spanish: This fucker's dead.
+216733	In Spanish: Here I go, dickface!
+216734	Mm! Yes! Fuck yes!
+216735	In Spanish: The beast is starving for blood!
+216736	In Spanish: Those dudes are not from here.
+216737	Pull that shit!
+216738	Take this shit first!
+216739	In Spanish: M7 all day, bitch!
+216740	Nah! Here!
+216741	You still trying to play? I'm trying to play...
+216742	In Spanish: Dumbass. You stupid?
+216743	Next time, I'll take your head.
+216744	In Spanish: What a loser...
+216745	M7 every day!
+216746	There a problem? Huh?
+216747	In Spanish: Would've been fun beating them up a little, no?
+216748	Now. Do it. Show me now. Show me!
+216749	They probably all scared of me...
+216750	I got the best prices.
+216751	In Spanish: Make them beg!
+216752	Hey... watch your back...
+216753	In Spanish: You not from here, huh, fucker?
+216754	In Spanish: You're done, dudes!
+216755	In Spanish: Loser has to clean that fucker we have in the back! Ha!
+216756	Lil pussy! Pussy! You! Pussy!
+216757	In Spanish: Here comes another one.
+216758	Heh. Okay! You enjoy your day...
+216759	In Spanish: Lock everything up!
+216760	Shit, nothing.
+216761	Y'all from outta town?
+216762	In Spanish: I like this guy...
+216763	Better chill out.
+216764	Okay. Okay...
+216765	In Spanish: Feed the beast blood, the beast will help you... Don't keep him starving.
+216766	In Spanish: Stay the fuck out of it, asshole.
+216767	This shit's gonna end up with your heart on the street.
+216768	You came at the right time!
+216769	In Spanish: What's going down? Tell me.
+216770	In Spanish: Don't let them escape.
+216771	Ooh finally!
+216772	In Spanish: Earn those tats! kill him!
+216773	Huh. You good?
+216774	You staying? You sure?
+216775	In Spanish: Dudes.
+216776	In Spanish: Fuck this... I'm too old for this shit.
+216777	In Spanish: 'Ey, dickface, fuck it, bet your whip if you're so confident.
+216778	In Spanish: Okay, let's give 'em their lesson.
+216779	In Spanish: Why you hanging out with this idiot, mami?
+216780	In Spanish: Let's hit it!
+216781	You think you can just slide through here, huh, niña?
+216782	I'mma clean you out too!
+216783	Lemme open you up!
+216784	In Spanish: 'Ey, don't see anybody.
+216785	In Spanish: Where are these little shits?
+216786	Fuck me up! C'mon!
+216787	I like that smell, your smell. I'll let you go this time.
+216788	You don't wanna play no more?
+216789	In Spanish: These fuckers play too much...
+216790	In Spanish: Kill!
+216791	In Spanish: What does it smell like?
+216792	You just gonna pussy out?
+216793	'Ey! Cheap-ass shot!
+216794	Try and kill us!
+216795	In Spanish: 'Ey! Here!
+216796	In Spanish: Are you guys blind? Look!
+216797	Shit's fucking stupid, I'm out...
+216798	Leave, go.
+216799	In Spanish: Lil bitch got away...
+216800	In Spanish: Protect me with your blood.
+216801	In Spanish: Who's that?
+216802	In Spanish: 'Ey, look.
+216803	Homie's fucking hungry!
+216804	We like you... you know that? You caught our eye, we like you...
+216805	'Ey, 'ey. This ain't your block!
+216806	You too fucking close...
+216807	We got the perfect spot for you if you wanna stay...
+216808	I want it!
+216809	We've been waiting for you!
+216810	You need to fucking go...
+216811	You stay, we do it right now!
+216812	We said what we said, fucker!
+216813	In Spanish: Stay on him!
+216814	In Spanish: Use your brain, little girl!
+216815	In Spanish: Go search, you too, motherfucker!
+216816	In Spanish: Move your feet!
+216817	How the fuck you even find us here?
+216818	Get off my ass, bitch.
+216819	You think we got time for this shit? Fuck off.
+216820	In Spanish: No way. It's the gringo again.
+216821	In Spanish: 'Ey, this bitch is back!
+216822	In Spanish: I'mma let you know if we good.
+216823	You don't wanna come outside?
+216824	Nah... fuck you!
+216825	In Spanish: I don't know you, dumbass.
+216826	'Ey, good shit...
+216827	That's why! Now walk!
+216828	Empty them pockets! Do it!
+216829	In Spanish: You going? Aw!
+216830	Nah! Nah! Nah!
+216831	In Spanish: Shit, couldn't catch them.
+216832	Quit stallin'! Fucking act!
+216833	Shut your man up.
+216834	He got no fucking balls...
+216835	In Spanish: Start praying! Pray!
+216836	In Spanish: You don't want?
+216837	In Spanish: Walk before the beast gets hungry!
+216838	In Spanish: Alright then...
+216839	In Spanish: 'Ey! Come look!
+216840	In Spanish: I want them alive!
+216841	Oy!
+216842	I'm fucking good.
+216843	In Spanish: Dudes, come with me!
+216844	I'll give you some later, cutie.
+216845	Look. Look where you are. You see where you are? Look!
+216846	Nah? What?
+216847	I'mma fit a whole kilo up his ass.
+216848	I'mma add your body to the rest!
+216849	This make sense?
+216850	You roll with them bikers?
+216851	Okay. You don't want it, you don't want it. Shame though.
+216852	Now! Choose!
+216853	In Spanish: Bro, bro, bro... Should've handled them right here...
+216854	In Spanish: Bros, here!
+216855	In Spanish: 'Ey, come over! A little shit's fucking around!
+216856	What's your beef with my homeboy?
+216857	In Spanish: Shut the fuck up already, fucking dog.

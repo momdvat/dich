@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0190 | 350 dong | id 64550-64899
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0190_ban_dich.tsv
+# --- nhom 0x654e891ac94f1663 ---
+64550	I don't know if you're not trying now, or just bad.
+64551	You call the cops?
+64552	Holy shit! They almost caught up to us back there.
+64553	~sl:1.35~Yeah...
+64554	That was crazy...
+64555	Sorry, dude!
+64556	Come on, I didn't do anything!
+64557	All that you got on, is uh, is that on purpose?
+64558	Make sure you get that checked out.
+64559	That's him asking nicely.
+64560	We got choppers coming in!
+64561	Look for the safe code, it's gotta be written down somewhere...
+64562	They're still comin'...
+64563	Oh, what's that?
+64564	I was just saying hi, but now I'm gonna take your shit.
+64565	Wow, no follow-through? Five outta ten.
+64566	Don't even try to arrest me on this bullshit!
+64567	Yup! I'm alive!
+64568	Everybody be cool! This is a robbery!
+64569	Ugh, take a shower!
+64570	You think I'm gonna talk to strangers around here?
+64571	And who told you to stop?
+64572	Ooh, that smells good.
+64573	Well, I'm waiting.
+64574	Nobody wants your fucking help, bro!
+64575	He knew what it was.
+64576	Gimme the code or die. It's up to you.
+64577	'Kay. Let's do this again sometime...
+64578	Yeah, if you wanna do it, do it. I'll wait.
+64579	Turns out... you can get used to this shit real quick.
+64580	Where the hell are your people?
+64581	Save it for your caregiver!
+64582	No, no, we're good we're good!
+64583	See you at home?
+64584	But I just wanted to get a photo with you guys? Show it to my mom.
+64585	'Bout damn time!
+64586	Could use some painkillers.
+64587	'Sup, hag?
+64588	Yeah, I'm calling it.
+64589	Boy, you are not it!
+64590	Oh, she was not about your gun.
+64591	It's cool, I was just holding it.
+64592	Gun! Look out!
+64593	Oh, I'm very down for that.
+64594	Can I say hi?
+64595	Yo, you blind? Fuckin' move!
+64596	Look at me, lady.
+64597	Uh-oh. Not into trash talk?
+64598	Just drive away.
+64599	It's gonna be a good night. I can feel it.
+64600	Move it, Jay, we need to get this thing.
+64601	Hey. We could get new clothes in there. Throw 'em off our trail.
+64602	Oh what now?
+64603	Hand me something before I kill somebody!
+64604	Go sell this. Don't get caught.
+64605	Okay... What're we driving?
+64606	Go on, you're done.
+64607	Aw, did I hurt your feelings pussy?
+64608	Alright, weirdo.
+64609	You don't like guns? It's cool, I only have it just in case.
+64610	Hey, hey, I'm just going the same way.
+64611	You didn't get the message? I can be direct.
+64612	They know us around here. We gotta change the way we look.
+64613	Gimme the fuckin' quad!
+64614	She'll be fine.
+64615	How are you that annoying this early in the day?
+64616	Yeah fuck you!
+64617	Nice try...
+64618	Wow, where'd you find that?
+64619	We going?
+64620	That burger looks so good.
+64621	Oh now you fuckin' show up?
+64622	Hey so... wanna go back to the apartment?
+64623	Girl, I... have no idea what to say.
+64624	So wassup? Anybody else?
+64625	Too fucking slow, guys.
+64626	Damn, Jay! You're all tatted up and shit. Woo!
+64627	And fuck off!
+64628	Holy fuck, move!
+64629	'Ey, enough, alright?
+64630	Cool outfit.
+64631	Watch and learn.
+64632	Comin in hot.
+64633	Girl, aren't you trying to get that bag?
+64634	Just chattin' up your boy?
+64635	Oof. Damn, girl.
+64636	Playing anything good in there?
+64637	I'll take some of that wine please
+64638	Let me guess, white rapper of the year?
+64639	Good. Go.
+64640	Maybe they'll adopt me.
+64641	You sure there's fish around here?
+64642	Easy, didn't mean to interrupt.
+64643	The hats. We should take them off.
+64644	Wait, bro, come back!
+64645	Shh, I'm ignoring you.
+64646	Hey, need some help!
+64647	Ugh... I still got my legs?
+64648	Nah, I don't wanna bet on it.
+64649	Was I talking to you?
+64650	Hey! Suck a dick!
+64651	Whoa, this place is sick!
+64652	Actually... fuck it.
+64653	Okay, you're getting way too good at this.
+64654	Ay, there you are, all good?
+64655	Ugh... that's shitty.
+64656	What you guys don't wanna hang out with me?
+64657	Oof. Tough spot.
+64658	Ooh, let's do it!
+64659	Ah well... I mean you gotta kill the cashier...
+64660	Okay, now don't fucking move.
+64661	Let's fuckin' go already!
+64662	I'm thinkin we need a lot of cash...
+64663	Of course I'm gonna talk shit.
+64664	And I don't mean you personally. Well actually, I do.
+64665	'Scuse me
+64666	Chill. This is crazy.
+64667	Police cruiser's done for!
+64668	Don't fuckin' play with me, people!
+64669	Yeah seems cool.
+64670	Sleep tight.
+64671	Love you too!
+64672	We gotta find a good coffee spot around here...
+64673	Okay, we needed that.
+64674	Shut up. Fuck you!
+64675	See? Aren't you glad I came back?
+64676	Fuckin' cops are here!
+64677	Code's gotta be somewhere!
+64678	You see this?
+64679	Okay, call me back.
+64680	Yeah. Sounds good.
+64681	You got a manager I can complain to?
+64682	This thing? Relax, it's not what it looks like.
+64683	Wait, did you actually get hurt?
+64684	C'mon. Everybody's doin it.
+64685	Don't slip, asshole.
+64686	What a story...
+64687	Jay, wait.
+64688	Don't fall in love with yourself, big shot.
+64689	Clown shoe wearing idiot.
+64690	You really live here?
+64691	Look at this hot mess.
+64692	This is cool...
+64693	Seriously, Jay, the ankle monitor.
+64694	So score check... you're losing, right?
+64695	Shoulda stayed outside.
+64696	We could make good money off this.
+64697	Holy shit. Jay...
+64698	They just ran us off dude...
+64699	You just giving the cops looking for this car some hints?
+64700	Come on....
+64701	your money, too! The fuck you think this is?
+64702	Ah shit! They clocked us!
+64703	Do me a favor? Shut the fuck up.
+64704	Ah I'm just cranky. Think I need a coffee.
+64705	Wait, that's the wrong way...
+64706	Hoo, it's hot.
+64707	Oh, she's a track star.
+64708	Aw, you gonna make a big fuckin' deal out of it?
+64709	Okay, dude, I'll leave her alone.
+64710	Just fuckin' drop it already!
+64711	Cool, go cry about it somewhere else.
+64712	You wanna say hi?
+64713	Well, it's ours now.
+64714	Okay you two brought the moves!
+64715	The drugs, Jay!
+64716	Okay, what are you guys doing?
+64717	Hey you don't like it, get a nicer house!
+64718	Yeah. We're not doin' this.
+64719	Okay, you didn't have to wear a bikini today.
+64720	Are you tryin' to talk shit?
+64721	Well, okay then...
+64722	Bunch of losers...
+64723	We should find something else to drive...
+64724	What, you wanna hang out?
+64725	You sure you should eat that?
+64726	You guys... Just... damn...
+64727	All of you get down. On the fuckin' ground!
+64728	Ah! Hey!
+64729	C'mon, grab what you can!
+64730	You're just mad 'cause I'm right.
+64731	Mm, c'mere.
+64732	Your dealer's not coming, yo...
+64733	Cool story. Really. Riveting.
+64734	Bro, you think he can't fucking handle it?
+64735	No, you're right you earned it!
+64736	Beat it. Go on.
+64737	Girl, that suit, are you about to fire me?
+64738	Okay... Hm...
+64739	You're gonna fix this, lady?
+64740	You're embarrassing yourself...
+64741	You! Get out, let's go!
+64742	What can I say, you- oh jeez.
+64743	Another bullet's fine by me!
+64744	You know they lick their asshole right?
+64745	This angle's not doin' you any favors.
+64746	Uh, duh... Let's go!
+64747	Girl we'd be too good together.
+64748	What if we just went home? Laid low.
+64749	Don't make this all about you.
+64750	Come on! You want a cop to see this?
+64751	Jason. The jewelry.
+64752	Nice day, huh?
+64753	Lookin' good, sis.
+64754	That's wassup!
+64755	Eww, dude...
+64756	You're drawing way too much attention. I think we should head for the club.
+64757	Look, I get it. Shit, I'd be screaming too.
+64758	Um... that's weird...
+64759	Quick, up there!
+64760	Look at you clowns!
+64761	Bro, I can smell that cheap cologne from here!
+64762	Warm day.
+64763	Nah, pretty sure he's dead.
+64764	Wanna take our ride back to the Y?
+64765	Okay seriously, what the fuck?
+64766	Great hotel, right?
+64767	Hey, I'll get back in there soon.
+64768	Better watch it, bitch. 'Cause I'm crazy too.
+64769	They'll have no idea...
+64770	Yup, start shit and bounce.
+64771	Just move over, idiot!
+64772	Get the fuck away from me.
+64773	Hey! You call the cops we got a- ugh, jeez...
+64774	Oh babe...
+64775	Are we ready, finally?
+64776	You get the fuckin message?
+64777	Ugh. Gotta sit in this shit...
+64778	Chill. You're gonna make me stupid too.
+64779	You got it, I'm out.
+64780	Guys, could you at least lay low till the rest of us had lunch, or something?
+64781	Whew, look at those rocks in your ears!
+64782	You okay? 'Cause I think you need to chill...
+64783	Shit, they got our ride...
+64784	My bad, I'm out!
+64785	Hey, so you weren't invited....
+64786	Oh I can't fuckin' wait.
+64787	'Kay! Go fuck yourselves!
+64788	Ooh, they not ready!
+64789	Uh-huh, have a beautiful day.
+64790	Aw thanks, babe.
+64791	Leaving you alone here.
+64792	Okay, what we got in here?
+64793	Shit I need some ammo.
+64794	Poor thing's stuck with you?
+64795	Ya oughta get some of this!
+64796	Watch out, she's about to pop.
+64797	Just hangin'.
+64798	Really? This is the getaway car?
+64799	Ice cream's always a good call.
+64800	What about the other building?
+64801	Man, they must be pissed right now.
+64802	I think maybe you just don't understand the joke?
+64803	Ooo, I'm gonna change and then let's go...
+64804	I musta missed it, my bad...
+64805	Hey, hey, we don't need to do tha- ugh...
+64806	Do I need to pick?
+64807	Ah. She's gone. Pour one out.
+64808	Comin through!
+64809	That suit's doing nothing for you.
+64810	Straight to the head...
+64811	Hold up, girl!
+64812	Did I fucking miss something?
+64813	Long as you're getting paid, it's work.
+64814	Ay! You almost took me out!
+64815	Hey, what's the issue?
+64816	What you fuckin' say?
+64817	What a waste of time.
+64818	You just gonna ignore me? You're going the wrong fuckin' way.
+64819	Put some ice on it.
+64820	Permission to come aboard?
+64821	Sure, he's all yours.
+64822	Yeah let's do it.
+64823	You know how stupid you look?
+64824	Wow. Quickest red flag in history, girl.
+64825	Just two, thanks. Can we do the whole thing?
+64826	Alright. What you got for me, babe?
+64827	What supplements is this guy on?
+64828	I'll see you soon, babe!
+64829	I can look wherever I want.
+64830	You hear me? We gotta turn around!
+64831	Mind your own business.
+64832	Now I'm gonna smash your ass!
+64833	Show me what's next, then!
+64834	Thanks, you can't afford it!
+64835	Okay, bus station.
+64836	You fight all his battles, honey?
+64837	You guys are doing good, I can tell.
+64838	Make me, bitch.
+64839	Okay, that's it when we get home you're getting an intervention...
+64840	Would you look at that, an asshole.
+64841	You guys know he'll kill you, right?
+64842	Oh, hey guys.
+64843	Where are we going? The stadium's that way.
+64844	There's always that one fucking idiot.
+64845	So hot... Oh my God, I'm dying...
+64846	Hoo. Think they're gone...
+64847	What are you a fucking librarian?
+64848	Yeah? And who the hell asked you?
+64849	Wait sorry I... I gotta go.
+64850	Get a cab.
+64851	Oh, well, we can try later.
+64852	Yeah well learn to drive a car!
+64853	Hey, maybe persuade the teller to give you the code...
+64854	Yeah this is the sensible move...
+64855	Get over yourself, okay.
+64856	What's good, papi?
+64857	See I would... Pero, you didn't say please.
+64858	Ooh, that was close.
+64859	I'm not going away...
+64860	Okay. Stand still for a sec...
+64861	Got enough to drink yet?
+64862	Oof, feelin' it now though.
+64863	Yo, we are killing it!
+64864	Yo, what the hell was that?
+64865	They definitely got our description. We could change some stuff?
+64866	Well shit sis I think you might actually die.
+64867	Oh, I think I just threw up a little, thanks!
+64868	'Sup, fucknugget?
+64869	Jay, take that ride and lose the cops!
+64870	Yo, I wanna see that VIP.
+64871	Hey, lady! Enjoying the weather?
+64872	Nice hat.
+64873	How you doing, boo.
+64874	Y'know, I was picturing a cute lil date to the antique store, not... whatever the fuck just happened.
+64875	Shit, shredded much?
+64876	Shoulda ran...
+64877	What a pair of losers...
+64878	Uh, no? We're good, lady.
+64879	That's fucking cool.
+64880	Hey. Let's get a move on.
+64881	Gonna ruin the party, babe!
+64882	Hi. I made some coffee.
+64883	Damn, it's fucked up...
+64884	Just get a new one, lady.
+64885	Hey it's a piece of shit but it goes...
+64886	Yeah, some wheels would be good.
+64887	Do not fucking touch me again.
+64888	You're in your own world, huh?
+64889	Look, can we start-
+64890	What's that? You want me to try again?
+64891	Jay, I can't see the TV.
+64892	Ay, welcome back!
+64893	Yeah. Wanted a change.
+64894	Mm. I like it here.
+64895	Fuckin' step on it!
+64896	Don't make us shoot somebody!
+64897	Shit! We can't give the cops this hard drive.
+64898	Oh they're not ready.
+64899	Just a little lit, y'know.

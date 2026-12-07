@@ -1,0 +1,228 @@
+# GTA6 VIET HOA | phan final_p0748 | 224 dong | id 428677-428900
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 224 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0748_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+428677	FLOOR 1~n~FLOOR 2~n~~n~~n~WINE AUTHENTICATOR RESUME~n~~n~~n~ITEMS:~n~- UNIFORMS~n~- BOOTS~n~- I.D.~n~~n~~n~PLAN~n~~n~(1) STARTER 1~n~(2) WINE | BOOM~n~(3) VAULT $ AMRAP~n~(4)~n~(5) EXIT CTG~n~~n~~n~VICE CITY AIRPORT~n~~n~LEVEL (2)~n~RESTROOMS~n~~n~LEVEL (1)~n~EMPLOYEE SECURITY~n~RESTROOMS~n~STAIRS~n~DEPARTURES~n~SECURITY CHECK~n~TERMINAL GATES~n~~n~VAULT~n~LOADING BAY~n~~n~~n~SECURITY TIMETABLE~n~S. SMITH 7.00 - 17.00~n~R. ANDREWS 9.00 - 18.00~n~T. WILLIAMS 17.00 - 00.00~n~B. ANDERS 00.00 - 7.15~n~~n~CENTRAL TERMINAL
+428678	~b~Tip:~b~ Press ~INPUT_COVER~ to find cover and safely take Zombix or Adrenaline.
+428679	Drink Protein Shake
+428680	Lucia Invited ~BLIP_STYLE_PARTNER_TOGETHER~
+428681	Batten Ilayda
+428682	Greater Amberjack
+428683	Rooster
+428684	Loungewear
+428685	@MariellaBellaBoo
+428686	North Vice Ave - G
+428687	SW 5th St
+428688	New World Oriole
+428689	@RealCatGirl
+428690	Retail
+428691	I'm still here. Sorry something really weird happened in there. I'll tell you later though.
+428692	LOB DUNKS EXCLUSIVE~n~~n~LOS SANTOS PANIC~n~~n~NIKKANDER ORLOV~n~~n~LOB DUNKS
+428693	[♪ music intensifies ♪]
+428694	@Monica_Kin
+428695	@jay_villar_40
+428696	Love you too man! You're a real one.
+428697	Spend money make money right?
+428698	Lake Leonida Lock Northwest
+428699	Maryam's House
+428700	Deadlift
+428701	Have Coffee with Lucia
+428702	Wagon
+428703	Found a lab in an apartment in Little Cuba. It's outta commission.
+428704	Ok, so, those medical bills were no joke. They wouldn't let us in without a payment guarantee so... had to empty your BuckMe. This fucking country man.
+428705	[beeping, door unlocks]
+428706	Pegassi Tempesta with a distinctive custom livery. Found outside a hotel in Tequesta Retreat.
+428707	~b~San4San~b~ hang out in the Parlor Apartments building and use it to stash cocaine.
+428708	- Secure CORRECT package on board~n~~n~- Fly to Bobcat Airfields — southwest~n~~n~- Find + take quad to bay on west side~n~~n~- Ring mom (if there is time)~n~~n~- Find + take boat west to UNDAUNTED yacht~n~~n~- Make trade, don't piss off --Mexicans-- Colombians~n~~n~- Check fuel (low priority)
+428709	Copy that
+428710	[gun drops]
+428711	You still have that jumpsuit? I kinda wanna see Jay in it. You'll like it, Jay. Really breathable.
+428712	House Repaired
+428713	MUTE
+428714	By Ted Ramos~n~~n~A member of the No Flushers group has managed to create an even bigger stink in Vice City's sewage system. The man was recently reported to be hiding out in sewers and heckling local defecators to not flush their toilets, claiming this would prevent the government from collecting their DNA in order to create an army of obedient clones.~n~~n~Other No Flushers have resorted to more drastic measures by draining mobile toilets. These so-called 'lid-nappings' or 'suction-abductions' have been confirmed by No Flushers as a pre-emptive measure to stop tech billionaire Andrew Node harvesting citizens' "brown gold". The group said it is now attempting to reunite mobile toilet users with their feces.
+428715	Goose Key Carcass
+428716	I don't think I needed to know all that. But thanks.
+428717	It better be a lot after all this. Let me know!
+428718	Stockyard FM
+428719	Hey... good news is that cop doesn't have that Infernus anymore. Bad news is neither do we.
+428720	Gellhorn Raceway - Keep it PG
+428721	Thank ya thank ya
+428722	Here are the addresses. Remember, the safes are in the back, I'll text the codes. If you need to make a bang, swing by the store – I have supplies in storage.
+428723	@MattyB_zzz
+428724	Waning Sands serial killer identified as local busybody
+428725	Originating in Britain, the border collie is still used today for sheep herding, and is a popular pet in Leonida. Noted for its exceptional agility, intelligence, and obedience.
+428726	Readers speculate smut writer Eloise Vermeulen might still be a virgin
+428727	Wyman suggested searching in Capri.
+428728	~COLOR_METER_FILL_VEHICLE_LOW~Under the Bridge failed ~BLIP_AMBIENT_ACTIVITY_BRIDGE_FLIGHT|COLOR_METER_FILL_VEHICLE_LOW~
+428729	[knocking on glass]
+428730	Applies a golden filter with a widescreen aspect ratio.~n~~n~~b~To unlock:~b~ Spend 4 hours holding hands.
+428731	Collect Brian's Rent
+428732	Low Casualties ~BLIP_EMOJI_TEMPERAMENT_POSITIVE~
+428733	Adventure Golf Desk Deli
+428734	Corner of Vineyard and Oleander
+428735	Vicki, Jason, Lucia
+428736	@FISSSSHTASH
+428737	LOB DUNKS~n~~n~NARCOS~n~VICE CITY~n~~n~BRYSON POWERS~n~VICE CITY NARCOS~n~PPG | 33.6~n~3P% | 40~n~BLK | 1.0~n~REB | 5.5~n~POSITION: PG~n~NUMBER: 22~n~~n~OFFICIAL PARTNERS OF LOB | PRIMO
+428738	Yeah. As long as we're consistent. These things take time.
+428739	This liquor store is a cover for an illegal cigar import operation.
+428740	MANATEES~n~VICE CITY~n~DOMINIC BRIZZOLATO~n~~n~VICE CITY MANATEES~n~TCK | 137~n~TFL | 49~n~FF | 9~n~SCK | 58~n~POSITION: DT~n~NUMBER: 54~n~OFFICIAL PARTNERS OF AFF | PRIMO
+428741	W. Thacker Manor
+428742	VICE CITY CLUB DE FÚTBOL~n~~n~CLUB OVERALL STATS~n~Wins | 58~n~Draws | 40~n~Lost | 12~n~Cups | 1~n~~n~OFFICIAL PARTNERS OF ASS | STAKS
+428743	Poolside bar at the Y Hotel serving beer, cocktails, and other drinks.
+428744	Lateral Pulldown
+428745	Highway
+428746	Give your vehicle a momentary speed boost.
+428747	Skunk Apeology 101
+428748	@dailywithbailey
+428749	@superdupercharlie
+428750	Your vehicle will be recovered and available again at your hangar soon.
+428751	~b~Tip:~b~ While flying a plane, hold ~INPUT_VEH_PLANE_YAW_LEFT~ or ~INPUT_VEH_PLANE_YAW_RIGHT~ to yaw left or right.
+428752	[mooing]
+428753	A common sight in coastal waters to the north and west, the Atlantic stingray is dwarfed by the region's other ray species. It defends itself with a serrated tail, but poses little threat to humans.
+428754	Ocean Sound Rd
+428755	Steal the Covgari Plate Chain
+428756	LTD Gas - Capri
+428757	Pay 'n' Spray - Ocean Beach
+428758	Dock Security Office
+428759	@trishapatty
+428760	@ReggieRaylon
+428761	Gator Plaza Parking
+428762	Amloco Railway
+428763	@heathertogether
+428764	When a smuggling run goes bad, Jason has to rescue Donnie from the Kingfishers in Pelican Valley. He returns to his house in the Keys where Lucia calls him and tells him she will be released early.
+428765	A large turkey commonly found in Leonida's forested areas and grassy lowlands. A gentle kill will preserve the quality of the carcass.
+428766	Video Memory Exceeded. The selected settings require more video memory than is available on your current graphics card. Please lower your settings.
+428767	[lighter clicks]
+428768	Largemouth Bass
+428769	Sold that shit ~BLIP_EMOJI_MONEY~~BLIP_EMOJI_MONEY~ wanna meet?
+428770	@V.C.StreetMeet
+428771	Move Box Bed
+428772	Immaginazione
+428773	[hissing]
+428774	Cal and Jason drive to Hamlet to recover a payment owed to Brian. It's in the trunk of an Imponte Phoenix at the police impound. Jason rescues the car, takes it to Pay 'n' Spray, and drops it at Brian's storage.
+428775	Payment went thru. Preciate it big time!
+428776	That's what I like to see. Heading over.
+428777	Home Grown Produce
+428778	Recover Jewelry
+428779	No Notifications
+428780	~BLIP_AMBIENT_BED~ Sleep & Recovery
+428781	Campaign Hat
+428782	Chicky's Tiki Bar
+428783	A maroon base card featuring Wokester, a villain from The Legends of Ratface.
+428784	Go to the ~o~pawn shop~s~
+428785	Fireman
+428786	[cars approaching]
+428787	CHAPTER XIII~n~LAMENT FOR LORETTA
+428788	Do This Often?
+428789	Dalton Island Club Champagne Bar
+428790	I get it. I do. It's just my son, he's young, real young, growing up fast. He doesn't really get the phone thing. I just wanna be able to drive up and see him, it will help keep me focused I swear.
+428791	Maibatsu Sanchez with a promotional DacityCoin livery, used in one of Papa Audacity's stunts.
+428792	You finally figured it out. Don't worry. I'm not the only clone you know.
+428793	ay!! pull up to Ocean Beach! LETS GET IT!!
+428794	Penthouse (Lower)
+428795	Surge pricing is on! Peak hours earn you more ~BLIP_EMOJI_CASH_BAG~
+428796	Peacock Bay Overpass
+428797	Already resprayed
+428798	Board ~o~~1~~s~'s vehicle
+428799	Identifiable by its black head and white cheeks, the Canada goose is a common sight in wetlands and other bodies of fresh water. Territorial and known to charge humans, hunters are advised to use restraint.
+428800	@gemma_travels
+428801	Train is currently boarding.
+428802	@OJO_Oficial
+428803	Buckin' Max
+428804	Study 20 different animal species.
+428805	@harddicks
+428806	No, I'm Not Ready
+428807	Tuff BMX, formerly owned by a wannabe stunt rider. Found by an abandoned pool in Hamlet.
+428808	'92 Willard Grouse
+428809	@FREE_EAGLE
+428810	Happens. If it don't turn up after a while, check the impound. Wouldn't be surprised if it ends up there at some point.
+428811	Foot Travel
+428812	Bro,~n~Bottle 3 baby! Dale! Maybe the air down here makes me a heavyweight.~n~Anyway. There has been a development in my situation of being trapped in a boat at the bottom of the ocean and running out of air, which is that water is coming through now too. So yeah. That's a thing.~n~By the way Ricardo I'm still pissed at you for convincing me that working at a gas station was better than becoming a fitness influencer or selling my jizz or dealing yeyo or whatever. Those were like way better in the short term.~n~YCP
+428813	Used for breaking into sealed crates. Can help you get a bigger take on certain robberies.
+428814	In / Out
+428815	Hurry up! This is going to be amazing!
+428816	@graceisspecial
+428817	Got it. So how's Mia?
+428818	Jason mentioned that ~b~Kolt & Associates~b~ deal drugs from this abandoned hotel.
+428819	Put on stored outfits in the loadout section of your trunk ~BLIP_STYLE_PERSONAL_VEHICLE~
+428820	Feeling like joining
+428821	17th Floor
+428822	Time in Combat
+428823	EWBFUB FB 3RB PIE9B QFRNOPN
+428824	Think I found a Kit car. Can you do anything with it?
+428825	If you don't know your Chateaux Hanneton Rosenburg from your Trifun, this helpful introduction is for you.~n~RICCARDO DEMETRIOV~n~Global Head Sommelier,~n~The Y Hotel Group~n~~n~A delicious how-to for beginner wine tasters eager to impress.~n~MICHELLE COUTEAU~n~Wine Critic,~n~Player Magazine
+428826	Yuma Taco
+428827	@TrishaDaQueenn
+428828	Bro you still coming? We gotta go pick up this pack.
+428829	Kyle, Jason, Lucia
+428830	Find Mamba GTs
+428831	With powerful jaws and needle-like teeth, the great barracuda is a predatory, silver-blue fish that hunts off the south coast of Leonida and deeper waters to the east.
+428832	Kyle sent a strange text. Head back to his farm and check in on him.
+428833	BuckMe Maintenance Fee
+428834	A bronze legacy card featuring Angel, winner of America's Next Top Hooker 2009.
+428835	@Exploring_JodyProctor
+428836	Typing...
+428837	Overcast
+428838	Yo, I saw that guy Billy from the mud club. He must think we've tightened up our riding coz he's offering us work. Sounds interesting, said we were down
+428839	1930~case_lower~s~case_end~ Vintage
+428840	Couple mins!
+428841	Wow. Thanks so much, Mr. Duval.
+428842	DTH Depot
+428843	[♪ tense music ends ♪]
+428844	Some ~b~Sanfos~b~ pulled up to this house.
+428845	Pfister Design
+428846	A purple base card featuring the Diddler, a villain from The Legends of Ratface.
+428847	Giorgio's Thrax
+428848	I'll be your spread
+428849	Vinnie's Garage
+428850	Manatees wide receiver targets team mascot
+428851	Gas & Recharges
+428852	Oceanside bar at the Fin & Farm restaurant serving beer, cocktails, and other drinks.
+428853	Vapid Marshall promoting Patriot Beer at Thrillbilly Mud Club.
+428854	@ViceDalePD
+428855	Sup guys, Yasmani wanted me to give you a text, let you know that you're good to use our drop off spots. Whenever you have something for us, just gimme a call wherever you are and I'll hook you up. We take an extra cut for that ofc. LMK if that works for you.
+428856	Tequesta Park In
+428857	stock
+428858	Show Concern
+428859	Not wearing
+428860	Howe Dairy Farm's Big Udder
+428861	Aurum Condos Champagne Bar
+428862	You've unlocked a new beard style for Jason available at any salon.
+428863	Tisha-Wocka Flea Market West
+428864	all thanks to u
+428865	Yasmani will only buy this watch in person. Take it to his smoke shop.
+428866	Schlott Construction West Vice-Dale County
+428867	Go here again.
+428868	Quit Mission
+428869	@SydBigtoel
+428870	One-off Maibatsu Sanchez specially modded for racing. Found by a residence at Wild Hog Point.
+428871	Investigate the back room.
+428872	Corner bodega selling snacks, drinks, and smokes.
+428873	Lucia invited you to go to the gym.
+428874	Pick up and deliver the ~o~entities (~1~/~2~)~s~ to the ~o~destination~s~
+428875	Yo I still can't believe them jits tried us. This the community center in Southside, if you over that way and feeling like returning the favor then that's where they at.
+428876	Dook mentioned there's some heavy weaponry moving through here.
+428877	Scuttlebutt Dr
+428878	Metro Trains
+428879	~BLIP_EMOJI_WAVE~ well hey there
+428880	Eastern Great Horned Owl
+428881	Container 241 - Washington Beach
+428882	Stunt Jump complete ~BLIP_AMBIENT_STUNT_JUMPS~
+428883	Hide Menu
+428884	A small hair salon offering quick trims and basic cuts.
+428885	~b~Tip:~b~ Cops may have details about your facial appearance ~BLIP_STYLE_HEAT_APPEARANCE~ after a crime. Change accessories to throw them off.
+428886	By Yasmin Delgado~n~~n~Statement necklaces, skinny jeans and boat shoes – we've all been there. It just felt like the right thing to wear at the time. But fashions move on and those clothes get forgotten in the attic. Or do they? There's something cooking at a very high heat in Vice City that might have you searching for that micro mini-skirt. Crack is back, baby, and it's vintage-euphoric and retro-addictive! From Southside to Stockyard, rock baggies are dropping across the city faster than the cops can scoop them up.~n~~n~Now, if the thought of getting hooked and believing coke bugs are crawling under your skin sounds like old news, then congratulations – these moreish nuggets of white sugar hold no power over you. However, for those liking the sound of a crack revival, the Leonida Health Organization is recommending safer alternatives, including cannabis and opium. But what if your loved ones don't get the message?~n~~n~Barbara Gelling from Capri has a cautionary tale about her daughter Brenda, 21. "I went to the 24/7 to pick up ingredients for Brenda's favorite, chicken parmigiana. But when I got back home, my little angel was pushing candy rocks up her behind because friends had told her that it was 'old school' and 'way cool'. I was like, 'Oh no, not crack again.' I confiscated the bag and told Brenda she was so grounded! No matter how much she screamed and squealed, she wasn't getting those rocks back. Besides, I had to have a little hit myself – you know, for old time's sake."
+428887	Dye Pack
+428888	Hey girl, new merch drop. Bad AF. That's how we doing it!!
+428889	Liberator
+428890	Paradigm Dr
+428891	You're working Sunday?
+428892	Wildcat
+428893	Red Tabby
+428894	Nearing balance limit
+428895	You can't enter Pegassi Residences while wanted. Come back when it's safe.
+428896	View Profile
+428897	Animated red heart breaking
+428898	Grey Matter
+428899	hey bro. I got a car question
+428900	I have a good feeling about this time.

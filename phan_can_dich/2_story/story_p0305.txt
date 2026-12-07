@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0305 | 350 dong | id 99091-99441
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0305_ban_dich.tsv
+# --- nhom 0xd0b6887915ae0696 ---
+99091	What are you talking abou- I don't even wanna know
+99092	To me. Quick.
+99093	And then I can grab whatever the hell we need at the house.
+99094	I'm fine. I just need a ride to the hospital.
+99095	~sl:0:3.15~Yeah, sketchy, right? He has some weird friends.~sl:0.51~Remember those guys in black on the boat?
+99096	Take this. Make sure it stays close to him.~n~~m~What, why? Why?
+99097	We're pinned in, push 'em back or put 'em down!
+99098	Real cool.
+99099	Alright, I gotcha, there you go. Just a little further, buddy.
+99100	Hands where we can see 'em.
+99101	Cafeteria... up ahead!
+99102	~sl:0:0.7~Jay!
+99103	Pretty sure they keep the lockers outside.
+99104	What? You don't' wanna do this?
+99105	Maybe we'll just take the evidence into custody.
+99106	I am so pleased you are doing this.~n~~m~Shh, Kat.
+99107	~sl:0:0.89~Excuse me.~sl:0.61:1.19~VCPD.~sl:0.41~Mind answering a few questions for us?
+99108	Lu, I can't... I can't keep... I can't keep going... you gotta get out of here.
+99109	Something the matter? The locker is on the second floor, you shouldn't miss it.
+99110	We have an officer down!
+99111	You need to take him to the hospital,
+99112	~sl:0:1.23~C'mon, up to the left.
+99113	Dumb move.
+99114	We doing this again?
+99115	The suspects are cooperating.
+99116	Dream job, huh?
+99117	That should buy us some time.
+99118	Stay close. Goddamn!
+99119	Need another seat, Lu!
+99120	The door! Get those guys, use the same gun!~n~~m~Police!
+99121	Move along, buddy.
+99122	I'm fuckin' worried about this guy.
+99123	Keep them boxed!
+99124	I'm not sure what you and your men
+99125	Just checking these people out.
+99126	Nah, he said we have to take it to some guys.
+99127	I am now.
+99128	Is this too risky?~n~~m~Any job we can get right now is a risk.
+99129	And if it isn't cops?
+99130	~sl:0:1.6~Yeah. Yeah, I get it, I mean...~sl:0.5:2.95~I didn't even really think, I just- I just had to get us out of there.~sl:1.64:1~Jay?~sl:4.95:0.9~'Kay...
+99131	It's a lot for one department to handle.
+99132	Aww, don't worry. I got your back.
+99133	Well, then you stay behind me and follow my lead.
+99134	~sl:0:1.65~Yeah, I'm fine, Jay.~sl:0.21:2.56~God, you're a mess. What are we gonna do?~sl:2.58:0.92~Mm-hmm.
+99135	Where you going? Ah, shit!
+99136	You heard him, move it.
+99137	Hey, is a Lucia Caminos working here today?
+99138	Look, I was just sightseeing with my girl.
+99139	Who else can we trust?
+99140	conducting a training exercise with the task force and noticed the deconflict,
+99141	~sl:0.63~~tone~ [yawns] ~tone~Hello?
+99142	What is your issue, man? Cleanse yourself and put an amethyst in your urethra!
+99143	Hey! Leave them! Come on!
+99144	Come on, let's get him in your car,
+99145	My girl here, she didn't even know
+99146	They push in here, you push 'em right out.
+99147	~sl:0:0.51~C'mon.~sl:0.75~Hands behind your back.
+99148	~sl:0:1.24~Fuck, ugh...
+99149	Watch my back.
+99150	You understand?
+99151	Hey, you on vacation?
+99152	~sl:0:3.82~Lu, Lu, do not take me to the hospital, you hear me?~sl:0.03~Godammit.
+99153	Lu, move your ass!
+99154	Sir, ma'am, please stop.
+99155	Look out, look out, other side!
+99156	Nothing is wrong. You'll be fine, and, uh, we'll be here.
+99157	Watch right!
+99158	Can't help you, man.
+99159	~sl:0:1.27~~tone~ [groans] ~tone~
+99160	Inside now!
+99161	You know what? This might hurt a little bit.
+99162	“Lockers available”... Think we take the ramp.
+99163	Bet on it. Don't look back.
+99164	So... are we good for this Mattia thing, or what?
+99165	 Ahh! Motherfucker!
+99166	They're fuckin' cop killers! Take 'em out!
+99167	Say it was a hunting accident.~n~~m~Why?
+99168	Officer down officer down!
+99169	Oh my God, it coulda been me!~n~~m~Cal! Stop.
+99170	Yo, clear the fuck out!
+99171	Don't be nervous, just don't be stupid.
+99172	Alright, think we're clear. Let's try this again. No fuck ups.
+99173	~sl:1.22~The girl cop, she had the key...
+99174	Okay. But we shouldn't leave them hanging for long.
+99175	~sl:0:2.01~You did what you had to do back there, okay?~sl:0.46:1.16~They shot at us.~sl:0.8~If you didn't do what you did, we'd both be dead, you get that, right?
+99176	I'll text Kat.
+99177	~sl:0:1.06~~tone~ [groans] ~tone~Ugh, bad enough.
+99178	Over here, c'mon!
+99179	Doing good work there.
+99180	Something the matter?
+99181	The suspects are yours.
+99182	Oh, Jay!
+99183	Move along, sir.
+99184	Look the fuck around you! Where you gonna go?
+99185	Come on! Fuck off!
+99186	Show me your fuckin' hands.
+99187	That's all the fuckin' exits.
+99188	You fucking-~n~~m~Shut up!
+99189	Hey, you want something?
+99190	Hey, say hello to Isabella for me.
+99191	Okay, let's do this.
+99192	So, what now, we just bring it back to them and we're done?
+99193	Yeah? Okay, hang on. I'll call Kat.
+99194	~sl:0:1~Are you okay?~sl:1.33:1.01~Lu,~sl:0.47~are you okay?
+99195	Babe wait! Stop!
+99196	Don't get ahead of yourself.
+99197	You from out of town?
+99198	They're expecting me and Kat, so you have to look like me and Kat. Put these on.
+99199	He's coming at us, on my left!
+99200	Oh, these motherfuckers trying to run on us!
+99201	Come on. Let's do it.
+99202	10-00. Officer down! Repeat Officer down!
+99203	Trash picking up trash.
+99204	There's too many! Come on!
+99205	and take him to the hospital, or he's going to die.
+99206	Okay, now let's go find that locker.
+99207	More cops on the way, Lu.
+99208	Well, this isn't your case, now back off.
+99209	I got you, c'mon!
+99210	What? Where you going?
+99211	What we doing, Jay?
+99212	Tell us who you're working for, or you are in a world of trouble, my friends.
+99213	Roadblock! You see it?
+99214	You and me, Lu. We got this.
+99215	Good work, Gronkowski.
+99216	You! You got a problem?
+99217	They following us?
+99218	Lucia? Is everything okay?
+99219	I gotta pick some things up from the house.
+99220	Look, I don't know who you're looking for, but it's not us.
+99221	~sl:0:1.19~This what you gotta do,~sl:1.08~you gotta get me to Cal, and he can get me to the hospital.
+99222	Just standing here, man.
+99223	Nothing, man.
+99224	Aww, fuck! My legs are giving out!
+99225	Hey, you two, just have a quick question for you.
+99226	We need a car... We need a fuckin' car.
+99227	The bag stays.
+99228	Don't worry, we'll explain everything.
+99229	I knew it.
+99230	~sl:0:2.46~C'mon, c'mon, we gotta get out of these cuffs.
+99231	Is he really that bad?
+99232	C'mon, Jay! We're getting out!
+99233	Hey, you guys good?
+99234	Fuck, I can't move!
+99235	Engaging suspects! I'm pushing in!
+99236	Méndez, we're, uh, trying to interview some suspects here?
+99237	You just killed
+99238	With me!
+99239	Surrender, now!
+99240	We gonna see you this weekend?
+99241	~sl:0:1~Did you see the bag?
+99242	It is. So long, Sergeant.
+99243	I got us out, right?
+99244	This is so fucked!~n~~m~Move!
+99245	On the ground, you fuck!
+99246	Tell us again.
+99247	Taking the suspects into custody.
+99248	That's it. You are under arrest!
+99249	Gun it, Lu! Get us to open water.
+99250	Male and female suspects. We've got men down! 10-32. Shoot to kill! Shoot to kill!
+99251	If you wanna get out of here, you're gonna tell us who sent you.
+99252	Yo, Rita. I'm clocking out! I'll go OT tomorrow, yeah?
+99253	No problem I got it!
+99254	Barely got any weight to it.
+99255	Shit, wait up...
+99256	Where you going, cop killer?
+99257	What's your fuckin' deal?
+99258	Mattia's car, it's gone! Bastard must have bailed!
+99259	Patrol units reporting to an active shooter at the Grassrivers Visitors Center.
+99260	No time for that bullshit, let's go!
+99261	~sl:0:3.32~Who's Gemma? Bro, you found a swamp chick?
+99262	Yeah, yeah, good.
+99263	are doing here, but this is my bust.
+99264	Hey, how was your day?
+99265	What? Uh, no, we're good.
+99266	I'm fading. I gotta patch this or I'm bleeding out.
+99267	End of the line, give it up, okay?
+99268	Hurry! Right here!
+99269	~sl:1.21~Fuck you, bro, she's not a swamp chick.
+99270	We're making a run... for the food truck. Let's go!
+99271	You know, keep an eye on it for you.
+99272	Keep your hands where we can see 'em.
+99273	They wouldn't keep the lockers inside.
+99274	Hey, this is a job, bro. Are you in or are you out?
+99275	Yeah, I was just, uh...
+99276	Lu, over here!
+99277	Jay! Motherfuckers!
+99278	Okay, great. I- well, do me a favor and pick me up some snacks,
+99279	You know what to do. Just play dumb, they got nothing.
+99280	Slow down! You splitting on me or what?
+99281	The fuck you looking at?
+99282	Hey, big guy, could we have a little chat?
+99283	Ugh, let's go!
+99284	W-w-what's all this about, guys?
+99285	He's almost here.~n~~m~What?
+99286	Fuckin' crazy.
+99287	There's too many! Gotta clear 'em out!
+99288	Whoa, easy. We're good.
+99289	We can't go back to the house! Cops are still on us!
+99290	Of course you are.
+99291	They're pushing to the Marina! Cut 'em off!
+99292	Okay, shit.
+99293	Alright. We'll see if Mattia could still use the help.
+99294	anything about it. Alright?
+99295	Okay, you're under arrest!
+99296	I'm done.
+99297	You got your orders, clean it up. Sixty seconds.
+99298	Marina? Okay.
+99299	Step it up! Let's move!
+99300	Relax, don't get jumpy.
+99301	Pat one of these cops for a gun, I'm going for the bag.
+99302	Dunno. Something's off.
+99303	Hey, look, guys...
+99304	Good, watch the kick on that!
+99305	This is not good! Not good!
+99306	Well, find her or fuck off.
+99307	Hands off your weapons.
+99308	Hold it right there!~n~~m~Shit, Jay!
+99309	~sl:0:1.44~I see it.~sl:0.64~Oh, fuck. Go, I'll cover you!
+99310	Orange is not your color.
+99311	Hey, mister, who are you?
+99312	Get lost, or I'm calling this in.
+99313	Mamma mia, bro, this place is fucking shit. You really need the cash.
+99314	~t~In Italian: Let's go. ~n~~m~Okay, okay.
+99315	The fuck you going? This way!
+99316	Keep getting those hours in!
+99317	You sure you've got all their weapons?
+99318	And maybe if we do a good job, they'll lend us a yacht,
+99319	Hey, yo, yeah, you check out the game?
+99320	Just, uh, keep close to me, okay?
+99321	Negative, dispatch. Task force present on scene. No backup required. I repeat; no backup required!
+99322	Now slowly, turn around.
+99323	Yeah! Agh...
+99324	Agh! I need a hand!
+99325	Think you can see the Rusty Anchor from here.
+99326	Fuck me, this is not how I envisioned my day going.
+99327	What's going wrong?
+99328	You know it's fucking over!
+99329	C'mon, man, back off, we're on vacation!
+99330	Damn, eyes up front, Lu. Coming in!
+99331	You tryin' to do this the hard way?
+99332	~sl:0:0.5~Hey!~sl:1.32~Hey! Stop it!
+99333	Stop the girl! Come on!
+99334	They're fine. Fine, right?
+99335	You almost out for the day?
+99336	Fuckin' out of control.
+99337	Sir, ma'am, stop where you are.
+99338	~sl:0:1.21~Yeah, I'm good.
+99339	Yeah, I'm coming!
+99340	Listen, why don't we take all of this shit down to the station?
+99341	Pushing in!
+99342	in case there's something you can do.
+99343	On the pier! On the pier!
+99344	You know what? Actually, fuck it. Set it up.
+99345	No, I think you're just stalling. You wanna do this, right?
+99346	Fuck! Ah!
+99347	You're gonna pay!
+99348	More cops dead ahead!
+99349	Here is the ticket. Walk in, get the bag, come back to the car.
+99350	Yeah, I don't think you can.
+99351	Just like we practiced! C'mon!
+99352	~sl:0:2.9~We're getting this bag and getting the fuck out.~sl:0.64:1.25~Whoever comes through those doors,~sl:0.02~they're not coming to arrest us, you understand?
+99353	We gotta talk to everybody?
+99354	Eat my ass...
+99355	Fuck. Lu!
+99356	He's bad, okay?~n~~m~It ain't good.
+99357	We sightseeing now?
+99358	Just looking for my girl.
+99359	Go Narcos.~n~~m~Always.
+99360	Ugh... Urgh...
+99361	You got nowhere else to be, what is this?
+99362	Come back! This way! This way!
+99363	C'mon! We're just on vacation.
+99364	Sorry, we got somewhere to be!
+99365	They're surrounding us, we gotta move!
+99366	What did I say? Move.
+99367	Almost there! Almost there!
+99368	Behind the pillar, right there!
+99369	~sl:0.74~There's a boat at the end of the pier. Right there.
+99370	Give me my fuckin' phone back! It's got the whole itinerary, asshole.
+99371	Shit, same as usual. So, are we good for this Mattia thing?
+99372	I don't know what this is.
+99373	We don't.
+99374	Punch it, Lu.
+99375	Help! Quick, give me a hand!
+99376	Are you tryin to blow this shit?!
+99377	Kat, get in the car.~n~~m~Hey, Kat.
+99378	That a problem?
+99379	Fuck! More coming in!
+99380	Yeah? Finally.
+99381	Jump, c'mon.
+99382	Cal!
+99383	Yeah. Jay, let's go.
+99384	Looking for coast guard.
+99385	Let's just get it done.
+99386	Slow down, that's enough running now.
+99387	Hold 'em back!
+99388	No response Sgt. Galecki. Possible 10-00. Engaging hostiles. Immediate backup requested.
+99389	Lu, c'mon! We're almost there.
+99390	I can look after myself.
+99391	Negative, repeat Negative on Galecki. Shots fired. Send backup.
+99392	Hey, c'mere...
+99393	~sl:0.58:4.27~I'm gonna pass out any second, I can feel it.~sl:0:2.74~Listen, this is what you gotta do:~sl:0.29~You need to get me to Cals.
+99394	They're gonna wall us in. We stop, we're dead.
+99395	Shit! Sh...
+99396	Marina, c'mon! We're close, we're close.
+99397	Play dumb. They got nothing.
+99398	It's secure enough.
+99399	Leave us to it, okay?
+99400	Officer down. Suspect had a weapon.~n~~m~Shit.
+99401	Second floor, at the end. Locker seventeen.~n~~m~Okay.
+99402	I got this one!
+99403	~sl:0:2.63~There's nothing illegal about picking up a bag for a friend.~sl:0.34~Just keep cool, we'll walk out of here.
+99404	Unless they're hiding behind one of those little Islands.
+99405	Okay, you got us.
+99406	Okay, let's take a walk.
+99407	Moving in! Watch my... Ah!
+99408	Hey, Castro.
+99409	Might as well take one that actually pays.
+99410	Is that what you want?
+99411	Quick! Reload!
+99412	I'm not prepared, okay? Mentally. Fuck.~n~~m~Cal.
+99413	Just a little further, buddy. Here we go.
+99414	Keep on it! Keep on it!
+99415	Wait, what cash?
+99416	~sl:0:0.59~C'mon.~sl:0.77~Hands behind your back.
+99417	Fuck those assholes.
+99418	You waiting for someone?
+99419	look, look, look. I-I-I got an idea, man.
+99420	~sl:0.43~Wish she hadn't said that.
+99421	I think we lost them.
+99422	He'll look cute in one of the little sailor suits.
+99423	Help get me up!
+99424	Oh yeah. It's something.
+99425	Yeah, sure, buddy. Let's go.
+99426	Okay, they'll be here tomorrow.
+99427	And I don't want you touching the bag. I'll take it out of the locker.
+99428	You gotta go home, get my cash, I got some cash saved up.
+99429	You know, you can never can be too careful.
+99430	We need a new car.
+99431	Lockers are back there, I think.
+99432	Yeah, I guess you're right.
+99433	We clear?
+99434	What the fuck is in this bag?
+99436	How many cops they got here?
+99437	Marino!~n~~m~Hey, yo!
+99438	God damn! 10-00, 10-00! Where's that back up?
+99439	~sl:0:2.29~Good luck. Now the whole thing's jinxed.
+99440	They're going for the boat! Take 'em out!
+99441	Give it a sec.

@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan story_p0400 | 350 dong | id 129108-129457
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0400_ban_dich.tsv
+# --- nhom 0xa3d1e38a23c7ea71 ---
+129108	Seriously, never seen 'em before, bro.
+129109	That's what you fuckin' get!
+129110	Big withdrawal today, huh?
+129111	That's it! Let's go!
+129112	That's right! That's fuckin' right!
+129113	Well, I don't need the fuckin' cops.
+129114	~sl:0.7:1.0~What the...
+129115	Yeah! That's how we do it round here! Good lookin' out!
+129116	Bro! You need to fuck off, okay?
+129117	Hmm, alright, but if you try anything funny...
+129118	Seriously? You're dumber than those guys, and they're fucking dead!
+129119	What the fuck? Thanks, yo! I guess!
+129120	That's the accomplice!
+129121	I know my rights!
+129122	Yeah... We got lucky, I thought they were going to kill us.
+129123	Cops? Yeah, I just shot two guys.
+129124	Oh shit, I've been here.
+129125	Let's go! Let's go! Let's go!
+129126	Come on. Take it.
+129127	Uh huh, uh-uh...
+129128	~t~In Spanish: We gotta do this today, damn it.
+129129	~sl:0.7~Oh shit, shit, shit, fuck!
+129130	Huh, what's going on there?
+129131	~t~In Spanish: Ay, we had a tail. Be on the lookout.
+129132	Fuckin' handle it!
+129133	~t~In Spanish: Yo, who the fuck is following us?
+129134	~t~In Spanish: Ahh, these fuckin' cops. Get to Saber, let's go!
+129135	Just 'cause the cops don't do shit!
+129136	I dunno, some fuckin' chick. Spanish lookin'.
+129137	Let me through.
+129138	Fuck you! You're lucky I didn't shoot your ass!
+129139	In Spanish: Bro, this motherfucker almost got us caught! Shoot to kill!
+129140	Have fun in jail, guys!
+129141	The fuck you doing up there? Get off!
+129142	So, uh... can we get that money back?
+129143	Nah. I'm gonna watch this shitshow.
+129144	Aww, not the car!
+129145	Hey, calm down, bro. I don't know those assholes.
+129146	Talk, or you'll be joining your buddies here!
+129147	Stop by any time, huh?
+129148	Gah! Move, move!
+129149	Oh yeah. Me and those morons go way back.
+129150	You think I'd roll with those idiots?
+129151	C'mon, let's go in! In. In, in, in!
+129152	Woohoo, shit! Alright!
+129153	I gotta call the cops. Stay or go, I don't care.
+129154	C'mon. Let's get out of here before the cops show up.
+129155	You picked the wrong one, motherfucker!
+129156	We better move before the cops come.
+129157	Ah! Godammit!
+129158	That's all of it, I swear. We good now, right?
+129159	Move, move! Please move!
+129160	Good lookin' out back there!
+129161	Yeah, c'mon, take a cut. Fair's fair.
+129162	Oh, uh-huh. I'm totally with those fuckin' morons.
+129163	Oh, c'mon! How else you gonna explain it? We was protected! The spirits got our back, bruh!
+129164	Check it out. Must be their spot.
+129165	Fuck off, bro! Serious!
+129166	That guy was about shoot both of you idiots.
+129167	~t~In Spanish: Bro, she's not that hot! Get in or I'll leave you!
+129168	Chill. Do your thing.
+129169	Ay! Ay! Motherfucker's trying to steal the car!
+129170	~t~In Spanish: Shit, hurry up! C'mon, bro!
+129171	Oh yeah. Here.
+129172	Hurry up, hurry up!
+129173	Hey... hey! Don't touch that!
+129174	~t~In Spanish: Yo, leave that fucker alone! Let's go!
+129175	We're leaving.
+129176	~t~In Spanish: Fuck, it's the cops! Get to the boatyard! C'mon!
+129177	Yeah, hi, two guys just robbed my store.
+129178	The fuck, “protected”? Can you shut up with this shit already? One trip to Grayson and you get fuckin' brain damaged with this shit.
+129179	~t~In Spanish: Ay! Fuck, who's this?
+129180	Hey! Hey! You can't just-! Shit, I'm calling the cops!
+129181	Dude, I dunno what the fuck is goin' on. Really.
+129182	Yo, let's go! Oh shit, shit, shit, fuck!
+129183	~t~In Spanish: Dude, ditch these cops. We gotta get to the spot.
+129184	~t~In Spanish: People! We gotta go!
+129185	Argh! What the hell is wrong with you?
+129186	Ay! We're in the middle of something here, back up.
+129187	~t~In Spanish: No, no, leave him and let's run! The cops are about to be here!
+129188	Guess I'll think twice before I rob your place, huh?
+129189	C'mon, drive!
+129190	~sl:0:2.03~Know what? I'll take your cut, too.~sl:0.54~Or you could try running again...
+129191	Self-defense, right?
+129192	If I was robbing you, that would have gone a lot smoother.
+129193	Dude, bro, are you doin'? Get up, c'mon let's go, man!
+129194	In Spanish: It's the cops! Get to the center! Dale, dale!
+129195	Hello, police?
+129196	You're one of em!
+129197	What the fuck? Get outta there!
+129198	Luis! Fuck! I'll drive!
+129199	Y'know, the cops are gonna thank me...
+129200	This fucking sucks, I was just about to rob you.
+129201	Hey, I mean, yeah, but... it worked out though, right? You, uh... you want some of this?
+129202	In, in, in!
+129203	It'll be easier if they think it was me.
+129204	I don't wanna hear your shit no more.
+129205	~t~In Spanish: Shit, stop fuckin' around! Hurry up!
+129206	You gonna fuck up the crime scene or whatever it is.
+129207	They're stopping up there. Look.
+129208	Hand over the rest.
+129209	Okay... that's cool... I guess...
+129210	Ay! That asshole killed Luis! Light 'em up!
+129211	What else you want?
+129212	Thanks, though.
+129213	I don't need no one vouching for me.
+129214	~t~In Spanish: Dude! Come on, we gotta go!
+129215	Hey, are you guys alright?
+129216	Yeah, well, I would, but their fuckin' accomplice got in the way.
+129217	That guy nearly shot you, you know that?
+129218	Alright, gimme your haul, assholes!
+129219	Shit... remind me not to rob your place...
+129220	No running this time.
+129221	Shit! Argh! Fuck!
+129222	I don't fuckin' know, just shoot this asshole, we gotta go!
+129223	Ay! How many times you gonna make me say it?
+129224	Okay, gimme that money... now!
+129225	Eli? Oh, holy shit... holy fuck, man!
+129226	Bitch, please. I wouldn't miss this shit for anything.
+129227	~t~In Spanish: Hey! Open! Fast, come on!
+129228	What, you don't want it?
+129229	Yeah, I'm not your biggest problem here, guys...
+129230	Pieces of shit...
+129231	You're gonna wanna go before the cops get here...
+129232	Oh, fuck you! I know what I saw!
+129233	Ah. Another satisfied customer.
+129234	Yeah... yeah... whatever you say. Just please don't kill me.
+129235	Floor it! Go!
+129236	I dunno, some fuckin' guy. He's white. Ugly. Dumb lookin'...
+129237	Yeah, well you better be on your way already.
+129238	Yeah you got paid! We done.
+129239	Yeah, well, I got my eye on you... asshole.
+129240	Oh shit! Look who it is!
+129241	Wai- oh fuck! Shit! Goddammit!
+129242	Hey, everyone okay in here?
+129243	Take a deep breath, buddy... never seen them in my life.
+129244	Look, look! You see these fuckin' assholes?
+129245	You follow us here?
+129246	Hey, we had it under control!
+129247	Hey, I see you! I fuckin' know what this is!
+129248	You're fuckin' with them, aren't you?
+129249	See you on Trial TV!
+129250	Wait, I know this spot.
+129251	Oh shit I think I hear the cops!
+129252	Here, you want a cut? Saving our asses back there.
+129253	Fuck yeah! Good shootin', good shit!
+129254	You're with those scumbags, aren't you? The getaway driver? That who you are?
+129255	What the hell's the matter with you!
+129256	Alright, I don't want any of you follo- Oye, stay the fuck down!
+129257	That's right. I got two more.
+129258	You gonna blast the witnesses too or what?
+129259	You wanna post this, huh? "Hero shoots degenerates", how about that?
+129260	What the-? You want some too, huh? You dumb fuck!
+129261	You wanna follow them? Could be worth it.
+129262	Thank God. I think I can only deal with getting robbed once in a day...
+129263	I've seen a raccoon rob a place better than you two.
+129264	The fuck? Leave us alone!
+129265	Let's go, c'mon, bro!
+129266	Oye! What are you doing, uh?
+129267	Ay, see? Now the cops are here.
+129268	Aww, shit! Shit! Keon? Fuck!
+129269	W-who you calling? You ain't calling the cops? Right?
+129270	Who cares? We gotta go!
+# --- nhom 0xcca0c00d7205cacd ---
+129271	I need meds or something...
+129272	I'm okay, I'm okay.
+129273	This is not personal, mami.
+129274	You're gonna fuck everything up!
+129275	In Spanish: Talk to me.
+129276	No talking, we gonna put something on and chill. For once.
+129277	In Spanish: It's one thing after the other...
+129278	'Ey, what's up, Mister Cocodrilo says hi.
+129279	Eh. Excuse me?
+129280	Eh, are you crazy?
+129281	What you waiting for? Move.
+129282	So fucking annoying.
+129283	Oye, take it easy.
+129284	In Spanish: Stop playing.
+129285	You trying to paint the car red?
+129286	I appreciate it.
+129287	In Spanish: Alright.
+129288	~sl:0:1.63~In Spanish: Goddamn it.~sl:0.45~Those stupid extension cords keep breaking.
+129289	They're coming for us...
+129290	Ammo please?
+129291	In Spanish: Leave us alone, damn it.
+129292	In Spanish: Damn, what the hell?
+129293	See? That's why you're team decoy.
+129294	In Spanish: Yo, move it. C'mon.
+129295	Yo, put that fuckin' phone away!
+129296	We got this, baby.
+129297	Shit's taking too long, that's a bad sign.
+129298	In Spanish: Damn it, stop honking.
+129299	Eh, where's uh... Know what? I never saw you.
+129300	Stay out of trouble.
+129301	Jason, what the fuck? Get back before somebody sees you.
+129302	You're dead, bitch!
+129303	Más rápido. Let's move.
+129304	Shit, they're wearing armor.
+129305	Hey, put that thing away. You don't need any distractions.
+129306	Yo, I need ammo.
+129307	I can do this all day. And you?
+129308	Oye, I told you to lay low.
+129309	In Spanish: Hey, lemme in, come on.
+129310	~sl:0:2.03~Had fun with your little “friend?”~sl:0.92:1.08~Those pictures?~sl:0.25~In Spanish: Killers.
+129311	Oye, do that on your free time, we're working here.
+129312	~sl:0:2.76~Okay now, no more bullshit.~sl:0.54~We do what we came here to do.
+129313	Cover me yeah?
+129314	Almost there. Almost there...
+129315	In Spanish: Damn it, why you kill him?
+129316	You're a bad influence.
+129317	Yo, stop playing.
+129318	Why, eh? Why?
+129319	Ay no...
+129320	Careful, they got armor.
+129321	'Ey, pull me back up.
+129322	In Spanish: Shit, what now, genius?
+129323	Mm liked that?
+129324	Out late, eh?
+129325	I see more!
+129326	'Ey, we're not done yet.
+129327	In Spanish: Damn, don't wanna see the other guy.
+129328	Oof, slow down, sailor.
+129329	In Spanish: Enough, stop with that!
+129330	Cover me while I reload!
+129331	Shit... they got me bad.
+129332	Lucia? Get back in here.
+129333	I'll be calling you later.
+129334	In Spanish: Jason, move! Damn it.
+129335	'Ey watch out!
+129336	So, does money buy happiness or what?
+129337	Let's not waste any more time. You still need to switch uniforms.
+129338	You trying to fuck everything up?
+129339	In Spanish: You're really annoying.
+129340	In Spanish: I said stop, didn't you hear?
+129341	You're worse than Lucia!
+129342	¿Policía? Nah, kid, good luck with that...
+129343	In Spanish: Shit, now I get why daddy left.
+129344	In Spanish: What, bitch?
+129345	Hey, you gotta be careful!
+129346	Hey, you think we could lose the cops? I don't wanna play with the coast guard right now.
+129347	You two are bad luck, for real.
+129348	How's life treating you?
+129349	In Spanish: I don't know about you, dude, but I'm in a hurry.
+129350	We look suspicious just stopped out here. Keep it moving.
+129351	Get back, come on.
+129352	Know what, I don't care...
+129353	Eh, focus on the driving bro.
+129354	Fuck! This is fucking crazy...
+129355	You gotta stop, seriously...
+129356	Eh! They stupid, these guys.
+129357	Come!
+129358	In Spanish: Yo. Turn it off. Don't be annoying.
+129359	In Spanish: So annoying.
+129360	Hey, pull yourself together!
+129361	No, no, no what you doing?
+129362	In Spanish: Shit what did I do?
+129363	In Spanish: Enjoy.
+129364	In Spanish: Shit, are you blind?
+129365	In Spanish: Shit, what was I- Ah!
+129366	Stop, this is serious.
+129367	In Spanish: Shit, is this fun for you?
+129368	Leave, don't make this a problem.
+129369	Shit, now this?
+129370	Gotta reload soon.
+129371	Don't fuck with me right now.
+129372	Put something on. You don't drive with music?
+129373	Get behind something.
+129374	Let's just listen to whatever's on the radio. Put your talking down to mute. Okay.
+129375	Fuck, now we got cops too.
+129376	Got some meds?
+129377	'Ey, stop stopping.
+129378	You are fucking nothing!
+129379	Oh, it's the delivery boy! Did the TSS give you five stars?
+129380	You're pissing me off, for real.
+129381	See ya, guys.
+129382	Pfft, yeah okay.
+129383	'Ey! I'm not done!
+129384	In Spanish: What are you up to, girl?
+129385	I'm busy, baby, busy!
+129386	In Spanish: This is not about speed, it is about endurance.
+129387	In Spanish: What the hell is that?
+129388	I'm cooking something, can't tell you yet.
+129389	I hate salt water.
+129390	I gotta... call my kid...
+129391	Oh fuck me.
+129392	In Spanish: Goddamn it, and now this...
+129393	C'mon, what you doing? Look where you're going!
+129394	C'mon, let's speed it up a little.
+129395	Eh, what's up, Mister Rampie?
+129396	Gimme a hand here!
+129397	God loves me.
+129398	Get rid of the fucking cops Jason! You're fucking up, mano.
+129399	It's over, I win...
+129400	Hey, be smarter than that, don't forget who needs who here. Get rid of 'em.
+129401	In Spanish: Shit, stop playing, get in the car.
+129402	Whoa, hey, hey!
+129403	Eh, good morning.
+129404	Working zooted, very professional.
+129405	In Spanish: Okay, okay....
+129406	Speed this up, mano. Look like you got a job to do.
+129407	Oye, chill, I don't work with psychos.
+129408	Eh, slow, slow, slow!
+129409	Nobody's saving you.
+129410	Wrong way! Wrong fuckin' way!
+129411	How you doing, sailor?
+129412	C'mon, you're gonna blow our cover you keep driving this way.
+129413	Doing better than I deserve.
+129414	Ay what the hell?
+129415	We're not cruising yet, man, c'mon, let's go!
+129416	Oh my God, you really fucked us now!
+129417	A drink please?
+129418	Think we should dock it here.
+129419	Uh-huh okay...
+129420	In Spanish: Damn, that little dog.
+129421	Goddamn it, we're sinking!
+129422	'Ey! Don't close your eyes.
+129423	These fucking cops...
+129424	Why you doing all this?
+129425	~sl:0:2.62~Baby, you gotta stop it with those fucking masks.~sl:0:2.17~It wasn't funny the first two hundred times.~sl:0~Fear? Don't know what that is.
+129426	In Spanish: Ugh shit!
+129427	Yo, over here! Help!
+129428	I'll pay you with a beer.
+129429	In Spanish: Shit, man. I'm showing you this thing and you wanna stick the cops up our asses? Come on, get it together.
+129430	Well, okay.
+129431	It's over, bitches.
+129432	Ugh fuck
+129433	In Spanish: Shit, Jason, really?
+129434	Oye, lemme focus.
+129435	In Spanish: Psycho, you hit someone!
+129436	In Spanish: Get your head in the game.
+129437	In Spanish: Damn... okay.
+129438	In Spanish: Whatever, girl.
+129439	'Ey, you look up Camila Fuentes... you should.
+129440	~sl:0:1.61~You're going the wrong way, Jason.~sl:0.28~You look like you don't know what you're doing.
+129441	Get that one.
+129442	In Spanish: Really, girl, again? Get back!
+129443	So professional...
+129444	Oye, I need discretion today.
+129445	In Spanish: Goddamn it. We're fucked.
+129446	Hm. You smell like trouble.
+129447	More, more!
+129448	It's fucking now or never!
+129449	Hey, these cops aren't just gonna go away, drop 'em.
+129450	See ya, man.
+129451	In Spanish: Damn, what is that?
+129452	Now we go harder!
+129453	Hm, so...
+129454	~sl:0:4.53~There's so much money out there, just waiting for me, I mean, for us.~sl:0.78~So much money.
+129455	Oh yeah, this is the vibe.
+129456	Uhm, as I was saying...
+129457	Careful out there.

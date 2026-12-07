@@ -1,0 +1,298 @@
+# GTA6 VIET HOA | phan story_p0531 | 289 dong | id 169067-169356
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 289 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0531_ban_dich.tsv
+# --- nhom 0xd738eb92127a9dfd ---
+169067	You reckon she hates them more than us?
+169068	Hey, can you hear that? I think someone else out there is having a good time...
+169069	Oh, you are on thin, thin ice.
+169070	Hear that, Chester? Linda wants to party!
+169071	She's only uptight because she wants to party...
+169072	C'mon, who cares?
+169073	Turn it down!
+169074	Urgh. Excuse me, you are- You are distracting me.
+169075	Why don't you go back to your room and err... freshen up?
+169076	I'll be generous and assume that was a joke.
+169077	Nah, we're still winning...
+169078	If you want to file a report, the cards are over there...
+169079	Ol' lurkin' ass... coochie probly drier than a dinosaur bone. That's why she so uptight...
+169080	I know you walked in here looking like a two-dollar hooker, but this is not a cat house.
+169081	Okay, so the rule is no music, no fun. Got it.
+169082	Err no! No, no, no. You can't park that here! One vehicle per guest, you know the rules. And that is not your car.
+169083	Just remember, I could fill that room of yours by the end of the day... with a higher caliber of person, too.
+169084	Well they have to open that door sometime, and when they do... We'll be having words...
+169085	Lady, get a hobby.
+169086	Wait... It's not?
+169087	No, you can't do that. You can't be back here.
+169088	I like this song.
+# --- nhom 0xbc092a53e5d588f6 ---
+169089	Well, first time for everything! My guy is going to send you the key cloner now.
+169090	Huh. In this town? Gonna be like a kid in a candy store...
+169091	Wow. That was too easy.
+169092	So this Key cloner. It'll start basically any car?
+169093	Wow. That gives us... options.
+169094	Alright, so, I guess it has this special kinda tracker. Pings the cops. If they see us in it, they'll be on us.
+169095	Empty ass parking lot. Gotta be around here somewhere.
+169096	This place is empty. Shouldn't be hard to find.
+169097	Hell yeah. We should take a walk down the strip this weekend. Pick something you like.
+169098	The advanced tracker, not so easy.
+169099	Now we just have to stay clear of the cops.
+169100	Might be able to drive in. Or we could hop the fence.
+169101	I'm down...
+169102	Think we should grab it?
+169103	Fuck, they saw us.
+169104	So, this key cloner. It'll start, like, any car?
+169105	Oh, is that all?
+169106	Okay. So... how do you disable it?
+169107	It pings the cops, they put out an APB.
+169108	I think that Zorrusso Randy wants is around here.
+169109	Yeah. Maybe later.
+169110	Okay, and how do I disable it?
+169111	You wanna pick it up?
+169112	Just drive fast! Good luck.
+169113	Fuckin' cake.
+169114	Okay. And that'll start it?
+169115	You don't.
+169116	Not successfully...
+169117	Yep. Easy.
+169118	We could hop the fence. Shit, we could probably just drive in.
+169119	Okay... a Zorrusso...
+169120	Oh, is that it?
+169121	Yeah, let's just stay clear of the cops now.
+169122	Nice. And that's gonna start it?
+169123	Supposed to.
+169124	Pretty sure that Zorrusso Randy wants us to grab is around here.
+169125	So, apparently it has this special kinda tracker. Pings the cops. If they see us in it, they'll be on us.
+169126	Perfect! Now, this is keyless car. You never took one of these before, huh?
+169127	Hey. Gonna grab that Zorrusso.
+169128	Alright. Maybe later.
+169129	Uh, not successfully...
+169130	Alright... Zorrusso...
+# --- nhom 0x0adb7d9cb5e0fd08 ---
+169131	You're nothing, get that? Nothing!
+169132	PEACH! PEACH! PEACH! PEACH!
+169133	You can't take this from me!
+169134	You bitch! You're dead!
+169135	Stop running! Come back!
+169136	Oh I'm sorry, I don't know what came over me.
+169137	I'm stronger than you! And better than you!
+# --- nhom 0xb2170d305f1a15f6 ---
+169138	~sl:0:3.54~No, no, no, don't try to talk your way out of this, okay?~sl:0.1~You need to admit it, I want to hear you say it. You fucked up.
+169139	~sl:0:4.12~Your valet was wearing cologne? Now my car smells like a fucking valet.~sl:0.08~A valet is supposed to smell neutral! Not good, not bad. Neutral!
+169140	~sl:0.56:3.87~This is honestly pathetic. I'm only staying here for a weekend~sl:0.14~while my house is being fumigated, and you still managed to fuck it up.
+169141	~sl:0.87~Now I gotta get my car fumigated to clear out the fucking valet smell!
+169142	No, no, no! A free fucking room service isn't even close to enough.
+169143	~sl:0:3.17~No, what's going to happen is you're going to fire the valet,~sl:0.1~and you're gonna send me a video of you doing it, and
+169144	~sl:0:4.75~I'm gonna watch it on repeat to drown out the sound of the fucking AC,~sl:0.1~so I can sleep at night! Okay?
+169145	That, or I sue this shithole. It's up to you. Have a nice day.
+# --- nhom 0x66de5863bf39a053 ---
+169146	Hey, no, what? What are you talking about?
+169147	Like in Spanish?
+169148	Nah man, this wasn't even here when I went inside.
+169149	I don't even know what the fuck they did to it, but goddamn, it took my shoulder out. Boom!
+169150	I mean shit, look how much you brought in today.
+169151	Boy.... Just stick to the fucking carwash, man.
+169152	Yeah... I guess...
+169153	In the flesh! Lap of honor, baby!
+169154	Maybe it means “Big man”.
+169155	Your time'll come, brother. You wait and see.
+169156	What? What dots?
+169157	So they're like... Like...
+169158	Damn, not bad! Those retired K9s sure bring in the donations!
+169159	Yup. Out in two.
+169160	Yeah. I dunno... We should be selling to real fucking Americans, I swear to God.
+169161	Think about it. We sell 'em crank... and then we tip off our friends in blue...
+169162	Alright. They take care of you in there?
+169163	All about that wholesale, brother.
+169164	Shut the fuck up. You tell me why we're doing business with those freaks. Go on. You so clued up you make it make sense.
+169165	Shit, if you say so. How long did you get again?
+169166	Aww hell yeah. I was an honorary CO baby. They had me watching the cameras and everything.
+169167	Yeah... Shit, man, get me off the bench, get me in here, I'm ready, I done enough charity rides.
+169168	you get your photo ops straight, you leave this shit to the rest of us.
+169169	~sl:0:1.41~Hey brother, they will.~sl:0.26:3.38~Just, you know, what with you being fresh out and all.~sl:0.95:1.98~But you're a good face to put on things.~sl:0.05~You're a fuckin' martyr, brother. Political prisoner!
+169170	That's what I like to hear, at least they know what's up. Good to be out though?
+169171	Yeah... Shit man, get me off the bench, get me in here, I'm ready, I done enough charity rides.
+169172	Nah I'm serious, man. Do the carwash, do the charity rides, escort them girlies to the courthouse,
+169173	You're on the T-shirts – fuckin... federal court coming after real Americans, letting the fuckin junkies and criminals run the streets.
+169174	Oh hell yeah, brother. And look at you, y'all been busy out here! We selling to those K&A boys over in Gellhorn now? Y'all went ahead and got busy.
+169175	Down in Hamlet?
+169176	Ten years, baby.
+169177	From the factory... It's like... fuckin'... smores or something. Ya know? Like... graham crackers.
+169178	Yeah. He was pointing at me smiling like “Big man. Big man. Serote. Big man.”
+169179	Mmm, that smell! I missed that smell.
+169180	You're a fuckin martyr, brother! Political prisoner! You're on the T-shirts, fuckin'... federal court coming after real Americans,
+169181	Hey brother, they will. Just, you know, what with you being fresh out and all. You're a good face to put on things.
+169182	Hell yeah, we missed you brother. Beers in the fridge.
+169183	Shit, yeah, wait how long did you get again?
+169184	Damn... This place is huge.
+169185	Smells like freedom, brother.
+169186	then they get picked up and sent back to wherever the fuck they're from, and we get our shit back after it disappears from the evidence locker...
+169187	Oh shit, I forgot you ain't seen it before.
+169188	What smell?
+169189	Huh. I don't even smell it no more.
+169190	Real Americans? Brother... C'mon, connect the dots, man, how long you had that vest?
+169191	letting the fuckin junkies and criminals run the streets. I mean shit, look how much you brought in today.
+169192	Yeah, now he's thinking...
+169193	Hm. That M7 dude called me it.
+169194	Goddamn, yeah...
+169195	I said I'd deliver! Right? Right?
+169196	Hey, you seen that new shotgun? Tommy brought it in.
+169197	Oh hell yeah, brother. And look at you, y'all been busy out here! This place is tweaker fuckin' heaven! Y'all crankin' that crank, baby!
+169198	Payin' us to deport 'em. That's about it, serote.
+169199	Man... S'good to see this place again.
+169200	Good to see you, brother.
+169201	Yo... You know what “serote” means?
+# --- nhom 0x6b1f19b2fb85c9a3 ---
+169202	Yeah, we, uh... got another call. Really important.
+169203	Oh, yeah. They probably fed him around oh-seven-hundred hours.
+169204	Door's open, throw him in!
+169205	Fuck it, just punch him!
+169206	little CBD, too. Prevents hyperlocomotion.
+169207	Foot on the gas, abuela! Move!
+169208	Nah, I'm good, bro.
+169209	That's it, they're pullin' the plug. Rocco's gone.
+169210	with all the barking and the crying!
+169211	Got something you wanna do first?
+169212	And how're we gonna do that?
+169213	Getting loud down there, L. Talk to me.
+169214	Guess we should go talk to him.
+169215	Dude. Seriously, he understands.
+169216	He's been workin' all day. Should be out in a few seconds.
+169217	I got 'em, he's down!
+169218	~sl:0:2.16~Hoo-yah. Now find an elevator.~sl:0.24~They just started searching the top deck.
+169219	Bullshit. We didn't get a call.
+169220	Top deck! Elevator! Go!
+169221	C'mon, you little badass! Yes, you can!
+169222	I need you in an elevator, now!
+169223	Some Dumminition in there, too, just in case you can't get close.
+169224	~sl:0:1.91~Coast guard better call it off soon.~sl:0.19~This food's been sitting out here all morning.
+169225	Yeah, I don't think there's a rush.
+169226	Show 'em girls can play the game, baby! Huck it!
+169227	~sl:0.57~~tone~ [sigh] ~tone~Fuckin' dog.
+169229	Snatch and grab! Snatch and grab!
+169230	We need to get everything ready before I lose my mind.
+169231	Search, so we can go to the fuckin' bar.
+169232	Lucia goes onboard, PUCs the HVT, Jason and I are on extraction.
+169233	But then it hit me.~tone~ [laughs] ~tone~
+169234	Huh, huh?
+169235	He's still up top! Move, move, move!
+169236	Disengage. It's over. They're done. Doggie go home.
+169237	Maybe he lost his touch.
+169238	We are so close now, just need a few more things, okay?
+169239	 Few seconds out, L.
+169240	Stop her! She's got Rocco!
+169241	We're not buggin' out without that dog!
+169242	You think it's a false flag?
+169243	Just PUC 'em and get out of there.
+169244	Split 'em open, L. We're almost there!
+169245	Yeah. Where is it, dumbass?
+169246	Rocco. Huh?
+169247	~sl:0:2.22~Copy, get him to exfil. Back of the ship.~sl:0.32~We're swingin' around now.
+169248	Goddammit, L. Find the fuckin' dog!
+169249	Too short, too crowded. So...
+169250	and his average employment is a no-go for a clean snatch and grab.
+169251	~sl:0:1.8~Only a matter of time before they realize~sl:0.03~there's nothing to find up there.
+169252	~sl:0.59~My route too slow for you, big tits?
+169253	Get your ass in here, L!
+169254	~sl:0:1.47~What? Nothing?~sl:0.38~Isn't that dog supposed to be Leif Åland at this shit?
+169255	We got about fifty rib-eyes sweatin' in that warehouse.
+169256	Okay.~n~~m~Yeah, sounds good.
+169257	Shit, is he dead?
+169258	Boom! We got a window.
+169259	~sl:0.27:1.39~Guess your aunt loves blow.
+169260	Talk soon, arrivederci.
+169261	Okay. I got him.
+169262	You, stop. How'd you get up here?
+169263	Okay. I'm on the top deck.
+169264	Right... but it's a cruise ship, Vinny. How am I supposed to find him?
+169265	Helo's en route, L.
+169266	Where is it, Rocco? Where is it?
+169267	You find 'em? Looks like they're still up there.
+169268	Squash the hormones, mamacita. Worrying wastes energy.
+169269	Easy, buddy. You're okay, I got you.
+169270	You board yet? What's taking so long?
+169271	Hey, there's a chopper. Should I just fly up there?
+169272	I don't like it, not how I roll. And I'll keep it a buck with you.
+169273	Then Gigi brought me up to speed on this new situation.
+169274	I've been tracking his dispatch calls
+169275	Do it, L. Just put him to sleep!
+169276	Nothin', man. Been four fuckin' hours.
+169277	So? It's just a bunch of chips and soda.
+169278	and now the coast guard's got Rocco sweeping that entire vessel.
+169279	Do you wanna scoop that out of the pool?
+169280	Near my office. I will join you soon.
+169281	I mean, I'd believe it if we actually found anything!
+169282	Pick it up, L. If they're up there, it means they're almost done.
+169283	Get on board, abuela. They'll leave if he doesn't find anything soon.
+169284	I had no fuckin' idea how to solve that problem.
+169285	Just shut up, Vinny! I'm working on it!
+169286	Hoo-yah! I'm throwin' you a goddamn quinceañera, L.
+169287	Back of the boat, now!
+169288	I made an anonymous phone call,
+169289	Guessin' that's you. You're not surprising anybody, now.
+169290	Gotta stay nimble.
+169291	Go meet Vinny in the upstairs lounge.
+169292	Ah, these slobs'll just think they got seasick.
+169293	Shoot it out and get your ass on that ship!
+169294	Let's go see what's up.
+169295	~sl:0:1.7~Just get on board and we'll take it from there.~sl:0.75~We'll go get the bird now.
+169296	Same position, upper deck. We're losin' minutes here, L.
+169297	Drop the dog, drop the dog!
+169298	~t~In Italian: This is it, my friends!
+169299	Going up!
+169300	You better be on that X!
+169301	Blades are turning, L, let's go!
+169302	Affirmative. Get him alone, then feed him the cookie.
+169303	I wanna see some high level violence down there, L!
+169304	~sl:0:1.35~Wasn't it all seniors?~sl:0.41~My aunt was just on that cruise, she's gotta be a hundred.
+169305	You wanna know what he wants?
+169306	Stop, don't touch him! That's a working canine!
+169307	Go! Move! Just find the fastest way on!
+169308	Then PUC 'em and get out of there!
+169309	I'm here, I'm up top!
+169310	Throw 'em over your shoulders and huck it!
+169311	~sl:0:1.3~You're not- Hey!~sl:0.87~There's a civilian onboard!
+169312	~sl:0:1.54~Copy that, L. Just breathe.~sl:0.3~Reset your baseline, reach the target.
+169313	What's going on, boy?
+169314	S'up, Vinny.
+169315	Should we go see what he wants?
+169316	What do you think? Should we go talk to him?
+169317	too old for that.
+169318	That's us comin' in! Get that dog on the X now!
+169319	PUC the target and get out of there!
+169320	No, Rocco! What did you do to him?
+169321	Dardan, take the fucking dog.~n~~m~It's gonna be okay, boy.
+169322	Gettin' hot down there, L. I need a sit rep. He knocked out?
+169323	Who was it?
+169324	Shit... Alright. Sweep the boat.
+169325	Get in here, we gotta go!
+169326	~sl:0:3.41~A concerned citizen that was just on board for an adventure cruise.~sl:0.18~Said it was a cocaine rager from port to port...
+169327	Come here, need to talk to you both.
+169328	Right. Too old for that.
+169329	Anyone sees you feed him, it's gonna be a bad day.
+169330	Sounds like their hackles are up.
+169331	Copy! PUC the dog and bug out!
+169332	~sl:0:1.38~I don't know what they expect,~sl:0.03~tellin' these people they can't bring booze on board.
+169333	Alright. For a one, uh, woman entry like this, I'd go for a silent run.
+169334	Vinny, I'm up top!
+169335	You're the best, bro. Thanks!
+169336	That girly Italian almost took me out.
+169337	Woo! None of us are dyin' today, baby! Run it out!
+169338	~sl:1.34:2.05~No? Alright.~sl:1.03~Well, I'm gonna take five.
+169339	Just find the target and deploy the cookie.
+169340	C'mere, need to talk to you both.
+169341	Okay. Got comms about a shooter at the port.
+169342	Once you got him, head to the back of the boat and we'll bring the helo in.
+169343	~sl:1.23~Gotta stay nimble... That girly Italian almost took me out.
+169344	Contingency plan! Knock him out.
+169345	Couple unknowns in there, but nothin' you can't work around, right?
+169346	Okay, I see him. It's Rocco, right?
+169347	If we got a dog overboard, we're fucked.
+169348	Welcome, to the famous pain in my ass!
+169349	And tie him up in the meat locker, far from the prosciutto.
+169350	And remember: if anybody sees you, it's them or you.
+169351	Get kinetic down there! Rocco's the only one we need alive!
+169352	Sorry, looks like I got the fun job.
+169353	You sure it'll work?
+169354	They're not gonna let their golden boy get shot. Move in, now!
+169355	~sl:1.38~I dunno, bud. Maybe we need a break? Been at it all day.
+169356	We're compromised, just use the dummunition!

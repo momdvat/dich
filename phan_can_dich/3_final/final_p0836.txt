@@ -1,0 +1,296 @@
+# GTA6 VIET HOA | phan final_p0836 | 288 dong | id 453318-453605
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 288 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0836_ban_dich.tsv
+# --- nhom 0x80ebd29309e2b81e ---
+453318	Keep quiet, pussy boy.
+453319	In Creole: All good.
+453320	You straight, homie?
+453321	If that's what you got on you, you not ready.
+453322	Yo, party favors here.
+453323	She scared....
+453324	Stay off that shit!
+453325	Yeah, you ain't need that anyway.
+453326	They still around. Keep looking.
+453327	Nigga!
+453328	Can't call it, homie.
+453329	Move now, before you can't.
+453330	Yo, I'm out!
+453331	Okay cool, c'mon.
+453332	Walk away yo.
+453333	You need to go somewhere else with all that.
+453334	She was trippin'.
+453335	They ain't built for this.
+453336	Yeah? You sure about that?
+453337	'Ey who the fuck are you? It's late, cuz...
+453338	Yo, you a little too close.
+453339	Try me and see where it gets you.
+453340	Bruh, don't even know where he at.
+453341	'Ey. I fuckin' stutter?
+453342	Last chance, fucker, walk away.
+453343	Field trip over y'all, go home.
+453344	Get the fuck outta here before you get hurt.
+453345	In Creole: Shut up already!
+453346	Fuck you just do?
+453347	Man, fuck outta here.
+453348	Damn, shawty thick, homie.
+453349	Yo, got a live situation.
+453350	Fuck is your problem, do we know you?
+453351	Keep quiet. Now leave.
+453352	Gotta clean up.
+453353	In Creole: These people were raised wrong.
+453354	In Creole: I see someone who has a gun!
+453355	Yo, what you see?
+453356	Yo, clear out!
+453357	A'ight what we doing?
+453358	Nah, keep it pushing.
+453359	Oh yeah, game time.
+453360	I'm not 'bout to play with you.
+453361	Go on with yo' weird ass.
+453362	You real confident for someone 'bout to get they ass whooped.
+453363	She back for more? Stupid broad.
+453364	Man, just end this already.
+453365	In Creole: Where the fuck they go?
+453366	Mind your damn business.
+453367	A'ight, you on joke time. Keep moving.
+453368	In Creole: What was that?
+453369	Think real hard about this, I'm telling you.
+453370	Smart choice, lil bitch.
+453371	In Creole: 'Ey, someone stole it!
+453372	Guess you ain't learned yet.
+453373	Stay here if you want, you getting fucked up.
+453374	All of y'all, out.
+453375	Yo, pull up, we handling this.
+453376	She lost as hell.
+453377	I smoke too much for this shit.
+453378	In Creole: I'm talking to you.
+453379	He shy?
+453380	Yo, this ain't for you.
+453381	Next time you making the news, can promise you that.
+453382	You wanna bet your life on all that?
+453383	In Creole: Got 'em! Here it is!
+453384	Y'all better keep walking.
+453385	Damn, she dipped!
+453386	Tsk... what they doin' here?
+453387	You just made a mistake, my G.
+453388	In Creole: Who are they?
+453389	Wrong address yo.
+453390	Try it again, bet you won't.
+453391	In Creole: Acting dumb!
+453392	In Creole: I see someone.
+453393	Pick up the damn pace.
+453394	Yo, you looking for the ice cream store or something?
+453395	In Creole: We're alive.
+453396	Move before I move you myself!
+453397	I got this, don't even trip.
+453398	Can't believe this motherfucker...
+453399	You tryin' to test me?
+453400	You bold as hell stepping in here.
+453401	Control your boy before I do.
+453402	If you don't get your weird ass away from me...
+453403	You high or just stupid?
+453404	You got a death wish coming back here.
+453405	Girl, you don't wanna be here.
+453406	If you don't get the fuck out my face I'mma have to learn you.
+453407	Oh... oh you done fucked up now!
+453408	Need heads over here, now.
+453409	We really just lost them?
+453410	I know you not following me, that wouldn't be smart.
+453411	In Creole: We got an issue.
+453412	Nah, they out here trippin'.
+453413	Yeah, eat that face, boy!
+453414	You wanna be bad don't you?
+453415	What, you getting cold feet?
+453416	What's up, you forget something?
+453417	This ain't your block. Walk.
+453418	In Creole: Yo, anyone see him?
+453419	They back here, move in!
+# --- nhom 0x26254136c34515b5 ---
+453420	Leonard Hoops
+453421	~1~ scored ~BLIP_AMBIENT_BASKETBALL_HOOPS~
+453422	You've maxed out your possible ~b~focus~b~ gains from playing basketball for now.
+453423	Hoop
+453424	To shoot, aim with ~INPUT_AIM~ and hold ~INPUT_ATTACK~ until the rings overlap, then release.
+453425	You've unlocked new clothing from ~b~Eris~b~ that is available in store or in your wardrobe ~BLIP_AMBIENT_WARDROBE~
+453426	~b~Lummox Hoops~b~ ~1~ / ~2~
+453427	Vice-Dale Hoops
+453428	~b~Mariana Hoops~b~ ~1~ / ~2~
+453429	~b~Leonard Hoops~b~ ~1~ / ~2~
+453430	Mariana Hoops
+453431	~b~Vice-Dale Hoops~b~ ~1~ / ~2~
+453432	To aim, press ~INPUT_AIM~ then press ~INPUT_ATTACK~ to choose the power and press again to shoot when the rings overlap.
+453433	Lummox Hoops
+453434	You've unlocked new basketball tattoo designs that are available at any parlor ~BLIP_STYLE_STORE_TATTOO~
+453435	Kelly Hoops
+453436	~b~Kelly Hoops~b~ ~1~ / ~2~
+453437	To aim, hold ~INPUT_AIM~ then press ~INPUT_ATTACK~ to choose the power and press again to shoot when the rings overlap.
+# --- nhom 0xebb312ac105784b3 ---
+453438	Large Bouquet ($10)
+453439	~BLIP_PICKER_MULTI~ Flowers
+453440	Small Roses ($20)
+453441	Upgrade to Roses ($25)
+453442	Small Bouquet ($5)
+453443	Decline Upgrade
+453444	Roses ($25)
+# --- nhom 0xb09b3abb3a0cbae7 ---
+453445	Crawl to the ~o~gun~s~
+453446	Jason abandoned the ambulance.
+453447	John Doe?
+453448	Jason recovers stamina faster when not aiming.
+453449	The ambulance couldn't be driven.
+453450	Jason abandoned the wheelchair.
+453451	Go to the ~o~second floor~s~
+453452	Jason is injured. Depleting stamina impacts his accuracy.
+453453	Lucia abandoned the ambulance.
+453454	Escape the hospital
+453455	Go to Jason's ~o~room~s~
+453456	ICU?
+453457	Visitors?
+# --- nhom 0x478d252bbbf4828a ---
+453458	Leave him alone! Oh my God, he's literally too weak to fight you, just stop!
+453459	You think you can just run away from me? You know I'm the VC speedwalking champion, right? I can walk faster than a fucking car.
+453460	I don't care what you do, I'm going. I'm out!
+453461	Whatever, man, I basically won! I'm gonna tell people I fucking won, and there's nothing you can do!
+453462	Okay...?
+453463	You're so fucking weird bro, you know that? I literally did nothing to you. My day is so fucking packed, and dealing with your bullshit was not on my calendar. Fuck, I'm gonna have to rearrange everything.
+453464	You're selfish! Selfish.
+453465	No. You will speak when I finish, and I'm not fucking done.
+453466	Oh my God. Oh my God. Manifesting works?
+453467	Go away! Oh my God, will you stop already?
+453468	No! I don't have to do this! Literally, I don't have to do any of this! I just can't!
+453469	Fuck it, hello? Officer? I'm literally in so much danger and I need help.
+453470	C'mon, can't we just use our words and just yell at each other like adults?
+453471	Hey, you good? You don't look good.
+453472	Please no! Please!
+453473	Oh, is she that crazy chick from Pester you were telling me about? No wonder she was so obsessed with you.
+453474	Oooh, yeah, you're one to talk. I'm in peak physical condition. I barely eat anything. My abs have abs. My farts smell like fucking whey protein. You look like a naked mole rat.
+453475	Ugh! Stop! You know you're not gonna win this, right? I always come out on top. Always. I've trained too damn long  not to. I got a gold medal in getting my own way!
+453476	Speak up or don't talk to me, okay?
+453477	Y'know, maybe your ass wouldn't sag like that if you went for a jog instead of hanging around and staring at people with the decency to be toned in public.
+453478	Say something. Say something. What was even the point, bro? What was the point of all this?
+453479	Hey, you fucking got this!
+453480	Touch me again and I'll scream.
+453481	We're leaving. We're gone. Don't stop us.
+453482	Tsk, if you're gonna try to follow us, good luck keeping up.
+453483	Do not do that. I have amazing reflexes. I did a Krav-Maga workshop you know. You're lucky I'm tired or I'd have you in a fucking headlock!
+453484	Okay, what are you even doing? You look fucking ridiculous, bro. I'd laugh if I didn't feel so sorry for you.
+453485	Nah, babe it's my turn. I can handle it.
+453486	Ugh. You know, you'd look so much better on camera if you just spent a minute of your time focusing on your own health. But you don't, do you? So, you look like shit.
+453487	I don't need your toxicity in my life, okay? I will not be poisoned by you.
+453488	That's right. I'mma leave you to fucking think about what I said. Fuck! I'm gonna miss yoga.
+453489	Keep that shit up and consider the cops, like, called! Okay?
+453490	Can you leave us alone? Like actually, damn!
+453491	Wait, what did you say? I'm serious, what did you say?
+453492	Ugh, whatever. I've had enough of your bad energy.
+453493	Fuck! I can't with you. I literally can't! As if I don't have enough fucking going on! Ugh!
+453494	No, I got this. I've been shadow-boxing my personal demons for years. This bitch has nothing on them.
+453495	So I gotta get back to the gym...
+453496	Oh my God, what if I died?
+453497	Could, but I won't.
+453498	Ugh... I'm gonna need like a gallon of beetroot juice to cleanse your weirdness from my body.
+453499	You're lucky we're on a fucking rest day!
+453500	Ow! Literally ow! You hurt me!
+453501	Look, I'm not... out of shape... I'm breathing like this... 'cause I want to.
+453502	Oh no you don't. No! Get back here! Get back here and let me yell at you!
+453503	Ugh, fine, I'm coming.
+453504	Yeah! How 'bout that, bro?
+453505	Hey! Only I get to touch him!
+453506	Why are you asking me?
+453507	Smile! Smile! God, you got some ugly teeth. Y'know, usually I tell people to smile more, but you? I think you should just keep that fucking mouth closed.
+453508	Leave me out of this. Just leave me out of this!
+453509	Ever heard of a squat, lady?
+453510	Get out of here! Get out of here!
+453511	Just... promise we can be done after this one?
+453512	No one has time for this shit!
+453513	T-that's right. That's right! I scared you shitless, huh? You learned your lesson, so I don't gotta shoot you! That's it!
+453514	Okay, can you not see I'm in a hurry?
+453515	Will you just not?
+453516	Okay... so you're back?
+453517	O....kay?
+453518	Okay, I don't wanna shoot you, you prolly don't wanna get shot. Right?
+453519	We're in a hurry, it's fine.
+453520	Have you hit your step goal yet? Yeah, me neither. Let's go. Fast.
+453521	Y'know what, I don't even wanna watch this. I'm just gonna have to imagine the look on your face when the cops take you down.
+453522	Yeah, okay, thanks.
+453523	Yeah, we've had enough of this. C'mon.
+453524	I can't take it anymore! What do you want with me?
+453525	Oh my God, literally what did he even do? Stop!
+453526	Why are you doing this? I will literally snap!
+453527	Ugh... okay?
+453528	Fine! You know I have like a thousand followers right? You don't have an ass this good and not rack up some fans. So say hi, 'cause they're all gonna see this.
+453529	Whatever. You're toxic. You're toxic. I need to go sweat your toxic shit out before it gets in my fucking membranes.
+453530	Maybe I should just let you tire yourself out then, hmm? You really wanna try? 'Cause I can go forever. I got the stamina of a fucking horse. Do you know how much coke a horse can do? A fucking lot.
+453531	Ugh, everyone is looking at me. And I bet they can tell I skipped my jog yesterday. Ugh, I'm so embarrassed, and it's all your fault.
+453532	Okay, you wanna talk, let's talk.
+453533	The fuck is all this? Oh my god. You think just because you look good, you're fooling anyone? You're not fucking fooling me, I'll tell you that much.
+453534	Tsk, I don't need this.
+453535	Ugh. I need a cigarette.
+453536	What? What? Don't be stupid.
+453537	Literally! Just go away! Leave us alone!
+453538	Nobody wants to see that! Ugh!
+453539	Ow, fuck! Okay, you literally assaulted me and I'm literally gonna call the cops.
+453540	Don't make me run! Fuck! I just did leg day! Leave me alone!
+453541	Okay, you wanna fight right? That's it, right?
+453542	Just stop, okay? I can literally feel your toxic energy in my skin.
+453543	Eek!
+453544	Don't. I mean it. Don't.
+453545	We're at capacity here, okay? So, you're gonna have to stay lonely.
+453546	Okay, that's my girl though. You do not get to talk to her like that.
+453547	Okay, just 'cause you look nice, it doesn't mean shit. If your attitude is trash, you're gonna be trash. No amount of makeup, or clothes, or money is ever gonna hide that.
+453548	Uh, uh huh... say it again, bro. I wanna hear it.
+453549	I'm done with you. I spent my whole life perfecting my body, perfecting my mind, and I'm not gonna let your sad flabby ass bring me down.
+453550	This isn't how it's gonna end, okay? I'm going home and you can't stop me.
+453551	I do Pilates twice a week, bitch!
+453552	Ugh... what was I even doing?
+453553	I could do this all day! I love cardio! I fucking love it! My lungs are fucking turbines! My heart is a fucking supercharger! My feet aren't great but they do the job.
+453554	I'm tired, okay?
+453555	Are you happy? You selfish pig?
+453556	Look at all these people. Ugh! There's gonna be so much traffic. And I'm already late! Fuck!
+453557	Lowkey, he's just jealous that you're with me.
+453558	Um, this is a private conversation.
+453559	You're not the only person in the world, you know. Like, important people? People like me? Don't have time for your fucking tantrums! Ugh.
+453560	Whatever. I don't time to deal with your shitty attitude, you fucking asshole!
+453561	You know alcohol is literally toxic, right? Your blood is swimming with toxins. Don't you dare get near me, I'm halfway through a cleanse.
+453562	Stop that! Stop that! You're throwing me off! Ugh, now I can't remember what I was doing. What if I was about to find the cure to cancer? You're literally giving people cancer.
+453563	Are you serious? Cut that shit out! You're lucky I'm so fucking busy, or I'd stop you myself!
+453564	What the... don't!
+453565	Uh, pretty sure I don't know you.
+453566	Are you serious? What if, I dunno, you let people live their lives?
+453567	Go away. Go away! Get out now!
+453568	Uh, thanks or whatever.
+453569	I can't believe you think you can just act like that. You selfish, selfish piece of shit.
+453570	What does it look like? Duh! Are you going to do something or not?
+453571	Tsk, yeah, okay, go ahead and keep thinking that.
+453572	Uh, oh my God, I'm literally just trying to live, okay?
+453573	Get down! Your fat ass is gonna dent the fucking hood!
+453574	Mami, you look so fire.
+453575	Okay, is that sweat or water, because either way, ew.
+453576	Okay... creepy much? Stop listening to us!
+453577	Lemme know your Snapmatic handle so I can tag you!
+453578	Okay, If that was your sorry attempt at flirting, it didn't work, bro. I'm gonna save you the embarrassment of rejection, and let you just walk away.
+453579	I'm out. Are you coming or what?
+453580	Yeah, you don't even know us, okay?
+453581	Do not interrupt me! Fuck! See? I forgot what I was saying!
+453582	Look, do you want something or...?
+453583	Pfft. You? No.
+453584	Okay, if you're not gonna take me seriously, I'm out. I mean it! I do!
+453585	Ugh! I'm done, okay! I'm leaving! I need to get my steps in anyway.
+453586	Y'know, good for you. Meditate on how I taught your sorry ass a lesson.
+453587	Whoa... Look, I'm just tryna live, alright? That's it.
+453588	Okay, seriously, just because you're lonely and fat and we're sexy and dating doesn't mean you can come for us like that. It's sad!
+453589	Okay, bye or whatever.
+453590	Fucking ew, like I'd ever.
+453591	Ugh. Fuck this!
+453592	Ugh, I can't fucking believe you. I cannot believe you. I had so much I wanted to do today. I was gonna run, I was gonna lift. And now, I'm so mad, I won't do any of it. Thanks a lot.
+453593	Oh my God, literally what did she even do? Stop!
+453594	I'll do it! Whatever, okay? I'll do it!
+453595	Hi? Hello?
+453596	Ow! Fucking ow! What if I get a bruise? I have to wear bikinis, you know! For work!
+453597	Okay No! Fuck no! I won't!
+453598	Uh... okay literally, who are you?
+453599	Fine. You want me? You got me. I fucking hate cardio anyway.
+453600	Literally, if you could just stop right now....
+453601	Are you serious? Oh my God, I don't wanna fucking see this shit. It's literally so bad for my mental health. Do you know what you're doing to me?
+453602	Bro, you got something to say, you say it to me, okay?
+453603	Literally can we not today?
+453604	Just... Just... Ugh! This ISN'T happening again, got it?
+453605	You just don't stop, do you? When will you learn? You know, the toxins in your body have really turned you into a giant human toxin, and we as a society need to detox you into the fucking ground!

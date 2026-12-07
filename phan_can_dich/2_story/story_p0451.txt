@@ -1,0 +1,229 @@
+# GTA6 VIET HOA | phan story_p0451 | 225 dong | id 144367-144591
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 225 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0451_ban_dich.tsv
+# --- nhom 0x0e53f518a7af56ec ---
+144367	~sl:0:2.09~Hey, you got a pretty good deal at the bank.~sl:0.28:0.94~I see you, mama.~sl:0.92:0.81~I see you.~sl:0.29:1.01~So, how 'bout this...~sl:0.19~from now on,
+144368	What's up, dude? Have something for the boss?
+144369	You ever thought about moving this place to, like, a nicer area?
+144370	Yeah, I'm down for that.
+144371	In Spanish: Alright, yes or no?
+144372	Shorefront Bank again, huh? You're really not a fan of those guys...
+144373	Uh-huh? You down? You got the finder's fee?
+144374	Sorry, you're out of reach. Get closer to a city and call back.
+144375	~sl:0:3.77~Okay, no problem. Check your texts, I sent you the location to a car.~sl:0~Just put everything in the trunk. Let me know when it's done.
+144376	Hey, you guys been working hard...
+144377	~t~In Spanish: What's up, Lu?
+144378	Hey. Up to you.
+144379	Yeah, but something happened to the usual spot near there, I'll send you another one. It's not super far.
+144380	Maybe. This gonna be more ATM work?
+144381	You'll get the address and everything else on your phone.
+144382	I might know where another security van is gonna be... That interest you?
+144383	Just restin' my eyes, you know?
+144384	~sl:0:1.63~That's what I like to hear.~sl:0:1.91~You heard of the Crowex Kaona?~sl:0:2.36~Twenty-four karat. One of a kind.~sl:0~Some guy just sold it.
+144385	So, what is it today?
+144386	In the storeroom. Help yourself.
+144387	Cool, okay.
+144388	Yeah, I dropped a pin.
+144389	You do business in Waning sands too?
+144390	I bet if these walls could talk they'd say some shit, right?
+144391	Hey, I got some time, if you got any ideas what I should do with it...
+144392	Who's not gonna love this?
+144393	Yep. Good luck with that.
+144394	Que pinga!
+144395	Really? Must be that blue cheese cartridge I tried earlier.
+144396	How do you know? You a Leo, too?
+144397	Papo, don't stress about it. Whatever falls into your pocket, I can move it. And I make it worth your while.
+144398	you bring that kind of thing to me, I'm giving you a better rate for the cash. Huh? Good?
+144399	Yeah, do you see my pin?
+144400	Sorry, actually, gotta get back to you on that.
+144401	Hey, hey. Have something for the boss?
+144402	Sure thing. Text me the address.
+144403	Oh, I'm a big fan of their money.
+144404	gotta be one of the dealers in the Decor District.
+144405	On it. I'll drop a pin for the spot.
+144406	~t~In Spanish: Hey, all good? Got something for Yasmani?
+144407	Yeah, for my sparkling conversation. Oh, and to see if you wanna invest in this little venture I'm setting up...
+144408	~sl:0:2.9~You're doing pretty good. I'm gonna have my guy Nico text you.~sl:0.07:1.27~You have stuff you wanna sell,~sl:0:2.7~he can pick it up from the garage, a lockup, whatever.~sl:0.24~For a cut, of course...
+144409	~sl:0:5.08~Ahh, mami... It's a world of opportunities out there, you gotta think big!~sl:0.26:3.13~People tell me stuff all the time, their delivery schedules,~sl:0~their cheater husband's passwords...
+144410	Yeah, I wanted to drop some stuff. I think there's a spot near here...
+144411	~t~~sl:0:2.75~In Spanish: Girl, don't stress about it.~sl:0:2.94~Whatever falls into your pocket, I can move it.~sl:0.17~And I make it worth your while.
+144412	~t~In Spanish: So bad.
+144413	So, you mentioned you might have something for us...
+144414	It's gonna be in the back, either a safe or a lockbox.
+144415	Hey, Lucia. You dropping some stuff off?
+144416	Rococo Rich, huh? You a frequent customer there?
+144417	Let me text you the details.
+144418	~sl:0:1.39~I'm good, mima.~sl:0:3.25~I heard about a couple of banks that a ready for a big withdrawal.~sl:0~But it'll cost you to hear about it, too.
+144419	Yep. Do you see my location?
+144420	~t~In Spanish: That way you don't have to be kicking doors like a crazy mare.
+144421	~sl:0:1.88~That's what I like to hear.~sl:0.11:2.24~You heard of the Crowex Vampire?~sl:0.23:2.4~Twenty-four karat. One of a kind.~sl:0.3:1.42~Some guy just sold it.~sl:0.08~In this town,
+144422	I'll get on it.
+144423	I do business everywhere... I just go by James up there. James Mani. They think I'm Jamaican.
+144424	Yeah, sure it does.
+144425	Lucia, you good? Got something for us?
+144426	~sl:0:1.69~Alright.~sl:0.09:3.78~Same as before... you can hit the van, but if you want the big bucks,~sl:0:2.91~you have to wait 'til it stops and use it to get into the vault.~sl:0.42~I'll text you.
+144427	~t~In Spanish: What's up, mima?
+144428	Oh. Pilates.
+144429	Everything's in the trunk...
+144430	~sl:0:4.03~Easy places. In and out. You find the safe, bing-bang-boom.~sl:0.04:1.19~And speaking of boom...~sl:0.28~If you need a little firepower, I always have some.
+144431	~t~In Spanish: You know. So I guess Turkey again.
+144432	Hey, I'm calling about that thing you mentioned...
+144433	I got business everywhere... I just go by James up there. James Mani. They think I'm Jamaican.
+144434	The Fuego necklace... thing of beauty...
+144435	In Spanish: Alright. Another time.
+144436	Good. I'll text you the details.
+144437	~t~In Spanish: Fuck... Mmgh... What?
+144438	~sl:0:3.56~Asere, I didn't come from Cuba to be nobody's slave.~sl:0.25:2.73~I'm my own boss, I work 24/7.~sl:0~So, if mami wants a Le Chien, mami get's a Le Chien,
+144439	Thank God they can't, or I'll be in jail with my uncle.
+144440	~t~In Spanish: How we doin'?
+144441	So, remember that job I said no to?
+144442	Hey, Yasmani, got anything you're looking to source?
+144443	Smells kinda funky in here today, bro...
+144444	Uh-huh. I dropped a pin.
+144445	This is what I like to see!
+144446	~t~In Spanish: Bro.
+144447	~sl:0:2.86~Anyway, guess what? Some dealer just bought it.~sl:0.13:4.35~It's right here in VC, some store in Rockridge.~sl:0.17~I don't know which exactly, but there's not too many, so...
+144448	Sorry, that one's out of action right now. I'll send you another one, it's just a little further out.
+144449	Cash? How about a trip to the right bank? I can hook you up, special offer...
+144450	All good. I have some stuff I need to move. Just shared my location.
+144451	~t~In Spanish: Hey, before I forget, there's a new batch of sticky bombs in the storage.
+144452	So, about that job from before...
+144453	~t~In Spanish: Okay, so?
+144454	You ever do business up in Waning sands?
+144455	~t~In Spanish: Not as long as “you know who” is in charge. But maybe one day.
+144456	Uh-huh, you still paying?
+144457	Yeah... I heard about a bank you should go visit. You know, if that's worth something to you?
+144458	Alright, If I hear something I'll call you.
+144459	Good job, anything else come by, I'll call you, okay?
+144460	Hey, Lucia. You want to drop some stuff?
+144461	Yeah, I wanted to drop some stuff. There's a spot near here, right?
+144462	~sl:0:2.9~Not much, just planning a vacation with the lady.~sl:0:1.68~She wants to fly in a hot air balloon,~sl:0:1.78~and I need to retouch my hair plugs.
+144463	Sup, my man.
+144464	Got it. We'll deal with the rest.
+144465	Their schedule should be worth something to you, uh?
+144466	~sl:0:3.81~Easy places. In and out. You find the safe, bing-bang-boom.~sl:0.1:2.74~And speaking of boom... If you need a little firepower,~sl:0~I always have stuff in the back.
+144467	~t~In Spanish: Shit, it's you. Let me snap out of it.
+144468	~sl:0:2.09~Hey, you got a pretty good deal at the bank.~sl:0.28:0.94~I see you, papo.~sl:0.92:0.81~I see you.~sl:0.29:1.01~So, how 'bout this...~sl:0.19~from now on,
+144469	and Papi is happy, you know what I mean?
+144470	Why don't you finish the one you already have?
+144471	In Spanish: Please.
+144472	Go to the spot I texted you, and put the stuff in the car trunk. Text me when it's done.
+144473	~sl:0:4.92~Bro. Not just any watch. New collection. Limited run.~sl:0.44:2.26~It's at Rococo Rich in Ocean Beach.~sl:0.51~We want it before they put it on display.
+144474	In Spanish: So, what's up?
+144475	~sl:0:3.53~Okay... So, Ambrosia. Shorefront Bank.~sl:0:2.25~They're holding a lot of cash right now...~sl:0~some kind of big payoff they're processing for Allied Sugar.
+144476	Hey, Yasmani, I'm looking to make some cash. You got any suggestions?
+144477	~sl:0:1.71~Tell me about it, bro.~sl:0:4.16~Fucking Flamingos, they buy the referee and still lose.~sl:0.06~Plus, that guy they found dismembered at the stadium. Crazy.
+144478	How can I refuse a special offer...
+144479	Nah, I can't go there. I don't want their cameras to catch me wearing something they “lost.”
+144480	Good. It's two branches of Shorefront Bank. Downtown and Ocean Beach.
+144481	Hey, Yasmani, what's up?
+144482	So, tell me about this work, then.
+144483	You know me so well...
+144484	~t~In Spanish: How is that?
+144485	What's up, papo?
+144486	~t~In Spanish: They're small branches. Anybody can go and can scare them.
+144487	You need sticky bombs? Check in the back.
+144488	And don't worry... I'll keep my mouth shut.
+144489	Uh-huh. You want it?
+144490	Lucia, have something for us?
+144491	Hey, Lucia, what's up?
+144492	~t~In Spanish: Jason, bro, don't be lazy. Damn.
+144493	I wanna try it. Maybe a Korean will come and be like, “Damn.”
+144494	~sl:0:2.77~And remember... you having trouble with the safes,~sl:0.03:2.81~I got some supplies in the back can help with that.~sl:0.17~Just... no naked flames back there, okay?
+144495	Actually... not right now.
+144496	Sorry, that one's out of action. I'll send you another, it's just a little further out.
+144497	Ahh, I know what that means... I heard the jewelry market is booming... If you got the cash to buy in...
+144498	Shit, I'm a little low on cash right now, I'll get back to you.
+144499	~sl:0:1.02~Good timing...~sl:0.14:4.84~I heard about a jewelry store with some very rare watches in the back...~sl:0.41~If it that's worth something to you?
+144500	Ugh, so strict.
+144501	So, I got some time right now... anything you recommend I do with it?
+144502	Are you interested?
+144503	It's the price for living in the best place in the world. What's better? Liberty City better?
+144504	~t~In Spanish: Just bring it, bro... Ah, and don't forget about... Yes, yes. It's for my girl. Okay.
+144505	So, you think you'd ever go back to Cuba?
+144506	I didn't think you'd remember...
+144507	Maybe. This gonna be more ATMs?
+144508	~sl:0:4.88~You know what? I heard about a couple of banks that are ready for a big withdrawal...~sl:0~But, hey, you gotta spend money to make money.
+144509	We want it before they put it on display. You'll get the address and everything else on your phone.
+144510	Good. Fleeca Bank. Ocean Beach. The safe is stacked right now.
+144511	Of course. Let's do it.
+144512	~t~In Spanish: Oof. Quality.
+144513	Ahh... so you two are serious now, huh? You ready to spend money to make money?
+144514	Well... I got another security van route... What's that worth to you?
+144515	~t~In Spanish: What.
+144516	Always something, huh, Yasmani...
+144517	Just head to the spot in my text. and put the stuff in the car trunk. Text me when it's done.
+144518	Hey, man, you got anything you need tracking down?
+144519	Everything's dead right now, honestly.
+144520	~sl:0:4.75~Hey, I came across something the other day, perfect for you.~sl:0.18~If you want to buy in, you let me know...
+144521	Sorry, my friend, one job at the time.
+144522	Hey, man. Need some cash. You got anything that could help with that?
+144523	Hey, Yasmani, how's business? Anything with my name on it?
+144524	I sent you the money.
+144525	Hey, Yasmani. I got some time to spare... you got anything you're working on?
+144526	Yeah... you good for the finder's fee?
+144527	Enough. I'm down.
+144528	Yeah. You probably know why I'm calling...
+144529	~t~In Spanish: 'Ay, I love you, papi!
+144530	Yeah. I dropped a pin.
+144531	You still got that job?
+144532	Sure, I'll buy into that.
+144533	Good to know. Text me the rest?
+144534	Hey, Yasmani, what's good?
+144535	Hey, you don't need to guess by now.
+144536	~sl:0:3.47~Good. I heard that one of the jewelry stores in the Decor District~sl:0:3.15~just bought the Crowex Sangre Dial watch.~sl:0.05~Unique. I'll text you everything you need.
+144537	Yeah, just double checking the location...
+144538	~sl:0:2.05~Nice, you got the diamond ring.
+144539	Hm. Not a whole lot, huh?
+144540	Eh, alright.
+144541	You know It.
+144542	~sl:0:5.08~Ahh, mami... It's a world of opportunities out there, you gotta think big!~sl:0.25:3.14~People tell me stuff all the time, their delivery schedules,~sl:0~their cheater husband's passwords...
+144543	~t~~sl:0:2.77~In Spanish: That's right, another for the collection.~sl:0.49:1.75~And not just any watch.~sl:0.07:2.53~New collection. Limited run.~sl:0.06~It's at Rococo Rich in Ocean Beach.
+144544	Hey. Got anything for me right now?
+144545	You know where to find me.
+144546	Hey, so where am I going again?
+144547	Hey, man. Just checking if you got anything cooking...
+144548	Yeah. I dropped a pin, let me know the spot.
+144549	Mmm. Rain check on that one?
+144550	Pretty...
+144551	~t~In Spanish: I'm dry mami, sorry.
+144552	Hey, Lucia, got something for us?
+144553	Still there, same fee.
+144554	~t~In Spanish: Glad to see you. Been a while.
+144555	Hi there. Let me guess what you're calling about...
+144556	Always. You like watches, right? For the right price, I can point you to something special...
+144557	Um, I dunno, they're small, so security's probably trash. Even a baby could do this.
+144558	Thinking about it. This more ATMs?
+144559	~sl:0:4.51~While you're here, I heard about an opportunity the other day, perfect for you.~sl:0.03~I can cut you in cheap, let me know...
+144560	Got it. I'll text you where to drop it.
+144561	Sure, you down?
+144562	Hey, what's new?
+144563	Alright, I'll be here.
+144564	Just transferred you.
+144565	~sl:0:3.68~The other day my wife comes back talking about this sapphire ring.~sl:0.12:5.15~Vangelico. “Le Grand Blue,” or some fancy shit like that.~sl:0.2~It's from a novela, she says.
+144566	Alright. Thanks, man.
+144567	~sl:0:1.88~That's what I like to hear.~sl:0.14:2.21~You heard of the Crowex Vampire?~sl:0.23:2.4~Twenty-four karat. One of a kind.~sl:0.3:1.42~Some guy just sold it.~sl:0.08~In this town,
+144568	Nice setup you got here...
+144569	Fun. Text me the details.
+144570	Yeah, this is the necklace. You actually listen, eh?
+144571	Comfy, eh? It's from Dimora, but Krapea has a dupe.
+144572	So, you heard anything lately that made you think of us?
+144573	~t~In Spanish: Shit, you fucking scared me.
+144574	Your call. I'll be here.
+144575	~sl:0:3.97~Right now, I'm looking at some payday loan places.~sl:0~It's like a raspadito that always pays out. You just gotta buy a ticket.
+144576	~t~In Spanish: No, too bad, it wasn't like that. He knew it.
+144577	Nothing now, but maybe soon.
+144578	What's up, Luci?
+144579	See that on the table? Snap gun. A little gift for you, very useful in your line of work.
+144580	Hey, Yasmani. You mentioned you might have something for us...
+144581	~sl:0:1.26~Well, you're in luck.~sl:0.25:2.7~I just got the tap on the shoulder from my cousin's cousin...~sl:0.2~works at Gruppe Sechs, the security van people.
+144582	Shit, I'm in the red right now, maybe later.
+144583	Alright. On it.
+144584	~sl:0:2.29~Okay, so check the address I texted you.~sl:0:1.85~When you get there, there's gonna be a car.~sl:0.07~Put the stuff in the trunk, and just let me know when you're done.
+144585	Just twenty. Yeah. Cinnamon and Bulgogi.
+144586	Hmm. Not right now, but keep it open for me.
+144587	It's a nice piece...
+144588	~sl:0:1.74~Same shit, you know.~sl:0.26:2.2~Let me guess, you want to make some money?~sl:0~Well, you know how it goes. You invest in me, I invest in you.
+144589	Hey, Yasmani. You got anything for us right now?
+144590	Cooking? Nothing. But I got not one but two places that you wanna visit. If you make it worth my while...
+144591	~t~No pressure.

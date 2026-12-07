@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0582 | 350 dong | id 184024-184373
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0582_ban_dich.tsv
+# --- nhom 0xdf44a587f3e5b1e8 ---
+184024	General Surgeon (Blue)
+184025	An ivory figurine of an unknown saint.
+184026	Meghan (Bronze)
+184027	Bambi
+184028	Robbie Stine - Bronze
+184029	Harold Toye (Silver)
+184030	Mario Rugama (Red)
+184031	Vaccerine (Orange)
+184032	Sione Apa (Red)
+184033	Chrissie (Pink)
+184034	Carlos Larios - Gold
+184035	They (White)
+184036	Lalo Velasco - Bronze
+184037	Rion Yapa (Blue)
+184038	Dravy Mease (Yellow)
+184039	Anthony Herndon - Bronze
+184040	Anthony Ross (Green)
+184041	Jesenia (Silver)
+184042	Swallow (Purple)
+184043	Jonah Clemmons (Blue)
+184044	Angel Cienfuegos - Pink
+184045	President Quinn (Blue)
+184046	Tusi Taufua (Green)
+184047	Rion Yapa (Silver)
+184048	Remy Herbert - Silver
+184049	Thunder Lee
+184050	Diagnosis (Pink)
+184051	Funny Bones (Pink)
+184052	Great Uncle Sam - Blue
+184053	Todd - Blue
+184054	Golden Glove
+184055	Sapphire (Silver)
+184056	Jemila - Purple
+184057	Diagnosis - Light Blue
+184058	Flamer & Right Wing - Red
+184059	Ratface - Silver
+184060	Sammy Woodsworth
+184061	Dravy Mease (Silver)
+184062	Ancient Snuff Box
+184063	Kelly - Deep Red
+184064	Death of Swallow (Purple)
+184065	Kandi - Standard
+184066	Anthony Poke II (Silver)
+184067	Quinton Allen - Silver
+184068	Dylan Ezequiel Mack Jr. (Bronze)
+184069	Ulysses Whitlock - Bronze
+184070	Pirate's Buckle
+184071	Mateo Caballero - Gold
+184072	Tusi Taufua (Silver)
+184073	Nikkander Orlov - Yellow
+184074	Kelly (Pink)
+184075	Si-Woo Choo - Standard
+184076	Jonah Clemmons - Silver
+184077	Jason - Standard
+184078	L.Heavy - Standard
+184079	MonaLi$a (Bronze)
+184080	Right Wing (Bronze)
+184081	Great Uncle Sam & President Blunt (Red)
+184082	Wokester - Maroon
+184083	Samuel Buono (Red)
+184084	Anthony Herndon - Gold
+184085	Great Uncle Sam (Blue)
+184086	Right Wing (Gold)
+184087	Garth Buxton
+184088	Rusty Doubloon
+184089	John Morgan (Silver)
+184090	Pricilla Pace (Silver)
+184091	Vaccerine - Orange
+184092	James Bowery (Blue)
+184093	Death of Swallow - Maroon
+184094	Fornicator - Light Blue
+184095	Meteorite
+184096	Renata Vasquez - Teal
+184097	Angel (Silver)
+184098	Julian Hall - Standard
+184099	Damarion Carter - Purple
+184100	Ratface (Maroon)
+184101	Maximus Goldbart (Red)
+184102	Leroy Rook - Bronze
+184103	Side Effect (Blue)
+184104	An ivory statue of a serpent with amethyst eyes.
+184105	Gouwan Marcus - Standard
+184106	Angel - Silver
+184107	Whitewash (Red)
+184108	They - Blue
+184109	Swallow (Blue)
+184110	Founding Fathers (Green)
+184111	Miguel Ayala
+184112	Pricilla Pace - Gold
+184113	Captains Whistle
+184114	Julia (Gold)
+184115	Immigrantasma (Blue)
+184116	A solid silver hip flask, manufactured in England.
+184117	Vanessa (Silver)
+184118	Jada Watts - Gold
+184119	Maleek Rivers (Silver)
+184120	Leon Correo (Gold)
+184121	Ceremonial Spoon
+184122	Juan Carlos Garcia
+184123	Danny McLean - Standard
+184124	Thelma
+184125	Immigrantasma (White)
+184126	Antique Candlestick
+184127	Bill Norton
+184128	Lenora (Red)
+184129	Kyle Lewicki (Silver)
+184130	Christian Yee (Red)
+184131	KKKlash (Green)
+184132	Chrissie - Purple
+184133	Ulysses Whitlock (Bronze)
+184134	Noah Marcus (Silver)
+184135	Illuminaughty - Maroon
+184136	Flamer (Blue)
+184137	Terrance Ericks (Silver)
+184138	Chibuike Bello - Silver
+184139	Leon Correo (Silver)
+184140	Shiny Doubloon
+184141	Chrissy Deangelo - Standard
+184142	Damarion Carter - Yellow
+184143	iFred - Blue
+184144	Founding Fathers (Red)
+184145	Mario Rugama (Blue)
+184146	Femi-Nemesis (Bronze)
+184147	Foxy Ho - Bright Red
+184148	Kalisha (Gold)
+184149	B'ryan Barnett - Gold
+184150	Perla - Standard
+184151	Crystal
+184152	Femi-Nemesis (Gold)
+184153	Jude Flores
+184154	Right Wing (Blue)
+184155	Julian Cruz - Gold
+184156	Jemila - Pink
+184157	Lover's Grail
+184158	Judas Sterling
+184159	Fornicator (Blue)
+184160	Anthony Ross (Pink)
+184161	Death of Swallow (Blue)
+184162	Dimitri Petrov - Standard
+184163	Damarion Carter (Purple)
+184164	MonaLi$a - Bronze
+184165	Asher Rodriguez - Standard
+184166	Santa Sierra Bell
+184167	Tayson Briggs
+184168	Kalisha (Silver)
+184169	Miguel Ayala - Standard
+184170	Kalvyn
+184171	Vanessa (Gold)
+184172	Death of Swallow - Blue
+184173	Lexi Campbell - Gold
+184174	Elias Delgado - Pink
+184175	Shovel - Standard
+184176	A golden ceremonial necklace.
+184177	Thien Trinh (Gold)
+184178	Alexander Avain - Silver
+184179	Badge - Bronze
+184180	Zaria “RI RI” Luckett - Bronze
+184181	Illuminaughty (Blue)
+184182	Ayokunumi Kasimu - Standard
+184183	Right Wing vs Left Wing (Blue)
+184184	B'ryan Barnett (Silver)
+184185	Robbie Stine - Gold
+184186	Ceramic Pirate
+184187	Kyle Lewicki (Orange)
+184188	Jemila (Red)
+184189	Officer Pig (Green)
+184190	Alexander Avain (Silver)
+184191	John Morgan (Pink)
+184192	Mayor Tom (Violet)
+184193	Seo-Jun Kim - Standard
+184194	Side Effect - Pink
+184195	Kadisha (Purple)
+184196	Ricardo Zamudio - Standard
+184197	Lexi Campbell - Silver
+184198	Xavier Gomez
+184199	Blake Balls (Gold)
+184200	Mario Rugama - Navy Blue
+184201	A solid silver candle holder.
+184202	Oskar Wolff (Teal)
+184203	Franklin Turner - Silver
+184204	Rider Butler - Silver
+184205	Diagnosis (Blue)
+184206	Beck R. Heffer - Orange
+184207	Drake - Gold
+184208	Christian Freeman - Silver
+184209	Dominic Brizzolato (Silver)
+184210	Otis Adams (Orange)
+184211	Silver Age Betrayal (Blue)
+184212	Sapphire (Bronze)
+184213	Lev Volkov (Gold)
+184214	Golden Chalice
+184215	Samuel Buono (Blue)
+184216	Lev Volkov - Silver
+184217	Angel - Bronze
+184218	Ichiro Yamada (Gold)
+184219	Snowbunny (Green)
+184220	James Bowery - Silver
+184221	Ali Zeidan - Standard
+184222	Captain Kreuks (Maroon)
+184223	Tusi Taufua - Silver
+184224	Noah Marcus (Gold)
+184225	Illuminaughty - Purple
+184226	Rider Butler - Bronze
+184227	Franklin Turner - Bronze
+184228	Kadisha (Red)
+184229	Granian Beach - Standard
+184230	Chrissie - Pink
+184231	Flamer - White
+184232	Flamer (Red)
+184233	Lamont Berry
+184234	The O.G. (Violet)
+184235	Thien Trinh - Bronze
+184236	Beverly (Silver)
+184237	Chastity - Standard
+184238	Nikkander Orlov (Purple)
+184239	Andre Stevenson
+184240	Oskar Wolff (Pink)
+184241	Georgie Macklerath - Gold
+184242	MR.I - Light Blue
+184243	Serpentine Statue
+184244	Alexander Avain - Navy Blue
+184245	Chrissie (Purple)
+184246	Victor Maravilla
+184247	Snowbunny (Red)
+184248	Taylor Blanc - Standard
+184249	Right Wing - Red
+184250	MonaLi$a (Gold)
+184251	Worn Doubloon
+184252	Snowbunny - Bright Red
+184253	Purple Gemstone
+184254	An ancient solid gold cup.
+184255	Christel - Pink
+184256	White Devil - Violet
+184257	Naval Hourglass
+184258	Drake (Gold)
+184259	Maleek River - Gold
+184260	Ichiro Yamada (Silver)
+184261	Ian Harris - Gold
+184262	Badge (Pink)
+184263	Ceremonial Plate
+184264	Capsule - Light Blue
+184265	Right Wing - Gold
+184266	Amber - Standard
+184267	Harley
+184268	Christian Yee - Silver
+184269	Charlie Spears
+184270	Swallow - Maroon
+184271	Carlos Larios (Bronze)
+184272	Anne Florence - Dusty Pink
+184273	Samuel Buono (Silver)
+184274	Pricilla Pace - Bronze
+184275	Harold Toye - Pink
+184276	ExeKKKutioner - Bright Red
+184277	Lavinia (Purple)
+184278	Jesus De Fuente
+184279	Anthony Ross - Silver
+184280	Ian Harris (Pink)
+184281	Blake Balls - Gold
+184282	Meghan - Bronze
+184283	Tusi Taufua - Dusty Pink
+184284	Lavinia (Red)
+184285	Georgie Macklerath (Silver)
+184286	Remy Herbert - Bright Orange
+184287	Thien Trinh - Silver
+184288	A solid brass whistle, used to arouse seamen.
+184289	Jesenia (Gold)
+184290	Brianna Blue - Deep Red
+184291	Rion Yapa - Navy Blue
+184292	Kalisha - Gold
+184293	Illuminaughty - Blue
+184294	A solid gold bowl.
+184295	Right Wing (White)
+184296	Diego - Standard
+184297	MonaLi$a - Silver
+184298	Dominic Brizzolato - Silver
+184299	Santiago Lopez
+184300	Beck R. Heffer (Orange)
+184301	Julian Hall
+184302	Funny Bones - Light Blue
+184303	Diagnosis - Orange
+184304	Terrance Ericks - Silver
+184305	Christel - Deep Red
+184306	Kelly (Red)
+184307	Tusi Taufua (Pink)
+184308	Ichiro Yamada - Gold
+184309	Ivory Sundial
+184310	Malena (Purple)
+184311	A solid gold bracelet.
+184312	President Quinn (Red)
+184313	Jade-Lobe Tankard
+184314	Randolph Topolski - Bronze
+184315	Chico Bonez - Standard
+184316	Badge (Silver)
+184317	Judas Sterling - Standard
+184318	Meghan - Silver
+184319	Crystal - Standard
+184320	Diddler (Maroon)
+184321	Charlie Spears - Standard
+184322	ExeKKKutioner (Red)
+184323	A worn gold piece.
+184324	Brass Spyglass
+184325	Rion Yapa - Silver
+184326	Brianna Blue (Purple)
+184327	Stained Doubloon
+184328	Laki Maivia - Gold
+184329	A solid gold knife with a warrior-shaped handle.
+184330	Mayor Tom - Bright Green
+184331	Todd (Purple)
+184332	Louise (Gold)
+184333	Great Uncle Sam - White
+184334	Terrence Jackson - Deep Red
+184335	Right Wing vs Left Wing - Red
+184336	Sapphire - Bronze
+184337	Renata Vasquez (Pink)
+184338	Silver Hip Flask
+184339	Wokester (Maroon)
+184340	Axel Hughes
+184341	Captain Kreuks - Purple
+184342	Jonah Clemmons - Deep Red
+184343	A golden death mask depicting a deity.
+184344	Duke King - Deep Red
+184345	Right Wing vs Left Wing (Red)
+184346	Beck R. Heffer - Silver
+184347	A pendant believed to bring wealth and fortune to the wearer.
+184348	Nicky McVee - Bronze
+184349	Randolph Topolski - Silver
+184350	Sione Apa - Yellow
+184351	Silver Age Betrayal (Maroon)
+184352	Julia (Bronze)
+184353	Bruce Goosen - Standard
+184354	Beck R. Heffer - Teal
+184355	Laki Maivia (Bronze)
+184356	Officer Pig - Violet
+184357	General Surgeon (Pink)
+184358	Serena (Bronze)
+184359	Ride or Die - Violet
+184360	A solid brass hourglass.
+184361	Great Uncle Sam & President Blunt - Red
+184362	Bill Norton - Standard
+184363	The Educated Woman - White
+184364	Beverly (Gold)
+184365	Jacob Schneeman - Standard
+184366	Anthony Ross - Dusty Pink
+184367	Ride or Die (Red)
+184368	Daisy - Standard
+184369	Silver Age Betrayal (Purple)
+184370	Antoine Bello
+184371	Flamer & Right Wing (White)
+184372	Anthony Ross - Green
+184373	Remy Herbert (Blue)

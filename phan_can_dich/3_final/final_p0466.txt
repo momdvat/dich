@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan final_p0466 | 350 dong | id 355661-356010
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0466_ban_dich.tsv
+# --- nhom 0xb1b9e181adac38c1 ---
+355661	Tequila
+355662	Muscadine Grapes
+355663	Stock Sprocket
+355664	Candy Fish Glaze Donut
+355665	Mango
+355666	Rum and eCola
+355667	Tamarro Spritz
+355668	Empanadas & Pindayho
+355669	Mudslide
+355670	Stock Intake
+355671	Junk Big Chug
+355672	Vape
+355673	Gin and Tonic
+355674	Flaming O's Chili Chips
+355675	Vodka Soda
+355676	Mr Enigma Diet Soda
+355677	Chicken Sandwich Meal
+355678	Hot Dog
+355679	Herbal Tea
+355680	Old Rock Band T-Shirt
+355681	Croissant
+355682	Rum Cocktail
+355683	Apple
+355684	Rebel Rooster Meal
+355685	Sawgrass Smoothie
+355686	Chicken Waffle Sandwich and OJ
+355687	Fish Tacos
+355688	Clear Heat
+355689	Protein Bar
+355690	Strawberry Ice Cream
+355691	Barracho Beer
+355692	Pißwasser 6-Pack
+355693	eCola Ice Cream Big Chug
+355694	Bribe
+355695	Bubblegum Slushsquatch
+355696	Double Cheeseburger Meal
+355697	Crawfish Po-Boy
+355698	Match Hair Color
+355699	Orange Juice
+355700	Sandwich
+355701	White Wine
+355702	Cocktail
+355703	Fuel Tank Protein Bar
+355704	Hamburger
+355705	Dreich Pilsner
+355706	Steamboat Beer
+355707	Patriot Beer 6-Pack
+355708	Rainé Water
+355709	Mojito
+355710	Espresso Martini
+355711	Steak Sub Sandwich
+355712	Prairie Sandwich Meal
+355713	Wagyu Gold Leaf Burger
+355714	Stock Shifter Head
+355715	Repair
+355716	Cheesecake Slushsquatch
+355717	Junk Soda
+355718	Chocolate Chip Ice Cream
+355719	Vodka Sprunk Fuel
+355720	Rosita
+355721	Stock Exhaust
+355722	Maize Balls
+355723	Water
+355724	Slushie
+355725	Torta Sandwich
+355726	Seafood Ravioli
+355727	Waffle Meal
+355728	Clear Wanted
+355729	Griot Pork Sandwich
+355730	No Nails
+355731	Candybox Milk Chocolate
+355732	Ice Cream
+355733	Vanilla Ice Cream
+355734	Bam Bams
+355735	Sweety Hollows Sub Zero
+355736	Throb Protein Bar
+355737	Glazed Donut
+355738	Apple Martini
+355739	Tequila Soda
+355740	Chips
+355741	Stock Steering
+355742	Sprunk Fuel Multipack
+355743	Stock Calibration
+355744	Coconut Slushie
+355745	Golden Apple
+355746	Donut
+355747	Blue Lagoon
+355748	Jamaican Patty
+355749	Meteorite Bar
+355750	Green Smoothie
+355751	Pindayho Beer
+355752	Quads Chips
+355753	Boiled Peanuts
+355754	Phat Chips
+355755	Lavazas Beer
+355756	Remove Advanced Tracker
+355757	Prairie Sandwich
+355758	Gill Grabber
+355759	Liberal Whine
+355760	No Skirt
+355761	Regular Big Ball
+355762	Kunzite Rosé Champagne
+355763	Charge Vehicle
+355764	Blue Buddy Juice
+355765	Restore Finish
+355766	Taco Classico Meal
+355767	Lavazas Beer Can
+355768	Large Latte
+355769	Vézelay Bordeaux
+355770	Rebel Rooster
+355771	Whisky
+355772	Window Tint 0%
+355773	Snowbird
+355774	Stock Forks
+355775	Banana Shake
+355776	Barracho Beer Can
+355777	Rosé Wine
+355778	Wagyu Gold Leaf Burgers & Champagne
+355779	Surf and Turf
+355780	Frozen Cherry Daiquiri
+355781	Stronzo Beer
+355782	Stock Gas Cap
+355783	Twisted Desire Merlot
+355784	Root Beer
+355785	Pineapple Juice
+355786	Dignity Lager
+355787	Base
+355788	Stock Shifter Arm
+355789	Breakfast Waffle and Coffee
+355790	Candyshot Coffee
+355791	Blitz Green Smoothie
+355792	eCola Big Chug
+355793	Cuban Pizza
+355794	Green Tea
+355795	Candyfish Juice
+355796	Rosé: Guzzelle
+355797	Candy Bar
+355798	Stock Mirrors
+355799	Stock Brake Rotors
+355800	Energy Bar
+355801	Driip Vape
+355802	Pepperoni Pizza
+355803	Remove Standard Tracker
+355804	Burger Meal
+355805	Chicken Sandwich
+355806	Margherita Pizza
+355807	Pindayho Beer 6-Pack
+355808	Stock Front Bumper
+355809	Cluckless Wonder
+355810	Bloody Mary
+355811	Swamp Dog
+355812	Stock Seats
+355813	Cigar
+355814	eCola Ice Cream Soda
+355815	No Roof Scoop
+355816	Respray Vehicle
+355817	Repair and Remove VIN
+355818	Breakfast Waffle Sandwich
+355819	Fruit
+355820	Stock Trim
+355821	Berry Smoothie
+355822	Red Snapper Sandwich
+355823	Boneless Rib Sandwich
+355824	Pißwasser Pilsner
+355825	Café Con Leche
+355826	Sub Sandwich
+355827	Muffin Meal
+355828	Vézelay Montrachet
+355829	Regular Latte
+355830	Stock Engine
+355831	Vegan Burger
+355832	BLT Bagel
+355833	Stock Windows
+355834	Mr Enigma Sub Zero
+355835	Strawberry
+355836	Daiquiri
+355837	Valley Bike Chardonnay
+355838	Chocolate Shake
+355839	Vodka
+355840	Shopper Interaction
+355841	Margherita Pizzas & Rum Runners
+355842	eCola Lite Soda
+355843	Frozen Banana Daiquiri
+355844	Refuel
+355845	Heart & Sole Juice
+355846	BBQ Gator Tail Sandwich
+355847	Patriot Beer Can
+355848	Macizo Cigars
+355849	Stock Hood
+355850	Chicken Waffle Sandwich
+355851	Iced Latte
+355852	Piña Colada
+355853	Logger Beer Can
+355854	Kunzite Champagne
+355855	Breakfast Muffin
+355856	Red: Crimson Harlot
+355857	Tequila Sunrise
+355858	Stock Mudguard
+355859	Cigarette
+355860	Rum Runner
+355861	Busted
+355862	Elusive Chicken Sandwich
+355863	Reverse Chicken Sandwich
+355864	Shot
+355865	Recover
+355866	Experimental Drug
+355867	Stock Sump Guard
+355868	Margarita
+355869	Coolant
+355870	Request Tow and Follow
+355871	Logger Beer 6-Pack
+355872	Key Lento Iced Tea
+355873	eCola Multipack
+355874	9 Holes
+355875	Energy Drink
+355876	Remove
+355877	Car Wash
+355878	Toll Charge
+355879	Mimosa
+355880	Vegan Big Ball Meal
+355881	Default Speed
+355882	Sandwich Meal
+355883	Vegan Big Ball
+355884	18 Holes
+355885	Seashark Rental
+355886	Cluckless Wonder Meal
+355887	Scotch on the Rocks
+355888	Pride Brew
+355889	Mai Tai
+355890	Cafecito
+355891	18 Holes with Partner
+355892	Stock Seat
+355893	Taco Classico
+355894	Cuban Sandwich
+355895	Smoothie
+355896	Whiskey Bullet Shot
+355897	Peanuts
+355898	Default Angle
+355899	Double Cheeseburger
+355900	Popsicle
+355901	Juice
+# --- nhom 0x99bca352caebf707 ---
+355902	Please be shitting me. My boyfriend just bought me this!
+355903	You girls are so freaking hot, oh my God...
+355904	Yes... let's see some moves...
+355905	Y'all, bring the party over here!
+355906	The best decision you made all day...
+355907	No! Use your eyes only...
+355908	You could literally be doing anything else. Like, it's sad...
+355909	Ugh, I've already been to jail. Not the place for me. Fuckin' forget it...
+355910	I... I know people! So just relax!
+355911	Please tell me why you're doing this to me, because I'm literally SO sweet, like I don't understand...
+355912	God, these fucking idiots...
+355913	Do you need help?
+355914	I'm losing money just by listening to this...
+355915	Argh, did you just punch me? With your fist?
+355916	Umm... are you mad about something? I know a really good therapist... or, like... I could listen to whatever...
+355917	Let's revisit this once you pay a visit to the ATM...
+355918	A Fufu bag would be a great apology! Just saying...
+355919	Wow. Whatever...
+355920	Security! Can you come do security?
+355921	Come see me again soon, babe...
+355922	So many hotties, so little time... we're gonna have fun...
+355923	So... can you, like, not be here? Thanks.
+355924	Come say hi to me!
+355925	Yeah, make them shut the fuck up...
+355926	Just... fine! Do you!
+355927	Show me how much you like what you see...
+355928	You've been so great... I'll come find you later, 'kay?
+355929	You want another bottle?
+355930	~sl:0:1.38~Please don't kill me, please!~sl:0.25:1.68~I'll give you a free dance at the club,~sl:0.11~free shots, free whatever, just don't!
+355931	Ouch. My feelings.
+355932	If I ever see you again, I will projectile vomit everywhere.
+355933	I one hundred percent cannot right now...
+355934	We're coming through...
+355935	Please, just go away! Burger Shot is open! Don't you want a burger?
+355936	Go ahead. I know you want to...
+355937	So, what are we feeling today, babe?
+355938	Okay, okay, enough! This is overboard!
+355939	Right over this way...
+355940	Oh, wow, you can dance...
+355941	Ugh, fine, whatever. I'm done.
+355942	Uh, not right now...
+355943	Give me a second, okay?
+355944	~sl:0:1.4~Don't do it! Please don't!~sl:0.07:2.81~I had a dream that I didn't die until I was nine hundred like,~sl:0.04~literally so old, it can't be now!
+355945	You sure? You look like you're ready to party...
+355946	Fuck, what is it? Why do you hate me? Why?
+355947	Oh, right...
+355948	We have so much stuff to do today, so... shoo.
+355949	Oh my god, move! I'm asking nicely!
+355950	Your brain chemistry's about to change, babe...
+355951	What the actual fuck are you doing?
+355952	Whoa... literally none of my business...
+355953	Hey, Jason... I've been missing you...
+355954	Don't worry, I'll be sure to make time for you though...
+355955	Jesus, what the fuck? Are you okay?
+355956	Oh my god, no, my car! Come back!
+355957	Umm... no?
+355958	Umm... I think we're just gonna go...
+355959	You're the man of their fucking dreams, babe...
+355960	You need me to grab some more cash for you?
+355961	No touching, please!
+355962	Mm-hmm, this is a show, baby...
+355963	Uh, are you okay?
+355964	Hey, stop following me!
+355965	It's literally always drama...
+355966	Anyway, babe...
+355967	Oh, shit... umm, enjoy...
+355968	Please ogle someone else. Jesus...
+355969	Maybe you should mind your fucking business. Thanks!
+355970	I'm so serious right now, like, please respond.
+355971	Mm, looks like you got some moves you wanna show me, babe...
+355972	No, this is actually crazy. I have to get in here...
+355973	Umm... we don't know you so you can't be in here, perv!
+355974	Please, fuck! Just leave us alone! We don't deserve this! We deserve money!
+355975	You're the fucking hottest...
+355976	No, you gotta go. Like, for real...
+355977	Oh, I wanna dance with you, babe. Can I?
+355978	So... this is ratchet and I can't...
+355979	That's so fucked up...
+355980	Are you, like, looking for someone?
+355981	Oh, you're cute...
+355982	You could tip me for the stare...
+355983	Okay, you're clearly mad because you don't know whether you want me or want to be me. Either way... tip.
+355984	Seriously, stop! Oh my god!
+355985	Eww, y'all there's a random pile of trash over there. Oh wait, that's a person...
+355986	I'm so serious. Go!
+355987	Yeah, do that again...
+355988	I'll call the cops! Like, I totally will 'cause I'm innocent...
+355989	If you fall, you will literally die of embarrassment, I promise...
+355990	Are you trying to invite me to your comedy show? Because I have a 20k appearance fee...
+355991	Oh my god, honestly I'm so stressed. Everything is so stressful...
+355992	So... do you want anything?
+355993	Come play. Why're you sitting by yourself?
+355994	Umm... you're not supposed to be over there!
+355995	Seriously, come on. This is my time!
+355996	You look like you could use a private dance...
+355997	Umm... why are you over here?
+355998	I'm pretty sure they don't have a brain, but sure, I mean, you can check to see if I'm right...
+355999	That's fine, I guess.
+356000	Hello? Yeah, I think we need a cop down here or something. It's, like... so much weird shit...
+356001	Roll it, babe...
+356002	Why are you stressing me out like this? Go away!
+356003	Wrong room, babe. Leave.
+356004	Hey money tree... come up here with me...
+356005	You ready to give the people what they want?
+356006	Ugh, you're literally the worst!
+356007	Oh fuck, go that way... go!
+356008	Please... stop! I don't wanna... just stop...
+356009	Why'd you stop? You can touch me all night...
+356010	So... this section is VIP. Can you leave?

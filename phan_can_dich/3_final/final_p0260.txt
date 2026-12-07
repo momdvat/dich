@@ -1,0 +1,351 @@
+# GTA6 VIET HOA | phan final_p0260 | 345 dong | id 290245-290589
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 345 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0260_ban_dich.tsv
+# --- nhom 0xe2462cc8cf3a997c ---
+290245	Good lookin'.
+290246	Better listen to her.
+290247	Y'all need to chill!
+290248	Look, I don't want no more problems, big dog...
+290249	Yeah, no, this is clearly a fake. I look stupid?
+# --- nhom 0xa03db2920806b387 ---
+290250	You're fucked for that!
+290251	I will use this fucking stun gun!
+290252	Hey! It's not safe for you here, you need to clear out!
+290253	We're done here, just move along.
+290254	433, I've lost visual on our suspects. Will conduct a full sweep of the area...
+290255	Suspect went in there, I no longer have visual!
+290256	Gonna make me repeat myself? Knock it the fuck off...
+290257	Hey, come on, you can't just have that out. Don't act stupid. Put it away.
+290258	You need to answer me. Act smart and comply right now.
+290259	Fuck this! You are being detained! Comply with my orders!
+290260	Hey! I need you to clear the area now.
+290261	Dispatch where's that backup?
+290262	Watch it, she's got something!
+290263	'Scuse me! How 'bout you and I have a little chat, okay? How's that sound?
+290264	Hold on, you're interrupting. What's so important?
+290265	Positioning to PIT again...
+290266	Look, buddy, time to move along, let's go...
+290267	If you do not comply I will shock you!
+290268	'Scuse me, ma'am? What's going on here?
+290269	Oh, so you're a shitbag. Good to know.
+290270	Drop the gun or I will put you down!
+290271	Possible contact here!
+290272	I will not hesitate to shock you!
+290273	Any of these assholes seen the shit I've seen... they wouldn't be trying to sneak a peek, that's for sure...
+290274	Leave the area, or you will be detained...
+290275	Why are you flanking me?
+290276	Need you to take a few steps back...
+290277	Eyes on our guy! Moving in!
+290278	You all need to come out now, or we are going to escalate the situation!
+290279	433, ready!
+290280	I'll see ya around.
+290281	Dispatch, we've got additional casualties on the scene!
+290282	Get back! I said get back!
+290283	Hey, stop or I will shock you!
+290284	Don't move! Do not fucking move, shitbag!
+290285	Hey, you gotta secure that gun, okay?
+290286	Damn it, dispatch, suspect is running!
+290287	Let me see those fucking hands!
+290288	Eyes up, eyes up!
+290289	This is an active scene. We need everyone to clear out, immediately.
+290290	Well, you're fucked now...
+290291	Dispatch, can you read back our perp's vehicle description?
+290292	That's it, I'm taking you in myself! You're under arrest!
+290293	Suspect hopped on a bike!
+290294	Watch your corners, he's probably still close!
+290295	Police! You will approach us calmly, with your hands in the air!
+290296	Comply! Hands behind your back!
+290297	Watch that stun gun!
+290298	That was an order, okay? You need to leave the area!
+290299	You point that gun, I will use lethal force!
+290300	Alright... no sudden movements, now...
+290301	433, on scene!
+290302	Yeah? What do you need?
+290303	Move, go, go!
+290304	Give yourself up, or we're coming in there to take you ourselves!
+290305	I'm not about to get into a goddamn firefight over this shit...
+290306	You need assistance?
+290307	I've got no visual on her!
+290308	Make sure those exits are covered!
+290309	I knew you'd pop up again!
+290310	Damn it, dispatch, I lost eyes...
+290311	This area's closed to civilians, okay? That means you gotta move along...
+290312	Psh, whatever, shitbag...
+290313	Drop her! Drop her!
+290314	Stop resisting! Give me those hands!
+290315	Hey there, mind if I ask you some questions in the cruiser?
+290316	Attempting PIT maneuver now!
+290317	Shit, hey! Over here!
+290318	Hey, hey! Step away from the body! Right now!
+290319	Okay, hands where I can see 'em. Hands now.
+290320	Stop! Do not run!
+290321	Ready to engage! Let's go kinetic!
+290322	Positive ID on our suspect! Moving to engage...
+290323	Push, let's go!
+290324	C'mon, get down!
+290325	What the fuck... what're you doin'?
+290326	Really? You wanna try this again?
+290327	Don't play dumb now, show us those fucking hands!
+290328	Paws! Paws! Do not reach for a weapon, furry!
+290329	Hey, you're not permitted to be here, I need you to leave!
+290330	433, may have a visual on our vehicle of interest...
+290331	Need a sweep of this area, let's go!
+290332	Damn it... we need full containment, gotta sweep this area and find this asshole!
+290333	Last chance to comply. Leave the area! Move!
+290334	Whoa, whoa, wait!
+290335	Oh fuck, visual! Visual!
+290336	We're finding her, got it? Let's go!
+290337	Shock 'em, now!
+290338	Who's got a visual on her?
+290339	Fuck, how'd we lose sight?
+290340	Hey, watch where you're going...
+290341	Dispatch, got multiple damaged vehicles out here, it's a shitshow!
+290342	Dispatch, no joy, we're not finding them here. Requesting to disengage.
+290343	Alright. Thanks for the help. You can leave the area now...
+290344	Dispatch, might have visual on our suspect!
+290345	This area's off-limits, you can't be here!
+290346	433, we're done wasting our time here. Moving out...
+290347	No visual on her yet! Continuing to search!
+290348	Stop the goddamn vehicle, right now!
+290349	Drop the weapon, this is your last warning!
+290350	Shit... shitbag's not worth it...
+290351	You there, that's off-limits, you need to leave the area.
+290352	He's got a weapon, he's got a weapon!
+290353	IDs confirmed, those are our suspects. Moving in now...
+290354	You gonna make me repeat myself?
+290355	We have an additional hostile!
+290356	Dispatch... I need to fall back...
+290357	Weird. Just stay alert, okay?
+290358	433, we need backup here immediately!
+290359	No sign of our guy. Still looking!
+290360	Knife! Knife!
+290361	Down, shitbag!
+290362	433, suspect is mobile!
+290363	Okay, time burglar, I'm busy so I'm gonna let you off with a warning.
+290364	Hey! Visual! Visual!
+290365	Suspect's got a new vehicle!
+290366	Hey, you there! Don't!
+290367	Clear the area! You can't be here!
+290368	Taking fire! No visual on the shooter!
+290369	433, got some vehicle damage here. Nothing too bad.
+290370	If you do not stop, I will shoot!
+290371	She's behind cover there!
+290372	433, requesting immediate backup!
+290373	Damn it... dispatch, we've got an officer down out here!
+290374	Oh, hey, what're you doing over here?
+290375	Crash, crash!
+290376	ID confirmed! Moving to engage!
+290377	On your toes, suspects are coming out!
+290378	Come out now, that is an order!
+290379	Dispatch, crime scene spans a larger area than we initially thought...
+290380	Hey, stop running, what's wrong with you...
+290381	Oh come on, act like an adult...
+290382	Civilians...
+290383	Oh, you wanna be hostile with me? I think you need to relax in a cell.
+290384	Hey, you're not allowed over there!
+290385	'Scuse me, mind telling me what's going on here?
+290386	Can't have that shit in here...
+290387	They're in cover over there!
+290388	Suspect is now in a car!
+290389	The fuck are you doing, civilian?
+290390	Stop and comply or we will stop you with force!
+290391	I need this vehicle outta here now!
+290392	Just give it up! I can make things a lot worse for you, you know...
+290393	Back up, back up, let's go!
+290394	That's a negative, dispatch.
+290395	Hey, what you guys hanging around here for, huh?
+290396	Final warning. Stop the vehicle!
+290397	Don't do anything stupid, alright?
+290398	Alright, shitbag, you're not getting behind a wheel for a while. Let's go.
+290399	433, on the scene as well.
+290400	No, no... do not run!
+290401	Step off the scooter now!
+290402	433, have possible visual on our suspect... moving to confirm...
+290403	Damn it, they got our shit!
+290404	Why do I put my life on the line for these shitbags.
+290405	Cut that shit, right now!
+290406	Nice and easy, that's it...
+290407	Hey! Shut the fuck up, that's an order!
+290408	Stop the vehicle, immediately!
+290409	I got a visual here!
+290410	Shit! Shit! I need assistance!
+290411	Look, just comply, you are about to be detained, do not do anything stupid right now.
+290412	Shit! Hey! Here!
+290413	Suspect out of the vehicle!
+290414	You need to be quiet!
+290415	You need to stop right now and turn around! Go!
+290416	You're only making this worse! Stop!
+290417	Dispatch, I have a furry vehicle here! I need some air support and backup on me immediately!
+290418	Turn around and face me.
+290419	Eyes fucking up, people, c'mon!
+290420	That's enough! Hands in the air, now!
+290421	Hey, buddy, tell me what's going on here?
+290422	Taking fire, taking fire!
+290423	You need to move! That's a police order!
+290424	That wasn't a request!
+290425	433, we got a casualty on the scene...
+290426	That's it, you're done! Out!
+290427	We got 'em pinned down!
+290428	433, requesting additional units!
+290429	What, got nothing to say for yourself?
+290430	They're not stopping, they're not stopping!
+290431	I'm in position.
+290432	Move in, go, go, go!
+290433	Stop! You need to get back!
+290434	Requesting some police backup over here!
+290435	Suspect in sight!
+290436	Secure the perimeter, we need full containment!
+290437	Watch it, she might have something on her!
+290438	Just don't move...
+290439	Keep it moving, c'mon...
+290440	Goddamn it! Dispatch, they commandeered the vehicle!
+290441	433, I got a weird one here... could be our suspect, gonna check it out.
+290442	433, we need air support, get a bird here stat!
+290443	You're obstructing an officer, you need to move! Now!
+290444	Move away from the area, let's go...
+290445	Lost eyes on him!
+290446	433 here, visual on a potential furry threat. Will confirm...
+290447	I'm seeing something here!
+290448	Suspect's on a fucking bicycle!
+290449	Right now, c'mon!
+290450	Got you, you furry fuck!
+290451	Now, if you wanna keep sucking air, do not move another inch.
+290452	We're not getting in a firefight right here... I'm walking away...
+290453	I need you to get down from there!
+290454	You need to come out and give yourself up!
+290455	Successful PIT, successful PIT! Suspect is losing control of the vehicle!
+290456	Don't make us escalate things, alright?
+290457	This rig's done for! We're stuck here!
+290458	Yeah, yeah, whatever. I'll let you be someone else's problem.
+290459	Police! What is going on? I can take you all in for this!
+290460	If you do not leave the area immediately I will be forced to detain you!
+290461	Keep her contained!
+290462	ID confirmed! Moving in on her now!
+290463	Damn it! PIT attempt failed, dispatch, suspect still on the move.
+290464	Confirmed ID on our perps! Send additional units!
+290465	A little assistance over here!
+290466	If you do not comply, we will escalate!
+290467	I'm fucking pinned down over here!
+290468	Outta the vehicle! Right now!
+290469	433, inbound to location...
+290470	433, No joy. Nothing here. Gonna wrap things up here...
+290471	Cancel that, dispatch... not our perp.
+290472	Lock this area down, we need full containment!
+290473	Suspect is now in a boat!
+290474	Police! I need you to stay right there!
+290475	Anyone got him in sight?
+290476	You know how to handle that thing? Just don't pull it to a ready position, and we're good.
+290477	Listen up, I'm gonna need you to relax, and I gotta detain you. Okay?
+290478	Time for you to fuckin' leave!
+290479	Suspect on the train! Next stop, go, go, go!
+290480	433, got a wounded individual on the scene. Send medical.
+290481	I'm on duty, gotta stay focused...
+290482	Need you to move this thing!
+290483	Hey, that wasn't a request! Leave the area, right now!
+290484	You need to stop the vehicle!
+290485	Oh Jesus, fuck! Stop right there, you fucking psycho!
+290486	What'd you just say? You sure you wanna disrespect me?
+290487	Police! What the fuck are you doing?
+290488	Cease fire, cease fire, I surrender!
+290489	433, requesting SWAT assistance!
+290490	Hold him! C'mon!
+290491	That's enough! You need to stop!
+290492	You getting hostile with me, civilian? Do I need to arrest you?
+290493	Lock this building down, need someone at every exit!
+290494	Drop the knife! Drop the knife!
+290495	Dispatch, we've got multiple casualties on the scene, we need medical.
+290496	That's her! I got eyes on!
+290497	You're boxed in, you've got nowhere to go! Give it up!
+290498	Do not move or I will use lethal force!
+290499	433, we got multiple casualties on the scene, goddamn. Send medical.
+290500	Time to move, clear the area, let's go people!
+290501	Watch your fucking corners, they could've scattered by now...
+290502	I don't know what's going on with you, but I need you to stop, understand?
+290503	Alright! Now if you so much as blink, I swear to God, I will light you up...
+290504	You furry freaks can't help yourselves, can you? I will track you down.
+290505	Hey! Me again, shitbag! Stop right there!
+290506	Hey, hey, back it up and move on outta here, okay?
+290507	Listen, ma'am, you need to clear the area, understood?
+290508	Cancel that, dispatch. Negative on a match...
+290509	Sweeping the area!
+290510	Dispatch, I've lost visual. Commencing sweep of the area.
+290511	Dispatch, looks like someone's tailing us...
+290512	I got him! I have a visual!
+290513	433, arrival. Commencing walkthrough now...
+290514	We're breached! Repeat, we are breached!
+290515	10-4, affirmative, dispatch.
+290516	We have the area locked down! You need to come out with your hands in the air, right now!
+290517	Fuck... visual on furry, dispatch!
+290518	Running! Suspect's running!
+290519	I gotta say it again? Cut the shit!
+290520	Dispatch, I am in position to PIT, clear to engage?
+290521	Put that away. Stop obstructing and let us do our job. Go.
+290522	Positive match on our vehicle, dispatch. Moving in to make contact...
+290523	Dispatch, I no longer have visual on either suspect. Moving to search.
+290524	You fucking hear that?
+290525	433, arrival!
+290526	'Scuse me! This area's off-limits...
+290527	What's with the mask? Looking kinda nefarious.
+290528	Got him boxed in! Don't let up!
+290529	Expand the search, they could've split up!
+290530	433, furry confirmed, furry threat at my location! Send additional units! Engaging combatant!
+290531	Gonna take out the tires!
+290532	Cut the shit, asshole, you can't be here! Move along!
+290533	Ugh! Dispatch... lost visual again!
+290534	433, suspect is hostile!
+290535	Hey! What did I tell you? What did I tell you? You're coming with me!
+290536	Paws up! Paw pads out! Show me those paws!
+290537	Whatever... I'm watching you, shitbag.
+290538	Leave now, or shit's gonna get bad for you!
+290539	I will take you out, won't think twice...
+290540	Police! You got one option here! Come out of the building with your hands up!
+# --- nhom 0xacf77dac2867aef1 ---
+290541	It's hard to compete with me, I know. Luckily for you, I'm gone.
+290542	You're making me itchy, you should move on before I start biting.
+290543	Look at this adorable little nothing...
+290544	Darling, I'm a star. You push me, you end up in the fucking void.
+290545	You're a pathetic little bumpkin, huh?
+290546	You wanna roll around with me and some pigs?
+290547	I love making skin furniture out of nosey hecklers...
+290548	I'm a star, I'm everything! A normie fuck like you could never put me down!
+290549	Out! Fucker!
+290550	Oh you're a dirty little litterer? Get on your knees and pick that up with your teeth!
+290551	Let's go, we're above this bullshit.
+290552	Life is a constant trial, and I keep winning.
+290553	Mouthing off isn't talent, gorgeous. Whatever you are good at, hurry up and do it.
+290554	What are you bothering me for?
+290555	Get out of that fucking shitbox, now!
+290556	I'm flattered, really, but I've got to keep my moneymaker flawless.
+290557	Let me know where you end up later.
+290558	Get better material or start hurting me, God!
+290559	Sike, eat it!
+290560	Don't get on my nerves, bitch. Gimme your shit!
+290561	Interested in some pool?
+290562	This your first time, huh?
+290563	It's a lovely gun. I'd hate to be on the other end of it.
+290564	Oh, excuse me. I'll leave you kids to it.
+290565	Please, I'm a single mother of a bunch of perverts and degenerates... they need me!
+290566	Howdy, handsome!
+290567	I want to hurt you, you want to hurt me... let's fucking get to it!
+290568	Leave him alone! He's cute!
+290569	You're in biting range, darling.
+290570	Not confident in your skills?
+290571	It's gonna be so hot when I blow your brains out...
+290572	Hussy!
+290573	Have it your way, darling.
+290574	Just need to slip into that pocket...
+290575	I've got prettier bodies to talk to... toodles, fucker.
+290576	Your theatrics need work.
+290577	Walk for me, bitch! C'mon, serve!
+290578	No more... Mama's done. I'm leaving.
+290579	Eat shit, normal!
+290580	Oh, joy. Say it again, sweetheart. Go on.
+290581	Mm... whatever gets you there.
+290582	Pardon me, sweetheart.
+290583	C'mon, touch me. Touch all this glamour, show me what you want.
+290584	Look at this nothing who dares to stand up to mama, darlings. Let's make an example out of them...
+290585	Ah! I love when trade bites back!
+290586	You bitches are distracting me!
+290587	I'll fucking shoot you... dead as disco.
+290588	You got me! What comes next?
+290589	Look don't touch!

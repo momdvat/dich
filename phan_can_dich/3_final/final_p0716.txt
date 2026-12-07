@@ -1,0 +1,225 @@
+# GTA6 VIET HOA | phan final_p0716 | 221 dong | id 422438-422658
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 221 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0716_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+422438	Bring together ~INPUTGROUP_LOCKPICK_LSTICK_ALL~ and ~INPUTGROUP_LOCKPICK_RSTICK_ALL~ at the right spots to fill the semi-circles and hotwire the vehicle.
+422439	In a cargo container at Wild Hog Point.
+422440	Glad it worked out, but come on, your dick coming out was on purpose, wasn't it? You can tell us.
+422441	Draper Island South
+422442	In a couple days. We'll square everything up then start locking in some meetings. Vale and Abe are real busy.
+422443	Catalan Blvd - I
+422444	Gold Rope Infernus
+422445	Girl you're posting soooooo much.
+422446	Interior View
+422447	Vehicles inspired by hot rod culture, favoring exposed engines, flame decals, and speed.
+422448	~BLIP_STYLE_ACTIVITY_MEDITATION~ Meditation
+422449	Control Spin
+422450	Load Lethal Ammo
+422451	You can use Giorgio's vehicles in his Sky Garage ~BLIP_STYLE_GARAGE~ There's additional space to store your own vehicles.
+422452	52 year-old legendary football star pitches return to football
+422453	Waiting on you.
+422454	Global bank with locations across Leonida. Smaller branches can be robbed faster and with less resistance, but have fewer marked bills in their registers.
+422455	Spawns a '65 Vapid Dominator at your current location.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_RIGHT~
+422456	NW 17th Ave
+422457	LOB DUNKS~n~~n~NARCOS~n~VICE CITY~n~~n~KYLE LEWICKI~n~VICE CITY NARCOS~n~PPG | 22.7~n~3P% | 36.9~n~BLK | 0.2~n~REB | 4.1~n~POSITION: PG~n~NUMBER: 40~n~~n~OFFICIAL PARTNERS OF LOB | PRIMO
+422458	Approach a body of water and press ~INPUT_JUMP~ to dive in, or hold ~INPUT_JUMP~ to perform a trick.~n~~n~When in the water, hold ~INPUT_DIVE~ to dive deeper or ~INPUT_DIVE_ASCEND~ to surface.~n~~n~~b~Tip:~b~ While underwater, press ~INPUT_AIM~ to strafe in the water or swim backwards.
+422459	Interstate 404
+422460	One-off vehicles uniquely tailored for life in the swamps.
+422461	Agent
+422462	Sahara Tower
+422463	Meghan
+422464	I hated reading that, just so you know.
+422465	Nitrous campaign launch no laughing matter
+422466	VICE CITY CLUB DE FÚTBOL~n~~n~SOCIEDAD ANÓNIMA DEPORTIVA
+422467	@ShellyMainne63
+422468	Brute Boxville used for deliveries by a Grassrivers dessert shop.
+422469	Star
+422470	Sidearm
+422471	My boy know u followin him. Chill out
+422472	@dretoocool
+422473	Nile Monitor
+422474	@creepinnotsleepin
+422475	Approach the speaker ~BLIP_AMBIENT_INTERCOM~ to order from the drive-thru.
+422476	Providence Canyon Railroad
+422477	The color of the light.
+422478	A purple base card featuring The Ratster, a vehicle from The Legends of Ratface.
+422479	@CleanFreak888
+422480	Container 290 - Ocean Beach
+422481	9th Floor
+422482	Dunk's Trailer Drop-Off Discovered
+422483	Just want you to know I'm getting your drops. Still busy but you will get your cut.
+422484	Had a late one with D at the pussy palace. Not in the way you think. Got a meeting with the VYB promoter. Think D's about to hit it big.
+422485	Banks & Loans
+422486	Fishing spot for greater amberjack, where unusually large specimens can be found.
+422487	@harrysmiles
+422488	A set of collectible baseball cards picturing the Vice City Flamingos.
+422489	PARKING AVAILABLE | OPEN LATE | 1-999-374-0216
+422490	The cops may have found it
+422491	Archipelago Apartments
+422492	Formal Clothes Store
+422493	Wasn't sure you'd like it. Just a little something for now.
+422494	@cowboychristian17
+422495	This / That
+422496	Burst fire assault rifle with a custom Vice City wrap. Bought at Prestige Firearms in Vice Beach.
+422497	Mother Rushwood
+422498	@KylerKiller
+422499	By Jaylen Taylor~n~~n~It seems only yesterday that the passengers and staff at Vice City International Airport were running for their lives from a hail of bullets. Those lives are now returning to normal – the Vice City tourism trade wouldn't let anything as minor as runway-based armed robbery and a hijacked passenger jet crashing in the sea get in the way of vacation traffic.~n~~n~The thieves, believed to be the culprits behind a string of armored truck robberies across Vice City, attempted to escape with millions in unmarked currency deposits. Wine authenticator Janice Edwards was found drugged in an airport bathroom after the thieves stole her identity card to access a secure vault containing the cash.~n~~n~Unfortunately, CCTV footage was wiped, making it hard to identify the killers. But knowing how determined the Vice City police are, it won't be too long before the thieves are apprehended. Or they turn on each other, which is normally how these things go.
+422500	@TwillaDThumbs
+422501	Scrambler
+422502	Just bring the shit to my trailer and drop it in the stashbox ~BLIP_EMOJI_ROCK_HAND~
+422503	Saputka River East
+422504	The last unowned vehicle you drove will be marked on the map ~INPUT_MAP~~n~~n~Unowned vehicles can't be recovered if lost or destroyed. Items will be removed from the trunk if you get ~b~wasted~b~ or ~b~busted~b~.~n~~n~You may come across ~b~standout vehicles ~BLIP_STYLE_COLLECTIBLE_VEHICLE~~b~ as you explore Leonida. These vehicles have unique parts that can be lost if removed at a mod shop.~n~~n~~b~Tip:~b~ When breaking into a trunk, hold ~ACTION_VEH_ACCESS_TRUNK_STORAGE~ to clear it out and to stash your own items.
+422505	@Gia_HAHA
+422506	Deactivated ~BLIP_STYLE_VEHICLE_STAT_ALM_IDL~
+422507	Gyms and Pool
+422508	Kiosk at the Tisha-Wocka Flea Market serving hot dogs and drinks.
+422509	@antpants
+422510	Girl gotta train.
+422511	Seats
+422512	CCTV Footage Destroyed
+422513	Yasmani is after a high-end necklace. It might be at Peacock.
+422514	A man slipped into the back room of this store.
+422515	BAITING YOUR ROD~n~FISHING TIPS FOR A LARGE CATCH~n~By fishing veteran, Kieran Leaper
+422516	'84 Declasse Bobcat XL with a unique finish and an inflatable flamingo in the back. Parked in a lot in Bobcat Key.
+422517	Move to shallower water to open your phone and take a photo.
+422518	Xero Deli - Big Pine
+422519	A criminal clan of thugs and degenerates based out of Port Gellhorn. They're responsible for most of the illegal trade in painkillers up and down Leonida's Gulf Coast, as well as half the reports of public intoxication, indecency, and random violence in Kelly County.
+422520	Leonida has many popular nightlife spots ~BLIP_STYLE_STORE_BAR~ from local dive bars to high-end nightclubs ~BLIP_STYLE_ACTIVITY_NIGHTCLUB~~n~~n~These venues offer music and dancing. Some will also have a jukebox, pool tables ~BLIP_AMBIENT_ACTIVITY_POOL~ arcade games, and offer private services.~n~~n~Check the ~b~Activities ~BLIP_INDEX_ACTIVITIES~~b~ section of the map index ~INPUT_MAP~ for clubs you've discovered.~n~~n~~b~Tip:~b~ View regular bars and restaurants in the ~b~Food & Drink ~BLIP_INDEX_FOOD~~b~ section of the map index.
+422521	Sounds kinda nice, you should do it. Let's go hang out with him sometime. I wanna hear some Marauder stories.
+422522	@MetalDefective
+422523	The Bandana
+422524	You can buy guns at Hamlet Traders ~1b~
+422525	@PattyYates99
+422526	@BabbyBale
+422527	Inside that place. Found this... I dunno what it is? People's stuff. Blood on some of it. Bunch of old photos. The hell right?
+422528	~BLIP_EMOJI_FACE_HEARTS~ come to mamaaa
+422529	~BLIP_PICKER_MULTI~ Fishing Lures
+422530	Weight - Level : ~1~
+422531	Change Stance
+422532	A blue base card featuring President Blunt, a hero from Right Wing: America's Hero.
+422533	Final Chapter keeps the sugar flowing in Ambrosia
+422534	Make Money
+422535	~b~Tip:~b~ Stock up on Zombix at any convenience store ~BLIP_STYLE_STORE_CONVENIENCE~
+422536	Well, hate to hear that. Glad you're okay though.
+422537	VCIA N. Terminal D6
+422538	A rookie card featuring Atonga Alaalatoa, a football player for the Liberty City Wrath.
+422539	Rooster's Powersport Rentals
+422540	Spray-painted '79 Bravado Youga XL depicting a galleon at sea. Found at a boat repair business in Key Lento.
+422541	Hip-hop legend Dante Fresh gives back to Vice City
+422542	Coming back?
+422543	Money for Growler.
+422544	A classic tropical color tint.
+422545	@W3tJ3tt
+422546	 ~BLIP_PAYMENT_APP_OFFSHORE_TIER_5_ANIMATED~~1$~
+422547	NUMPAD .
+422548	@elchicken
+422549	Mischievous face
+422550	@mikae1
+422551	Midsize passenger cars with a standard trunk.
+422552	The Tower Tarot & The High Priestess Tarot
+422553	Key Lento Yard Sale
+422554	[thuds]
+422555	Relaxed outdoor bar and patio at the Albany Hotel serving beer, cocktails, and other drinks.
+422556	Capri's Corked Wines
+422557	Yasmani's Watch Job
+422558	@Jebania2000
+422559	Grab a quick snack to eat on the move.
+422560	@papiloca
+422561	He got the message.
+422562	You can't enter a mod shop while wanted as a known suspect.
+422563	Yasmani Vehicle Tip
+422564	Yeah, just got a call from her too.
+422565	I guess I'm not really that into the digital future. Best of luck though.
+422566	You can't enter the Bayside Apartment with a disturbance nearby. Come back when it's safe.
+422567	Spawns an HVY Bulldozer.~n~~n~~b~To unlock:~b~ Discover the HVY Bulldozer in the Progress menu.
+422568	@MOTOFOTO
+422569	ANNE FLORENCE~n~~n~VICE CITY CLUB DE FÚTBOL~n~GP | 28~n~G | 2~n~A | 7~n~SHT | 10~n~~n~RB 11~n~OFFICIAL PARTNERS OF ASS | STAKS
+422570	Get Shirley's Rum
+422571	Dodos Rising
+422572	A challenge was posted on Snapmatic to find murals across Vice City. Find 1010's works and take a picture from the hinted locations.
+422573	Steal a Buckingham Jubilee and sell it to Randy at Leonida Auto World.
+422574	Don't worry. There's still some time before she's supposed to show, you can relax and get in the mood.
+422575	MEGA MUSCLE BOOTCAMP~n~~n~~n~MON~n~UPPER BODY~n~~n~DYNAMIC WARMUP 30MINS~n~20 BARBELL CURLS~n~20 KETTLEBELL SWINGS~n~10 BENCH PRESS~n~20 HAMMER CURLS~n~15 WRIST CURLS~n~~n~X4 SETS~n~(IT'S GONNA HURT!!!)~n~~n~CARDIO~n~X 50 PUSH UPS~n~X 50 BURPEES~n~~n~~n~TUE~n~LEG DAY~n~~n~DYNAMIC WARMUP 30MINS~n~10 DEADLIFTS~n~20 KETTLEBELL SWINGS~n~20 GOBLET SQUATS~n~20 LUNGES~n~10 JUMPING SQUATS~n~~n~X4 SETS~n~~n~CHALLENGE OF THE DAY!~n~X 100 CRUNCHES~n~~n~~n~WED~n~BICEPS + TRICEPS~n~~n~DYNAMIC WARM UP 30 MINS~n~10 BICEP CURLS~n~10 BENCH PRESS~n~10 HAMMER CURLS~n~10 PUSH UPS~n~10 TRICEP DIPS~n~~n~X5 SETS~n~(SHOW US THOSE GUNS!)~n~~n~TO FINISH~n~X 100 BURPEES~n~~n~~n~THU~n~BACK + SHOULDERS~n~~n~DYNAMIC WARMUP 30MINS~n~30 PULL UPS~n~20 BENCH PRESS~n~20 LATERAL RAISE~n~10 SHOULDER PRESS~n~~n~X4 SETS~n~UNLEASH THE BEAST!!~n~~n~TO FINISH~n~X 100 PUSH UPS~n~~n~~n~FRI~n~UPPER BODY~n~~n~DYNAMIC WARMUP 30MINS~n~20 BARBELL CURLS~n~20 KETTLEBELL SWINGS~n~10 BENCH PRESS~n~20 HAMMER CURLS~n~15 WRIST CURLS~n~~n~X 4 SETS~n~~n~CARDIO~n~X 50 BURPEES~n~X 50 JUMPING JACKS~n~~n~~n~WORKOUT RULES~n~- NO CRYING - CRYING = 100 BURPEES~n~- NO SLACKING - SLACKING = 50 CRUNCHES FOR EVERYONE~n~- BE ON TIME - LATENESS = 50 PUSHUPS FOR EVERYONE~n~~n~~n~HAVE YOU...?~n~- HAD YOUR CREATINE~n~- ATE 5000 CALORIES~n~- CHECKED YOUR FORM~n~- JUICED UP
+422576	Hey pool boy, was the water too cold?
+422577	Leonida Manatee
+422578	Race in a loop through Vice City's industrial and business districts.
+422579	Gino's Nitrogen Ice Cream
+422580	Outdoor bar by the Conch King restaurant serving beer, cocktails, and other drinks.
+422581	Jewelry Bags
+422582	Papaya Ln
+422583	Stockyard Brew Works
+422584	@AnaProvanzono
+422585	The ~b~Guardia Brothers~b~ use the Saber Shipping facility for their cocaine business.
+422586	Available goal reached!
+422587	Druthers State Bank - Belville
+422588	@Keeshastigolbitties
+422589	@innocent_gyal
+422590	Rob 5 pedestrians.
+422591	Kraken Sculpture
+422592	Damn, someone's been feeding that thing well. That a female? Big female gators got some good ass hormones. I'll come get that thing soon.
+422593	Sup. We gon hit up Redshaw's if you lookin to get smoked. Meet us up there
+422594	Valuables
+422595	Lmk im waiting
+422596	Retrieve the groceries.
+422597	Emerald Springs Country Store
+422598	encrypted radio scanner that picks up frequencies from police comms
+422599	He can wait a little longer.
+422600	~b~Tip:~b~ Use the Scooter Bros app ~BLIP_APP_VEHICLE_MANAGEMENT~ to have a personal vehicle delivered or repaired.
+422601	Donks ~BLIP_STYLE_STORE_MOD_CAR_DONK~
+422602	Corinne
+422603	Fishing spot mentioned by Cal, who caught a 2.8 kg channel catfish here.
+422604	@NotUrAverageJo
+422605	Palmer Fisheries
+422606	I know. So much work though!
+422607	[door closes]
+422608	Vice City Horn
+422609	Rescue Rafa from Kidnappers
+422610	A retro card featuring retired basketball legend Christoph Schulz, a former player for the Vice City Narcos.
+422611	You've lost access to some ~b~GTA+~b~ benefits due to your subscription expiring.
+422612	~1~ Parking Spots
+422613	Hit 'n' Run VC regularly meet at this Ocean Beach parking garage for illegal street races through Vice City.
+422614	Rodgers Ranch - Zombie Range - Master Challenge
+422615	Love you. Mucha fuerza mija.
+422616	Container 451 - Downtown
+422617	Calique Rooftop Pool Bar
+422618	Modified heavy pistol used in a failed jailbreak. Discovered in a collapsed tunnel near Leonida State Prison.
+422619	Spend some quality time assembling furniture with Lucia.
+422620	Enter the Door to the Beyond
+422621	@RottenPeter
+422622	Some items and actions will temporarily extend your health ~BLIP_STYLE_PSI_HEALTH~ stamina ~BLIP_STYLE_PSI_STAMINA~ or focus ~BLIP_STYLE_PSI_SPECIAL_ABILITY~
+422623	CB
+422624	Giorgio has arranged a deal to solve your legal problems. Meet with Abe at his office.
+422625	Red-Tailed Hawk
+422626	ilove u bro.
+422627	Invest
+422628	Juvenile American Alligator
+422629	Mission Blip: Eddie
+422630	El Zun Zún
+422631	@Gaptoothwond3r
+422632	Yo hit me up
+422633	NW 27th St
+422634	Manuel's Jugular
+422635	The spotted moray eel uses its distinctive pigmentation to blend in against the coastal coral reefs where it makes its home.
+422636	Boho
+422637	South Leonard County
+422638	Nice haha
+422639	Sorry babe. Gotta meet up later.
+422640	New Personal Best
+422641	Ugh sorry I dunno what's goin on w me. I gotchu
+422642	Extremely Large
+422643	31~n~~n~You and your boyfriend, Chett Manly, are heavily petting in the girl's locker room. He calls you a prude for not putting out more and asks you to at least consider some hand stuff when the killer arrives, wielding a bloody axe. In an instant, Chett pushes him to the floor and yells at you to flee, tussling with the killer on the cold tiles. In the commotion the axe flies from the killer's hands and lands across the room.~n~~n~Do you:~n~Run to grab the axe~n~Turn to 289~n~Assume Chett will die, and run away without looking back to see what happens to him~n~Turn to 301
+422644	To find the rival cocaine shipment on a huge container ship, Giorgio will need a secret weapon. Vinny gets Lucia to help dog-nap Rocco, the coast guard's top drug sniffer dog. They trick the coast guard into searching a cruise ship docked at the port, then they grab Rocco and escape with him via helicopter.
+422645	NW 18th Ave - C
+422646	Hey, do me a favour kid, can you swing by Kenny's? Help him out.
+422647	Complete all Hunting challenges
+422648	Key Cloner ~BLIP_STYLE_VEH_STAT_KEYLESS_OFF~
+422649	Looks unreal
+422650	Peewees - Belville
+422651	Dude where'd you go?? Head to Hamlet. I'll meet you there.
+422652	Let's go, follow me!
+422653	~1~ ~2~ has been delivered
+422654	K well someone needs to. There's a pecking order round here and these douchebags need to know it. There's a dude with a clipboard, sign up when u get some balls.
+422655	Dolly and Darrel Zimmermann Parking
+422656	Peterson's Autoshop
+422657	@BadassNelly71
+422658	The gray fox makes its home throughout Leonida, and can be recognized by its mottled gray and tan fur. Hunt with a low-power rifle to preserve the carcass.

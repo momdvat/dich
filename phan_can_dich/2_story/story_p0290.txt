@@ -1,0 +1,266 @@
+# GTA6 VIET HOA | phan story_p0290 | 258 dong | id 94289-94549
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 258 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0290_ban_dich.tsv
+# --- nhom 0xc51dfeba4f394f62 ---
+94289	Yeah, maybe. Let's wait till the cash comes in from Sinfrontera.
+94290	Money?
+94291	~sl:0.17~You know, I don't know why he's got me on safe-cracking duty.
+94292	So, we're picking up explosives?
+94293	~sl:0:1.92~Brian's been in this business for forty years.~sl:0.65~Two things he's got, relationships and stories.
+94294	~sl:0:2.44~Okay, so... how we getting out?~sl:0.71:2.01~Sell the thing, you and me drive up,~sl:0.07~throw Tommy in the backseat and drive to Mexico?
+94295	You think we should head back home?
+94296	Ooh... I can't wait for you to see what I got you.
+94297	~sl:0:1.63~It's better he thinks someone's always home,~sl:0.02~than sniffing around when we're not.
+94298	Yeah, maybe. We can always drive back up there.
+94299	I mean, as straight as you gotta be when you're rich.
+94300	Hey, we've come a long way since Hank's Waffles.
+94301	What, you think we should have a kid and be doing this kinda work?
+94302	~sl:0.49~Only way out is up.
+94303	We'll stay on top of him.
+94304	You think this Randy guy's legit?
+94305	~sl:0:1.55~Yeah, I dunno.~sl:0.49:1.8~Raul did a good job of persuading her~sl:0:2.37~that we're the only ones who can get her out of whatever shit she's in, but...~sl:0.97~I think she'll give us what we need.
+94306	~sl:0:3.04~It was on the coke in the trunk of that car I stole for Raul...~sl:0.78:3.05~And like, taped across the mouth of that severed head dude.~sl:0.31~Is it like a gang symbol or something?
+94307	~sl:0.81:0.89~Okay.
+94308	Yeah, we should make sure we tell him that.
+94309	You like her that much?
+94310	Lucky them. They can afford to buy another car.
+94311	Yeah, don't worry. It's cool... so D, yeah, he'd got in some trouble here in the city.
+94312	Yeah, I'm down. Mmm.
+94313	~sl:0:0.9~Uh-huh?
+94314	Yeah, I guess it's your self-control and zen-like demeanor.
+94315	Oh man, I hope that Halfiax dude can get it done.
+94316	Maybe, depends how long these drinks go. Let's compare notes when we're done.
+94317	I know, I know...
+94318	Okay. We doin' this?
+94319	I mean, Raul uses him so he better be. A Zorrusso's a pretty nice car, right?
+94320	Wow, you just liking everything, huh?
+94321	We got to bring it to this place in Ocean Beach.
+94322	Dear, dear, friends.
+94323	Turns out, you don't need an account to make a withdrawal.
+94324	~sl:0:3.59~Yeah, Raul said he'd pay us ten percent on completion.~sl:0.33~Then we got to wait for the rest to come through.
+94325	~sl:0:0.9~Good call.
+94326	If Raul's there, we should tell him about hard drive, come clean with all of it.
+94327	~sl:0:1~Mm-hmm.~sl:0.38:4.08~Every day I wish more and more that bag had just been full of money or coke.~sl:0.32~Something simple.
+94328	~sl:0:2.55~Ohh, 'cause I'm the expensive one?~sl:1.26~Mm-hmm.
+94329	Think Halifax is still around, you don't think he's skipped town yet?
+94330	~sl:0:2.74~And now Raul wants us to rip off some coke dealers?~sl:0.52~What are we getting into?
+94331	Oh, will we?
+94332	~sl:0:2.4~He's got a lot banking on filming this thing with the ride.~sl:0.29~And the car's hot.
+94333	~sl:0.55:2.28~Excuse me, I'm calm.~sl:0.18~Definitely calm enough to crack a fuckin' safe.
+94334	What do you think he'll say?
+94335	Yeah, let's do that.
+94336	~sl:1.59~Yup, he had a lot to say about it.
+94337	~sl:0:0.9~So, hey.
+94338	~sl:0:3.09~Mm-hmm... you think our new business associate~sl:0.01~would be pissed if he knew we were connected to a guy like Boobie?
+94339	~sl:0:0.96~Dunno...~sl:0:2.85~Just when I worked for Brian we stayed the hell away from any cartel shit.~sl:0.22~We kept below that pay grade. They're bad fuckin' news.
+94340	~sl:0:1.45~He's probably still got a few friends.~sl:0.34~These guys always have "friends," you know?
+94341	Put off what?
+94342	Yeah. Alright. Let's do this for him, see how it pans out.
+94344	~sl:0:2.04~I'm guessing you're not much of an expert,~sl:0.05~considering you don't even have a bank account.
+94345	You know, I kinda like that.
+94346	You gotta meet Raul at that bar, right? Let me take ya.
+94347	There was a note. Didn't say who the buyer was, but...
+94348	Oh, yeah, okay. Good music, good food.
+94349	~sl:0:1~That's not us...~sl:0.27:2.42~We're selling that damn drive and we're getting the fuck out of dodge.~sl:0.12:0.99~You tell him that?
+94350	Probably good to get back home.
+94351	Where you looking?
+94352	Oh, can't wait.
+94353	Yeah, I think he's got a whole crew, need to go check that out.
+94354	You wanna go get that car, try and meet up with Raul?
+94355	His mom found him holding a big roll of bills for this local crack dealer,
+94356	After all that, you're not even gonna practice?
+94357	So, you wanna look around a little, since we're still up here?
+94358	~sl:0:2.23~I dunno. Maybe we should have given it to him.~sl:0.66:2.37~We might not find anyone else with his kinda connections and...~sl:0.01~what'd he call it?
+94359	Alright, you put it off long enough.
+94360	Small, but not that small. Besides, we're not connected to Boobie. D's our guy.
+94361	~sl:0:1.92~Okay, yeah, that checks out.~sl:0.41:2.09~The guy said there was a cartel involved.~sl:0.31~So, what's their deal?
+94362	~sl:0:3.89~Hell yeah I'm excited. Screw that cartel and its bullshit bank.~sl:0.89~Let's get 'em. Get that bag, baby.
+94363	~sl:0:2.44~It's not like we can just take the money and buy a house~sl:0:3.15~next to my aunt in Liberty City, and raise Tommy there, right?
+94364	I'm supposed to meet Raul at that bar.
+94365	Mm-hmm. I'm not taking it out of there for a minute.
+94366	Yeah, it's a good neck.
+94367	~sl:0.79~Bet he did.
+94368	~sl:0:1~Mm-hmm.~sl:0.53:4.1~No, no, you're right, you're right. Tommy fund all the way.~sl:0.48~And we'll get her number too next time so, y'know, just in case.
+94369	How much?
+94370	Let me tell you, that's the only time I've ever been happy to see them.
+94371	Mm-hmm. Cars are real old, though.
+94372	Shit, he might be divorced, but that dude is not homeless. He's definitely got money.
+94373	How slow does it grow?
+94374	Yeah, can't put it off forever.
+94375	Oh, I'm sorry.
+94376	~sl:0:2.54~We need passports, new identities, right?~sl:0.32:1.21~Where we gonna get those?~sl:0.7~Look, I don't feel like we got a real plan here.
+94377	Snapmatic.
+94378	~sl:0:5.99~Nah, most banks are like Fleecas or Shorefronts or, um, Lombanks, aren't they?~sl:0.53~Maybe this one's foreign?
+94379	“Professional standards.” I'm pretty sure about that.
+94380	~sl:0:4.02~Once we sell the drive, boom, we're rich, we get out of Vice City.~sl:0.17~But like, how far out though?
+94381	~sl:0:1.48~I don't think he's gonna be a problem.~sl:0.14:1.84~A little favor here, a little favor there.~sl:0.12~If we can stay off his radar, he might just forget about us.
+94382	Pff, I dunno.
+94383	I'll let you know if there's anything to worry about.
+94384	~sl:0:3.07~Yeah, so I found something in Halifax's storage unit.~sl:0.31~Seems like he got an offer on our statue.
+94385	~sl:0:2.54~You know what? I don't like your tone.~sl:0.23~I think you're being sarcastic.
+94386	~sl:0:2.72~Mm-hmm. And when we were driving back~sl:0:2.71~he was saying you and me need to hurry our asses up~sl:0~and do the same thing before we wind up dead.
+94387	For real, Lu.
+94388	Yeah, and hopefully he'll send some more of it our way.
+94389	We should probably go see Brian at that bar.
+94390	Some sort of conflict of interest? It is a small world.
+94391	Oh yeah? Hit me.
+94392	~sl:0:3.03~~tone~ [scoffs] ~tone~She tried to sell a house that...~sl:0.13~kinda belonged to M7.
+94393	~sl:0:2.6~Hold on, I'm skipping over all the cold ones.~sl:0.22:2.91~Uhh... Ooh.... What you think about this one?~sl:0.24:1.92~It's in Europe, on the coast.~sl:0.04:2.52~It looks like it's got some castles and shit.
+94394	Yeah. Kinda have to, right?
+94395	What? What did you see?
+94396	~sl:0.88:0.92~Okay.
+94397	Sinfrontera. You know much about 'em?
+94398	Okay, but don't forget.
+94399	What kinda trouble?
+94400	Non-extradition.
+94401	You pick, I'll go.
+94402	I don't want her thinking I kidnapped you or anything.
+94403	~sl:0:2.28~Well, everyone's chasing clout these days!~sl:1.08~These dudes must be a bunch of lurkers.
+94404	Okay, well, first off, we got the classic: Cuba.
+94405	You know, I can't find anything about these Polilla Negra dudes, it's like they don't even exist.
+94406	Relax, we aren't gonna get on any list we aren't already on.
+94407	Thousand, Lu. A hundred thousand.
+94408	~sl:0:2.49~We both showed up Sophomore Year.~sl:0.52~I came down to live with Grandma after my mom and all that...
+94409	Let me guess... Jimmy Canto?
+94410	C'mon, let's go talk to her ladyship, the Antique dealer, get our statue back.
+94411	Hear that.
+94412	~sl:0:6.03~Yeah, uh-huh. Non-ex. I want one of them fancy non-ex islands.
+94413	Alright, you ready to pay D a visit?
+94414	~sl:0:2.6~Yeah, they're gonna be real busy.~sl:0.15~It's just... I kinda like this neck.
+94415	You sure you're gonna be able to give it all up, just go straight?
+94416	~sl:0:1.37~Hey, should we go to Raul's place?~sl:0.13~The sooner we get this vault, sooner you get to start practicing on it.
+94417	~sl:0.27:0.7~What?
+94418	That's true.
+94419	~sl:0:2.1~You're supposed to meet that guy at the boat yard.~sl:0.22~I'll take you down there, make sure it's all cool.
+94420	Hey, you searching on a private tab?
+94422	Uh-huh, the carousel kid story... yeah.
+94423	Uh... yeah, that wasn't my finest hour.
+94424	~sl:0:3.53~Not if we can help it. I've hauled this kinda stuff before.~sl:0.3~Most of it's safe without a detonator, you can beat it up, it's not gonna blow.
+94425	Oh, I will. I'll do me all day, every day.
+94426	Okay, time to go see my mom.
+94427	That puts all our hopes in the drive being the big payday again, huh?
+94428	~sl:0:1.12~How much you think we need~sl:0:1.83~before you and me can pick up Tommy~sl:0:2.69~and live that good island life or whatever?~sl:0~Like, I dunno, you got a number, an estimate?
+94429	Cool, yeah. I'll tag along.
+94430	~sl:0:1.58~Okay, deal.
+94431	~sl:0:1.38~How much you think we need~sl:0:3.09~before we can go live that good island life or whatever?~sl:0.24~Like, you got a number? An estimate?
+94432	~sl:0:2.66~Yeah... it was a fuckin' mess.~sl:0.32:3.68~Then this tatted chick showed up, I almost got into it with her,~sl:0.05:1.8~but then the cops were like, right there.
+94433	~sl:0:3.91~You know, I got a real bad vibe off that dude from the start.~sl:0.8~Something about him's way off.
+94434	Do I ever.
+94435	Oh, just looking up some non-extradition islands.
+94436	Hey, let's head over.
+94437	Alright, I'll leave it. You do you.
+94438	Let's go to Raul's.
+94439	I bet you will.
+94440	Every one of those sounds like a win to me.
+94441	~sl:0:1.76~Yeah, I'm sure it's no big deal.~sl:0.09~He's probably just putting us in touch with one of his contacts.
+94442	Yeah, maybe. If you think so.
+94443	Okay, yeah... soon.
+94444	Thanks, dad.
+94445	Just... stay cool. We got this.
+94446	~sl:1.14:3.97~You were waiting for me on that motorcycle, my mom saw you and said,~sl:0.12:1.98~“Why you ride a bike like that, you want to kill yourself?”~sl:0.21~And what did you say?
+94447	~sl:0.08~What I tell ya? Don't get sucked into Hurricane Mia.
+94448	Ha. That's cute.
+94449	~sl:0:2.41~C'mon, let's go talk to Miss-high-and-mighty,~sl:0:1.83~stick up her ass, the Antique Dealer,~sl:0.09~get our statue back.
+94450	A what?
+94451	We've been waiting long enough... you wanna hit that bank?
+94452	Oh, you better believe it.
+94453	May as well.
+94454	So, how did D end up in Ambrosia anyway? He's like Mr. Vice City.
+94455	~sl:0:2.95~Hey, I haven't heard from Brian since we picked up the hardware.~sl:0.42:2.16~I meant to ask you, is he, uh,~sl:0.5~pissed about being dragged into all that?
+94456	You kidding? I'm just in it for the money, baby. I get that, and I'm good.
+94457	100k. Didn't what's her fuckin' face say it was priceless?
+94458	~sl:0:2.09~See, that's the problem with sketchy motherfuckers,~sl:0.21~you need 'em, but you can't trust 'em.
+94459	Yeah, yeah I think so.
+94460	I didn't know she was your mom...
+94461	We'll get to know the neighbors, I guess.
+94462	~sl:0:3.52~Dude, she's the kind of person who turns money into more money,~sl:0.33~I don't wanna be running around like this my whole life...
+94463	No, no, you're right.
+94464	If he can do all that.
+94465	~sl:0:3.46~Ten percent, should be enough for a condo or something, we're cool.~sl:0.29~Just got to run defense with Boobie until we're out.
+94466	I don't know much about it, but yeah. We just show up I guess, right?
+94467	~sl:0:2.44~We're not gonna find anyone else with his kinda connections,~sl:0~what'd he call it? “Professional standards.”
+94468	~sl:0:3.34~So, you gotta tell me, what's Boobie like?~sl:0.44~Met him so quick the other night I didn't really get a read on him.
+94469	~sl:1.47:2.3~We're not gonna blow ourselves up, are we?~sl:1.17~'Kay.
+94470	You know anything about a black butterfly?
+94471	“Back the fuck off, lady, I'm not in the mood.”
+94472	A hundred.
+94473	I suppose we should get that car, try and meet Raul.
+94474	~sl:0:3.87~Uhh... Nah, not pissed exactly, just...~sl:0.16~glad to be retired type thing.
+94475	~sl:0:2.32~Cartel's gonna need to stock up on coolers.~sl:0.4~That's a lot of heads in there.
+94476	This crack dealer was Boobie, wasn't it?
+94477	Yup. Sounds good.
+94478	~sl:0.57:2.35~I know, I just thought...~sl:0.28~I don't know, that this real estate thing... could be good for her.
+94479	~sl:0.18:3.7~Hold up, this one's in the Caribbean. Wow. It's small.~sl:0.35:4.09~A hundred and one square miles. Population forty-eight thousand.~sl:0.4:2.88~Damn... Like, that's the whole island.
+94480	Uh, he's something. He asked about you.
+94481	Million?
+94482	I didn't say it like that.
+94483	Yeah, for sure. Man makes it look good.
+94484	You wanna go hit up Halifax?
+94485	I want one of them fancy islands, though.
+94486	We really shouldn't make Brian wait for us at a bar.
+94487	Yeah... I mean, no, but we're gonna be fine.
+94488	Mmm, sounds shady. I'll come down there with you, make sure it's cool.
+94489	~sl:1.45~You remember when you two met?
+94490	Yeah, what's the opposite of a smash and grab?
+94491	I wanna put my feet up and have my money make the money.
+94492	I know, right? Thanks.
+94493	Let her handle her own shit.
+# --- nhom 0x81d6bf3e9198b1a3 ---
+94494	What the fuck?~n~~m~Shut up.
+94495	You're not allowed to speak. You're a statue.
+94496	~tone~ [groaning] ~tone~
+94497	What do we got?~n~~m~Fresh meat.~tone~ [laughs] ~tone~
+94498	Woof!~n~~m~~tone~ [gasps] ~tone~
+94499	She's a pretty one.
+94500	Where are you taking me?~n~~m~Get in the car, asshole.
+94501	What the fuck are you doing?~n~~m~Shut up!
+94502	You see somebody you know?
+94503	~tone~ [laughs] ~tone~Yeah, we're gonna have fun with you.
+94504	Come on. Okay.
+94505	Come on, dollface.
+94506	You were warned.
+94507	Get in the car, asshole.
+94508	Where the fuck are we?~n~~m~No! No! No!
+94509	Oh, I'm sorry!
+94510	Office Dickover, enough. Wait outside.
+94511	We were reasonable.
+94512	D'you see somebody you know?
+94513	Give us a moment, then bring the first one out.
+94514	Is it fucking annoying?
+94515	Ba-da ba-da, ba-da, ba-da ba-da, ba-da ba!
+94516	Now strike a fucking pose!
+94517	You all know why you're here.
+94518	Come on, asshole. Strike a pose.
+94519	I'll see you inside.
+94520	Is my drumming disturbing your peace and quiet?
+# --- nhom 0x4e395f229f6f8da2 ---
+94521	Tantrilogical?
+94522	I Got That
+94523	Moved...
+94524	Flaccid Drum...
+94525	Sex Thing?
+94526	Sounds Personal
+94527	1.4 Billion?
+94528	Umm... Ok...
+94529	Uh... Cool...
+94530	Flaccid Drum?
+94531	Those Words Suck...
+94532	This Was A Mistake...
+94533	Gave It Up?
+94534	Ocean Beach?
+94535	Uh-Huh
+94536	Mentalectual?
+94537	Blah Blah Blah...
+94538	Ugh
+94539	That's Four Words...
+94541	That Right?
+94542	Worth It...
+94543	So I See
+94544	Bio-Artificial?
+# --- nhom 0x3070788b6367bd72 ---
+94545	Wake Up
+94546	Hungover?
+94547	Sleep it Off
+94548	Someone's Drowning!
+# --- nhom 0x730cdca6bb49045f ---
+94549	Spread 'em.

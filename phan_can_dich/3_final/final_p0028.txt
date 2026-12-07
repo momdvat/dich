@@ -1,0 +1,324 @@
+# GTA6 VIET HOA | phan final_p0028 | 318 dong | id 212998-213315
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 318 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0028_ban_dich.tsv
+# --- nhom 0x26b72df58a964fdf ---
+212998	~sl:0:3.25~You know how much work I've had done that you just fucking ruined?~sl:0~If I didn't get all my treatment for free, I'd fucking sue your ass!
+212999	~sl:0:3.26~Whoa, hey, hey! What was that about? That's my friend!~sl:0:2.29~Uh, well, a potential business partner...~sl:0:1.88~but it could turn into a lifelong friendship...~sl:0:1.53~depending on how much money we make.~sl:0.4~But, still, why'd you do that?
+213000	~sl:0:4.84~Why do lowlife losers like you always try to take it out on the successful?~sl:0:4.32~You think it's all about you? Well, bad news... it's all about me!~sl:0~I have a private jet, and a laser hair removal technique named after me!
+213001	Get down from there, right now!
+213002	Fine. I'm through with this shit!
+213003	That's right boy, don't let this loser push me around!
+213004	Hey... it's rude to stare, okay?
+213005	Fine, fine! I'm leaving!
+213006	~sl:0:1.89~Okay, I don't have time to wait around~sl:0:3.79~for however long it takes you to form a thought, let alone verbalize it,~sl:0~so I'm just gonna get on with my fucking life...
+213007	Huh, okay then...
+213008	Hey, watch it! You know they could sue you for that, right? I'll even let 'em use my lawyers!
+213009	~sl:0:3.49~Oh, and by the way, lady, if you weren't so Goddamn rude,~sl:0:3.39~I could've gotten you a job as an esthetician. Yeah!~sl:0~Too bad the only thing on your resume is being a huge bitch!
+213010	Oh God, you're soaking wet! Don't come anywhere near me, okay, this outfit costs more than what you make in a year!
+213011	Hey! Excuse you!
+213012	Ah! What's your Goddamn problem?
+213013	Seriously? I ... ugh, no, I'm not gonna waste another second on whatever this is...
+213014	Get your hands off of her!
+213015	~sl:0:2.17~You think you deserve some kind of pity?~sl:0:3.46~Like, “Aw, I'm so worthless! Feel bad for me!”~sl:0:1.55~No. Not happening.~sl:0:4.72~All you deserve is a slap across your ugly, rough, and uneven face!~sl:0~Get your life together, and some laser skin resurfacing!
+213016	Not right now, in the zone...
+213017	No, no, don't waste your time...
+213018	~sl:0:2.29~Whoa, whoa, wait, you're just, what, done?~sl:0.53:3.02~You think you're done here just because you said so?~sl:0.24:3.44~Uh-uh, nope, that's not how this world works.~sl:0.04:3.49~The meeting isn't over until the most important person says so.~sl:0~And I'm not done yet!
+213019	~sl:0:3.77~You are just such a waste of space. Literally!~sl:0.08:2~You're completely worthless.~sl:0.02:3.73~You add nothing to the world except making me late to a reservation.~sl:0~You could die right now and the only thing I would feel is a little hungry!
+213020	What the... how could you do that? What the fuck?
+# --- nhom 0x868fbf907de438c2 ---
+213021	Escape with Jason
+213022	Defend ~o~Jason~s~
+213023	~1~ Get Case
+213024	Regroup with ~o~Jason~s~
+213025	Escape with Lucia
+213026	Regroup with ~o~Lucia~s~
+# --- nhom 0xdc8465d298c2fc0c ---
+213027	This is stupid, I'm outta here...
+213028	You know it's my job to fuck you up, right?
+213029	Get the fuck outta here, I'm not interested...
+213030	Goddamn asshole...
+213031	I mean it, asshole, get down!
+213032	How much you had to drink, man?
+213033	How're you doin'?
+213034	You wanna do this? Come on!
+213035	Ain't gonna be much of a show - I'm about to crack this asshole's face in two, that's all...
+213036	Fuck it, sure...
+213037	Know what, your dumb ass ain't worth it...
+213038	This area's private! Get out, you freak!
+213039	Look, I'm on probation, I can't be getting involved with this shit...
+213040	If this was a fair fight I would've fucked you up!
+213041	You lost, or what?
+213042	Maybe take a walk, buddy. I think you need the fresh air...
+213043	What, is there something else?
+213044	Good seeing you again...
+213045	Argh, Goddammit, come on...
+213046	Are you kidding? No, this is my fucking house!
+213047	Are you just looking for trouble, or what?
+213048	Uh, hey!
+213049	Fuck! Come on, what's your problem?
+213050	How the fuck would I know?
+213051	If you're following me, you're making a big fucking mistake...
+213052	Whatever, freak...
+213053	Fucking hands off me!
+213054	Let's just talk it out, how's that sound?
+213055	Beat it! Don't make me come over there...
+213056	Hey! Get lost!
+213057	I'm about to mess you up!
+213058	You got something to say to us? Huh?
+213059	You don't think I will?
+213060	Come on, asshole, I know you're here!
+213061	You talk too much, asshole, fucking do something!
+213062	If I can't fix this up, I'm gonna find your ass!
+213063	There you go, cops are comin'. Should've just listened to me, asshole...
+213064	Don't pretend you didn't hear me!
+213065	Yeah, go ahead, keep talking, see how it ends up for you...
+213066	Hey, there she is!
+213067	What? Come on...
+213068	Hey, move it...
+213069	Over there, that way!
+213070	Fine... but if I see you again, I'm gonna put you in the fucking ground, you hear me?
+213071	This asshole! What's up?
+213072	You made your fucking point, okay? Come on...
+213073	Goddamn pathetic...
+213074	You're going to jail asshole. And take it from me, they're gonna eat you alive in there!
+213075	How about you leave us the fuck alone?
+213076	You wanna deal with this bullshit, go for it...
+213077	If I see you again, I'm gonna put you in the fucking ground, you hear me?
+213078	What are you even doing? Ugh, I got this...
+213079	Stop making this difficult, let's go!
+213080	Ah, shit! You're fucking dead!
+213081	Welcome back! You've been good, man?
+213082	Bah... I knew bitches like you inside. Ain't worth my fuckin' time.
+213083	Either you walk out of here right now or I throw your ass out, what'll it be?
+213084	Leave the ladies at home, huh?
+213085	You think I'm letting you back in? No fucking way!
+213086	Get the hell outta my house, right now!
+213087	Maybe think twice about that...
+213088	Great, another drunk asshole...
+213089	Okay, it's not funny, get your ass down!
+213090	What the hell? You want me to throw your ass out myself?
+213091	Okay, you're fucking done, let's go!
+213092	Yeah, I got this asshole over here harassing me, can you send some cops over?
+213093	You wanna get the cops involved? I'll fuckin' call 'em!
+213094	I'm sick of you hanging around, freak, get lost...
+213095	Hey, hey... big mistake, you dumb fuck.
+213096	I'm about to get the cops down here. That what you want?
+213097	Pathetic little shit!
+213098	Okay, what the fuck's your problem?
+213099	Hey, fine with me...
+213100	I am not getting paid enough for shit like this, no way!
+213101	Hey! Someone there?
+213102	You know what? I'm getting out of here before I do something I shouldn't...
+213103	Hey! That's my fucking car!
+213104	Babe. You better calm your shit, if you want in...
+213105	Why do chicks always gotta act like fuckin' idiots?
+213106	How about you leave us the hell alone.
+213107	Hey come on, that's enough...
+213108	Fuck, yeah.
+213109	Yeah, you can sit your dick right here on the sidewalk, my man...
+213110	You're really pissing me off, okay? Knock it off!
+213111	You got something to say? Huh?
+213112	Don't make me throw you outta there, okay?
+213113	We're not fucking around, got it?
+213114	Someone broke into my house. Can you send someone to deal with this shit?
+213115	You and me. Get the fuck out of the car, let's go!
+213116	I think it's time for you to get the hell outta here...
+213117	Move before I fuck you up!
+213118	Alright that's it, you gotta go...
+213119	What the fuck? Fuck you!
+213120	You want me to call the fucking cops?
+213121	You're weird, so you're not getting in, simple as that.
+213122	Goddamn piece of shit!
+213123	Okay, that's it, time to go! Out!
+213124	You gotta get outta here, now!
+213125	You want me to call security, huh?
+213126	Hey, 'sup...
+213127	You know, whatever.
+213128	What's your fucking problem, what do you want, huh?
+213129	Hey, come on, that's enough...
+213130	I'm not saying it again, get the fuck outta here!
+213131	I ain't sticking around for the cops, I'm violating probation right now. But I hope they mess you up!
+213132	Fuck it, I'm not feeling this anymore...
+213133	'Ey, someone's havin' a good time...
+213134	I'd think twice about following us, if I were you...
+213135	Why are you looking at me?
+213136	Stop, right now!
+213137	You're just gonna stand there?
+213138	If you're gonna act like a bitch, you ain't getting in. That's that.
+213139	You cut it out!
+213140	You think you tough, uh? I seen bitches like you call for their mommas before they finished intake!
+213141	Oh, we're way past you talking your way outta this...
+213142	I can handle this, trust me...
+213143	Oh, real funny you dumb fuck, what else you got to say?
+213144	Why're you acting like a bitch?
+213145	Yeah, this the police? You better get here, like, now.
+213146	Do I need to come over there and settle that shit?
+213147	How about I just pretend I didn't hear that...
+213148	You need a man to take care of this for you?
+213149	You better listen to her!
+213150	Hey, freak, you wanna keep staring, I'm right here!
+213151	Hey, come on! Let's just take a sec, okay?
+213152	Yo, why're you being like this?
+213153	You wanna quit?
+213154	First shot's free, come on!
+213155	Whoa! The hell?
+213156	Uh, why are you talking to me?
+213157	Alright, I got shit to do...
+213158	You wanna go in, you gotta leave that with me.
+213159	Ah, fuck! My nose! Again! Ugh, you fuck!
+213160	Come on, you fuck!
+213161	You want us to knock your ass out or what?
+213162	You want a problem, you got one!
+213163	Cut that shit out, right now!
+213164	Hey, freak. Go away.
+213165	I'm supposed to always let girls in, but I might make an exception for your rude ass...
+213166	Hey, can you not do that here?
+213167	Cut the shit, or I put one in your fucking skull.
+213168	Hey, you better send some cops down here, or I'ma have to start taking care of shit...
+213169	I've had enough of this shit. You're fucking done!
+213170	What're you gonna do?
+213171	I told you! You don't mess with me!
+213172	What the hell're you doing? You can't be here.
+213173	You think I'm an idiot? This don't even look like you. Get the fuck outta here...
+213174	Die you fuck!
+213175	What're you waiting for, bitch?
+213176	Fuck even is this, you on crack or something?
+213177	Fuck you. Almost got your head kicked in...
+213178	Hey, don't fuck around with that, okay?
+213179	Just do as he says, okay?
+213180	Okay, enough!
+213181	I don't know what's going on with you, but it's not in the cards today. Come back another time...
+213182	Keep it up, see how it goes...
+213183	Quit it! Right now!
+213184	Look, whatever you're gonna do, just leave us alone!
+213185	Whatever the fuck you think this is... rethink it.
+213186	Seriously, why don't you get the fuck outta here...
+213187	Are you trying to pick a fight?
+213188	You've got all this shit to say – what you got to do?
+213189	Wait, what the fuck did you just say to me?
+213190	This is a waste of my time, we're done here...
+213191	Time to fucking go. Got it, asshole?
+213192	Seriously, you gotta stop that shit.
+213193	We don't wanna be involved in whatever this is, so just leave us alone...
+213194	What is it? What do you want?
+213195	Hey, knock it off!
+213196	Nope, that's not happening!
+213197	Let's just fucking go...
+213198	You trying to get your ass kicked, is that it?
+213199	This is just sad, man, let me get in here...
+213200	'Ey, c'mon, now.
+213201	You sick fuck, I'll kill you!
+213202	What, you don't think I'll do it?
+213203	You're gonna regret this!
+213204	We're leaving, okay?
+213205	Hey, fucking stop!
+213206	I don't give enough of a shit to deal with this...
+213207	Come on, you don't wanna do this.
+213208	Say one more thing! Come on!
+213209	How about you fuck with me... I'm feeling like a fight!
+213210	I better not see you around here again, got it?
+213211	Just think about this...
+213212	What the hell? Why don't you come out here, huh? Let's go!
+213213	That piece of shit right there...
+213214	What now, asshole?
+213215	Hey, take care of yourself, there's some crazy asshole back there...
+213216	Ah! Fuck am I tryin' to kill you for?
+213217	Hold on a sec, you talking shit?
+213218	You know what? You do you. I'm done.
+213219	You must be fucked in the head if you wanna do this thing again...
+213220	Whatever, this shit's between you guys...
+213221	Yeah, I really don't give a shit.
+213222	You're lucky I didn't put you in the fucking ground, bitch!
+213223	Could you stop staring at me?
+213224	At least I work for a living. What do you do? Sell pictures of your butthole on Peekhole?
+213225	This is private property. You know that, right?
+213226	I'm a bit busy, asshole.
+213227	I know you're good, go on in...
+213228	Show this asshole we don't fuck around...
+213229	Just be smart here, okay? Think this through!
+213230	You're lucky I'm in a good mood...
+213231	Agh! No, screw this!
+213232	Take you drunk ass and go home.
+213233	Nah, you can beat it.
+213234	I'm sick of this shit...
+213235	Hey asshole! How about you take a fuckin' walk?
+213236	Uh-uh, no way... asshole!
+213237	You hear me? Go!
+213238	Okay, fine... fine... just don't do something you'll regret.
+213239	Just leave us the fuck alone, Jesus!
+213240	I don't know who the fuck you are, but you gotta go!
+213241	Oh, what the... Shit, okay...
+213242	You better pray you don't see me again...
+213243	Didn't get enough the first time? Fucking dumbass...
+213244	Go on in. Just don't get...weird in there, alright?
+213245	Come on, freak, I know you heard me!
+213246	Alright, know what? We're over your shit...
+213247	Back off, asshole!
+213248	That's why you don't mess with me! Got it?
+213249	Leave. Go on.
+213250	Don't take that shit!
+213251	Leave, right now! All of you!
+213252	I mean it, it's time for you to go...
+213253	Hey, keep it up and you're gonna have a big fuckin' problem, you hear me?
+213254	Hey, it's not even worth it, come on...
+213255	If you don't get out of here right now, I'm calling the cops...
+213256	Out of the car, now!
+213257	Yeah, real nice...
+213258	Screw this, I'm done...
+213259	Okay, sure, just... calm your shit...
+213260	You need me to say it again? Fuck off.
+213261	Fuckin' clown!
+213262	Might as well get lost, I'm not changing my mind...
+213263	If you wanna fuck this asshole up a little bit, I won't say anything...
+213264	What the hell's going on over there?
+213265	You gotta leave the talent alone.
+213266	I said go! Now, asshole!
+213267	Can't talk now.
+213268	That's it, you're done.
+213269	That's enough, you need to get out of here. Now!
+213270	Move or I'll move you my Goddamn self!
+213271	What are you gonna do, huh?
+213272	You can't be here, you gotta go.
+213273	I'm walking away now, okay?
+213274	Uh, what was that about?
+213275	Oh, seriously? Round two? Fuck...
+213276	They okay? Who did this?
+213277	Girls' night, okay...
+213278	Nah, I'm not dealing with this bullshit...
+213279	I don't give two shits, asshole. You can fuck off now!
+213280	I'm watching you, freak...
+213281	Time for you to leave asshole, before we make you leave...
+213282	Last chance before I remove you myself! Go!
+213283	Oh, damn! Are you good?
+213284	I got stuff to do.
+213285	What, you just gonna ignore me like some bitch?
+213286	What, you gonna shoot me or something? Yeah, right...
+213287	Agh! Screw you, fucker, I'm calling the cops!
+213288	How about I get the cops to come deal with you, that what you want?
+213289	Come on, what's your problem?
+213290	Fucking pathetic...
+213291	I got this asshole here causing issues, can you send some officers over?
+213292	You wanna start shit, start it!
+213293	You know what? Fuck it, they don't pay me enough for this shit...
+213294	Oh shit, who the hell are you?
+213295	What're you coming back here for, you want an ass kicking this time?
+213296	You gotta cool it. Can't act like that in here.
+213297	I knew you was a coward!
+213298	Hey, you wanna deal with this loser, I ain't in the mood...
+213299	You gonna keep this up, now?
+213300	Nope... that's not how this is gonna go...
+213301	You don't mess with her, you got it?
+213302	You about to get real hurt!
+213303	Just let him do his thing, okay?
+213304	I'm not goin' anywhere, what're you waiting for, huh?
+213305	Not happening, you fuck!
+213306	Hey, he's talking to you!
+213307	Park your vehicle, then you can come in, okay?
+213308	I'm fucking done with this shit!
+213309	Don't even think about coming back.
+213310	Get away from me, right now!
+213311	Hold on a sec, can't you see I'm fucking talking to someone here? What do you want?
+213312	I'm not wasting any more time on this!
+213313	Go on. Pussy out. Right now. Pussy the fuck out.
+213314	What a fuckin' loser...
+213315	Gotta keep everyone safe, you ain't coming in with that...

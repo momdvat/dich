@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan final_p0565 | 350 dong | id 382723-383072
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0565_ban_dich.tsv
+# --- nhom 0xfaea837541965167 ---
+382723	'Ey! Watch it! Shocker!
+382724	Dispatch, 621's on scene!
+382725	Set a perimeter! Let's go!
+382726	621, nothing here, gonna move out.
+382727	Got visual on them!
+382728	I wanna see your hands! Hands! Now!
+382729	They got everything!
+382730	Come down, right now!
+382731	'Ey! Officer's been hit bad!
+382732	621, got a vehicle here, might be our perp...
+382733	Police! Stay still!
+382734	Ah fuck! They ran off!
+382735	621, I got multiple bodies here, dispatch!
+382736	Wanna run that by me again?
+382737	Haven't seen her yet!
+382738	'Ey, what've you guys been up to?
+382739	You really messed up now!
+382740	This area's clear!
+382741	Alright, now face me...
+382742	Might have our suspect here!
+382743	Flash going out!
+382744	Stay still! Stay right there! Don't move!
+382745	Guess they aren't a problem...
+382746	We need backup now!
+382747	Don't try to intimidate anyone with that...
+382748	Delivery's gone! They got it!
+382749	Put down the weapon! Do it!
+382750	Ready to PIT! Give me the okay!
+382751	'Ey, man, I'm technically still a rookie so... I'll go...
+382752	Shock them! C'mon!
+382753	That did it! Suspect's lost control!
+382754	Hey! Don't go over there!
+382755	What's the mask for? Just a look you're trying out?
+382756	Stop your vehicle immediately.
+382757	Yeah, you're not gonna do anything. I can tell.
+382758	Searching for our guy!
+382759	Alright! Now hands up! Do it!
+382760	Get off! Get off me!
+382761	Don't cause any more problems...
+382762	Don't make us force you...
+382763	I already warned you once, don't do that here.
+382764	Dispatch! This thing can't drive!
+382765	Take that outside, c'mon.
+382766	Either come out or the dogs are coming in!
+382767	Got weird activity here, gonna investigate.
+382768	Just stop all that!
+382769	'Ey! She's boxed in!
+382770	Last warning or you will be shot!
+382771	You recording? Just move along, alright?
+382772	Don't move! You understand me? Do. Not. Move.
+382773	'Ey, no running!
+382774	Give a shout if you see them!
+382775	Police! Come out where we can see you!
+382776	Drop it or I will use force!
+382777	I don't have eyes on suspect!
+382778	Hold up... what do you want?
+382779	Move your vehicle! C'mon!
+382780	C'mon, you don't gotta flip out or nothing...
+382781	They just pulled a knife!
+382782	I was talking to you!
+382783	Stop! I will use this stun gun!
+382784	Eyes up, someone's been following us...
+382785	Go ahead, move along!
+382786	We gotta find them! Don't just give up!
+382787	No more warnings! Do it now!
+382788	'Ey, lemme talk to you really quick...
+382789	Get off that scooter, c'mon!
+382790	This area isn't safe! Clear out now!
+382791	What're you causing trouble for, huh?
+382792	Move along, miss.
+382793	'Ey, you! Knock it off, and get outta here.
+382794	Alright! Alright! I'm giving up!
+382795	Feels like you got something else going on. You need some cuffs to start talking?
+382796	Yeah, okay, tough guy...
+382797	They got a gun! Watch them!
+382798	Don't act like you didn't hear me.
+382799	Come take a seat in the cruiser, c'mon...
+382800	Alright, I'm done, let's go find some real action.
+382801	'Ey! Get outta here!
+382802	621 moving to PIT!
+382803	621 joined the party, dispatch.
+382804	You have to stop now!
+382805	Do what I say or get shocked!
+382806	Walk out slowly with your hands up!
+382807	'Ey! You! Leave right now!
+382808	Send in SWAT! ASAP!
+382809	I see them! Approaching now!
+382810	Checking something out, standby...
+382811	This whole area's off-limits.
+382812	621, no visual but still searching.
+382813	I want the engine off!
+382814	'Ey! Stop running!
+382815	Keep that gun down! Don't raise it!
+382816	Everyone back up! Let's go!
+382817	Keep going, keep going...
+382818	Perp's in a vehicle!
+382819	Quit playing around, put it away.
+382820	You! Stop what you're doing!
+382821	Uh, yeah, nah, not a match, Dispatch.
+382822	We want those hands up!
+382823	Yo! Got them!
+382824	If you don't come out, we'll come get you!
+382825	Ah shit! They got the truck, dispatch!
+382826	Perp's on the train! Where's the next stop?
+382827	Those hands stay in the air!
+382828	I will make you stop!
+382829	Need this area cleared! C'mon!
+382830	Still don't have them, dispatch...
+382831	Final warning! Leave!
+382832	Rock and roll!
+382833	Move right now!
+382834	It's just a car accident.
+# --- nhom 0xeabcc1642810a510 ---
+382835	Gonna search everyone?
+382836	Better lay low
+382837	Planted...?
+382838	So reassured...
+382839	Slow night?
+382840	What a surprise...
+382841	Cops...
+382842	Hid it in your ass?
+382843	What'd He Do?
+382844	Keep your head down
+# --- nhom 0x66f19551e78c7241 ---
+382845	Outfit added
+382846	Take the outfit back to Jason
+382847	Buy a new outfit
+382848	Return to the store when you have enough money to buy a new outfit.
+382849	Outfit for Jason added to your wardrobe.
+382850	Buy an ~o~outfit~s~ for Jason
+# --- nhom 0x968b93040d5e77b0 ---
+382851	In Filipino: Oh God! I lost them!
+382852	In Filipino: Huh? I don't see them?
+382853	Stop hiding, you baby!
+382854	You not understand me?
+382855	In Filipino: Come! Someone broke in!
+382856	Don't piss me off...
+382857	In Filipino: Don't let her run away!
+382858	'Ey! How you all get in here?
+382859	Don't run! I'm not finished!
+382860	You go, or you get hurt, okay?
+382861	In Filipino: I found them!
+382862	In Filipino: Chase those people!
+382863	In Filipino: 'Ey! Over here!
+382864	You should all leave now, understand?
+382865	In Filipino: Enough! We're done searching, it's over!
+382866	In Filipino: Come, help look!
+382867	'Ey! No!
+382868	'Ey! What you doing here?
+382869	In Filipino: When I find them...
+382870	In Filipino: They're right here!
+382871	No, no! Get out!
+382872	In Filipino: Don't let them drive away!
+382873	You understand this, yes? Go!
+382874	In Filipino: Hey, did you see that?
+382875	In Filipino: Get closer!
+382876	'Ey! You can't be here!
+382877	I don't understand your stupid accent. Move on.
+382878	Just another junkie!
+382879	In Filipino: Keep an eye out... Something's going on...
+382880	In Filipino: I told you we were too obvious!
+382881	In Filipino: No! They escaped!
+382882	Do you understand me now?
+382883	In Filipino: Where are they?
+382884	You go now, understand?
+382885	In Filipino: I got you!
+382886	In Filipino: Everyone get over here!
+382887	In Filipino: Shit! Is this a fed?
+382888	In Filipino: There's another enemy!
+382889	In Filipino: What now? Can't you do anything yourself?
+382890	In Filipino: 'Ey, there they are!
+382891	Nowhere to go now!
+382892	In Filipino: Whatever.
+382893	In Filipino: Who is this asshole? What do they want?
+382894	You. Go away. You not understand me?
+382895	In Filipino: Oh no... That's not good...
+382896	You all go to hell!
+382897	In Filipino: There's a situation over here!
+382898	In Filipino: Help me look for this criminal!
+382899	In Filipino: Shit... Did Rocky say anything?
+382900	In Filipino: I need some backup!
+382901	In Filipino: Come here! I need some help!
+382902	I told you to leave! So leave!
+382903	Hey! What you doing here?
+382904	In Filipino: Careful! The chemicals! Shit!
+382905	In Filipino: Never mind! It's nothing!
+382906	You! Stop! Now!
+382907	This is it! Huh?
+382908	In Filipino: Anyone see them? I think they're gone.
+382909	In Filipino: You're finished!
+382910	I fucking kill you, you hear me?
+382911	In Filipino: I got this one, you get the other!
+382912	Go on. Fuck you, go.
+382913	In Filipino: Get over here! We teach this animal a lesson!
+382914	You stupid? Huh?
+382915	In Filipino: Somebody's in here!
+382916	What? Who are you?
+382917	In Filipino: Spread out and find them!
+382918	In Filipino: Someone's coming! They have a gun!
+# --- nhom 0xd2299d2cb1f018df ---
+382919	Oh shit, you didn't get enough the first time, huh?
+382920	The fuck man! Shit!
+382921	Startin' shit you can't finish? Whatever, pussy...
+382922	Shit... what you gonna do?
+382923	Alright, I'm headin' out.
+382924	Cops gonna beat your ass when they get here!
+382925	How about I fuck you up, see how good you drive then!
+382926	Nah, let's go! You and me, come on!
+382927	How about I hit you, is that what you want?
+382928	You do anything besides talk? Cause I wanna see that!
+382929	Hah, your shit is weak!
+382930	Why the hell are you still hangin' around here?
+382931	Your little bitch ass got a problem or something?
+382932	Hey! Shit better not be broken...
+382933	That's what I thought, punk ass bitch!
+382934	Yo pussy, be sure to tell everyone who whooped your ass!
+382935	I said stop following me, bro, what are you obsessed or something?
+382936	Oh shit, what'd he do to you?
+382937	What the hell are you doin', man?
+382938	Oh, I know you ain't talking shit to me!
+382939	You know what, you do you, I ain't stickin' around.
+382940	Think you tough, huh?
+382941	We really doin' this again? Fuck!
+382942	Oh hell nah, pick that shit up!
+382943	I'll drop your ass so fast...
+382944	Yo, the fuck? Fuck you!
+382945	Uhh, are you for real right now?
+382946	Yo, you're embarrassing us, I got this, I got this!
+382947	'Ey, fuck the police, but I'll call 'em on your ass!
+382948	Nah, suck it bruh.
+382949	Yo, you need something bruh?
+382950	What, again? I was high last time, it was unfair, okay?
+382951	That's what happens when you fuck with me! Tell your friends!
+382952	Yo, who the hell is this? Out here lookin' lost, bruh...
+382953	Oh damn, you good?
+382954	Get fucked, yo!
+382955	Cool to get outta here?
+382956	Yeah, okay, I'll do it, just be cool!
+382957	Shit! You good?
+382958	C'mon, pussy, get out here!
+382959	What the fuck man, that's my car!
+382960	Fuck, you really wanna do this again homie?
+382961	Why' you hanging around here? You looking to start something?
+382962	Piece of shit, cops'll fuck you up!
+382963	C'mon, bruh, don't embarrass us!
+382964	I'm about to wreck your shit, bro...
+382965	Damn, shit got real...
+382966	Uhh... you know me from Snapmatic or something, what's up?
+382967	I ain't nobody! C'mon, let me go!
+382968	Whatever, you pathetic little bitch.
+382969	Yeah... oh shit... pussy!
+382970	Nah, I'mma ice this and then I'mma find you, bitch!
+382971	Don't worry about us, we're gonna dip...
+382972	I'm strapped up homie, so think twice...
+382973	Ah, shit! My nose! Fuckin' shit!
+382974	Nah, bro, for real, I'm done!
+382975	You afraid? I ain't afraid!
+382976	Hey, hey, we can be cool, alright?
+382977	Weak-ass piece of shit!
+382978	Ow! Nah! Hell nah!
+382979	You know what, I don't give a shit!
+382980	What's up ya lil bitch, you startin' shit?
+382981	You gonna ignore me now? Fuckin' pussy...
+382982	That's what I thought, pussy ass bitch...
+382983	Aha! What?! Nope!
+382984	What, you think I'm scared, 'cause you got a piece? Nah, bro...
+382985	Take a shot, I could use another video of me droppin' some dumb fuck.
+382986	Hold up, what the hell you'd just say?
+382987	How 'bout you just get the fuck outta here, huh?
+382988	Come on! Make somethin' happen!
+382989	Weak shit...
+382990	Yo, we're good, right? I'm good, you good?
+382991	The hell, don't touch me!
+382992	Who the fuck is this chick...
+382993	Argh, hey! What kinda pussy are you?
+382994	Yo, you wanna say somethin' or you just gonna keep standing there like a creep?
+382995	Yeah, that's right, step back!
+382996	When you run back home be sure to tell 'em who fucked you up!
+382997	Fuck you, bruh, do something about it!
+382998	I'm gonna get this shit buffed out, then I'mma find you!
+382999	Yeah, I don't get you, and I don't want to.
+383000	Hey, back up or we about to get into something...
+383001	Wait, you talkin' shit to me?
+383002	Pfft, babe you gotta get smart, this could've gone wrong for you...
+383003	Man, I fuck up pussies like you every day! Show me what you got!
+383004	'Ey, you wanna fuck with us? Okay, okay, your move, bro!
+383005	Throw a punch, it's the only one you goin' get.
+383006	I'm just chillin'... and I'm headin' out, cool?
+383007	Yo, keep following us if you wanna get into something...
+383008	You know what? I ain't got time for this shit.
+383009	Yo, yo... same, bitch.
+383010	Hell no, you don't fuck with us!
+383011	For real, what the hell? Just stop!
+383012	Everyone see that? I smoked this fool!
+383013	Who are you, why are you even talking to me?
+383014	If you ain't a pussy, take a shot! Come on!
+383015	Oh, no, you got my attention now!
+383016	'Ey, don't do her like that!
+383017	I am done with this shit...
+383018	Oh shit, we throwin' hands, I'm down!
+383019	You know, makin' shit happen...
+383020	Well? Let's go!
+383021	We're not fucking around, okay?
+383022	My car! Are you fucking for real?
+383023	Whoa, just chill okay? I ain't got no beef with you!
+383024	I ain't got time, sorry...
+383025	Hey, we're just chillin', okay? We don't need to be involved...
+383026	Weak-ass shit...
+383027	Lil' bitch..
+383028	My fucking car! What the hell?
+383029	Yo, for real? Shit...
+383030	You gonna do something or is your creepy ass just gonna keep following me?
+383031	Whoa, yo, let's be chill okay? Okay?
+383032	You in over your head for real...
+383033	Y'all just see that?
+383034	You know what, you do you, I'm fucking done with this.
+383035	Pfft, I've wasted too much time on you already...
+383036	You didn't hear me, or you wanna start shit, huh? Which one is it?
+383037	You need to back off!
+383038	Yo, yo, yo, let's not.
+383039	Yeah, uh, we got shit to do.
+383040	You see this? You think I'm playing?
+383041	Yeah not right now...
+383042	Is your pussy-ass seriously trying to get out of this? Nah...
+383043	'Ey, this a private conversation...
+383044	What? What the hell you hanging around us for?
+383045	Yo, I ain't really feelin' this, so how about we just be cool?
+383046	Yeah, fuck 'em up.
+383047	Whatever, bruh! Like I give a shit, right?
+383048	'Ey, c'mon! Don't just stand there, do something!
+383049	You for real? Yes.
+383050	Alright, girl, later.
+383051	Get off the goddamn car, bro!
+383052	Oh, you think you can ignore me, huh? Yeah let's see how that work out for you.
+383053	Pfft, you know what, I ain't gonna waste my damn time with this...
+383054	Bitch, I ain't no pussy, I got this!
+383055	Yo, whatever! You fuckin weird, bruh.
+383056	Oh shit, fuck you!
+383057	You better leave before I beat your ass.
+383058	For real, get the fuck down!
+383059	Let's do it, bruh!
+383060	Come on pussy, start us off!
+383061	'Ey, 'ey, you fucking kidding me?
+383062	Yo, man, what's up?
+383063	Get the hell off, what the fuck?
+383064	Yo, hold up, what you got to say, huh?
+383065	Oh shit, who did that? You do that?
+383066	Yo, stop that!
+383067	Oh shit! Nah bro, you fucked up!
+383068	Yeah, alright...
+383069	Nah, fuck this, you ain't worth the trouble.
+383070	You wanna throw hands, I'm ready, let's go!
+383071	Nah, you know what? Beatin' your ass would just be sad...
+383072	What? You tryna start something?

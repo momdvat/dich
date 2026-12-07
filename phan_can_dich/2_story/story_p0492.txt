@@ -1,0 +1,343 @@
+# GTA6 VIET HOA | phan story_p0492 | 335 dong | id 157281-157615
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 335 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0492_ban_dich.tsv
+# --- nhom 0x847a72c16c215551 ---
+157281	Oh shit, oh shit...
+157282	Fuck this, I don't care.
+157283	Trash...
+157284	Move! What's wrong with you?
+# --- nhom 0xb6a9318b26e0048c ---
+157285	What, on their golf carts? Nah, I think we're good.
+157286	Man, I'm kinda hungry. You hungry?
+157287	If that ferry leaves, we're screwed.
+157288	These guys know this is a Thrax, right?
+157289	Randy, hey-
+157290	Think they'll catch up to us? This thing's pretty slow.
+157291	Golf carts vs. a Thrax. Good luck.
+157292	You know where we're dropping this car off, right?
+157293	After that, I could eat.
+157294	Well, this is taking longer than I thought.
+157295	Found it!
+157296	I'm sure that sounded worse than it felt.
+157297	Seriously? Wow. Okay. Don't draw too much attention.
+157298	Alright, let's get this car to the drop off.
+157299	Let's see if we can find another boat.
+157300	Car's gotta be around here somewhere.
+157301	Okay. You got a pic of the car?
+157302	C'mon. We should be done with this by now.
+157303	That'll buff out.
+157304	~sl:0:4.4~Dalton Island is no joke. The most expensive real estate in the country.~sl:0.18~Heavy security. I'm surprised you got in, actually.
+157305	He won't wait for you long, though. Especially if security spots you.
+157306	They really think they're gonna catch us in this.
+157307	Yeah, well, what now?
+157308	Hey, I'm trying to find this car and get outta here.
+157309	Think the owner knows the car is gone yet?
+157310	Alright. I think we're good.
+157311	I let you know when it's all done. Talk soon. We're going to be rich, my friend!
+157312	This thing goes any slower, he'll be waiting for us when we get back.
+157313	We gotta get back to the club and find the car.
+157314	I know, you missed the fucking ferry. He told me.
+157315	Yeah... Let's find that car and get the hell outta here.
+157316	Yo, I'm at the Dalton Island Club.
+157317	Think they can catch us?
+157318	~sl:0:4.92~Yes, I'll send it. My contact tells me this guy's currently at the spa.~sl:0.06~Be careful though, huh? He has private security looking after the car.
+157319	What are we doin', Lu?
+157320	What about the ferry?
+157321	Randy can fix that, right?
+157322	These guys couldn't let it go, could they?
+157323	You know where the drop off is, right?
+157324	Find another boat, I don't know. It's up to you now. Hey, if they catch you, you do not say my name, huh?
+157325	I'm right behind you.
+157326	Are you lost? What's going on?
+157327	I think I would have preferred the ferry.
+157328	All this car stealing really makes you work up an appetite.
+157329	Can we get this car to the drop off already?
+157330	Not if we drive fast enough.
+157331	Fuckin' missed it! Now what?
+157332	We can lose 'em.
+157333	Are you lost or something?
+157334	Will you stop messing around and help me find this car?
+157335	Okay, this has been fun and all, but I'm ready to get this back to Randy.
+157336	Let's get outta here before we miss the ferry.
+157337	~sl:0:4.42~Dalton Island is no joke. The most expensive real estate in the country.~sl:0.18~Heavy security. I'm surprised you got in, actually.
+157338	Let's pretend that didn't happen.
+157339	They're not gonna catch us in this.
+157340	Wait- what about the ferry?
+157341	You know the car's at the club, right?
+157342	What about that? Might be our ticket outta here.
+157343	I'll follow your lead.
+157344	That might be a little tricky to fix.
+157345	~sl:0:1.58~Oh, one more thing.~sl:0.08~The ferry captain's paid off, so when you get the car, go to him.
+157346	That was a happy ending.
+157347	Wasn't so bad, right?
+157348	That probably felt worse than it is.
+157349	Minor. That was minor.
+157350	That might take a couple bucks off.
+157351	Shit. Missed it. What now?
+157352	Okay. Okay, we're good.
+157353	Oh, God. Let's just get outta here.
+157354	Let's finish this up. Randy's waiting on us.
+157355	What are you doing? We can't just ditch the car.
+157356	No matter how much money I have, I don't think I'll ever just drive a golf cart.
+157357	It's gotta be around here somewhere.
+157358	Oh my fuck, you got it! A fucking Thrax! And you actually got it off the island! I knew it!
+157359	Hey, I'm at the Dalton Island Club.
+157360	C'mon. Let's keep looking around.
+157361	Fuckin' cops. Guess that wasn't so smooth.
+157362	So much for sneaking out of here.
+157363	Guess we're not sneaking out of here.
+157364	Find another boat, I don't know. It's up to you now. They catch you, you don't say my name, huh?
+157365	This floats too, right?
+157366	~sl:0:4.62~I knew you had Russian balls big enough to bring me everything on that list, uh?~sl:0.14:3.13~Now I just have to pimp her and ship her, uh?
+157367	This fucking thing invisible or what?
+157368	That could work...
+157369	These fucking guys. Guess that wasn't so smooth.
+157370	We'll say that was there when we got it.
+157371	Now we just have to find another way off this island.
+157372	Let's get to the ferry before we miss it.
+157373	Look at you, problem solving.
+157374	We can't just leave the car.
+157375	Where there's a will, there's a way, I guess.
+157376	These guys see what we're driving, right?
+157377	Man, where is this car?
+157378	Man, this place is bougie.
+157379	Hey, Randy-
+157380	They can't catch us in this.
+157381	That might work...
+157382	Lu. The car.
+157383	How about that? Might be our way out.
+157384	Man, I wish we could've seen that guy's face when he realized his car was gone.
+157385	~sl:0:1.6~Oh, one more thing.~sl:0.06~The ferry captain's paid off, so when you get the car, go to him.
+157386	That can get buffed out, right?
+157387	They just couldn't let it go.
+157388	I dunno. This works too, right?
+157389	Alright. Now let's get to the ferry.
+157390	It's cool. Randy can fix it.
+157391	We'll say it was already there.
+157392	He'll be fine. He can get himself one of those little golf carts, just like everyone else.
+157393	Okay. Now we just gotta get to the ferry.
+157394	Great. We got cops.
+157395	You wanna get back to the car?
+157396	And we're gone.
+157397	Let's go before we miss the ferry.
+157398	Yeah. Be pretty hard to enjoy a massage after that.
+157399	Jay, get back to the car.
+157400	Great. We missed it.
+157401	Got a pic of the car?
+157402	We don't got time for this shit.
+157403	Jay. The car.
+# --- nhom 0xf5c5d2a09078a705 ---
+157404	Weak as shit.
+157405	~sl:1.93~Damn, damn!
+157406	Now you're shit out of luck, huh?
+157407	Alright, we got 'em in there... now we wait.
+157408	Who the fuck broke in?
+157409	Watch for when he reloads.
+157410	Go find 'em!
+157411	You wanna do this right now?
+157412	Hey, get your ass over here!
+157413	Ah... ah... ah. You don't wanna come in here...
+157414	Come on! What ya got?
+157415	~sl:0:1.45~Go to fucking hell...~sl:0.69~Shit!
+157416	Heh. This is some good shit!
+157417	~sl:2.69~Fuck you too...
+157418	Get help! Now!
+157419	~sl:0:0.7~Ah!~sl:1.01:0.82~I'm hit!~sl:0.8~It's bad...
+157420	What in the?
+157421	~sl:0:0.7~Still here...~sl:0.52:0.73~I know it...
+157422	~sl:3.58~You smell good...
+157423	Hm... Sneaky fucker...
+157424	In the tree there!
+157425	We got a man down over here!
+157426	Where did they get off to!
+157427	~sl:2.06~Get off!
+157428	I found the fucker!
+157429	Hey, hey, hey... Not claustrophobic, are ya?
+157430	~sl:0.88~Another problem to solve.
+157431	Oh like that?
+157432	There! That one!
+157433	You had enough? Really?
+157434	~sl:0:0.71~Hey...~sl:0.49~We got someone.
+157435	Understand me now?
+157436	Oh I didn't know we had guests...
+157437	Fuck you and die!
+157438	Heh... I see where this is going...
+157439	Well, well, well. Who do we have here?
+157440	Nobody leaves!
+157441	This shit.
+157442	Yeah, yeah, shoot it!
+157443	Go in, close up!
+157444	Want some help?
+157445	Those fuckers are gone...
+157446	Get on with it then!
+157447	~sl:0:1.16~Oh shit...
+157448	Quicker than they look.
+157449	One on your right!
+157450	~sl:0:0.7~You...~sl:0.38~Help me look!
+157451	How long gonna fuckin' take?
+157452	~sl:1.07~Shit!
+157453	That's them driving off!
+157454	No escape now!
+157455	Alright! Got 'em!
+157456	Stay low, stay low!
+157457	Alright, about that time...
+157458	The hell you using that gun for?
+157459	Ah see? Now you're fucked.
+157460	We got a break-in!
+157461	No way I'm getting them there!
+157462	Hand it to 'em!
+157463	You gonna taste good, I can tell!
+157464	Get after them!
+157465	Oh shit! It's like that?
+157466	~sl:0:2.33~Yeah, okay...~sl:0.97~Where the fuck?
+157467	Well okay.
+157468	~sl:0:0.74~Oof!~sl:0.95~Sh-shit, man...
+157469	They got it! They got it!
+157470	Move in there! Now!
+157471	Who the fuck...
+157472	I know what I saw.
+157473	Protect it! Goddamn it!
+157474	You gonna do it? Then do it!
+157475	Oof! Yeah, fuck you then!
+157476	Come on... stick that beautiful face out real quick!
+157477	Hey! I saw your face!
+157478	Stop 'em getting to the water!
+157479	He's gonna move around there, watch him.
+157480	You're fucked now, boy!
+157481	Enough! Shut up!
+157482	Back off now!
+157483	What do I gotta do now?
+157484	Huh. Never mind...
+157485	I'm calling this off...
+157486	You just gonna walk away?
+157487	Goddamn it I need a piss... Again...
+157488	Go see what it is.
+157489	Pussy! C'mon!
+# --- nhom 0x8dc86f1a0e3a1efe ---
+157490	White male, twenties approximately six foot one inches. Medium build.
+157491	Easy now, officer. Let's the give suspect a chance to explain himself.
+157492	Whoa, what's the charge?
+157493	Hurry up. I have stuff to do.
+157494	What the hell are you talking about?
+157495	~sl:0:3.58~This is a peaceful town. And the Capri PD does not tolerate~sl:0:2.44~out-of-county types disturbing that peace.~sl:0.35~Am I making myself clear?
+157496	Thing about my business is... it's my business.
+157497	Okay, you know what? I don't appreciate the vulgarity. Now. I've committed your face to memory. I'll be watching you.
+157498	People actually take you serious on that?
+157499	~sl:0:3.75~Hey, if having a passion for justice and spandex makes me a dork,~sl:0:1.7~then I am guilty as charged.~sl:0.24~But what does that make you?
+157500	And whatever this is, as far as our watches are concerned, it's not happening on any of them. No sir.
+157501	Good one, Bollicker.
+157502	You know what our motto is? “Not on our watch”. That's right. We all got watches. We are in sync.
+157503	Yeah. Clear.
+157504	Damn. Cops out here really suck.
+157505	Don't walk away from me.
+157506	Just passing through.
+157507	Hey! My service vehicle!
+157508	We're just enjoying the town.
+157509	Got another one for the list.
+157510	Time to go. You're coming with us.
+157511	People like you... we know you. You may think we don't, but we do. We know everything about you.
+157512	Yeah that's... pretty clear.
+157513	How dare you? I am a bicycle officer of the law!
+157514	Officer down! Repeat, Officer Bollicker is down!
+157515	Okay, you wanna feel the pain? 'Cause here comes the pain! I am taking you in!
+157516	Congratulations! You just ruined your life!
+157517	I think we did this place a favor.
+157518	Sir, a quick word, please.
+157519	We have two more for the list.
+157520	I have another call I need to get to, but know this, the Capri PD has their eye on you.
+157521	Nice outfit. You know, we take shoplifting very seriously here in Capri...
+157522	Yeah, public service. C'mon let's get outta here.
+157523	Okay, how many asshole cops do you need for the crime of “being in public”?
+157524	You should know that I will consider silence a form of obstruction...
+157525	You guys. Chill.
+157526	What, why?
+157527	Easy now, officer. Let's give the suspect a chance to explain herself.
+157528	Not today, officer. Today, we bide our time.
+157529	Hey, you two, I'd like a word.
+157530	~sl:0:2.02~I'm guessing from your clothing that you're homeless.~sl:0.27:2.94~If I find you in public, not-in-possession of a home,~sl:0.29~that could be a problem...
+157531	Bicycle cops are the most formidable. Look up the videos.
+157532	Bicycle officer down! Repeat Officer down!
+157533	Not everyone. Just the right people. You have a good day!
+157534	That's quite the hairstyle you've got there. We have city ordinances concerning hair-related public decency.
+157535	So, you and your little “mamacita” here better behave yourselves.
+157536	Yeah. I would mind.
+157537	That's it! I'm tired of your attitude! You're coming with us.
+157538	~sl:0:4.02~Well dressed. Classy. Successful. From good backgrounds.~sl:0.11~Civilized. Do you see what I'm saying to you?
+157539	~sl:0:0.9~Mmm...~tone~ [clears throat] ~tone~~sl:2.07~Okay... Mind telling me your business in Capri?
+157540	Wait a minute. Both of these scumbags are on the list.
+157541	You so much as sneeze wrong and we will wipe your nose with the pavement. Clear?
+157542	Hey! Stop! Don't you run away from me!
+157543	~sl:0:1.2~Let's move out!~tone~ [whistles] ~tone~~sl:0.15~This town ain't gonna save itself!
+157544	So, you and your little “boy toy” behave yourselves.
+157545	I have a photographic memory. Mind palace. Now you're in the “out of county degenerates” room... Good luck with that.
+157546	Wait, we're not gonna book 'em?
+157547	Okay. I have reasonable suspicion you may be on some kind of controlled substance!
+157548	~sl:0:1.54~“Wipe my nose with the pavement?”~sl:1~Do you think you're being clear?
+157549	Take a look around... Nice people in this town.
+157550	Oh no. Officer down.
+157551	Oh, we are “chill”. Or whatever street vernacular you care to use.
+157552	You should be aware, that according to city ordinances, your current attire is technically public nudity, and therefore a form of gross misconduct.
+157553	That's it! Obstruction! Class A! We're taking you in!
+157554	~sl:0:1.61~'Cause if you are, me and my partner here~sl:0:2.07~are gonna arrest you so fast we won't even have time~sl:0~to read your freaking rights, you understand me?
+157555	The cops out here are on one.
+157556	You know it's illegal to ignore an officer of the law?
+157557	How did you know I was a boy toy?
+157558	This isn't Vice City. We don't just let riff-raff run rampant. The Capri Police Department does not play.
+157559	That all depends on you...
+157560	That's assault on an officer! You're going down!
+157561	Guys, c'mon. Chill.
+157562	Sorry, what'd you say? I stopped paying attention.
+157563	It's obvious you aren't from around here and since I am an officer of the law, I will help you.
+157564	Hey! Turd for brains! You disturbing our peace?
+157565	So... we're good?
+157566	Do you come after everyone like this?
+157567	Sorry, what was that? I stopped listening.
+157568	Oh you did not...
+157569	You go on about your day. But know this: you are on the list...
+157570	~sl:0:1.49~That's it! Gotcha!~sl:0.18:2.99~Obsctructing an officer of the law in the performance of his duty!~sl:0.05~You are under arrest! Let's go!
+157571	Ohh, already on the list, huh? Why am I not surprised.
+157572	Hey! It is not. Cute. It is a service vehicle.
+157573	Miss, a quick word, please.
+157574	Officer down.
+157575	Hey, hang on... this guy is on the list!
+157576	Maybe we can do this again sometime.
+157577	Dude, you made your point. Okay.
+157578	Hey, hang on... She's on the list!
+157579	Very funny. He can ride on the handlebars if needed.
+157580	Cute bike.
+157581	Dear God, you can stop talking now.
+157582	Yes! You just messed with the wrong bicycle cops!
+157583	Oh yeah. Consider yourself warned...
+157584	If I “sneeze wrong”? Dude, I don't think you know what that means...
+157585	Okay, that dude had to go...
+157586	Alright, let's get this over with.
+157587	Looks like we just hit scumbag bingo.
+157588	I'm visiting.
+157589	Very funny. You know, fatigue and a short attention span are signs of substance abuse...
+157590	Why? Did we do something wrong?
+157591	On your feet. Take me in.
+157592	That's a lot tattoos you have there. I wonder if any of them are gang affiliated...
+157593	Dude. Point taken.
+157594	Easy now, officer. Let's give our suspects a chance to explain themselves.
+157595	Facts. C'mon. We gotta go.
+157596	Do you just go after everyone like this?
+157597	Okay. So... we're good?
+157598	Yeah... And I'll make sure you get some 'time”...
+157599	Assault! Assaulting an officer! You're going down!
+157600	Hey, how do you take people in on a bike?
+157601	Great, another asshole. Get in here, officer.
+157602	What, no pegs for your partner on that thing?
+157603	Get up. Arrest me.
+157604	This is Capri 619, requesting assistance with an out-of-county, possible 10-79.
+157605	Excuse me! I am speaking to you.
+157606	Stop! Halt! Cease moving!
+157607	Yeah... And I'll make sure you get some "time”...
+157608	Let's do this again sometime.
+157609	~sl:0.73~You can F around and find out.
+# --- nhom 0xe2d987caa95ae5dd ---
+157610	Ay! Jitterbugs always wanna learn the hard way!
+157611	Ay! Ay! I need to talk to ya 'bout somethin' real fast.
+157612	That's... not what you're supposed to say, dude...
+157613	If I kicked your ass would that hurry this along?
+157614	Nothing suspicious about this at all.
+157615	They green as fuck!

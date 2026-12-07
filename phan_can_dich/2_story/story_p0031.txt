@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0031 | 350 dong | id 11402-11758
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0031_ban_dich.tsv
+# --- nhom 0x1a76d883af07d414 ---
+11402	Nice, Lu.
+11403	It's probably up front by the DJ.
+11404	Hey, girls! Vice City, woah!
+11405	He's weighing you down, ah?
+11406	You're about to have the best night of your life.
+11407	Oh, Lucia! Come with me, I want to show you something.
+11408	Go find Jason. Mattia's raring to go.
+11409	Babe stay on the dock. We're heading out.
+11410	That's right. Same.
+11411	~sl:0:2.66~Yes.~sl:0.61:6.25~Ugh. His work got so blah since he decided he was straight. How tragic.~sl:0.17~Ugh.
+11412	Hey, we lost you, Lu. You coming back?
+11413	Oh! There will be plenty of time to play in the water.
+11414	Like the view from back here?
+11415	Oh! Mm-mm.
+11416	~sl:1.02:1.39~They are like seagulls.
+11417	~sl:0.33:4.47~You a bad boy. You a bad, bad, pussy-bitch-ho!~sl:0~You need to be punished, bad boy.
+11418	Yeah, yeah, pretty cool.
+11419	~t~In Italian: Goodbye!
+11420	I guess I'm back to work.
+11421	No English.
+11422	Uh-oh, I got the hang of this shit now! See ya!
+11423	~sl:0:1.26~Oh bro!~sl:1.68~Oh, okay. See you later.
+11424	~tone~ [soft laugh] ~tone~There she is.
+11425	~sl:0:3.22~Yeah, seven figs, but that's not the point, it's the time.~sl:0~It's like, how long am I gonna be doing this? Y'know what I mean? Like,
+11426	~sl:0:1.73~Hey. Check this out.
+11427	~sl:0.0:1.0~Yeah.
+11428	VYB? Luca's working the door, right?
+11429	Gotta be close.
+11430	Oh! You don't even know where you're going!
+11431	Alright, pick it up, babe!
+11432	~sl:0:0.89~Whoo!
+11433	Man, this thing's killin' my balls...
+11434	Attenzione! There's a van!
+11435	Oh shit. You fall in?
+11436	Whew. We almost ate shit back there.
+11437	Shall we?
+11438	or whatever else you were doing.
+11439	~sl:0:1.18~Right... right, exactly.~sl:0:2.44~Like, I get it, the boats and the villa are cool and shit, but like,~sl:0~dad... this is your stuff, you know? Like,
+11440	~sl:0:0.94~Oh!
+11441	~sl:0:1.82~I take this nigga's phone, right.~sl:0.24:2.25~And I'm tryin' to unlock it with his face,~sl:0.14:2.1~but it won't recognize him, because he asleep!
+11442	How much?~n~~m~This job?
+11443	They ain't getting me again.
+11444	Ah you're just scared I'm gonna show you up!
+11445	Try to stay with us.
+11446	Hold on, they went the other way.
+11447	Here I come, Lu!
+11448	Go, go, he's up there.
+11449	Fucking security, let's get out of here!~n~~m~Open this door right now!
+11450	~sl:0.38~You're embarrassing! You drive like an old lady!
+11452	Okay, let's see...
+11453	Sure, please.
+11454	~sl:0:1.25~He's crazy.~sl:0.35:3.25~But I wake up in a penthouse every morning, so I...~sl:0.34~forget to complain.
+11455	Come on, come on, let's go, let's go! Follow me.
+11456	This boat's huge. How much you think it is?
+11457	I just saw Mattia, let's go find him.~n~~m~Okay.
+11458	I've partied on boats before but... not like this.
+11459	Man, they left us in the dust.
+11460	Convicts Weekly?
+11461	Hey, send me that.
+11462	Pretty good on that thing!
+11463	Since when are you scared of the water?
+11464	Nothing. Just take it or leave it.~n~~m~We'll take it.
+11465	Jay! We gotta get a pic up there.
+11466	Burim, the fucking magician.
+11467	The Vault needs a minute. I'm cooling on The Vault.
+11468	Hell nah, fuck you.
+11469	Hey man, can't wait.
+11470	You haven't seen him?
+11471	Come on. Let's go.
+11472	~tone~ [muffled moaning] ~tone~
+11473	Real talent, real talent!
+11474	Ooh! Nope.
+11475	Come back, Lucia. We have a VIP!
+11476	~sl:0.31~Well, let it be your motivation.
+11477	~sl:0:3.67~Dino's best work I think. I miss the old Dino.~sl:0~Where's that flare he used to have, huh? So much flare!
+11478	~sl:0:3.49~Tell me Lucia, this is your big night out.~sl:0~If you could do anything, what would it be?
+11479	Once we get there, you can do whatever you want.
+11480	This your boat?~n~~m~When I want it, sure.
+11481	Come on, don't you want to go?
+11482	~sl:0:2.59~Yeah, yeah. His companies' tax and shit,~sl:0.02~you know, moving around from place to place, is like, really helpful, but...
+11483	We can't let them talk shit!
+11484	Oh, she's a professional!
+11485	~sl:0:1.75~Whoa, you getting cold feet?~sl:0.24:1.37~Burim is for real.~sl:0~Come on, andiamo, there's nothing to worry about.
+11486	That's it! Keep this pace right here.
+11487	Talent right there.
+11488	Why can't I do a video? We gotta document this shit.
+11489	~sl:0:1~Okay.~sl:0.38:2.83~Yass. Slay.
+11490	Yes, yes, yes. You read my mind.
+11491	He's over here, babe.
+11492	Grandma? You hear this guy?
+11493	Just ask! Kat and I will make it happen for you.
+11494	~t~In Italian: That's how you do it!
+11495	Hey, boat's over here.
+11496	Let's go, I have a table waiting!
+11497	~t~Unknown Language: Stupid fucker.
+11498	Bravo, Lucia! Stay with me.
+11499	Oh, oh, okay, where we going?
+11500	Wait, wait. You're going the wrong way.
+11501	~tone~ [groans] ~tone~It's bullshit, Lu, we'll get you something else.
+11502	Here, left.
+11503	He's pretty cool, huh?
+11504	~sl:0:1~Yeah.
+11505	~sl:0:3.79~My bro's got some guy telling him they about to relax some legislation~sl:0~that's gonna take them out the doghouse, then it's gonna hit the roof.
+11506	This is not for shooting, it's for savoring. So take it easy.
+11507	It's gonna blow up.
+11508	~sl:0:3.33~I slept lil' dude. Anyways, "beep",~sl:0~the phone's open, I delete that shit. Then I look up. It's like...
+11509	C'mon, let's keep the momentum here.
+11510	~sl:0:3.01~and decides to start a podcast about his fuckin' doomsday bunker,~sl:0.11~we're a hundred percent dominating this shit.
+11511	Think it's a left up here.
+11512	That's what I'm talking about. Ciao, baby, until next time, eh?
+11513	Wonder how far out you could take this thing...
+11514	~sl:0:0.65~Gotcha!
+11515	No! You can swim when we get there.
+11516	Enjoy yourself. Nothing will go wrong.
+11517	I thought you ghosted!
+11518	Lu.
+11519	Three for three.
+11520	Hi, love the look.
+11521	Cheers, baby!
+11522	Whoa, one day on a yacht and Jason is gone.
+11523	Yeah I don't even see 'em anymore.
+11524	Aww, no fun.
+11525	Almost lost you in the crowd.
+11526	How many people you think are on here?
+11527	See you. Adios.
+11528	Where you been, man? You ain't been in town?
+11529	Hey, come on.
+11530	~t~In Italian: Go, Lucia, come on!
+11531	Well then lock in so we get our own.
+11532	~sl:1.14~Yes!
+11533	Shit, I would, too.
+11534	~sl:0.11~Get it before it heats up!
+11535	Jay? Where the fuck are you?
+11536	Let's move, let's go.
+11537	Hey! We can still catch up.
+11538	No, we're going over here!
+11539	~sl:0:3.67~My brother's killing it in crypto, and he lets me just copy his trades, right?~sl:0.16~So, I don't do shit, really.
+11540	Oh, yes. That's fire.
+11541	He's gonna slip that right off. We head out to VC, we do our thing
+11542	~sl:0.97~You're welcome!
+11543	There, it's fixed. Go.
+11544	That's how you do it, babe.
+11545	Okay, I think it's done.
+11546	I've had better jobs.
+11547	Bathroom?~n~~m~Oh, yep, just there.
+11548	~t~~sl:0:2.37~Unknown Language: This trash music pissing me off.~sl:0.23~Unknown Language: Why Gigi keep this asshole around?
+11549	Okay, jailbird, now it's your turn.
+11550	Don't go too far, ah?
+11551	Come on.~n~~m~What?
+11552	~sl:2.32:4.32~So sorry. So sorry. Right away. Uh. Warm. Warm. So, um-
+11553	Why aren't you guys moving?
+11554	Also, I don't like like sleepin' lil' old-ass Asian dudes at a Burger Shot...
+11555	Take us to the yacht first.
+11556	We gonna have fun, it's gonna be a good time.
+11557	Don't hit the bears. Who knows what they are made of?
+11558	~sl:0:3.86~Yes, I forgot your parole officer follows me on Snapmatic!
+11559	This is gonna set us up right for the real party.
+11560	Val-de-Grâce, Val-de-Grâce, baby, baby, shake that ass!
+11561	And they say life is hard, eh?
+11562	Pick it up, babe. I wanna dance.
+11563	Not flexible enough for that.
+11564	Put these on.
+11565	Ooh! This animal print one's nice.
+11566	It's okay, I always win!
+11567	That's it, Lucia!
+11568	~sl:1.99:3.32~Oh, yeah?
+11569	it's cool, but like, it's really limiting, you know?
+11570	Come, come. You're going to love it.
+11571	Hey, let's go? They're gonna think we stole the car.
+11572	Jason, Lucia. Come on, stay close.
+11573	To the best day of our fucking lives, eh?
+11574	Don't you want to dance?
+11575	The table's right over here.
+11576	~sl:0:3.13~That was me. I just disassociated myself.~sl:0.15:2.83~That shit put me right back on the field where... where...~sl:0.03:1.54~I'm a motherfuckin' predator!
+11577	~sl:0:3.45~Yeah, well Apocrycoin, is really hot right now...
+11578	~sl:0:1.01~~tone~ [laughs] ~tone~
+11579	Oh, you hear that engine?
+11580	Where you goin', Lu? This way.
+11582	You're going left.
+11583	Think we lost 'em.
+11584	~sl:0:0.45~What?~sl:0.41~You live up there?
+11585	Let's just check out the VIP.
+11586	You goin for it Lu?
+11587	No, no, come this way!
+11588	~t~~sl:0:1.59~Okay. Fine, thank you.~sl:0.91:2.34~Okay, ladies, give me some room.~sl:0.03~In Italian: Come on, scoot!
+11589	Oh it's fucking yours, babe!
+11590	~sl:0.96:2.38~So romantic.
+11591	Pfft, if I had one of these... I'd take it all over the world.
+11592	I packed all my favorites.
+11593	I'm gonna wait up here, okay?
+11594	So good to see you guys. We missed you.
+11595	Dang. I wish I could dance like that.
+11596	You fuckin' crushed it out there, babe.
+11597	Another shift on the side of the highway, getting soda cups thrown at my head.
+11599	Ah! Pretty good, right?
+11600	No problemo, my brother.
+11601	What do you think? Should we check the other side?
+11602	Shit, he's flyin'.
+11603	Come, follow me. I hope you're ready to dance!
+11604	That's some boat.
+11605	They had a head start.
+11606	Marvellous. You see?
+11607	Fuck yeah, Lu!
+11608	Jay? Jay? The fuck?
+11609	~sl:0.71~Fuck yeah, finally. I can't wait, bro.
+11610	Nah, nah. I've been moving from place to place...
+11611	Mmm... okay.
+11612	Wanna go find him?
+11613	Shit. He's fast.
+11614	Right, see you, bro.
+11615	Okay. I got to put some trades in.
+11616	~sl:0.75~Yikes.
+11617	Okay! Have fun!~n~~m~Come on! Lucia, let's go!
+11618	Fuck the GPS, follow me!
+11619	Don't let him beat us, babe.
+11620	This is sick, right?~n~~m~Woo! Yeah!
+11621	Thats right, bitch. Beg for it!
+11622	Oh no, I'm fine.
+11623	Don't splash me, okay?
+11624	Ten grand. The next one, more.
+11625	Okay, we have one more bridge.
+11626	Hey, single shots, remember?
+11627	Look. we got people waiting on us, Lu. Get outta there.
+11628	Oh! This way!
+11629	~sl:0:1.13~Thanks! We'll be quick!
+11630	Yo, you gotta hook me up with your brother's number.
+11631	What'd I tell you?~n~~m~What?
+11632	Show 'em how to drive one of these.
+11633	Damn. Look at you.
+11634	I say we get in there.
+11635	Huh! Who taught you that?
+11636	~sl:1.48:1.04~Mommy!
+11637	So, "foom"! I ran out of that motherfucker like a goddamn cartoon character.
+11638	Let's move here.
+11639	Aren't you tired of getting your ass beat?
+11640	Hey, Maleek, the Manatees are gonna have a good year with you on the team.
+11641	I think I could do this every day.
+11642	So, where's the yacht? 'Cause...
+11643	Wait 'til you guys try the candy.
+11644	Shit, it's 'bouncy back here!
+11645	Oh my gosh.
+11646	~sl:0:1.73~Yeah! I got a lot to figure out,~sl:0.01:2.9~but I'm ready to do cartwheels in this bitch!~tone~ [laughs] ~tone~
+11647	We're gonna do it!
+11648	Not for long though, babe. Not for long.
+11649	~t~~sl:0:1.73~Unknown Language: Ow, motherfucker!~sl:0.37~I said warm! This is fuckin' hot. You fucking with me?
+11650	Hey, man, what's up? Yeah. Almost there, almost there.
+11651	Lucia. how does it feel to be fucking free?~n~~m~'Ey! No!
+11652	It's perfect.~n~~m~Thank you.
+11653	~sl:0:2.79~Yeah, I got mine when I first got here, before it got too crowded.~sl:0.03~There's this cute lil' spot down at The Bow. Totes cinematic.
+11654	~sl:0:1.29~Just chill, okay?~sl:0.23~I promise there is no way you will get in trouble with me.
+11655	You should have never broken up with him.
+11656	Come on, man, ugh!
+11657	C'mon, c'mon, c'mon!~n~~m~Yeah.
+11658	Cool, right?~n~~m~Nice.
+11659	Hey Lu... not gonna let you bail on a yacht. Come back.
+11660	I'm right on your ass!
+11661	Come on you guys, keep up!
+11662	Yes, go have some fun, you guys.
+11663	Now that's a story right there. That's a story, boy.
+11664	Aww, thank you, my friend.
+11665	Could be, I guess we'll find out.
+11666	Babe. Get back in the boat.
+11667	Hmph. He's gotta be somewhere.
+11668	Why? You miss me?
+11669	Don't worry, we're gonna dance.
+11670	~sl:0.16:2.72~Whoa, what... the fuck?
+11671	Did Kat tell you where he went?
+11672	Ooh, these are nice...
+11673	Let's go, put your foot down.
+11674	Keep up, Lu!
+11675	I don't think he's over here.
+11676	VC's calling, baby!~n~~m~Woo!
+11677	Mmm, thank you.
+11678	He's kickin' our ass, babe.
+11679	This is great.
+11680	Come, come, everybody's waiting for us.
+11681	Shit, you see 'em?
+11682	~tone~ [pained groan] ~tone~
+11683	Yoo-hoo, ciao! Me again!
+11684	Hey, thanks, man.
+11685	Perfect, yes. Everyone will be looking.
+11686	We'll swim later.
+11687	Go towards the skyscrapers over there.
+11689	I'm sorry, you just look so familiar. Have we met before?
+11690	What do you need, boss?
+11691	Hey, rooting for you, bro.
+11692	Gonna go check out the view up here.
+11693	How was it?
+11694	Bro! Look at you.
+11695	We're going this way.
+11696	I'll wait for you by the stairs.
+11697	~sl:0:1.74~I've been gathering intel on the landscape,~sl:0~and unless Jay Norris comes back from the dead
+11698	Allora, try to keep up.
+11699	~sl:1.02~Okay, you do one.
+11700	Sorry to wake you.
+11701	~sl:0.28~Got some characters on board.
+11702	Come on, we practiced this!
+11704	~t~~sl:1.52~In Italian: Ah, beautiful!
+11705	You belong on a magazine cover.
+11706	You got it! Single shots!
+11707	C'mon, this way!
+11708	Faster, you got it!
+11709	Some good training right there!
+11710	~sl:0:0.37~Hey...~sl:0.67~I'm glad you came with me!
+11711	Cazzo, so much traffic!
+11712	~sl:0:2.92~Anyways... bro starts running and, like...~sl:0.72:2.5~I dunno... I think the flash and him running~sl:0~kind of triggered my instincts and shit...
+11713	~sl:0:3.38~When I first came here, I had no money, no nothing.~sl:0.05~Now, I live over there, in Pegassi Tower, the best building in VC.
+11714	Oh! What are you doing?
+11715	Stay with him, babe.
+11716	Everything okay in there?
+11717	Don't worry, soon you will be behind me!
+11718	You need one of these guys in your house, babe.
+11719	~sl:0:3.06~Ah, there will be plenty of time to be a model citizen.~sl:0.1:2.39~Today, we bring you two steps back.~tone~ [laughs] ~tone~
+11720	Wait, where's Kat?
+11721	~sl:0:4.39~Fore! Shut up, daddy, you little bitch!~sl:4.16~Fore!
+11722	Yo, what's going down with you, what's up?
+11723	~t~~sl:0:2.51~Unknown Language: Why are Americans always screaming?~sl:0:1.42~Unknown Language: So much fuckin' screaming.~sl:0:3.06~Unknown Language: When they happy they're screaming. When they're angry they're screaming.~sl:0.04~Unknown Language: Loud fuckin' people.
+11724	Guess he'll have to take my word for it...
+11725	Of course. Lead the way.
+11726	Sorry, I'm looking for my boyfriend.
+11727	Well, you weren't lyin'. These two really did make it.
+11728	The Italian guy? Yeah, he's downstairs.
+11729	It's not too far, don't worry. That's why I got Burim here.~tone~ [laughs] ~tone~
+11730	It's just hormones. Makes you crazy, you know?
+11731	~t~~sl:0:0.73~Dani.~sl:1.11~In Italian: Hi, you're beautiful!~tone~ [growls] ~tone~
+11732	Always!
+11733	Me and you. Let's go.
+11735	Hold on!
+11736	Where is this guy?
+11737	Well you really wanna buy the first round, huh?
+11738	Ah, what are they building on this fucking ramp?
+11739	That was a wild night.
+11740	Okay, I'm gonna go see where Mattia is. Come find me when you're ready.
+11741	Slay, girl... You look so cute, I can't.
+11742	We're going this way!
+11743	He had a dark aura, Debora, a dark aura.
+11744	No! Stop, stop.
+11745	Of course there's work, bro.
+11746	It's okay, you try again.
+11748	You said people were waiting on us?
+11749	Is okay, is okay.
+11750	You run into Mattia yet?
+11751	Mm-hmm. Always.
+11752	Come on, this shit's gonna be expensive!
+11753	Don't get a drink at the bar. We have it here!
+11754	Dài, make a decison!
+11755	Yeah Lu!
+11756	Kat?
+11757	Yo, yo, yo, yo!
+11758	Oh, thanks...

@@ -1,0 +1,361 @@
+# GTA6 VIET HOA | phan story_p0550 | 350 dong | id 174562-174911
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0550_ban_dich.tsv
+# --- nhom 0x04ad7a6bdeec6a11 ---
+174562	~sl:0.03:0.82~~tone~ [grunts] ~tone~
+174563	It's okay, Jason... It's okay.
+174564	shackled up like that...
+174565	~sl:2.4~Man...
+174566	He reveres me. And you will bring him to me.
+174567	~sl:0:0.8~Yeah.~sl:0.31:0.98~Working on it.~sl:0.21~Gimme another couple of days.
+174568	Stop it! You're ruining it!
+174569	You were the only one who cared! The only one who appreciated! You love me, Jason!
+174570	Yeah. I wonder who else he got that way.
+174571	Fine I'll go.
+174572	~sl:0.3~Shit...
+174573	~sl:0:1.54~Lucia...
+174574	Oh, thank fuck... Oh God, okay, can you get me out of here?
+174575	~sl:1.53~Ugh, my head.
+174576	So, were you standing there for a while?
+174577	Shut up, you freak!
+174578	You had to find me. You couldn't resist. So. how can I resist you?
+174579	~sl:0:1.36~No!
+174580	~sl:2.0:2.7~Get the fuck off me!
+174581	Lu... I can't breathe...
+174582	You've come so far, Lucia. You're so close.
+174583	~sl:0:3.18~Jason! Give in to me!~sl:0.13:1.85~You'll be with Lucia soon!
+174584	There! That's better.
+174585	Uhh, yeah. Hello? Where are you?
+174586	Lu! Here!
+174587	As soon as Jason called to say he'd found
+174588	How'd you know she was shackled? We didn't-
+174589	~sl:0.1:1~Saw the whole thing.~sl:0.46~You were doing well till he drugged you.
+174590	Shh, shh, shh...
+174591	Uhh, yeah. Where are you?
+174592	Jason. Over here.
+174593	~sl:0.92:1.06~~tone~ [grunts] ~tone~
+174594	Bro, you have got to fuckin' die...
+174595	~sl:0.08~Sorry, what was that? I didn't quite catch it.
+174596	Jason.~n~~m~Jason.
+174597	~sl:0:0.88~I'll be fine...~sl:1.64:1.26~Worry about me later...
+174598	Ahh shit, I think I'm gonna pass out... Lu, come on, you gotta go after him..
+174599	~sl:0:1.36~Yes...~sl:0.95:1.1~Yes!
+174600	The police don't give a shit!
+174601	~sl:0:0.57~Yeah...~sl:0.52:1.63~All that shit in the mine,~sl:0.66~doesn't seem real, huh?
+174602	Aww. You take me to the sweetest places.
+174603	Yes, there's another.
+174604	~sl:0:0.91~Jay...
+174605	~sl:0:0.8~Do we like...~sl:0.46~tell someone?
+174606	He had to find me. He couldn't resist. So, how can I resist him?
+174607	Jay...~n~~m~Hey...
+174608	~sl:0:1.39~You'll be in shock soon,~sl:0:3.1~I'll be so careful, you won't feel a thing...
+174609	~tone~ [distorted] ~tone~Lucia, I can't... You couldn't stay away from me.
+174610	Oh... my head.
+174611	I was the only one who cared, until...
+174612	Yeah, I didn't wanna step on your toes. You almost had him.
+174613	Pleased to meet you.
+174614	Where are you, asshole...
+174615	Since before you were born!~tone~ [laughs] ~tone~
+174616	So, how long were you standing there?
+174617	~sl:4.6:2.07~~tone~ [labored breathing] ~tone~Ah, fuck.
+174618	~sl:0:1.66~Give in to me, Lucia!~sl:0~You'll be with Jason soon!
+174619	Lu! Lucia!
+174620	'Course not. See you in a minute.
+174621	~sl:2.4:1.44~Goddammit!
+174622	Jason... Jason, Jason... You sought me out! You were drawn to me! Why must you resist me now?
+174623	~sl:0:1~Man...~sl:1.21~Kinda saved my ass there...
+174624	Find me. Please. Find me, Lucia.
+174625	The police?~tone~ [laughs] ~tone~
+174626	Okay. Guess we're back
+174627	Where the hell are you, freakshow...
+174628	~sl:0:4.18~You revere it. You both do.
+174629	I dunno. Who we gonna call? The tipline?
+174630	I'm gonna find this motherfucker. I'm coming right back.
+174631	Let me out! Fuck!
+174632	Right. Well, I'm just here to help.
+174633	You know, his whole life I've been waiting for Jason.
+174634	Can you hear me?
+174635	Man... those poor victims.
+174636	I'm sure Jason's told you all about me.
+174637	Did you- did you?
+174638	C'mon, he's fuckin' dead. Let's get you out of here.
+174639	Jay, c'mon... I gotta get out of here...
+174640	So, you wanna tell me how you ended up here?
+174641	As soon as you called to say you'd found the last one,
+174642	I think you said you had something?
+174643	Lu, Lucia.
+174644	Alvan. Alvan West, I'm with the phone line.
+174645	Okay, asshole, time to shut up now...
+174646	~sl:0:2.31~~tone~ [weakly] ~tone~Goddammit.
+174647	~sl:0:0.56~Man...~sl:0.87~that was fucked up.
+174648	~sl:0:1.58~You can't pretend!~sl:1.03~Listen to me!
+174649	Yeah! I'm okay!
+174650	~tone~ [distorted] ~tone~Jason, I can't... Lucia couldn't stay away from me.
+174651	Everyone says it was a tragedy, but somehow,
+174652	Are you...~n~~m~Alvan.
+174653	Anybody?
+174654	Okay, you are going in now? I'll just wait.
+174655	~sl:0:0.7~Lu...
+174656	Lu... Lu you gotta get after him!
+174657	C'mon, he's dead. Let's get you out of here.
+174658	Lucia... I'm here.
+174659	Well... You mentioned something about another victim?
+174660	~sl:1.4:1.27~Yes!~sl:0.18~Shh, shh.
+174661	Something about another victim?
+174662	~sl:0:0.81~Man...~sl:0.47~That shit kinda feel like a bad dream to you already?
+174663	Are you?~n~~m~Alvan.
+174664	Alvan West, and... you must be?
+174665	Yeah! I'm alright!
+174666	~tone~ [grunts] ~tone~Fuck! Get off me!
+174667	Stop it... stop it!
+174668	Yeah, look, are you the guy from the-
+174669	Stop, shh... Jason, stop, it's alright.
+174670	Lucia. I am- I am so pleased to finally meet you.
+174671	Ah, ah, ahh!
+174672	~sl:1.08~At least we figured it out.
+174673	~sl:0:2.09~You're beautiful. The two of you.~sl:0.27~So beautiful.
+174674	~sl:0:2.44~Go... you gotta find him...
+174675	~sl:0.2:1.57~Go, I'll be fine.~sl:0.74~Get that motherfucker!
+174676	~sl:0:1~Oh, yeah.~sl:0.79:0.91~Looks about right.
+174677	Let me give you what you want, Lucia. You'll both be mine. You and Jason. I'll visit you here.
+174678	~sl:0:2.77~Shh, shh, shh, shh... Jason.~sl:0~Please don't struggle. I don't want it to be like that for us.
+174679	Lu? You good?
+174680	Jason, calm yourself...
+174681	Hey! Get back here!!
+174682	Stop fighting, Jason!
+174683	~sl:1.42:1.53~No!
+174684	He's an extraordinary man.
+174685	Okay, we are doing this... I'll be outside.
+174686	~sl:1.12~Okay...
+174687	It only takes a minute.
+# --- nhom 0x72d591865b34e976 ---
+174688	Mom! Where's my f****** lasanga, you f****** b****...
+174689	It hasn't even started.
+174690	I will kill your family!
+# --- nhom 0x16cdbe7886c6e245 ---
+174691	Ugh, did we clear that?
+174692	Stop that behavior right now!
+174693	No, I've told you a hundred times!
+174694	No, don't touch me!
+174695	Go screw yourself!
+174696	Leave me out of this!
+174697	Not good, not good...
+174698	Stop! Stop please!
+174699	Uhm. Is everything okay? We're on a schedule here...
+174700	Ugh, I'm getting fired, aren't I?
+174701	Um, forgive me but are you... okay?
+174702	Yes, because of you.
+174703	Wrong department, sorry.
+174704	I'm sorry... what's going on?
+174705	Take a small step back, please.
+174706	They're expecting us in the vault so, if you don't mind...
+174707	I will not let you get to me.
+174708	Well, alright.
+174709	This is why we have a backlog.
+174710	We should really get down there.
+174711	Step aside, please.
+174712	Whoa, hey now
+174713	Listen, I think we all need to calm down!
+174714	The people I have to deal with...
+174715	Now, you were saying...
+174716	You fuckin' moron!
+174717	Of course, take your time, but not too much time...
+174718	You need clearance in advance.
+174719	Ugh damn it...
+174720	Yes, I'm aware.
+174721	Could you move? Thank you.
+174722	Can't help ya, sorry.
+174723	Yes, hi.
+174724	I-I'm not a fighter!
+174725	Um... I'm sorry, what did you say?
+174726	Oh my God, what was that?
+174727	Oh, again?
+174728	Ah! Wh-what are you doing?
+174729	Oh! Whoa!
+174730	I am above this, I'm fucking above this.
+174731	~sl:0~Ugh, God... Ugh, the paperwork, how am I gonna write this up?
+174732	Yes, I'll let you know.
+174733	Ugh, shit that hurt...
+174734	Argh... shit...
+174735	Huh. Denied.
+174736	Let me go! Please, I-I won't tell the cops anything, I swear.
+174737	C'mon, don't. Please, don't do it!
+174738	Just tell me when you've fixed it.
+174739	Okay, sure, take a moment...
+174740	Sorry... distractions. Where were we?
+174741	Oop... better send someone down there...
+174742	Can I help with anything?
+174743	Help! Security!
+174744	Stop it! Get off!
+174745	Oh... well, fuck...
+# --- nhom 0x9454990bbbe13218 ---
+174746	Okay, so what'd you say?
+174747	Yeah, real funny.
+174748	Babe, I'm the last one you wanna start something with.
+174749	What did you say, did I hear that right?
+174750	Ugh... What an ass...
+174751	So you were saying?
+174752	We're done. Go bother somebody else.
+174753	I know it's cramped here but damn.
+174754	Nothin' better to do? Hm. Guess not.
+174755	Um... are you good, like... what?
+174756	Not the best time.
+174757	Please just fuck off...
+174758	Yeah, yeah, anyway.
+# --- nhom 0x4be27d2fad2d3c0d ---
+174759	Goddamn it! Get in the fucking van! C'mon, go, go, go!
+174760	~sl:0:6.39~Oh I got balls! I'm balls deep! Check this out! Woo! Yeah!
+174761	C'mon, lets fucking go! Move this shit!
+174762	~sl:0:1.28~You got balls, boy?~sl:0.02:1.34~I said, speed her up!
+174763	Bruh, what the fuck you smoke? Talkin' like a baser, your tweakin' ass 'bout to shoot one of us.
+174764	Prolly just Trey's crack ho or somethin'...
+174765	Man, just hit that driver up, get 'em to the right place.
+174766	Ay, you lookin' out, right? You watchin'? I'm watchin' everythin', bruh. Whoever it is finna hit our shit next, bruh. I'm ready!
+174767	That thing fast, yeah baby!
+174768	Yo, Trey called! Said someone hit his spot. They don't know who though...
+174769	~sl:0:1.63~Man, fuck Jayden!~sl:0.18:1.34~Faster, pussy!~sl:2.1~Woo!
+174770	You check out them son of abitch pipes I put on that van?
+174771	Aw, shit... Yeah, you right, that do make more sense. My bad, dog.
+174772	Nah, they lit?
+174773	~sl:0:0.98~Yeah!~sl:1.46:0.98~Woo!
+174774	Hell yeah, I'm zooted to fuck. On demon time out here bruh. Let's go!
+174775	~sl:1.25:0.63~Woo!~sl:0.44:0.58~Shit!~sl:1.08~Aww, man.
+174776	Nah, nah, bruh, fetty go to the docks.
+174777	~sl:0:2.15~Hey, hey, hey! Unless you about to use that thing~sl:0~to move some fuckin pills, shut it off! I'm hungover...
+174778	Bruh, how many fuckin' percs was you on when they told you how shit go? The shit come in at the docks.
+174779	Man, fuckin' asshole. Shit... we was just havin' fun.
+174780	That's what I'm talkin' 'bout! Get yo' pussy in my van, bitch...
+174781	That shit sposed to go the alley, bruh.
+174782	Yeah, Jayden gonna be real pissed...
+174783	~sl:4.6~Shit...
+174784	Yeah, whatever, man. I got this shit. Whatever, man.
+174785	Yeah, yeah... done man, done. Prolly at the docks already.
+174786	Fuck! Who's driving?
+174787	Shit, fuck outta here.
+174788	I-I'll get the shit!
+174789	You hear what happened at Carter's spot? I wish a motherfucker would run up over here.
+174790	Jayden's gonna be real fuckin' pissed you stole his baby!
+174791	Hell yeah, they lit! Talkin' 'bout...
+174792	The docks?
+174793	Yeah, boy. We finna roll up the strip, bruh. Hoes love a van with pipes.
+174794	That fetty out yet?
+174795	~sl:0:3.88~Woo, that's right! Yeah, that's what I'm talkin' about!
+174796	Shit, oh shit!
+# --- nhom 0xcbf67eaa8ed6bfe7 ---
+174797	Empanada
+174798	Lucia's Clothes
+174799	Lucia's Chain
+174800	Painkillers
+174801	Taco Bomb
+174802	Salty Squid Rum
+174803	Art Supplies
+174804	Old Band T-Shirt for Jason
+174805	Sahara Package
+174806	Mollis
+174807	Bracelet for Lucia
+174808	Bag
+174809	Hank's waffles
+174810	Kitty Litter
+# --- nhom 0xf164d64e908e54aa ---
+174811	Hey... Are you security or something?
+174812	Whoa hey, what's wrong?
+174813	You mind backing up a little?
+174814	Catch you later, Jason!
+174815	Dang. You started early.
+174816	Oh God, are you okay?
+174817	~sl:2.04~Shit, shit, shit...
+174818	Oh my God! No! What? Why? Why?
+174819	Oh boy, you smell like my daddy...
+174820	Oh that's too funny!
+174821	Hey, bud! So nice seeing you!
+174822	Doing great! Just got my official driver's license!
+174823	Hey! No! Stop! Stop it!
+174824	Oh, hello...
+174825	What, no! Why?
+174826	Oh hey, missed ya!
+174827	Agh! Agh! What? I think I got shot!
+174828	School's been beating my butt, but I've been winning a lot of races!
+174829	Agh! What's happening?
+174830	You're acting weird...
+174831	Ugh, anyways... What was we talking about?
+174832	Ow! Watch where you're going!
+174833	That ain't your damn bike!
+174834	You get your panties out of that twist?
+174835	Let's do this again soon! I had the best time!
+174836	~sl:0:1.52~Oh you'll do better next time.~sl:0.3~You were probably just distracted by all the horrible stuff going on in your life.
+174837	I could've been roadkill!
+174838	Huh... Sorry, please continue.
+174839	Give that bike back now!
+174840	Knock it off, goddamn it!
+174841	Oh shit... Crap...
+174842	Jeez... Thank God that's over...
+174843	Oh hell!
+174844	Oh... You're back?
+174845	We don't steal around here!
+174846	Sorry can I just... Um, just get around you real quick?
+174847	Damn, not gonna offer me some?
+174848	Damn it, why?
+174849	Well, alrighty...
+174850	You no good, rotten piece of crap!
+174851	See y'all soon!
+174852	You two been good?
+174853	It's no problem!
+174854	I'm too young to die! I haven't even had the chance to waste my life yet!
+174855	Oh, man, everything's been awesome!
+174856	Look at this nasty piece of work...
+174857	Everything all peaches with you, Jason?
+174858	Are you high right now?
+174859	See ya, Lu-see-ya!
+174860	Whoa, whoa, hey, stop!
+174861	No! Please don't!
+174862	Oh no, oh God! God! Please! Give me a second chance!
+174863	What's up, Jay!
+174864	Were you just smoking the devil's lettuce? You better not get behind the wheel!
+174865	Shake it off!
+174866	Thanks, man!
+174867	Wait, wait, wait, hit the break!
+174868	Oh my goodness, it's been ages!
+174869	Get outta that car!
+174870	Huh... Weirdo...
+174871	Later, Lu!
+174872	Sweet dreams!
+174873	Oh hey, Jason!
+174874	~sl:0:3.55~I keep telling my parents I wanna be a professional racer,~sl:0.33:3.23~but they said I need to focus on making money.~sl:0.31~Best compromise I could think of is working at a Xero.
+174875	Stop it! What the heck is your problem?
+174876	Alright, see you around!
+174877	Why the hell would you do that?
+174878	Please! I'm so young! Do you have no heart?
+174879	Just get the hell out of here!
+174880	Ooh that hurts.
+174881	When I'm old like you guys, I hope I'm driving something awesome, like a brand new Bravado.
+174882	Why are you doing all this? Who hurt you?
+174883	Hey, guys! How's it going?
+174884	That was weird... You were saying?
+174885	Oh hey! How you doing?
+174886	Okay, okay, okay! What do you want?
+174887	Hey... I'm gonna start calling you “snail” from now on.
+174888	Just... you suck!
+174889	You should be in the looney bin...
+174890	Ugh, yuck...
+174891	Please don't do anything evil around here...
+174892	Good to see you, Lucia!
+174893	~sl:0:4.94~This year, I wanna win ten races, finally pass Algebra,~sl:0~and get a girlfriend. I know it sounds crazy, but I'm betting on myself.
+174894	Can I, ugh, help you?
+174895	Come on, I'm not even old enough to have that.
+174896	Next time, your ass is grass.
+174897	That's gross.
+174898	I don't know nothing about that...
+174899	Help! Please! Someone get a responsible adult!
+174900	Oh, so now you wanna be friends?
+174901	Hi, Lucia.
+174902	Go enjoy yourself.
+174903	So how you been, Lucia?
+174904	Ow. Damn...
+174905	Oh, ugh, okay...
+174906	Oh gosh dang it! Come on!
+174907	Something sus about you...
+174908	Sorry, I just gotta get this...
+# --- nhom 0x04db0bd202835cbd ---
+174909	In Spanish: You serious?
+174910	'Ey, 'ey. Ah, where you going?
+174911	In Spanish: Hey... focus up... get over there.

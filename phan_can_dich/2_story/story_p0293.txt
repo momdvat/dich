@@ -1,0 +1,312 @@
+# GTA6 VIET HOA | phan story_p0293 | 308 dong | id 95247-95554
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 308 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0293_ban_dich.tsv
+# --- nhom 0x9715315da372f948 ---
+95247	We need that deal from Giorgio, that's our only way out of this.
+95248	Lucia. Come here.
+95249	They are making it sound so fun!
+95250	Just doing their job, bro.
+95251	Jason, Lucia! Come here. Tell her she looks beautiful.
+95252	Why aren't you getting in?
+95253	~t~In Italian: Well done, like that. Breathe, in and out.
+95254	Yeah. See you later, asshole.
+95255	Sorry. Can't help you.
+95256	Cazzo! This place is a fucking maze!
+95257	She had the baby.
+95258	~t~In Italian: Oh, my God, my God.
+95259	Now we all go to the hospital. Come on!
+95260	~sl:0.22~Don't answer!
+95261	Jason, come here. Tell her she looks beautiful.
+95262	~t~~sl:0:1.59~Just be strong, Katerina.~sl:0.19~In Italian: Papa will see you soon!
+95263	~sl:0:3.16~I'm so sorry, I have to call you back.~sl:0.37:0.89~Sorry.~sl:0.73~Uhh...
+95264	Kat's in labor.
+95265	~sl:0:2.04~Nine months I take care of her.~sl:0.36:2.99~Rubbing her feet, making sure she eats everything,~sl:0.11:3.21~and now I can't eve- I can't even...
+95266	~sl:0:2.4~You guys are risking a lot, doing this.~sl:0.22~Don't think I don't know.
+95267	Besides, he knows I would've pulled the trigger. We're even.
+95268	You are not allowed.
+95269	~sl:0:1.57~I'll drive him to the hospital, he's wasted.~sl:0.32:1.17~Can you distract Dardan?~sl:0.24~Need his key fob to get out of here.
+95270	You're a good man, Jason.
+95271	Yeah, no problem. We'll be there soon.
+95272	Amore! Are you at the hospital?
+95273	Well, we're here now, bro. Just keep movin'.
+95274	They're lucky not to have a bunch of maniac cops out there looking for them. We couldn't run if we wanted to.
+95275	~sl:0.98~Oh my God. Stay calm. I will be with you soon.
+95276	Ah, madonna mia!
+95277	Where is Labor and Delivery?
+95278	~t~~sl:0:1.93~In Italian: My love, come on.~sl:0.32~You look beautiful.
+95279	Go. Fast. She could give birth at any moment.
+95280	Ugh. Labor and Delivery.
+95281	Come on, bro, get in! We have to get there.
+95282	I can't, my leg is broken.
+95283	I would die trying to get there.
+95284	~sl:0:0.83~What?~sl:0:0.8~Oh!~sl:0.2:2.22~Well, hold on. Lemme catch my breath.
+95285	Is everything okay?~n~~m~I'm sorry, we don't have time to explain right now.
+95286	Now you have to take me to the hospital.
+95287	Shit. It's Dardan.
+95288	Oh, fuck! So what do we do now?
+95289	~sl:0.12~No problem. We'll be there soon.
+95290	Oh yeah. I remember this one.
+95291	~sl:0:1.41~It's really not the end of the world.~sl:0.18~You'd just miss the messy part.
+95292	~sl:0.94~What do you want?
+95293	~sl:0.53~Answer it!
+95294	It is.
+95295	This is ridiculous! What if I was dying?
+95296	Where are you going? You need to fly us there!
+95297	We helping him, or not?
+95298	That is not how this works.
+95299	~sl:0:0.9~Are you the father?~sl:0:1.98~We need to take her back for an emergency C-section,~sl:0~we'll come get you when she's ready.
+95300	Let's take this one.
+95301	Which room?
+95302	~sl:0:2.05~Yeah, I just got here.
+95303	Nah. Fuck 'em both.
+95304	Just pick one, we have to go...
+95305	We will have a baby when you're back.
+95306	~sl:3.09:1.75~Shh, Mattia, stop it!
+95307	~t~In Italian: Where, where, where...
+95308	Come back! You think I know how to fly this?
+95309	What the hell are you talking about? It's right there!
+95310	~sl:0:2.98~No, no, no-no-no-no-no, it's not supposed to be like this!~sl:0.03~I should be with her, not those fuckin' animali!
+95311	Where is that?
+95312	How do we get in from here?
+95313	Oh, hell no! Fuck you both.
+95314	~sl:0:1.54~Hey, welcome to America.~sl:0.17:1.33~They see this shit every day.~sl:0.11~You just think you're special.
+95315	~sl:0:1.53~Fucking Christ...
+95316	Look, we're not coming back.
+95317	~t~~sl:0.39~In Italian: What misery! Shit!
+95318	Nice ride...
+95319	~sl:0.35:2.68~There needs to be one every ten minutes,~sl:0.79:1.45~or they will send me home again.
+95320	~sl:0:1.74~No, bro!~sl:0.82:1.2~Cazzo!~sl:2.72:3.72~You two were the only... no... no...
+95321	Yes, Jason is driving me to the hospital now.
+95322	~sl:0.72~Well, that's one way to get to the hospital.
+95323	C'mon, c'mon, we need a car!
+95324	You know how to fly this?
+95325	Let's go, animali, they're fucking gone!
+95326	What do we do now? You get me the fuck outta here!
+95327	~sl:0:2.1~Oh, Madonna. Oh, thank you, bro.~sl:0.23~Do you think we made it in time?
+95328	I guess this is goodbye, then.
+95329	~sl:0:1.68~It makes no sense!~sl:0:3.33~A-and what was she saying about the... th-th-the...~sl:0.15~"hippo?"
+95330	~sl:0:0.81~Fuck it.~sl:0.28~I don't know why I'm doing this, but... sure.
+95331	Please, guys. I-I know I fucked up, but... please...
+95332	~t~In Italian: Come here!
+95333	No! Take me to Katerina!
+95334	~sl:0:1.78~No, fuck you both!~sl:0.59~Fuck you!
+95335	~sl:0:2.66~What were we supposed to do? The baby...~sl:0.69~We love you guys. It wasn't personal.
+95336	~t~In Italian: Do the breathing exercises, darling. Well done, like that. Breathe.
+95337	Hurry up! The baby!
+95338	Something like that....
+95339	~sl:0.28:2.51~Bro, please. Please, bro!~sl:0.04~You have to help me get out of here, please! Please!
+95340	Here, here, take the exit!
+95341	These fucking contractions.
+95342	Think you could be a little more creative than that, don't you?
+95343	~sl:0:1.49~We are. You did.~sl:0.5:2.51~But... come on, you're a mother too,~sl:0.3~you understa-
+95344	~sl:0:0.9~Oh...~sl:0.62~Well, good for them, y'know... I guess.
+95345	Just wait here, I guess. Here goes nothin'.
+95346	~sl:0:2.37~Don't worry, amore. Once the prince is born,~sl:0:2.48~we can go back to party like the old times.
+95347	Dardan, take this stupid idiot and get him to the hospital.
+95348	Sure, I do.
+95349	Come on, the entrance is there!
+95350	Oh, perfect timing. They're raising the bridge.
+95351	What? You will?
+95352	They're gone, come on!
+95353	Wait, bro, we have to steal a car.
+95354	Oh my...
+95355	Oh my God it fuckin' hurts!
+95356	Hey Mattia, how 'bout a massage?
+95357	Congratulations.
+95358	What's-
+95359	Cazzo! This is the wrong fucking floor!
+95360	Oh, Jason, please, don't be like that. Look at us.
+95361	I don't understand why they make you suffer.
+95362	~t~In Italian: Beautiful, well done. Let's go, guys. Hurry, now!
+95363	Get in, we are so close now!
+95364	Get him under control.
+95365	~sl:1.29:2.58~Grazie, thank you! Thank you so much!
+95366	Oh, here we fuckin' go.
+95367	Why didn't you grab the fob?
+95368	Mmm. They don't deserve it, but...
+95369	I wanna be drunk, too.
+95370	Your call, Lu.
+95371	~sl:0:1.64~We already got the fob.~sl:0~I would drive myself to the hospital, no matter how drunk.
+95372	Come on Lu, we gotta help.
+95373	Another contraction? Amore, how many was that?
+95374	~t~In Italian: Mattia, Mattia, you're really sick in the head.
+95375	Fuck that. I'm calling the hospital.
+95376	I'm coming, amore!
+95377	Cazzo! I am going to kill this fuckin' elevator!
+95378	~t~In Italian: Oh, please, please, please, please, damn it, please.
+95379	~sl:0:0.9~Hey!
+95380	Calm down, breathe.
+95381	~sl:0.18~Chopper's faster. We're taking that.
+95382	~sl:0.83:0.97~~tone~ [distant groan] ~tone~
+95383	Are you comfortable? What's going on?
+95384	Fine, okay, we take this one.
+95385	Just go! Jump it!
+95386	They're gonna try to leave the city.
+95387	Yes! Jason is taking me to the hospital now.
+95388	Guess you'll have to show me then. Bye.
+95389	~t~In Italian: Good. calm, calm, well done, like that. Well done, darling.
+95390	Just looks like another con artist to me.
+95391	Thank you, Jason.
+95392	If you are coming over here to cry, I will shoot you.
+95393	Yeah well, the kid didn't do anything, so...
+95394	How? How can you say this when you are here, doing nothing?
+95395	~t~~sl:0:1.14~In Italian: Oh God.~sl:0.21~Oh, please just this one time. I never ask for anything.
+95396	~sl:0:3.29~The worst day of my life. If you don't help me, I will die!~sl:0.08:1.64~I will die, right here on this floor.~sl:0:2.63~Mark my words, I will die of a broken heart.
+95397	Then I'm hanging up.
+95398	~t~In Italian: We are going to have a baby, that's wonderful!
+95399	~sl:0.11~'Bout to find out.
+95400	We need a car, bro, what are we doing here?
+95401	~sl:0:1.76~"Oncolo-" no.~sl:0.33~"Pediatric?"
+95402	~sl:0:4.35~Ohh... I'm so tired of being so fucking fat...
+95403	They've done nothin' but fuck us over.
+95404	What did I say about killing yourself?
+95405	Forget it, bro! They will just slow us down!
+95406	Please, she- she is g-giving labor!
+95407	~t~In Italian: I love you, Katerina!
+95408	Don't look at me, I'm still bitter as hell.
+95409	~sl:0:2.82~Hey, girl! Yeah, you look beautiful.~sl:0.21~Just like a beautiful, two-faced bitch.
+95410	They will take her. You stay.~n~~m~Oh-
+95411	So what now? They bring him back here?
+95412	Okay. Get in there, bro.
+95413	You fucking Frankenstein!
+95414	~sl:0.13:3.15~Yes, I'm just listening to the women give birth~sl:0~while I wait for my turn.
+95415	Okay, they are going to St. Vitus Medical Centre.
+95416	Okay! This way!
+95417	It's gonna be okay, bro.
+95418	~sl:0:1.85~Hey, man. I, uh...~sl:0.91~I didn't get the fob.
+95419	No! I must be there!
+95420	Oh, fuck! Oh, cazzo, this is fucking bad, bro!
+95421	I am trying! What do you think?
+95422	Jason. Come over here.
+95423	Alright well just talk to him. Keep him busy.
+95424	I think there's another one over there!
+95425	Oh, what the fuck?~n~~m~Motherfucker.
+95426	Oh cool. Well, in that case, I'll be back in a minute.
+95427	Yeah, let me worry about that, man.
+95428	~sl:1.68~~tone~ [pained groans] ~tone~Fuck!
+95429	~sl:0:1.58~Shut the fuck up!
+95430	~sl:0.38~But for now, I take care of you, okay?
+95431	~sl:0:0.88~So...~sl:0~Uh, what do you think of VC?
+95432	Bro, we don't have time for this shit!
+95433	~sl:1.24:1.82~I am already in the garage.~sl:0.27~I would drive myself to the hospital, no matter how drunk.
+95434	~t~In Italian: Wait, there are no cars on this floor!
+95435	What are you- Please, you cannot do this! It's my son, per favore!
+95436	Great. Now figure out what hospital we're going to.
+95437	I can't... anymore.
+95438	How are we supposed to get there in this?
+95439	~sl:0.97~I guess not.
+95440	No, no, no. This is not right!
+95441	Not now. That girl pissed me off.
+95442	~t~~sl:0:1.89~In Italian: No, fuck! How do they know?~sl:0:1.94~These fuckin' doctors don't even kno-~sl:1.75~In Italian: Fuck...
+95443	Ah! "Labor and Delivery!"
+95444	~sl:1.6:1.37~Hey, look! Still works!~sl:1.58:1.09~There you go.
+95445	One thing at a time. Let's just get to the hospital.
+95446	~sl:0:0.96~I will talk to Lucia.~sl:0~She's a mother, too, she will understa- Urgh!
+95447	It is. You wanna go give her a hug?
+95448	I just told you.
+95449	Why are we just standing here? Press it!
+95450	~t~In Italian: Darling, breathe.
+95451	Gonna be a photo finish.
+95452	You'll think of something. Go get 'em.
+95453	~t~In Italian: Honey! My love! I'm here, honey.
+95454	I know where you are going.
+95455	~sl:0.88:1.83~That is the fifth one in an hour...~sl:0.93~I think the baby's coming!
+95456	Yeah, Mattia was happy.
+95457	~sl:0.25~Shut the fuck up!
+95458	I guess not.
+95459	Bravo! Now go, go!
+95460	Oh my God, just find them later!
+95461	This is perfect, just drive!
+95462	The best healthcare in the world, eh? They can't even tell me what's going on!
+95463	Let's just talk to them. They're stuck here, too. We should all be civil.
+95464	~sl:0:3.25~Ah shit, I forgot the cops are looking for you everywhere.~sl:0.3~What if they stop us?
+95465	We will never make it if we walk!
+95466	~sl:0:1~Mhm...
+95467	We need to get the fuck out of here, bro!
+95468	~t~In Italian: Darling! Darling! Please, guys! Bro, come on!
+95469	Hey. Your friends, your decision.
+95470	If that's who I think it is...
+95471	~sl:0:2.36~About what? Have you met this guy?~sl:0.19~He's like a big dumb fucking tree.
+95472	We did it, bro! I'm having a baby!
+95473	We will get to the hospital and everything will be beautiful, amore.
+95474	~sl:0:2.9~Got any family here? Girlfriend?~sl:2.94:1.36~~tone~ [laughs] ~tone~
+95475	Okay, mom? we're gonna need you to put the phone down.
+95476	Then I suggest you get here, sir.
+95477	Argh! Fuck off!
+95478	Now what? How are we gonna get there?
+95479	~t~In Italian: Come on, idiot, we need to go!
+95480	We need to take her back for an emergency C-Section,
+95481	~t~In Italian: Shit! Shit!
+95482	~sl:0.18:1.16~What do you want me to do?~sl:0~Put him back?
+95483	That's fucked up.
+95484	What's goin' on? I heard-
+95485	Get back in the chopper, Jason!
+95486	Okay, I'm a little busy. No, don't give me the phone-
+95487	Sir...
+95488	Are you okay? Sh- should we leave?
+95489	~t~~sl:0:1.25~In Italian: Shh! Shut up.~sl:0.1~She's calling.
+95490	~sl:0.53:1.57~~tone~ [sighs] ~tone~What do you want?~sl:5.47~~tone~ [snarl] ~tone~
+95491	When all this is over, we're gonna take our son and leave Vice City.
+95492	Couldn't find it.
+95493	~sl:0:1.42~She thinks this is funny?~sl:1.85~I feel sorry for you.
+95494	Okay, okay, come on. We have to steal a car.
+95495	~sl:0:1.46~Yes, I see it!~sl:1.76~Katerina! I am here, amore!
+95496	You're not leaving here, Mr. Masseuse. Have another drink.
+95497	You think we'll see them again?
+95498	Hospital, now! Fast! Let's go!
+95499	C'mon, Lu. The kid didn't do anything. Just talk to him, keep him busy.
+95500	~sl:3.91:2.86~~tone~ [pained groan] ~tone~It's okay... if you can't get here...~sl:0.17~They said everything is fine.
+95501	~sl:0:1.99~Yeah, try telling that to Lucia.
+95502	I'm here.
+95503	Then why are you still here? Go to the hospital.
+95504	I'm here.~n~~m~Sir, are you the father?
+95505	~sl:0.03:1.12~Mati!~sl:1.2~I think the baby's coming now!
+95506	~sl:0:1.5~Hmm...
+95507	~t~~sl:0:2.09~In Italian: Honey, come on, another contraction?~sl:0~How many was that?
+95508	What happened? Did you get it?
+95509	But I won't be nice.
+95510	What? What the fuck are you saying?
+95511	~sl:0:1.91~What else is there supposed to do here?~sl:0.3:0.91~It's like war.~sl:0~I- I- I cannot leave and I could die at any time.
+95512	Start a new life somewhere else, like...~tone~ [half laugh] ~tone~
+95513	You do something like that again, I will kill you myself.
+95514	You go get 'em.
+95515	Why are we here? Wha- w-what about the garage?
+95516	Go! Do "Garage."
+95517	I think your girlfriend is going crazy.
+95518	Katerina Rosselli!
+95519	~sl:0.08~Gotta be a door somewhere. They fly people in all the time.
+95520	Oh, Jason, what if she has the baby before I get there?
+95521	~sl:0.58:1.13~I'm so happy!
+95522	The fuck we even helping you for?
+95523	~sl:0:3.88~Nothin'. I was just thinkin' how we never hang out!~sl:0.43~It's crazy, right?
+95524	My guess? A lot.
+95525	I dunno. Not like I have any time to think.
+95526	~sl:0:2.08~If I miss it after getting this far,~sl:0~I-I don't know how I will forgive you.
+95527	Well your wife's not the only lady having a baby here today, okay?
+95528	Psst, hey! Where are you going? The elevator is here!
+95529	Well, we've got plenty of options down there.
+95530	Finally! Now drive!
+95531	Beautiful, now let's fuckin' go!
+95532	~t~In Italian: Come on, darling. Please! The baby! Help, we have to go to the hospital, now!
+95533	~sl:0.32:1.93~He wants to talk to you!
+95534	Is that why you agreed to help them? No sense in us all going down together?
+95535	Okay. I'll be civil.
+95536	It's okay, take a deep breath. We're almost there.
+95537	~sl:0:1.53~Alright, fuck it.~sl:0.55:2.5~You don't deserve this, but...~sl:0.53~Okay.
+95538	Yeah... right, man. Go fuck yourself.
+95539	HIPAA. Please contact your loved one directly.
+95540	I dunno, Jay. You wanna help them?
+95541	Uh, oh no they fuckin' don't, Jay.
+95542	Jay... Ugh, fine.
+95543	~sl:0:4.02~Yes, because everything is so... fucking far!~sl:0.28~How many people... rush here in the chopper,
+95544	No-no-no, you have to wait! I'm almost there!
+95545	~sl:0.61~Uh, okay...
+95546	I don't know, Jay. Shouldn't they get a shot?
+95547	~sl:0:1.05~Don't go far.~sl:0.04~If she broke my phone, I'll need to hit someone.
+95548	Yeah, well, I'd stop complaining if I were you.
+95549	What the fuck, bro? Just go the other way!
+95550	~sl:1.75:1.27~Mattia, stop!
+95551	Get your ass in here, bro!
+95552	Forgive me?
+95553	Jason, tell her she looks beautiful.
+95554	Please, I am the father! I want to know what's going on!

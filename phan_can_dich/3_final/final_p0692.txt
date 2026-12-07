@@ -1,0 +1,217 @@
+# GTA6 VIET HOA | phan final_p0692 | 213 dong | id 417769-417981
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 213 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0692_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+417769	Kk I'll come meet you.
+417770	Eerie
+417771	Find and destroy the Kitty Litter lab in Vice City.
+417772	Mattia meets Jason and Lucia at the Rusty Anchor and one of his men removes Lucia's ankle tag. They head out to hook up with Kat and a bunch of Mattia's friends on a yacht in Vice City before moving onto Club NINE1NINE. The morning after, Mattia offers them a well-paid job collecting a bag from a locker in the Grassrivers Visitor Centre, but Jason is skeptical.
+417773	You have found a pry bar. This can be used to break open crates.
+417774	MAP
+417775	Sure I'll head over there now.
+417776	Daily Tracker
+417777	Gravelli Group
+417778	~b~Kolt & Associates~b~ are in a warehouse up to some shady business.
+417779	Hey, some Sahara driver just visited and said thanks for the help? She left you a package. I put it in the wardrobe for you.
+417780	Delete
+417781	Leonida Snow
+417782	Collect Tyrone's Gift
+417783	Dog Days
+417784	New Look
+417785	DZY 80
+417786	Valet Supervisor
+417787	[♪ track playing ♪]
+417788	@UnMplydDskJky
+417789	@cookee_dabookee19
+417790	A special white card featuring Right Wing and Left Wing, characters from Right Wing: America's Hero.
+417791	Los Bollos
+417792	The largest toothed predator on earth, the sperm whale also has the biggest brain of any animal. Occasionally glimpsed in the deep oceans surrounding Leonida, it can be identified by its large, angular head.
+417793	Yo you just gonna leave me hangin?
+417794	Send More Money to Lorena
+417795	Steal the Pills
+417796	Check the map index via the Pause menu ~INPUT_FRONTEND_PAUSE~ to locate a buyer for stolen vehicles. Any fences who are interested in the vehicle you're ~b~driving~b~ will be marked ~BLIP_STYLE_TOOLTIP_CASH_DOLLAR~~n~~n~Whether a buyer wants a vehicle is a based on the tracker ~BLIP_STYLE_VEHICLE_STAT_TRK_INT~~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~ installed. Use the WAiNK app ~BLIP_APP_AI_ASSISTANT~ to scan a vehicle and check for a tracker before stealing it.~n~~n~~b~Tip:~b~ The map shows you how much different buyers are willing to pay, so choose the one offering the best price.
+417797	Law & Litigation In Leonida~n~Navigating Hard Time in the Good Time State
+417798	How long is a piece of shit?
+417799	Target Deck: Rattlesnake Venom and an Armadillo Shell
+417800	Jason and Lucia work with Giorgio's crew to destroy the rival cocaine shipment and to recover his seized product from the coast guard HQ. Vinny and Liz are killed but the operation is a success. Giorgio calls Camila Fuentes and asks her to stop the police searching for Jason and Lucia. Then he leaves them in the penthouse while the heat dies down, telling them to go and see Abe to ready their pardon.
+417801	Chacey's - Southside
+417802	Waiting on D at the Doigt d'Or. You heading over?
+417803	Randy said a Coquette D10 is in the hands of some car thieves on Waxman Island.
+417804	Your ~b~psycho ~BLIP_EMOJI_TEMPERAMENT_01~~b~ criminal profile will recover over time without further acts of extreme violence.
+417805	Standard Issue Stats
+417806	Left you a dropoff.
+417807	@UnLyshUrBosom
+417808	A white base card featuring President Blunt, a hero from Right Wing: America's Hero.
+417809	Dante's crib? Thought it was the pussy palace.
+417810	You've unlocked a ~b~unique weapon variant ~BLIP_STYLE_PICKUP_WEAP_COLLECT~~b~ If lost, all owned weapons can be recovered at a locker ~BLIP_STYLE_PERSON_WEAPON_LOCKER~
+417811	Vinyl
+417812	'70 Vapid Ganado promoting an abandoned juice bar in Gellhorn.
+417813	Wait for ~o~~1~~s~ to get a vehicle
+417814	Donnie will pay for any ~b~narcotics~b~, ~b~jewelry~b~ and ~b~marked bills~b~ dropped off at his trailer.
+417815	@H8tU2
+417816	Popular beauty salon offering the best in day-to-night styling.
+417817	Donnie wants you to hit this camp and take anything valuable.
+417818	@MurderKink
+417819	Minivan
+417820	Run a few errands to help make Lucia feel at home and complete any remaining fixes on the house.
+417821	Yasmani is after a high-end necklace. It might be at the jewelry store All That Glitters.
+417822	Red Route
+417823	Richard Barebone Overpass North
+417824	Produce stall near Port Gellhorn selling fruit, soft drinks, and smoothies.
+417825	Choose
+417826	Spawns an MTL Pumper.~n~~n~~b~To unlock:~b~ Discover the MTL Pumper in the Progress menu.
+417827	Press ~INPUT_MELEE_ATTACK~ to attack
+417828	Track social media impressions ~BLIP_STYLE_CASH_TYPE_SOCIAL~ and revenue ~BLIP_STYLE_CASH_TYPE_NIGHTCLUB~ for the night. Keeping everyone happy will generate more income.
+417829	Lucia, my friend Maria's daughter is doing this life-planning course. So good. You should sign up.
+417830	Volcano Coffee Co.
+417831	Interact with any of the ~o~targets~s~
+417832	COQUETTE VS CRIME
+417833	Unique Buck
+417834	~BLIP_STYLE_WAYPOINT~ Finding & Setting Destinations
+417835	Weazel
+417836	Unidentified Building
+417837	Koko Blvd - A
+417838	'61 Sirius Sungrazer
+417839	Nice and clean.
+417840	Waning Sands?
+417841	Metro Mule
+417842	Hey, have you found any other meditation spots? This one's kinda nice. You don't even have to meditate, you can just go and take a break from being around assholes.
+417843	Jason wakes up in a Port Gellhorn motel room Lucia has checked them into. The dirty cop from the Visitor Center, Captain Méndez, is on the news blaming them for the attack. They look in the bag they took from the locker and see it contains an old statue and a hard drive.
+417844	Mattia, Jason, Lucia
+417845	Your game will be saved in your chosen slot.
+417846	Land the jump with a ~b~4-star~b~ wanted level using a ~b~Mammoth Patriot~b~
+417847	Wish I was there. Soon!
+417848	Vice Beach Races
+417849	An uncommon, white-feathered variant of the Leonida wild turkey. Occasionally spotted around Leonida's forested areas and grassy lowlands, and best hunted with a low-power rifle.
+417850	@biggrick
+417851	Split. Gotta lose the cops. Stay out the way then meet up.
+417852	Fitness & Physique
+417853	[gun clicks]
+417854	Bayside Dr
+417855	@LeoL4rd0
+417856	Yeah, you joking now. Wait until we get there.
+417857	They specialize in American muscle cars, but offer basic services for any vehicle.
+417858	Sounds good
+417859	Watch Dealer
+417860	WEB BACK
+417861	Jason and Lucia attend their meeting with lawyer Abe Gonzalez, who will start helping with their legal problems in return for a favor. While Jason is out of the room, he tells Lucia that it'd be much easier to solve her problems if she gave Jason up, but she declines.
+417862	Jason heads to the swamps to recover a drug package mislaid by Donnie.
+417863	Circoloco Records Radio
+417864	THE TRUTH WILL SET YOU FREE~n~THE EARTH IS HOLLOW!
+417865	If you need to get to the top of Driscoll tower, just use the main entrance on West Royale St. Elevator is in the lobby past reception.
+417866	Comms
+417867	Emma Croydon
+417868	Disturbance in area
+417869	You have left~n~Paw Prints~n~on Our hearts!~n~~n~MUFFINS
+417870	B.A.M~n~BACKYARD AMERICAN MANIA~n~~n~Matches: 1,239~n~Wins: 881~n~Losses: 358~n~Championships Won: 1
+417871	LN
+417872	Mod shop offering a range of custom parts and high-end cosmetics.
+417873	Jax
+417874	@TannaSimmadown
+417875	@HeroHank
+417876	[applause]
+417877	A special silver card featuring Nikkander Orlov, a basketball player for the Los Santos Panic.
+417878	@candystains
+417879	ur still gonna come thru for me right? ur just takin a walk or somethin?
+417880	@ChurchFirst
+417881	A blue base card featuring Immigrantasma, a villain from Right Wing: America's Hero.
+417882	THANK YOU FOR YOUR CUSTOM~n~WE HOPE TO SEE YOU AGAIN
+417883	Side Effect
+417884	DON'T DISCUSS~n~~n~LIQUIDITY~n~With so many global currencies on the brink of collapse, don't bring the mood down by mentioning it.~n~~n~THE SAHARA SKYSCRAPER~n~Plans to build the world's tallest building in the middle of the Colosseum are mired in red tape. Boo!~n~~n~THE 1%~n~No longer a compliment! The only percentile worth being in is 0.0004%.~n~~n~YUSUF AMIR'S 24-CARAT HOT TUB~n~What happens there is the global elite's shared trauma. Best avoided.~n~~n~RISING SEA LEVELS~n~This unforeseeable tragedy is a real faux pas for those high-value shorefront property owners who are so tragically affected.~n~~n~EMPLOYEE SHARES~n~In our milieu, the word "share" is a form of hate speech.
+417885	Company Cars
+417886	My bad man, thanks. Good luck with your defenses.
+417887	Bonita Ct
+417888	Yo. Talk later. You tell sexy Katalicious I said hi and I like them snaps she posting. You stay outa trouble Lu ~BLIP_EMOJI_BLACK_HEART~
+417889	Battery critically low ~BLIP_STYLE_VEHICLE_STAT_BAT_LOW~
+417890	@alexdavidson567
+417891	Your house. We're on our way.
+417892	Daryl Carter
+417893	"Spare a dollar?"~n~(SHAKE SHAKE SHAKE)~n~~n~THE CITY IS SUFFERING FROM A POVERTY PLAGUE AND WORST OF ALL...~n~"Ah! Help! He's relying on my charity!"~n~~n~"IT FREAKIN' STINKS!"~n~"Ahhh!"~n~"Oh no! Not again!!"~n~(KTANG!)
+417894	~b~Final warning:~b~ Jason ~BLIP_EMOJI_TEMPERAMENT_CRACK_02~ is very close to irredeemable ~BLIP_EMOJI_TEMPERAMENT_IRREDEEMABLE~ Avoid extreme violence to prevent a lasting impact.
+417895	@GellhornyGal
+417896	Deliver the ~o~vehicle~s~
+417897	@hectorlopez_of_vc_63
+417898	Times Used
+417899	Agree
+417900	@MommyKnows71
+417901	Belville Canal
+417902	@thegoodtwink
+417903	Health overpowered ~BLIP_PSI_HEALTH_ADRENALINE~
+417904	The balance of colors.
+417905	Gabriella
+417906	Hand pointing up
+417907	Call Ended
+417908	You would've hated it.
+417909	Take treasure to Kenton ~1b~ to sell. ~b~Doubloons~b~ and ~b~meteorites~b~ can also be sold at pawn shops ~2b~
+417910	We'll be waiting
+417911	While aiming a firearm, press ~INPUT_ACCURATE_AIM~ to zoom in for greater accuracy.~n~~n~Sustained fire may reduce your accuracy, so firing in shorter bursts can help keep your shots on target.~n~~n~~b~Tip:~b~ You can shoot from the hip without aiming, and sacrifice accuracy for mobility.
+417912	The wizard has opened a portal to the Nether region and Thog needs you~n~THE WIZARD'S RUIN~n~LOUD CLAP OF THE NIGHT~n~Written by H. C. Griggs
+417913	Search for Tree Effigies
+417914	Maze - Master
+417915	OFF
+417916	Polish
+417917	Yo! this race gonna be SICK! inviting EVERYONE!
+417918	Shopping Challenges
+417919	By Lachlan Murray~n~~n~The United States Military has signed a contract with Leonida-based Collateral Systems for $500 million for a new defensive material.~n~~n~Collateral Systems has been working with inventor Jackson Strap to create a new breathable fabric with twenty times the tensile strength of steel, called "Meat Shield".~n~~n~Military commanders plan to use the material to revolutionise combat gear for troops. Fully bulletproof and highly versatile, the already formidable US Army now hopes to be stylish too. "Think about it," said an Army spokesperson. "These cowardly nations are already terrified of us. Now we can ditch all that heavy armor and fight in bulletproof jorts! Uncle Sam would be proud".~n~~n~Collateral System's success has broken a state record for the largest defence contract won in Leonida – a trophy previously held by Bialke Solutions for the infamous 'Alli-gun-tor', a sonic weapon that emitted an alligator attack call over a one-mile distance. The device was designed to convince concealed enemies that they were about to be attacked by a fierce predatory reptile and therefore jump up, revealing their location.~n~~n~The 'Alli-gun-tor' is credited with helping the nation lose no fewer than four wars.
+417920	Recover Goods
+417921	Krystyna
+417922	These vehicles belong to ~b~Wasteland Off-Road ~BLIP_STYLE_STORE_CAR_OFFRD~~b~ and can't be stolen.
+417923	Engine failure or inflight food behind crash-landing
+417924	Just grabbing a smoothie, want one?
+417925	An unusual housecat resulting from exotic crossbreeding, the Bengal is easily recognized by its distinctive leopard print fur.
+417926	Landing
+417927	Rosebud's Speedo
+417928	Custom assault rifle belonging to Raul, kept aboard his yacht in case of emergencies.
+417929	Compete in drone time trials around the streets and landmarks of Capri.
+417930	@BirdWatcher000
+417931	Unique blade with an ornate handle and occult engravings. Discovered in a locked room at Tallaloko Lakeside Resort.
+417932	Square Specs
+417933	Shopping Mall
+417934	CAPSULE~n~~n~RX-MEN~n~SUPERHERO~n~~n~ED COMICS
+417935	Chester's '64 Mamba GT
+417936	Key Lento! Place called Rusty Anchor
+417937	Your focus bar drains when you use ~b~combat focus~b~. It will recover fully over time.~n~~n~Recover focus faster or extend it by consuming certain drinks, like coffee or tea.~n~~n~~b~Tip:~b~ Using focus out of combat, like when searching your surroundings, won't drain your focus bar.
+417938	Admiral Dr
+417939	Motorcycle
+417940	Goodbye Capri – Leonida's shattered gem
+417941	Southside Plaza
+417942	'72 Schyster Deviant
+417943	By Greg Beaumont~n~~n~Vice City Hospital was in critical condition after a gun battle raged through its corridors and wards. With multiple shootings and medical staff caught in the Rockridge crossfire, police failed to apprehend key suspects who escaped the bloodbath in an ambulance.~n~~n~Vice City Mayor Donny Profanaldi said the shootings could be rival gangs in a turf war over who has access to the hospital's plentiful supply of prescription medications. "The modern hospital is a drug dealer's treasure trove – you've got oxy, fentanyl, codeine and let's not forget our good old friend morphine," said Profanaldi.~n~~n~With witnesses reporting they heard gunmen speaking in a foreign language, the mayor said it would be a chilling development if the shootings proved to be the work of illegal immigrants:~n~~n~ "We've heard about gangs in Vice City who come from Venezuelan and Colombian prisons. Up until now, they've worked in the shadows – stealing, trafficking, murdering. But when these monsters start gunning each other down in our hospitals where everyone can see them, then they're laughing at us – they're giving America the finger."
+417944	LOB DUNKS~n~~n~LOS SANTOS PANIC~n~~n~DAMARION CARTER~n~LOS SANTOS PANIC~n~PPG | 24.8~n~3P% | 38.2~n~FT MISS | 9,807~n~REB | 7.7~n~POSITION: SF~n~NUMBER: 26~n~~n~OFFICIAL PARTNERS OF LOB | PRIMO
+417945	Nicole suggested practicing your safe cracking before the heist. Find and steal a similar model.
+417946	Anderson Murphy Construction
+417947	Catalan Blvd
+417948	Hailey
+417949	Yo, come back and let's get this done. Fuck around later.
+417950	I-404
+417951	[banging on glass]
+417952	48th Floor
+417953	~BLIP_STYLE_WANTED_UNKNOWN~ Suspect Unknown
+417954	Shall We?
+417955	Poolside bar at the Albany Hotel serving beer, cocktails, and other drinks.
+417956	@KeeperKevv
+417957	damn, N0de has been busy
+417958	A retro card featuring retired basketball legend Jackson Belton, a former player for the Los Santos Panic.
+417959	@taxbox020
+417960	@MedellinMami
+417961	K good but has anyone actually beat them yet? Someone better sign up and kick their ass, this is our pride on the line.
+417962	Find the Marked Location
+417963	Jasmin F.~n~~n~I need 1 sole on my face and 1 sole on my hopes and dreams rn
+417964	~BLIP_STYLE_SAFEHOUSE_MISSION_SIDE~ 7th Floor
+417965	Any cash cassettes you find need to be broken open to get the ~b~marked bills~b~ inside.
+417966	@BigRoyFixes
+417967	AVG
+417968	Yeah, sorry, whoever you are. Gotta run. Hope you guys save the planet.
+417969	Compelling argument. Okay, agreed, let them in
+417970	Future Leonida Art Museum Bar
+417971	@DoomMouth778
+417972	Electronics Shop
+417973	SPECIAL FRIENDS FORCE
+417974	@paulahoe99
+417975	~BLIP_STYLE_CASH_TYPE_PAY_APP~ Purchase (~2$~)
+417976	[tapping]
+417977	[water gurgling]
+417978	The car is waiting for you at the lockup, it's all yours.
+417979	You can't enter The Vault while the cops are nearby or in pursuit.
+417980	K on my way.
+417981	Willard Transient

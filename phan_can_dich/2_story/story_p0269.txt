@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan story_p0269 | 350 dong | id 87843-88193
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0269_ban_dich.tsv
+# --- nhom 0x2da928502b2fb08b ---
+87843	How do you want me to get in the car? I ain't climbing through the damn windows.
+87844	Like I got time for this shit.
+87845	That's right! Make the road yours!
+87846	Aw shit, looks like the track boys are rubbin' off on ya.
+87847	Don't get cocky!
+87848	Whatever. You need a drink.
+87849	Please! Don't do this! Don't send me out like a dog!
+87850	I thought you were a hotshoe!
+87851	How's ya been, kiddo?
+87852	Hey, y'all! Check out this dingleberry thinkin' we give a shit.
+87853	Kid! Let's go!
+87854	Oh, goddamn. Gonna need some new shocks after this.
+87855	I don't think... this is a race... I'mma win...
+87856	Race ain't over yet!
+87857	The hell'd you stop for?
+87858	Better back up!
+87859	Gonna have to show me that later.
+87860	Hey! Don't do that shit here!
+87861	Hey kid, how ya doin'?
+87862	Shit, I hope you at least take care of the inside of the car.
+87863	Shit almost got me. Gross.
+87864	Whatever you get up to, try to keep it away from the track, huh.
+87865	Son of a...
+87866	Wait... What was that?
+87867	There's fine.
+87868	Someone should've had that thing on a leash.
+87869	Stop! Fuckin' stop!
+87870	Now just what the hell happened to you?
+87871	And you gotta be Jason?
+87872	You cool if we change the station?
+87873	Back it up, ace.
+87874	There you go, kid! Let's see what this thing can do!
+87875	Bye-bye, turkey!
+87876	Turn this off. I wanna listen to the engine.
+87877	Oh shit, where was I?
+87878	Alright, I've had about enough of this shit. Stop drivin'.
+87879	No, go-goddamn it!
+87880	Kid. Whatever you're up to, do me a favor. Keep it away from the raceway.
+87881	C'mon, move it.
+87882	Ugh. That is not how you treat a car...
+87883	Take care now, y'all.
+87884	You mind not doing this shit with me in the car?
+87885	I'll see ya.
+87886	See ya, kid!
+87887	Ah, learn to drive!
+87888	How's things? You two keepin' those noses clean?
+87889	Aw c'mon, I thought you were a hotshoot. Pick up the pace.
+87890	Fuck off! I hope you get splattered across asphalt!
+87891	Rules of the road are really just suggestions I always say.
+87892	Goddamn you! Damn you to hell! You ain't puttin' me down like this! I'm done!
+87893	Hey! I said stop! I want out!
+87894	Great. You got us stuck.
+87895	I hope you don't plan on gettin' too shit-faced on that.
+87896	That's shit...
+87897	Whoa... what are we shootin' at?
+87898	Woo-hoo! Bye-bye!
+87899	Oh shit... shit!
+87900	It's comin' up right up here.
+87901	Hey, kid... we don't want anything to do with... whatever this is...
+87902	Oh, no. My feelings.
+87903	Help me! I need some help, goddamn it!
+87904	They should've been payin' attention.
+87905	Don't worry 'bout it, kid.
+87906	You mind movin'?
+87907	Hey, kiddo. Good to see ya.
+87908	Later, ace.
+87909	Look... look, kid! Just... just let me live! No one has to know about this!
+87910	You mind turnin' the radio on? Pass the time.
+87911	Hey! Let's get a move on!
+87912	Hey, there's you two.
+87913	Let me know when you need some pointers!
+87914	I'm warnin' you!
+87915	Whoa... What the fuck?
+87916	Oh. You're Lucia's friend... from the WhatUp group.
+87917	Yeah relax, Beau... relax.
+87918	Woo! Won't even lie, that one puckered me up.
+87919	The hell you just say?
+87920	Okay, kid.
+87921	Hey... hey, hotshoe. Let's just take a second here, huh?
+87922	All good, rookie.
+87923	Oh, what the fuck ever.
+87924	You sure you wanna do this with me?
+87925	Kid, I don't give a shit what you get up to, but keep it away from here.
+87926	~sl:0:2.12~Hey, when you knuckleheads throw up in the trash can,~sl:0:2.1~if it ain't got a bag in it, clean it out!~sl:0.15~Fuckin' heathens.
+87927	Catch ya later, kid!
+87928	Oh wait... Excuse me?
+87929	Well, look who's up early.
+87930	Whoa, wrong way, hotshoe.
+87931	Are you fuckin' stupid?
+87932	Kid. Are you fuckin' with me?
+87933	What's wrong, ace?
+87934	Comin' though.
+87935	This is one hell of a ride!
+87936	Easy now, easy!
+87937	That just pissed me off!
+87938	Hey, hey, hey... we're all good here, alright?
+87939	Oh fuck off, dingleberry!
+87940	That ain't how you race...
+87941	Hey, knucklehead! I said right there is good.
+87942	Well, where the hell have you been?
+87943	Where you expect me to sit? On the hood?
+87944	Hey, make yourself right at home why don't you?
+87945	Hey, good station. You got good taste.
+87946	You have a good night, now.
+87947	Oh-ho! You'd better have a reason for all that!
+87948	Aw fuck! Not here! Not like this!
+87949	I swear to God if you get us killed, I'm gonna kill you.
+87950	Shit, you are somethin' else.
+87951	Hey! You been drinkin'?
+87952	Treatin' this thing like a goddamn bumper car!
+87953	~sl:0:1.58~I ain't gonna tell y'all this again,~sl:0:1.5~if you're doin' oil changes here~sl:0:2.46~I don't wanna see one fuckin' drop of oil on the ground.~sl:0~Not one.
+87954	I know bein' on your phone and drivin' is frowned upon but you're pretty good at it!
+87955	Whoa! Whoa, hey!
+87956	How's life?
+87957	Aw fuck this I'm done! I've met a lot of shitty drivers in my day, but you take the cake!
+87958	Oh that's it! Show 'em who's boss!
+87959	Hey, what's up, bud?
+87960	Okay... okay! Jeez.
+87961	Now this...
+87962	Oh God! Oh fuckin' God! Don't do this to me!
+87963	Little knucklehead...
+87964	That one woke me up!
+87965	That's right! That's how you drive!
+87966	Okay... I do not like this...
+87967	Hey, stop jerkin' around and get back in here.
+87968	Hey! What's goin' on, ya turkey?
+87969	Jason, hey kid.
+87970	Make way.
+87971	You gonna make me say it again? Wrong. Way.
+87972	Can we do anything for ya?
+87973	Hey, nice haircut, kid.
+87974	Fuck! What? What do you want?
+87975	Get that air, baby!
+87976	You don't know how to stop or what?
+87977	Woo! That's what I'm talkin' about, ace!
+87978	You dirty dog!
+87979	Goddamn it, kid, take that shit somewhere else!
+87980	Oh, I get to ride in style today.
+87981	Aw, you know. Thinkin' 'bout just livin' on the raceway. Just kiddin'! Probably should though.
+87982	You just gotta let some people know.
+87983	Yeah, go ahead and calm those nerves.
+87984	Ah! You shitkicker!
+87985	Well, what's goin' on with ya, ace?
+87986	Oh! Where'd that come from?
+87987	Hey, put the top up on this damn thing! That extra water weight's gonna slow us down.
+87988	Ooh, goddamn!
+87989	Aw c'mon, now!
+87990	First chance I get I'm runnin' you over!
+87991	See ya, Jay.
+87992	C'mon, Beau... c'mon...
+87993	How 'bout we just don't do this, huh? I think we'd all be better off.
+87994	Mm... you fuckin'... mngh.
+87995	Hey, hey! Oh shit!
+87996	Shit, look at you all dressed to impress.
+87997	Let's listen to somethin'. It's too damn quiet.
+87998	You're wastin' my time. Find somethin' to drive or we're done here.
+87999	You... fuckin'... knucklehead!
+88000	Now, if you can win a race while on your phone I'll be impressed.
+88001	~sl:0:2.36~Before I forget, I don't care if y'all drink in here.~sl:0.09:3.51~But you better be sober before you leave. I want you to be able to race here.~sl:0.07~Can't do that with a suspended license.
+88002	You knucklehead!
+88003	I'll get ya on the next one.
+88004	Fuckin' go... fuckin' go...
+88005	No... no, fuck no!
+88006	What're you doin', ya turkey?
+88007	Little too close for comfort.
+# --- nhom 0x23658c323430b1d9 ---
+88008	What were you saying?
+88009	Sketchy...
+88010	Shit, dude! Dude!
+88011	Ow, man...
+88012	Look out.
+88013	Alright then, brother.
+88014	C'mon, man, please...
+88015	Bro, move.
+88016	Stop this shit!
+88017	Uh, alright...
+88018	Not much, man...
+88019	Just keep me the fuck out of it...
+88020	Just keep me out of it...
+88021	I don't need any more problems...
+88022	Ugh. What now?
+88023	What's up with this loser?
+88024	Uh, what the fuck, man?
+88025	Enjoying the good life, man.
+88026	You guys been alright?
+88027	Give me a second.
+88028	Drunk already?
+88029	Did you not fucking see me?
+88030	Whatever, eat shit...
+88031	Hell away from me!
+88032	Nah, dude...
+88033	Gah! The fuck?
+88034	Oh, wow...
+88035	I almost fucking died, man!
+88036	Oh shit... Oh fuck...
+88037	Yo, back up...
+88038	'Sup, my dude?
+88039	Eugh, no!
+88040	Good to see you.
+88041	Uh, where were we?
+88042	Of fucking course...
+88043	Until next time, babe.
+88044	Oh fucking God!
+88045	Someone got fucked up.
+88046	Really, dude...
+88047	Alright, then...
+88048	Shit... man!
+88049	Alright dude, what the fuck?
+88050	You're a lunatic!
+88051	Yo, been way too long.
+88052	Jesus, fuck!
+88053	Definitely, dude.
+88054	Right, so, what's up?
+88055	Things been good with you, man?
+88056	Yo! Let go!
+88057	Hey, whoa, hey!
+88058	You look high as fuck.
+88059	Aw c'mon...
+88060	Oh, fuck, dude...
+88061	Now you wanna act cool?
+88062	Later, man.
+88063	Peace...
+88064	No, no, no, no, no, no, no, no, no...
+88065	Uh... Weird...
+# --- nhom 0x5d4c57cecd35afc4 ---
+88066	Mmm, that is good.
+88067	You do that to me, you'll see me up in the owner's suite, how about that?
+88068	Valentina again.
+88069	Now, you guys give me a holler if you need anything.
+88070	Get me a Tequila Sunrise at the bar.
+88071	Ooh, add that to the list. Season pass. Box seats.
+88072	I'm not worried.
+88073	~sl:0:3.71~You know, actually, I could go for something fruity.~sl:0.33~Tequila Sunrise, if they have it at the bar.
+88074	Ooh, we gonna be rich?
+88075	You guys enjoying your stay?
+88076	Mia kept taking his hat off to take pictures. Boy turned beet red. Lucky I caught her or he woulda been air-fried.
+88077	You gonna pass that over, or...
+88078	That guy looks just like Cal, like, if he worked out.
+88079	I'mma look around.
+88080	~sl:0:1.47~Mmm, that is good.
+88081	Or we could do something else...
+88082	Sorry to interrupt, guys, but, eh, Hawaiian Shirt here, you remind me of someone...
+88083	Sorry for staring, guys, but... Hawaiian Shirt, you look good, man. Healthy, y'know?
+88084	Yeah, just ignore me! Asshole.
+88085	~sl:0:3.98~That guy over there, tell me he doesn't look like Cal...~sl:0.19~but if Cal was fit?
+88086	So, what you think he does?
+88087	Wow. What you doing hanging out with me? Get on it.
+88088	~sl:2.09~Fuck.
+88089	No, Mr. Walker. I leave the foot rubbing to the spa.
+88090	This my spot.
+88091	You can get a season pass for one of the back rows.
+88092	Them filters doing the heavy lifting, huh?
+88093	~sl:0:1.36~He looks chill...~sl:1.73~Almost, you know, too chill. How long's he been still like that?
+88094	Ugh, I need to move around a little.
+88095	Oh yeah, just a small up front investment...
+88096	Oh! Urgh!
+88097	Yeah, he gets that from me. We'll buy him some hats, as many as he wants.
+88098	Oh, you need a drink to walk along the beach with me?
+88099	Oh yeah? Give me a go.
+88100	Just making sure you weren't dead, man.
+88101	Okay, never mind.
+88102	I'm just doing me some people watching.
+88103	Oh!~n~~m~Oh, nice.
+88104	Believe me, bro, the amount I paid... nobody is getting me outta this pool.
+88105	Want some champagne?
+88106	Yo, easy, Jay.
+88107	Oh... we're sharing now, huh?
+88108	You make any friends?
+88109	Let's go see Santino in a bit. Come on, walk with me.
+88110	Eh, we'll have time, we'll go later.
+88111	So, what else you want?
+88112	Heard the penthouse upstairs has its own pool.
+88113	At the pool? Dunno, couple hours?
+88114	Day like this, beach gonna be more packed than the pool.
+88115	I hope your cabana is to your liking.
+88116	You're gonna spoil that boy.
+88117	Whatever, let's do it later.
+88118	Oh. So we're sharing now, huh?
+88119	and the bar is right over there.
+88120	Hey, it's Valentina.
+88121	You know you look real good sitting like that.
+88122	~sl:0.45~~tone~ [mocking laugh] ~tone~I know.
+88123	Out here, on the balcony!
+88124	You're telling me...
+88126	You gonna sit?
+88127	Huh. I thought the pool guys scoop out all the trash...
+88128	I dunno, what you want?
+88129	Flamingo man!
+88130	The hotel, Jay. Did Raul mention how long he'd be footing the bill?
+88131	~sl:1.04~~tone~ [laughs] ~tone~I said somewhere like this.
+88132	You know what I mean, nice shit.
+88133	~sl:0:0.9~How 'bout this.~sl:0.4~He stops paying, we buy us one of those condos under construction next door.
+88134	If you get thirsty, there is a selection of drinks in the mini fridge,
+88135	So, what do you think he does?
+88136	Weird dream... thought I'd come out and check out this view.
+88137	Good. Leave the ladies to the big boys, pal. She's out of your league.
+88138	Made a friend at the bar. Crypto bro.
+88139	When I'm outta all this shit, it's gonna be just like this. Sun, chill, caviar for breakfast.
+88140	Come, sit with me.
+88141	You feeling okay? I'm trying to chill here.
+88142	And the pool's lookin' pretty good too.
+88143	A very friendly older gentleman who told me I should be a model.
+88144	Hey, yo! Flamingo man!
+88145	Chill. He's not in the market.
+88146	~sl:0.54~I get ya.
+88147	Who you looking at?
+88148	She comes from money. Daddy's girl. Anywhere she goes, he foots the bill.
+88149	Pah! Sands of Time can kiss my ass.
+88150	Good morning.~n~~m~Morning.
+88151	Hell yeah, my guy. Beer, balls and ass. Woo! We got the bases covered.
+88152	Hey, I might close my eyes for a bit, if you get up: Tequila Sunrise, okay?
+88153	What do you think they do?
+88154	Say it again.
+88155	Nice spot, huh?
+88156	I'm gonna get some sun.
+88157	~sl:2.32~~tone~ [laughs] ~tone~Yup.
+88158	Boys trip? Bro, this is a man's trip, alright?
+88159	You know, this place gonna grow on you.
+88160	Ew. Don't be taking food in the pool, you nasty ass.
+88161	Yeah, I feel that...
+88162	Come on out. It's nice...
+88163	You can go down without me, you know?
+88164	Jason? That for me?
+88165	I don't fuckin' know. You could ask 'em, make some friends.
+88166	Hey, I'm one of those classy, fancy bitches now, Jay, okay?
+88167	~sl:1.51:4.09~Probably. Dude's chilling. He's been like that all morning.~sl:0.27~He's like my spirit animal.
+88168	Ah, man, I didn't mean it. You know if I was into dudes, it would be you, bro.
+88169	Ew, bro, what?
+88170	Ooh, I like that plan.
+88171	Oh, alright then. I'll see you on the beach.
+88172	Yeah, I will. Every fucking day.
+88173	Yeah, I'm all lounged out.
+88174	Oh, yeah? What was little man getting into?
+88175	Yeah, we got Patriots, we got the Manatees game, we got All You Can Eat at 9-1-9.
+88176	The bar's over there, the other end of the pool.
+88177	Damn, shits kicking off down here.
+88178	Oh, he dug it. He was laughing, wiggling his bitty toes in the sand.
+88179	~sl:0:2.84~Mm-hmm, she's a daddy's girl, alright...~sl:0.47:1~sugar daddy.
+88180	~sl:0:1~Damn.
+88181	~sl:1.06~You think he brought that from home?
+88182	~sl:0.21~Yeah, definitely building an empire.
+88183	Come on, walk with me.
+88184	Boys' trip, huh?
+88185	Yeah, I don't think anyone eats caviar for breakfast.
+88186	Mr. and Mrs. Walker.
+88187	I have a boyfriend.
+88188	Pool's hopping. Looks like a scene.
+88189	The balcony!
+88190	Hell yeah, bro.
+88191	~sl:0:2.72~Yes, we had pools in Bohan.~sl:0.48~Public ones. I mean, it wasn't like this, but...
+88192	Man, I used to love the pool growing up.
+88193	Sun feels good.

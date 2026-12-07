@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan story_p0230 | 350 dong | id 75775-76126
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0230_ban_dich.tsv
+# --- nhom 0x2d9dad5dd0cf54c6 ---
+75775	Damn, Mrs. Walker. You're making us look bad.
+75776	The heck, man...
+75777	You okay? The hell was that?
+75778	What? For real?
+75779	Ay, that's what's up!
+75780	Seriously, stop following me, please...
+75781	Whatever. I guess.
+75782	Oh jeez... okay.
+75783	Hello? Yeah, I think you may need to some officers down here.
+75784	Oh, we may have a situation on our hands.
+75785	How's everything, Lucia?
+75786	What's up? You wanna head somewhere else?
+75787	Looks like I got a fan. Aha. You need something?
+75788	Whoa, hey, just relax, huh?
+75789	Damn, Lucia. Why you coming at me? Ha...
+75790	Ah... Ay!
+75791	Hey, liking the new hair.
+75792	Oof. Good thing it's insured.
+75793	Look... check it out...
+75794	Damn, didn't think you'd be up as late as me.
+75795	Hey, don't worry about me. My lips are sealed.
+75796	Pardon us, please.
+75797	Ah, okay yeah, another writeup.
+75798	Oh I know that smell.
+75799	Get outta here. Go hide or something.
+75800	Hey, nice night, right?
+75801	Oh... excuse me.
+75802	And what's good with you today, sir?
+75803	Actually, I should get back to work...
+75804	Everything good, right?
+75805	Oh, man. Relax, relax.
+75806	Yo! Ay! Stop!
+75807	What? With the classic Infernus?
+75808	Agh! What... why?
+75809	Lucia! Gonna turn a lot of heads today.
+75810	Oops. You okay?
+75811	Alright, out late.
+75812	Okay... later...
+75813	Excuse me, please.
+75814	Yeah... Yeah, I-I'm good.
+75815	Aw... ay, c'mon. I'm not trying to be on camera right now.
+75816	Ay! Now that's crazy!
+75817	Oh, man. The hotel's gonna charge you for this one.
+75818	Mrs. Walker, hello.
+75819	Yeah, for real.
+75820	Hey, hey, hey! Not here, please.
+75821	Whoo, that Paragon though...
+75822	Keeping the spark alive. Love it.
+75823	Hey, no problems here...
+75824	J, L, alright, alright.
+75825	Okay, you two. Must be a date night.
+75826	You know what? I don't need this.
+75827	You! You're ridiculous!
+75828	Please. Move up a little.
+75829	Hey, how you been?
+75830	Alright just... can you please just leave me alone? Jeez.
+75831	Mm, for sure...
+75832	Need anything else? I got you.
+75833	Alright, later.
+75834	Cool. Thanks...
+75835	Uh... come again?
+75836	Yeah... we're just trying to chill. You mind?
+75837	Oh my God! Are you okay?
+75838	Oh my God, dude. What the hell?
+75839	Mrs. Walker!
+75840	Get down, please!
+75841	You need anything? What can I get you?
+75842	I'm here if you need anything.
+75843	Oh... yo! What's up?
+75844	You need anything?
+75845	Ay, good to see you.
+75846	Okay, Mr. Walker. You cleaned up.
+75847	Oh, back already, huh?
+75848	Ugh, hang on a sec... can I help you?
+75849	Damn... The hotel's definitely gonna have to hit you with a bill for that.
+75850	Oh, 'scuse me. This area's for employees only.
+75851	Come on. Let's get outta here.
+75852	Look, look, look... I'm outta here. Don't worry about me.
+75853	Hey, welcome to the Y.
+75854	Ha. Okay, Jason. You got me, bro.
+75855	Okay, you know what? I think this is about you not me...
+75856	So, you got everything you need, I hope?
+75857	Uh... well... see ya...
+75858	Oh... you uh... do your thing...
+75859	Oh, dope.
+75860	Well, that was fast.
+75861	You need help! You need freaking help!
+75862	You're an asshole! There! I said it!
+75863	Hey, you two. What's going on?
+75864	Alright. Weird.
+75865	Fucking stop! Get off me!
+75866	Oh, man. You need to make sure to throw on some sunscreen.
+75867	Ay... what?
+75868	Just let me know if you need me.
+75869	You know how it is. Work, work, work, right?
+75870	Come on, come on, come on...
+75871	The seats in that Furia right? My favorite. So comfortable.
+75872	Hey, what's up? You good?
+75873	Oh, my bad. You talking to me?
+75874	I needed this break, man...
+75875	Hey, sorry, you gotta head back to the guest area.
+75876	Whoa... what the hellio?
+75877	Ay... Ay! Hey!
+75878	Oh... sorry. I gotta take this.
+75879	Okay! No! I don't need this!
+75880	Huh, didn't expect an ATV today.
+75881	How you been? You good?
+75882	That Cheetah is making you look good.
+75883	That's what's up!
+75884	Hey... hey, we're all just... gonna be on our way, okay?
+75885	How's that Tempesta handling?
+75886	I'm serious! Don't touch me.
+75887	Mr. Walker, how are things?
+75888	So, you guys good?
+75889	Okay! Can you go please?
+75890	Don't see me... don't see me... don't see me...
+75891	Pfft. Right?
+75892	Great. You again.
+75893	A scooter, huh?
+75894	And how is the car? Perfect, right?
+75895	Having a little too much fun, huh?
+75896	Alright. Whatever...
+75897	I keep telling them we need a couple more cars for the rentals...
+75898	Yeah, this isn't for me, Mrs. Walker. You have a good day.
+75899	You gotta be kidding me...
+75900	Oh! Sorry, you can't be over there!
+75901	Okay, you know what? I don't need this.
+75902	Hey, Mrs. Walker. Everything good for you today?
+75903	You know, I'm actually on the clock...
+75904	This is CeeCee.
+75905	Are you kidding me right now?
+75906	Alright, I think we're better off just leaving.
+75907	Man... Rest in peace to the car, right?
+75908	Hey! That is not cool!
+75909	Oh... Bet that thing is spacious.
+75910	Seriously. Can you please leave?
+75911	Come on. Go film someone else.
+75912	Hell no...
+75913	A retro Comet? Get out!
+75914	Hey, I like the truck!
+75915	Hey, what the...
+75916	If you want to rent one of our cars while you get yours repaired let me know.
+75917	You know, we don't need this. Could you please leave us alone?
+75918	Oh, hey. What's good?
+75919	How's the rental? Good?
+75920	Shit... Shit I can't believe that... what the hell?
+75921	See you round.
+75922	Oh, uh... you okay?
+75923	Ay! Where you been?
+75924	Come on. Let's get out of here. We don't need this.
+75925	Aw c'mon. Why you gotta be like that, huh?
+75926	Excuse me? Everything okay?
+75927	Hey, good morning.
+75928	Maybe we should just get back to work...
+75929	I'll see you later!
+75930	Ugh... gross what the hell?
+75931	Yeah... yeah forget this. I'm out.
+75932	Whoa, careful.
+75933	No Mrs. Walker today?
+75934	There you are, how you doing?
+75935	Alright, let's just... leave this alone.
+75936	For real? I didn't change my mind.
+75937	Whoa, you're soaked!
+75938	I don't know... I feel a little woozy...
+75939	Stay outta trouble.
+75940	Okay. You can take it up with my manager.
+75941	Wait. Wait... wait. Look.
+75942	Uh, sorry. I can't right now.
+75943	Uh... ask someone else! Sorry!
+75944	Okay. I'm better than this. It's not worth it.
+75945	All good. I'm here if you need me.
+75946	What was that, man? Jeez.
+75947	Oh... fuck!
+75948	Why can't you just leave me alone?
+75949	Alright, got some shopping done I see.
+# --- nhom 0xf71c04e3426bd4c1 ---
+75950	Please be for real.
+75951	You want somethin'?
+75952	Ain't shit...
+75953	See you, boo...
+75954	What's up? Why you hovering?
+75955	Shit, I'm 'bout to make some shit shake round here! It's like nah... I ain't on shit.
+75956	Can you get out the way?
+75957	You a lil' too much in my vicinity right now...
+75958	Do you need us for something'?
+75959	Uh... back it on up.
+75960	Don't be on no bullshit...
+75961	See this that shit...
+75962	Whoa, shit...
+75963	~sl:0:3.26~I used to get annoyed looking at them damn Caribbean posters,~sl:0.1:2.03~but now I'm like okay,~sl:0.05:4.31~let me use that shit to manifest my escape up out this bitch.~sl:0.11~The mind is a powerful thing...
+75964	~sl:0:2.83~I ain't wrote a letter to my girl in a minute...~sl:0.1:2.84~I don't be knowing what to say man, shit.~sl:0.09:3.25~'Ey. Which one of y'all got the biggest roster?~sl:0.13~Lexa? I need a tutorial.
+75965	Can't help you with that one...
+75966	What you got goin' on today, Lu?
+75967	~sl:0:4.66~Y'all towels looking kinda stiff... y'all know you can wash 'em, right?~sl:0.07~Laundry ain't just for yo' crunchy-ass drawers... All this damn mildew in here...
+75968	Walk straight now...
+75969	Oop. Watch out.
+75970	Man, move! Dang...
+75971	Be careful.
+75972	'Scuse you, goofy.
+75973	A'ight... what you said?
+75974	What's goodie, girl...
+75975	~sl:0:3.06~Yo, I know we ain't really eatin' right in this bitch,~sl:0.07:4.23~but y'all gotta quit funking up the toilet so bad, like goddamn!~sl:0.07~Y'all hoes must got parasites...
+75976	Got a fuckin' problem?
+75977	'Sup, Big Lu?
+75978	Uh... don't get fucked up.
+75979	My b...
+75980	Bitch. Same shit as yesterday, duh.
+# --- nhom 0x5f897d34373e5c5e ---
+75981	Hey! That's not your fucking ride!
+75982	Ay! Watch the fuck out!
+75983	The fuck, bro? Just stop!
+75984	What the fuck you want?
+75985	~sl:0:2.39~Ay, that chick liked my post again!~sl:0.29:1.47~And in this one, you could see my bulge!~sl:0:1.83~Yeah, looks like I got a burrito dick!~sl:0.27~I told you shoving socks down there would work!
+75986	Alright, guys! Peace!
+75987	Ay! Fuck was that?
+75988	Ay, bro, good shit, for real.
+75989	Hey Lucia, what's up?
+75991	How's life been, guys?
+75992	Most def, bro, most def!
+75993	Hold on, let's just like fucking think, c'mon!
+75994	Trippy...
+75995	Uh, hey Lucia...
+75996	Wouldn't you like to know, huh?
+75997	You fucking crazy?
+75998	You must've really pissed them off!
+75999	Ay, 'sup, fam?
+76000	What a liar...
+76001	Ooh fuck!
+76002	Uh, 'sup...
+76003	'Ey bro! Stop! Not your car!
+76004	Fucking Christ, bro!
+76005	I'mma catch you on the next one.
+76006	Ay, you high as fuck, huh? Yeah you are!
+76007	Came to kiss the ring?
+76008	I don't wanna die, bro!
+76009	You acting real sus, bro...
+76010	Alright, don't start talking shit.
+76011	Ah! Who the fuck?
+76012	Bro, watch it!
+76013	Ay! Watch out!
+76014	Uh, what were we doing?
+76015	Who's this fucking dipshit?
+76016	Bet, peace.
+76017	Eat shit...
+76018	Nah I get it, you do you.
+76019	My bad, my bad...
+76020	Ah! Holy shit!
+76021	What you been up to, J?
+76022	~sl:0:2.01~Eddie modded the fuck outta his ride.~sl:0.24:2.24~Yeah that shit looks like a high-class stripper, bro.~sl:0.27:2.35~Like the type of stripper that doesn't have those weird scars~sl:0~under her boobs or on her tummy.
+76023	Alright, bro...
+76024	Fuck did you smoke?
+76025	Want some tips or what?
+76026	Bro! Bro! Bro!
+76027	We don't got no problems, bro, just saying...
+76028	I'mma dip...
+76029	Fuck, seriously?
+76030	~sl:0:1.43~We hitting up the club after this shit?~sl:0.38:1.9~Gotta get a flick of the fit for the Snapmatic.~sl:0.15~Ladies gotta get their pussies wet.
+76031	Oh, yo!
+76032	Okay, see you later, Lucia!
+76033	Fuck it. We got a problem? What?
+76034	Nah, disgusting!
+76035	Give me space, bro.
+76036	Nah, I'm good...
+76037	'Ey, chill out!
+76038	Ay! Someone fucking call someone!
+76039	Oh shit, oh shit, oh shit...
+76040	Nah, I'm good off this...
+76041	Ergh...
+76042	Let me know when you wanna go again!
+76043	Bro, you know me, I stay good!
+76044	Alright then, J!
+76045	Excuse me, bro.
+76046	'Ey, I got another race in me!
+76047	'Ey! Don't touch that shit!
+76048	What a bitch...
+76049	For sure, bro!
+76050	Fuck! Why?
+76051	'Sup, J?
+76052	Wait, shit...
+76053	This shit's hella wild...
+76054	You're fucking tripping...
+76055	Shit, this is it, this is it...
+76056	Now you wanna be homies? Psh...
+76057	Yeah, lil' pussy...
+76058	What's good, J?
+76059	Oh shit! What?
+76060	Shit, y'all hella faded!
+76061	Nah, bro!
+76062	Oh fuck, bro...
+76063	'Sup, Lu? Things been good?
+76064	Ay, c'mon, move!
+76065	Aw God!
+76066	Nah! Get the fuck off that bike!
+76067	Shit, bro!
+76068	Shit! No, no!
+76069	For sure, night, bro!
+76070	I'm not one to judge, do you.
+76071	Fucking weirdo...
+76072	I'm out here, you know, doing my thing! You know!
+76073	Nah?
+76074	Don't... Don't look...
+76075	Guess you got some sleep or something...
+76076	Don't be doing that shit!
+76077	'Ey! Fuck away from that ride!
+76078	Damn, bro! Been a minute!
+76079	Get out of my fuckin' face!
+76080	Ay, good to see you two.
+76081	'Ey! That bike ain't yours!
+76082	Ay, I owe you!
+76083	Ay! Chill! The fuck?
+76084	Next one's mine.
+76085	Ay, that's your business, bro!
+76086	Ay, huh?
+76087	Eat dog shit!
+76088	So dope...
+76089	Nah, I don't know...
+76091	Oh, what's up, bro?
+# --- nhom 0x9bede7f7471d0f69 ---
+76092	What would Haraboji do...
+76093	Where's that ego taking you, bro? I'll tell you... not the penthouse.
+76094	No, Miss Mojo! Th-the adrenaline will kill her!
+76095	Y Hotel, baby!
+76096	How are you keeping up with me?
+76097	~sl:0:2.44~I'm thinking: Penthouse party.~sl:0.08:2.86~Me in the hot tub. You at the bar.~sl:0.09~Uniform? Optional.
+76098	These briefs are tight right? Accentuates the hips...
+76099	Pfft... Please. I know what this nylon be packing...
+76100	Put that down, c'mon.
+76101	Damn. I should get Miss Mojo threads like that.
+76102	Stop. I'm over it.
+76103	Hey, bestie.
+76104	Yeah fuck that.
+76105	Urgh okay...
+76106	Hey, hey, hey, no stop!
+76107	Whoa chill, chill, we're besties, c'mon!
+76108	Why are you so gassy today?
+76109	Yay.
+76110	Shut your mouth. Shut it.
+76111	Oh totally.
+76112	Did your girl leave? Don't worry, I know some ladies, unhinged... I mean literally insane. I'll hook you up.
+76113	Just out here living The Life, y'know?
+76114	Okay. Fuck. You.
+76115	Ye! Ye! Ye! Ye!
+76116	Miss Mojo's smarter than you... and she's got brain damage.
+76117	Hm. We gotta work on your pageant walk...
+76118	Uh okay wow.
+76119	Oh okay. Sure. Gains. I get it.
+76120	Hold that thought... What?
+76121	Whoo! Ride or die, bitch!
+76122	Forget the Montrachet, you want the Bordeaux. Bordeaux is like the wagyu of wines.
+76123	Er...
+76124	Oh yo? What the hell?
+76125	Haraboji wouldn't take this shit!
+76126	Hey, can you lotion me up?

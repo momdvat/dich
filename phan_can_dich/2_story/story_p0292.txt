@@ -1,0 +1,350 @@
+# GTA6 VIET HOA | phan story_p0292 | 345 dong | id 94901-95246
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 345 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0292_ban_dich.tsv
+# --- nhom 0x730cdca6bb49045f ---
+94901	A moped?
+94902	Did you hear me?
+94903	So it wasn't premeditated?
+94904	Oh, please, please, please.
+94905	~sl:1.05:3.35~'Ey, 'ey, 'ey, 'ey! What!
+94906	~sl:0:0.81~Yeah.~sl:0.04~I was wearing my lifts that day, right?
+94907	God loves me, honey.
+94908	Don't fuck around with me, Caminos. Let's move.
+94909	~sl:0:1~Great.~sl:1.57~Oh yeah? Stop.
+94910	What's taking so long? I got places to be.
+94911	I gotta get back to the coffee shop.
+94912	Don't let that smart mouth be the reason you don't get out.
+94913	To the scene of the crime.~n~~m~Yeah.
+94914	~sl:0:2.71~Girl, c'mon, you messing me up here.~sl:0.73:2.65~I'm trying to grip this thin-ass white girl hair.
+94915	Yo, I'm here for it, bro, ready. Show it to me, let me see.
+94916	You called too many!
+94917	Let's see you hit yours.
+94918	How 'bout Venus?
+94919	Yeah, bae, yeah.
+94920	~sl:0.32~Yeah, we got it.
+94921	Stop struggling! I ain't letting go!
+94922	Same thing that happened to everyone else in here. I had a shitty day.
+94923	Argh, I can't see!
+94924	~sl:0.47~Come on, get off me! It was that bitch!
+94925	~sl:0:1.61~You know I'm in a correctional facility, right,~sl:0:1.91~do you know how much this call is costing me?
+94926	I said don't move!
+94927	they're gonna send someone as soon as they can.
+94928	Damn, you're nice at that. What you charging?
+94929	Who you trying to look cute for, huh? I know it ain't Denese.
+94930	Yeah, you should probably stay away from her.
+94931	'Ey, Charlie. You like this shit?
+94932	Yep, don't get cute.
+94933	The adrenaline... I just kept on going, you know?
+94934	Caminos! By the door.
+94935	Don't play with me. I'm serious.
+94936	Shit, this is bad.
+94937	~sl:0:2.6~Yeah, so I called around a little on Gates,~sl:0.21~and you ain't the only one asking.
+94938	They know what's up.
+94939	Hurry up, I don't have all day...
+94940	Broken-ass system, man.
+94941	~sl:0:2.06~What? No, I'm not raising my voice, okay, I'm just...~sl:0.77~I didn't meant to swear.
+94942	This will be done soon, I promise!
+94943	The county's looking to free up some beds.
+94944	Suspect on foot...
+94945	Mmm, how many you wanna go for?
+94946	Smart mouth?
+94947	That's my magazine, ho!
+94948	I was tryin' to give myself a second to think, and...
+94949	Headed that way! Go!
+94950	~sl:0:2.03~I could get concert tickets cheaper than this call.
+94951	does that mean I get Tomás back?
+94952	I ain't no dry snitch.
+94953	~sl:0:2.58~Girl, you don't shoot, you don't score.~sl:0.02:1.03~~tone~ [laughs] ~tone~
+94954	My eyes! Aah, my fucking eyes!
+94955	Get your ass in there.
+94956	Don't move! Not a muscle!
+94957	or is there another name you prefer?
+94958	It ain't over till it's over. Period.
+94959	Proceed to C.O. Wilson. I don't wanna tell you again.
+94960	Hands on the wall.
+94961	Please just take it and leave.
+94962	She's pissin' me the fuck off.
+94963	We're waiting for Sister-Wife Condos to come on in a minute.
+94964	~t~In Spanish: My God, goddamn.
+94965	Calm down, girl!
+94966	~tone~ [straining] ~tone~We got it. Little bit further.
+94967	Back off, inmate!
+94968	Don't shoot, I'm complying.
+94969	~t~In Spanish: One coffee, please.
+94970	Stay the fuck out of it, Lucia.
+94971	Hey, officer.~n~~m~Hey. Yeah?
+94972	Two minutes.~n~~m~Miss!
+94973	Inmate!
+94974	Are you sure that's the best place for you?
+94975	~sl:0:1.01~I fuckin' got her!
+94976	This better be all of it.
+94977	I am! Look!
+94978	Shit, what the fuck?
+94979	What are you lookin' at?
+94980	Yo, Shayna!
+94981	~sl:0:4.16~Yo, that- that looks right. Nice.~sl:0.43~Oh, yeah. I knew a Venus, she was one freaky ho.
+94982	Yo, you blocking my view.
+94983	~sl:0:2~Goddamnit. This is ridiculous.~sl:0.77~Fucking pig.
+94984	To start your new life?
+94985	Yeah, I got a couple girls lined up, but I'll figure something.
+94986	I can't remember half of what happened right then.
+94987	I don't have a hope, do I?
+94988	Lady. What is it about the coffee shop?
+94989	I didn't forget neither, it's not Friday yet, relax.
+94990	I got a sign.
+94991	~sl:0:1.48~Ay! No fucking around.~sl:0.32~You shut up, or I'll shut you the fuck up!
+94992	Melendez, Ibarra, Andrews, Leon, let's go.
+94993	Yeah. I mean...
+94994	Yo, just take your shit and get the fuck up outta here, alright?
+94995	~sl:0:1.72~And uh, heard they don't got too much~sl:0~of a sense of humor over there at County, so...
+94996	No fuck ups.
+94997	How come you got that ace again?
+94998	Well, this is bull, okay, this situation is deeply frustrating!
+94999	~sl:0:1~Got it.~sl:0.34:0.9~Talk to you later.~sl:2.02:0.8~Alright.
+95000	~sl:0:2.93~I mean it, do the math, girl. Add this shit up.
+95001	~t~In Spanish: Give me strength, please, give me strength.
+95002	Agh! Shit.
+95003	It's just a magazine, girl. Chill.
+95004	~sl:0:0.7~What, no...~sl:1.08:1.46~I-I-I-I'm just, I'm trying to...
+95005	~sl:0.48:0.5~Don't.~sl:1.22:1.53~Stop!
+95006	How high was that fall?
+95007	Hey, Wilson!
+95008	~sl:0:0.8~I'm just...~sl:0.9:1.23~trying to figure this out.
+95009	~sl:0:2.01~Oh, you wanna go? Okay, whatever-~sl:0.03:2.31~You need to go to sleep and wake up and start over,~sl:0.02~is what your ass needs to do.
+95010	You went back?
+95011	Watch it, Caminos.
+95012	I've gotta get back to the coffee shop, it's right there.
+95013	~sl:0:1.47~On the ground, right now!~sl:0.69~I ain't fuckin' around!
+95014	Let me know when you got a slot.
+95015	Yo, the new Counselor Gates, where she transfer from?
+95016	What was going on in your head?
+95017	Fuck off. Shut that shit down.
+95018	Watch the TV. I'm tryin' to focus on this.
+95019	Chillin'.
+95020	Depends, we'll talk about it. Hit me up later.
+95021	Ay-ay-ay, I'm going.
+95022	Police, don't run!
+95023	What have I gotta do?
+95024	~sl:0:1.59~Yeah? Damn.
+95025	Hands on your head!
+95026	Yeah, like seven things my dumbass lawyer missed out.
+95027	~sl:0:3.29~No, do not... transfer me, okay, I was just speaking to them.
+95028	Urgh! shit!
+95029	Home detention, electronic monitoring.
+95030	What you thinking, bruh?
+95031	Alright, let's have a look.
+95032	~sl:0.54~Ay! Yo, is we playin'?
+95033	~tone~ [weakly] ~tone~Where am I? Wait...
+95034	Don't get cute?
+95035	I hear what you're saying.
+95036	Come to the door!
+95037	A bicycle?
+95038	How 'bout Uranus?
+95039	You're in here.
+95040	Ay, look up.
+95041	C'mon, you're not the only inmate I gotta move.
+95042	~sl:0:0.52~Yo,~sl:0.84:0.86~you missed one.
+95043	~sl:0:2.67~I heard girl went the wrong way down a one-way street~sl:0.03~in front of one of them, uh, bike cops? Just dumb.
+95044	Hey, you're blocking the TV.
+95045	You could be eligible for the trial.
+95046	Get down! Get the fuck down!
+95047	Is that all you got? Make sure you got everything!
+95048	Wish me luck.
+95049	Could I have another ice water, please?
+95050	You're breaking hearts, girl.
+95051	~sl:0:1.9~Well, if I'm meant to be speaking to them,~sl:0~then why the fuck did they transfer me over to you?
+95052	I said I'd cooperate. Ugh, I can't see shit!
+95053	It was all... instinct, or something. Bad instincts.
+95054	What you think you're going to find, huh?
+95055	You gonna come scratch it for me?
+95056	~tone~ [tuts] ~tone~Figures.
+95057	Still at it, huh?
+95058	Why we still playin'? We already won.
+95059	Gotta lose 'em. Gotta fucking lose 'em.
+95060	What am I supposed to do about it, huh? You tell her.
+95061	~sl:0.37~That's tough.
+95062	Yo, guard. You put on a little weight?
+95063	~t~In Spanish: Blessed Saint Barbara, protect me, protect me.
+95064	She took off that way!
+95065	Caminos. You see that line? Stay behind it.
+95066	But this... was a wake up call for the both of us.
+95067	Oh, shit! Ugh...
+95068	You wanna start? You gotta sit.
+95069	Yeah, yeah. But keep your pants on, bitch.
+95070	Yo, you still doin' that?
+95071	Please, protect us. Please!
+95072	~sl:2.89~Okay, okay.
+95073	I can't with these fuckin' people.
+95074	~sl:3.98~Okay.
+95075	C'mon, you gotta lose 'em.
+95076	~sl:0:0.42~Damn.~sl:0.34~Damn it!
+95077	Yeah. They're electric!
+95078	~sl:0~You! Cash on the counter right fucking now!
+95079	'Ey, yo! Ain't no fuckin' way.
+95080	If you let me out, supervised release or whatever,
+95081	Take a seat.
+95082	You say Christina's back in?
+95083	How 'bout your anus? Girl, that's too many letters.
+95084	~t~In Spanish: Oh, Saint Barbara, protect me. Please, this is too much.
+95085	I said it was that other bitch, okay?
+95086	Look out, that shits gonna itch like hell tonight.
+95087	There you go. Come on.
+95088	Pft, quit being dramatic. Go through.
+95089	Color good on me?
+95090	Finally, about fuckin' time!
+95091	Please! Hurry up!
+95092	So what have they been saying?
+95093	Something about a coffee shop? Said she left something behind.~n~~m~Hey! Let me g-go. I gotta get back to the-
+95094	Your guy's here.
+95095	Yeah, get up. Come on.~n~~m~Okay, okay.
+95096	and now you've gotta let some of us go.
+95097	She dropped the piece. Grab that shit.
+95098	I'm 'bout to give her a fuckin' problem if she acts up again.
+95099	C.O. Wilson is waiting on you, inmate.
+95100	Outta the car!
+95101	C'mon, please.
+95102	You got it, man. Pin her down, pin her down!
+95103	Those green beans last night were a chemical weapon. Believe it.
+95104	~sl:0:2.73~You know, there's never any damn floss in the shop~sl:0.04~'cause of you motherfuckers. You can't use anything else?
+95105	In Spanish: See?
+95106	Let's begin, sit down.
+95107	Skank, you're lucky I can't stand up right now.
+95108	Back up off me, Lu.
+95109	You gonna tell me?
+95110	Nobody move!
+95111	Just take the money.
+95112	~sl:0:1.22~Shit.~sl:0.54~I'm gonna stop and get out of your hair out if you keep movin'.
+95113	Hands up! Stop where you are!
+95114	~sl:0:0.59~Hands up!~sl:0.21~This is a stick up!
+95115	Public defenders can kiss my ass.
+95116	You're wasting your time, girl. Read something else.
+95117	Shit... shit! Can't fuckin' breathe!
+95118	That's a case with the Department of Children and Families.
+95119	Another fuckin' one?
+95120	'Kay, we're moving... March.
+95121	Go get you some coffee or something. You'll get through it.
+95122	Lady. What is it in the coffee shop?
+95123	What's the next thing you do remember?
+95124	Tell your cellie Diaz to chill with all that hollering at two fuckin' AM.
+95125	Goddamn, they're everywhere.
+95126	~sl:0:1~A'ight.
+95127	Waiting on that door won't make them show no faster.
+95128	He doesn't mind you taking the table, but you know...
+95129	You got me, okay? I'll cooperate!
+95130	Hey, I-I took whatever was there.
+95131	Yo, Christina's back in.
+95132	It's cool, baby, it's cool.
+95133	~sl:0:1.56~She get mad jealous, bruh.~sl:0~I don't know what to do with her ass.
+95134	You just need to help me understand you, okay?
+95135	~sl:0:2.02~But they had units all over that area.~sl:0.2~They were still looking for you.
+95136	You feeling better?
+95137	Not quite let you go. It's a supervised release program.
+95138	~sl:0.53:1.55~Fuck you, Lucia.
+95139	Oh, shit! Yo, chill!
+95140	I gotta get back to the coffee shop!
+95141	Then, what happened?
+95142	Oh, yo! He got her!
+95143	Yeah, well, I need to speak to someone who can make a decision on this.
+95144	This chick is bugging.
+95145	Stick with me, girl, we good.
+95146	We're cool, we're cool.
+95147	Uhh, sorry about that.
+95148	Alright, Caminos. Let's move.
+95149	C'mon, move.
+95150	No. ~tone~[laughs] ~tone~I mean in here with me. You filled out a form.
+95151	You didn't see nothing!
+95152	~sl:0:1.32~Yo, tell you what?~sl:0.14~You get a hold of any mapping string, you let me know, a'ight?
+95153	~sl:0:1.72~Yo, I'm keeping my own score over here,~sl:0~with your cheatin' ass.
+95154	Lost all your shit yet?
+95155	~sl:0:1.72~I thought you two was close, no?
+95156	You gotta mirror?
+95157	Mars.
+95158	I don't wanna hurt anybody.
+95159	Custody of your son is a different matter.
+95160	~sl:0:1.59~Week started out rough, but...~sl:0.05~it's all blown over now. Just kicking it.
+95161	And we're moving...
+95162	~sl:1.23~Getting there.
+95163	Oh, baby...
+95164	Hey, freeze!
+95165	When you're done, you should tell her to get your top lip next.
+# --- nhom 0x9715315da372f948 ---
+95166	~sl:0:3.54~Ahh, come on. Don't think about that now.~sl:0.26~You must be happy for people, Jason.
+95167	Go back down before I drown you.
+95168	Yeah, that's not as... cool as you think it is, bud.
+95169	~sl:1.26~~tone~ [laughs] ~tone~You fuckin' crazy, bro, you know that?
+95170	Are you crazy? Giorgio has a million cameras in here!
+95171	~sl:0.19~Got it...
+95172	~sl:0.49~Kat! I'm coming, amore!
+95173	~t~~sl:1.08:2~In Italian: Oh God, you're right, you're helping.~sl:0:1.07~I'm so sorry, bro.~sl:0~In Italian: Fuck, I am so fuckin' stressed.
+95174	~sl:0.68~Not a good reason!
+95175	~sl:0.65~Alright, alright. Was just being friendly, shit.
+95176	Figure something out, bro, please!
+95177	I'm sorry. We don't have time to explain right now.
+95179	To the garage, let's go!
+95180	~sl:0.65~What if we are too late?
+95181	You think we can fucking walk to the hospital?
+95182	~sl:0~Sì, ciao, I want to know what's happening with my wife!
+95183	~sl:0:2.03~Well, have fun telling Mattia that.~sl:0.36~I'm getting out of these damn clothes.
+95184	Can you fuckin' let me drive, bro?
+95185	we'll come get you when she's ready.
+95186	~t~In Italian: Come on, Jason, I need you to help me!
+95187	~t~~sl:0:2.3~Then stop talking to me and do it!~sl:0.08~In Italian: She is in labor now, asshole!
+95188	~sl:0:2.72~Yes, bravo, now we watch a birth.~sl:1.3~The circle of life, eh?
+95189	~sl:0.24:2.75~What were we supposed to do? Eh? The baby...~sl:0.68~I'm so sorry... I love you. It wasn't personal.
+95190	There are a million cars, Jason.
+95191	~sl:0:1.02~Not gonna lie, bro.~sl:0.15:2.16~The fact that you get to be there for the birth of your kid,~sl:0.28~and I wasn't for mine...
+95192	~sl:2.45~This is why we don't hang out!
+95193	Doin' my fuckin' best, bro.
+95194	~sl:0:1.59~Nah, they'll run.~sl:0.51~They're lucky not to have a bunch of maniac cops out there looking for 'em.
+95195	~sl:1.28~Wait, wait! Is it too late for the epidural?
+95196	~sl:0:2.26~The baby will be an old man by the time I get there!~sl:0~Find a car!
+95197	What should I do?
+95198	Agh, forget it! Find a new one, quick!
+95199	Cazzo, now we need a new one!
+95200	Sure, should I just show him my tits and call it a day?
+95201	Shh, Mattia! I don't want to see anyone.
+95202	St. Vitus Medical Centre.
+95203	~t~In Italian: Damn, I'm gonna miss it. I can't.
+95204	Okay, let's get in.
+95205	~sl:0.14:1.82~That is the fifth one in an hour.~sl:1.01:1.62~I think the baby's coming!
+95206	Shh. Let's go.
+95207	Come on, bro. It doesn't matter which one.
+95208	~sl:1.72:1.28~Mattia, stop!
+95209	Bro, come on, they will meet us there!
+95210	~sl:0.15~It kinda pisses me off.
+95211	Argh! Fine, go to the other one! That way!
+95212	And now we are all on the same boat, eh?
+95213	Easy. We're working on it.
+95214	Only God decides these things.
+95215	~sl:2.41:2.64~~tone~ [pained groan] ~tone~
+95216	~t~In Italian: I love you, my love! I love you!~n~~m~In Italian: I love you!
+95217	Watch these fuckin' idiots!
+95218	Hey. I got it.
+95219	Oof. Well, you heard him.
+95220	Lucia, come here. Tell her she looks beautiful.
+95221	What are we doing? There is no way we can walk there!
+95222	My wife! You have to help me find her!
+95223	~sl:0.32:1.28~Shh...~sl:0.79:1.84~Just let me concentrate.
+95224	Yeah, that's why I wanted us to help. No sense in us all going down together.
+95225	You're just drunk. You're always drunk now.
+95226	~sl:0:2.33~And, you know, I really thought that we were friends.~sl:0.43~I fuckin' looked out for you in there.
+95227	Wh- why? Why not?
+95228	Just go, please. Find another way!
+95229	Think Kat's havin' her baby.
+95230	Jason, Lucia. Come here. Tell her she looks beautiful.
+95231	Alright. Alright, fine.
+95232	Hurry, before someone comes.
+95233	Come! You guys, over here.
+95234	It's not fair! Why- why is my life like this way?
+95235	~t~In Italian: Bye, my love!
+95236	I can't find it.
+95237	We need to go now! The baby's coming!
+95238	Ah, he's not gonna do shit.
+95239	~sl:0:0.9~Oh, that right?~sl:0.59~What if I told you to shut the fuck up and be grateful?
+95240	Back from the outside world... and how'd it go?
+95241	Oh, Jason, thank you! Thank you so much!
+95242	Let me talk to the nurse!
+95243	~sl:0:1.87~Thank you for this, Jason, thank you.~sl:0.19~I'm never gonna forget it, I swear.
+95244	Oh, Jason, thank you, thank you so much!
+95245	~t~In Italian: Get up! Get up!
+95246	~t~~sl:0.36:1.44~In Italian: Please, please!~sl:0~You must understand, this is our only chance to get out of the city!

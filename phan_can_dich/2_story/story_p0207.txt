@@ -1,0 +1,333 @@
+# GTA6 VIET HOA | phan story_p0207 | 324 dong | id 70093-70416
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 324 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0207_ban_dich.tsv
+# --- nhom 0x0203a85ee8a5ca75 ---
+70093	And what you gonna do with that, honey? Huh?
+70094	Out the van, let's fucking go!
+70095	'Ey, homie, stop before I shoot yo' bitch ass?
+70096	Hello? Speaky English?
+70097	Give us the ride!
+70098	Picked the wrong ride, guys.
+70099	That's our truck now! Get out!
+70100	I'm not 'bout to do time because of you!
+70101	Fuck out the car! Let's go!
+70102	Nice truck! Get the fuck out!
+70103	I'm fucking trying!
+70104	Woo! Thank you for your cooperation!
+70105	Don't make us pull your ass out!
+70106	'Ey! Keep that shit still, bro!
+70107	We gotta go, Kay! Hurry!
+70108	Bitch, fuck you doin'? Get in!
+70109	Get out the car, let's go, right fucking now!
+70110	Fuck I gotta go!
+70111	Not our day, huh? You good?
+70112	Sure. I just... had it first.
+70113	Fuck this! I'm done!
+70114	Kay! You didn't say he was gonna have a gun?
+70115	Yeah, I'm good. Liked that car, though.
+70116	Fuck you waiting on? Let's go!
+70117	Get the fuck out the truck, let's go!
+70118	Nice and slow. Just how I like it.
+70119	Ay, you better get fuckin' back here!
+70120	Stop fucking moving!
+70121	We want your bike! Now!
+70122	I'mma get ya ass!
+70123	Don't move, bitch!
+70124	Nah, but we're all good though.
+70125	'Ey! Where you going? That ain't supposed to happen!
+70126	Don't keep us fucking waiting!
+70127	'Ey, 'ey, 'ey! Stop the car, lady.
+70128	Get yo' bitch ass out the way!
+70129	Motherfucker, I'mma kill you!
+# --- nhom 0xbbd146634e7da495 ---
+70130	Get off! You can't do this!
+70131	Be ready to engage, understood?
+70132	Lock it down! No one gets out!
+70133	Target ditched their vehicle!
+70134	Hey. Might have a problem here.
+70135	You done? Time to move along.
+70136	Hey, watch that weapon!
+70137	You need something else?
+70138	That's it, I'm detaining you! Show me your hands!
+70139	You think that bothers me? Leave now.
+70140	Leave the area! Right now!
+70141	Target's not gone yet! Find 'em!
+70142	These guys are hungry for combat. Not looking good for you.
+70143	Man down, man down!
+70144	Moving to flank!
+70145	No, negative!
+70146	You do not have my permission to speak.
+70147	Threat's still active! Get to work!
+70148	Hey! That's a restricted area! Get out now!
+70149	Get on the ground, comply!
+70150	I think I got something here...
+70151	Wait, wait! Stop!
+70152	Targets attempting to flee!
+70153	Come on! Who has eyes on them?
+70154	Civies just keep getting dumber...
+70155	I'm hurt! Medic!
+70156	I'm cleared to shoot if you move again!
+70157	Hey! Hold it!
+70158	What the hell? You need to leave the area now!
+70159	Weapon down! Last warning!
+70160	Cut that out now!
+70161	You're done! You need to surrender!
+70162	I lost sight of 'em!
+70163	Hey. You want to be detained? Do not follow me.
+70164	One of ours got hit!
+70165	Hey! Be careful...
+70166	Putting you down!
+70167	Whatever. I got on my eye on you...
+70168	If someone tried that while I was on deployment they wouldn't be walking away...
+70169	Hey! You try anything, and I will take you out!
+70170	Threat is pinned down!
+70171	Send some backup over here.
+70172	Do not move! Stay right there!
+70173	You need to do what you're told.
+70174	Hold on- Shut your mouth and stay out of this.
+70175	You gonna make me repeat myself? Knock it off!
+70176	Tossing frag!
+70177	Cool. Don't care...
+70178	Hey! You aren't authorized to be here!
+70179	Get down! Get cover!
+70180	Hey. What do you want?
+70181	Gotta fall back, fall back!
+70182	You're gonna be okay! Keep it together!
+70183	Target's running!
+70184	Do not resist, do not resist!
+70185	Yeah, uh... What?
+70186	You get visual, you unload!
+70187	Shit, fuck!
+70188	Move along, that's an order!
+70189	You want to try that again, civilian?
+70190	Hey, that's close enough.
+70191	Stay in cover!
+70192	They're going over there!
+70193	Ay, eyes on target!
+70194	Stop the vehicle! We will stop you!
+70195	See you...
+70196	That's a hit!
+70197	Er, huh?
+70198	Need to keep this area clear, move...
+70199	I will not tell you again! Leave now!
+70200	Do it right now!
+70201	I have eyes on target!
+70202	Lost visual, lost visual!
+70203	This is off limits, authorized personnel only...
+70204	Leave the area! Now!
+70205	This is the last time I'll tell you, you need to leave!
+70206	You're not allowed to ignore me.
+70207	Don't let up, keep the pressure on!
+70208	You gonna be a problem for me?
+70209	Shit, target's outta reach!
+70210	Hands, hands hands!
+70211	Target just got into a vehicle!
+70212	Target's hurt!
+# --- nhom 0x284f1452b4999edc ---
+70213	What do you mean you moved in? Like, you live there?
+70214	See, you didn't have to do that.
+70215	~sl:0:1.07~Mm-hmm...~sl:0.04:2.17~and I'm a muscle mommy now, bitch.~sl:0.99~It's crazy.
+70216	Hey. Behind you. I live here. This is my house.
+70217	Yeah! Take that, you Goddamn menace!
+70218	Andy, I won't steal your customers. That's not why I'm helping.
+70219	~sl:0:2.26~The roads that take us to self enlightenment~sl:0.01~and financial security are never easy.
+70220	Yeah, love you too. Bye.
+70221	'Cause I'm supposed to sell 'em, not smoke 'em.
+70222	~sl:0:1.4~Woo!~sl:0.03~What an idiot!
+70223	Hey. Okay, amazing. The delivery is on Lakewood Way in Ambrosia.
+70224	~sl:0:2.7~Her name's Sally, she is literally my number one customer,~sl:0.02~so do not steal her from me. Seriously, don't. I really need these sales.
+70225	That guy been fuckin with your packages, too?
+70226	~sl:0.6:5.2~Dang, diva! Sheesh! Good for you...~sl:0.05~So, I guess you don't even need Cellerica, huh?
+70227	Hope it was worth it.
+70228	You asshole.
+70229	Thanks again, honey. Bye.
+70230	One thing lead to another, then, we moved into the Y. And...
+70231	All right, well, here you go.
+70232	Yo, I got the package.
+70233	Girl, pause. You know me. I'm always down to make some money.
+70234	Oh, yeah, guy's shameless.
+70235	~sl:0:1.24~~tone~ [laughs] ~tone~~sl:0:5.06~Okay. So, uh, after that stuff down in Key Lento,~sl:0.12~we went away for a bit before coming back to the city to start again.
+70236	No, of course. No, I get that. I haven't even asked how you've been.
+70237	Alright, gotta figure out where to hide these...
+70238	Ow, fuck I'll give it back!
+70239	He opened my mother's new prosthetic leg last week and just chucked it through our window.
+70240	What the fu- you live there?
+70241	Wait what? Did you say the Y? On Ocean Beach?
+70242	Why would you give it to him?
+70243	Okay, then! Delivery done.
+70244	It's been a lot.
+70245	Right there's good, hon.
+70246	~sl:0:3.12~Thanks. I don't want my husband to see I ordered another box.~sl:0~He'll fuckin' kill me.
+70247	Uh, have you met my neighbor? She deserves it.
+70248	Put 'em in here, quick!
+70249	~sl:0:4.14~Wow, okay. Well, you're in the right place.~sl:0.22~Nothing says I got my shit together like running your own mindfulness company.
+70250	You can just put it there.
+70251	Yup. Gimme.
+70252	You got to tell me everything from like... the moment your house blew up.
+70253	~sl:0:5.2~You have got the best attitude. I swear, you're gonna go so far.~sl:0.42~I love you. Bye.
+70254	~sl:0:3.32~Now, we're just living in a little condo in Bayside,~sl:0.02~trying to get our shit together.
+70255	~sl:0:3~Ooh, you got to tell me! This is literally the first chapter~sl:0.03~in your autobiography when you become She-E-Oh.
+70256	Aren't you gonna go get 'em?
+70257	Oh, you don't understand. I can't run out. I'd start robbin' porches like that guy.
+70258	That's not yours!
+70259	What's up? You have another box?
+70260	Hell yeah! Good for you, lady!
+70261	Just leave it, thanks.
+70262	Hey, no! Get out!
+70263	I dunno, girl. Looks like you already got a lifetime supply of this shit already.
+70264	~sl:0:5.76~Dang, diva! Sheesh! Good for you...~sl:0~So, I guess you don't even need Cellerica, huh?
+70265	Shit, are those Manifesticks? I forgot I ordered more.
+70266	~sl:0:1.49~~tone~ [laughs] ~tone~Are you kidding?~sl:0~I'd rather be shot in the face.
+70267	You tryin' to blow up my fuckin' house?
+70268	Whew, sorry about that. Damn dog tied me up.
+70269	You gonna drop that?
+70270	Did someone just knock?
+70271	~sl:0:0.41~Fine.~sl:0.38~I'll just wait for her to leave...
+70272	You are so ready to be your own boss, Lucia.
+70273	Get 'em, he stole mine last week!
+70274	This is your only chance!
+70275	Hey, come back here!
+70276	No, no, no, no! Go get him! Those are mine!
+70277	~sl:0:1.76~After what happened in Key Lento,~sl:0~we went away for a bit before coming back to the city to start again.
+70278	You're just gonna let him take those?
+70279	Damn! So... shouldn't you stop?
+70280	Hello? Someone here order Manifesticks?
+70281	One thing lead to another... and then we moved into the Y. And now, we uh, we kinda live in a penthouse...
+70282	But this is a house...
+70283	You better fuckin' drop it!
+70284	Sorry, I'm, uh, not sure why you're still here.
+70285	Apparently we'll have to foreclose on the house if I don't stop.
+70286	Thief! He stole my package!
+70287	Ow! No, no! Sorry, I'm sorry!
+70288	Gimme that back!
+70289	Wait what? You live in a penthouse? Where?
+70290	Hurry up and get it in here. Husband'll be home soon.
+70291	He said he lived here!
+70292	Ah, fuck it, they'll send another one.
+70293	Who's there? Is this a prank?
+70294	What the- What kind of delivery girl are you?
+70295	Pegassi Towers? It's not ours, but-
+70296	Hello? Is someone there?
+70297	Good God, lady, you killed him!
+70298	Don't just stand there! Get that guy!
+70299	Don't ignore me. I've been waiting all week for those... vapes...
+70300	Thanks for the help back there, asshole.
+70301	~sl:0:0.59~Nah.~sl:0.71~I don't think so.
+70302	Don't just leave it out there in the dirt. Who does that?
+70303	Holy shit, here! Forget it!
+70304	~sl:0:0.95~~tone~ [laughs] ~tone~~sl:0:5.35~Okay. So, after that stuff down in Key Lento,~sl:0.12~we went away for a bit before coming back to the city to start again.
+70305	Guy's been opening my shit for months. You guys must think I'm trying to pull one over on you with all the re-orders.
+70306	~sl:0:1.24~~tone~ [laughs] ~tone~~sl:0:5.56~Okay. Uh, so, after that stuff down in Key Lento,~sl:0~we went away for a bit before coming back to the city to start again.
+70307	~sl:0:1.55~Oh, hey, um,~sl:0.31~those are for me.
+70308	~sl:0:2.3~~tone~ [laughs] ~tone~Okay.~sl:0.19:2.65~So, you saw all that stuff on the news, right?~sl:0.19~When all the cops were looking for us?
+70309	~sl:0:2.05~It's cool, I'm uh, the receptionist.~sl:0.21~Yeah.
+70310	Psst, in here. Hurry up!
+70311	Okay, get out the fuck out of my house!
+70312	Hey, where you goin' with that?
+70313	Yeah, I mean. I didn't want to ask.
+70314	Girl, come on. You're either stupid or addicted.
+70315	Just fuck off, bro.
+70316	You live here?
+70317	He'll know exactly what's goin' on here.
+70318	Yeah, don't. Seems like we're cool now but uh, it was a whole thing.
+70319	Addicted to what? Eucalyptus?
+70320	That's mine, put it in the garage!
+70321	Ha, finally! Good riddance, asshole.
+70322	Hello? Anybody home?
+70323	You mind getting out of here before my husband sees that hat?
+70324	Yeah, I'm always down to make some money.
+70325	Well? Where's the package?
+70326	Thanks again, honey.
+70327	Hey! Watch where you're driving that thing!
+# --- nhom 0xb67bb7d51a405df9 ---
+70328	NAKED CHESTER?
+70329	YOUR JOB...
+# --- nhom 0xdc8242c0817c491a ---
+70330	I thought that was gonna be a shitshow.
+70331	Let's do it, I got you covered.
+70332	Bike he was looking for shouldn't be too far.
+70333	Surprised that didn't go left.
+70334	We could check the warehouse. Lotta space for a bike.
+70335	Oh, man. Put that in the rear view.
+70336	Bike should be close by.
+70337	That's the clubhouse Mo told us about.
+70338	Think it's in the warehouse?
+70339	Yeah, but it was our mess.
+70340	That's the Final Chapter spot Mo told us about.
+70341	Pretty intense.
+70342	Here we go. Let's grab it.
+70343	Think I see a few ways in.
+70344	Few ways we could do this. I'll follow your lead.
+70345	Nightblade's what we're looking for.
+70346	It's probably in the warehouse.
+70347	That was a mess.
+70348	Kinda surprised that wasn't worse.
+70349	Ah, here we go.
+70350	Okay, let's find this Nightblade.
+70351	Nightblade. Solid bike.
+70352	I see a few ways we could do this.
+70353	Nightblade. Not a bad bike.
+70354	Went better than I thought it would.
+70355	Think they got it in the warehouse?
+# --- nhom 0x09a4c043d9ed7d81 ---
+70356	You out? Alright, see you later, dude!
+70357	Sick. I knew you were one of us.
+70358	Hell yeah, dude! What's ours is yours! Cheers!
+70359	Dude, is that a sacrifice for the ritual? That's brutal as fuck, dude!
+70360	New friend! Join us! He beckons us into the inferno! We will be his wretched vassals and party by his throne! As long as you're up for that!
+70361	~sl:0:3.05~Friends! Behold the flame!~sl:0.17:3.8~Seriously, behold it! His realm is revealed!
+70362	Yeah, there's plenty of dickheads around here poisoning the dark lord's most unfortunate children. You can go to town on those dudes. I do all the time.
+70363	Hail satan! Dethrone the pretender! Hail satan! Dethrone the pretender!
+70364	Holy fuck! Bub! No!
+70365	~sl:0:2.89~I'm kinda embarrassed we don't have food to offer.~sl:0.05:3.46~A true servant of Satan always keeps snacks for guests.~sl:0.12~Forgive me, Dark Lord.
+70366	Probably on some “Do as thou wilt” bullshit. Not a real satanist.
+70367	Nice, bouncing off each other already.
+70368	Dave, oh fuck, dude, no!
+70369	~sl:0.47~You comin'? Wanna take the trip?
+70370	Yeah man. It's cool.
+70371	Nah nah, give her the good stuff, she's playing catch up!
+70372	~sl:6.7~Oh shit, there it is! Hail Satan!
+70373	Fuck it, why not?
+70374	Yeah. I first heard it when I was super into Boof My Liquified Brain, and like, anything's gonna seem pretty tame compared to that.
+70375	We're gonna go apeshit in that realm!
+70376	Yup! The ritual preparation has been befouled by a rogue douchebag...
+70377	Aw man, cops? Fuck the forces of control! We gotta bail.
+70378	Wrong kinda brutal, bro. Cut it out.
+70379	Kinda lame party, guys.
+70380	Dethrone the pretender!
+70381	~sl:8.92:1.79~Hail Satan!
+70382	Takes about three tabs and a couple rips to get there.
+70383	Shit! I thought tonight was the night. Alright, next time, dudes!
+70384	Wait... Oh fuck... Oh shit!
+70385	~sl:0.18:1.67~Not a party, brother.~sl:0:4.17~We're preparing our minds and our spirits to be beckoned into his dark realm!~sl:0~The beer helps for that, the dark lord provides and we share.
+70386	I'm already seein' it!
+70387	Ohh, you'll see, brother! You'll see!~tone~ [laughs] ~tone~
+70388	Ohh, sick... Was that when they had non-human vocalists?
+70389	Shit, Dave, I can't get over there.
+70390	Yup... There we go...
+70391	Chill out! I thought you were cool with Satan?
+70392	This asshole! Alright, Dave, I'm calling it off.
+70393	Look into the fire! Look into the fire! Look into the fire! Look into the fire!
+70394	Wait, something's weird. He isn't on his dark throne.
+70395	Oh nice, you taking a video? What's up? Hail Satan and take care of each other!
+70396	Yeah, get over here! We're about to be granted some crazy ass visions!
+70397	~sl:0:3.73~Not a party, sister. We're preparing our minds and our spirits~sl:0:2.22~to be beckoned into his dark realm.~sl:0.25:1.34~The beer helps for that.~sl:0.13~You want one? The dark lord provides and we share!
+70398	You guys have fun, I think I'm good.
+70399	All good! Maybe next time! Hail Satan, dude!
+70400	This song is lowkey brutal, man.
+70401	Whoa, are they dead?
+70402	~sl:0.46:2.87~Hail Satan, my friend. You wanna hang?~sl:0.82:2.72~We're getting ready for a sick-ass ritual later.~sl:0.18:1.32~~tone~ [laughs] ~tone~
+70403	Sure. It's pretty cool.
+70404	~sl:1.37~My head... Where am I?
+70405	Yes, dude, meld your trip with ours, we will enter his realm together!
+70406	The fire dances!
+70407	Dude, you're looking straight up possessed, are you already on some shit?
+70408	Fuck yeah, dude! Fuck us! Fuck you! Fuck the ones in control!
+70409	Thank you, creature, for giving your life to honor the dark lord! I guess you can just throw it wherever.
+70410	Oh fuck! Steve's dead!
+70411	~sl:0:1~Fuck!~sl:1.5~Oh Satan, no!
+70412	Hell yes, brother! Alright, this stuff is strong, but don't worry, we're on the journey together.
+70413	~sl:0:2.79~I'm kinda embarrassed we don't have food to offer.~sl:0.05:3.56~A true servant of Satan always keeps snacks for guests.~sl:0.03~Forgive me, Dark Lord.
+70414	Yeah man. First I thought it was too much pop influence, y'know, with it having a melody and everything, but now I'm down with it.
+70415	Okay... One more time...
+70416	Brutal, bro.

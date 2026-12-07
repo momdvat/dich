@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0843 | 350 dong | id 455559-455908
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0843_ban_dich.tsv
+# --- nhom 0x313f9530b907c5b6 ---
+455559	Rude ass!
+455560	Oh. My. God. Can you help me deal with this circus?
+455561	Ugh... watch it!
+455562	No... we're going. C'mon.
+455563	On God, you are so annoying! Leave us alone!
+455564	Don't do this! Like, you seriously don't have to do this!
+455565	Oh my God... no! At least livestream it!
+455566	Oh, let me take care of this, fam.
+455567	Okay... no. I do not like, that you're fucking with them!
+455568	Fuck this. I'm gonna get zooted and forget about you!
+455569	Leave me the fucking... F alone!
+455570	I...uh... gotta go...
+455571	Pfft. Suck my ass!
+455572	Oof... and I thought today was gonna be boring! Are you okay?
+455573	Yeah! Kitty's got fucking claws!
+455574	Are you actually serious?
+455575	Okay, for real? Don't want you here.
+455576	Ugh... yes! It's like super stressing me out
+455577	Eww, bitch, what's wrong with you?
+455578	Okay... oh my God... okay!
+455579	Yeah... don't worry! I'm not gonna chase you, you pussy!
+455580	God... just please, stop, stop, stop.
+455581	You're ugly, sorry.
+455582	Whoa... what the fuck, you psycho?
+455583	Please, please, oh my God, please just leave me alone!
+455584	You're welc...
+455585	You know what? I'm ghosting you. Bye!
+455586	We're done with you, fam. Ghosted!
+455587	On God, that's not happening again, okay?
+455588	Oh... you got me... pfft.
+455589	Whatever... gaslighter...
+455590	We actually gotta go somewhere else, now...
+455591	Okay, how about no? Leave me alone!
+455592	Okay... this isn't it, fam. Bye.
+455593	Uh... okay. Sus, but hi.
+455594	Oh my God, are you for real, for real?! What's your problem?!
+# --- nhom 0xe36cdf55b8f99ecb ---
+455595	Escape the bikers
+455596	Go inside and speak to ~o~Vicki~s~
+455597	Change your clothes
+455598	Speak to ~o~Vicki~s~
+455599	Bride
+455600	You abandoned the show night.
+455601	Meet ~o~Vicki~s~
+455602	Hold off the bikers
+455603	MC
+455604	Pick up the ~o~stash bags~s~
+455605	Remove Hands
+455606	You didn't rob the safe.
+455607	Find a way ~o~backstage~s~
+455608	Arrest Mario
+455609	Rob ~o~Delights~s~
+455610	Dance on stage
+455611	Pants Too...
+455612	Dance with the crowd
+455613	Leave ~o~Delights~s~
+455614	Pick up the ~o~stash bag~s~
+455615	End Lap Dance
+455616	Take out the biker
+455617	Go to ~o~Vicki~s~
+455618	Find a way backstage
+455619	Save ~o~Lucia~s~
+455620	Press ~INPUT_DANCE_FLOURISH~ to perform more elaborate dance flourishes.
+455621	Strip
+455622	Go to the ~o~clothes store~s~
+455623	You lost the cash.
+455624	You disrupted the show night.
+# --- nhom 0x34da6c862c023fc9 ---
+455625	Aw, shit, c'mon, bruh...
+455626	Stop that shit before I call the cops!
+455627	We kinda old for this shit but a'ight.
+455628	Ay, don't do some crazy shit now!
+455629	You came here to drop bread.
+455630	Drop the weapon right now!
+455631	Man, was that necessary?
+455632	Nah, nah, we're done.
+455633	Sure, man, whatever, we make minimum wage.
+455634	We don't have to listen to this asshole! This our store!
+455635	Oh hell naw! Not your crazy ass again!
+455636	Shit, stop! Stop right there!
+455637	I'm sick of your shit, bro
+455638	Hey, you need to cut that out
+455639	Yeah. Time to go.
+455640	C'mon, bruh, get outta there.
+455641	Tell your friends about Scooter Bros, Bro!
+455642	Ay, you see I'm busy, right?
+455643	Eyes open. We got some serious shit.
+455644	Take the money, fool.
+455645	Mm... man!
+455646	Have fun. Don't act ignorant.
+455647	Ay! I said get off me, motherfucker.
+455648	Seriously, quit it.
+455649	Found ya, fool!
+455650	No! C'mon! Don't make me!
+455651	Yeah, yeah. Whatever. I'm out. Asshole.
+455652	Ay, what's yo' problem, bruh?
+455653	Better act right.
+455654	Ay! Leave that man alone!
+455655	Take care of the ride
+455656	How about you just go over there and take it, lazy ass.
+455657	Hey, no eating and drinking here
+455658	Ay, get yo' hands off me, motherfucker!
+455659	A'ight, man. Just gimme a second.
+455660	Keep goin, Bro, seriously
+455661	Jesus Christ, man, I need to get a new job.
+455662	Good to see ya again, head in.
+455663	Naw, you too blasted to come in, sorry.
+455664	Ay, there they go right there!
+455665	Hey! How you even get in here?!
+455666	Naw, I saw yo' ass online. You hit another store. Don't start shit here.
+455667	You back? You good?
+455668	No, no, no, not in here. Take that shit outside.
+455669	Ow! What the hell? What is wrong with you?
+455670	Requesting back up. We got some bullshit.
+455671	Hello? This the police? Yo, they tryin' to rob me, bruh.
+455672	Oh hell naw, yo' crazy ass better get outta here.
+455673	See ya when I sees ya.
+455674	Yo! They're armed!
+455675	Ay, you can't be in there!
+455676	Yo! Everybody pay attention. We gotta break in.
+455677	Man, I don't know shit.
+455678	Yo! What the FUCK do you think you're doing?!
+455679	F- fuck you!
+455680	Ay! You aware this is private property?
+455681	Cops gonna get yo' dumb ass.
+455682	A'ight, but keep that shit hid, you feel me?
+455683	Okay, okay! Haven't opened this shit in days. Nobody pay cash no more.
+455684	Nah, fuck all this, I'm done. I'm leavin'.
+455685	You know what? I'm tired of this shit! I'm done! Do what you want, asshole.
+455686	Check over there
+455687	Man, if you don't get down!
+455688	You on camera fool! All the Ks! 4K, 6K, 8K, bitch!
+455689	That's it. We don't keep cash like that.
+455690	I ain't never gonna forget this shit!
+455691	Okay, now get the fuck outta here!
+455692	Yeah. I ain't been there in a while but it's a couple blocks away.
+455693	So, how you doin'?
+455694	Uh, a'ight.
+455695	How you even get back here?
+455696	Bruh, I will call the cops. I don't care.
+455697	Hey! Hey! NO bikes. Whatchu think this is???
+455698	Police on they way, bitch.
+455699	You know what? You got it!
+455700	Fuck it. Ain't even worth it.
+455701	Man, you a piece of shit!
+455702	That's it! Time to go!
+455703	Ay! What the-? Hol' up!
+455704	Uh... what you need?
+455705	Hey, come check this out
+455706	Haven't found a damn thing...
+455707	This is what happens lady!
+455708	I ain't pussy, fool. This my store n' it always gonna be my store.
+455709	If you don't get down...
+455710	Oh so you just takin' shit, huh?
+455711	Can you just leave my ass alone? Jesus.
+455712	Come back here, now!
+455713	Last warning! Put the weapon down right now!
+455714	Lucia, lookin' fine like you always is.
+455715	Last chance, leave.
+455716	Oh a'ight. It's like that then.
+455717	You really gonna make me use the shocker huh?
+455718	Uh, you still need anything?
+455719	Man, you got it, a'ight.
+455720	Have fun doin' all that.
+455721	Ay! Can you help a brother out with this weirdo?
+455722	Man, you crazy as shit!
+455723	You'll get it when you get it!
+455724	Sorry, but we got a dress code here
+455725	C'mon just stop!
+455726	C'mon, you can't be here. You need to leave. Seriously, bruh.
+455727	Naw...
+455728	Y'all good, head in.
+455729	What you come back here for?
+455730	Man, what is you doin'?
+455731	Yo we're closed, Bro.
+455732	You ain't on the list, homie. Out now!
+455733	Come on, don't make me shoot.
+455734	Man, I can't even today for real...
+455735	What the fuck? Oh hell naw, this can't be happenin'.
+455736	You got it, bruh. I'm out.
+455737	Yeah. Ain't nobody here.
+455738	Nu-uh.
+455739	C'mon, bruh! You won. Just leave!
+455740	Yeah, be happy you alive!
+455741	Man, I'm here for a good time, not a long time, ya feel me?
+455742	Yeah. Go crazy. Have fun with that.
+455743	So... we good?
+455744	You look shady as fuck. Go!
+455745	Ay, you wanna listen to her, bruh, she don't fuck around.
+455746	Man, this just a job, asshole.
+455747	Good night, huh?
+455748	Hey, fam!
+455749	Yo, somebody help me with this shit.
+455750	My leg!
+455751	Naw, you ain't comin' in with that attitude.
+455752	Fuck! My arm!
+455753	Man, I'm tired too.
+455754	Gimme a moment.
+455755	You fuckin' with the wrong one, fool.
+455756	Bruh, my phone died... you know where the Güffy store is?
+455757	Man, I think somethin' broken for real.
+455758	You want anything or what?
+455759	Come on, where you at?!
+455760	Stop or I'll shoot ya ass!
+455761	What the? Oh, I know you ain't!
+455762	I don't like people in my personal space, bruh.
+455763	Let's just chill for a second now...
+455764	Aw hell naw, you ain't allowed in here.
+455765	Please. Don't. Whatever you want. Not gonna lie, I ain't got shit, but I'll figure it out, bruh!
+455766	You better get the fuck up outta here before I do something.
+455767	Fuck you doin' back here, fool?
+455768	Yo! Listen. Don't be an asshole.
+455769	Security gonna fuck you up if you keep playin' around.
+455770	Are you deadass right now?
+455771	I'm not paid enough to lose my life over some bullshit.
+455772	Sorry, bruh. Come back another night.
+455773	C'mon, man, just leave me alone.
+455774	C'mon! Go the fuck away, bruh!
+455775	Yo, I'm keepin' my eye on you, fool.
+455776	Lemme check ya real quick.
+455777	Uh, are you drunk or somethin'?
+455778	Are we really gonna have a problem, Bro?
+455779	Alright dumbass.... I told you.
+455780	Naw it ain't that serious.
+455781	What the fuck?! It's just a scooter, Bro!!!
+455782	Naw. You chose the wrong one. We stand together here.
+455783	Ay, stop that shit!
+455784	Fight me then since you finna rob stores and shit.
+455785	We ain't got no' cash no how.
+455786	Whatever. Just don't start no shit.
+455787	Leave, weird bitch.
+455788	Ay, that way! Over there!
+455789	Need you to get the fuck up outta here ASAP.
+455790	Ay, personal space.
+455791	Fuck you still hangin' around for?
+455792	Man, this like the third time this happen this year. I'm out, bruh!
+455793	Man, can you cut that shit out?
+455794	Have some damn patience. Be an adult.
+455795	Man, just give this motherfucker what he wants so they'll chill out.
+455796	Please don't! Bruh!
+455797	Might have a situation here, over
+455798	Ay! Can you move?
+455799	Ay, you ain't welcome like that, bruh.
+455800	Fine, but you get outta hand and you leavin'.
+455801	Step away from the talent before I make ya.
+455802	Imma put this asshole down!
+455803	Sorry, no vaping here
+455804	Oh naw, see I need to be getting' the fuck up outta this fuck-ass neighborhood.
+455805	Gotcha, bruh.
+455806	Don't come back here with yo' crazy ass.
+455807	Employees only, bruh.
+455808	Yo! That ghetto shit don't fly here!
+455809	Fuck. This thing always goin' off...
+455810	Listen to the lady.
+455811	A'ight. See for yourself then.
+455812	Hey! Whatchu doin' wit that gun?!
+455813	Yo! Come help me out!
+455814	Ay, ay, ay, break it up! This a classy establishment.
+455815	C'mon now! Just let us go!
+455816	Needed that.
+455817	Ay, why you makin' problems for me, asshole?
+455818	Man, I saw what type of time you on! Ain't gonna be hittin' me!
+455819	Listen to the man.
+455820	Yo! Get off that scooter!
+455821	Are you crazy? No weapons allowed. Go home.
+455822	Man, how old is you?
+455823	Can't breath, bruh!
+455824	You fucked up
+455825	Drunk-ass jit...
+455826	Ay, you a'ight? 'Cause that was crazy...
+455827	You don't have to do this
+455828	Ay, excuse you!
+455829	Fine. Ain't worth it no how for real...
+455830	Holla, player.
+455831	Ay, this ain't the public library, bruh, you can't just stand around here all day long and fuck around.
+455832	Bitch. If you gonna pick that shit up and hand it to me like an adult.
+455833	Man, enough! I will call the cops on yo' loser ass. I ain't got no warrants!
+455834	What the-? Oh hell naw, all my songs on there!
+455835	Ay, I need the police. Somebody actin' like a damn fool in here.
+455836	Man, I really didn't need yo' shit. Goodbye.
+455837	Yo! That's our van! Fuck you doin'?
+455838	Shit, whatever, bruh.
+455839	Fuck off and fuck you.
+455840	What's up, Jason? Tryin' to get like you, bruh.
+455841	Fuck you doin' comin' back? Go home!
+455842	You ain't hear me the first time, go fuck with another store!
+455843	Walk away, fool. Cause this is it.
+455844	Uh? You serious? Well damn.
+455845	Damn! They gonna be a'ight?
+455846	A'ight! Whatever you say!
+455847	Yeah. You're leavin'.
+455848	Yeah not right now, buddy.
+455849	Wh-was that necessary?
+455850	Yo! Stop the truck!
+455851	Naw, I don't think so!
+455852	That's right, keep goin'!
+455853	Is there somethin' you don't get? I ride for my store!
+455854	Man, the hell you doin' back here?
+455855	Yo! Security! Security!
+455856	Lookin' good, girl.
+455857	Hello? It's a fucking emergency, bruh!
+455858	Yeah, the fuck you think was gonna happen?
+455859	No! Not again!
+455860	Man, this ain't no charity. Get you some money.
+455861	I'm out. This what insurance for...
+455862	Ay, you ain't supposed to be on the stage! Get yo' ass down!
+455863	Man, I'll use this if I have to.
+455864	I'll call the cops on yo' dumb ass.
+455865	Yo, just listen to the man.
+455866	Yeah you right...
+455867	That's enough. You gotta go, Bro.
+455868	A'ight, there a safe in the back. Happy?
+455869	Damn, they hit that place where Jackson work at... he said shit was crazy. He say everythin' crazy though.
+455870	Come on. Do what he says.
+455871	Fuck you lookin' at, weirdo?
+455872	Cash only. ATM over there.
+455873	Uh huh, yeah, yeah.
+455874	Still driveable...see ya on the road...
+455875	Ayo! This private property, bruh.
+455876	And don't come back! Dumbass...
+455877	Don't act like you don't hear me.
+455878	Hey, y'all, better not be up to no shit.
+455879	Ay, just come out. We don't have to do this.
+455880	C'mon man, chill, it's been a long day.
+455881	Look, if this a setup... shit...
+455882	Last chance, cause I'll carry you outta here myself!
+455883	Dumbass jit...
+455884	Ay, a regular!
+455885	A'ight enough. Time for you to go.
+455886	Yeah, go fuck with' someone else. I'mma real one.
+455887	You ain't even worth it, bruh, got my blood pressure up, you know I'm gettin' older...
+455888	I'm not gonna say it again. Yo' night's done. Get out.
+455889	No, you fucking motherfucker!
+455890	Yo, you can't come in here with that! Is you crazy?
+455891	Yo! Leave her alone, bruh!
+455892	Yo! Somebody call the cops!
+455893	Yeah, yeah, ain't the first time I heard that one.
+455894	Fuck you, fool.
+455895	C'mon, man... Not you again.
+455896	Yeah. Exactly. You know you pussy.
+455897	Man, my heart can't take shit like that no more.
+455898	I'm on it
+455899	Your turn with this fool.
+455900	Yo! Cut it out!
+455901	Break too short, bruh.
+455902	Yeah... that's a weapon...
+455903	You on somethin' serious, bruh.
+455904	Naw! Ain't doin' shit for you. You pissed me off.
+455905	I don't like your vibe... go home.
+455906	I can't, bruh. Fuck you even want?
+455907	Ay, what you doin? Sus as fuck.
+455908	Gonna be thinkin' 'bout that cigarette rest of the shift...

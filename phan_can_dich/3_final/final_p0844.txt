@@ -1,0 +1,359 @@
+# GTA6 VIET HOA | phan final_p0844 | 350 dong | id 455909-456258
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0844_ban_dich.tsv
+# --- nhom 0x34da6c862c023fc9 ---
+455909	I'mma blast yo' ass, you keep playin'.
+455910	Yo! Let's talk for a second.
+455911	Yeah you got it, fool.
+455912	Yo, the hell is wrong with you?
+455913	Man, have fun with that one, they fucked up.
+455914	Ay, quit runnin'!
+455915	Man, check the back. Bunch of shit for you back there.
+455916	Thanks for that. You a real one.
+455917	Hol' up... what is it you want?
+455918	A'ight, enjoy.
+455919	I'm okay, bruh, really.
+455920	Hey, can somebody else help me look?
+455921	Fuck off, damn.
+455922	There they go over there!
+455923	The fuck? Fuck you!
+455924	Man, if you don't put that shit away!
+455925	I'm leaving. Do what you want.
+455926	If you thinkin' 'bout tryin that shit again you can keep it.
+455927	Yeah you right.
+455928	Ay, you're not allowed in there!
+455929	Yo, I know you hear me, fool!
+455930	Self-defense, bitch!
+455931	Ay, you ain't supposed to have that in the club.
+455932	See I know that shit hurt, you playin' it off good, bruh.
+455933	Keep talkin' shit and this will be your last time in this club.
+455934	C'mon, this is your last chance.
+455935	Oh, you think I won't call the cops?
+455936	I'm good, bruh. Shit.
+455937	Nice choice, thanks for being a loyal customer!
+455938	Ay, don't you fucking touch me.
+455939	Fuck you doin' back here with yo' pervy ass! Get out!
+455940	C'mon, man, who gonna clean that shit up?
+455941	Hey! You need to step away from the vehicle!
+455942	Yo, cut it, man.
+455943	Oh you tryin' to go for real?
+455944	Spread out and find 'em!
+455945	Come on, Bro. Don't make my job difficult. Cut it out.
+455946	Ay this off-limits.
+455947	We just regular working people here, have some respect.
+455948	Swear to God, if you don't leave...
+455949	Please. Stop. Bruh. I'm tired.
+455950	Got a new song finna drop soon, bruh, got money on my mind.
+455951	You already got what you wanted so...
+455952	Thanks for being a premium member!
+455953	Uh, thank ya.
+455954	All yours. I'm leavin'.
+455955	No smoking here. Come on. Shit hasn't been cool for decades.
+455956	Bruh, I'm serious right now. Leave.
+455957	C'mon, just listen, we ain't tryin' to be assholes.
+455958	I SAID STOP!
+# --- nhom 0xc1e2dbbbe450d9ea ---
+455959	~sl:0.41:2.67~I wanna bite your arms...
+455960	You two are so hot... why won't anyone love me like that?
+455961	Wait, ow!
+455962	Okay bye, bestie...
+455963	No, no, you're nice! Are we... like... friends?
+455964	Hey, mama! Hey, girlboss!
+455965	~sl:0.62~What? Wow!
+455966	Stop... 'Ey!
+455967	I hate that!
+455968	~sl:0:1.64~Umm...~sl:0.41~Wait... wait...
+455969	Umm? Excuse?
+455970	Oww... why?
+455971	Oh my God! You're so nice!
+455972	I'm not s'posed to... uh... be on the floor...
+455973	This is... like... so inappropriate.
+# --- nhom 0x6518f3f2deff6151 ---
+455974	Press ~INPUT_TAG_TARGET~ to tag and keep track of enemies.
+455975	A convoy SUV was destroyed.
+455976	Press ~INPUT_SPECIAL_ABILITY~ to focus and reveal nearby enemies.
+455977	Follow ~o~Petra~s~
+455978	Land on the ~o~helipad~s~
+455979	Crawl out of the vent
+455980	Heel
+455981	Rescue ~o~Valentina~s~
+455982	Elonzo died.
+455983	Take out Elonzo's ~e~guard~s~
+455984	Rescue the ~o~Navarros~s~
+455985	Find a way out of the elevator shaft
+455986	Sarah
+455987	Find Andrés
+455988	Pick up the ~o~radio~s~
+455989	Save César
+455990	Elonzo escaped with Andrés.
+455991	Follow the ~o~convoy~s~ to the Megamundo offices
+455992	Go to the ~o~stairwell~s~
+455993	Eliminate the gunmen
+455994	Climb to Vent
+455995	Regroup with Jason ~o~upstairs~s~
+455996	Check on ~o~Andrés~s~
+455997	Valentina died.
+455998	You were fired.
+455999	Drive to the ~o~Megamundo offices~s~
+456000	Block
+456001	Pick up Andrés' ~o~order~s~
+# --- nhom 0xfa9a45b919c438e1 ---
+456002	In Spanish: Oh my God! The dog is dead!
+456003	Okay... I seen something.
+456004	Stupid ho came back!
+456005	In Spanish: Where did this bitch came from?
+456006	You gonna lose the breath in your lungs you keep fucking with me!
+456007	Ay! We got somebody rolling up! They strapped!
+456008	You don't know who you fucking with!
+456009	Coño, get the fuck outta here!
+456010	Ay! The fuck you think you doing?
+456011	You ain't got the heart for this, bitch.
+456012	Mami, you better leave.
+456013	Bro, someone better fuck them up.
+456014	You gonna lose, I'm telling you!
+456015	Yeah, I'm bored of this. Fuck you.
+456016	Yo we got something we need to handle!
+456017	Okay, you got it, big dog!
+456018	Yo, do that over here!
+456019	You really here again?
+456020	'Ey, come see this shit!
+456021	Ay, got someone in here!
+456022	Shit we lost 'em, bro.
+456023	Yeah, let's shoot it out.
+456024	I don't even care about this bullshit, bro.
+456025	You gonna get fucked up around here!
+456026	Let's move around.
+456027	Fucking weak! Nobody gets my shit!
+456028	You want some of this, bro?
+456029	You dead-ass bitch!
+456030	Okay you're dead!
+456031	This ain't the entrance for you.
+456032	In Spanish: What? Y'all lost?
+456033	The fuck you not getting', bitch?
+456034	Y'all are so fucking cooked.
+456035	Ay, wanna fuck this bitch up with me?
+456036	Last chance! What's it gonna be?
+456037	What a turnoff.
+456038	Oh we got a firecracker here!
+456039	Fuck outta here with your junky bullshit!
+456040	Ah coño! Fuck that!
+456041	I got a bad feeling...
+456042	Keep quiet.
+456043	Ay, you just walkin' the fuck in here? You dumb as fuck!
+456044	Are you seriously tryin' to go again?
+456045	We gonna get ya bitch ass!
+456046	Let's go! I'mma finish this!
+456047	I ain't got all day, let's go.
+456048	Go! Dale!
+456049	'Ey, who this?
+456050	What's wrong with you? Stop!
+456051	Shit, you're scared and I wasn't even tryin'.
+456052	Fuck, bro, where they at?
+456053	Cut his lights off!
+456054	In Spanish: Look! He back!
+456055	Smart. Now beat it.
+456056	Ay, I swear she asking for it.
+456057	Walk away! Bitch!
+456058	I don't know, yo.
+456059	'Ey, keep it pushin'.
+456060	Try that shit again, bro, and you're dead!
+456061	Don't get up, pussy!
+456062	In Spanish: Shut up, psycho!
+456063	Leave now and you'll keep living!
+456064	Ay, you didn't see nothin', you feel me?
+456065	I need to speak louder or something?
+456066	You gotta get her!
+456067	Whoa... Fuck this.
+456068	You fuckin' need something?
+456069	We got a situation over here!
+456070	When we find you, won't be pretty!
+456071	Slap 'em around a little!
+456072	Oh, you dead, bitch!
+456073	Bro, give up.
+456074	Fuck outta here, just go while you still can.
+456075	Yo, I got a problem here.
+456076	In Spanish: Look, idiot, you're not gonna ruin my day.
+456077	You don't even know what's up.
+456078	Better get the fuck from round here!
+456079	In Spanish: Oh shit, I didn't recognize you fam, what's up?
+456080	She needs a man!
+456081	They movin'! Get 'em!
+456082	Coño, she outta there.
+456083	Fuck them people!
+456084	In Spanish: It was nothing...
+456085	Nah, fuck you! You ain't nothing!
+456086	I know ain't nobody let you in here!
+456087	They trying to take the whip!
+456088	In Spanish: Man, you don't wanna fuck around over here, I'm telling you.
+456089	You ain't said nothing.
+456090	You really fuckin with me now?
+456091	In Spanish: Agh! Pussy!
+456092	Yo need some more hands over here!
+456093	You better get gone!
+456094	Yo' bitch ass needs to grow the fuck up.
+456095	Where'd you go, mami?
+456096	Ay! Some bitch got back here!
+456097	Yeah, you good at runnin' away, you must do this a lot!
+456098	Fuck you, suck my dick!
+456099	Can you believe this motherfucker?
+456100	'Ey, you always walk around lookin' like that, or are you tryin' to get robbed today?
+456101	Coño, leave us alone.
+456102	Fuck you doing here again?
+456103	In Spanish: You fucking crazy? Don't touch me!
+456104	Go ahead, bitch.
+456105	Shit I lost one!
+456106	In Spanish: Ass breath!
+456107	In Spanish: Whoa hey stop. Stop!
+456108	Come on out, bitch!
+456109	Find this bitch!
+456110	In Spanish: Come on! Do I look patient?
+456111	Yeah okay. Get your funny ass outta here.
+456112	I hit one! Who got the other?
+456113	Coño, he gone.
+456114	You think we're fucking playing? You don't even know!
+456115	You can move faster than that!
+456116	I can't do this, just fuckin' stop...
+456117	Better walk away, last chance.
+456118	Takin' too long, bro, just fuck 'em up!
+456119	We got a dumb-ass bitch out here.
+456120	Don't test my gangster!
+456121	Bro! Retreat!
+456122	In Spanish: Who's this asshole?
+456123	In Spanish: Fuck... motherfucker... Shit fucked...
+456124	Fuck 'em up so they don't make this mistake again.
+456125	Look, ain't 'bout to be no more talking, just shooting!
+456126	Yo! Fuck you doing out in public lookin' like that?
+456127	Don't make me up this, bitch!
+456128	Okay this ain't it.
+456129	In Spanish: Honey, you know where you at?
+456130	Need me to teach you a lesson?
+456131	Time to move on.
+456132	Ay, we see your ass, bitch.
+456133	Fuck is going on today?
+456134	'Ey! Fuck is wrong with people?
+456135	Shut her up before I do it.
+456136	You know where you at my friend?
+456137	Yeah, next one hitting your dome!
+456138	How you this slow? Move!
+456139	Nah, they wanna learn the hard way.
+456140	Fuck this goof.
+456141	This is it yo, I'm telling you, and I won't say it again.
+456142	Ay, who gonna help me find this motherfucker?
+456143	Ah... fuck all that!
+456144	You tryin' to be tough?
+456145	Yo. You got the wrong address. Serious.
+456146	Try it again and you gonna get put in the dirt!
+456147	Lady, stop playing with me!
+456148	Okay, okay, I'm done!
+456149	You wanna make this a problem?
+456150	This 'bout to get bad for you!
+456151	Okay, I got 'em.
+456152	I'm 'bout to beat the shit outta you! Do something!
+456153	Whew, thank you!
+456154	Who these bitches?
+456155	My guy, why you here?
+456156	Coño. Where they at...
+456157	You catching my drift, pussy?
+456158	In Spanish: 'Ey, yo, yo, stop, shit!
+456159	Back off before I put you down.
+456160	Coño, you can't handle nothing!
+456161	They here, bro, they fuckin' here.
+456162	We throwin' down or not?
+456163	You ain't no man.
+456164	What the fuck you doing up there?
+456165	In Spanish: Open your eyes, cocksucker!
+456166	Fucking baby dick.
+456167	Psh, you a dickhead.
+456168	Yo! What y'all doin' here?
+456169	Fuck, I'm getting help!
+456170	Tell him to keep quiet.
+456171	Yo, a little help here!
+456172	Y'all better get far the fuck away!
+456173	She asking for a real beating.
+456174	Oh he trippin' huh?
+456175	In Spanish: Get off me, bro!
+456176	Yo, what you doing over here?
+456177	Yeah, jump, stupid!
+456178	Yeah, move it, bitch!
+456179	'Ey, you lost.
+456180	Guess I shut you up...
+456181	'Ey we gotta straighten this punk out real quick!
+456182	In Spanish: Hurry bitch! What's up? You too slow!
+456183	And don't come back, pussy!
+456184	In Spanish: Shit you're being annoying! Go!
+456185	In Spanish: Are you deaf, bitch? Move!
+456186	In Spanish: What's up? You wanna go? Or you wanna bitch out?
+456187	You better Start thinkin' fast...
+456188	Some motherfucker is in here!
+456189	You better keep your ass the fuck away!
+456190	Coño, they shootin'!
+456191	In Spanish: Get out, loser!
+456192	Where my people?
+456193	Oh, you stealing huh?
+456194	Diache, bro, we lost 'em!
+456195	Fuck you, dickface! I got more if you want it!
+456196	You not smart yo.
+456197	Oh, now you dead, fucker!
+456198	Fuck you doing? We talking here!
+456199	In Spanish: Get outta here! Go.
+456200	Money, hand it over!
+456201	Oh what, you think you funny now?
+456202	Nobody give a fuck what you got to say, bro. Walk away.
+456203	Oh we got ya now!
+456204	Go, fucker! I'm done with' you!
+456205	Ay, some motherfucker round here!
+456206	Fuck that! We in this now!
+456207	Can't hear or something?
+456208	You know we will fuck you up?
+456209	Get outta my face, oite?
+456210	In Spanish: Uh-uh. Not happening.
+456211	Don't do this, yo! You ain't really wanna kill me, right?
+456212	Ay yo!
+456213	In Spanish: 'Ey, I need some help!
+456214	Ay, get him, bro!
+456215	Yo there's a party here but... you ain't invited.
+456216	I'm not playing. Go.
+456217	You scared now huh!
+456218	What the fuck y'all doing here?
+456219	You know what you doing with that?
+456220	A'ight, you got it! Stop!
+456221	Psh, nah, no fuckin' way.
+456222	Yo, you fucking crazy showing up back here!
+456223	We will fuck you up!
+456224	Nah, he crazy.
+456225	Ay, what you doin' this way?
+456226	You don't know who you fucking with, homie!
+456227	What you doing back here?
+456228	Uh huh. Now you know you a bitch.
+456229	You gonna get chopped up fucking around here.
+456230	This pussy's got balls!
+456231	Yo, you fucking with me right now?
+456232	Yeah, that's right... you tell 'em!
+456233	Diablo, coño! Fuck wrong with you?
+456234	Mierda, someone's down!
+456235	These motherfuckers about to get spanked!
+456236	Ay, time to go, bitch! Move!
+456237	In Spanish: Keep fuckin' looking.
+456238	In Spanish: You know who that is?
+456239	Remember, you asked for this.
+456240	Better not see you again or I'll run it back.
+456241	Mami, you shouldn't be here.
+# --- nhom 0x0353107fff0aeead ---
+456242	N.S. de la Noche
+456243	N.S. de la Ética Laxa
+456244	N.S. Lujuriosa
+# --- nhom 0x5d9e90b6d1695111 ---
+456245	Crop Tops
+456246	Upholstery Material
+456247	Swappable cosmetic options.
+456248	Improves cocking speed.
+456249	Material
+456250	Roof Lights
+456251	Stocks, grips, and other plastic parts.
+456252	Patterned Cloth
+456253	Rear Bed
+456254	Pro Builds
+456255	Balaclavas
+456256	Vintage Jewelry
+456257	Manicure
+456258	Polymer Furniture

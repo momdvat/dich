@@ -1,0 +1,359 @@
+# GTA6 VIET HOA | phan final_p0621 | 350 dong | id 401700-402049
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0621_ban_dich.tsv
+# --- nhom 0x0b5df07b9a1412ad ---
+401700	Depends...
+# --- nhom 0x84da1658ac72b077 ---
+401701	Chest Day?
+401702	Shit Your Pants?
+# --- nhom 0x436027e08e06b8e8 ---
+401703	Yo dispatch, lowkey I think we're being tailed right now...
+401704	Hey man... You know about anything weird going on...
+401705	Suspect's covering behind that structure!
+401706	Yeah, go ahead and use that right to remain silent.
+401707	You guys seen anything weird go down?
+401708	Alright, I'll let that slide this time...
+401709	I got zero visual on the suspect.
+401710	Yo... Mind if I ask you some questions in my cruiser?
+401711	Not gonna waste my time on that shit.
+401712	Wow, how will I ever recover?
+401713	Gun down, now!
+401714	Final warning! Last chance to go.
+401715	Standby! Might have a visual...
+401716	Police! I'm not stupid, I know y'all guilty!
+401717	691, furry spotted!
+401718	Stop and turn around now!
+401719	Yo dispatch, scene is cold.
+401720	Lost visual on suspects. 691 searching now.
+401721	Hey, chill, stop, slow down!
+401722	For real. Show some respect.
+401723	Gonna get shocked!
+401724	I'm gonna shoot their tires!
+401725	Bruh, over here!
+401726	Fucking... wow. 691, looking at a major car wreck, it's like a horror movie out here.
+401727	691 on the scene!
+401728	Hey, what's up... Why don't we head over to the station and have a little conversation...
+401729	Okay. You got a problem with cops or something?
+401730	Perp's on a... bicycle?
+401731	Holy shit! Officer fucking hit!
+401732	Stop! You have to do what I say!
+401733	Keep it moving! I got places to be!
+401734	That's a police order! Stop now!
+401735	Everybody out!
+401736	The fuck you think you're messing with?
+401737	Dispatch, that's him! Moving in!
+401738	Dispatch, shots being fired, don't know where from!
+401739	Hey! The fuck are you running?
+401740	Fuck, I lost visual!
+401741	Dispatch, found our stray!
+401742	Get out the vehicle!
+401743	Do not move, stay there! Don't make me work too hard.
+401744	We're ready to use force. You don't want that.
+401745	Hey, suspect's running!
+401746	They got in a car! I repeat, they are in a car now!
+401747	We need to keep this whole area clear, got it?
+401748	Hey! Wait, stop!
+401749	Don't think about using that...
+401750	Final warning! We will take you by force!
+401751	Around the corner!
+401752	Oh man, dispatch, I got a whole-ass other crime scene here.
+401753	Okay, good. Just don't do anything stupid.
+401754	Oh, fuck yeah! Found 'em!
+401755	Behind that wall!
+401756	Unload on him!
+401757	Hands up! Where I can see 'em!
+401758	What's up with the mask, bro?
+401759	Chill out, bro! Don't do that shit.
+401760	I know you're here, asshole! I can smell the shit dripping down your legs!
+401761	Definitely our targets! Going for the arrest!
+401762	There! I can't get to them!
+401763	You're not even worth my time.
+401764	Squeeze 'em. Push up.
+401765	Do not point that gun at me!
+401766	The fuck? They got a shocker!
+401767	Anyone see any of them?
+401768	Stay there, show me your hands, be a good little perp.
+401769	691 reporting a furry vehicle! Send backup immediately!
+401770	Yo! What you doing here?
+401771	The fuck? They're not slowing down!
+401772	Alright, let's keep this respect going.
+401773	Hands up! Keep 'em there!
+401774	Stop being so gentle! Hold 'em!
+401775	Oh my God, fuck! Fuck! Help!
+401776	691, we got several wounded over here!
+401777	There the fuck you are!
+401778	Chill, dude! You wanna get booked for disorderly conduct?
+401779	Please! I-I surrender! Don't shoot!
+401780	Motherfucker! I'm fucking worthless...
+401781	Are you for real? Come on, you're done driving!
+401782	Go. Keep it moving.
+401783	Knock it off, right now.
+401784	I'm gonna count to ten in my head, and if you're not all out here by then, you're fucked!
+401785	Leave! Right fucking now, I'm being so serious.
+401786	Behind that van!
+401787	She's armed with... something!
+401788	He can't hide...
+401789	Hey! Hey! Not again, you fucking asshole!
+401790	Eagle eyes! They can't be far!
+401791	Hey, don't fucking move!
+401792	I told you to shut up!
+401793	God... Fuck! We've been hit!
+401794	691 here, I got eyes on a potential vehicle of interest...
+401795	You see her? She's in cover!
+401796	Set the box, let's go!
+401797	They probably split, right?
+401798	Yeah, okay, well, dispatch says I need to go handle some real crime right now, so...
+401799	What's up, ma'am? You wanna fill me in a little?
+401800	Yo! You need to do what you're told.
+401801	Officer coming through.
+401802	Hey! Hey! Get the fuck down from there!
+401803	Shit! Suspect in vehicle now!
+401804	Got 'em! Suspect approaching!
+401805	Wouldn't look so smug with a few less teeth.
+401806	Keep still! Stop resisting!
+401807	691 confirming ID of suspect! Send more units!
+401808	Behind that pillar!
+401809	That's it, I'm taking you in!
+401810	691, scene is cold. Moving on. Fucking blue balls...
+401811	Hey, out of the vehicle!
+401812	They got on a fucking boat!
+401813	691 requesting backup!
+401814	Wait... Hey... Drop it!
+401815	Come on, bro. Take it outside.
+401816	Fuckin' funny. Let's hear some more in the cruiser.
+401817	Dispatch, got a corpse here!
+401818	Okay, now don't do anything fucky!
+401819	691, I'm looking for our girl...
+401820	I knew I'd find you, asshole!
+401821	Hey, you gotta go! Leave now!
+401822	Last chance for the easy way!
+401823	No more fucking around! Hands where I can see 'em!
+401824	Hey dispatch, 691, it's not them, disregard last.
+401825	Hands! You're under arrest!
+401826	If we don't find 'em, we're fucked!
+401827	Yep! Furry confirmed, moving in! Send backup! I need backup!
+401828	Hey! You need to leave right fucking now!
+401829	Dispatch, I might have eyes on our suspect, get ready...
+401830	Cut that shit out and go. You're lucky I'm so fucking well-adjusted.
+401831	Off limits, sorry.
+401832	I saw them go in there!
+401833	You gotta go. Move.
+401834	You want me to teach you a lesson about disrespecting an officer?
+401835	Hey, where the fuck is backup? I'm gonna fucking die!
+401836	Work with me, or I use the stun gun!
+401837	Yo wait, stop! Not in there!
+401838	Alright turn around and face me!
+401839	Gonna need you to be chill. You're gonna get arrested, but be chill about it, okay?
+401840	I said stop the fucking vehicle!
+401841	You got her, you got her!
+401842	Nah, I don't like that answer. You wanna try again?
+401843	That's the whip, 691 going in!
+401844	691, fucking ready!
+401845	She's gotta be close!
+401846	Shout if you find 'em!
+401847	Hey, you'll regret this!
+401848	Hey, why you tailin' me?
+401849	Comply, or I'll stop you by force!
+401850	Stop or I'll hit you with four thousand volts!
+401851	Hands up! You're gonna cooperate, okay?
+401852	691 on the scene. Ready for anything.
+401853	Gonna put one in their tire!
+401854	Lock in! Eyes open!
+401855	691, I'm here too, I got this.
+401856	Dispatch, 691 requesting air support! Urgent!
+401857	Fuck, they're shooting!
+401858	I'm just gonna take you in. Don't do anything stupid. That's probably not easy for you.
+401859	The pole! Behind the pole!
+401860	I see his pussy ass!
+401861	Time to come out and surrender!
+401862	Hold on... You better have a real problem.
+401863	Hey! You gotta move! Hit the gas!
+401864	Perp's behind the cruiser!
+401865	Fucking... damn! You're going away for a long time!
+401866	Again! Light 'em up!
+401867	Yeah, I don't really give a shit.
+401868	Alright, well, good job complying, now you can leave.
+401869	I got you, affirmative.
+401870	Reveal yourself, you furry freak! Come out with your fucking paws up!
+401871	Dickhead's switching vehicles!
+401872	They blew the fucking doors!
+401873	Stop resisting! Go down!
+401874	Fuck! Dispatch! Suspect's attacking!
+401875	Hey, hey, you can't be here!
+401876	Gonna need you to stop the vehicle.
+401877	We need SWAT here, right fucking now!
+401878	Hey! Delete that, and clear out.
+401879	Let's set the box! Keep 'em in!
+401880	If you even move a pinky I'm shooting!
+401881	Stop! I will literally shoot you!
+401882	Ay! Ay! Stop! The fuck are you doing?
+401883	Surround the building! Cover those exits!
+401884	Behind the fence!
+401885	Good! Let's keep this vibe.
+401886	They testing us?
+401887	Suspect ditched the vehicle! They're on foot again!
+401888	What the fuck? I'm a cop, idiot!
+401889	Come down here!
+401890	Hey dispatch, give me the description of that vehicle again...
+401891	Police! Stay calm!
+401892	Hey! I told you not to be here!
+401893	Ma'am, we're gonna need you to clear out.
+401894	You stop if I tell you to stop!
+401895	~sl:0:0.78~Fuck!~sl:0.37:2.71~691 calling it. They're gone.~sl:0.68:0.93~Shit!~sl:0.28~I'm gonna be all pent up now.
+401896	Respect my order!
+401897	Hands up! Step away from the body!
+401898	Hey! Fucking... gotcha!
+401899	I'm searching. No sign yet...
+401900	Paws up!
+401901	Behind the counter!
+401902	Hands! Show me your fucking hands!
+401903	Alright, suspect's coming out!
+401904	Motherfucker! Dispatch, I got no visual. Searching now.
+401905	I'm just gonna go, real slowly, cool?
+401906	Hey! No. Not in there.
+401907	I know you didn't say what I thought you said. You wanna try again?
+401908	I'm trying to work here.
+401909	Watch the gun! They're carrying!
+401910	That's our fucker! 691 moving in!
+401911	Anyone got sight of her?
+401912	Hey, you know anything about this?
+401913	Don't be an idiot, put that away.
+401914	Shit's going down, send immediate backup!
+401915	Asshole is in cover!
+401916	Damn it! They got on the train!
+401917	Fuck you! I am the law!
+401918	I'm giving you a final warning. Go!
+401919	691, here and looking for him!
+401920	I told you, fucking move already!
+401921	This thing is fucked, we're fucking screwed here!
+401922	691 need backup now!
+401923	You gotta go! You can't be there!
+401924	Cover all exits!
+401925	Yo, get out of here!
+401926	Weapon down! Last chance!
+401927	Keep him right there!
+401928	Nowhere to go! Come on out!
+401929	Too close, back away!
+401930	No fucking way we lost 'em already!
+401931	Any of them could be anywhere.
+401932	Hands! Watch his hands!
+401933	Yeah, keep showing some respect and I might not hit you with the stun gun.
+401934	You're about to feel the stun gun!
+401935	God fucking damn it! Hey, dispatch, they stole the truck!
+401936	Put away your gun, stop trying to intimidate me.
+401937	In cover! Behind the bus!
+401938	Move along, bro.
+401939	The dumpster! Behind the dumpster!
+401940	Drop the gun! I won't ask again!
+401941	Suspect's below us!
+401942	Hey! Stop! Stop, idiot! You need to get back!
+401943	Dispatch, I lost visual, but I'll find 'em.
+401944	They're just asking for it out here...
+401945	Someone's injured here, send fire rescue ASAP!
+401946	691, I got a minor car accident, nothing too serious.
+401947	Off the scooter right now!
+401948	The fuck? You hear that?
+401949	Confirmed! It's them! Taking them down!
+401950	They're hiding behind that building!
+401951	Wait, I think I see something...
+401952	Approach right now before we have to come get you!
+401953	Shut up! I've heard enough!
+401954	Trying to hide in the bushes!
+401955	Ah, not a match. I'll keep an eye out.
+401956	They're behind that truck!
+401957	Back it up! Find another route!
+401958	I see those fuckers!
+401959	Suspect's shooting!
+401960	Stop, stop that now!
+401961	Again? Come here!
+401962	Yeah? There a problem?
+401963	Back up, bud.
+401964	This is fucking stupid! 691, I got nothing.
+401965	Shooting!
+401966	Hit the brakes! Stop that vehicle!
+401967	691, suspect is fleeing on foot!
+401968	Ah shit, I can't... Shit! Somebody help me!
+401969	Do not resist. Hands where I can see 'em.
+401970	Hey. For real you gotta stop doing that.
+401971	Cool, you can shut up now.
+401972	691, possibly just spotted a furry! Stand by!
+401973	Dispatch, I think I'm staring right at the perp!
+401974	I can see 'em!
+401975	Attempted robbery, look alive!
+401976	Yep, dispatch, that's her! Going for it!
+401977	I got no time for bullshit.
+401978	Go! Go now!
+401979	691, I-I'm looking at a fucking ton of dead bodies over here!
+401980	691, calling in someone doing weird shit, could be the suspect or just a freak...
+401981	Listen, I'm gonna let this one slide, but I'm gonna remember you, alright?
+401982	You're really starting to push it, bud.
+401983	You heard 'em. Go!
+401984	Step off the bike!
+401985	I don't see 'em, I got nothing here.
+401986	Alright. That's enough, get out!
+401987	Fucking go already!
+401988	When I ask, you answer. That's how this works.
+401989	Dispatch, additional wounded here. They don't look so good.
+401990	Oh, you are so fucked when my boys arrive.
+401991	691 inbound.
+401992	Dispatch, we lost 'em. 691 moving to search.
+401993	Yo, I need some backup here!
+401994	Bro, I'm done fucking telling you, move!
+401995	691 in position!
+401996	Fuck this! They're gone! 691 calling it quits. Why do I always get the hard ones...
+401997	Don't move, you're a suspect!
+401998	You wanna get cuffed? Get the fuck outta here.
+401999	Freeze! Don't fucking move!
+402000	Police! You will approach us with your hands up!
+402001	Look! There!
+# --- nhom 0x14c6b910a4897c53 ---
+402002	Advanced Jammer
+402003	Small Saltwater Lure
+402004	Large Saltwater Lure
+402005	Bolt Cutters
+402006	Plate Changer
+402007	Tracker Jammer
+402008	Cut-Off Tool
+402009	Candy Cane Lure
+402010	Lockpick
+402011	Medium Saltwater Lure
+402012	Prybar
+402013	Key Cloner
+402014	Relay Box
+402015	Cable Tie
+402016	Slim Jim
+402017	Screwdriver
+402018	Police Scanner
+402019	Medium Freshwater Lure
+402020	Flash Drive
+402021	Snap Gun
+402022	Small Freshwater Lure
+# --- nhom 0xa289554e353c88ac ---
+402023	WAiNK Landmarks
+402024	WAiNK Sculptures
+402025	Underwater Curiosities
+402026	WAiNK Curiosities
+402027	No Flusher Tags
+402028	Underwater Discoveries
+# --- nhom 0xfd97ec7a4c0aa07d ---
+402029	Okay... deaf, dumb, and mute, motherfucker.
+402030	Get fucked, ho!
+402031	Nuh uh, perv. My pup and I have a monogamous dynamic, okay?
+402032	Oh sweetie no, what do you think you're doing up in here?
+402033	Not now, I'm pressed.
+402034	Ow! Okay, okay shit!
+402035	Okay, Trade! Yes sir, Mr. Big Boy.
+402036	Cops are coming... do with that shit what you will.
+402037	Hey, you leave me be. Leave it how it is.
+402038	Go on! Get your whore self out of here!
+402039	Everyone's saying it.
+402040	Shit, please... I didn't do nothing.
+402041	I mean it! No death drops today!
+402042	Excuse you! I know you can hear me!
+402043	Fuck it! I ain't losing my condo lease over this fool.
+402044	Go, bitch! Go on back from where you came from!
+402045	Baby, you are out your damned mind.
+402046	Can you send an officer or six over here? Thanks, baby.
+402047	Yeah okay... I'm done. D-O-N-E, bitch.
+402048	Sure yes, I'm obliging.
+402049	Damn, is my ass fixing to be late again? C'mon.

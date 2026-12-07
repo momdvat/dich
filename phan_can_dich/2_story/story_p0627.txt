@@ -1,0 +1,296 @@
+# GTA6 VIET HOA | phan story_p0627 | 290 dong | id 198069-198358
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 290 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0627_ban_dich.tsv
+# --- nhom 0xbc866e2874430432 ---
+198069	Mrs. Walker, how's the Tempesta? It looks good on you.
+198070	Ah, Mrs. Walker... that vehicle is certainly a choice...
+198071	It's a cool car. Thanks.
+198072	~sl:0:4.02~Wow. Was there a... hurricane I missed?~sl:0~Don't worry, there's gonna be a repair surcharge, that's all.
+198073	Yeah, looks good.
+198074	~sl:0:2.15~And by the way, if you're not feeling these,~sl:0.12~there's a way bigger selection of vehicles over at the Stockyard location.
+198075	Mr. Walker. We'll take this off your hands.
+198076	Wow, okay. That car is... wow. I mean, there's gonna be a surcharge, okay?
+198077	Someone's looking for their tip, what's up?
+198078	Okay, don't do anything I wouldn't do.
+198079	It's a great car.
+198080	Mr. and Mrs. Walker, let me know if you need a car today.
+198081	So look, I'll be real quick, these cars right over here?
+198082	Really? Can you... not do that? These cars are really expensive.
+198083	Nice car. Thanks.
+198084	You got a problem with my car, douchebag?
+198085	~sl:0:3.06~Wow, okay. This thing needs a little love, huh?~sl:0~There's gonna be a small surcharge, that's all.
+198086	We'll get this squared away for you, sir.
+198087	Ooh, took a few knocks, huh? No big deal. Just a small surcharge.
+198088	Wow. Was there a... hurricane I missed? Don't worry, we have insurance.
+198089	It's nice, right?
+198090	Yeah. Hell of a car.
+198091	Please. We try to keep these cars in peak condition.
+198092	We just detailed that one.
+198093	~sl:0:3.27~If you're thinking about going to NINE1NINE, take the Cheetah. Trust me.~sl:0~It's like a bare minimum there.
+198094	Is that right? Okay, thanks Ceecee.
+198095	Mrs. Walker, Mr Walker, how you doing? Just to say, if you need a car today, these are our rentals.
+198096	Hey, VC drivers, man.
+198097	Oh, the car you rented, don't forget to remove your... goods... from the trunk next time.
+198098	Yeah. Quite a car.
+198099	Hell of a car.
+198100	You're not wrong, Mrs. Walker. All part of the service though.
+198101	Hey, Mr. Walker, Mrs Walker, good to see you both. Just to say, if you need a car, these are our rentals.
+198102	Damn okay, good to know.
+198103	The Italians know how to make a car, right? Looks best right here in VC, though.
+198104	~sl:0:0.68~Do you have a moment?~sl:0.31~I just wanted to show you some of the hotel's car rental options.
+198105	You ever have anyone just steal one?
+198106	Thanks, Ceecee, it's great.
+198107	Yeah, man. It's nice.
+198108	Um, could you not, please?
+198109	~sl:0:1.53~Ah, Mr. Walker?~sl:0.37:2.68~Ceecee. I'm the hotel's valet supervisor.~sl:0.37~I was told to keep an eye out for you.
+198110	Okay, Ceecee. What am I gonna take?
+198111	We've had people try.
+198112	Oof, Mr. Walker! Nice ride.
+198113	Yep. It's nice.
+198114	Mr. Walker, how's the Tempesta? Nice car, huh?
+198115	Thank goodness...
+198116	Tough decision, right?
+198117	Yo, Mr. Walker. Let me know if that Cheetah isn't treating you right.
+198118	Oof. Noted.
+198119	Mr. Walker, you need a car today?
+198120	Mrs. Walker, if you wanna switch up on that Cheetah, let me know.
+198121	It was the other guy. I swear.
+198122	Not bad. For a rental.
+198123	I don't think the cops are still looking for it.
+198124	Start buffing, bro.
+198125	Ooh, took a few knocks, huh? No big deal. Insurance'll cover it.
+198126	I can see you in that.
+198127	You feeling it?
+198128	Alright, well if something new comes in you'll be the first to know.
+198129	Mr. Walker, you're too good for that car, bro. You should try one of our rentals. Seriously.
+198130	You can take care of the body in the trunk, right?
+198131	Mrs. Walker, I'm glad you're having fun, but I have to remind you not to drive while under the influence.
+198132	Oh God, not again!
+198133	Oh, I found an extra passenger in the trunk of that car? Just FYI, that kind of cleaning isn't really in my job description...
+198134	That's true, Mrs. Walker.
+198135	I don't think I left any drugs in there...
+198136	Perfect, hope you had good time.
+198137	I don't know. I've driven better.
+198138	That it does, Mr. Walker.
+198139	It's a good car. Thanks.
+198140	Mrs. Walker. Tempesta's good? If not let me know and we can switch things up.
+198141	Mrs. Walker, you need a car today?
+198142	Okay, good one.
+198143	Yeah, so now I've tried it out, it's not for me.
+198144	Take that Tempesta down Vice Beach and just watch the heads turn, seriously.
+198145	Just trying to get you settled in, sir. So, these cars right over here?
+198146	Mrs. Walker, I hope the Cheetah's been good to you.
+198147	Mr. Walker, it's a nice car, but if you ever want to take out something that'll really turn heads, just let me know.
+198148	You get something worth driving, let me know.
+198149	Great getaway car.
+198150	Yeah, that's on me...
+198151	Hey, at least I don't look like a tourist.
+198152	Ehh. It's just a scratch.
+198153	It's alright. I guess.
+198154	You know, the Tempesta has four-wheel drive. Accelerates like a beast.
+198155	Mr. Walker, what an... interesting choice of vehicle.
+198156	Took a few bumps out there huh? No worries. We got insurance for that.
+198157	That it is, Mr. Walker.
+198158	Yeah, you can hardly see where I did the hit and run.
+198159	Let us handle that for you, Mrs. Walker.
+198160	Oh, actually this isn't the rental service. It's over here.
+198161	Damn, tell me how you really feel.
+198162	Mr. Walker, how you doing today? Don't forget, if you need a car, these are our rentals.
+198163	Oh, sorry. We have a strict “no renting to active fugitives” policy.
+198164	Took a few bumps out there, huh? No worries. Just a small surcharge.
+198165	Whoa, please. Hey, that's not needed here.
+198166	Mrs. Walker, how you doing today? Just to say, if you need a car anytime, these are our rentals.
+198167	~sl:0.69:4.1~That's tough! The Tempesta's a great choice, but a lady like you, Mrs. Walker?~sl:0~In the Cheetah? Gotta be it for me.
+198168	Don't worry, Mr. Walker. We'll take care of this for you.
+198169	Now that's a car.
+198170	Hey, it has character.
+198171	~sl:0:2.71~Hey, Mr. Walker, good to see you, sir.~sl:0.35:1.92~Just to say, if you need a car today,~sl:0.04~these are our rentals right here.
+198172	Alright, Ceecee, which one do you think I should take?
+198173	Ay, Mr. Walker, how you doing? You enjoy that car?
+198174	~sl:0:1.53~Ah, Mrs. Walker?~sl:0.37:2.68~Ceecee. I'm the hotel's valet supervisor.~sl:0.37~I was told to keep an eye out for you.
+198175	Mr. Walker, I'm obliged to advise you not to drive when you've had this much to drink.
+198176	Mrs. Walker, good to see you, ma'am. Hey, if you need a car today, these are our rentals right here.
+198177	Mr. Walker, how's that Cheetah? Treating you well, I hope.
+# --- nhom 0x71531e02a7bcd7af ---
+198178	Uh, o-okay, cool, cool.
+198179	Last chance, dude! You really want ops up in here?
+198180	I'm-I'm warning you, dude, I will go fuckin' crazy mode on you!
+198181	Yeah I got you.
+198182	Pause bro, stop this weird shit!
+198183	Deadass please do not ever come back...
+198184	Bitch ass punk...
+198185	Nah, if you guys are trying to fuck around, you better take it somewhere else!
+198186	Oh fuck! No, no, no, no, no, please!
+198187	Ow... W-what the fucking shit?
+198188	Nah, nah, nah, nah, nah, nah, nah, nah, nah.
+198189	~sl:0:0.83~Wait...~sl:1.13~I swear I know you from somewhere.
+198190	Oh, I do not vibe with this at all...
+198191	Maximum security for this maniac.
+198192	Yeah, you heard my bro, respect the vibe.
+198193	Yo! I see you! I knew I wasn't crazy!
+198194	So... Are you gonna invite me to join your gang, or nah?
+198195	Hold this L bitch.
+198196	~sl:0:1.49~Sorry man, I need money.~sl:0.27:1.37~Usually I'd let it slide,~sl:0~but if I give away anymore freebies they'll can my ass.
+198197	Oh hell nah, fuck that noise completely...
+198198	Suck my ass, idiot!
+198199	That's it, I'm quitting again...
+198200	Get outta there weirdo!
+198201	~sl:1.57~The fuck is happening?
+198202	Fuck you, fucker!
+198203	Yo, I'm serious, you're freakin' me out!
+198204	Like, I don't even give a shit.
+198205	Bro, here. I'm trying my best for real.
+198206	Whoa, this is VIP. Employees only.
+198207	Leave my ass alone!
+198208	~sl:0:2.75~Agh, wait, what the shit?~sl:0.06~I'm... I'm being terrorism'd!
+198209	I- I surrender. I'll do whatever you want!
+198210	Nah, fuck that, fuck those vibes.
+198211	For real, what is wrong with your crazy ass?
+198212	E-excuse me, but, nah. Alright?
+198213	Awesome. Thanks for that, so cool, now get the fuck outta here.
+198214	Heyo! Come out of there! I do not have the energy to beat ass today!
+198215	No bro, I can't do that shit!
+198216	Yes, yeah, yup, anything you say.
+198217	Please please please please! I'll do anything you want!
+198218	Shit. Yeah uh, anyway.
+198219	Dude, cut that shit out!
+198220	Oh hell no, please not again!
+198221	~sl:0:0.74~Take it all.~sl:0.08:0.96~Self-checkout.~sl:0.49~I'm on break.
+198222	One sec bro, little swamped right now.
+198223	~sl:0:0.78~I'll open it...~sl:0.93~Ka-ching.
+198224	~sl:0:1.57~Yo, bro, get down!~sl:0.27~Do a backflip!
+198225	Uh-uh, nah, you don't pass the vibe check, try somewhere else.
+198226	Fuck, fuck, fuck. It's okay. Just need to lock in.
+198227	Ah, shit, sorry dog.
+198228	911, ever heard of it? Don't make me get the freakin' pigs involved.
+198229	~sl:0:2.05~Oh God, shit, oh no!~sl:1.27:1.79~I can see the light...~sl:0.2:1.64~I can hear the horns...~sl:0.08:3.82~Lowkey a fire anthem! I don't hate these vibes...~sl:0.12:2.18~Need a couple 808s...~sl:0.16~Maybe some synths...
+198230	What's your freakin' problem?
+198231	Ugh! I can't with this shit anymore!
+198232	You're welcome, officers. Peace!
+198233	~sl:0:1.21~Someone help!~sl:0.2:1.59~I need mouth to mouth!~sl:0.27:1.99~Preferably from an eight plus.~sl:0.12~If you can't find a ten, a nine will work completely fine!
+198234	Yo, the fuck? What are you doing?
+198235	Yes, duh, you got it!
+198236	Agh fuck! Loud! Too loud!
+198237	That's everything, that's my year's salary.
+198238	~sl:0:0.7~Shit...~sl:0.23~Fuck...
+198239	Move it or lose it bozo.
+198240	Ow! W-what? Shit!
+198241	Dude, I'm leaving, alright? Cool...
+198242	Oh fuck, fuck, okay shit...
+198243	Hey, get your head out your foreskin!
+198244	Thank you, God... Or the simulation... Or the aliens that control people's brains...
+198245	Ugh, yo, you shouldn't be back there?
+198246	~sl:0:1.33~Fuck, I hate cardio.~sl:1.13~The fuck do you even want?
+198247	Yo! What's up, huh?
+198248	Hey hey, chill or I'm gonna have to call the cops.
+198249	~sl:1.25:1.03~Man...~sl:1.1:0.76~Fuck it...
+198250	Oh my God what!
+198251	Here you go boss.
+198252	Leave me alone...
+198253	~sl:0:3.02~No, too close, bro, your breath smells like balls...~sl:0.87~Wait no, that's me.
+198254	Bitch ass virgin!
+198255	Yo? H-hello? Police? Can you come here please? I'm scared, highkey...
+198256	Oh, I'm hit, I'm hit! Man down!
+198257	You gotta get out of here, bruh.
+198258	Leave me be, you're doing too much!
+198259	Bruh, okay...
+198260	~sl:0:1.1~You could go in the back.~sl:0.32~A lot of good shit in there that you could just take for free.
+198261	Please don't kill me, I have so much potential...
+198262	P-p-please don't make me fucking do this!
+198263	Whoa! Put that thing away before you hurt someone.
+198264	~sl:0:1.24~You took everything...~sl:0.13:2.02~Even the piss right out of my dick.~sl:0.45~You want my wet pants too or something?
+198265	Fucky, fuck, fuck, fuck, fuck, fuck.
+198266	Fuck you, you fucking fucko fuckass!
+198267	Ah cash only, babe, we old school. ATM's over there.
+198268	Agh! Shit. I'm sorry!
+198269	Yo! Hey, c-calling for some back up!
+198270	I will call the frickin' cops!
+198271	~sl:0.83:1.52~I don't really give a shit...~sl:0.59~So... just come and get me when you're ready.
+198272	I don't freakin' know...
+198273	~sl:1.11~Bulletproof, fuckeroo!
+198274	~sl:0:3.29~Hello? Police? Yeah I got a code... Yellow?~sl:0.08:1.47~A guy broke in and won't leave...~sl:0.5~No one teach you code yellow?
+198275	~sl:0:0.99~Okay...~sl:0.6:1.63~I got nothing else to offer...~sl:0.85~Unless you're tryin' to smoke a fatty out back?
+198276	Nice try, dingus, give it your best shot.
+198277	Buh-bye.
+198278	I'm like ninety-nine percent sure you cannot be here.
+198279	Uh-uh, uh-uh, not again with your fucked up aura.
+198280	Fuck it, I'm outtie...
+198281	Yo! You're being a freak in the streets!
+198282	~sl:0:1.51~Ugh...~sl:0.33~Mommy?
+198283	~sl:0:2.32~Hello? Police? I'm being robbed...~sl:0.34~Yeah, right now!
+198284	Normal ass boring fuckhead...
+198285	Take anything, take my phone, just don't shoot!
+198286	Sorry dog, not interested.
+198287	Woah woah woah! The fuck?
+198288	Please, I-I'm begging you!
+198289	~sl:1.44~Oh fuck! You're so strong, dog!
+198290	Hey! Hey! For real! I'm gonna... I'm 'bout to buzz the fuzz!
+198291	Shit, I loaned myself everything in the register yesterday.
+198292	Thanks, holmes, enjoy yourself.
+198293	Please no more, you win, I surrender...
+# --- nhom 0x353280173a68ad81 ---
+198294	I'm not fuckin' around. This is the wrong way.
+198295	Que pasa?
+198296	Let's go, we are hungry!
+198297	This guy and his guns! Will you put that away?
+198298	Jay... what is up, bro?
+198299	Dumb...
+198300	Yo! Everything good?
+198301	Yeah, make the tubby guy walk. It's cool.
+198302	Shit, thanks!
+198303	~sl:0:2.61~We gotta be careful the next time we go fishin', bro.~sl:0:4.13~Government's been using these new high-tech fish drones to spy on us.~sl:0~Went down a whole rabbit hole about it.
+198304	God, I hate how hot you are. You make every haircut look so fuckin' cool.
+198305	That's right! We drive how we want!
+198306	Yello?
+198307	Bro, I am in the zone!
+198308	Oh shit. Someone start recording!
+198309	What the fuck? I know where you live!
+198310	Whoa, hey... what the fuck?
+198311	Okay. Things are lookin' up...
+198312	'Ey, you forget how to drive? Just put your foot on the gas...
+198313	Wow, you guys really leanin' into that Key Lento look, huh? You rob some tourists?
+198314	Hey! Right here!
+198315	Douche...
+198316	You can handle this one.
+198317	Man, these waters will fuck up your back.
+198318	~sl:0:2.5~You guys are gonna have to carry me outta here, man!~sl:0.25~If you think I'm heavy now wait 'til I get a few more drinks in me.
+198319	Bro, I don't think this is the way we wanna go.
+198320	Okay, dude. Don't be mad at me 'cause you're not getting any.
+198321	~sl:0:1.64~So, what's Shirley got you doin'?~sl:0.17:2.68~It's not turning into pool boy, porno stuff, right?~sl:0.12~You better be careful, Jay. She's got it out for you, bro.
+198322	Damn, you been hittin' the gym? Any new PRs? Bet you could bench Jay's bony little ass.
+198323	Jeez. Been drinking that Leonida water, I bet. Fuckin' A, man.
+198324	Nuh-uh, don't fall for their government psyop bullshit.
+198325	Fuckin' ads, man...
+198326	Oh, shit. Don't tell me the chemtrails got to you...
+198327	Dude, you're gonna get us fucking arrested before we can get this weed.
+198328	Hell yeah! Fuck the road rules!
+198329	Hey, you mind just... y'know, just backin' up a little?
+198330	Wait... the hell's goin' on?
+198331	Alright. Alright! Just- let's get home, okay?
+198332	Hell yeah, Lucia!
+198333	Yeah, anyway...
+198334	Why are we going so slow? I'm not gonna puke, dude. I'm not...
+198335	We are not drunk! Scout's honor!
+198336	You know shrinkflation is happening on clothes now too, right? I can't even fit in an extra-large anymore.
+198337	Okay... can we get the hell outta here, please?
+198338	Well shit. You guys are a sight for my fat fuckin' eyes! Jeez,where the hell have you been?
+198339	Hey! Reel it the fuck in!
+198340	Yeah, freakin'... take it easy for now.
+198341	Hey... what's up, baby boy?
+198342	Yeah, no, have a snack. I don't need you gettin' hangry at me.
+198343	Dude, we are ready to eat. Let's get back to my pad.
+198344	Okay! Okay- shit! We gotta get off this thing!
+198345	I'll let you deal with this.
+198346	You tryin' to sink us?
+198347	'Ey, c'mon. We got other shit to worry about.
+198348	'Kay just dock it over there.
+198349	Stop... fuckin' around! Get off me!
+198350	Ugh, why are we stoppin' here? This isn't the spot.
+198351	Oh shit, yeah, this isn't the way, bro.
+198352	What're you a student driver? Jeez.
+198353	Fuck... Fuck, we don't even have life vests!
+198354	Pulled you into my orbit...
+198355	Hey, you're gonna waste my freakin' minutes.
+198356	Whoa, whoa, whoa, hey, what the fuck, man?
+198357	Nice outfit. What'd you... raid Nifty Threads?
+198358	Stop tryin' to get close to me, bro.

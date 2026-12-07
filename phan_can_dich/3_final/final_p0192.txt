@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan final_p0192 | 350 dong | id 267311-267660
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0192_ban_dich.tsv
+# --- nhom 0x09c037b5142ee932 ---
+267311	Dispatch, I'm gonna have to PIT them, can I do that?
+267312	Backup! We need backup!
+267313	Visual!
+267314	Gonna need some back up, stat!
+267315	East! Going east!
+267316	214, be advised, the subject has a motorcycle.
+267317	Oh fuck, oh fuck, he has a weapon!
+267318	276, armed suspect. Calling for backup.
+267319	Shots fired! I'm getting fucking shot at here!
+267320	569, subject is on a PWC.
+267321	Dispatch, I've got them.
+267322	Ugh. So anyway, if you need me to pick up any of your hours, let me know.
+267323	214, subject refusing to cooperate. I need extra hands here.
+267324	You think this is funny, huh?
+267325	Dispatch, all units to the north side.
+267326	Shit, get behind me!
+267327	Why you gotta make this shit hard, huh? You're under arrest.
+267328	She got hit!
+267329	569, subject is running!
+267330	Yeah, yeah, yeah, I've heard it all before.
+267331	Subject's reloading!
+267332	Dispatch, I lost visual, but they can't be far...
+267333	Either you leave right now, or I put you on the ground and then make you leave! What's it gonna be?
+267334	There's nothing you could say that I wanna hear.
+267335	569, Caucasian male, mid-twenties.
+267336	569, I have a dead body at the scene.
+267337	Dispatch be advised, got someone won't cooperate here.
+267338	Shit, they just dove out of the vehicle!
+267339	Heel!
+267340	569, subject is in a helicopter.
+267341	Need backup over here, please
+267342	Keep them up!
+267343	Uh dispatch? I think I've got a robbery in progress here...
+267344	Drop it, drop it now!
+267345	Dispatch, the subject is fleeing on a bicycle.
+267346	I'm talking to you, buddy.
+267347	Suspected fleeing on foot, northbound!
+267348	Don't move! You hear me?
+267349	Dispatch, requesting fire rescue.
+267350	Eyes open, people! Let's sweep!
+267351	Okay that's it, I'm taking you in!
+267352	Might have something, standby...
+267353	Fuck! Gun! We have armed suspects!
+267354	I really recommend you do not piss us off.
+267355	Stand still! Do not move!
+267356	569, affirmative.
+267357	Hey, drop it. Drop it!
+267358	569, there's heavy fire here!
+267359	Okay, good. Just stay calm, don't try to get smart, alright? Too late for that...
+267360	Listen ma'am, this vehicle's gotta move.
+267361	Show me those fucking hands!
+267362	569, forget that backup, I got this...
+267363	Shit, shit! Dispatch! They got the truck!
+267364	214, let's get fire-rescue in.
+267365	Fuck, stop! I'll shoot!
+267366	Alright, you're under arrest for trespassing. Happy?
+267367	214, we have an open door here. Looks forced maybe.
+267368	Okay, I've had enough of this. You're all under arrest.
+267369	Fine, have it your way. You're under arrest.
+267370	Drop it on the fucking ground!
+267371	I said, stop the vehicle.
+267372	I said, show me your hands!
+267373	214, got a civilian here, looks injured.
+267374	214, subject has stolen a police vehicle.
+267375	Dispatch, why is no one coming goddammit?
+267376	Stay safe...
+267377	569, be advised, we have a restrained civilian at the scene.
+267378	Yeah, yeah, real nice....
+267379	Dispatch, the subject has taken a new vehicle.
+267380	I think I gotta shoot at their tires, do I have permission for that?
+267381	Stop! Don't make this this worse for yourself!
+267382	So, we just got a call about you. You done harassing people?
+267383	Take cover before you get shot!
+267384	214, subject is on a motorcycle.
+267385	Step out of the vehicle. Now.
+267386	Suspect is getting out! Watch them!
+267387	You heard them. Move it.
+267388	Down there! Suspect's down there!
+267389	Keep your hands where I can see them, understand? No sudden moves.
+267390	569, can we get support down here?
+267391	276, I can't see them. Gonna search the area.
+267392	fuck it... Repositioning!
+267393	214, I'm here. Eyes on subject.
+267394	Here. Here!
+267395	Dispatch, I fucking lost them.
+267396	Dispatch, I have the subject in custody.
+267397	Stay ready! Stay on the gun!
+267398	Dispatch, can we get some backup out here?
+267399	Alright, what the hell is this?
+267400	You don't have a lot of options here! Surrendering now is the best chance you got!
+267401	Affirmative, that's our suspect, moving in.
+267402	Okay, you're done! Out, now!
+267403	214, one civilian at the scene, appears to be restrained.
+267404	Looks clear.
+267405	You still here for a reason?
+267406	Thank you much!
+267407	Dispatch, they're running!
+267408	Alright, I need this vehicle gone.
+267409	Dispatch, subjects have fled. Dammit...
+267410	Dispatch, subject is unwilling to cooperate. Please send assistance.
+267411	569, I have a 10-29 going down.
+267412	He's got cover!
+267413	I am watching you.
+267414	Fuck, okay I got you!
+267415	Oh shit, you! Stay right there, don't even think about running!
+267416	569, subject is Hispanic, female, average build.
+267417	Hands! Keep those hands where I can see!
+267418	Come out with your hands up!
+267419	Dispatch, subjects have fled.
+267420	Dispatch, I'll be out shortly.
+267421	Okay...whatever. Have a nice day...
+267422	Think I hit 'em!
+267423	214, I'm at the location.
+267424	214, subject fleeing!
+267425	Shit. SHIT. Fuck!
+267426	Fucking... Shots fired! Repeat shots fired!
+267427	276, requesting backup. Suspect is armed.
+267428	She's taken a hit!
+267429	I need some help over here! I'm fucking pinned!
+267430	All officers, eyes up! Suspect's got a rifle.
+267431	You need to put that weapon down.
+267432	214, we have an injured civilian.
+267433	If you know anything about what happened, now's the time to say so.
+267434	Stop! Stop or I'll shoot!
+267435	You're gonna get tased!
+267436	214, subject has a PWC.
+267437	276, requesting NOOSE!
+267438	Hey, what do you think you're, you know what, that's it! I'm bringing you in!
+267439	Are you fucking deaf? D-drop the knife!
+267440	Dispatch, suspect is now northbound
+267441	Do what we fucking tell you! Hands! Now! Now!
+267442	Got a call. You aware you're trespassing?
+267443	Fine. Stay outta trouble.
+267444	Stay back please, this is a crime scene.
+267445	Dispatch, Dispatch, we're under heavy fire!
+267446	Dispatch, fuck! Officer hit!
+267447	Stop the goddamn vehicle!
+267448	569, That's affirmative.
+267449	Keep 'em in sight!
+267450	276, be advised, suspect has an automatic weapon.
+267451	276, can we get backup over here? Suspect is armed.
+267452	Turn it off! Get out!
+267453	276, some uncooperative behavior at the scene.
+267454	Yeah, not sure...
+267455	Dispatch, suspect running west!
+267456	214, Got a Caucasian male, medium build.
+267457	Dispatch, subject's running. I'm going after them!
+267458	569, we need backup!
+267459	Ah shit, we've lost them, dispatch. Fuck...
+267460	Hands up! I said, hands up!
+267461	You. Let's talk.
+267462	Dispatch, they're gone. I'll try get a visual.
+267463	I am not playing with you, fucking stop!
+267464	Hey! Hey! He's got a gun!
+267465	Alright! You keep doin' what I tell you, you understand? I'm in control!
+# --- nhom 0xeb9202de161422e7 ---
+267466	Slide for me, lil mama.
+267467	Foes up.
+267468	Look at you, buddy.
+267469	In Creole: You forgot where you was? Leave me alone.
+267470	Already...
+267471	Slide yo' ass somewhere.
+267472	You can walk away now and still have a blessed day.
+267473	You here for the graffiti, lil bruh?
+267474	You just visiting?
+267475	'Ey, they pulling up on ya.
+267476	And don't take no pictures...
+267477	Ain't no running now.
+267478	Let me know somethin'.
+267479	You getting ideas?
+267480	You thought it was sweet?
+267481	You waiting on a ride or somethin'?
+267482	Hurry up, I gotta pick up my son.
+267483	You showing buddy around?
+267484	Shit, you read my mind.
+267485	Nah, my palm's itching.
+267486	I know you ain't back.
+267487	In Creole: He can't be serious.
+267488	Oh? You want a cup of sugar? Since we neighbors now.
+267489	What's understood don't gotta be said, dog.
+267490	'Ey, where my partner them?
+267491	'Ey, everybody get along.
+267492	You better know how to fix that.
+267493	It's not so bad being square.
+267494	Tighten up! Don't let 'em hit a lick.
+267495	Shit, you don't gotta tell me!
+267496	I don't have cash.
+267497	In Creole: Where did dude go?
+267498	We goin' see...
+267499	Nah, nah.
+267500	Keep it pushing...
+267501	In Creole: Little buddy got wheels. Too fast.
+267502	Sashay while ya can...
+267503	Studio's closed.
+267504	Nah, you gotta show me.
+267505	In Creole: See you later.
+267506	You a lil different, huh?
+267507	Lil shawty doin' the walk of shame.
+267508	Shit, y'all look comfortable here.
+267509	This house? Really?
+267510	'Ey, what they got going on?
+267511	Stand on that.
+267512	'Ey. Wrong way.
+267513	You got heart, shawty, I give you that.
+267514	Think you allowed to park here?
+267515	Make good choices.
+267516	'Ey, stay out shawty's business, man.
+267517	You here for an open house or somethin'?
+267518	We running this bitch again. You think I'm scared of a loss?
+267519	Shit, I guess you stay here now.
+267520	Nah, this must be mistaken identity.
+267521	In Creole: You're doing too much.
+267522	You see a free lick? Shit, I see a free lick too.
+267523	Shit, let me know somethin'.
+267524	See what you find!
+267525	In Creole: Oh well.
+267526	In Creole: Where did baby go?
+267527	You a lil smaller than I'm used to but we can make it work.
+267528	Ay, you good, right?
+267529	What I look trippin' off you?
+267530	I know a nigga owe me money not out here in some deadstock Erises.
+267531	Shit played as fuck.
+267532	You think you doin' something?
+267533	You goin' follow me to somewhere you can't go.
+267534	'Ey, let her know what's up.
+267535	You scratch the serial number off that?
+267536	In Creole: Look at that! You got business here?
+267537	In Creole: Your friend's here.
+267538	You outside for real?
+267539	What I look like doin' some shit like that?
+267540	'Ey, he outside for real.
+267541	In Creole: Very good.
+267542	Some niggas just wanna dig a hole.
+267543	You hit like my son.
+267544	In Creole: The girl's back!
+267545	In Creole: What are you doing?
+267546	Somebody like me coulda kept you safe.
+267547	Beep beep, out of the whip.
+267548	It ain't even like that.
+267549	I'm 'posed to sit here and build with you?
+267550	In Creole: Oh man!
+267551	Your shoes untied or somethin'?
+267552	Is this where you wanna be?
+267553	You need a tour guide, lil mama?
+267554	'Ey, I'm sizing one.
+267555	Play this bitch cool.
+267556	This ain't Conch King.
+267557	You recognize 'em?
+267558	Oh, you back huh?
+267559	It's on sight for yo' green ass.
+267560	Don't let ya pride turn you into a pack.
+267561	You ain't never lie.
+267562	In Creole: Acting dumb.
+267563	Not too much on, shawty.
+267564	Yeah, I'mma slide out this, bitch.
+267565	Now ole boy wanna get involved.
+267566	Ay, that's my brother them.
+267567	Ay, tell me where you stay?
+267568	Well fuck you then.
+267569	They tryin' to play cat and mouse.
+267570	In Creole: Chaotic situation... They gone.
+267571	Stop hiding with yo' scary ass.
+267572	A'ight, you take it easy.
+267573	'Ey... 'Ey now.
+267574	'Ey, come off that.
+267575	The fuck? They killing dogs now.
+267576	Ay, turn that bitch down.
+267577	This bitch drives itself, you know?
+267578	Where your mom stay?
+267579	Ay, you know how I'm coming.
+267580	A'ight, a'ight, a'ight.
+267581	'Ey, you mind if lil buddy talk for once?
+267582	You know somethin' that I don't?
+267583	Shit, I don't recognize you.
+267584	'Ey, you don't even gotta trip.
+267585	'Ey, bring it back clean.
+267586	I'm trippin'.
+267587	In Creole: You see them?
+267588	'Ey get on your job.
+267589	You know how to use that, bitch?
+267590	I guess we the type you can spin the block on.
+267591	'Ey, don't freeze up.
+267592	'Ey, we got one.
+267593	Ay, we got motion.
+267594	Lil piece.
+267595	'Ey, you walking down a long road.
+267596	Lil mama not on her job.
+267597	What's wrong with you? You mad at the world, shawty?
+267598	I'mma need you to stop, but shit you made it pretty far. Be proud about it.
+267599	They spinning on us.
+267600	Don't get too comfortable...
+267601	I got eyes on somebody.
+267602	I know she be putting you through it.
+267603	In Creole: This is tough.
+267604	This can go a way for you...
+267605	Find a hobby.
+267606	'Ey, it's not personal. You just a free lick. Let's go.
+267607	Tourist.
+267608	In Creole: Keep it pushing, dog. Faster, faster.
+267609	In Creole: Oh, you scary scary? Oh well.
+267610	Y'all the folks that be holding up the line at the bakery, taking all them pictures.
+267611	Play with your kids, not me.
+267612	Don't trip, lil buddy.
+267613	Clear out for a real nigga.
+267614	You sharing?
+267615	You 'bout to link with them?
+267616	Send some of the folks over. They goin' like this.
+267617	You on timing?
+267618	In Creole: Chase after that car!
+267619	Yeah, yeah, yeah. It's up.
+267620	In Creole: There's another person!
+267621	She hit a lick!
+267622	You know I'm goin' slide.
+267623	Remind me where you from?
+267624	They wanna be foes for a day.
+267625	Oh, you stay around here?
+267626	My son not losing his pops over this ho shit.
+267627	Enough with the extra shit...
+267628	You wanna be down, huh?
+267629	You know buddy from somewhere?
+267630	In Creole: Oh word?
+267631	I be seeing this nigga at the bakery doing jumping jacks. No flaggin'.
+267632	In Creole: Nah, where they go? I don't see them!
+267633	You know somebody around here? Shit, we know everybody.
+267634	You forgot my hug today?
+267635	In Creole: Raised wrong.
+267636	A'ight, we at the end of the movie now.
+267637	Ya clumsy ass.
+267638	In Creole: Be brave.
+267639	You want ya kid to look like ole boy?
+267640	I see, buddy.
+267641	Nah, you 'bout to slide, right?
+267642	There's such a thing as “too close.”
+267643	Knock knock.
+267644	You ain't gotta tell me.
+267645	Your man stay around here?
+267646	In Creole: Walk 'em down. Let's go!
+267647	'Ey you made me do that.
+267648	'Ey, good job.
+267649	I need some woes down here.
+267650	You about done here?
+267651	Anyone can be a tweaker now.
+267652	'Ey, my partner them got a pass.
+267653	I ain't goin' run all day.
+267654	You don't have to act dumb.
+267655	This shit played.
+267656	Nothing like a free lick, huh?
+267657	'Ey man.
+267658	You're cooking now.
+267659	Do these niggas look familiar?
+267660	Put me in that grid then.

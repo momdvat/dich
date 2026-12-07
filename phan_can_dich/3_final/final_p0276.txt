@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan final_p0276 | 350 dong | id 295432-295781
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0276_ban_dich.tsv
+# --- nhom 0x01a3b20c5137700f ---
+295432	Move in, vamos.
+295433	¡Oye! Get down!
+295434	False alarm, it's not our perp, dispatch.
+295435	Alright. It's your lucky day. You can go.
+295436	Hey, hey, I see you!
+295437	In Spanish: The hands! Hands, hands!
+295438	Need that backup, fucking now! ¡Ahora!
+295439	Yeah, yeah, just get outta here.
+295440	771, lost track of our suspects.
+295441	771, send backup, right now!
+295442	Lost visual again, dispatch!
+295443	Keep your eyes on 'em!
+295444	Stop! Not another step!
+295445	Come here, we're gonna take a drive, ask a few questions, okay?
+295446	¡Oye! I got 'em in sight!
+295447	You're not authorized to be here. Leave.
+295448	Officer down! They might be dead, shit.
+295449	That's right! PIT worked! Suspect's lost control!
+295450	We said drop it! Fucking do it!
+295451	In there! In there!
+295452	They probably split up, find any of 'em.
+295453	Keep pushing up, c'mon.
+295454	771, we got more wounded!
+295455	771, got eyes on the perp. Send additional units. ASAP!
+295456	Do it! Stop!
+295457	I'm not playing. Cut the shit or I'll make you!
+295458	771, confirming arrival.
+295459	771, I'm done...The other guys can handle it... Shit...
+295460	Police! Stay right fucking there!
+295461	Okay... Okay, you know what? My shift just ended...
+295462	¡Oye! You guys got eyes on 'em?
+295463	Don't resist, hands behind your back!
+295464	Ay! Wait right there!
+295465	Come out peacefully and we can end this!
+295466	Perps are fleeing!
+295467	We will use force if you don't comply.
+295468	Shit. Dispatch, got an ugly pile up here...
+295469	We only want to help you! That's it! C'mon!
+295470	Compadre, you need to keep it pushing!
+295471	Don't tail me. It'd be real bad if you saw something you shouldn't.
+295472	In Spanish: Listen to me, if you stay calm, I'll stay calm.
+295473	Perp's on the run!
+295474	Do it or you will be shocked!
+295475	Suspects coming out, eyes up!
+295476	Don't fucking move! Don't do it!
+295477	Belville PD, needa chat with you.
+295478	Suspect left their vehicle!
+295479	Suspect's trying to hide in there! C'mon!
+295480	In Spanish: Hey! Come here! I thought we should chat again!
+295481	Need backup ASAP!
+295482	No, move along.
+295483	Dispatch, clear air! Shit just got worse!
+295484	Okay. Time for you to dance for me. Hands at your sides, then lift up one leg, just one, and drop it on my command.
+295485	771, need units at my location!
+295486	I will shock you right now!
+295487	Who got eyes on them?
+295488	On the clock.
+295489	Raise that gun and I'll be forced to shoot!
+295490	In Spanish: Stop there! Stop!
+295491	~sl:0:0.75~Get down!~sl:0.03~In Spanish: Down!
+295492	She's near, I fucking know it.
+295493	Weapon on the ground!
+295494	¡Oye! You! Leave this area!
+295495	PIT engaged, PIT engaged!
+295496	Got a robbery! Eyes up! Let's go!
+295497	You'll get shocked if you don't listen!
+295498	I'll fucking shoot! Don't push me!
+295499	Yeah, I got you now!
+295500	No more bullshit! Hands up!
+295501	Got visual on the fur ball!
+295502	Gun! Suspect's got a gun!
+295503	You! Back away from the body!
+295504	771, got a possible lead on our suspect!
+295505	Oye, this might be our suspect...
+295506	Ay, man?
+295507	Hey. What's up.
+295508	771, not our suspect. Continuing search.
+295509	For fucks sake! You're coming with me, vamos!
+295510	Do you not understand? Shut the fuck up!
+295511	There you go. Little sloppy.
+295512	Oh fuck! Shit! Help!
+295513	There you go. Could've made it more expensive, so you're welcome.
+# --- nhom 0x7917a95bc9c262a2 ---
+295514	Well, I'm not going to clean this up.
+295515	Oh perfect. Just perfect. I didn't think I'd see you again.
+295516	Probably intimidated by my intellect.
+295517	If anyone needs anything, I'm always around here somewhere.
+295518	Alright, but don't try anything.
+295519	You want to be here, apply for a job. Otherwise? Get out.
+295520	No, it's fine, it's fine...
+295521	Where the hell did you go?
+295522	Cover your ears!
+295523	Okay. Go back to whatever agency sent you.
+295524	Um... thank you?
+295525	Certainly!
+295526	Couldn't you go somewhere else? This is all such a headache.
+295527	Ugh! How did you?
+295528	I'm sorry you're like that.
+295529	Good luck shooting through that polycarbonate glazing! Moron.
+295530	Right here good?
+295531	Ooh that was close. That was too close.
+295532	That was completely uncalled for!
+295533	What does she know?
+295534	Grass is always greener somewhere else, eh?
+295535	Just keep moving!
+295536	Uh... Excuse me?
+295537	Hey, calm down, you're gonna get someone hurt.
+295538	Stop! Stop! You need a special license for that!
+295539	Fine! You'll see!
+295540	Now you're just making yourself look stupid.
+295541	I'm not a patient man...
+295542	I do things as I do them. Your impatience is not my problem.
+295543	That area is off-limits. You know it, I know it.
+295544	Will that be all for you?
+295545	Hmm... Alright... but I'm watching you.
+295546	That's the agitator. Right there.
+295547	Get down! They can track you easier from up there.
+295548	What! Hey! Stop!
+295549	Alright, here you are.
+295550	Hey... is everything alright?
+295551	I am this close to calling the authorities.
+295552	Hello, yes, please send an officer. We have a possible government agent here who refuses to leave...
+295553	Oh, sure, sure.
+295554	Uh oh... Are they finally coming for me?
+295555	Try that way!
+295556	You can't touch me there!
+295557	I'm just one man, okay? Give me a second.
+295558	What is this, a distraction technique? You a government shill?
+295559	You couldn't pay me to care.
+295560	You can't be my responsibility! Get out of here!
+295561	Hey! That is enough!
+295562	Running out of time, friend.
+295563	Oh yes, yes, whatever you want.
+295564	You're going to kill 'em! Stop that!
+295565	So, how's it all going?
+295566	Uh? What is it?
+295567	Hey, hey, hey, hey! What the hell is this?
+295568	Hey! Hey! Hey! Enough!
+295569	Don't you bother... I'm not letting you near me! I'm not falling for your tricks! Nice try!
+295570	Sheeple...
+295571	It's all yours. What has this place ever done for me?
+295572	Taxi?
+295573	Whoa now... Not this...
+295574	They send you here to confuse me? I see through the government tricks.
+295575	You don't know what you're doing! Stop!
+295576	Hello? You're not permitted there!
+295577	You're on camera, by the way. This is the United States. Everything is recorded. Even our dreams.
+295578	Seriously? Do you have to?
+295579	I don't think I heard you correctly. Say that again?
+295580	Oh my God! No! You psychopath!
+295581	This isn't appropriate!
+295582	Oh no. No, no, no. You play far too rough.
+295583	Hey! Hey, back up.
+295584	You waiting for a pickup?
+295585	You must think I'm some kind of braindead simpleton. Not me! No...
+295586	Know what? I just work here. Go nuts.
+295587	What is this? What sent you?
+295588	Are you trying to clear us out?
+295589	Um... I'm sorry? What do you want?
+295590	Oh no. No. I'm not trying to be a victim here.
+295591	I don't actually know.
+295592	Of course! You're the boss!
+295593	Oh... thank you?
+295594	How's the world treating you?
+295595	Put the weapon away, I'm not saying it again.
+295596	Hey, you can't be here... you gotta go!
+295597	If you don't stop, I will call the police.
+295598	My phone! My screenshots!
+295599	I'll beg your pardon?
+295600	Stop that... hey! Stop that!
+295601	What could you possibly need that for? Put it away, then come in.
+295602	Take it outside! Take. This. Outside!
+295603	So... how are things?
+295604	I don't have the time, I don't have the money.
+295605	What more could you possibly want?
+295606	I don't have what you're looking for.
+295607	You all need a ride?
+295608	Pardon me. Pardon me!
+295609	Wait! Please... I know so many government secrets!
+295610	I'll remember this!
+295611	Hello, young man! Young man!
+295612	Could you please evolve?
+295613	Boss says we need to accept cash. ATM's over there.
+295614	Excuse me, that door is not for you.
+295615	So close to the core... I can feel it...
+295616	Oh! Oh ho ho! I see now! I see what you're doing!
+295617	Fine... You are obviously not in the market for reason... so what could you possibly want?
+295618	Excuse me? Yeah, hi. This isn't a public area.
+295619	RydeMe for Jackson? Uh... Jason?
+295620	Leave. Me. Alone.
+295621	Fine. I guess you know more than me, the employee.
+295622	What can I help you with?
+295623	I refuse to partake in this imbecilic bunk. You're on your own!
+295624	Police? We have an attempted robbery occurring as we speak!
+295625	You have to know you can't be here.
+295626	Ooh, sorry about that.
+295627	I'm done trying to reason with your brainwashed ass.
+295628	I hope you learned something. Class dismissed.
+295629	Unfortunately, we only take government control tickets AKA cash. Use the ATM.
+295630	Are you listening?
+295631	You're far too close.
+295632	Inconsiderate. Typical. Ty-pi-cal.
+295633	Alright. If that's what you want.
+295634	You leave your wallet back there or something?
+295635	Hello... didn't get enough, huh?
+295636	Okay, there's a safe in the back, alright? Go to town.
+295637	The government... It was the government...
+295638	No more of that!
+295639	Oh, you want to become security's problem, huh?
+295640	Is he a government agent?
+295641	And now you let us all go. Let us all go!
+295642	Don't try anything...
+295643	No way I'm bending over to get that!
+295644	Get back here with my taxi! Hey! You're not licensed! Unlicensed taxi!
+295645	RydeMe? RydeMe?
+295646	What a charming customer you are. Come again!
+295647	How you feeling there, ma'am?
+295648	Careful, I think they have government training.
+295649	Stop that! I don't know where you've been!
+295650	You need to leave, now! I'm not getting written up again!
+295651	Okay, okay, one at a time...
+295652	I have no problem calling the police!
+295653	Some help would be nice.
+295654	What's this about now?
+295655	Just you wait! The ground is going to open up and swallow you whole!
+295656	You want to close the door?
+295657	Some people got deserve to get sucked into a sinkhole.
+295658	Just take it. We're easy.
+295659	Hey! Hello? I have something I want to say!
+295660	Off you go. I have enough on my plate.
+295661	Alright, we should be there in just a few...
+295662	Ooh... that is not good.
+295663	Wait! Stop!
+295664	C'mon man! They're going to make me pay for that, and I already spent my next two paychecks on infrared goggles!
+295665	Don't try it. I'm smarter than you. I could insult you so bad you have to change your whole personality.
+295666	Unfortunately, no.
+295667	Sure. Not like I was listening to that.
+295668	Strap in.
+295669	Are you getting in? I can't park here all day.
+295670	Get away from me! Leave, you skunk.
+295671	Not going to drive you, friend. Not right now.
+295672	Over my cold and dead body!
+295673	I see you seeing me.
+295674	What? Uh... hello...
+295675	Thanks, friend, can't get another ticket, you know.
+295676	You want something from me?
+295677	You're not listening to me!
+295678	Just give them what they want. The longer we're here, the shorter my lunch break.
+295679	Did you need anything?
+295680	That's how they get you... Don't let them get you...
+295681	I am under attack for telling the truth!
+295682	Don't involve yourself.
+295683	We'll do what you want, okay? Just don't hurt us...
+295684	Well, hop in.
+295685	You can't keep me down! It's not going to work!
+295686	Educate yourself! Please!
+295687	Whoa there... Why don't you just work this out on your own?
+295688	Where do you need to go?
+295689	You want to get us both killed?
+295690	Argh! You can't do that!
+295691	~sl:0:3.26~I'm fine. Say, anyone ever tell you about hollow earth theory?~sl:0.39:2.47~Usually have pamphlets back there but... look it up.~sl:0.27:2.2~Let's just say, everything you know is a lie,~sl:0~but things are about to start making a lot more sense.
+295692	You could learn a thing or two from her! Listen up!
+295693	Fine, I'll give you exactly what you want.
+295694	We don't have to take this! We're not brainless government sheep!
+295695	Look, personally, I prefer the barter system, but society says you do have to pay with money.
+295696	Stop! Just... You don't have to do this... Ignore your orders!
+295697	Well, if it isn't the consequences of your own stupidity.
+295698	Oh, you're telling me.
+295699	On the clock, not now.
+295700	How you doing there, man? Keeping it together?
+295701	Hey, cool it down! Cool it!
+295702	Alright, where to then?
+295703	Sure, you got it!
+295704	I... I will call the cops if you keep that up.
+295705	Argh! They've been sent to silence me...
+295706	I'm keeping an eye on you.
+295707	I suppose one could find that charming.
+295708	'Ey! Enough!
+295709	Excuse me. For what do I owe the displeasure of this interruption?
+295710	What are you doing? This some kinda secret communication? Do I do it back?
+295711	Again? Alright.
+295712	Absolutely the hell not...
+295713	I bet the cops will finish you nice and quick.
+295714	You're not getting to me! I know the government sent you.
+295715	Security! Hey, security!
+295716	How's everyone doing today?
+295717	Alright, sure thing.
+295718	One of you order a RydeMe?
+295719	So, what did you want?
+295720	I am fine. The state of the world, however... I'm packing for the bunker...
+295721	Hey, keep that weapon concealed before you get in.
+295722	I am not wasting my time on an unenlightened troglodyte like you!
+295723	Do not make yourself comfortable. This is not a hotel.
+295724	A little more...
+295725	You wouldn't even understand...
+295726	Certainly.
+295727	Uh, you mind?
+295728	I trust this man with my life. My life!
+295729	I guess I can try...
+295730	I'm sorry. Have we met before?
+295731	Wait... Excuse me, what?
+295732	What the hell are you trying to do?
+295733	What gives you the right?
+295734	Just leave me the hell alone.
+295735	Many have tried, friend. You're not special!
+295736	Whatever you say... government agent.
+295737	You're one of them, aren't you? Aren't you?
+295738	I came prepared!
+295739	Whoa, whoa, whoa...
+295740	Need a lift?
+295741	You goddamn troglodyte! You goddamn amoeba with an underbite!
+295742	I don't know what to tell you. They don't trust me with cash anymore.
+295743	That's it. Out. Get out. I want you out!
+295744	You have eyes, don't you? I'm doing exactly what you asked.
+295745	Enough out of you, government agent! I know your secret!
+295746	I'm telling you to go away.
+295747	Don't you dare... I mean it... don't!
+295748	Get off...
+295749	I knew they were coming for me! I knew it! Open your eyes, the earth is hollow!
+295750	I'm fine, I'm fine. It's the rest of you sheep I'm worried about.
+295751	Whoa... Could've said something first...
+295752	Oh no, I know who you are. I keep my ear to the ground, take your stealing butt somewhere else.
+295753	Appreciate the business.
+295754	Are you a woman or a goddess?
+295755	You heard about that robbery down the way, right? Funny how those things always seem to happen Right after a solar flare. Not saying they're related, oh no, just something to keep an eye on...
+295756	Why don't you just dig through the register yourself?
+295757	Who you running from?
+295758	Can't you tell I'm busy?
+295759	Well, this has been enlightening.
+295760	You two are simply exuding pheromones!
+295761	This... isn't for me. No. No. I'm just going to make my exit...
+295762	So? You hopping in, or?
+295763	Holy hell! What?
+295764	So, you're just here for my charming company then, huh?
+295765	I can make that happen.
+295766	You boob!
+295767	This is just my day job. In the evenings, I research what the government is hiding from us.
+295768	Huh. Who could possibly be calling?
+295769	That's all there is! No more!
+295770	You better listen up, asshat!
+295771	Oh ho! Hello!
+295772	I'm working, alright? I can't do two things at once.
+295773	Hey! Your stupidity is gonna kill someone!
+295774	Aren't you done? I know you're not just hanging around because you like me.
+295775	You enjoy acting like a giant ass?
+295776	What was that? Are you trying to silence me?
+295777	~sl:0:3.3~Hey! Hold on! The government is making you do this!~sl:0.04:3.38~They send people to steal our catalytic converters and wives!~sl:0.12:1.67~Don't fall into their mind trap!
+295778	Hey! What are you trying to pull?
+295779	What? Do you have questions? Comments? Concerns?
+295780	Wait, wait, wait, wait...
+295781	No, no, no, no... I've had my eye on you. I don't want any of your bull in my car. I know someone sent you.

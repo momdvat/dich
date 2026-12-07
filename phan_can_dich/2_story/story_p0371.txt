@@ -1,0 +1,335 @@
+# GTA6 VIET HOA | phan story_p0371 | 327 dong | id 120053-120380
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 327 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0371_ban_dich.tsv
+# --- nhom 0x0c83490966986c93 ---
+120053	Hey! You try anything with that and you'll get put down!
+120054	Man down! They hit him!
+120055	Put 'em down!!
+120057	Keep it moving, keep it moving...
+120058	You need to watch it...
+120059	Hey, this is a restricted area! You can't be here!
+120060	Are you alright?
+120061	We got the vehicle! They ditched it!
+120062	Stop now, or we will stop you with force!
+120063	You move again and I am authorized to shoot!
+# --- nhom 0x2a553f5bc2a10539 ---
+120064	to learn more about this life-saving measure.
+120065	Visit www.wipeoutcornskin.com/buttgloves
+120066	through toilet water splashing the anal region
+120067	Known currently as “corn skin”, the disease is commonly transmitted
+120068	A new, highly contagious STD has been discovered in Leonida.
+120069	protecting the anus from contaminated toilet waters.
+120070	a state-issued “butt glove” to act as a barrier,
+120071	The Leonida Health Organization has created
+120072	during bowel movements in public restrooms.
+# --- nhom 0xf88481391286971d ---
+120073	Man, grow the hell up.
+120074	I'm going, 'kay? I'm going.
+120075	Agh! God... fu...
+120076	Oh for real? You want this?
+120077	Hey! Fuck you think you're doin' here?
+120078	'Ey, you ready for this?
+120079	No... no way!
+120080	Hey, hey, whoa, whoa, whoa, whoa, whoa!
+120081	Yo, leave me alone.
+120082	Yo, what's your problem?
+120083	Yo, I'm not playing with you!
+120084	Mm. You again.
+120085	Yeah that's right!
+120086	Agh, God... Agh, ah fuck!
+120087	~sl:0.74~Dumbass...
+120088	Move, move, outta my way.
+120089	Hey! You need to leave!
+120090	This shit now...
+120091	Hey, hey, don't ignore me!
+120092	Seriously? Yo, get off me!
+120093	Yeah, yeah, we're done here.
+120094	People are crazy, man.
+120095	You ain't even worth it!
+120096	Oh, hey... We good.
+120097	For sure, for sure.
+120098	Well hey, what? Say that again.
+120099	Hey... we gotta go!
+120100	Woo! Let's go!
+120101	Hey! Yo! What was that?
+120102	'Ey, fuck off!
+120103	'Ey, stop! Get off!
+120104	Yo! Cut that out!
+120105	Yo, you need something?
+120106	C'mon... Come on, don't do this...
+120107	Nah, nah, you dealing with me now!
+120108	A'ight? Yo, ay, I don't wanna see you again.
+120109	Yeah, I'm fuckin' done with this.
+120110	~sl:1.59~Always something...
+120111	Uhm...
+120112	A'ight then, go fuck yourself!
+120113	~sl:0:1.4~Hey, this the police?~sl:0.29~Yeah, yeah, yeah, nah, you-you better come down here...
+120114	We should bounce...
+120115	Know what? You ain't worth it!
+120116	Oh shit... Shit...
+120117	Okay! Let's go!
+120118	Huh, what was that...
+120119	Yo, again? For real?
+120120	Yo, c'mon, let's go. Now, now!
+120121	Yo, yo, y-you don't have to do this...
+120122	Yeah... yeah, yeah.
+# --- nhom 0x75ae5469119e483b ---
+120123	~t~In Spanish: Fuck, fuck.
+120124	I told Raul, I ain't dying for his pycho ass!
+120125	Guess not, shit.
+120126	Your call, babe, what we doing?
+120127	You done running?
+120128	~t~~sl:3.04~In Spanish: Shit.
+120129	~t~In Spanish: Oh, fuck!
+120130	Slow down, we'll talk about it!
+120131	They always gotta run.
+120132	Love to hear it. I'll get those funds sent your way. Good work.
+120133	So, we missed you at the bank the other day. Why'd you puss out on us?
+120134	~sl:0:1.82~all feet up in a ditch now...~sl:0.27:4.17~the last one, Deon, was my own fuckin' cousin!~sl:0.12~So go on, drop me, we'll make it an even ten.
+120135	Pull your piece. Get it over with.
+120136	Nothing yet.
+120137	Don't you want back up?
+120138	I've heard enough.
+120139	Oh no, Felipe! Shit.
+120140	Okay, someone gonna know something.
+120141	Just cap him, we gotta go!
+120142	I got him, where you at?
+120143	~sl:0:1.32~Didn't puss out, huh?~sl:0.45~Last I heard, the getaway driver was supposed to help with the fuckin' getaway.
+120144	~t~In Spanish: Goddamn.
+120145	~sl:0.5:3.47~Boys? I tried telling y'all Raul got no boys!~sl:0.22:2.36~He don't give a shit about no one but Raul!~sl:0.24~The last nine “boys” standing where you standing are
+120146	Stay back, don't walk your ass in here!
+120147	Hey, man, I'm looking for my Uncle Felipe. Kinda built, lots of tats. You seen him round here?
+120148	I heard enough of this shit. You gonna do this, Jay?
+120149	Get it done!
+120150	Oh, shit, I got him, Jay, he's running!
+120151	You want me to fuckin' run, that what you want? Fuck you. I'm done running. Do it right here.
+120152	Yo, hurry it up! Don't wanna hang out.
+120153	Yeah, fuck you too, I guess.
+120154	Cabron! I thought you and Raul were boys?
+120155	~sl:0:2.47~Man, I didn't puss out on shit.~sl:0.35~And I'm not down with no chit chat either, just do it!
+120156	I changed my mind.
+120157	Damn, thought you and Raul were boys?
+120158	Ah! Please!
+120159	~sl:0:1.8~Listen man, listen!~sl:0.33~There were cops everywhere. There was nothing I could do.
+120160	Next one's a kill shot!
+120161	Don't fuck with me!
+120162	He was fast, wasn't he fast?
+120163	Got you, bitch!
+120164	What's the hold up, bro? C'mon!
+120165	That low key enough for you?
+120166	Stay back! This got nothing to do with you!
+120167	Man, shut up!
+120168	What, you tryin' to hang out? I wanna find this fucker. Go!
+120169	Don't play around, just do it!
+120170	Am I laughing? You show up again, you're dead, you got it?
+120171	Felipe, huh?
+120172	Yo, Latino dude, named “Felipe,” you know him?
+120173	That's for Nicole. You knew this was coming, bro.
+120174	This is on you, bro, you knew this was coming.
+120175	A'ight. A'ight. You got me!
+120176	~sl:0.48:3.35~Boys? I tried telling y'all Raul got no boys.~sl:0.45:2.22~He don't give a shit about no one but Raul.~sl:0.31~The last nine “boys” standing where you're standing are
+120177	Eh, fuck it.
+120178	Fuck it, I'm done.
+120179	Shit, that fuckin' snake!
+120180	What we doing, Lu?
+120181	Lay him out!
+120182	What you waitin' on, Jay?
+120183	Stand still, motherfucker.
+120184	Yo, it's getting kinda hot in here, Jay, if you're gonna do something, do it!
+120185	Yo, back off! This got nothing to do with you!
+120186	Where you running to, huh?
+120187	Well, you saw him, he's ripped for an old dude.
+120188	Man's got some pace to him.
+120189	Hey, yeah, uh, I'm looking for a dude, Felipe, Latino dude, buff, you seen him?
+120190	~t~In Spanish: Damnit!
+120191	Hey, how you doing? I'm looking for my cousin, Felipe. Built guy, lots of tats.
+120192	Move out the way, bro.
+120193	Oh, shit, nice, Lu.
+120194	I'll just be a minute.
+120195	Put him out of our misery.
+120196	You're just making this harder on yourself, man!
+120197	Dude can run!
+120198	So you leave us to die, that it?
+120199	Watch his right!
+120200	~sl:0:1.79~Listen man, listen!~sl:0.37~There were cops everywhere, there was nothing I could do.
+120201	Guess he don't skip cardio.
+120202	Where you running, huh?
+120203	Give it up, man!
+120204	~t~In Spanish: Fucking leave me alone.
+120205	Low key, huh? I got your back.
+120206	Am I still cramping your style?
+120207	~sl:1.37~I wasn't gonna die for that cabrón, man!
+120208	Lu, what you doing? Let's go.
+120209	Bust his ass!
+120210	Oh, shit, I got him. Lu, he's running!
+120211	C'mon! What you waiting for?
+120212	Going somewhere, motherfucker?
+120213	~sl:0:2.9~Yeah, well, we never saw him.~sl:1.77~Exactly.
+120214	Cap!
+120215	~sl:0.94~There were cops everywhere. There was nothing I could do!
+120216	You can't just bitch out like that, there's consequences, bro!
+120217	Oh, hey, bro.
+120218	~sl:0:4.66~Ay, that job's prep was some bullshit. I said it, but no one listen to Felipe.~sl:1.17~Raul, he straight cracked, get it? Don't know when to stop.
+120219	Yo, dude named “Felipe,” you know him?
+120220	What you waitin' on? Do it! Right between my eyes. Don't fuck it up.
+120221	Now stay the fuck down!
+120222	Yeah, you pussed out.
+120223	What we doing here, Lu?
+120224	Go on, ask around. Get it done.
+120225	Well that's nice of you.
+120226	Little bit.
+120227	~sl:0:1.77~all feet up in a ditch now...~sl:0.35:4.06~the last one, Deon, was my own fuckin' cousin.~sl:0.27~So, go on, drop me, we'll make it an even ten.
+120228	Don't lose him!
+120229	Someone gotta know something.
+120230	Wow, nobody knows shit, huh?
+120231	I'm unarmed, man!
+120232	Nah, I said fuck off.
+120233	There was nothing I could do! There were cops everywhere, man!
+120234	You want me to do it?
+120235	I told Raul, I ain't dying for his crazy ass!
+120236	~sl:0.9~There were cops everywhere. There was nothing I could do!
+120237	You know, it kinda figures I'd find a piece of shit in the bathroom.
+120238	Stay off your burner!
+120239	~t~In Spanish: Whoa, shit!
+120240	Just do it, we're kinda out in the open here, bro!
+120241	~sl:0:2.01~Hey, yo, I'm supposed to be meeting a buddy of mine.~sl:0.15~Name Felipe. You seen him?
+120242	~sl:0:0.98~You know what, bro?~sl:0.66~Just... get the fuck out of my face.
+120243	Any luck?
+120244	I wasn't gonna die for that cabron.
+120245	Better to do it low key, you know? I'll just be a sec.
+120246	I will beat your ass!
+120247	Hey, looking for a dude, Felipe, long hair, Latino, kinda buff.... was here not too long back. You know him?
+120248	It's done. The intel was good, we got Felipe. He's out.
+120249	Why, so you can shoot me in the back?
+120250	What, I'm cramping your style?
+120251	Not yet, no one's real talkative.
+120252	C'mere, Jason!
+120253	Oh, shit, Felipe! Lost him.
+120254	Stop chasing me like a little bitch!
+120255	Give it up, bro! This is happening!
+120256	If you're gonna do something, do it, it's getting a little hot in here!
+120257	Nah, nah, I'm going.
+120258	Man can move!
+120259	C'mon, let's get it done.
+120260	So why'd you puss out on us? You scared of a couple cops?
+120261	Hey, you wait outside, think I'll get more answers as a solo female, you know?
+120262	What? You thought you could just bail, huh? That what you thought?
+120263	You wait here, I'll go sweet talk the regulars, see what they know.
+120264	Man, get the fuck outta here!
+120265	Oh funny, I didn't see you there when the cops were fuckin' shootin' at us.
+120266	Stop running! Man the fuck up!
+120267	Told ya I wasn't playing!
+120268	Break his shit!
+120269	Killing him don't change nothing. It is what it is.
+120270	Shit, I'm out!
+120271	~sl:0:2.64~What's up? I'm supposed to be catching up with a buddy of mine.~sl:0.9~Puerto Rican guy, named Felipe, you seen him?
+120272	Stay back! Stay the fuck back!
+120273	What's up, Felipe?
+120274	Why they always gotta run?
+120275	Hey... I didn't see you wash those hands. bro.
+120276	It's done. Lights out on Felipe.
+120277	~sl:0:2.5~Man, I didn't puss out on shit.~sl:0.33~And I'm not down with no chit chat either, just do it!
+120278	C'mon, you knew this was coming!
+120279	Alright, you know what, fuck it, get out of here.
+120280	Why you playing with me? C'mon!
+120281	What, you want back up?
+120282	Nothing, huh?
+120283	He knew that was coming. C'mon, let's get out of here.
+120284	~sl:0:4.66~Ay, that job's prep was some bullshit. I said it, but no one listen to Felipe.~sl:1.24~Raul, he straight cracked, get it? Don't know when to stop.
+120285	A'ight, a'ight, a'ight, a'ight, a'ight! I'm out! Don't shoot!
+120286	Right, saw who?
+120287	Ah! Motherfucker!
+120288	~t~In Spanish: Goddamn it.
+120289	Just do it, c'mon! I'm getting bored over here!
+120290	Stop running! You gonna make me shoot you in the back!
+120291	Go on. Get it over with.
+120292	Asshole motherfucker!
+120293	You through running yet?
+120294	Hurry it up, we're kinda out in the open here!
+120295	Make a call, Lu!
+120296	That's that.
+120297	This a joke?
+120298	~t~In Spanish: Shit. Okay, okay. Goddamn, just go on, get it over with.
+120299	Put him the fuck down!
+# --- nhom 0x674ee4374bbef66a ---
+120300	That's a fail. You wanna try that again we can go ahead.
+120301	Oop, no, stick on the other side of the tires there.
+120302	If I say stop you stop, if I say go you go, if I say no more beer, you down your last one. Understood?
+120303	Thinkin' about it.
+120304	Shit. Welp, I'll stick with ya you wanna go again.
+120305	Ahh, I knew you'd change your mind! Hell yeah, let's get to it.
+120306	You ever race?
+120307	Hey, how d'you get on?
+120308	Okay well, I'll let you know.
+120309	I loved her. It's not my fault she was the wrong hooker.
+120310	Okay well... if I don't beat you I'm gonna reconsider some life choices...
+120311	You like to race?
+120312	Ready when I am? Yeah, I like that. Let's get to it.
+120313	Hey if you think this is raggedy, you should see Tweaker Tuesdays. Just a bunch of crackheads driving V8's, now that takes some crowd control.
+120314	Alright, do a U-turn round to the right here, head back to the pit.
+120315	Fuck yeah it does. Here's my number, I'll get you in the group chat. Whenever you want, just come on down here.
+120316	We playin' pinball out here, kid?
+120317	Alright, I don't need anymore convincin'. C'mon let's head back.
+120318	Ooh, if this track wasn't cold, get ya ass back in here!
+120319	Hell yeah, I got a couple second cousins named Lucy, they're hot too. Can't race for shit though.
+120320	Good! Or good enough to pass anyway.
+120321	What're you doin' kid? Park near the garage. The first one.
+120322	Tsk, what're you bringin' the cops here for?
+120323	'Sup, big boy. You here to race?
+120324	That sound good? We can do it now or later.
+120325	Oop, yup, this is the pit lane. Alright never mind this time, just head on through, but stick on the main track next time.
+120326	What're you, glued to the seat? C'mon. I wanna introduce you to Wade.
+120327	So, that was it?
+120328	So you race with these guys?
+120329	Woo! I dunno who the fuck you are, but you can drive!
+120330	Aw, c'mon, man! What're you doin'?
+120331	I told you, you shoulda never got that tattoo.
+120332	Sure, here you go.
+120333	You do a lot of racin', Lucia?
+120334	Hey! I didn't give you a green flag. Get back in here.
+120335	There ya go. It's a simple track, round to the right. Aim for the road not the walls you'll be fine.
+120336	That's what the fuck I'm talkin' about, baby! Woo!
+120337	Still down to do that race you mentioned?
+120338	Alright well, we're here all the time. You can still swing by whenever you want. See you out there maybe!
+120339	Get some wheels and let's do this.
+120340	Hey, you guys race here?
+120341	"Of what"? Of Brett Hard! RIP!
+120342	So wait, that was it?
+120343	Oh I will, it's called my saggy ass, and you ain't gonna see it for dust.
+120344	So what's your name, lil' lady?
+120345	Alright, well, we ain't goin out for a minute, you think about it.
+120346	Okay, very funny, come back out of here, back on the track.
+120347	You have a beer yet? Got plenty. In the ice chest. Check it out.
+120348	Scraped up my arm a little. Hopefully I scratched off Janine's name.
+120349	Me? Nah. I gotta remain impartial. I do some naked laps every now and then, but that's not competitive.
+120350	Yup. Name's Chester.
+120351	If you know how to work a gas pedal and you don't give a fuck about insurance, we're your people, we don't give a fuck who you are.
+120352	Goddamn, I wish I had two good eyes to take in this spread.
+120353	You're good to chill here if you want...
+120354	You race here too?
+120355	The hell you doin'?! Get back in here!
+120356	Hell yeah, I got a couple cousins named Jason. Hope you race better'n them, doctor says they won't be walking again any time soon.
+120357	Hey, you guys race here, huh?
+120358	Yup. You wanna sign up, go see Beau over there.
+120359	Mm, maybe later.
+120360	Hell yeah. I'm Floyd, what's your name, brother?
+120361	You're the guy who blew up the car back there, right?
+120362	Look I get it, you're all good. I gotta get back to the pits and watch these knuckleheads.
+120363	~sl:0:1.3~Alright well if you're here to race~sl:0:2.75~you gotta do a supervised lap with me in the passenger.~sl:0.2~Gotta make sure you know what the fuck you're doin'.
+120364	Bullshit. I thought you came here to race? You wanna go again, or what?
+120365	Aww, are you serious?
+120366	What you mean "that was it"? You just passed the most rigorous drivin' test in all of Leonida. Be proud of yourself.
+120367	You do a lot of racin', Jason?
+120368	Well, this place is real professional, huh?
+120369	Lemme tell ya somethin', if this dodo bird could move his damn mobile home out here and live in the middle of the track, he would.
+120370	Alright, ace, you wanna try it again, or you wanna throw in the towel?
+120371	Hey, am I still good to sign up?
+120372	Okay, big straight, let's go.
+120373	Hell yeah, you tore that car a new asshole, go and get another and let's finish this thing.
+120374	Running a real tight ship here, bro.
+120375	You should swing by on Fireball Fridays, that's a hoot.
+120376	Yeah screw it, right now.
+120377	Hey, champ. Whatcha waitin' for? Let's go.
+120378	That was cool, man. Thanks for the lap.
+120379	Okay. We're all good. Let's wrap this up and head back to the pits.
+120380	I saw you out there, doin' that lap with Beau and you... you can drive.

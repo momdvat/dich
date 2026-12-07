@@ -1,0 +1,347 @@
+# GTA6 VIET HOA | phan story_p0302 | 343 dong | id 98046-98389
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 343 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0302_ban_dich.tsv
+# --- nhom 0x2f9436cd1538a463 ---
+98046	~sl:0:1.81~Ah, yeah, yeah, yeah, true, yeah.~sl:0.28~Oh, yo, y'know? Once, I played this kidnapper in a show...
+98047	~sl:0.44~What? Help! Help!
+98048	It's getting tense over here. How's it going?
+98049	Gustavo! Son of a bitch!
+98050	~sl:1.33:1.11~Oh, shit.
+98051	We're fine. Guess you learned your son's birthday for nothing.
+98052	Shit. Behind you!
+98053	Lu! Come on.
+98054	Rafa. Yo.
+98055	~t~In Spanish: I don't know, bro, gotta try one. But I like them hard.
+98056	Jay, can't keep waiting any more. We gotta go.
+98057	Sir? Got another update.
+98058	You want it back?~n~~m~Eww!
+98059	I said go, Gustavo!
+98060	Here we are, what's the latest?
+98061	Guess we'll get to it later then.
+98062	You, kid, you can have whatever you want. You just ask.
+98063	Help! I'm not with her!
+98064	We'll hold 'em here. Go get the kid!
+98065	Fuck you, ass-wipes!
+98066	Ew, are you going to die?
+98067	Not here, Jay.
+98068	Someone's laughing at all of us.
+98069	They're loading something onto a van.
+98070	I know who they are. Please leave this to me.
+98071	~sl:2.24:1.56~What now?
+98072	Go, Lu! Get to the car!
+98073	Okay, go on.
+98074	~sl:0:0.95~Rafa's not here.~sl:0.34~He's being held somewhere else in the factory.
+98075	Fuck! Mi niño, bro! My fucking kid! Are you a fucking idiot?
+98076	We got this! Go get the boy!
+98077	I'm almost at the kid, get ready to go!
+98078	We got this, Andrés. Closing in on him.
+98079	Maybe put that on your calendar?
+98080	Make sure that we know what the fuck we're walking into.
+98081	Lu! Shit's about go south, get Rafa out of here!
+98082	Put Navarro on.
+98083	I mean it!
+98084	~t~In Spanish: Kid!
+98085	~t~In Spanish: What's that line? "To each according to his needs..."
+98086	Change of plans, Gustavo. We're getting Rafa ourselves.
+98087	I have some liquidity. En-enough to pay you.
+98088	They got Maximiliano!
+98089	~sl:0:2.95~More than once... I may have told her I loved her.~sl:0.06:3.53~But that's when I was, like, in a dark place, bro. Like, in a dark spot.~sl:0.44~Fuckin' snake!
+98090	We're pinned down here, Lu. Get out of there.
+98091	And it's gonna be at least another twenty-four hours, unfortunately.
+98092	~sl:1.75~Are we really just sitting here? That's the grand plan?
+98093	Hey. I'll do the talking, sir.
+98094	~t~In Spanish: That's them!
+98095	The milky, buddy, we love them things.~n~~m~Can't I get both?
+98096	~sl:0:2.29~Hey, are we gonna stop with the distractions, please?~sl:0.2~Are we gonna do a deal or what?
+98097	Yes, sir.
+98098	I'm okay. Fuck.
+98099	~sl:0:2.5~J-just please be patient, okay?~sl:0.09~Y-you'll get the money. You have my word.
+98100	Sometimes I am a little too quick to judge.
+98101	Oh, my God.
+98102	~sl:0:1.65~So it was fuckin' genius, dude.~sl:0~Man, you gotta understand the nuance.
+98103	Hurry.
+98104	~sl:1.34~Are you dying?
+98105	Report?
+98106	Buddy, buddy. Come on, come on, get off the-
+98107	~sl:0:2.39~Wait, wasn't there supposed to be, like, security or something?~sl:0.37~I- I think we skipped it.
+98108	~sl:0:1.49~That place is fire,~sl:0.08:1.85~particularly when you guys roll in, like it...~sl:0.13:1.22~literally goes off!
+98109	Trust me, you'll understand this when you get older.
+98110	~sl:0:2.68~Yeah, yeah, you know, I'm already in their heads, you know?~sl:0:3.04~I've done the character work, I just got to access it.~sl:0:3.06~You gotta access it, Andrés, just do your thing, man, do your thing.~sl:1.37:4.55~~tone~ [rhythmic humming] ~tone~
+98111	I understand better the details now.
+98112	~t~In Spanish: What happened? You wanted to come to Vice City so bad.
+98113	~sl:0:2.71~Fuck, Lu! I think they're coming to you.~sl:0.55~You need to get out of there!
+98114	There's been a further delay with the wire transfer...
+98115	We're just- we're gonna have to reconvene tomorrow.
+98116	Yes, sir. Will do.
+98117	~t~In Spanish: She's up there!
+98118	but he's almost got those passports for you.
+98119	~t~In Spanish: They're here. Two men, black SUV.
+98120	~t~In Spanish: One-six, one-six.
+98121	You know, that guard was Diego. He was nice!
+98122	How could you start haggling with the kidnappers
+98123	~t~In Spanish: I am sorry for all this, it's coming. It's coming.
+98124	Lu! Go get Rafa!
+98125	Woah! Oh no, is that guy dead?
+98126	~t~In Spanish: There they are!
+98127	I only drink sparkling water. I can't with this shit.
+98128	~t~In Spanish: They've come for the kid!
+98129	~sl:0:3.86~Times got tight and he stole from them. Me?~sl:0.46~I just provided some information and diverted resources.
+98130	Hey Jay, when we do it,
+98131	~sl:0:2.11~Cool. Remember, we need to stall 'em.~sl:0.36~Give Lu as long as she needs.
+98132	~sl:0:1.75~Ah, shit, no!
+98133	~t~In Spanish: Gentlemen. Excuse him.
+98134	Take him to the car! Go! Go!
+98135	~t~~sl:0:1~In Spanish: Bitch...
+98136	Hey, psst... what a joke this all is.
+98137	No, she's great.
+98138	Mom!
+98139	Should we, like... call a RydeMe or somethin'?
+98140	This is Gustavo Herrera.
+98141	Are we moving? They're gonna shoot me!
+98142	~sl:0:4.08~Yeah, good idea, yeah. Hey, should we all do a quick bump here?~sl:0.2~Yeah? You know, just, you know, get into the zone here? Yeah?
+98143	You're psycho!
+98144	You pay... or you will never see the child again.
+98145	You'll be briefed whenever you get inside.
+98146	Aah! Please!
+98147	Petra.
+98148	Not happening, kid.
+98149	Give us the kid!
+98150	Yes, I'm here.
+98151	~sl:0:1.95~Lucia's got Rafa. He's okay.~sl:0.51~So, now's a good time to figure out an exit.
+98152	~sl:0:2.32~No-no, seriously though, you-you probably shouldn't go back there.~sl:0.06~Uh, you checked out any other spots?
+98153	Yeah. It's kinda nuts.
+98154	Hold steady for me.
+98155	~t~In Spanish: Rafa! My boy!
+98156	You want it back?
+98157	~sl:0:4.55~Hey, come on, man. You shoot me and there won't be any money.~sl:0.32~We're just gonna have to reconvene tomorrow.
+98158	~t~In Spanish: Backup! Shit! Where you at?
+98159	So, you just gonna leave me here?
+98160	Yeah. We got this.
+98161	~sl:0.75~Shit balls, dick fucker!
+98162	Get my boy.
+98163	Okay, okay, alright, I feel- I feel you.
+98164	They're over there, they're over there!
+98165	Oh... That's great.
+98166	Sir, dealing with men like this...
+98167	~sl:0:1.61~Move over...~sl:1.88~I got him. Get clear, go!
+98168	~t~In Spanish: Call the room with the kid.
+98169	If we're gonna do this, we're gonna do it now!
+98170	~t~In Spanish: Ah, shit.
+98171	~t~~sl:0:3.88~In Spanish: Yeah, but didn't picture it like this. Shit sucks.~sl:0.53~In Spanish: Everything makes you fat, bitches are expensive, and the blow...
+98172	get off the train tracks.
+98173	I don't fuckin' know.
+98174	Shh! Keep your voice down!
+98175	You. You fucked everything.
+98176	~sl:0:4.54~Ahh!
+98177	You look really pale and gross!
+98178	Stay away from me!
+98179	Okay, Jason. Authorize the transfer.
+98180	let's be nothing like them, okay?
+98181	Put the game down, kid.
+98182	Make sure he's okay!
+98183	~t~In Spanish: These fuckers are up to something. An intruder got in!
+98184	~sl:0:4.58~Well, I mean... this one time, back when I was using...~sl:0.36:2.05~I may have snuck some blow into his suitcase~sl:0.03~on the way to the islands, and let him take the rap for it.
+98185	~sl:0:2.92~Only he was an amnesiac and he actually kidnapped his own brother,~sl:0.12~which, I also played, 'cause it was his twin brother!
+98186	Yeah, I don't think you need to be any more "in the zone".
+98187	What? Not fuckin' fair!
+98188	Okay. Alright, not great news, guys, uh...
+98189	~tone~ [deep exhale] ~tone~I got it.
+98190	Fine. Where do we go to do this?
+98191	~sl:0:3.75~They just called me. The deal's off. Rafa's gone!
+98192	What's the plan?
+98193	Comin' from the left.
+98194	They told me I'd be fine as long as I stayed in here.
+98195	We're gonna get him, Jay.
+98196	I can't decide.
+98197	No, no, she's cool...
+98198	Think so. Now we got to find a way out of here.
+98199	They're looking... looking good.
+98200	Gustavo.
+98201	I don't think he went this way!
+98202	Jay! I'm on the tower, you're with the car!
+98203	~t~In Spanish: How the fuck you get in here?
+98204	Get us close.
+98205	Jay, get on.
+98206	You have done some great work.
+98207	Okay? We're getting close. You need to chill.
+98208	I mean, I wouldn't want to be a part of that family.
+98209	~sl:0.88:1.1~André- hey!
+98210	~sl:1.37:3.19~What are you doing, man? Just go, forget about me, go! Go get him!~sl:0.57:1.17~Go get my boy!~sl:0.95~Go!
+98211	Yeah. Ugh...
+98212	Eyes right.
+98213	Go after Gustavo!
+98214	Okay. You know what? Whatever.
+98215	Let's stay together.
+98216	So what is taking so long? Where is the fucking money?
+98217	This fucking titanius thi-
+98218	Kinda need an answer, Lu.
+98219	Hello, you hear me? I said, this game is lame!
+98220	Oh, Jesus. Get behind me.
+98221	Fuck off, old man!
+98222	We're not paying.
+98223	~sl:0:1.71~I can't believe we're on our way to pay some kidnappers~sl:0.06~with zero fucking dollars.
+98224	~t~In Spanish: Fucking assholes.
+98225	Come on, already!
+98226	Lu, we're pinned down here! How long we got to hold 'em?
+98227	~sl:0:1.66~Wait, bring me a knife!~sl:0.9~No forget it, just go, just go.
+98228	I will admit sometimes I am a little... too quick to judge.
+98229	~sl:0:1.56~April...~sl:0.83~Thirtieth.
+98230	Oh yeah, suck on that!
+98231	That is not acceptable.
+98232	Lu, you still there? Lu!
+98233	Can you believe this fucking guy?
+98234	~t~In Spanish: I'm telling you, these gringos are born with a fucked up brain.
+98235	Screw you, lady. I'm gonna get you fired!
+98236	~sl:0.44~When I talk to my mom, you're gonna be in deep shit!
+98237	~t~~sl:0:1.9~And the ladies love it there too, so don't be thinking, like,~sl:0:1.7~it's like a regular strip club and shit, yo.~sl:0:2.24~In Spanish: Take your- take your lady soldiers too, like...
+98238	Does this car go faster?
+98239	~t~~sl:0:1.61~In Spanish: I didn't know they sold those here,~sl:0.5~In Spanish: I thought it was a Colombian thing. They taste different?
+98240	Help! I'm stuck!
+98241	In Spanish: Stupid idiot!
+98242	~sl:2.13:0.89~Please!
+98243	over money that you don't even have!~n~~m~They're-they're gonna kill him!
+98244	Ass-wads on our right!
+98245	Yeah, yeah, you're probably right.~tone~ [exhales] ~tone~
+98246	Jay? Go back to Andrés!
+98247	But that kind of money, i-i-it takes time.
+98248	Jason? Yo, yo, Jason, bro. You got a report?
+98249	~sl:0:0.99~Dad!
+98250	Come on. Come on.
+98251	You're gonna be okay!
+98252	Not Andrés, your lawyer.
+98253	More of them!
+98254	~t~In Spanish: Coming, my love!
+98255	I got you! I got you, Rafa!
+98256	Factory, second floor. Armed guard.
+98257	Faster! What are you doing, bro?
+98258	Make your peace.
+98259	Jay, what the fuck? You lost him!
+98260	Hey, hey. Drop the kid.
+98261	Will you shut the fuck up?
+98262	I'm busy. I'll get there when I can.
+98263	Baby, no. No, fuck! Oh, Lucia, what the fuck?
+98264	~t~In Spanish: We are all ready for this kid to go home.
+98265	Help! Help! Help, I'm stuck!
+98266	Give me my fuckin' kid!
+98267	Okay, I hear you.
+98268	What's next?
+98269	Milky Marble! No, sweet balls! No, Milky Marble.
+98270	We will send you the account details for the wire transfer.
+98271	Here. I don't hold you accountable. Personally.
+98272	Where's he at?
+98273	~sl:0:1.26~Look, these guys are everywhere.~sl:0.08~I'll sneak him out when I can. Can you bullshit your way out?
+98274	You got Rafa yet?
+98275	~t~In Spanish: Look! Over there!
+98276	Enough of this shit. Get us our money.
+98277	Alright, get back to the story!
+98278	Rafa! Stay down.
+98279	and my agents want a follow up.
+98280	Welcome to the team.
+98281	What, what? That was a seriously epic moment.
+98282	Yo, left.
+98283	Watch out, in front!
+98284	Let's just fuckin' deal with these guys first, okay?
+98285	Whatever. No worries, man.
+98286	~sl:0:2.38~Better than all of them.~sl:0.52~Even that uptight bitch, Petra.
+98287	~sl:1.01:1.27~Of course they do.~sl:0:3.09~I told you, I'll do the talking. Fucking listen.
+98288	You gonna say something?
+98289	~t~In Spanish: Hey, shut up.
+98291	Yeah, Andrés got real lucky there.
+98292	How's it looking, Lu?
+98293	Rafa! You good?
+98294	~t~~sl:0:3.67~In Spanish: That's why I don't send any electronics to my kid.~sl:0.22~In Spanish: No cellphone, no tablet, no shit.
+98295	No chance.
+98296	~sl:0:1.5~So, so, so... what do, uhh,~sl:0~revolutionary socialists do for a good time, huh?
+98297	You've had time.
+98298	Let's clear out.
+98299	And quiet.
+98300	Shoot them!
+98301	~t~In Spanish: She's climbing down!
+98302	Yeah, gotta check that one out, nice.
+98303	Well, y'know, money people, man. Y'know, it's out of my hands.
+98304	~sl:3.55~Don't let me go.
+98305	What? No, no, that's absolutely out of the question.
+98306	~sl:0:1.3~Hang tight, keep him safe.~sl:0.77~We'll take these guys out and we'll get to you.
+98307	Fucking Gustavo.~n~~m~Andrés!
+98308	Rafa, you good?
+98309	Alright. Guess we'll get to it later.
+98310	~t~In Spanish: Do you like the Chocolossus from here? They taste kinda weird to me.
+98311	Save Rafa, I'll get Andrés!
+98312	Can we go to Marbles?
+98313	Yeah. Alright, c'mon. C'mon, 'cmon.
+98314	You're lying!
+98315	Cover, now!
+98316	And Lucia was knocked to the ground,
+98317	There's not a lot to it, Andrés...
+98318	Chopper bailed!
+98319	There's no money to give.
+98320	Jay? I said, stop!
+98321	Well, that was nice.
+98322	~t~~sl:0:2.48~Oh-oh, shit, shit! Uh, umm... uh, Nine One Nine!~sl:0.14~In Spanish: Oh, ma- It's the top of the top, you know.
+98323	Lu's gonna keep quiet, hop on out, get a high angle on the meet.
+98324	~t~In Spanish: Shit. She's here!
+98325	As soon as we get the money, you get the boy.
+98326	César's stepping back at Megamundo, and Petra is stepping up.
+98327	Where's the kid?
+98328	Nice, kid.
+98329	Oh shit, Lucia- look!
+98330	The kid, Lu.
+98331	But skip to the part when I come in.
+98332	Bro, I was about to start acting. What the fuck?
+98333	Hey, you got both of us.
+98334	This communism shit's real popular.
+98335	We're here now, what's the latest?
+98336	Gustavo says he's with the kidnappers. Just... keep going up ahead.
+98337	~sl:0:3.21~Hey! I-if César wanted you to handle this,~sl:0.02~he would have asked you to handle this.
+98338	Oh, and these guys helped out a little too, you know?~tone~ [laughs] ~tone~
+98339	In front of us!
+98340	Just take a breath. Don't freak out.
+98341	Hey, gimme one of your guns.
+98342	Get Andrés, I'll get Rafa!
+98343	~sl:0:3.06~Andrés, Andrés... why I don't make a couple of calls,~sl:0.19~and find out what is going on?
+98344	Yo. You don't get that boy soon, we're in trouble.
+98345	Gustavo!
+98346	What? No fucking checkpoint? So cheap. These guys suck!
+98347	Y- y- you can't blame the soldiers for the war, right?
+98348	And you know what? I'm fucking done being threatened here.
+98349	The funds, bro. How they looking?
+98350	Okay. You're driving.
+98351	I'm good! Got some guys by that ATV!
+98352	Goddamn it, Lu! He got away!
+98353	You did good, man. Just need to get everyone out.
+98354	Wish I was.
+98355	They're gonna kill him!
+98356	Faster, Jay.
+98357	If this bike will let me. Hold on.
+98358	~t~In Spanish: Hey, you're fuckin' dead!
+98359	But you have to find him, fast.
+98360	Okay, so, uh, let's go over it again.
+98361	Oh, like, my knee!
+98362	Nice work, bro.
+98363	Oh, sorry.~n~~m~Let's get some ice cream.
+98364	Dick-wads on our back!
+98365	Rafa, it's okay! I'm here! Everything is gonna be okay.
+98366	Rafa! Are you safe?
+98367	Yeah, it's called acting, bro!
+98368	~sl:0:3.28~Full disclosure, I did have her transferred out the company.~sl:0.23~It was so awkward, you know?
+98369	~sl:1.65~Yeah, yeah.
+98370	Keep firing.
+98371	~sl:0:0.85~Okay.
+98372	Bullseye!
+98373	~sl:0:2.02~Just trying to engage you in some...~sl:0.36~polite conversation, while we wait on the banking team.
+98374	Wha- what's happening?
+98375	We're coming to get you. Where are you?
+98376	Looks like Abe's gonna get his contract.
+98377	Okay, it's just-~n~~m~Hey.
+98378	It's like really fuckin' close!
+98379	I'm holding!
+98380	'Ey, puta!
+98381	Close your damn mouth, brat!
+98382	Yeah, more guys.
+98383	Heading in!
+98384	I thought about Rafa, and I knew I had to step up.
+98385	Don't you think if I could take it all back now, I would?
+98386	Ten, uh... six o'clock! No- Three! Three!
+98387	Dad, stop.
+98388	They flanking us, bro. Look out.
+98389	~sl:0:1.68~No, can you wiggle it? Wiggle it the other way...~sl:0.48~The other way, man. Your other left, dude, your other left!

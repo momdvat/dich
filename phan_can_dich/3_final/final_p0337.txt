@@ -1,0 +1,352 @@
+# GTA6 VIET HOA | phan final_p0337 | 347 dong | id 315256-315602
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 347 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0337_ban_dich.tsv
+# --- nhom 0x260f103c8ed87f72 ---
+315256	Muscular pickup with a broad silhouette, usually protected by modern security features.
+315257	Bale Trailer
+315258	Modern convertible with a bold, muscular design. May have modern security features.
+315259	Airmule
+315260	Aggressively-styled four-door sports coupe. May have modern security.
+315261	Rebla GTS
+315262	Flashy, convertible sports car with stylish Italian design. Nimble and aerodynamic, usually with advanced security features.
+315263	Vintage 1970~case_lower~s~case_end~ cruiser bike. Heavily constructed for a comfortable ride.
+315264	Granger
+315265	'69 Gauntlet Custom
+315266	Elegant 1960~case_lower~s~case_end~ sedan with a lengthy, angular design. May be protected by modern security.
+315267	Retro-styled sports bike, built with modern technology. Speedy and stylish.
+315268	Midsize powerboat commonly used for diving expeditions off the Leonida coast.
+315269	Trailers
+315270	'95 Hellion
+315271	Large commercial fishing vessel, specially designed for catching shrimp.
+315272	Yosemite 1500
+315273	XLS
+315274	Police Garda
+315275	Alvino V1
+315276	'67 Transgressor
+315277	'84 Bobcat XL
+315278	Montagne Pickup
+315279	Popular midsize truck with a modest bed. Versatile and reliable.
+315280	Elegant modern chopper with retro 1950~case_lower~s~case_end~ styling. Comfortable and curvaceous.
+315281	Police Buffalo
+315282	Quirky golf cart, customized to resemble a miniature vintage roadster.
+315283	Clarion
+315284	Crawler excavator with a powerful articulated arm. Used in various heavy industries.
+315285	Large food truck, with service windows and a generous preparation area.
+315286	Pumper
+315287	Tough multipurpose military truck, adept at handling various terrains. Fitted with modern security features.
+315288	Paragon
+315289	Compact sports sedan with a reserved, minimalist design. Ideal for inner-city driving.
+315290	CB69
+315291	Distinctive muscle truck with an aggressive profile and a long pickup bed.
+315292	Schutzen
+315293	Kayak
+315294	Powerful modern sports car with a bold, predatory profile. Often fitted with advanced security features.
+315295	Sandking XT
+315296	Sanchez
+315297	Small, flat-bottomed passenger boat. Perfect for fishing in shallow waters.
+315298	Police Riot
+315299	Versatile light helicopter in service across Leonida in a range of private and commercial roles.
+315300	Landstalker XL
+315301	Boomazoom
+315302	SuperVolito
+315303	Bulldozer
+315304	Boxville
+315305	Reliable multipurpose van with ample cargo space. Used for various commercial purposes.
+315306	Barrage
+315307	Antique 1970~case_lower~s~case_end~ dirtbike. Heavier than many modern equivalents, with a chunkier frame.
+315308	Modern, midsize passenger helicopter. Fast and maneuverable with a range of uses.
+315309	Baggage Trailer
+315310	Large, luxury SUV with a spacious interior and a bold, aggressive profile. Thrives in a variety of roles.
+315311	Sedna
+315312	Valkyrie
+315313	Powerful antique muscle car. Aggressively styled, and often has modern security features.
+315314	Comfortable, versatile minivan with plenty of passenger space. Popular with families.
+315315	Calypso
+315316	Sleek, high-performance sports bike with an aerodynamic silhouette.
+315317	Classic American coupe with iconic 1970~case_lower~s~case_end~ styling. May have modern security features.
+315318	Contender
+315319	'98 Stanier
+315320	Luxury minivan with a roomy, well furnished interior and high roof. May come with modern security features.
+315321	Small, flat-bottomed boat designed for navigating shallow waters. Ideal for short fishing trips.
+315322	Single person, sit-on-top kayak. One of the quietest ways to travel Leonida's waterways.
+315323	Long-distance coach used for cheap cross-country journeys.
+315324	Reliable tractor with an enclosed cab, a popular choice in the farming industry.
+315325	Freight Car
+315326	'32 Hustler
+315327	Asterope GZ
+315328	Swamp Blaster
+315329	Mammatus
+315330	'82 Crawler
+315331	Modern semi-truck with a streamlined design and a large sleeper for extended journeys.
+315332	Small powerboat used by the cops for patrol and incident response. Fitted with advanced security features.
+315333	Aggressively-styled sports sedan with a bullish profile and plenty of muscle.
+315334	'98 Burrito
+315335	Luxury, quad-engine powerboat, perfect for either fishing or leisure cruising.
+315336	'77 Bandito
+315337	Retro 1970~case_lower~s~case_end~ motorhome, recognizable by its boxy, angular design and cozy living space.
+315338	Airboat 09
+315339	Mr Tasty
+315340	Chic motor scooter with retro styling, well-suited to city living.
+315341	Highly specialized vehicle designed for towing large aircraft around a runway.
+315342	Compact two-seater with a rugged 1980~case_lower~s~case_end~ design. A true workhorse.
+315343	Heavy-duty telehandler with a telescopic lifting arm. Used in construction, agriculture, and other industries.
+315344	Quintessential 1980~case_lower~s~case_end~ station wagon. Sturdy, angular, and very spacious.
+315345	Agile, modern sports coupe with rounded styling. Perfect for tight corners.
+315346	Antique biplane with an iconic twin-wing design. Perfect for precision stunts, thanks to its superb maneuverability.
+315347	Bison
+315348	Sporty, midsize sedan. Popular since the 1990~case_lower~s~case_end~ for its reliability, versatility, and space.
+315349	Police Maverick
+315350	'86 Rancher
+315351	Neon
+315352	Furrow TC 2350
+315353	Classic American muscle car with an unmistakable silhouette. Sometimes has modern security.
+315354	'81 Phantom Custom
+315355	City bus in service as part of Leonida's mass transit system.
+315356	Private taxi available for hire across Leonida.
+315357	Tough, solidly-constructed ATV designed for use in agriculture and rural industries. Ideal for off-roading.
+315358	'70 Ganado
+315359	Uncommon off-road truck. Powerful and resilient, with a large bed in the back.
+315360	Light ATV, ideal for off-roading. Agile, sure-footed, and great at getting air.
+315361	Sporty sedan with a muscular silhouette, often protected by modern security features.
+315362	Yakuruna
+315363	Midsize sedan from the turn of the century. A functional multipurpose ride.
+315364	Massive industrial dump truck primarily used for mining and heavy excavation.
+315365	Popular midsize truck. Many are used for towing by Leonida's garages and impound businesses.
+315366	This is a Transit Service Vehicle. Its manufacture date is not known.
+315367	Premium taxi with extra passenger space.
+315368	Freight Container
+315369	Ambulance used by the emergency services to treat and transport patients. Fitted with advanced security.
+315370	Electric sedan that has grown in popularity. Agile, quiet, and often protected by modern security features.
+315371	Classic convertible coupe with pop-up headlights. Some have modern security.
+315372	Pontoon
+315373	Bombora
+315374	Wastelander
+315375	Rugged, military-inspired SUV with raised suspension for effortless off-roading. Likely to have modern security.
+315376	'96 Infernus
+315377	Trailers Flatbed
+315378	Compact, nimble sports coupe with muscular design. Usually has modern security.
+315379	Sleek, sporty, three-door coupe with above average space. Often protected by modern security.
+315380	'95 Cheetah
+315381	Dependable semi-truck, designed for hauling heavy loads. Used in large numbers across Leonida.
+315382	'65 Dominator
+315383	Compact, lightweight personal watercraft. Speedy and nimble.
+315384	Itali RSX
+315385	Iconic 1960~case_lower~s~case_end~ roadster blending style with brute power. An American classic.
+315386	L35P
+315387	Nimble, no-frills truck with distinctive 1980~case_lower~s~case_end~ styling. Compact and functional.
+315388	Brigade
+315389	Powerful rigid inflatable boat with an aerodynamic silhouette. Ideal for speeding through the Keys.
+315390	'95 Bison Turret
+315391	Mini truck used primarily for short runs, particularly popular with small businesses.
+315392	'77 Manana
+315393	'85 Sentinel
+315394	Coquette D10
+315395	Elegant 1960~case_lower~s~case_end~ sports car with a smooth, curvaceous silhouette. Often fitted with advanced security.
+315396	Bison 1800
+315397	Compact muscle car with distinctive 1960~case_lower~s~case_end~ curves. Likely to have modern security.
+315398	Supersonic fighter jet. Heavily armed, and capable of extreme speeds.
+315399	Agile, single-propellor light aircraft. Designed for dusting crops, but also excels at aerial acrobatics.
+315400	Tall crawler crane used in construction, with an articulated arm for lifting heavy loads.
+315401	Police Sovereign 107
+315402	Zorrusso
+315403	High-end supercar with scissor doors and enough power for any track race. Likely to have advanced security.
+315404	Luxury convertible coupe with a commanding design, often protected by advanced security.
+315405	'72 Cliffhanger
+315406	Police Stanier G2
+315407	Popular, spacious sedan designed with comfort in mind, dating back to the 1990~case_lower~s~case_end~.
+315408	Aphid
+315409	Sandking XL
+315410	Sugoi
+315411	Tanker
+315412	Cutter Predator
+315413	Lifeguard Blast
+315414	Avarus
+315415	Montagne
+315416	Small, well-furnished powerboat, perfectly suited to recreational cruising.
+315417	Compact sports car with a rounded, aerodynamic design. May be protected by advanced security.
+315418	Iota
+315419	Dubsta
+315420	'65 Buccaneer
+315421	Fire Truck
+315422	Sovereign 107
+315423	'90 Elegy
+315424	High-end SUV with an aerodynamic design and a sportier look than many cars in its class. Often has advanced security.
+315425	Popular muscle car with an imposing profile backed up by plenty of power.
+315426	Armored van used by law enforcement to transport personnel to major incidents. Has advanced security features.
+315427	Modern luxury sedan with a smooth design. Spacious and dependable.
+315428	Light, single-propellor seaplane, capable of landing on water. Ideally suited to Leonida's geography.
+315429	Water taxi designed for ferrying passengers across short distances.
+315430	'59 Devanity
+315431	Traditional American pickup with proven durability. Simple and dependable.
+315432	Popular dirt bike that excels on uneven terrain like mud and sand. Tough and reliable.
+315433	'03 Double-T
+315434	Gresley XT
+315435	Premium sports SUV. Comfortable, spacious, and ideal for both urban journeys and rural trips.
+315436	Luxury convertible coupe with sleek, futuristic bodywork. Often has advanced security.
+315437	Stanier G2
+315438	Vitello
+315439	Compact, rugged truck with a lean, functional design. Simple, but gets the job done.
+315440	Volatus
+315441	Growler
+315442	High-end speedboat that combines raw power with tasteful refinement.
+315443	'74 Vamos
+315444	'72 Tulip
+# --- nhom 0xc6f21ac95d5e5238 ---
+315445	Feels off... stay ready.
+315446	Nah, that ain't flying over here homie.
+315447	Bruh, what he on?
+315448	We got a problem! Need backup ASAP!
+315449	You still sittin' there?
+315450	They gotta be dumb if they think they safe here.
+315451	Yeah, keep going, bitch!
+315452	Oh fuck, the dog is dead!
+315453	If I see you again, you ain't leavin' on your feet.
+315454	Watch yourself, bitch!
+315455	You didn't get that from me.
+315456	I'm talkin' to you, dumbass!
+315457	What's happening, brother?
+315458	Yo, I need backup now!
+315459	Somebody broke in! Get ready!
+315460	We know you, cuz?
+315461	Y'all ain't leaving how you came in, I can promise you that.
+315462	Don't try me, fucker, 'cause I won't hesitate.
+315463	We can stop, they gone.
+315464	Shit, we all got one of those!
+315465	You tryin' to start somethin' or what?
+315466	You weird as hell, bro. Get lost.
+315467	Yeah, chump!
+315468	That's right. Stay quiet.
+315469	Bruh, last warning before you become roadkill.
+315470	Last. Fucking. Chance.
+315471	Oh, you a bitch!
+315472	Ay, watch where the fuck you goin'.
+315473	Same shit my G...
+315474	Oh, you got a death wish, huh?
+315475	I'mma gut you!
+315476	Next time, you ain't walking away clean!
+315477	Ayo, come play tough over here!
+315478	Ay! Don't ignore me, bitch!
+315479	Bro really think he a problem. A'ight, let's see.
+315480	Ayo! What the fuck is you on?
+315481	Yo, get your dumb ass down!
+315482	Get. The. Fuck. Out. Now.
+315483	Don't do this, man! We ain't gotta go there!
+315484	Am I speaking a different language? Move!
+315485	Chill out homie.
+315486	Don't get slapped now lady, you might like it...
+315487	What's good cuz?
+315488	Ay, I ain't seen shit... I'm gone.
+315489	This ain't where you wanna be, G.
+315490	Where all that energy go?
+315491	Next move you make better be outta here.
+315492	Yo, you shouldn't be here doggie.
+315493	Ayo, move that piece of shit.
+315494	Spot 'em, got 'em!
+315495	Shut your dumb ass up, this ain't your fight.
+315496	You know this where bodies turn up, right?
+315497	Oh, appreciate you homie.
+315498	You're done bitch!
+315499	Man, fuck all that...
+315500	You tired lady? 'Cause you been running through my mind!
+315501	We not the ones to test, I can promise you that...
+315502	Yeah, you better start running.
+315503	Say it again, see what happens.
+315504	Move, man. I ain't askin'.
+315505	Oh, you back again? You ain't smart, huh?
+315506	Nah, you ain't worth it.
+315507	Somebody creeping out here...
+315508	She really think she live.
+315509	Man, stop playin' with 'em. End this shit.
+315510	Oh, you a baddie huh?
+315511	Oh you tough? Show me then!
+315512	Man, just drop 'em already.
+315513	You outta your league, bruh. This real life.
+315514	Hurry before I shoot!
+315515	I said move! Before I make you.
+315516	Bruh, don't test if you don't wanna get stretched!
+315517	A'ight, you understand this?
+315518	We on that? Say the word.
+315519	Whoa... a'ight, a'ight, you got it.
+315520	Yo, one of the homies dead out here!
+315521	Nah, ain't like I'm scoring no points off you.
+315522	Where he at?
+315523	Ay, I need bodies over here! Move!
+315524	Ayo, the fuck is this? Get out!
+315525	I ain't tell you to stop. Move.
+315526	Oh, this about to be funny.
+315527	Where the other one go?
+315528	Yeah, keep sniffin...
+315529	Fuck you doin' here? I know yo' ass don't want a room...
+315530	Ay, help me hunt this fool down.
+315531	That was awkward as hell.
+315532	Come back when you ready to go!
+315533	If I gotta tell you again, you ain't walkin' outta here.
+315534	Oh shit, they got backup!
+315535	Bunch of pussies.
+315536	I'mma be nice. You got five seconds to leave.
+315537	They really outta there.
+315538	Hey! You ain't got no boat over here, fuck you doing?
+315539	Shut up ho!
+315540	You real bold steppin' through here, huh?
+315541	Yeah fuck you then!
+315542	You should take the easy way out while I'm still givin' you one.
+315543	Ayo, you got ears right?
+315544	I got this. Fall back.
+315545	I need bodies here. Now.
+315546	You tryin' to test my gangster?
+315547	Later yo.
+315548	You really out here thinkin' you doing something...
+315549	Yeah, good fucking idea.
+315550	Uh, what's good?
+315551	Fuck this, you not 'bout to get me locked up.
+315552	Cute. Now get the fuck on.
+315553	Oh, you got a death wish coming back here?
+315554	She slacking off again? Typical.
+315555	Ayo! That's my ride, you stupid bitch!
+315556	Ayo, why everybody disappearing? This some setup shit?
+315557	They got our stuff!
+315558	Look at 'em!
+315559	Next time, we ain't talkin'.
+315560	The fuck you lookin' at?
+315561	She know her role huh? You got her housebroken and shit.
+315562	You done now!
+315563	I ain't tellin' you twice. Bounce.
+315564	Walk the way you came. Don't come back.
+315565	Say one more word. Make my day.
+315566	This your last warning, I'm tellin' you
+315567	Get your girl in check before she get y'all both fucked up.
+315568	Ayo! Somebody get this ho before I do!
+315569	Yo, you see that? Ain't just me, right?
+315570	They taking the ride!
+315571	Ay, you took a wrong turn, my guy.
+315572	Let me borrow her for a night! Then it up to her if she come back!
+315573	Fan out! Find 'em!
+315574	See them?
+315575	Hop on out that motherfucker! Now.
+315576	You lost or just stupid?
+315577	Don't nobody care, bruh. Walk away.
+315578	The fuck you think you doin'? Back up!
+315579	Ay, go fuck yourself!
+315580	Fuck off, slut box.
+315581	Last warning yo. Walk away.
+315582	You think I won't leave yo' shit leaking?
+315583	Fuck, you got it.
+315584	Okay homie.
+315585	The fuck you yappin' at now?
+315586	Come on now, let me in.
+315587	You don't even need that no more.
+315588	Yo! Where the fuck is everybody?
+315589	A'ight, remember you asked for this...
+315590	Boy, you playin' with fire.
+315591	Sheesh, that don't look good.
+315592	Ay, nosy motherfucker, you tryin' to hear somethin'?
+315593	Every single one of y'all... beat it.
+315594	Good lookin' my G...
+315595	This fucker came back!
+315596	Step the fuck back before shit get ugly!
+315597	Shit, I can't see them, fuck it.
+315598	Ay, eyes up! Check this out!
+315599	I see 'em. Relax girl. I got it.
+315600	Relax, you ain't the only one strapped round here...
+315601	A'ight, you got it.
+315602	You in way over your head, shorty.

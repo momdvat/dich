@@ -1,0 +1,314 @@
+# GTA6 VIET HOA | phan story_p0144 | 310 dong | id 49014-49324
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 310 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0144_ban_dich.tsv
+# --- nhom 0xe1706a8c848e2292 ---
+49014	~sl:0.73~This is totally the best table.
+49015	~sl:0:0.9~Let's move it.
+49016	We need to get Mr. de León out of here!
+49017	~sl:0.42:1.06~Yeah...~sl:2.02~I love you too, man, yeah.
+49018	~t~In Spanish: Got eyes on the target!
+49019	Mm, yeah, fuck 'em, I'll duck 'em, kiss my ass, ho, come and pucker,
+49020	It's a long story, we were out.
+49021	Tits all over my DMs, marriage proposals,
+49022	Thanks, beautiful.
+49023	Oh, bro, who isn't talking about me right now, man?
+49024	But it's my usual table.
+49025	Here we go, have you seen it? Look at that.~n~~m~Yeah.
+49026	~sl:0:1.4~The dorky English guy!~sl:0.01:1.48~The guy with the fuckin' bucktooth!~sl:0~He's up there too, is he with her?
+49027	Hey! come back!
+49028	Oh! Kaboom!
+49029	~sl:2.46~Open the door! Faster!
+49030	Bro! Come to the booth!
+49031	Head for the stairs.
+49032	~sl:0:2.73~What the fuck? W-what you talk- we-we're talking here, man. What-?~sl:0~You know who we are?
+49033	Like, get right on top of me, bro.
+49034	~sl:0.12~Don't leave me, bro!
+49035	Valet, that's for you. Look after it.
+49036	Come on, tell 'em to check their mails.
+49037	~sl:0:3.08~I don't know, bro... all these fucking questions, man, look, look...
+49038	~sl:0:2.56~So fuckin' fire.
+49039	Mr. de León!
+49040	Andrés?
+49041	~sl:1.29:2.92~Woah, woah, woah, you feel that beat, man?~sl:0.05~Woah, woah, woah, yeah!
+49042	Hey, uh, I'm here to see the Navarros.
+49043	~sl:0:2.4~Talking to some producers about some big projects, but,~sl:0:1.27~you know, I gotta be picky about my shit,~sl:0:1.35~you know how that shit goes, right?
+49044	Don't.
+49045	No, that's unnecessary. I got my own team.
+49046	~sl:0.64~Where the hell are you, bro?
+49047	Donatello.
+49048	~sl:0.5~Fucking fireworks!
+49049	~sl:1.08~Bro, watch the garden, man!
+49050	You want some, Jay?
+49051	~sl:0:1.53~J-Dog, where you at, man?~sl:0.06:2.52~I'm out here rawdogging this downstairs bar, man.~sl:0~I need fucking protection, dude.
+49052	~sl:0:1.77~Uh... agh, fuck, It doesn't matter.~sl:0.31:1.94~I shoulda been on a press tour, man...~sl:0.28~I shoulda launched my own fragrance.
+49053	~sl:0.33:1.62~Oh shit! Stay here.
+49054	~sl:0:1.3~No, no, no...
+49055	~sl:0:1.52~Yeah, I dunno.~sl:0.57:1.54~Hey, have you got bands for the booth?~sl:0~'Cause like, we could check in there.
+49056	Oka- wha- uhh...
+49057	Yeah, it's strong, alright.
+49058	Oh, no-no-no-no-no, fuck!
+49059	~sl:0:2.94~These lights are crazy!
+49060	~sl:0.19:1.35~Ooh, thank you, thank you, thank you!
+49061	~sl:0:1.75~Leave the plant, c'mon!
+49062	Yeah, yeah, of course. Okay, man.
+49063	Oh yeah? Okay, right.
+49064	Picked up a tail.
+49065	~sl:0:0.6~Yo, Nayib!
+49066	Other side of the platform.
+49067	This night kinda sucks.
+49068	For real? Okay...
+49069	Come on, Hector, call me...
+49070	~sl:0:1.91~But I don't know, maybe if it was a movie,~sl:0:2.69~you know, like reinvent myself in the big screen.
+49071	A lot.
+49072	Something's going down.
+49073	Okay, you need to back off.
+49074	~sl:0:3.1~Ah fuck, I'm gonna hurl... Ah fuck...~sl:0.4~Oh shit, oh shit... I- I'm gonna hurl.
+49075	~sl:6.69:1.33~Oh, man...
+49076	~sl:0:1.0~Are you lost?
+49077	Look, that's all I fuckin' know.
+49078	Where's he gone?
+49079	C'mon, I'm good, I'm good. I'm good.
+49080	Wait, do you even have a TV?~tone~ [laughs] ~tone~
+49081	~sl:0:1.2~He's fine.~sl:1.81~Step on it.
+49082	~sl:0:3.25~Fuck, my mom used to be so hot for you, dude.~sl:0.1~She had a poster of you on her wall, dude.
+49083	Okay, okay, okay... okay... Yo!
+49084	~sl:0:1~'Scuse me.~sl:0.34:0.91~This was fun.
+49085	~sl:0:1.59~Like sick animals or some shit.~sl:0.04~Whatever's gonna make me look good.
+49086	Alright man, don't tag me. Keep it locked in the vault.
+49087	Those girls. Over there. You see them? The hotties, bro.
+49088	So fucking close...
+49089	What! What! What!~n~~m~Wow.
+49090	~sl:0:1.68~Ah, thanks man, thanks man.~sl:1.29:1.86~Agh, lima gives me hives, bro...~sl:0.83~Yeah, yeah, yeah, Jason...
+49091	Hey-hey-hey, I-I know them, they're cool!
+49092	Stay with your principal.
+49093	Come on. With me.
+49094	C'mon, make it happen, J-Dog. Make it happen!
+49095	We can still drink it though, right?
+49096	J-Dog! We are dry up here, bro! Where are you?
+49097	~sl:0:4.13~I'm gonna order more drinks than they've ever seen.~sl:0.49:4.3~Three thousand... four, five fucking thousand...
+49098	Can't have anything nice.
+49099	~sl:0:2.21~Donatello! You're in my spot, man.~sl:0:2.07~Ahh, I'm just fucking with you.~sl:0~Andrés de León. Nice to meet you, bro.
+49100	~sl:0:3.38~The gardener, whatshisname, just, like, gardened that.
+49101	“running the optics on this thing”.
+49102	Andrés de León?
+49103	But he fuckin' said?
+49104	Move! Stay down.
+49105	~sl:0.22~Occupied!
+49106	Are you seeing this?
+49107	It's getting light out. What the fuck happened?
+49108	Help me up bro! Help!
+49109	De León! You're coming with us!
+49110	~sl:0:1.26~Secure?~tone~ [dismissive tut] ~tone~~sl:0.86:2.72~Bro, it's like the hardest club to get into in the city.~sl:0.05~And Pretzel's playing tonight!
+49111	It's not a fucking zoo, okay. Don't stare.
+49112	We'll kill you if we got to!
+49113	Yeah, right, look! I was there. I was one hand!~tone~ [laughs]~tone~ It's so cool.
+49114	~sl:0.65~Yo, how cool is your job right now, dude?
+49115	Aww, shit, now it's fucking dripped on me! Asshole.
+49116	~sl:0:1~You know what, fine, fuck it,~sl:0~give me number seven, but this ain't over,
+49117	Andrés de Leon!
+49118	~sl:0.3:2.66~Can't believe I was gonna share my molly with those fucking bitches.
+49120	If we can't get into the booth, we should just go.
+49121	Keep VIP in the center.
+49122	One of the good charities.
+49123	Shut up, Debora. We all suffered that night.
+49124	~sl:1.16:1.14~Mama...
+49125	The guy off the telenovela, parce. You know him?
+49126	~sl:0.27~Over there, bro!
+49127	Yeah, we need some more, J-Dog!
+49128	Booth, J-Dog! Booth!
+49129	~sl:0:0.9~What?
+49130	Someone save me!
+49131	FAP helicopters inbound. They're not giving up yet.
+49132	~sl:0.22~Bro! Bro, help!
+49133	Bro, I need your help with Hector, man.
+49134	~sl:0.89~Oh, shit, okay... adios!
+49135	Let's get fucked up!
+49136	J-Dog, where you going?
+49137	And we'll want to speak to you, too, Mr. de León.
+49138	Who's up there? That chick? That we sma... is she up there?
+49139	Okay. Okay. Hey, you've seen the video of me on the news, yeah?
+49140	~sl:0:2.83~Yeah, my boss, over there, table seven.~sl:0.23~Said he's emailing an order for drinks.
+49141	Take 'em out, then we cross.
+49142	Hey, I missed you, bro!
+49143	~sl:1.08~Is that a new color?
+49144	~sl:2.44~Bye!
+49145	He knows him. Hey, have you seen Andrés?
+49146	He's a movie star, you assholes!
+49147	We got a bike.
+49148	real boss bitch in a Sprinter, turn a hot bitch to a simmer,
+49149	Hey, what the fuck? Did we forget we're here to party? C'mon!
+49150	Rush all the money talk...
+49151	~sl:0:2.56~I mean, if the DJ doesn't like phones,~sl:0.03~why's he always on his phone?
+49152	over three million views. And counting.
+49153	~sl:0:1.0~He's the best.
+49154	~sl:0:2.55~There you go. It's gonna take a while to kick in.~sl:0.42~'Ey, 'ey, did you eat? 'Cause I didn't eat.
+49155	How's it going? Did you get my DM?
+49156	~sl:0.52~Oh shit! Fuck, fuck, fuck! Fuck...
+49157	~sl:0.23:1.45~This is ridiculous.
+49158	~sl:0:1.55~Fuck! That means he's coming for me!~sl:0.06:1.98~He's coming for me! Holy shit!
+49159	Best bodyguard ever.
+49160	~sl:0:1.1~Is he alright?~sl:0.85:1.15~Good.
+49161	I live in your house, señor.
+49162	~sl:0:0.9~I got you.~sl:1.51:1.75~Go! Shit.
+49163	I mean, I totally missed yoga for this...
+49164	~sl:1.62:1.16~Watch out! Shit!
+49165	We're gonna get him back.
+49166	Señor, uh, put that down!
+49167	Back in a sec.
+49168	~sl:0:1.49~Yeah, yeah, for sure. Jason.~sl:0.09~Alright, everyone say, "Let's get fucked up!"
+49169	~sl:1.57~Time is getting weird! Help me up, bro.
+49170	~sl:0:3.14~Whatever. Not cool, dude.
+49171	Hey, there he is!
+49172	It's fucking crazy.
+49173	Are you sure you know who you're talking to?
+49174	~sl:0.99:4.88~Fuck! Man, he's got my table and my girls. Motherfucker!
+49175	You need to switch sides!
+49176	Now, these chicks I know. Hey!
+49177	~sl:0.31:0.99~Yo, how do I look?~sl:0.72~I look okay?
+49178	I said nobody move!
+49179	Jason! Jason!
+49180	Can we go please?
+49181	~sl:0:1.6~Oh, yo, J-Dog! Up here, bro!~sl:0~Up here. That- that's my security, Jason. He was there, too.
+49182	Say that again?
+49183	I'm on fire, bro. That video of me hanging from the helicopter,
+49184	~sl:0:2.13~Yo, yeah-yeah-yeah, a-and then I told the motherfucker...~sl:0:2.58~I- I looked him straight in his eyes and I was like,~sl:0~“you gotta kill me first.”
+49185	~sl:0:3.3~Oh... I'm going off the deep end, bro.~sl:0.27:1.95~I'm going off the fuckin' deep end,~sl:0:2.59~what the fuck they did they put in this tuci?
+49186	You gonna go find your boy?
+49187	You need help?
+49188	We got it, here.
+49189	No idea who she is.
+49190	~sl:0.08:1.99~No, no, no way, dude, alright?~sl:0:1.79~Behind the decks is where I belong.~sl:0.13~I'm a performer, I need eyes on this, you know that!
+49191	Tell me where the fuck he is.
+49192	~sl:0:2.65~Oh, yeah! You wanna hit the dancefloor?
+49193	~sl:0:1.72~Yo. How's Abe, man?~sl:0.07:2.21~Yo, you got to tell him I'm still working on César.~sl:0.92~Old guy's kinda busy, you know what I'm saying?
+49194	How could you?
+49195	Shut the fuck up! Come on, come on!
+49196	~sl:0:1.51~Nah, nah, nah, nah! You know what?~sl:0.04~Me and him should work together, bro.
+49197	~sl:0.11:2.43~Oh, yo, J-Dog. My-my drug dealer's outside.~sl:0.07:1.64~Can you go, uh, meet him real quick?
+49198	'Kay. Thanks.
+49199	Hey, come on, man. We need them drinks.
+49200	Choppers are standing down. Looks like we're clear.
+49201	~sl:0:1.94~Donatello. You're in my spot, man!~sl:0.26:2.49~Nah, I'm just fucking with you, man. I'm an actor, too.~sl:0:2.25~Andrés de León. Pleasure, pleasure, pleasure.
+49202	~sl:0:1.43~They've got birds in the sky.~sl:0.18~How did they mobilize so quickly?
+49203	You were supposed to be watching him.
+49204	~sl:0.7:1.96~Holy shit... Oh my God...
+49205	IRL, baby. Fucking method acting on crack, right?
+49206	Andrés de León? No way...
+49207	Got like, forty missed calls, bro, I'm fucked!
+49208	Not fucking cool, bros.
+49209	Drink up, bro.
+49210	Shoot them, bro!
+49211	Yeah, probably... I don't know. My phone's been kinda blowing up.
+49212	~sl:0.39~It's this guy!
+49213	Take them down already!
+49214	~sl:0:3.64~Yeah. King Kong and Godzilla ain't got shit on me!
+49215	All my Dimez, in the club, me and my twin, making a dub,
+49216	~sl:0.45~Not my beautiful face! This is how I make money!
+49217	C'mere... that's my guy, right here...
+49218	Office is down here.
+49219	~sl:0.65:0.9~Pardon.
+49220	We're gonna get into the booth, man.
+49221	Text me a photo of what there is.
+49222	Yeah! And you know what you need to bring, right?
+49223	~sl:0:0.9~More of 'em!
+49224	Oh, shit.~n~~m~Whoa...
+49225	~sl:0.41:2.86~Oh my God! Andrés! Over here! Yeah!
+49226	It's gonna be okay.
+49227	~sl:0:0.9~Oh, shit...
+49228	Hey... Rocco?
+49229	~sl:0:1~He knows him!
+49230	Just fucking... shoot 'em!
+49231	I wasn't gonna roll solo.
+49232	Oh shit, oh shit, oh shit, oh shit, now here I go!
+49233	~sl:0.27:2.93~No! I got it! I got it!
+49234	~sl:0.13:0.9~On it.
+49235	Here we come.
+49236	It's Andrés! Hey, fuckin' stop!
+49237	~sl:0:2.27~Wh- What the fuck is happening tonight, yo?~sl:0.08~We got to speak to the manager.
+49238	Rafa!
+49239	~sl:0:2.2~Jason! Help!~sl:1.18~Help! Help me! Help me...
+49240	Hey, uh, is uh, Gustavo here?
+49241	I don't wanna get into the middle of this.
+49242	~sl:0.69:1.67~My man! I knew you could hang.~sl:0.07:2.57~Here, wash it down with this. Oh! I forgot, I already poured it!
+49243	We're rolling, alright.
+49244	Hey, where you going? We're about to break out the molly!
+49245	I would have thought you'd be nicer to me, man...
+49246	Two more.
+49247	Wait, wait, d-don't leave me, dog. J-Jason... J... fuck, Jason! Oh, shit, Jason!
+49248	~sl:0:1.0~I got him.
+49249	Take 'em out.
+49250	Let's move it.
+49251	Yeah, light 'em up, bro! Light 'em up!
+49252	How is anyone gonna know we're here, if we can't use our phones?
+49253	We're making a play, let's go!
+49254	I'm an award winner!
+49255	~sl:0:1.63~This is fucking it! Oh my God!
+49256	~sl:0:2.28~These are the guys from before, right? FAP?~sl:0.55~The communists?
+49257	Where's all the love, brothers? Where's the love?
+49258	~sl:0:0.9~Ahh!~sl:0.91:0.9~Fuck!
+49259	Whoa! Whoa, buddy, yo- Yo, Don? Don- Yo, Don? Yo, we we're-
+49260	I gotta hydrate, man! Ah, okay, okay, okay, okay...
+49261	~t~In Spanish: Stop the chopper!
+49262	Yeah, yeah. Coming, man.
+49263	~sl:0.07~J- J-Dog!
+49264	I don't even do that much upper body, bro. It's all core.
+49265	Are you sure that's wise?
+49266	Okay, but ask if he's got any spare bands for the booth.
+49267	Mr. de León! Señor?
+49268	~sl:0:1.91~Actually, you know what? Change of plans, bro.~sl:0.18~We're going to The Vault.
+49269	You look like you're having a good time.
+49270	Come on, it's-it's-it's this way.
+49271	I don't think the girls see it that way.
+49272	Uh... get yourself one too, bruh.
+49273	Yo, keep up, man.
+49274	~sl:0:2.1~Oh, she's with that buff dude again? What was his name?~sl:0~The guy from England. That... that dorky-looking guy.
+49275	J... Jason! Jason! Jason! Jason, help me!
+49276	No. It's Petra!
+49277	You've been out late.
+49278	Oh, man, so fucking pretty!
+49279	~sl:0.85:2.44~I thought we were on the dancefloor.
+49280	You coulda been clearer about the level of the threat.
+49281	~sl:0:4.29~Starfish Island, it's more like, uh... like, uhh...~sl:0.11:1.26~What's that prison island called?~sl:0.18~In San Fierro, with the rocks and the sharks and all that shit, uh?
+49282	Hey, you got 'em?
+49283	~sl:0:1.57~Just you wait.
+49284	~sl:0:3.1~Yeah. I'm Andrés de León, motherfuckers.
+49285	~t~In Spanish: Got him!
+49286	~sl:0:3.15~Yo, dude, if you, if you ever feel like, like-like doing TV,~sl:0:2.16~we'd be the perfect home for you, bro.
+49287	Just...
+49288	Hello. How are you doing today?
+49289	'Ey, we gotta clean up here. You mind stepping aside?
+49290	Hey again.
+49291	I'm good, bro.
+49292	~sl:0:1.7~Hey man, I know, it-it sucks being VIP,~sl:0:1.45~and needing protection round the clock,~sl:0~but, you know, I don't let it get to me.
+49293	~sl:0:2.49~then coming back out to The Vault and feel like...~sl:0.54:1.55~you're living, you know what I mean?~sl:0.3:3.92~It's like, I'm alive, I love everything, I love you,~sl:0.09:2.01~I love all of you, I love everybody!
+49294	~sl:0.32:1.65~Oh fuck, the molly...~sl:0.04:1.64~The mo- the molly is gone now!~sl:0.87:2.41~I'll meet at the table, meet at the table!~sl:0.33~Holy shit!
+49295	Uhh? My tequila sin lima, bro?
+49296	How could this happen?~n~~m~In Spanish: You moron!
+49297	Am I right?~n~~m~Yep.
+49298	Yeah, I heard about this.
+49299	Let's get you out of here.
+49300	Yes, yes, of course.
+49301	~sl:0.41~Fuck... J-Dog, I'm freaking out, man!
+49302	Yo, it's Andrés! Come back to the club and meet me downstairs like, right now, bro.
+49303	They wanted action, I gave them fucking action.
+49304	Andrés! Move!
+49305	~sl:0:2.98~Aw, yeah, Hector's always busy at the start of the night, but hey!~sl:0.18~We gotta get you girls somewhere to sit.
+49306	We're going! Now. Come on.
+49307	~sl:0:0.9~Move.
+49308	Uhh, sir, leave the sandwich. We have to move.
+49309	~sl:0.48~J-Dog! The bad guys!
+49310	Jason. Duval. I think I'm gonna need clearance, Paulo.
+49311	Where you going? What's the rush?
+49312	Nobody fucking move!
+49313	I always hated your fucking shows!
+49314	~sl:0.49:2.73~Told you, Franco. I told you I was gonna talk to Hector,~sl:0.05~next time don't make me go over you, bro.
+49315	This way! What's the hold up?
+49316	~sl:0:2.49~Nikki, Gabby, what you doing, you waiting for me?
+49317	~sl:0.52~Yo, my man's got some other uses too. He's on point.
+49318	J-Dog! In this fridge!
+49319	This is my one night, man. Please. To The Vault, bro.
+49320	Yo, over here!
+49321	They said a server was coming.
+49322	How you feeling?~n~~m~Oh, dude.
+49323	'Bout to find my happy place.
+49324	~sl:0:1.92~I mean, how much I gotta spend in this place~sl:0~to get like half a smile outta you?

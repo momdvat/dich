@@ -1,0 +1,270 @@
+# GTA6 VIET HOA | phan story_p0609 | 261 dong | id 192836-193097
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 261 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0609_ban_dich.tsv
+# --- nhom 0x04c1a8a8874ed502 ---
+192836	Yup. Hard.
+192837	Don't breathe it in!
+192838	What is this pollen stuff?
+192839	Oh, you're scared to do it? You should be.
+192840	We gotta keep looking. He's nearby. I can feel it.
+192841	~sl:0:3.3~Here. You see Mr. Mangrove, use this on him.~sl:0.37~Should slow him down. Give you a chance to get a picture of him.
+192842	~sl:0:3.76~Stick knocks are a secondary skunk ape communication method.~sl:0.42~It's like language. Pitch and intensity change the meaning.
+192843	You've seen him.
+192844	Trust me... you want my help.
+192845	You wanna live, you need to run!
+192846	~sl:0:2.03~Hmm. That's him.~sl:1.57~He transferred the spores onto you. Must have got close.
+192847	~sl:0:2.57~You're awake... Okay... shit...
+192848	Breathe too much, and you'll start seeing things you shouldn't...
+192849	So, uh... you think it wants to do this to us?
+192850	I take it you've been searching for him for a while?
+192851	Ugh. That smell is crazy.
+192852	Good if you want to find him. Bad if you don't.
+192853	Stop that! It ain't funny!
+192854	Y'know, this is a fucked-up hobby.
+192855	~sl:0:1.3~Oh yeah...~sl:0.39~The real question is, how many people has he done this to already?
+192856	Hey, I think there's more of those spores over here.
+192857	Hey! Stop! You know how much those cost?
+192858	Hey, you the guy with the posters about the thing in the swamp?
+192859	~sl:1.03:1.22~You see that too, right?~sl:2.26~Shit!
+192860	~sl:0:1~Hold on.~sl:0.46~Are you saying she saw... Bigfoot?
+192861	Hey! Get over here! Got something big!
+192862	Uh... what the hell are you doin'?
+192863	Hey, I think I got something over here.
+192864	~sl:0:1.81~What the shit was that?
+192865	~sl:0:0.79~Yeah.
+192866	~sl:0:2.67~Why all the tech, if all it takes to find him~sl:0.07~is hitting a truck with a stick?
+192867	~sl:1.5:4.23~Oh. Plenty of spores. He was here recently.~sl:1.62~Drones must've scared him away. He hates them things.
+192868	Hey, this might be something.
+192869	~sl:0:2.36~Can't give up now. Never been closer.~sl:0.51:3.09~Now that I know that he knows me, I just need a new plan.~sl:0.5~I'll text you.
+192870	I'm checkin' your EMF.~n~~m~Huh.
+192871	~sl:0:1.14~You're welcome...~sl:1.05~But if you're gonna fall to pieces on me again you need to lose some weight...
+192872	~sl:0:2.66~Take the stun gun. You need to be ready for him.~sl:0.31~He's ready for us.
+192873	Here, let me show you...
+192874	You better just take this stick and hit that truck.
+# --- nhom 0x998264b2824c7982 ---
+192875	Better not see yo' ho ass again neither.
+192876	You gonna get fucked up.
+192877	Bruh, the hell?
+192878	I'mma have fun with this.
+192879	You can't do shit with me!
+192881	Stand on business, ho.
+192882	Finna spank you.
+192883	They can't do shit with you!
+192884	You understand now?
+# --- nhom 0xf7c28cbdb661543d ---
+192885	~sl:0:3.3~Okay, have you tried Cellerica's new energy boost powder?~sl:0:4.23~I literally swear by it. Like, I'm serious, actually serious.~sl:0~If I didn't love the product, I wouldn't be talking about it.
+192886	You bitch! Sorry!
+192887	Lucia! You can't say stuff like that!
+192888	Um... who are you?
+192889	Okay, why are you doing this? I don't get it!
+192890	Stop it! Use your words!
+192891	Lu, did you... um... you're having a wardrobe oops.
+192892	~sl:0:3~And I watch the vlogs, and they're so good.~sl:0.12:2.56~They really hold me accountable to stay PEACH.~sl:0.25:3.02~I really think if I can spend twenty-four hours a day~sl:0:2.15~eating, sleeping, and breathing Cellerica,~sl:0.05:2.83~I'll be on a path to unlock my absolute top potential.
+192893	Andy said you were... um... funny...
+192894	I'm so fucked... I mean... it'll be fine. This is so good, actually.
+192895	It's fine that the Manifesticks are delayed... like, fine. I'm not freaking out at all...
+192896	Um... What?
+192897	~sl:0:2.57~I've even started playing the Cellerica podcast around the house,~sl:0:1.87~even if I'm not actively listening.~sl:0.24:2.52~Even if I'm asleep, or have a guy over.~sl:0.35~I just want to get as much as I can by osmosis.
+192898	Someone get help! Get help!
+192899	Oh! Excuse me.
+192900	Girl, ouch! What did I do?
+192901	Is it that time of the month or what?
+192902	Girl, you were made for the chop!
+192903	Whoa! Please don't... Um... pretty please?
+192904	Did the Tens get a little less hot, or is that just me?
+192905	This isn't fair!
+192906	Get off me! Seriously stop!
+192907	What the f-frick?
+192908	~sl:0:3.66~My favorite episode is the one where they interview Cecelia's manicurist~sl:0:1.63~about her own wellness journey.~sl:0.12:2.8~Apparently, her secret to a clean spirit?~sl:0.45:1.5~Clean cuticles.~sl:0.04~See? I'm learning every day.
+192909	~sl:0:2.46~Babe, would you iron my Cellerica cropped hoodie?~sl:0.47:1.72~The one in flamingo, not rouge.~sl:0.41:1.92~I got written up for wearing wrinkled joggers~sl:0~and I'm not making the same mistake twice.
+192910	Hey! I'm so glad you're here.
+192911	~sl:0:5~So... I ordered six boxes of Manifesticks to sell at a market in Vice City, but~sl:0.23:1.72~twenty-four boxes showed up.~sl:0.07:3.28~And like, I got charged for them already?~sl:0~Is that normal?
+192912	And what are you up to?
+192913	~sl:0:2.94~My customers keep texting me, asking when the next shipment is coming in...~sl:0.45:1.26~I don't know what to do...~sl:0.11~I can't keep texting smiley faces and crossed fingers forever...
+192914	You could have killed me!
+192915	I don't think that's a PEACH thing to say.
+192916	Oh God... oh my God...
+192917	~sl:0:3.59~And I'll admit, it's really hard to speed-drink hot water.~sl:0:2.8~It takes a bit of getting used to, but after a week or two,~sl:0:1.47~your throat barely burns.~sl:0.1:3.74~And you're drinking it so fast, it's over before it even starts,~sl:0~so... yeah.
+192918	~sl:0:3.68~My Pillar is amazing, and has made me feel so at home,~sl:0:2.57~and she's literally Cellerica goals.~sl:0:2.99~She can sell circles around me, with her eyes shut.~sl:0:2.51~I'm working so hard to be like her one day.
+192919	Cellerica members only! Go away!
+192920	I did not sign up for all of your drama. I'm gonna go.
+192921	Keep it up, babe! I see you!
+192922	I just feel so inspired every day.
+192923	~sl:0:2.58~It's this unique mix of natural caffeine,~sl:0:2.33~plant-based endorphin boosters, and electrolytes,~sl:0:2.98~and I literally can't keep it stocked, it's that popular.~sl:0:3.26~You just mix it with a sixteen-ounce glass of hot water every morning,~sl:0:1.62~and drink it as fast as you can.~sl:0~The faster you drink it, the faster it works.
+192924	Wait, what? What? What?
+192925	Text me Lulu, okay?
+192926	~sl:0:4.26~No, it's fine. I can skip the funeral and do day two of the market.~sl:0.19:4.06~I mean, it's all about bringing Cellerica to the people who need us, right?~sl:0.44~And the money will be good... since the flights aren't refundable.
+192927	~sl:0:3.38~I just hope that when I'm a Pillar, my Whispers feel the same way about me.~sl:0.07:3.99~I want to be Cellerica goals! And I think I'm on the right path...~sl:0.18:3.21~I mean, I read the handbook every night before I go to sleep.~sl:0.32:3.03~I even, like, dream that I'm reading the handbook sometimes.
+192928	Why? Like... just why?
+192929	This cannot be happening today...
+192930	So rude!
+192931	Are you a criminal or something? Oh my God, you can't be here!
+192932	Just stop, okay? Stop.
+192933	~sl:0:3.59~Right, right, no of- of course. The four-for-one special...~sl:0.38:3.02~I just don't know how I'm gonna sell all of these before...~sl:0.41:3.86~No, you're right, you're right, I just literally need to try harder.~sl:0.18~I need to manifest!
+192934	~sl:0:2.71~I saw on the vlog that Cellerica is going to start selling~sl:0:4.48~a brand new racerback tank in... wait for it... seafoam.~sl:0~Ah! I'm so excited I can hardly sleep.
+192935	Ah! What was that?
+192936	Stop that! Stop!
+192937	~sl:0:1.96~I heard from one of the yoga teachers~sl:0:3.08~that Cecilia's favorite pose is down dog...~sl:0.39:2.17~So, I've been doing that as much as possible,~sl:0~even though it kind of really hurts.
+192938	You look amazing!
+192939	~sl:0:5.2~See, this is why you're the Pillar and I'm just... I'm just me!~sl:1.09:3.09~Thank you for changing my life, literally.~sl:0~This will... um, this will be so good for me.
+192940	How've you been, babe?
+192941	Can you believe we're here?
+192942	They don't answer my texts anymore though...
+192943	I've been so good. Look at us! Oh my God, we're thriving together.
+192944	Any day but today... Oh my God...
+192945	~sl:0:2.15~My friends from back home think I'm obsessive,~sl:0.18:1.57~but I just think they're jealous.~sl:0.08:2.18~I mean, this is a dedication.~sl:0.14:2.2~That's a strength, not a weakness!~sl:0:2.99~A weakness is not taking the reins of your own destiny~sl:0:1.43~and being your own she-ro.
+192946	There's my sister!
+192947	Ah! Whisper sister!
+192948	We're a little busy building unbreakable bonds of sisterhood...
+192949	Girl, stop! We're gonna get in trouble!
+192950	~sl:0:2.99~The handbook says to manifest at least once an hour,~sl:0:1.43~so if I suddenly stop talking~sl:0~and start staring into space for a little while, that's why!
+192951	Did you mean to do that?
+192952	Ah! Ow!
+192953	Don't keep your Pillar waiting, cutie!
+192954	Girl, that's so un-PEACH.
+192955	They're weak, I'm strong. And that's what keeps me going.
+192956	I'm just trying to keep up around here! But I'm having the best time.
+192957	Are you doing amazing? I bet you're doing amazing.
+192958	Okay, this is literally insane.
+192959	You can't film in here! It's against the handbook!
+192960	Oh they gave you one of the new ones!
+192961	Yass, babe!
+192962	That isn't PEACH!
+192963	Um, what was that?
+192964	I'm not manifesting this kind of energy.
+192965	Um... this seems bad...
+192966	Hi, um, I'm panicking a little bit and I just want you to tell me I'm not being insane.
+192967	Please just go away! Please! Please!
+192968	Um... can you back up?
+192969	Babe, you're using the Cellerica Glow Mask, I can tell!
+192970	Please no... please, please, please!
+192971	You would really make such a good Ten. I mean that. You have everything they're looking for, I'm sure.
+192972	Wait! Wait! Let's talk about this!
+192973	Lucia, what are you doing?
+192974	Aw! Sisters!
+192975	Um... okay, girl!
+192976	Ah... Wha?
+192977	Ugh! They ruined my big day!
+192978	Can you not right now? I'm busy manifesting...
+192979	Okay, toxic AF much?
+192980	Hey! Oh my God so hot...
+192981	~sl:0:3.24~I'm happy to give you a free sample, if you want.~sl:0.14:3.15~But, it's a better deal if you just buy the whole two-pound jar outright.~sl:0.13:1.57~I'll give you a really nice deal too,~sl:0~and I'll throw in a Manifestick and some lotion packets for you to try out.
+192982	Ah! Lucia! Where'd you learn to fight?
+192983	Just stop! I'm begging you! Stop!
+192984	Can you not? This is a sacred space.
+192985	Oh... ow...
+192986	Ooh, that was crazy... oh my God...
+192987	~sl:0:1.95~You barely have time to taste it, which is good,~sl:0:1.91~because it kind of tastes like moldy grass.~sl:0.11:1.71~Wait, don't tell anyone I said that,~sl:0:2.33~I'm not supposed to talk about Cellerica products like that.~sl:0.07:1.96~It actually doesn't even taste that bad,~sl:0:1.85~I'm just bringing my own baggage to it.~sl:0:2.91~But it really works, and you'll really love it.
+192988	Ah! Ah! Not PEACH! Not PEACH!
+192989	Oh no... Oh my God...
+192990	~sl:0:2.25~because some of the rabbits in the lab were getting heart attacks.~sl:0.06:2.37~But it was probably totally unrelated.~sl:0.08~Our products are all cruelty free.
+192991	I'll text you the info. Let me know!
+192992	Can we help you with something or?
+192993	~sl:0:3.23~I can't believe how lucky I am to be in my chain.~sl:0:3.59~I mean, every Cellerica member is lucky and #blessed, but,~sl:0:4.38~I feel like I'm extra lucky and extra #blessed?~sl:0~It's literally beyond my wildest manifestations.
+192994	I'll let you know if my Pillar needs anything from you.
+192995	No, you know what? I worked too hard for this! I am done!
+192996	I'll be manifesting for you!
+192997	It's nothing... it's fine...
+192998	Seriously, put that away!
+192999	Ah... oh my God...
+193000	See what happens when you don't manifest?
+193001	~sl:0:2.34~Trust me, a tall glass of the energy powder~sl:0:3.61~and a hit of the Manifestick before work... you'll never feel more awake.~sl:0.13~Just limit it to one glass per day,
+193002	~sl:0:1.74~Did you take a hit of my Manifestick?~sl:0.34:2~I'm not mad. Like, actually.~sl:0.33:2.63~But if you did, you have to tell me, because those aren't for you~sl:0~and it's against the handbook and I don't want to get in trouble.
+193003	Girl! Everyone is looking at us.
+193004	I don't have to cater to your toxicity, okay? I'm literally on a juice cleanse.
+193005	The handbook didn't say anything about this!
+193006	Oh! Oh! Ooh!
+193007	You can't destroy Cellerica property! It's against the rules! It's in the handbook!
+# --- nhom 0xda2ca54e323161e9 ---
+193008	Even Death Can't Part Us
+193009	Vice City Monster Sculpture
+193010	Cherries & Leopard Print
+193011	Backyard Wrestler Belt
+193012	Dutch Braids & Tied Headband
+193013	The Bridge to Enlightenment
+193014	Circles of Hell Skull
+193015	Men From Mars
+193016	Rodgers Ranch
+193017	Humanatee
+193018	The High Priestess Tarot
+193019	Griffin Range Master
+193020	Graffiti Point
+193021	Heavy Hitter
+193022	Luchadora
+193023	Fishing Hooks
+193024	Boone Speedway
+193025	Barracuda
+193026	Nagasaki SFB 1000
+193027	Women From Venus
+193028	Mandala Portrait
+193029	No Prep Stunts
+193030	Wandering Cowboy
+193031	Brainwashed
+193032	Mahi Mahi
+193033	Beached Cargo
+193034	Glide or Die Hovercraft
+193035	San Andreas Knights
+193036	Yellowfin Tuna
+193037	Pool Shark
+193038	The Race Begins
+193039	Rodgers Ranger
+193040	Cowboy Horseshoe Mustache
+193041	Mind Maze
+193042	Home Street Home
+193043	Candy Fish
+193044	Dirty Mud Ride
+193045	Fly High, Flamingo 6
+193046	One Life, One Love
+193047	Seductive Mermaid
+193048	Tarpon
+193049	Progen Emerus
+193050	Wandering Cowgirl
+193051	Twin Bun & Tied Headband
+193052	Evolution Sculpture
+193053	Bravado Buffalo
+193054	Fishing Slogans
+193055	No Limits Biker
+193056	Tee'd Off Dino
+193057	Fairyland Forest Gnome
+193058	Straight Lob & Wide Headband
+193059	The Freedom Raft
+193060	The Tower Tarot
+193061	Zombie Deer
+# --- nhom 0xd69f804062f1f2be ---
+193062	Giftwrapped...
+193063	So that car, I know where it is. You wanna go find it?
+193064	Alright, Auntie's Place, the car should be around here.
+193065	Uhh, yeah I do...
+193066	You forgot it?
+193067	Auntie's Place... This is it. Car should be here somewhere.
+193068	Yeah. A... pink one.
+193069	Hey, it's a Growler...
+193070	I think it's 92665.
+193071	So, the car. I know where it is. You wanna go find it?
+193072	I think it was 92665.
+193073	Cute bow...
+193074	Wow. That's... pink.
+193075	Ohh nice, a Growler...
+193076	You having memory problems, old man?
+# --- nhom 0x92433ee7261eda22 ---
+193077	Oh, yes, ma'am.
+193078	~sl:0:1~Excuse me?~sl:1.03~I don't care how old you are, you are not dying while we're having sex.
+193079	Nowhere, really. Think it's more of an in-between area. Big Pine, I think?
+193080	Oh really? Where?
+193081	~sl:0.88~You're making me itch.
+193082	Teeth from the future.
+193083	Yeah, prison cafeteria. Five stars. Highly recommend.
+193084	~sl:0:4.58~Uh, Bob Cat Key, I think. Cal brought me fishing here once.~sl:0.66~Got some good spots. Some good beaches, too.
+193085	Uh-huh, fuckin' show-off.
+193086	Yeah... the color play is insane.
+193087	Think that'll be us one day?
+193088	You know, I heard there was some weird little zoo round here though.
+193089	A fuck ton? What about “some”? Could I just spend some?
+193090	Count Fuckula?
+193091	Jetset, baby... it's what we do...
+193092	There's nothing wrong with a little flexing, Lu...
+193093	I mean, you did live here for a little, right?
+193094	Pretty sure I'll be horny for you until my last breath.
+193095	~sl:0:3.69~Yeah. And I remember they gave us the best pretzels ever.~sl:0.56~I bet the ones in first class are insane...
+193096	No, sorry. Fuck ton's the minimum.
+193097	Might be some hot tubs up there... on the long-haul flights...

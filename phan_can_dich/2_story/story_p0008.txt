@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan story_p0008 | 350 dong | id 4006-4408
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0008_ban_dich.tsv
+# --- nhom 0x7664e57ef413f850 ---
+4006	~sl:0:4.34~Come on now, come on! You doing too much... let a nigga live!~sl:0.08~It's not like it's for much longer anyway, the apocalypse coming tomorrow!
+4007	A'ight, this what I was sayin'...
+4008	Ol' busted motherfucker!
+4009	Nah, put ya back into it! You kickin' too soft...
+4010	What the hell you doing now?
+4011	You in the way.
+4012	Shut yo' ass up!
+4014	Whatever, yo...
+4015	Ay, do it again... I think it's gonna work for real this time...
+4016	Look, don't give up, a'ight? You can do anything you put ya mind to...
+4017	Yo, suck my dick!
+4018	Goddamn it... okay... a'ight...
+4019	Don't do that shit, bruh!
+4021	Hey, what's good?
+4025	My bad...
+4026	Yo, the fuck was I sayin'?
+4028	Bruh, the fuck?
+4029	Man, c'mon!
+4030	What the hell you doing?
+4032	You need somethin' with us?
+4034	Yo! What the hell?
+4035	You ain't funny, motherfucker. Get that shit gone!
+4036	Yo, fuck off of me! Bruh!
+4037	~sl:0:1.68~I ain't goin'!~sl:0.35:4.16~Hell nah, man... I ain't prepped for this dumbass shit here.~sl:0.05:3.58~Fuck! Nah... I'm 'bout to live!~sl:0.32~I'mma live! Shit!
+4040	Ay, the fuck is yo' problem?
+4041	~sl:0:1.07~Fuck, man!~sl:0.46:2.56~This some crazy-ass shit to go out like this...~sl:0.49:3.79~I thought at least... it might be some mutants fuckin' my shit up or...~sl:0.61~a big-ass flood or somethin'... Motherfucker!
+4042	Yo, do not touch me a-fuckin'-gain!
+4043	Yo, shit!
+4044	Stupid shit...
+4046	Keep that shit over there...
+4047	I don't know what the hell goin' on round here...
+4048	It look like I'm playin'? Chill the fuck out!
+4050	Quit that shit, man!
+4051	Better watch out before you sprain them toes...
+4052	Why you all up on a nigga?
+4053	Man, come on now! Why you all on a nigga like this? Pressed then a motherfucker, speak up!
+4054	Motherfucker! I know you didn't!
+4055	Back the fuck up off me!
+4056	Got me fucked up...
+4057	Aw shit... man...
+4058	Mm... oh yeah...
+4059	Ya mama a toothless ho!
+4060	This dumb-ass motherfucker here...
+4061	I know my eyes deceiving me, motherfucker! Quit fuckin' my shit up!
+4062	I ain't got time to be puttin' belt to ass today...
+4064	Man, please...
+4065	Uh... why you over here?
+4066	Just let it go, man, you stressing yourself for no reason...
+4067	Hold up a minute...
+4068	Uh... what you want now?
+4069	A'ight, so...
+4070	Damn it, man... shit.
+4071	Now... what was you sayin'?
+4073	~sl:0:2.93~Ay! Somebody come help a nigga out!~sl:0.07:2.89~Plug up this bleed, goddamn...~sl:0.09:3.37~or hand me some weed... I ran out again...~sl:0.13:1.28~Help!
+4075	You better back up!
+4076	I couldn't tell ya, man...
+4077	A'ight, continue.
+4079	Yo... I might need to go get some weed or some essentials and shit... don't leave that shit there...
+# --- nhom 0xb252c12d82550dff ---
+4080	~sl:0.47~Don't breathe too deep.
+4081	~sl:0:3.35~Turns out they do have housekeeping. I sent them away.~sl:0.9~Just sleep, okay?
+4083	He's a crooked cop. If I had to guess, those raids are staged.
+4084	Fuck... ugh.
+4086	That's something, I guess.
+4087	Oh, shit. Look at you.
+4088	Can be handy to know a cop, give you heads up on things.
+4089	~sl:0:1.85~Wow, that pool is...~sl:0.45~That's strong.
+4090	Whoa, babe, you alright?
+4091	He worked with them?
+4092	You think?
+4093	~sl:1.84~Yeah, I'm done.
+4094	~sl:0:1.63~Yeah, at a certain point, you gotta.~sl:0.08~Some of them, they're alright, just trying to pay for college for their kids.
+4095	Okay. If you say so.
+4096	It's okay, Jay. You're good.
+4097	~sl:0:2.8~Yeah, I used to know cops like that.~sl:0.1~My uncle worked with a few of 'em.
+4098	~sl:0:3.15~Hey. That Burim,~sl:0.18:3.08~that's the name of the guy hanging around Mattia, right?~sl:0.24~The guy who took your off your monitor?
+4099	Just rest up, alright? We're okay.
+4101	Lu...
+4102	Hell yeah, it's good. You're always hot as fuck.
+4103	~sl:0:0.85~Yeah.~sl:0.42:1.42~C'mon, let's get out of here.~sl:0.1~You breathe any more of this shit, you'll be back in that hospital.
+4104	~sl:0:2.71~No I'm good. Just need to sleep.~sl:0.03~Go on, get out there.
+4105	~sl:0:2.82~Yeah, yeah. Let's wait 'til we get to Vice.~sl:0.08~No one around here will have a clue.
+4106	~sl:0:0.83~Mm.~sl:0.63~I gotta get you those pills.
+4107	Who was that?
+4108	What, this? Yeah, I needed to switch it up. You like it?
+4109	Read this story: "Hero cop cleans up problem neighborhood in stunning raid.”
+4111	~sl:0:2.12~Lu? Ugh, fu-
+4112	You know, we could take that statue somewhere. See what it's worth.
+4113	You run into Zach yet? Guy's a fuckin' freak.
+4114	We've stayed in worse places.
+4115	The dirty cop from the bust?
+4116	Okay. You call if you need something.
+4117	I'm gonna get you those pills, baby.
+4118	We'll get it open.
+4119	~sl:0:2.2~Yeah, the dude is fuckin' hooked up.~sl:0.05:3.22~Picture of him with the city commissioner, picture of him with the mayor.~sl:0.18~He's high level.
+4120	Thought so.
+4121	He's giving “full blown psychotic mob boss” to me.
+4122	I'm on it, babe, promise.
+4123	It'll do for now.
+4124	It's gonna be okay, Jay. Just try to sleep...
+4125	The name, it's Albanian.
+4126	~sl:0:1.34~The Starlet Motel...~sl:0.35:1.23~not where I thought we'd end up.
+4127	~sl:0:1.34~Don't worry though, 'kay?~sl:0.16~I'll get the money. You: just sleep.
+4128	Got creative. What would you have done?
+4129	Yeah, no shit.
+4131	How we doin' on those pills?
+4132	Don't breathe too deep.
+4134	Just what I need, another one of those.
+4135	You know I've been looking up that cop, Méndez.
+4136	Ha. Haven't ran into him yet.
+4137	Just sleep.
+4138	~sl:0.72:1.01~Uh-huh...
+4139	Yeah, well, Méndez does not seem “alright.”
+4140	Nah, not yet.
+4141	What about it?
+4142	Miss you.
+4143	~sl:0:2.71~Yeah, the pool is...~sl:0.51~That's strong.
+4144	~sl:0:1.96~Left something for you right there.~sl:0.4~You gotta drink it, okay?
+4146	~sl:0.86:3.63~Okay, the manager lady. She's knows something's up.~sl:0.55~The rent just got real expensive.
+4147	Eat something, baby.
+4148	You met that guy outside... workin' on his car?
+4149	~sl:0:1.83~He's gotta be Albanian mafia.~sl:0.07~They're supposed to control like half the coke business now.
+4150	Sure, Lu.
+4151	Hey. I'm here...
+4152	Rent paid in full. We're good.
+4154	Doin' my best.
+4155	~sl:0:3.1~Plus the statue, it just looked like a topper to me.~sl:0.2~The hard drive, that's the main deal.
+4156	And how'd you do that?
+4157	Hey, how's the pain? Any better?
+4158	Okay, we need to talk about that weirdo... Zach.
+4159	That's nice. You tell him to fix the fuckin' AC?
+4160	Instead, we just got the unbreachable fuckin' hard drive. Great.
+4162	Glad somebody does.
+4163	You know, I was sure that bag was gonna be full of bricks, but instead-
+4164	I don't know... better than yesterday, worse than tomorrow.
+4165	Oh there's definitely a weird smell.
+4166	I tell you I met the night manager guy? Danny.
+4167	Met a guy out there, workin' on his car. Wyman. Seems like he knows what's up around here.
+4168	Yeah, I'm good. It's you we gotta worry about.
+4169	Well, let's steer clear of that asshole.
+4170	By the way I saw the guy who checked us in again, Danny. Seemed cool.
+4171	Sort of like death, sex and sewage all rolled into one.
+4172	Pain still bad?
+4174	Have you been jacking up the AC again?
+4176	It's like Siberia in here.
+4177	~sl:0:1.01~Yeah.
+4178	~sl:0:1.41~C'mon, let's get out of here.~sl:0.13~You breathe any more of this shit, you'll be back in the hospital.
+4179	Is there a weird smell in here, or is it just me?
+4180	~sl:0:3.19~Oh,  and tried to burn down our house with me in it?~sl:0.19:3.77~Yeah, Bur-im, Bor-eem, I don't know.~sl:0.03~It was something like that. Why?
+4181	How you feeling?
+4182	Haven't touched it.
+4183	~sl:1.09~Yeah, I'm done.
+4184	Eh, just relax, okay.
+4185	Uh... Turns out they do have housekeeping.
+# --- nhom 0x640a564a7dde85d1 ---
+4186	Come on! Leave me alone!
+4188	You wanna get physical?
+4189	I'm pinned down!
+4192	Agh! Fuck you.
+4193	Can somebody fucking help me!
+4195	Fuck, fuck, fuck.
+4196	Lock this shithole down!
+4197	One bullet. S'all it's gonna take.
+4198	Chase him down!
+4200	Got you surrounded!
+4201	Shoot that fucker!
+4202	Go. Understand?
+4203	Goddamn it! They slipped us!
+4204	Intruder!
+4205	Take your fucking time why don't ya?
+4206	Ooh, you a man, huh?
+4207	He's gone!
+4208	Come back here!
+4209	Hold tight... They'll come out real soon.
+4211	Where the hell...
+4212	Come out! Let's get this over with!
+4213	Shut your stinking trap!
+4214	Help me look.
+4216	Hmm. You see that?
+4219	Break-in!
+4220	What? The fuck?
+4221	Hey! Dumb fuck!
+4223	Don't fucking do it!
+4224	You... You stop!
+4225	Inside! Go, go, go!
+4226	Well ain't you cute...
+4227	Fuck it...
+4228	There! Look!
+4229	Ow fuck...
+4230	Go fuck a bear trap!
+4231	Hey! We got company!
+4233	That's it then...
+4235	Give up!
+4236	Keep an eye on it, goddamn it!
+4237	No! Turn the fuck around!
+4238	Ah fuck it, it's nothing.
+4241	You got a plan?
+4244	Come out and play, c'mon!
+4245	Oh no... No, no, no...
+4246	Where- You see 'em?
+4247	What in the hell?
+4248	Watch the water!
+4249	Stop running! Be a man!
+4250	On me!
+4253	The fucking bush!
+4254	Hey! Fuck that!
+4255	The fuck you do that for?
+4256	There! Shoot the tires!
+4257	I can't reach!
+4259	Ah fuck! No, I'm hit!
+4260	You wanna do this?
+4261	Hey! Fuck him up!
+4263	Ah! Hit the deck!
+4264	Shit! Body!
+4265	Fucking morons!
+4266	Get back here!
+4267	Spread out!
+4268	In the tree!
+4269	Fucker...
+4270	Split that one off!
+4271	Run 'em down!
+4272	Tagging in!
+4274	You ain't taking that!
+4275	Shit! Fucker!
+4276	Stop! Fuck it. They're gone.
+4277	They got our shit!
+4278	Goddamn it... He can shoot!
+4279	What? Are you serious?
+4280	I'm gonna get ya!
+4281	Come look at this!
+4282	The fuck are you?
+4283	There! In the water!
+4284	Shh! Quiet now!
+4285	Found 'em! Here!
+4286	Hm... I don't know... I got a feeling...
+4287	Who sent him? He a cop?
+4289	Where the fuck this asshole even come from?
+4290	The fuck are you...
+4292	The fuck?.
+4294	Post up over there!
+4295	Smells like death...
+4296	Huh? The fuck?
+4297	Pull it together!
+4298	Puddle of piss...
+4299	I hope you got another plan...
+4301	Get the hell outta here! Now!
+# --- nhom 0xeca707986a00cf31 ---
+4302	and found nothing.
+4303	You guys are so screwed.
+4304	you are nobody. You can always play dumb if you get caught.
+4305	It's not.
+4306	Got to be over two hundred years old.
+4307	Yeah, man. Stay safe, my friend.
+4308	Just a little slap on the wrist for you, right? Right?
+4309	I don't doubt it, man.
+4310	then maybe you'd find something, eh?
+4311	I swam two wrecks this week, that were allegedly unexplored,
+4312	And when we sell everything, we celebrate.
+4313	No, you're lying, I can feel it...
+4314	I'll catch you later.
+4315	Yeah, not too good.
+4316	So just keep it up, Jason.
+4317	Jason. Come, lemme show you this.
+4318	Come here. Look at this.
+4319	when I got down there,
+4320	wait 'til those doubloons hit the market.
+4321	Man!~n~~m~Fuckin' guy, bro.
+4322	and you can imagine my surprise
+4323	The shit house.
+4324	Nobody.
+4325	Just relax, man. Be cool.
+4326	Oh, it so on now!
+4327	Well, can I use it?
+4328	What up, man?
+4329	Kenton.~n~~m~Sir Todd.
+4330	~tone~ [inhales sharply] ~tone~
+4331	We're runnin' scuba tours.
+4332	and I just need to catch you once, and then it's over.
+4333	I don't like threats, man.
+4334	No.~n~~m~Hm.
+4335	No, no, no, no. Not me.
+4336	You just can't stay away, eh?
+4337	Would you get the fuck out?~n~~m~Bancroft!
+4338	Oh, not too good, Nobody. Not too good at all.
+4339	For both of you.
+4340	What's back there?
+4341	I think it's an emergency?
+4342	Not me, I am Sir Todd Bancroft.
+4343	I am Sir Todd...
+4344	That's me. How's it goin'?
+4345	and put it into your dives instead of the two of us,
+4346	Yo! Kenton!
+4347	Even if a wreck's been turned over twenty times,
+4348	We'll be talkin about that fête for the rest of our lives!
+4349	I have to find the right buyer. A couple thousand at least, though, eh?
+4350	Did you just?~n~~m~No, no, no, no, no,
+4351	I always find something.
+4352	Todd, Todd. You got to relax, man. Look around this place!
+4353	no, no. Now, I will find proof.
+4354	Who's that? No charters going out today.
+4355	I drive the boat, he dives with the tourists. You know,
+4356	I find everything.
+4357	Oh, great. It's Lord Shithead, and- and the other guy.
+4358	I know it's you two.
+4359	if you took all this energy, all this frustration,
+4361	Now, Kenton...
+4362	Come. Out.
+4363	Didn't I tell you? If he's so burnt up now, just
+4364	We all have bad days, Todd.
+4365	How much could you sell it for?~n~~m~Depends.
+4366	~tone~ [giggles] ~tone~
+4367	You there, brother?
+4368	If you go diving again you'll just get deported or something. But you...
+4369	What up, man?~n~~m~Come here. Look at this.
+4370	I in here, Jay.
+# --- nhom 0x3a058e436512298a ---
+4371	Oh fuck! The cops are here already!
+4372	Please! Literally anyone! Help!
+4373	Oh good, you're out safe. Now give me all your money.
+4374	Hey, don't be mean! Are you going to open this door, or what?
+4375	Fuck you... door!
+4376	Oh my god! Calm down!
+4377	Like, please?
+4378	Huh... shit.
+4379	Sorry, Kandi... I slipped...
+4380	Oh god! The car is literally fucked!
+4381	All my good outfits were in there!
+4382	Reminds me of when I was starting out.
+4383	Kandi! What do I do?
+4384	Run, bitch, c'mon!
+4385	I can't hold on! My hands are so slippery!
+4386	Damn, that killed the mood. We should move.
+4387	~sl:4.5:1.7~Open!
+4388	Bitch, what you want me to do?
+4389	Can't you just, like, kick it or something?
+4390	Cops are here. Let's wrap this up.
+4391	Hey, hey, hey, hey! You gotta help us!
+4392	~sl:1.0~Piece of trash... Bullshit!
+4393	Come on, we're not just leaving this stuff, right?
+4394	Where'd you expect them to pull money out of?
+4395	My hands are slipping!
+4396	I think even at your dumbest, you weren't that dumb.
+4397	Ugh, I totally believed in you, you sounded so confident!
+4398	Oh my God, you're my literal hero!
+4399	Ahh! Oh shit!
+4400	That's it! I can't hold on!
+4401	Jewely store. Think someone's ring shopping?
+4402	Oh my god, literally stop fighting for two seconds and help us!
+4403	You hear that alarm?
+4404	Literally, why would you lock a door!
+4405	Glad you were entertained!
+4406	Ohh, we're running!
+4407	Oh my God, someone's out there!
+4408	Oh fuck! Kandi! What the fuck?

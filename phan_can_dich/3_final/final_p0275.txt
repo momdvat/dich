@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan final_p0275 | 350 dong | id 295082-295431
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0275_ban_dich.tsv
+# --- nhom 0x03bf7ffdf93a7198 ---
+295082	In Spanish: Oh my God, I'm fucked.
+295083	In Spanish: Oh, What the fuck are you doing?
+295084	Uh, what? Apologize for yourself! Apologize for your whole fucking life!
+295085	In Spanish: What a dickface!
+295086	Hey, yeah, I got another trespasser. Get here. You guys should just give me a gun or something.
+295087	You think a bitch like me can't throw down?
+295088	I can't, I just can't right now. Okay?
+295089	You're what's wrong with this fucking city! Move!
+295090	Police? There's a robbery here again...
+295091	Whoa, whoa, take turns, people.
+295092	You fucked the vibe bro, like literally.
+295093	Bro, stop checking your phone, your ex is not texting back.
+295094	Like, this is over, sí?
+295095	In Spanish: Shit bro, I'm new here.
+295096	Don't be so mean bro!
+295097	Uhh, keep your hands off my chiquito, I don't know where you been!
+295098	No, no, no Chuchi only speaks Cubano.
+295099	Oye no, don't let them bully you like that!
+295100	Just c'mon, do what they say!
+295101	In Spanish: Damn, why me?
+295102	Okay like, what was that?
+295103	You guys are seriously crazy!
+295104	Hey, you seriously, seriously need to stop it!
+295105	I literally can't, bro.
+295106	In Spanish: You're the definition of filthy.
+295107	I mean, cancer is bad, but you need to smoke to look even a little bit cool, so...
+295108	In Spanish: Right there, yeah!
+295109	No, no, no, don't shoot! I don't want to die!
+295110	Get it bro!
+295111	Gracias, enjoy.
+# --- nhom 0xfdfe1d7c84a54f45 ---
+295112	Return to ~o~Moses~s~
+295113	You can't visit Moses with a vehicle stolen close by.
+295114	Leave the vehicle round the ~o~back~s~
+295115	Keep Current
+295116	Hold ~INPUT_INTERACT_LOCKON_STUDY_BINOCULARS|UrgentPulse~ over the last ~o~vehicle~s~ to scan it
+295117	Moses ~1b~ will buy untracked vehicles he's looking for. He'll also register a new personal vehicle for a fee.
+295118	You can't visit Moses while you're in combat.
+295119	Respray your new personal vehicle
+295120	Find Another
+295121	Follow ~o~Moses~s~
+295122	Hold ~INPUT_PHONE|UrgentPulse~ to use the WAiNK app ~BLIP_APP_AI_ASSISTANT~
+295123	Get into the ~o~~1~~s~
+295124	Steal a suitable vehicle
+295125	Detach the vehicle to enter Moses' auto shop.
+295126	Moses died.
+295127	Moses doesn't want any extra heat from vehicles stolen close to his auto shop. Find a vehicle that's further afield.
+295128	You destroyed Moses' property.
+295129	Moses won't take vehicles with ~b~trackers ~BLIP_STYLE_VEHICLE_STAT_TRK_INT~~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~~b~ installed.
+295130	Hold ~INPUT_INTERACT_LOCKON_STUDY_BINOCULARS|UrgentPulse~ over a ~o~vehicle~s~ to scan it
+295131	Using a ~b~slim jim~b~ can avoid setting off a vehicle's alarm ~BLIP_STYLE_VEHICLE_STAT_ALM_ON~
+295132	Hold ~INPUT_INTERACT_LOCKON|UrgentPulse~ to interact with ~o~Moses~s~
+295133	Moses won't provide services for this vehicle.
+295134	You abandoned Moses.
+295135	Press ~INPUT_INTERACT_LOCKON_NEG|UrgentPulse~ to register your new personal vehicle
+295136	Return with a suitable vehicle to register it as your own.
+295137	Break into the ~o~~1~~s~
+295138	You can't visit Moses while you're being pursued by the cops.
+295139	Register your new personal vehicle
+295140	Drive the ~1~ into Moses' ~o~auto shop~s~
+295141	Hold ~INPUT_INTERACT_LOCKON_STUDY_BINOCULARS|UrgentPulse~ over another ~o~vehicle~s~ to scan it
+295142	Take the vehicle to ~o~Moses~s~
+295143	Moses has registered you as the owner of this vehicle ~1b~
+295144	Pick up the ~o~slim jim~s~
+295145	Leave Moses' auto shop
+295146	Remove the body from the trunk to enter Moses' auto shop.
+295147	Use the new ~b~Scooter Bros~b~ app ~BLIP_APP_VEHICLE_MANAGEMENT~ on your phone to manage your vehicles.
+295148	Moses would be interested in this vehicle ~1b~ Deliver it in top condition to get the max value.
+295149	~b~Locked~b~ vehicles ~BLIP_STYLE_VEH_STAT_KEY_OFF~ will need to be hotwired. Any that have an ~b~alarm ~BLIP_STYLE_VEHICLE_STAT_ALM_ON~~b~ will draw attention.
+# --- nhom 0xb1b720a6b6b0ed83 ---
+295150	Max Manhours Bro
+# --- nhom 0x7248d18780584589 ---
+295151	Park in the ~o~garage~s~
+295152	You abandoned the delivery.
+295153	Karim's van was destroyed.
+295154	Wait for ~o~Karim~s~ to get in the van
+295155	Alleyway
+295156	Leave the planning room
+295157	Ask for Help
+295158	Karim died.
+295159	Go Solo
+295160	You were arrested.
+# --- nhom 0x01a3b20c5137700f ---
+295161	Body on the ground! Now!
+295162	Dispatch, we got shots fired!
+295163	Hey, I just need to talk you, it'll be fast.
+295164	Fire! Now!
+295165	You really came back? Now Ima have to bring you in, stupid ass.
+295166	Aye! She's right there!
+295167	Eyes open! They're around here!
+295168	When they're stomping your head, remember, you did this to yourself.
+295169	In Spanish: Hey, you! Hey! Get outta here!
+295170	You stuck in a tree, you creep?
+295171	Police! Stay right there! This looks bad for you!
+295172	Shh... just shut up.
+295173	You not gonna say anything?
+295174	Stay. Still.
+295175	771, we need SWAT units here, now!
+295176	Just arrived on scene, 771.
+295177	Do it right now, fucker!
+295178	Okay, you're good to go. As long as you leave.
+295179	Just need to find one, c'mon!
+295180	Something up with your hearing?
+295181	Got a furry vehicle! Furry Vehicle!
+295182	Follow my orders and we won't have a problem. In Spanish: Understand?
+295183	Searching for our guy now!
+295184	Below us! Below us!
+295185	I'm not gonna say it again! Drop the gun!
+295186	Okay, I've seen enough.
+295187	An officer just got hit!
+295188	Surrender now and we can cut a deal!
+295189	Ah... fine. I don't have the time for you, anyway.
+295190	Oh shit! You're sick! Don't move!
+295191	771, got something here... crime scene just expanded.
+295192	Dispatch, got a few wounded here.
+295193	Uh-uh. None of that! Just go!
+295194	Kinda sounds like you're keeping information from me.
+295195	Here at the scene, dispatch!
+295196	Fuck, lost sight of her
+295197	Just move along, c'mon!
+295198	Outta the vehicle!
+295199	Oye, you have time for a quick chat? In Spanish: Come here.
+295200	Don't let her reach for anything!
+295201	Perp's on the train! Follow it!
+295202	Dispatch, looking like a 10-91, moving in.
+295203	¡Pinga! We better find this fucker!
+295204	I don't have a visual of him!
+295205	You! Get outta there and leave!
+295206	Exit the building with your hands up!
+295207	Just doing my job. Going through people's stuff and seeing if there's anything good is a big part of the job.
+295208	Put it the fuck down!
+295209	Hold on, I'm in the middle of something here. What?
+295210	Keep outta trouble.
+295211	Oh. Guess you're good. Too bad we can't breathalyze for pills.
+295212	Ay! No running!
+295213	Set!
+295214	That thing make you feel tough?
+295215	I got better things to do...
+295216	Police! Police! Do not move!
+295217	Stop with the recording! Your five followers don't wanna see this!
+295218	Get all the exits covered! ¡Vamos!
+295219	In Spanish: Shut up! Enough!
+295220	Yeah, confirming vehicle. Going in, now.
+295221	Whoa! Shit! Suspect's gotta shocker!
+295222	Shooting their tires, now!
+295223	Fuck, we got a dead body.
+295224	Hey, what'd you just say?
+295225	I haven't seen our girl yet!
+295226	Got our suspects here! Moving in!
+295227	In Spanish: Fuck! Perp is on the run!
+295228	Our suspect entered a vehicle!
+295229	Look around, you're done! Just give up!
+295230	Perp's in cover!
+295231	In Spanish: Enough, forget it! Don't push me any further!
+295232	771, send back up ASAP!
+295233	Hey, can you let me know what's been happening here?
+295234	771, this might be the suspect. Will follow up.
+295235	This is Belville PD! Give up and you can walk away from this!
+295236	Area's off-limits.
+295237	Be on the lookout! In Spanish: Open your eyes!
+295238	Dispatch, give me the description of the perp's vehicle again.
+295239	Piece of shi- You!
+295240	They're through the doors!
+295241	All you gotta do is listen to 'em.
+295242	Drop it! Fucking drop it!
+295243	Guys, you gotta go! Get back!
+295244	771, there's been a minor car accident. Nothing crazy.
+295245	In Spanish: Went that way! Over there!
+295246	Ay! Hamlet Police! We need to talk!
+295247	VCPD! Come out nice and slow!
+295248	Don't make us stop you!
+295249	In Spanish: Hey! You!
+295250	Keep your eyes open! In Spanish: You copy?
+295251	So what's with the mask, huh?
+295252	771, I got a vehicle of interest in my sight right now.
+295253	~sl:0:0.75~What was that?~sl:0.11:1.69~I think what you meant to say was,~sl:0.02:1.92~“thanks for all your hard work, officer.”~sl:0.56:0.65~Right?
+295254	Pay attention to his hands!
+295255	In Spanish: Go, move!
+295256	Okay, people! Get back!
+295257	I'm gonna take a look around, sound good? I'm not really asking. Just so you know.
+295258	Exit the vehicle, now!
+295259	Ay! You!
+295260	Hamlet Police Department! Give up now and come out here!
+295261	Spotted them!
+295262	Uh-huh. Good enough...
+295263	We're finding this one! Got it?
+295264	Nothing personal. If you want it to be personal I could search you too.
+295265	Aye, wait, Stop! Stop!
+295266	All you gotta do is be cool.
+295267	Not gonna say it again, leave right fucking now!
+295268	771, I still got nothing. It's cold.
+295269	~sl:0:2.87~Walk in a straight line, foot in front of the other,~sl:0.32:2.11~go down that way, then back to me.~sl:0.11~If you need me to repeat that, I'll take it as proof you're drunk.
+295270	Wait, fuck! Eyes! I got eyes!
+295271	We gotta keep this area clear! Move!
+295272	You're good at blowing. Let's see.
+295273	If you keep your shit together, we can move on.
+295274	You don't wanna talk? Should I just arrest you instead?
+295275	Are you a fucking idiot or something?
+295276	Positivo, that's 'em. Moving to arrest.
+295277	Stop running, or you'll be shot!
+295278	Confirming 10-91! Confirming 10-91!
+295279	Don't move again or I'll be forced to stop you!
+295280	Turning yourself in?
+295281	You'll get shocked if you don't comply!
+295282	¡Oye! Almost took me out!
+295283	Don't make me angrier! Stop!
+295284	Are you stupid? Stop that!
+295285	You wanna get slammed on the ground? Move!
+295286	Oye, you shouldn't be here! Go!
+295287	Ay! He's got cover there!
+295288	771, send backup! Right now!
+295289	He's gotta be around here!
+295290	Fuck! They aren't gonna stop!
+295291	Excuse me miss, got any idea what's going on here?
+295292	Get out of here, immediately!
+295293	I'm on the clock! Move!
+295294	Truck's broken, we're stuck here!
+295295	No visual on our perps, dispatch.
+295296	Alright, hands behind your back, dale.
+295297	You know, prisoners are always asking for a new cutie to play with...
+295298	You don't wanna become my problem.
+295299	Heads up, suspect's got a knife!
+295300	Don't make any sudden movements.
+295301	Check your blindspots!
+295302	You really thought you had this!
+295303	Don't take your eyes off the exits!
+295304	Alright! Let's move back! In Spanish: Excuse me!
+295305	Just leave before I gotta put some cuffs on you.
+295306	Ay bro, what's going on here?
+295307	Perp's approaching!
+295308	Haven't heard that one before...
+295309	I'mma need you to blow.
+295310	Hey. What are you doing here?
+295311	We'll drag you out right fucking now if you don't surrender!
+295312	Dispatch, got you a new friend.
+295313	Move aside!
+295314	Drop their ass! Do it!
+295315	Police! No one move!
+295316	Look! Suspect's up there!
+295317	771, subject's running away!
+295318	Take a step back.
+295319	Stop or you're getting stopped!
+295320	In Spanish: Hey, girl. Clear this area now.
+295321	Oye, this is an active crime scene! Go!
+295322	Box this mother fucker in! Let's go!
+295323	Trouble with something?
+295324	Just don't fucking move, got it?
+295325	Ay you! Get outta there!
+295326	Suspects spotted, moving in.
+295327	Shit! Truck's been stolen, dispatch!
+295328	Dispatch, 771 is en route. I'll fucking handle it.
+295329	You're done! Show me your hands!
+295330	I'm done with this! Go!
+295331	Aye, you heard that too, right?
+295332	Just stop running!
+295333	Over that way!
+295334	I hope they see some shit they can't unsee...
+295335	Damn, PIT failed! Perp's on the move!
+295336	Last warning! You better drop it, fucker!
+295337	Damn, can't get to 'em!
+295338	Alright, set the box!
+295339	Got someone following us, dispatch.
+295340	All good. Didn't see anything I wanted. You can go.
+295341	In Spanish: Hey, stop! I give up!
+295342	No, no, no, none of that, get out!
+295343	You looking for trouble? Put that shit away!
+295344	Hands! Up! Now!
+295345	There is he! I got visual!
+295346	Hey! Don't have your gun out like that!
+295347	You guys see anything worth mentioning?
+295348	We got an issue here?
+295349	Put down your weapon!
+295350	Wait! There! Turn around immediately!
+295351	It would be so easy...
+295352	Clear the area! Move back!
+295353	Okay, keep still now!
+295354	'Ey. You wanna say that again?
+295355	771, I'm on site.
+295356	Okay, we got her cornered!
+295357	Last warning. Move. Now.
+295358	771, heading that way now. Let's hope for some real action.
+295359	I'll do what I gotta do.
+295360	Stop resisting! Stop!
+295361	Ready for another PIT!
+295362	Anyone have him in their sight? Anyone?
+295363	We don't gotta do this. Just come out...
+295364	Stop squirming! Give me your hands!
+295365	Yeah, no, fuck this!
+295366	Forget this shit. Dispatch, let's call it.
+295367	We got another perp!
+295368	Aye! Stop that!
+295369	Looks like I got something. Ima get a closer look.
+295370	Nothing yet, will keep searching for the perp!
+295371	You're getting a ticket. Don't try to talk your way out. That'll just annoy me.
+295372	Ay! Hold on!
+295373	I wanna see those paws!
+295374	Screw it... just...just don't do anything stupid.
+295375	Dispatch, we no longer have visual. We'll search the area.
+295376	Perp hopped on a boat!
+295377	We got several wounded! We need medics, ahora! Now!
+295378	771, send air support ASAP!
+295379	What was their deal?
+295380	Up to no good?
+295381	No eyes on suspect. Come on... Alright, searching the area!
+295382	771, get ready for a sleepover.
+295383	Alright, I guess. You can put it down.
+295384	Where she go? Did you guys see?
+295385	Pinga, officer down!
+295386	There's no way out! Keep 'em here!
+295387	Hey! You're done driving. Let's go.
+295388	Look, the only reason I'd change my mind is if you knew certain people. And I would know if you knew them and you don't.
+295389	They cleaned us out!
+295390	We got several dead bodies! This motherfucker's dangerous!
+295391	Ay! VCPD, I need to talk to you.
+295392	They're armed! In Spanish: Careful!
+295393	I got suspect in my sight, I'm engaging now, need back up!
+295394	I got no visual over here.
+295395	Police! Surrender and you'll stay in one piece!
+295396	Set to PIT, need the okay.
+295397	Motherfu- Back off!
+295398	Ay! She's in cover there!
+295399	No, yeah...
+295400	Aye, watch it, they got a shocker!
+295401	Under fire! But I can't fucking see the shooter!
+295402	Move up! ¡Vamos!
+295403	Piece of shit furry!
+295404	Hands up! Right fucking now!
+295405	Show me those hands, fucker!
+295406	Turn around, face me. Careful...
+295407	They're trying to flee in a new ride!
+295408	Police! Drop the gun, now!
+295409	Just pay it and move on with your life. Or if you can't afford it, go to prison. Doesn't really matter to me.
+295410	Out of the vehicle! Let's go!
+295411	Stop immediately!
+295412	Fuck me, fuck me! I'm pinned!
+295413	Keep pushing 'em and see what happens. Go on.
+295414	Drop the gun, fucker!
+295415	Uh-huh. Good one.
+295416	Perp just hopped in a car!
+295417	Oye, just stop it!
+295418	She's armed! I repeat, she's armed!
+295419	Hands! Let me see those hands!
+295420	Fuck this, let someone else figure it out.
+295421	Yeah, dispatch, think I got our perp!
+295422	¡Dale! Push up!
+295423	No eyes on 'em.
+295424	There we go, he's pinned!
+295425	Engine off! Now!
+295426	Yeah, yeah, affirmative.
+295427	Not my expertise.
+295428	Ay, gotta back outta here.
+295429	Alright, drop the weapon, c'mon.
+295430	Hey, I think I got something...
+295431	Can't do that here. Take it outside.

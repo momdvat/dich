@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan final_p0846 | 350 dong | id 456610-456959
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0846_ban_dich.tsv
+# --- nhom 0x5d9e90b6d1695111 ---
+456610	Iron Sights
+456611	Retro Crop Tops
+456612	Small Game Rifles
+456613	This mod requires ~1~
+456614	Rear Bumper
+456615	Vintage Jeans
+456616	Decal
+456617	Complete all races at Hit 'n' Run VC - Gloriana Key
+456618	Side Skirts
+456619	3 Wing Spinner
+456620	Elite Low Tops
+456621	Long Sleeve T-Shirts
+456622	Slim Fit Shirts
+456623	Basic Bodysuits
+456624	This vehicle has a unique livery that can't be purchased again if replaced.
+456625	Lifestyle Sneakers
+456626	Chino Shorts
+456627	Gaiter
+456628	Suit Jackets
+456629	Steering Speed
+456630	Plaid Shirts
+456631	Skirts
+456632	Hawaiian Shirts
+456633	Board
+456634	Complete all races at Animal Crackers - Grayson
+456635	Piercings
+456636	Low Top Sneakers
+456637	Towing
+456638	Close-range buckshot weapons.
+456639	Disc
+456640	Nose
+456641	Animal Leather
+456642	Wide Leg Pants
+456643	Origins Crop Tops
+456644	Heavy Duty
+456645	Tie Dye Denim
+456646	Fork Material
+456647	Snorkel
+456648	Plates
+456649	Origins Runners
+456650	Retro Sneakers
+456651	Interior
+456652	Featured
+456653	Minor Parts & Fixings
+456654	Shirts
+456655	Origins Sports Bras
+456656	Customs Low Tops
+456657	Basic Tank Tops
+456658	Pink/Purple
+456659	Windshield
+456660	Linen Shorts
+456661	Denim Jackets
+456662	One Pieces
+456663	Plastic
+456664	Leggings
+456665	Tire Style
+456666	Graphic Slogan
+456667	Repair for Free?
+456668	DayDot T-Shirt
+456669	Complete all races at Gellhorn Raceway
+456670	~1~ for ~2$~?
+456671	Alloy
+456672	Elite Classic Sneakers
+456673	Denim Shirts
+456674	Elite Baseball Caps
+456675	Gas Cap
+456676	Elite Runners
+456677	Body Trim
+456678	Sports Masks
+456679	Basic Sports Bras
+456680	Track Marks Tank Top
+456681	Conspiracy
+456682	Vintage Denim Jackets
+456683	This will restore any worn upholstery parts of the vehicle to their base condition.
+456684	Over-Ear
+456685	Basic Sweatshirts
+456686	Retro Shirts
+456687	Basic Runners
+456688	Consignment T-Shirts
+456689	Curated Liveries
+456690	Vintage Sweatshirts
+456691	Back Left Leg
+456692	Football Jerseys
+456693	Dress Shirts
+456694	Finish in the top three in every Keep it PG race
+456695	You'll need to repair this vehicle before making modifications.~n~Since you don't own this vehicle, any money spent on it may be lost.
+456696	Canvas Sneakers
+456697	Lightweight low-caliber pest control.
+456698	Internal Mechanisms
+456699	Vintage Plaid Shirts
+456700	Aerials
+456701	Stilettos
+456702	Bodywork
+456703	Can't apply while with partner
+456704	Blouses
+456705	Bomber
+456706	Cuban
+456707	Muzzles & Suppressors
+456708	Modern color options.
+456709	Turn-Up Jeans
+456710	Elite Tank Tops
+456711	Unregistered Vehicle
+456712	Slip-On Sandals
+456713	Sunstrip
+456714	Earn gold in every Mud Club racing challenge
+456715	Flare Pants
+456716	Sports Cropped
+456717	Black/Gray
+456718	Saved Outfits
+456719	Basic Track Pants
+456720	247 T-Shirt
+456721	Sell Vehicle & Cargo
+456722	Fast firing, pistol-caliber longarms.
+456723	Vintage Leather Pants
+456724	Finish in the top three in every supercar race at Gellhorn Raceway
+456725	Linen Pants
+456726	In-Ear
+456727	Increase air density flowing to the Engine.
+456728	Origins Low Tops
+456729	Hawaiian
+456730	Color Options
+456731	Front Bumper
+456732	Oni Mask
+456733	Retro High Top Sneakers
+456734	Graphic Hoodies
+456735	Win both races at Boone Speedway
+456736	Stamped
+456737	Taillight
+456738	Complete all races at Hit 'n' Run VC - La Perle
+456739	Complete all races at Animal Crackers - Big Pine
+456740	High Top Sneakers
+456741	Vice City Merch
+456742	Creative Styles
+456743	Launchers
+456744	Basic Crop Tops
+456745	Basic Sweatpants
+456746	This mod requires another part to be installed.
+456747	Fishing Lures
+456748	Customizable Liveries
+456749	Underglow Side
+456750	Swap plates and register this vehicle as yours.
+456751	Paint Type
+456752	Elite Leggings
+456753	Win every Animal Crackers race
+456754	Ear
+456755	Field
+456756	Optics
+456757	Snorkel Body
+456758	Bomber Jackets
+456759	Skate Caps
+456760	Courts
+456761	Origins Sweatshirts
+456762	Basketball High Tops
+456763	Cuban Shirts
+456764	Allows for extra attachments.
+456765	Origins Leggings
+456766	Enables first-person view.
+456767	Grips
+456768	Handle
+456769	Rompers
+456770	Track Pants
+456771	Revolvers
+456772	Fur Jackets
+456773	Denim Shorts
+456774	If scrapped to free up a parking spot, ~1~ can't be recovered, and you won't get paid for it. Any stash bags stored in this vehicle will also be lost.
+456775	Register
+456776	Replace Current Mods For ~1$~?
+456777	Slow and precise traditional weapons.
+456778	Animal Cloth
+456779	Wheel Kits
+456780	Engine Material
+456781	Basic Jackets
+456782	Patterns
+456783	Register and change name?
+456784	Rear Fairing
+456785	Baseball Jackets
+456786	Baseball Jerseys
+456787	Hood Catches
+456788	Complete all races at Animal Crackers - Ranchers
+456789	Basic Classic Sneakers
+456790	Sniper Rifles
+456791	Origins Tank Tops
+456792	Origins Track Pants
+456793	Leather Jackets
+456794	Tactical Rifles
+456795	Full Kits
+456796	Tights
+456797	Steering
+456798	2 Piece
+456799	Cropped Tank Tops
+456800	Baseball Tops
+456801	Frontier Adventure Golf T-Shirt
+456802	Concealable semi-automatic handguns.
+456803	Classic Rod's Racing Cap
+456804	Win every Hit 'n' Run VC race
+456805	Sweatpants
+456806	Bucket
+456807	Crew Neck
+456808	Win every Mud Club race
+456809	Big Chug Tank Top
+456810	Restore Upholstery
+456811	Scrap impounded vehicle?
+456812	Left Leg
+456813	High Waisted Shorts
+456814	Blazers
+456815	Long Sleeve
+456816	Stripes
+456817	Spare Wheel
+456818	Roof Attachments
+456819	Cropped Denim Jackets
+456820	Faded Rod's Racing Cap
+456821	Elite High Tops
+456822	Purchasing this kit will replace your vehicle's current mods.
+456823	Splitters
+456824	Pistols
+456825	Multispoke
+456826	Strappy Sandals
+456827	Slip-On Sneakers
+456828	Finish in the top three in every Mud Club race
+456829	Billet
+456830	Sissy Bar
+456831	Branded
+456832	Handles
+# --- nhom 0xa320ac277b224955 ---
+456833	Argh! Fuck me, dog.
+456834	How about you fuck off?
+456835	Let me live my life. Fuck!
+456836	What? Something on my face? It's not a pube is it?
+456837	Oh Jesus no! Leave me alone!
+456838	Your intimidation tactics suck! Do something!
+456839	Hundo p.
+456840	Figure out your life, dude!
+456841	Nothing? We simply love to hear it.
+456842	Drag 'em! Start cookin'!
+456843	You lift, bro? Doesn't seem like it.
+456844	This fugly bitch here.
+456845	Stay out of it! You're not my therapist!
+456846	Cishet dudes suck ass.
+456847	Ugh, fuck my forgiving nature! You're lucky!
+456848	Go away! Leave me and Lilith alone!
+456849	Fuck you, dog!
+456850	'Kay, deuces.
+456851	Yes, read this chode!
+456852	Your body, your choice, homie
+456853	Yo, what? This is masc joy, asshole.
+456854	Ugh and now I'm gunna be late for kickball!
+456855	Hey, I didn't hear your safe word!
+456856	Anyone want to tap in here?
+456857	It's time, baby!
+456858	Bro, what's your deal?
+456859	Spit the dick out of your mouth, bro.
+456860	Uh yeah, dude.
+456861	Aww cute. What else, bitch?
+456862	Lowkey I'll run you over!
+456863	Quit stalling for time! Let's go!
+456864	I'll do it! I swear to God!
+456865	Uh-oh, Lillith is going to fuck you up!
+456866	Bro, I'm waiting!
+456867	Guys, you think that loser was born an incel or became one?
+456868	Not today, asshole.
+456869	Yo! 'Sup?
+456870	Yo, you looking for an angle?
+456871	Fuck! Respect my boundaries, dog.
+456872	C'mon, take a shot! We play fair, sometimes.
+456873	Ahh! Get the fuck off!
+456874	Pfft, weak.
+456875	Yo, the shit-housery! Stop!
+456876	Girl, what? Your fine ass should be at the club.
+456877	Are you stoned, dog?
+456878	Yeah, Lilith is dope.
+456879	Over this asshole.
+456880	He's so not worth it, hon.
+456881	C'mon, gang, let's bounce.
+456882	Fuck this chitchat! C'mon, bro!
+456883	Whoa, uh, easy tiger.
+456884	C'mon! Let's break this down!
+456885	Ugh the gaslighting! Screw this, like I even care, ugh!
+456886	Uh-huh, bye!
+456887	You made your point, okay? Enough!
+456888	Oh yeah, Lilith is a real slut
+456889	Let's do this thing!
+456890	You look fucking stupid right now!
+456891	Hey, you want to fuck with the femmes, you got to go through me.
+456892	Dude, dude, let a real masc take over.
+456893	Are you an auto mechanic? Okay then fuck off.
+456894	We're good here, dawg; we're done
+456895	You could've crushed me!
+456896	Ow shit, bro! I wasn't even ready, fuck!
+456897	Fuck this, man. What? C'mon!
+456898	Do it! Do it, homie!
+456899	Fuck it, I only fight real men.
+456900	Let's get this over with! Hit me!
+456901	Sorry homie, I'm out.
+456902	Yo, stop gaslighting me!
+456903	Keep stalking me. I dare you.
+456904	Scared? Tough shit!
+456905	Shit, go! Go!
+456906	Yeah no sorry, I'll get new homies.
+456907	Don't underestimate me, bro...
+456908	Show me something, bro!
+456909	Whoa, I don't need this energy.
+456910	Don't 'roid out on me, okay, dude?
+456911	Come back next time you want to get topped!
+456912	Argh, shit, dude!
+456913	Nice try, but my masculinity is hella secure.
+456914	Ugh, just fuck off already.
+456915	Hey, enough with the fucking goo-goo eyes or-or else, bro.
+456916	Cool, cool, cool... peace.
+456917	Yo, yo, yo, yo, stop, yo!
+456918	Allyship, so tight.
+456919	Step aside, bro.
+456920	Wow, bullying a literal puppy? Really, bro?
+456921	What if you just like, left?
+456922	Hey, you playing games back there?
+456923	Ahh! I heard a crack! Did you hear my nose crack?
+456924	Yo, need something?
+456925	Yo, not fair! You suck!
+456926	You going pussy on me?
+456927	Attack, Lilith! Go for the throat!
+456928	Play fair, c'mon
+456929	How about pull your pubes out one by one, huh? What then?
+456930	Get out! Get out and face me!
+456931	Ohh! You're a poser! Good to know!
+456932	Whoa! Get down!
+456933	I'm out, deal with it, okay, bro?
+456934	No, bro! I'm not doin' that!
+456935	I like can't even fucking deal with you
+456936	Yes, arm up! The empire is crumbling, dog.
+456937	Yo affirm my masculinity! Let me fuck this asshole up
+456938	Ignore her, babe, she's having a bisexual freak out.
+456939	Yeah uh, whatever, dog. What. Ever.
+456940	This is how your mom likes it too!
+456941	What? You've never met a muscle mommy before?
+456942	Calm down, Lilith! Be a good girl!
+456943	Shit shit! You good?
+456944	You'll pay for this! Somehow...
+456945	Bro, c'mon, don't go pussy on me.
+456946	What, bro? Can't handle the butch swag?
+456947	Bro, you're not ready for primetime.
+456948	Sic 'em, girl! Go on!
+456949	Slick threads, bro.
+456950	Hey champ, how about I call the cops?
+456951	Yo, don't touch him!
+456952	See, babe? Exactly what my tarot cards said would happen.
+456953	Ugh... You suck so hard.
+456954	More power to ya.
+456955	No! The fuck is wrong with you?
+456956	Can't kiki, dog, getting swole.
+456957	Yo... fuck me.
+456958	Bitch move, bitch!
+456959	Girl, if you want an FFF threeway learn to ask nicely.

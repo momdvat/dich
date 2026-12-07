@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0197 | 350 dong | id 269061-269410
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0197_ban_dich.tsv
+# --- nhom 0x7505d6fa0a689e31 ---
+269061	That's the homie, better stand down.
+269062	My B.
+269063	Y'all can let shawty empty your pockets I don't give a fuck.
+269064	Fuck your ride and fuck you!
+269065	This ain't funny, get out before I stand my fuckin' ground!
+269066	Get out or I'm tearing your shit up!
+269067	'Ey, let's go watch y'all doing?
+269068	Yeah, okay, this ain't for me...
+269069	Man, you a bitch, let me go walk my damn dog...
+269070	You not even a man for real, I'm done.
+269071	Talk now, bitch!
+269072	I'll stick this bitch up your ass, turn you to a shish kabab, try me.
+269073	I know you not talking to my man like that?
+269074	Yeah, get at 'em!
+269075	That's just me, G.
+269076	Okay then, bitch!
+269077	You want this more than me, I'm out...
+269078	Fuck you, I'mma real one!
+269079	You again? You really testing your luck, huh?
+269080	Damn! Might wanna get some ice for that...
+269081	Keep staring if you want an ass whooping.
+269082	Yo, I know I ain't hear you right, repeat it...
+269083	You a clown...
+269084	Yo, cool looking piece, dog.
+269085	This won't end well for you...
+269086	'Ey, you can't be right there, homie.
+269087	Hey, take that shit somewhere else, homie!
+269088	What the fuck? Who the hell are you?
+269089	Police? I got a home invasion happening...
+269090	This here ain't got nothing to do with you!
+269091	Yo, officer, might wanna get over here.
+269092	Fuck you waiting for? Go!
+269093	Let's get the fuck back to the block!
+269094	Oh, you must be working with lil' meat.
+269095	Shit, I stay ready anyway.
+269096	Get on before I change my mind!
+269097	Get down you gonna dent my shit!
+269098	You just stuck now, huh?
+269099	Better get to steppin'.
+269100	Cops on the way, and I don't wanna be here when they show up...
+269101	Hey! Only person that touch him is me!
+269102	I'm good... I'm good.
+269103	You think you untouchable?
+269104	You better stay quiet!
+269105	Better back, back.
+269106	I swear to god, I'm not playing, yo, on the dead homies.
+269107	I'mma go get the strap!
+269108	What's happening then? Get to it.
+269109	Where you going, ma? I'm tryin' to go...
+269110	Me and you a look good together in that!
+269111	Shoulda killed that motherfucker.
+269112	Okay, motherfucker!
+269113	Whoa, why you interrupting me dog?
+269114	What it do, slim.
+269115	Fuck! 'Ey, that was out of line!
+269116	This ho ain't shit, y'all!
+269117	If you got issues take them out on yourself!
+269118	Hell yeah, come handle my light work.
+269119	I'll take your fucking head off!
+269120	You need me to air this bitch out? Move!
+269121	Fuck was that noise?
+269122	Yeah, I just got off the line with the feds your ass is grass.
+269123	'Preciate it...
+269124	You think I'm playin'? Get the fuck out.
+269125	I'm 'bout to call the cops on your ass.
+269126	Get far the fuck away from us.
+269127	Glad you used your fucking brain.
+269128	Beat it, jit.
+269129	Bitch mi this close to glassing yo' ass!
+269130	Better clean them ears out.
+269131	Just keep it moving, dog...
+269132	Oh, you get hella bitches, huh?
+269133	I ain't running no more, dog.
+269134	Shawty, you servin'.
+269135	Ah shit, not again.
+269136	Fuck you doing here, I wasn't expecting no company? Better leave!
+269137	Excuse me I'm tryin' to get to know you.
+# --- nhom 0xb96515aa893e8413 ---
+269138	Recover Pete's ~o~stash~s~
+269139	Deliver the cocaine to the ~o~buyers~s~
+269140	Return to the ~o~hangar~s~
+269141	A buyer was attacked.
+269142	Fly low over the drop-off point ~1b~ and press ~INPUT_VEH_DROP_PROJECTILE~ to deliver the packages.
+269143	Get in Pete's ~o~plane~s~
+269144	Search the ~o~hangar~s~ for Pete's stash
+269145	The 300-H was destroyed.
+269146	Avoid being spotted on the radar by the coast guard ~BLIP_NPC|COLOR_ENEMY~
+269147	Drop Package
+269148	Get back in Pete's ~o~plane~s~
+269149	Fly at a lower altitude to avoid being spotted on radar by the cops.
+269150	Return the plane to the ~o~hangar~s~
+# --- nhom 0xeb012e22e90ddafb ---
+269151	Who's the hostage now motherfucker?
+269152	That's right. That's what you liberals are. All talk no show.
+269153	You motherfucker! I'm talkin' to you!
+269154	Oh, fuck this you ain't got it in you. Fuck you I'm outta here.
+269155	I'mma knock you on your ass you keep followin' me!
+269156	And that is how you handle shit in America!
+269157	You look like you don't know what the fuck you're doin' here.
+269158	Yeah, I need y'all to send a decent sized unit down here right quick...
+269159	Hang on a minute... you see me talkin'?
+269160	Fuck stick...
+269161	C'mon y'all. Let's move.
+269162	Now it's you and me!
+269163	Pfft. Whatever. You look frail anyway.
+269164	Ay, c'mon, let's go...
+269165	Yo! What're you doin' out here?
+269166	You better let go of me!
+269167	Pfft. You're so lucky I ain't a woman. So lucky.
+269168	Alright, be good out there.
+269169	Finally. I knew they wouldn't do shit...
+269170	Hey, bro! You're not gonna talk to my woman like that, you hear me?
+269171	Okay, this is over, show's over! We're done.
+269172	Alright, go fuck with someone else.
+269173	Get outta here, you fuckin' pervert!
+269174	Can't believe you need my help here, broski...
+269175	Shit, I'm 'bout to kick up some damn dirt, that's what's up!
+269176	Alright! The best amendment! Fuck yeah!
+269177	You see how big this pool is right?
+269178	They could probably tell I wasn't a liberal.
+269179	C'mon, guys! He's one liberal against all of us!
+269180	No, no, no. C'mon. fuck with me and find out.
+269181	The fuck are you doin'? Get down!
+269182	Whatever. How 'bout you go flick your bean somewhere, ya pussy?
+269183	Yeah that's all you libs do. Start shit and apologize. Pfft.
+269184	Whoa, whoa! Hey, whoa!
+269185	Lookin good, broski!
+269186	Go bother someone else you fuckin' scrounge.
+269187	Okay, fuck! Sorry! I'm just an insecure, fat, fuckin douche! Ask anyone!
+269188	Nah, don't worry 'bout it. I got at least a 100 pounds on 'em.
+269189	How ya doin' miss?
+269190	That's what I thought. That's what I fuckin' thought.
+269191	Go ahead. But try to ease off the drinks in there, huh?
+269192	Man, if you don't move it's gonna be some goddamn trouble...
+269193	I... don't think I know you...
+269194	How's it goin', brother?
+269195	You can hang out here all you want, but I will lay you out if you try to get by me.
+269196	I ain't tellin' you again! Get out!
+269197	Whoa! That is my man and you cannot talk to him like that! He's sensitive!
+269198	And? I got one too....
+269199	So do you just go around standing in front of people just to piss them off?
+269200	You fuckin' sack of shit! What do you want?
+269201	Ay! The fuck? That' how you treat your future husband?
+269202	He's just jealous of us. Hmph.
+269203	Stop followin' us, goddamn it!
+269204	Do me a favor and don't go startin' shit in there.
+269205	Hey, brother, I'm here expanding my horizons! You should try it sometime!
+269206	Fuck it! I told you! I told you!
+269207	Walk away, dainty little PUSSY.
+269208	Are you serious? You fucked in the head or somethin'?
+269209	This mother fucker's gonna spike my insulin... I'm outta here.
+269210	Yup. Keep walking.
+269211	Ay! I'm talkin' to you!
+269212	Don't go that way. Trust me.
+269213	Look, I'm just tryin' to get drunk... I don't care about any of this...
+269214	Okay, fine...
+269215	Hang on! Gimme some time! Don't shoot!
+269216	That bathing suit looks like shit...
+269217	I'll run you the fuck over!
+269218	I don't wanna find you here again! Fuck off!
+269219	Imma have to ask you to get the fuck outta here!
+269220	Leave us alone! Fuck!
+269221	Goddamn... your friend looks like they got hit by a truck!
+269222	Aw, fuck! Fuck! Fuck you!
+269223	Have fun with the cops. I'm gonna check on my truck.
+269224	Again? A-fuckin'-gain? Are you stupid or what?
+269225	Or maybe I cut your fuckin throat, huh?
+269226	I think you bit off more than you can chew with me, brother...
+269227	Whoa, cut the shit!
+269228	Yeah, that's you handsome!
+269229	Keep starin'! Keep starin' and I will knock your fuckin' eyes crisscrossed!
+269230	Whatever! I take in more protein in a day than you do in a week, pussy!
+269231	This thing'll go through you like butter, believe that...
+269232	Last chance motherfucker. Then it's all the way up your ass...
+269233	Nope. Don't care.
+269234	Oh-oh what was that? What the fuck was that?
+269235	Wasted already, huh?
+269236	Perhaps you ain't heard of my favorite amendment ...
+269237	Okay! Fuck! I'll do it!
+269238	Yeah, I'm sure you've broken a lot of cameras, though, huh?
+269239	Hell yeah, right on.
+269240	Okay, c'mon now, baby, the fuck you doin'?
+269241	Libtard.
+269242	Uhh, thanks...
+269243	Now that... is a fuckin' gun...
+269244	Motherfucker... I'm not playin' with you!
+269245	We're under attack! Meet at my truck!
+269246	Goddamn! That car's gonna turn me into a sexual predator!
+269247	Hey, what the fuck? Dry off!
+269248	Ay! Back off!
+269249	You think just 'cause I'm buzzed, I can't fuck you up?
+269250	Hey! You... You're lucky I'm buzzed!
+269251	You think I won't? I love me some second amendment shit!
+269252	Fuck that. No quittin' allowed.
+269253	Tag me in baby. Let daddy take care of this.
+269254	Look, I'm leavin'. I'm gonna find me a beer and forget about this...
+269255	Annoying ass, fucking pescatarian or something I swear to god...
+269256	That's why I usually just stay in my truck...
+269257	Oh, you-you think I'm a joke? This funny to you?
+269258	Who the hell you think you are, huh? Huh?
+269259	Whoa, the fuck? You doin' one of them video pranks?
+269260	Oh, fuck no. Fuck you.
+269261	Shit, one day... it's just gonna be me, the beach and my truck... my lips to god's ears...
+269262	C'mon! Let's see who's faster...
+269263	Fuck this. Asshole...
+269264	Man, fuck that!
+269265	C'mon! Fuck!
+269266	Fuck this, I need a beer. You ain't worth it.
+269267	Hey, how 'bout you knock that shit off?
+269268	Oh, fuck you! Do it, pussy!
+269269	Hey, guess what?... no more. We're done.
+269270	Hey, c'mon... let's not do this again... let's get a beer...
+269271	Jay, my man.
+269272	Honestly, that's how you get when you're drunk.
+269273	Hell yeah, brother. That's right. You knew what was comin'.
+269274	Who the fuck you think you're talkin' to?
+269275	C'mere... I ain't gonna hurt ya...
+269276	Ay, c'mon you just got here.
+269277	Hey, I kicked you the fuck out for a reason. You ain't gettin' back in.
+269278	Jesus, you started early, huh?
+269279	Woo, that's a beast you got right there!
+269280	Oh... goddamn it! Fuck you! Fuck you fuck you fuck you!
+269281	If I ever see you again! I'm gonna make you kiss my whole giant fat ass!
+269282	Goddamn it. I wish you were in the car I hit...
+269283	Motherfucker. You're gonna get dropped! Don't play with me!
+269284	Okay, creep. Time's up. Find another hole to stalk.
+269285	You're the most annoying person I ever met in my fuckin' life. I'm outta here.
+269286	Hey! Get your hands off her!
+269287	Whoa, chill out. I was just bein' nice.
+269288	Fuck this... you ain't worth the citation...
+269289	Shit fucker.
+269290	Get out the car! Imma fuck you up!
+269291	Fuck it! I'm done! Time to leave!
+269292	Make a hole.
+269293	How 'bout you come back another time?
+269294	Whatever. I need an antacid.
+269295	Let's go. I'll chip that dome right off your shoulders!
+269296	Ay! Get your ass outta here!
+269297	Hey, he's prettier'n you, bitch!
+269298	Jeez lady, the fuck is your problem?
+269299	Ay. You're kinda in my way.
+269300	That thing get down and dirty, huh?
+269301	C'mon lib! Lemme show you how guns work!
+269302	Nah... I'm too patriotic for this shit...
+269303	Hell yeah! Kiss my fat ass!
+269304	Whoa, ay, c'mon! I... I'm neutralized! You got me...
+269305	Brother, nice fuckin' ride!
+269306	This is that liberal freaky shit I saw on Lifeinvader... I'm out...
+269307	Ay... think I made a wrong turn... carry on...
+269308	That's right! Takin' this country back one lib at a time!
+269309	Ay! What's goin' on?
+269310	You're better off walking home now.
+269311	Nice amendment sweetheart!
+269312	Look at you. Came back like a goddamn wart...
+269313	Goddamn. You alright?
+269314	Wow... you look like shit.
+269315	Whoa, ay! The fuck are you doin'?
+269316	I don't even give a fuck! Pro tip! Suck my dick!
+269317	Alright, just gotta pat you down real quick.
+269318	You wanna go? C'mon. I've always wanted to see what the inside of a liberal looked like.
+269319	The fuck are you waitin' around for? Beat it.
+269320	Ay! At least I got the courage to show off my goods!
+269321	Oh, I'm gonna fuck you off!
+269322	Ay, get the fuck outta the goddamn way!
+269323	Believe you me, I will run you the fuck over!
+269324	Hell nah! Don't even bother!
+269325	Get outta here! I'm saving the day!
+269326	Fuck it! This'll do!
+269327	Don't worry about her fat ass, baby.
+269328	Look at that... all I had to do to shut you up was pull a gun! Amendment numero dos baby!
+269329	Back up, 'fore you get cut!
+269330	Ay, can you come talk to this idiot?
+269331	Ay! Don't stare at me.
+269332	You hear me? I'm right fuckin here!
+269333	Ay, the fuck... are you crazy?
+269334	~sl:0:1.22~The fuck's your problem?~sl:0.37~You need more protein or something 'cause you look vegan as shit!
+269335	Hell yeah, brother! Make sure that safety's off!
+269336	Oh... thanks...
+269337	Look at this liberal pussy fart!
+269338	Enjoy yourself...
+269339	C'mon! I been waitin' to use this!
+269340	What'd I say? Get your shit together!
+269341	Want a fuckin hole in you? Walk away.
+269342	What'd I say, huh? I'm an honest man! I say what I feel!
+269343	Oh, you're dead meat motherfucker!
+269344	Wait... the fuck... who are you?
+269345	Okay, lady. You keep talkin' to her like that and there's gonna be an issue.
+269346	Hey! How 'bout you go hang out wherever the other liberal freaks are?
+269347	Look at that, we're both supporters of amendment numero dos...
+269348	Ohh, brother... you're fucked.
+269349	Would you gimme some goddamn space? You see how much man I am.
+269350	Get outta the road you idiot!
+269351	Just... don't let me catch you doin' anything weird, you got me?
+269352	That shit don't fly here! Knock it off!
+269353	Yeah fuck this anyway... I'mma go get drunk.
+269354	See that? That's how a man handles things!
+269355	Hey, did I stutter? Fuck off.
+269356	I can't... I'm too heavy for this shit...
+269357	Whatever! Go eat some soybeans you fuckin' loser!
+269358	Mother... the fuck is with you?
+269359	What? What's a matter? You scared to-to take me with your bare hands? Not like that though!
+269360	I'll knock your fuckin' head off!
+269361	Fuck off, liberal! Lizard!
+269362	You guys doin' alright?
+269363	Uh uh. Wrong kind of party. Dry out, come back later.
+269364	Fuck you, liberal!
+269365	Tsk... shut up, 'fore I drag you 'round with my goddamn quad.
+269366	Ay, what're y'all up to?
+269367	No! Fuck you! Fuck you!
+269368	Yeah... I make anything look good...
+269369	Hell yeah! Who loves the Second Amendment! Woop! Woop! Woop! Woop!
+269370	Keep runnin' that fat liberal mouth and Imma put my fist in it!
+269371	Ah! Ahh! You actually fuckin' stabbed me!
+269372	Look at my ride you idiot! Do I look like I'm in the mood to talk?
+269373	Big and bad, huh? You're big and bad? What's up?
+269374	Hang on... can I help you?
+269375	Walk away before I get to it...
+269376	Oh yeah? Well you can kiss my whole ass!
+269377	You really wanna do this? I'm locked, cocked, lubed, and loaded!
+269378	I told you. I had a feelin' somethin' like that was gonna happen.
+269379	C'mon! Don't be scared!
+269380	I'll handle this, baby. It's gonna make me hungry though.
+269381	Yeah, go somewhere else.
+269382	Yeah. Hey, go bother someone else.
+269383	You can head in but that gun's stayin' with me.
+269384	Woo-ee, girl!
+269385	Ay! None of that!
+269386	What's up, baby? Never see a real man?
+269387	Have fun y'all...
+269388	Yeah! That's right! You better not fuck with me!
+269389	You... you are why we need the deep wall.
+269390	Okay, I've had enough. The fuck's up, huh?
+269391	Would y'all shut the fuck up? Jesus.
+269392	When they wake up, tell 'em I went to grab some ice for 'em.
+269393	C'mon! I been wantin' to use this...
+269394	Watch it, idiot!
+269395	Pfft. Don't be mad cause I'm a man in his prime.
+269396	Nu uh, out. Private party.
+269397	Fuck this! Y'all okay gettin' taken hostage by a woman?
+269398	Goddamn! You been beat to shit!
+269399	Oh, fuck this. I'm outta here!
+269400	See ya round, buddy.
+269401	You seriously wanna test my right to bear arms and shoot you in the fuckin' chest?
+269402	Oh my god, baby...
+269403	This chick is somethin' else.
+269404	I'm the wrong dude to be lookin' at, bro...
+269405	You better move before I get hangry!
+269406	Don't ever come between me and my wheels!
+269407	Nah, fuck this. We're movin' out.
+269408	C'mon! I want some now!
+269409	Suck it.
+269410	I love me some guns but it ain't allowed inside.

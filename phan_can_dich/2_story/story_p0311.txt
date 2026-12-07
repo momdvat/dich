@@ -1,0 +1,333 @@
+# GTA6 VIET HOA | phan story_p0311 | 329 dong | id 101067-101395
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 329 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0311_ban_dich.tsv
+# --- nhom 0xafe89f5178ca835f ---
+101067	~sl:0:3.14~You gotta give them something to be interested in.~sl:0.47~And maybe we try and link up Brian with Mattia's guys, what you think?
+101068	You violated your parole, where you think you're going?
+101069	You were remorseful. Honest.
+101070	~sl:0:3.57~It's a secret mission, man. Strictly on a need-to-know basis, so...
+101071	Wants me to do a run... without Donnie.
+101072	Yeah, I bet. Dodo's flying, but, there's a few holes in it.
+101073	~sl:0:2.45~Not the fourth time, not the fifth time, the first time.~sl:0~Immediately. No excuses.
+101074	Oh, shit. We gotta go.~n~~m~What are they saying?
+101075	What? Where am I going?
+101076	Let's go chill.
+101077	~sl:0:1.63~Nice doing business with ya!
+101078	That's it up there.
+101079	~sl:1.32~Just toss it?
+101080	Just take this. Hide it, go. Go, go, go!
+101081	Ooh, yeah, kinda satisfying, isn't it?
+101082	Did he say where he's coming from? When's he gonna get there?
+101083	Open that door and hold on real tight. I'll get as low as I can for you.
+101084	here, here, here, and... here. You up for it?
+101085	Yeah, yeah. You did good.
+101086	Had to bring up Donnie.
+101087	I'm doing it, hang on.
+101088	~sl:0.66~Dude likes a lot of feet pics, huh?
+101089	Eh, just watch for now.
+101090	Get us out of here! Punch it!
+101091	Okay, well, see you, Jay!
+101092	You're, uh... you're better than Donnie.
+101093	Yeah, let's just get this over with.
+101094	You mean, since you and Donnie got caught skimming?
+101095	Dude, she's tough as nails, you're good.
+101096	Punch it! Go!
+101097	So, what's happening?
+101098	~t~In Spanish: Give us the money, man.~n~~m~They want money. We don't have it, right?
+101099	Yeah, don't touch anything.
+101100	I'm not asking Donnie, I'm asking you.
+101101	Hi, I'm Jason.
+101102	~tone~ [tuts] ~tone~She was with you... the whole time?
+101103	~sl:0.79:2.74~We're picking up a package, splitting it, making some drops.~sl:0.21~Simple as that. Payment's handled, so should be pretty easy.
+101104	~sl:0:1.99~Don't be an asshole. C'mon, show me.
+101105	We'll know the guys when we see 'em. They'll be lookin' for us.
+101106	So, just say it. You're loving this. You like having me with you.
+101107	... she's looking good, Jay, I think you found your calling.
+101108	Oh yeah, one sec.
+101109	I heard him talking you up the other day.
+101110	Give me a minute, I'll be right there.
+101111	Yeah, I better text Brian.
+101112	We gotta get in the house!
+101113	I can't swim, this thing'll short out!
+101114	~tone~ [laughs] ~tone~Sorry, um... should I... put these on?
+101115	Does this thing go any faster! C'mon!
+101116	This is the wrong way. Jay, if he gets there and I'm not there, we're fucked.
+101117	Go on, you're a natural.
+101118	Yeah, let's just think about it, okay?
+101119	~sl:0:1.22~Okay...~sl:1.7~Hop in.
+101120	Something's put the boss in a good mood.
+101121	Nothing! That's Jason. He's just, uh... joking around.
+101122	What? You tryin' to finish the job or something?
+101123	~sl:0:0.77~I'm good.~sl:0.78~So... this is what you do?
+101124	Damn. Sorry.
+101125	Yeah, and everything else.
+101126	Hey, you leaving?
+101127	Glad you did though, right? You see that takeoff?
+101128	Damn, we're in a real fuckin' airplane.
+101129	Yeah, it's not bad, huh?
+101130	Directional controls are at your feet.
+101131	Can he see where you're at right now?
+101132	Coast Guard needs their "quota."
+101133	Three more drops.
+101134	~sl:0:4.15~Good, so there's a package to pick up in Leonida Bay, payment's handled.~sl:0.23:2.38~All you gotta do is fly the Dodo, grab it,~sl:0~split it and make some cargo drops
+101135	~sl:0:2.55~Yeah, I guess it doesn't matter. Take a look, man.
+101136	Package ready.
+101137	What am I looking for?
+101138	No, no, leave me out of it.
+101139	Friendly guys.
+101140	You tired already?
+101141	What's he like, half way done, now?
+101142	Lu, remember what I said about doing nothing?
+101143	Hold on. Stay in the air? What's that mean?
+101144	Brian said the broker handled all that.
+101145	~t~Thanks!~n~~m~In Spanish: Hey! Where you goin'?
+101146	Is that him?
+101147	Yo, what you doing? I still got the package, man.
+101148	Struggling there?
+101149	Shit, I'm this close to factory resetting here.
+101150	Nope, nope.
+101151	In the car.
+101152	Sure, no problem. Is Donnie, uh...
+101153	Oh yeah. Slow down Jay, work it!
+101154	Yeah. Yeah. I'm fine.
+101155	Hey, the wet T-shirt thing isn't a strong look on me, okay?
+101156	You enjoying the show, Lucia?
+101157	This is different.~n~~m~Why?
+101158	~sl:0:2.28~All stations: suspicious seaplane movement.~sl:0~Repeated water landings off Mariana County Delta. Standby for details.
+101159	Yo, captain, c'mon!
+101160	Ooh-wee, would you look at that, good as new.
+101161	Damn, look at that view.
+101162	~t~In Spanish: Hit the engines!
+101163	Maybe I just figure out how to drive this thing myself... can't be too hard...
+101164	I got control.
+101165	~sl:0:0.7~What was that?
+101166	~tone~ [laughs] ~tone~Yeah, okay.
+101167	No, no, no, I got it.
+101168	What a shitshow. See, this why I didn't wanna bring you.
+101169	Donnie? Sorry I asked.
+101170	So, what Brian want?
+101171	Don't think the plane likes it up here!
+101172	Ay, pretty good!
+101173	Correct.
+101174	~t~In Spanish: Stop him!
+101175	Good.~tone~ [clears throat]~tone~ Follow me.
+101176	Yo, we're kinda far off, yeah?
+101177	Now I got the Kingfishers in one ear, him in the other.
+101178	~t~In Spanish: Throw that shit.
+101179	~t~In Spanish: Where's the money, man?~n~~m~In Spanish: Stop him!
+101180	Yeah, Cal told me.
+101181	What am I looking at?
+101182	~sl:0:2.68~Just handled the pickup. I think your broker's screwed you, man.~sl:0.09~Didn't seem like those guys got your payment.
+101183	Yeah, little bit. You wanna do it?
+101184	I'll put it in the shed. I'll be right there.
+101185	What you doing? You going back to the fuckin' boat?
+101186	Mmhmm. Got it.
+101187	Okay, now we're headed the right way.
+101188	Package set.
+101189	Uh, I don't see anyone.
+101190	~t~In Spanish: Asshole, you ain't going nowhere!
+101191	Nah. I'll do you a favor, this time.
+101192	A little more.
+101193	Okay, grab the bricks from the back and split 'em.
+101194	Holy shit. What the fuck was that?
+101195	You're in charge of your... fuck.~n~~m~Let's go.
+101196	Hold up, I'll get us there.
+101197	Lu... look out!
+101198	Says here you're hoping for custody, right?
+101199	Look, man, she was here with me the whole time.
+101200	Get to it.
+101201	You stupid? Put that shit away!
+101202	Get out of here.
+101203	Whatever, you do you.
+101204	Look and all these dials and shit.
+101205	Sure you don't want me to fly?
+101206	~sl:0:2.1~Yeah, well, that figures.~sl:0.45:2.31~Things aren't like they used to be,~sl:0~it's hard to find a drug trafficker you can trust nowadays.
+101207	Wow, man takes his time with a job, huh?
+101208	Yeah, well.
+101209	Okay, I don't see 'em.
+101210	Hey, don't leave me with this mess, dude!
+101211	~t~In Spanish: Don't let them leave!
+101212	It's hard to know who to believe.
+101213	No! I mean, it's lighting up a little, but it's not... you know...
+101214	Good. 'Cause I need this to go smoothly. A clean, simple run. No nonsense.
+101215	Oh shit, was I picking you up? You hungry yet?
+101216	Hey, didn't you tell me that she bailed on your ass
+101217	C'mon, plane's over there.
+101218	Alright, alright, we better get there.
+101219	Well, great. I love doing nothing.
+101220	Yeah, yeah, I'll get closer.
+101221	Yeah, yeah, we're good, it's just chatter.
+101222	Look who's back. Just get it done, dude. Think of it as aversion therapy. It's good for you, okay? Character building.
+101223	Guess that's the perk of having an expert stalker on staff.
+101224	~sl:0:0.7~Yeah...~sl:0.82:2.74~I don't like feet. They look weird...
+101225	See that boat right there? That's our guy.
+101226	Okay, we're coming up on these guys. Keep 'em peeled.
+101227	Mattia's not interested. Last time you made me talk to him...
+101228	What are you doing out here?
+101229	Uh, where are you going? This looks wrong.
+101230	~t~In Spanish: Kill the pilot!
+101231	Okay, good. Keep an eye on that.
+101232	~sl:0:0.7~Okay.
+101233	~sl:0:3.38~What? Oh, I'm sorry. It was on silent.~sl:0:3.97~Uh, did you wanna come up? I could get you something to drink or-
+101234	Oh, shit. Look at the GPS, think we're a little far off.
+101235	Get down, Lu!
+101236	Hey, I'm gonna handle the guns, okay?
+101237	~sl:0:2.34~You're asserting the data is wrong.~sl:0.27:1.61~That's your official statement?
+101238	~sl:0:1~Hmm.~sl:0.26~You're gonna need these. Here you go.
+101239	Now, if there's any talking...
+101240	Alright, get 'er done.
+101241	Good, this is it. We're getting there.
+101242	Oh, fuck. No.
+101243	Yo, we're way off.
+101244	Oh, Donnie can do what he wants?~n~~m~Whoops.
+101245	Am I clear?
+101246	Yeah, yeah. I see. Hang on.
+101247	I mean, you- you think that's up to Department of Children and Families?
+101248	So, you want me to kill him?
+101249	Yeah, you see there's a technique to it Jay hasn't mastered yet.
+101250	So why you never took me out flying before, Mr. Pilot Man?
+101251	Come on, okay.
+101252	Damn. Good to hear.
+101253	Yeah no, I'm good. That's all you.
+101254	How this thing move?
+101255	It's early. You don't got to go, yet.
+101256	Fuck, Lu! Is your ankle monitor going off?
+101257	Uh, think we're at the wrong spot.
+101258	the last time you wouldn't take her out?~n~~m~Yeah.
+101259	Chill? No. More like a power-trippy psycho creep.
+101260	Oh, shit, watch out, Dip!
+101261	Sure. Yeah, no problem.
+101262	Hey Cal, Brian around?
+101263	Uh, they're Dominican... I think.
+101264	Yo, I think you missed a spot, Jay.
+101265	Go on, go show her the ropes.
+101266	That's a real low fuckin' bar, man.
+101267	~sl:0:1.68~What? That's crazy.~sl:0:1.9~You know, that must be, like, a dud or something.~sl:0~I was on the couch the whole time.
+101268	~t~In Spanish: Drop my money, motherfucker!
+101269	Dunno, he just texted me to come down.
+101270	Alright, I gotta get this done.
+101271	~sl:0:1.56~Oh. Jason, good.~sl:0:2.26~~tone~ [clears throat] ~tone~I need you to make a quick run.~sl:0~We got us a new broker.
+101272	Kat let on that Mattia's boss might have his fingers in this kind of thing.
+101273	Where you going, man?
+101274	~sl:0:1.98~Eh, things have been a little crazy lately.~sl:0.52~We got a new broker... 'cause the old broker... well, it's complicated.
+101275	Uh, check the GPS, drops are back that way.
+101276	Pressure washer's right there. You see it, right?
+101277	What? Are we doing this?
+101278	Nah, not me, but I don't think he thinks I know anything about... anything, you know?
+101279	Because I don't give a shit about Donnie, alright? He can do what he wants.
+101280	This is not it, Jay.
+101281	Okay, this looks good.
+101282	Alright, we're approaching the drop. You ready with one of those packages?
+101283	Ooh, run, boy!
+101284	Oh, you gonna piss that dog off, Jay.
+101285	Whoa, Jay.
+101286	I shouldn't have. I won't do it again, I swear.
+101287	Very “for real.” Get in.
+101288	Maybe torture him a little.
+101289	Aww, shit. For real, Jay?
+101290	How could I have been out to sea?
+101291	Uh, is the GPS right? 'Cause we're way off.
+101292	Thanks, I'm good.
+101293	We're waitin' for a window for that pickup, in the meantime, boat work.
+101294	Hey, locked in.
+101295	~sl:0:2.01~I got like thirty missed calls from my P.O.~sl:0.2:3.1~He texted, said he's headed to the house where, you know,~sl:0~I'm supposed to be.
+101296	~t~In Spanish: Kill 'em, don't let them take away anything!
+101297	Oh shit, I'm a little far off, hang on.
+101298	You sure they're here?
+101299	~t~In Spanish: Fucking thieves!
+101300	~sl:0:1.94~Now, I don't need to tell you the fuckin'~sl:0~horse wallop shit fest Donnie's put this business in.
+101301	~tone~ [laughs] ~tone~Have a good time, lovebirds!
+101302	So, who are these guys we're picking up from?
+101303	Yeah, wings and everything.
+101304	Which one of these pedals is the gas?
+101305	Yeah, cool. Thanks, Cal.
+101306	Hose her down there, bub.
+101307	Uh, copy, yeah, we see you at point E5, we'll move off to zone B7, North Maroon Key.
+101308	Yo, I think we're going the wrong way.
+101309	~tone~ [scoffs] ~tone~Tomás Caminos. One year old.
+101310	Almost there, Jay!
+101311	Thank fuck it's stopped.
+101312	~sl:0:3.29~Hang on, I got you. Uhh...~sl:0.04~The pushy sticky thing, right?
+101313	Get us in the air, pull back on the wheel!
+101314	So, what're you doing on Brian's phone?
+101315	~sl:0:3.04~Nah, I got this... stupid leg.~sl:0.59:2.21~It plays up in the weather, you know?~sl:1.13~How 'bout, you come down and, we'll have a little chat.
+101316	That's the drop up there, separate out one of those packages.
+101317	~sl:0:2.72~Oh, no, no, no, no, no, Alright, head home, Jay.~sl:0.08~Head home now.
+101318	You miss that window, I am going to be very displeased...
+101319	Where the hell are you, Jay? I can't fly a plane.
+101320	Lu, get your head down!
+101321	Mm-hmm.~n~~m~Good.
+101322	Yeah, you know.
+101323	You can do what the fuck you want, too.~n~~m~Good.
+101324	~sl:0:0.49~Yeah!~sl:0.32:2.06~Said you were a man who gets things done, and...~sl:0.34~something like that... Y'know, I really wasn't listening, actually...
+101325	Are you for real?
+101326	Brewskie?
+101327	~sl:0:0.7~You tell me.
+101328	Still no shrimp.
+101329	Look, man-
+101330	Yeah, hold on. I'm getting the hang of this thing.
+101331	Lifeinvader, huh?
+101332	~sl:0:0.81~Donnie?~sl:0.14:0.89~~tone~ [disguted groan] ~tone~~sl:0.14~Sorry I asked.
+101333	Coming up on it.
+101334	Yo, this isn't the right boat.
+101335	Uh, it's this way, right?
+101336	He says he's pulling up.
+101337	This fuckin' thing... Hey, Jason.
+101338	Okay, okay, what's going on?
+101339	Either way, they're players in Vice City. That's where the money is.
+101340	And your ankle monitor?
+101341	So, why you never took me out flying before, Mr. Pilot Man?
+101342	I swear, don't even.
+101343	See that lonely boat there? He's waiting for us.
+101344	Nice new broker, huh? Think he kept the cash for himself?
+101345	Getting my phone, I want a picture of us.
+101346	So, uh, you planning on taking off?
+101347	Hey, come on, don't!
+101348	Clean her up.
+101349	Yeah, and he also... just got us a job.
+101350	C'mon, it's like you've never used a hose before. You gonna clean the thing?
+101351	No. Not a thing.
+101352	Nothing, but you like doing nothing, right?
+101353	Yeah, well it was a pretty jerky ride.
+101354	Dolores number one. Dude was all over his ex-wife's Lifeinvader.
+101355	Hi.~n~~m~Hi.
+101356	Okay, aim at the dirt and press the trigger.
+101357	Oh, good, she can back you up. Go!
+101358	Do we get on the boat?
+101359	Are those the coordinates there? We're way off.
+101360	Hmm, okay.
+101361	Where the fuck are we?
+101362	~t~In Spanish: Shoot 'em, shoot 'em!
+101363	Yeah, wet her down good.
+101364	What's up, Cal?
+101365	There he is. Get to it, I got another assignment over here.
+101366	Well, I think I earned myself a beer!~tone~ [laughs] ~tone~
+101367	Yo, I think we're too far away from the marker thing.
+101368	~t~In Spanish: Don't try to fool us!~n~~m~Put the fuckin' guns down!
+101369	Blast 'em!
+101370	Oh, don't tempt me.
+101371	Crabshack, come in. This is Flamingo Six.
+101372	~sl:0:3.42~Yeah, sorry, uh... uh, like I said, my phone was on silent.~sl:0.18:1.11~~tone~ [clears throat] ~tone~And actually,~sl:0~I don- I don't get really good service out here, so...
+101373	You trying to piss me off?
+101374	Yo, should get a little closer.
+101375	That guy's a dick.
+101376	We still doing the drop?
+101377	What am I missing over there?
+101378	~sl:0:1.55~Now inch us forward...~sl:2.07:1.45~That's backwards, Lu.
+101379	Shit, yeah, hang on.
+101380	Get workin', that dirt not gonna fall off itself, babe.
+101381	Yeah, I don't want us holding on to this one more second than we gotta.
+101382	~sl:0:2.82~Anyway, he liked a few photos, y'know, left a few comments.~sl:0.1:2.53~Came to old uncle Cal to make it look like it never happened.
+101383	Uh-huh, I'll let you know if I need any help.
+101384	We were in the bedroom, and I saw your call, and I ignored it.
+101385	Nah, just hang tight.
+101386	~tone~ [relieved sigh] ~tone~
+101387	You're not going anywhere with that homing beacon strapped to your ankle.
+101388	~sl:0:3.55~Yeah, shit. We're drawing too much attention landing like this.~sl:0.22~We'll stay in the air. Play it safe.
+101389	Pull the stick. We gotta get airborne!
+101390	Three points!
+101391	~t~In Spanish: Drop it!~n~~m~In Spanish: Shoot the other one!
+101392	You done cleaning that boat?
+101393	We a little far off?
+101394	C'mon, Jay, don't worry. I can follow orders.
+101395	let me do it.~n~~m~And what do I do?

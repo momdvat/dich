@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0132 | 350 dong | id 44883-45233
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0132_ban_dich.tsv
+# --- nhom 0x99bdfc7339dbed5e ---
+44883	Huh. You hear that?
+44884	Think this tattoo place takes walk-in's. You down?
+44885	You guys know each other?
+44886	She'll eat you alive, man.
+44887	Hey. Anyone here?
+44888	It's nothing, I'm fine.
+44889	Man... I can't stop looking at you.
+44890	Alright, cool, let's drop this thing off.
+44891	No big deal...
+44892	Oop, watch your toes.
+44893	Huh. I think they liked you.
+44894	Oh it's just a scratch.
+44895	And hopefully we hear something today.
+44896	Got rid of that tattoo, huh?
+44897	Hey, you're asking for it too, lady!
+44898	Okay, guess that's how it is.
+44899	We were just there.
+44900	~sl:0:0.78~Man...~sl:0.7~Wow.
+44901	Hey bro – right here
+44902	It slipped, I swear.
+44903	Sit down!
+44904	It's cool, it's cool, just messing with you.
+44905	Okay, take everything.
+44906	Yeah. Dodged a bullet.
+44907	Wanna walk down the strip or something?
+44908	Okay, what was I lookin at...
+44909	You guys are close, huh?
+44910	Damn, can't let 'em take this back.
+44911	Bumming everyone out here, bro.
+44912	I want the code. Now.
+44913	Yep, that's on fire...
+44914	Mine now...
+44915	So are we gonna get outta here or what?
+44916	Okay, real talk, that sucked.
+44917	Yeah I need a gun!
+44918	Who made this your fucking business?
+44919	I'll get a beer
+44920	Day shift? Not a good sign, bro.
+44921	Are you mad or constipated? Or both?
+44922	Whoa, where did that come from?
+44923	That's everything, let's hit it.
+44924	Hey, the cops around here have our descriptions. Maybe we should change a few things.
+44925	Maybe don't chew like a fuckin' horse.
+44926	Maybe we should get gas...
+44927	Money! Now! I'm not fuckin' around!
+44928	Hello there.
+44929	You think these pussies are gonna help you?
+44930	Hey, you home?
+44931	You gonna run or I gotta chase ya?
+44932	Careful! They're behind cover!
+44933	They got some nice cars...
+44934	Eh, not today. Would I know?
+44935	Fuckin' cops. Let's get outta here.
+44936	Oh that's just fuckin perfect!
+44937	Whoa, pretty weird.
+44938	Nah. Maybe next time.
+44939	Shut up. I can't hear you anyway.
+44940	What's going on with all this?
+44941	You uh, sure you wanna wear that?
+44942	I love this hair.
+44943	What?! It was funny!
+44944	Hey, look... That's on me.
+44945	You really, really don't wanna do this.
+44946	Well that was a waste of time...
+44947	Trying to sleep here, Lu...
+44948	Nice move!
+44949	Maybe we should just head home, lie low...
+44950	When'd you pick that up?
+44951	Yeah go hard, Lu.
+44952	You're about to feel real stupid.
+44953	Oh that's great.
+44954	Come on, we should stay with Billy.
+44955	C'mon! The ride!
+44956	You look like a real headache, lady.
+44957	You or me, buddy.
+44958	Are those your work clothes? 'Cause you should fuckin' quit.
+44959	Okay... that didn't work.
+44960	This guy better know what he's doing...
+44961	'Sup, chickenshit?
+44963	Yeah, keep saying stupid shit, that'll help.
+44964	She wants you, Lu. Gonna leave her hangin'?
+44965	C'mon. Enough.
+44966	Hey! I just wanna talk!
+44967	C'mon, I'm doing my best, OK?
+44968	How about we call it a draw?
+44969	I'm sorry.
+44970	C'mon. How could you not?
+44971	We gotta go, now!
+44972	Not goin'... anywhere...
+44973	Don't worry I got you!
+44974	Got your arm in.
+44975	Wow, okay. Long way.
+44976	Need this more than you!
+44977	Hey. I was waitin' on you.
+44978	Say it with me, dude, steroids.
+44979	Jeez, I'm gonna need another fuckin' drink.
+44980	Hey. C'mon. Don't fuck this up.
+44981	Come and get it!
+44982	You really think I'm listening to this shit?
+44983	Life comes at you fast.
+44984	Cops ask, you don't say a fuckin' word...
+44985	Okay. I'm back.
+44986	Didn't even see it...
+44987	Alright, come on.
+44988	We should get out here.
+44989	You're way better at this than Cal.
+44990	Okay, not a good time. I get it.
+44991	Hey, cops. Check it...
+44992	They all want some of you, huh?
+44993	He's bored. I can tell.
+44994	Was there a... plan there or?
+44995	Alright... Wow.
+44996	C'mon, Lu, we're already late. Let's move.
+44997	Well, I'm already here!
+44998	You've got legs, don't ya?
+44999	Guess I'll do it!
+45000	C'mon Lu, the other way...
+45001	Lu! Things are bad enough already.
+45002	Oh, get over it.
+45003	I'm not I'm alright.
+45004	Bet he didn't expect that.
+45005	You know this song?
+45006	Just got curious. We'll go.
+45007	Yeah, I'm not hungry anymore.
+45008	Okay, here's what I know: don't say shit to cops.
+45009	You're not gonna win this, lady.
+45010	I can't get in!
+45011	Oh shit..
+45012	You tryin' to die today?
+45013	Damn. She was out for blood.
+45014	And remember, you suck!
+45015	Suit yourself!
+45016	No thanks. Just pictured you naked.
+45017	Gonna be a hot one...
+45018	Alright. Call me if you need a hand.
+45019	How'd it go? You sell the ride?
+45020	That was a nice surprise...
+45021	Insurance'll love this one!
+45022	You think they'll notice?
+45023	Got something over here.
+45024	Yeah I'm gonna need your money too.
+45025	Not much of a nightlife around here, but... yeah I don't mind.
+45026	You clearly got a complex about it, don't you?
+45027	And yet, you're still talking!
+45028	Get that fuckin chest hair back under control bro...
+45029	Well, this was fun.
+45030	They're comin'...
+45031	Think you should drive.
+45032	The hell is wrong with you!?
+45033	Nah, I'm okay.
+45034	Nice ride.
+45035	Or what? You guys gonna shit your pants?
+45036	Where we goin', guys?
+45037	All good, just overdid it.
+45038	~sl:0.88~Let's go!
+45039	Can you go? You're ruining the view.
+45040	Nice photo op, Lu!
+45041	Hey Lu, Dre's gonna need our help.
+45042	Yo, dog, get me a beer?
+45043	You don't look a day over twenty, ma'am!
+45044	Everybody DOWN! Last one gets shot!
+45045	Off, now! You don't really need it, right?
+45046	Hey, the cops don't care about this.
+45047	Found the code!
+45048	Yeah, just checkin' in...
+45049	What? Just wanted to see if you guys needed help.
+45050	What was I gonna say? Oh yeah. Shut up.
+45051	Got the exits, let's start movin'!
+45052	Hey. What's goin' on with you?
+45053	What's the gossip?
+45054	Let me get the bag.
+45055	Over there! Now!
+45056	How 'bout some music?
+45057	Lay the fuck down!
+45058	What you don't like guns? You picked the wrong state.
+45059	Hey. You smell that? I think it's smoke. You know where it's from?
+45060	Hey, so what's up...
+45061	C'mon Lu.
+45062	Hey, your back's a big target.
+45063	Hey we earned it, right?
+45064	You're a fucking embarrassment, you know that?
+45065	Uh. Wasn't even looking at you.
+45066	Yeah, well, don't get used to it.
+45067	Get the jewelry, Lu!
+45068	I've come back from worse.
+45069	Alright, should get off the tracks.
+45070	You're showin' me up here!
+45071	Push her, lady. See what happens.
+45072	More comin in!
+45073	Hey, what do you know, active bitch face...
+45074	Gonna need you to go a little faster, Lu.
+45075	Ten outta ten, man.
+45076	If I drop something... they gonna know it was us?
+45077	Come on, let's just get this over with.
+45078	Hey, I didn't mean it like that.
+45079	Let's hit it.
+45080	Busy shift?
+45081	Cops gotta cop...
+45082	Hey, you wish!
+45083	Hey, they left it open, that works.
+45084	About that time.
+45085	Damn, bro...
+45086	Hey, there any new people around here? I heard something about a trap house, or something like that?
+45087	So... yeah.
+45088	Showin' these kids how it's done?
+45089	Oh! Yeah, go big or go home.
+45090	I'm just doing me, buddy.
+45091	I'll deal with the cops!
+45092	Wait... you don't wanna do it now?
+45093	Ah, just passing through.
+45094	Oh shit! Didn't know you were working today.
+45095	Everybody stay calm. This won't take long.
+45096	Okay, I quit.
+45097	Ugh... Knew I should've stretched.
+45098	You need to get on my level, bro.
+45099	I dunno. It's old.
+45100	About fucking time...
+45101	How long you been wasting her time, lady?
+45102	Hey! Drive, asshole!
+45103	Hey, you're the best.
+45104	You're high strung, you know that?
+45105	That's a good look for you.
+45106	One day we'll have to clean up after ourselves again.
+45107	That was close. Let's hit the antique store.
+45108	You runnin' from a guy with a gun?
+45109	Comin' from the right!
+45110	I think she's gonna be okay, lady.
+45111	Oh this isn't your thing, huh?
+45112	Okay, found the code.
+45113	Almost out!
+45114	Yup. Beat it.
+45115	Again? You gotta wear a diaper or somethin'...
+45116	Can't complain, right?
+45117	Where you wanna go?
+45118	Yeah, go on. Run away.
+45119	Well, you two deserve each other...
+45120	Grab the money.
+45121	Quit fucking around, Lu...
+45122	Come here, Lu...
+45123	I'll handle these guys.
+45124	Send it, babe...
+45125	Hey, what the fuck? my car!
+45126	Whatever work you had done, it's not working.
+45127	Hey, I'm not here to cause any trouble.
+45128	Okay, well... good luck out there.
+45129	Yeah, lady. For sure. Just gonna rob you now.
+45130	Do something or shut up. Your call.
+45131	Yeah, don't worry. We'll be back over that way soon.
+45132	What the hell's your problem?
+45133	Take it!
+45134	Huh, could you look any more like a tourist?
+45135	Alright alright, whatever you say.
+45136	Huh, weird.
+45137	Yeah fine.
+45138	Kick rocks, guys.
+45139	We're going the wrong way...
+45140	Ah fuck, I forgot to ask.
+45141	Almost lunch time.
+45142	You're back. Been a minute...
+45143	Just chilling, same as you.
+45144	Ah... it's a good one...
+45145	Yeah, looks like we got 'em off our back now.
+45146	We're still doing this right?
+45147	Probably not...
+45148	C'mon. I wanna get to the houseboat.
+45149	Well, sure won't last long.
+45150	Don't think they're gonna make it...
+45151	Yeah, you earned it.
+45152	Uh, sorry.
+45153	Hey dumbass, forget where the beach is?
+45154	That guy's round here... we should see him.
+45155	It's pretty cool.
+45156	It's getting late, huh?
+45157	The fuck are you doing, man?
+45158	Where are you two going?
+45159	Uhh, you got the wrong idea.
+45160	Shit, okay!
+45161	If that van's here, the lab can't be far.
+45162	Should we stop there first? Change up our ride? The cops clocked it before.
+45163	So much attitude.
+45164	Can we go?
+45165	Ah, you know. Just listening to the birds.
+45166	Least we got this.
+45167	Hey, you know, good for you.
+45168	Yo, suck it.
+45169	Money, lady. C'mon.
+45170	That was kinda bad...
+45171	Oh. No. You're not.
+45172	Hey... We doin' this?
+45173	Hey, I think you need to relax.
+45174	Yeah, might be worth it.
+45175	Yeah, we held our own out there.
+45176	Argh! Every fuckin bag!
+45177	If I keep staring will you explode?
+45178	Nice bike.
+45179	Ohh okay, this time.
+45180	Time flies, I guess...
+45181	Yeah, sorry, I was hoping you'd just fuck off.
+45182	This is impressively dangerous...
+45183	It's educational here...
+45184	Yeah and what the fuck are you, a garden gnome?
+45185	You think I came for drinks?
+45186	'Sup, doofus?
+45187	Gonna be hard to top that.
+45188	Ah, don't be a chicken!
+45189	How are you still going?
+45190	Look he's turnin' red.
+45191	They got us covered.
+45192	Off the quad now.
+45193	Think you might wanna lay off the gear...
+45194	Beat it you little shit.
+45195	Come on, you guys are making me feel bad...
+45196	Well, that could've been close.
+45197	She's gonna clean you out, my man.
+45198	Cheers, man!
+45199	Ah... nevermind.
+45200	Hey, you take care of that ride?
+45201	You must be real proud of yourself, huh?
+45202	Sorry, little too much to drink.
+45203	Just need a couple more minutes.
+45204	I think you might've killed the mood.
+45205	Relax. It'll be over soon.
+45206	Ain't gonna lose your ass in a crowd.
+45207	Gimme the bike!
+45208	Bet you love all this shit, right?
+45209	Gotta fill up.
+45210	Hey, dumb-ass!
+45211	You better call the pocket this time...
+45212	Hey, there's a lot to look at...
+45213	From the neck up, not so much.
+45214	Incoming vehicle!
+45215	Gotta get them clicks.
+45216	Yeah rein it in there, champ.
+45217	Remind me to avoid you guys!
+45218	I get it. You got the balls in this pair, huh?
+45219	Don't flip it!
+45220	Oh, you fuckin' didn't...
+45221	You trying to get beat up in front of your friends?
+45222	Spot the tourist...
+45223	OK time to go. Thanks lady.
+45224	That's some freaky shit...
+45225	Well they definitely went down swingin'.
+45226	Watch your driving, Lu! We got cargo!
+45227	Oh no. What now? You gonna report me to the sheriff?
+45228	Yeah. Wow.
+45229	Drowning your sorrows there?
+45230	I'm beat... let's do that again soon.
+45231	Look my bad, we all do it, huh?
+45232	You drive!
+45233	Yeah I'm down to do get shit done.

@@ -1,0 +1,331 @@
+# GTA6 VIET HOA | phan story_p0479 | 327 dong | id 153299-153625
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 327 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0479_ban_dich.tsv
+# --- nhom 0x5edac305cd684ad4 ---
+153299	~sl:0:1.4~Hey, you fuckin' pigs!~sl:0.55:1.43~Fuckin' stay outside!
+153300	Don't fuckin' "hey, man" me. Nobody follow you here, right?
+153301	No, no, papi!
+153302	~sl:0:1.12~We got time for that?~sl:0.38~Well... hope it's worth it.
+153303	~sl:0:1.42~You ain't the police, bitch.~sl:0.15~Y'all better not break up none of my shit.
+153304	Fuck ya'll!
+153305	Wha... what the hell is happening?
+153306	You think he saw us?
+153307	Shit. Stay low, chopper's getting ready to land.
+153308	~sl:0:1.31~You wanna laugh at me?~sl:0.31:0.4~Huh?~sl:0.44:1.12~Laugh at me again.~sl:0.13~Say somethin' funny now!
+153309	We need transport! Now.
+153310	Open the doors.
+153311	Gotta get out through the lobby. No hesitation.
+153312	You say some shit like that and you want me to be nice?
+153313	They dirty.
+153314	~sl:0:1.01~Where are you going?~sl:0.46~I'll wait here.
+153315	Stay on my left!
+153316	Yeah, I don't think that was ever part of the agreement.
+153317	Bitch, you trying to fuck with me?
+153318	And they'd better be gone when I get out.
+153319	Oh, you idiot.
+153320	~sl:2.1:2.25~Fuck you! You ain't gonna do shit!
+153321	Oh. They got my stuff here.
+153322	Let's go in.
+153323	~sl:0:1.51~Yo, what you want from here?~sl:0.89~What you want?
+153324	Y'all, c'mon, c'mon!
+153325	~sl:0:0.88~Jay!~sl:0~She was harmless.
+153326	We should go through here. I'll jump first.
+153327	'Rell!
+153328	They blocked it. Going down the hallway, move up.
+153329	What're we doing here?
+153330	Mm-hmm.~n~~m~Mm-hmm.
+153331	Clean this shit up!
+153332	Yo, phone.
+153333	We're taking fire! We're taking fire.
+153334	You know Raymond?
+153335	~sl:0:1.5~Man, that's some Sanfo shit.~sl:0.44:1.69~We don't dodge no smoke! Ever!
+153336	Jesus Christ, Bobby. Start thinking about some fuckin' therapy...
+153337	C'mon, hurry up!
+153338	Fuck, it's him!
+153339	Shawty, you mine forever.
+153340	Least you get it back.
+153341	We can run down... get out the way we came in.
+153342	We've got the paint job. Let's keep it low and steady, don't wanna draw any more attention.
+153343	Raymond? Raymond, are you still there?
+153344	Fuck all of y'all!
+153345	at this point I really don't give a fuck.~n~~m~Oye, listen, I assume this isn't Raymond, so do me a favor and put Raymond on?
+153346	Cops watch out!
+153347	Y'all motherfuckers wanna die.
+153348	Man, they ain't even fucking cops...~n~~m~Get down on the ground! Hands, hands! Put the gun down!
+153349	A'ight. Go inside and ask for Raymond.
+153350	~sl:0:2.65~~tone~ [scoffs] ~tone~We're trying not to start anything here, Lu.~sl:0.67~Just work with me.
+153351	Uhh... who's there?
+153352	What the fuck else are we supposed to do?
+153353	Y'all need something?
+153354	Whatever it takes. Whoever it is, we just go through 'em.
+153355	You got motherfuckers runnin' up in my house!
+153356	~sl:1.51:2.82~Oh shit, from that time that boy pulled up in that thing...~sl:0.05~I was like yeah, yeah! You feel me?
+153357	You checked your own mag?
+153358	~sl:0:0.51~Down here.~sl:1.23~Shit.
+153359	I dunno, what do you wanna do?
+153360	~sl:1.57:1.78~We're only on the third floor.~sl:0.23~Fuck they gonna do by cutting off the power?
+153361	Keep to my left!
+153362	Hey, we're not far down, you wanna do this?
+153363	Yo, y'all do not wanna be up here, trust me...
+153364	~sl:0:1.82~I just wanna get the fuck out of here, man.~sl:0.78~I hear a lot about these Haitian dudes...
+153365	Ah, God, no! Not me!
+153366	Oh, nothin'.
+153367	and bring it over the club.~n~~m~Hey. Hang on a minute.
+153368	Quick get in.
+153369	~sl:0:0.97~Jay?~sl:0.17:1.26~You left the door open?
+153370	You seen Raymond?
+153371	~sl:0:2.08~Alright, apartments right here.~sl:0.5~Be cool, don't... you know.
+153372	Find a ride!
+153373	~sl:0:1.58~Hey, you gotta ditch that thing, alright?~sl:0.5:1.43~We can't take it back to the club.~sl:0.11~I'll text you.
+153374	Can't stop here. We've almost made it.
+153375	Lu, get over here!
+153376	Fuck 'em! Who gives a shit!
+153377	Ten-four.
+153378	Yeah.~n~~m~Yup.
+153379	When the cops got there, most we could do was get the fuck out of there.
+153380	~sl:0:1.74~Alright, check your mag, stay on my ass.~sl:0.23~We're taking the stairs.
+153381	Guess we're not taking a chance.
+153382	I need to talk to Raymond. Seen where he is?
+153383	Shit! Shotgun!
+153384	You lead, I'll follow. Come on.
+153385	Raymond.~n~~m~Let's get these horses outta here, man!
+153386	Every time.
+153387	Yeah, he fucking knows. Problem is he only worried about himself.
+153388	Man, fuck Dre'Quan!
+153389	~sl:0:0.96~Aunt Tee nothing!~sl:0.94:0.59~Raymond!~sl:0.87:1.18~Take me to the bathroom.~sl:0.32~Take me to the bathroom!
+153390	~sl:0:2.5~Yo, nah, nah. Hold up.~sl:0.4:2.17~You packing all that heat for what, huh?~sl:0.7~Hand that shit over.
+153391	Until somebody woke me the fuck up.~n~~m~Yeah.
+153392	I knew it was go time right there, like, like, everything greenlight!
+153393	Motherfucking cops?
+153394	Go inside and ask for Raymond.
+153395	~sl:0:0.9~What are we doing here?~sl:0.62~Gimme the word.
+153396	Guess we can't take any chances.
+153397	~sl:0.87:1.73~Bitch-made-punk...
+153398	~t~In Spanish: Raymond? Are you there, damn it?~n~~m~Move they asses, let's go!
+153399	~sl:0:1~Fuck you!~sl:2.19~Fuckin' pigs!
+153400	The elevator's open!
+153401	Ain't no point if I can't live with you...
+153402	Y'know, Boobie can just walk in there whenever he wants? Our hard drive, all our shit.
+153403	Should be good here.
+153404	Area clear, proceeding...
+153405	We need back up over here, now!
+153406	~sl:0:1.98~Hey, I just talked to one of the guys here.~sl:0.16~He's not who we're looking for, but he'll show us where to go.
+153407	~sl:0:1.6~Gotta go with your girl, know what I'm sayin'?~sl:0.36~She knows what's up.
+153408	Weapons! On floor!
+153409	~sl:0:1.04~You wanna head down?~sl:0.34~What are we doing?
+153410	Yeah, we need to go talk to Boobie. Let's head to the club.
+153411	Move on from 'round here...
+153412	Eyes up, I'll come find you.
+153413	You're right. Ditch the chopper, let's do it.
+153414	Hey, whoa, whoa, whoa, whoa, wait, white boy.
+153415	~sl:0:2.22~C'mon, they scary-ass waiting in the parking lot!~sl:0.32~Roll on all of 'em!
+153416	Jay, I'm gonna go check it out. You coming?
+153417	Are we taking the stairs?
+153418	Yo, Ray, it's him. Ernesto.
+153419	We're only a few floors up. Should we go?
+153420	Yo, hol' up!~n~~m~Raymond.
+153421	A'ight, a'ight.
+153422	My patience ain't the longest.
+153423	You stalling, c'mon!
+153424	Are we gonna get the fuck out of here?
+153425	I need an arm down...
+153426	So? Now we're supposed to feel safe staying there?
+153427	Boobie. Boobie, what the fuck?
+153428	Stay behind me, Lu.
+153429	We gotta head down, right?
+153430	Hey, your man outside said we should talk to Raymond.
+153431	~tone~ [laughs] ~tone~Raymond, cabrón,
+153432	Yeah, I'll text you. Just be quick.
+153433	'Ey, it's blocked. Ain't nobody coming through here!
+153434	Aunt Tee! C'mon, now!
+153435	Don't fuckin' "hey, man" me! Nobody follow you here, right?
+153436	Mmm, yeah, put in in my face, baby...
+153437	~sl:0:2.64~Lucky you got on that badge, I'd beat yo' ass!
+153438	NOOSE is en route now.
+153439	Just stay down.
+153440	Aww, too bad!~n~~m~Hold up, hold up!
+153441	And that's my fault?
+153442	~sl:0:1.01~Get in here!
+153443	What the... Wh... Raymond what's go... what the fuck going on?
+153444	He been wanting me out the label business
+153445	Y'all did good. Hoo! Real good.
+153446	Jay, what're you doing? You said wait!
+153447	~sl:1.33:6.76~Nothing, I swear. I... I... just came to see a friend.~sl:0.11:4.77~That's just... he's... I just wanna see a friend.
+153448	Well, we don't got 'em. Alright?
+153449	~sl:1.06~Eh, for sure... yeah, yeah, mmhmm...
+153450	Come shoot me, motherfucker, I'm right here!
+153451	I ain't got all day, big man.
+153452	Yeah, whatever. I'll text you.
+153453	Yeah, I'm in the bedroom. Come look at this.
+153454	~sl:0:2.12~Pft... Yeah, I'm scared.~sl:0.71~You know what? Fucking forget it...
+153455	Fuck! We're too high up.
+153456	The stairs, now. Let's go!
+153457	I see 'em, they're still on us!
+153458	Lu, elevator! Let's go.
+153459	Good! Now go find a ride.
+153460	Jason, the stairs?
+153461	~sl:0:1.38~Bro... he's a crackhead!~sl:0.7~He hasn't even got a gun.
+153462	Man, fuck outta here!
+153463	One for you and one for me.
+153464	~sl:0:1.84~You don't wanna be around when more of them cops show up.~sl:0.17~Get to your girl.
+153465	Ah, shit...~n~~m~No way! This way!
+153466	We had to park this close?
+153467	You gotta be kidding me.
+153468	Wait up. I'm coming.
+153469	'Ey you really goin' stand on this shit?
+153470	We're not going all the way on foot.
+153471	~sl:0:1.44~Yeah, well, he should have thought about that~sl:0~before sending us right into a bust.
+153472	~sl:0:3~Hey, fuck you. Stay outside! Stay outsi-~sl:0~Shit!
+153473	Is anyone there?
+153474	Let me tell y'all somethin',
+153475	~sl:0:0.9~Y'know.~sl:0.33~Don't be you.
+153476	Let's handle the bank, speak to Raul, and make our next move.
+153477	Boobie sent us, for a pickup.
+153478	Lu, keep on my right.
+153479	~sl:0:1.55~Fucking Méndez!~sl:0.07:2.18~Where would we be right now if he saw us?~sl:0.24~God, we got stupid.
+153480	Hey, man, this ain't even loaded!
+153481	Ah, shit!~n~~m~Holy shit!
+153482	I'm sorry for this... inconvenience?
+153483	Mmm, bounce, bounce, bouce, bounce...
+153484	Babe, here, help.
+153485	'Ey, pack that shit up.~n~~m~I need to speak to Raymond, right quick. So hand me over.
+153486	~sl:0:3.09~Ehh... there wasn't much we could do.~sl:0.15:2.37~As soon as Raul gets Karim to look at that drive for us,
+153487	~sl:0:2.06~Hey. At least we got the bricks.~sl:0.07~Maybe Boobie'll appreciate that.
+153488	Boobie? It's his apartment.
+153489	Yeah. Wake him up.
+153490	Y'all run up in here to die?
+153491	~sl:0:1.01~Okay.~sl:0.25~What's our next move?
+153492	You ain't hear what I said? Get in!
+153493	~sl:0:1~Yo?~sl:0.31:1.69~We gonna move? Or what?
+153494	better be, “I got 'em right here, daddy.”
+153495	We can't just park it here...
+153496	I'm used to this shit! Y'all trippin'!
+153497	I got a visual!
+153498	I don't know, but we should do something.
+153499	Just get outta here, babe!
+153500	~sl:0.67~Come on, you're scared of that shit?
+153501	Get in the car, babe. Come on.
+153502	~sl:0:2.48~Man, I don't even wanna hear that shit.~sl:0.68~Like, I don't even wanna hear that shit.
+153503	Bruh, you gotta go through the other side.
+153504	~tone~ [exhales] ~tone~Yeah. Old habits.
+153505	~sl:0:1.5~Well, we're picking up something up for him.~sl:0.56~You know anything about that?
+153506	Knock on the door, they in there.
+153507	~sl:0:2.08~I'm sorry. Look, I'll come get you now.~sl:0.27~Stay where you are.
+153508	Man, I ain't gonna lie, I'm hanging too hard, ya feel me?
+153509	The lobby. This way.
+153510	~sl:0:1.63~You don't owe 'em shit. Got it?~sl:0.66~Or how about I book you?
+153511	My partner's off the grid right now, you feel me?
+153512	Right inside.
+153513	Need you to stay on my left, Lu!
+153514	We just passed it, drive back.
+153515	Babe, think he's the guy on the phone over there?
+153516	~sl:0:1.7~Hey, hey.~sl:4.22~Yeah! Punk panty-wearing motherfuckers!
+153517	Yo, how did he even get in?
+153518	Gonna drive there, right?
+153519	Yeah, let's put the important stuff in storage until we find somewhere new.
+153520	Yeah? Now he's got one. Anybody asks, he reached for it.
+153521	Watch out, more of 'em!
+153522	Need to check out the rooftop. See if we got an exit.
+153523	Alright.~n~~m~You understand that?
+153524	~sl:0:2.6~C'mon, c'mon, c'mon, c'mon, c'mon...
+153525	~sl:0:4.14~And you know when shit happens it's gonna be some haters, you know,~sl:0.09~it's gonna be some cracks in the road but...
+153526	Shit, hurry up, c'mon.
+153527	We need to find a ride.
+153528	Nah, fuck him. We have some time.
+153529	Fuck yeah. Steak or Pollo D?
+153530	Mmhmm. Okay.
+153531	Hey, Jay, you coming in or what?
+153532	~sl:0:1.04~Don't get your hopes up.~sl:0.3:1.53~You heard what that Raymond guy said.~sl:0.34~Boobie only ever thinks about himself.
+153533	Stay right of me!
+153534	Get back inside!
+153535	Lu, get in here!
+153536	Reload, we're heading down.
+153537	Additional units heading to your location.
+153538	Everybody gotta go through the main entrance.
+153539	Lu, cover. Watch my back.
+153540	Almost fucking ran right into Méndez.
+153541	~sl:0:1.37~Are we doing this or what?~sl:0.42:0.83~Let's go!
+153542	~sl:0:1.81~What're you doing over here, huh?
+153543	We need a ride.
+153544	Lu, the stairs. We got no choice.
+153545	Y'all hurry, get in here!
+153546	It's cool, I'm sure Boobie won't mind.
+153547	Boobie, huh? Yeah, he ain't here, though.
+153548	Hey, you looking for D? 'Cause, y'know, we're not really expecting company.
+153549	Yeah. Old habits.
+153550	A'ight. Hol' up.
+153551	Lu, down here, come on!
+153552	He did! I saw it.
+153553	Th-th-then somebody gotta be there in case he show up.
+153554	Jay, you still wanna take the chopper?
+153555	That crack good, huh?
+153556	I don't know, but we gotta do something.
+153557	Oh, hell fucking no...
+153558	~sl:0:2.04~Yeah, it's your fault, you dope dealin' motherfucker!~sl:0.07~How many times I got to tell you about that?
+153559	Good thinking.
+153560	Ew.~n~~m~That's... great, man.
+153561	Put it on speakerphone.
+153562	Why would anybody be following us?
+153563	Hey, I got Boobie's bricks...
+153564	~sl:0:0.9~This war, nigga!~sl:0.13~Puttin' all y'all in the dirt!
+153565	Yo! We going up.
+153566	Fuck who you are, motherfucker!
+153567	Boobie owes us. Big time.
+153568	~sl:0:2.5~Turn up, and show out, and all of that!~sl:1.4:0.63~Yeah...~sl:0.22:1.15~yes, sir!
+153569	Hey, you think that's him on the phone?
+153570	Let's head back down. Gotta be a better way.
+153571	Wh-!
+153572	~sl:0:1.03~You ready?~sl:0.42:1.01~Let's go in the block.
+153573	You want us pick something up, no problem.
+153574	I'm telling you, that place is not safe.
+153575	We lost 'em. Let's head over to the club...
+153576	Yeah, I'm still fuckin' here, man.
+153577	What's up, homey? You wanna go jail, or you wanna go home?
+153578	~sl:0:1.01~Boobie.~sl:0.19~Wake up.
+153579	Come on, there's too many cops! Lets find another way.
+153580	~sl:0:1.22~As you should.~sl:0.28:3.49~World needs more gangsters than thugs, but, you know how that goes...~sl:0.4~c'est la vie.
+153581	He seriously sent y'all over here right now?
+153582	Yeah. Ah, he'll be cool for a minute.
+153583	Don't be me? What you mean by that?
+153584	Air support at location.
+153585	~sl:0:1.34~I think we're too close here.~sl:0.27~Find somewhere else.
+153586	Yeah, you fucking asshole!
+153587	You ain't shit, you hear me? Shit!
+153588	So, I'mma send y'all to go get my shit before something happen to it.
+153589	~sl:0:1.25~It's simple. Okay?~sl:0.26~Show me where they hide the cash, and we go.
+153590	~sl:0~Babe, we grab Boobie's stuff and go. Come on.
+153591	“Sanfo acting funny, they got four keys with my name on 'em...”
+153592	Are we getting out of here?
+153593	You only getting through the main entrance.
+153594	Mm, probably heard us.
+153595	~sl:0:2.58~We're gonna move out of that place, okay?~sl:0.08~As soon as we get enough clean cash for it.
+153596	Gun up, Lu! They're coming.
+153597	Look, man, there was nothing we could do.
+153598	Police! Drop it, drop it now!
+153599	C'mon what're we doing here?
+153600	Reload. We're going down to the next floor. Stay on me.
+153601	Jay, guy on the phone by the elevators. Ask him.
+153602	That's your final warning!
+153603	Yeah, real good times.
+153604	Why he ain't come collect? You ain't ask yourself that?
+153605	It is what it is, my friend.
+153606	~sl:0:1.35~Lu, let's take the stairs.~sl:0.42:0.84~He's the one they want.
+153607	Easy. Easy.
+153608	You think the crackheads and police stopped by and just happen to be here?
+153609	Hold on?
+153610	The truck, Lu! Get the truck!
+153611	~sl:0:2.15~Kill that boy, kill that bitch, too.~sl:0~Everybody gonna get it!
+153612	Just what we needed, another fucking locker.
+153613	What's up? Huh? What's up?
+153614	Then wake him up.
+153615	Gotta keep that thing safe until we can give it to Raul.
+153616	Uh, eh... never mind, we straight, we straight.
+153617	Lu, stay left of me.
+153618	~sl:0:0.93~Yeah...~sl:0.25:1.3~he knew what we were walking into.
+153619	I already told that motherfucker what the fuck goin' on, man!
+153620	Jay, we're too close to the apartment with these cops. We gotta lose 'em.
+153621	~sl:1.2~Let's get it on!
+153622	even before all this Dimez bullshit blew up.
+153623	~sl:0:1.49~Hey, Jay, you good?~sl:0.07:2.68~The amount cops there were, I barely had a way out.~sl:0.01~I'm sorry.
+153624	What you still round here for?
+153625	Hey! Anybody home?

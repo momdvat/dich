@@ -1,0 +1,291 @@
+# GTA6 VIET HOA | phan story_p0024 | 284 dong | id 9416-9720
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 284 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0024_ban_dich.tsv
+# --- nhom 0x0fea9727f7e9bf60 ---
+9416	~sl:0:0.95~What about what you doing?~sl:0.35:1.65~What exactly do y'all do for jobs?~sl:0.03~How are y'all paying your rent?
+9417	~sl:0:4.95~Well, isn't it the Gentrifier and the Demon Princess of Puerto Rica.~sl:0.04:1.49~What exactly do y'all do for jobs?~sl:0~How are y'all paying for rent?
+9418	I think you can leave the shopping to me, Marv.
+9419	What does he want, a fuckin' resume?
+9420	I'm not too worried. You can hide behind me though, if you're scared.
+9421	~sl:0:1.5~My name on the lease, so yeah.~sl:0.58:2.95~But lemme ask you real quick, you know where I can get somethin' good to eat?~sl:0.21~My usual spots ain't been cuttin' it.
+9422	Rice and beans? Oh...
+9423	'Ey, y'all, hold on real quick. Y'all know where I can get somethin' good to eat? My usual spots ain't been cuttin' it.
+9424	Okay, you got a better voice than I thought!
+9425	~sl:0:2.04~I'm just sayin', man, them young boys goin'~sl:0:2.18~round tearin' up all kinda shit nowadays.~sl:0.17~They ain't even stayin' in they hood no more.
+9426	Alright, neighborhood watch. Keep it up.
+9427	~sl:0:1.71~Know what I'm saying? Now that I think about it,~sl:0.04:1.85~I've never seen y'all go to work.~sl:0.08:1.97~I know y'all ain't got no degrees or nothing.~sl:0.11~What are y- What exactly are y'all doing around here?
+9428	Alright, man, you keep lookin' out. See you around.
+9429	You don't gotta worry man. I'm a lizard guy.
+9430	Don't nobody wanna listen to Marv, though...
+9431	What exactly are y'all doing round here?
+9432	That would look good on y'all with the way y'all be stealing?
+9433	Aw hell naw, you trippin'.
+9434	Hey, you never know.
+9435	You are too much.
+9436	Yeah, 'cause I always trust your fashion advice.
+9437	We wouldn't make you eat frogs. Lizards, maybe.
+9438	~sl:0:2.03~Y'all have been the best couple in town!~sl:0.25:2.12~I like y'all. Y'all look good together. ~sl:0.21~Y'all should get interracially married.
+9439	Man, get the hell on with that...
+9440	Y'all, y'all good people to this neighborhood, so... yeah, do that!
+9441	Hey, if it happens, it happens, you know?
+9442	Don't think too hard. You'll figure it out.
+9443	Whoa, Miss Puerto Rica. What exactly do y'all do for jobs? How are y'all paying for rent?
+9444	Oh, surprise, surprise. You're still here.
+9445	~sl:0:1.21~~tone~ [laughs] ~tone~~sl:0.1~Yeah, nah. stop.
+9446	You don't look like you have a hard time finding food.
+9447	~sl:0:3.95~That's when two races get together and marry each other. Y'all should do that.~sl:0.19~uh... some places wouldn't like that, but I don't care.
+9448	Yeah, I know. I'll let ya go do ya thing...
+9449	Why you wanna know so bad, Marv? You doin' a background check?
+9450	Later, man. Be safe out here.
+9451	Y'all being some weird people. Hey, I ain't getting involved with y'all.
+9452	'Ey, come on, now.
+9453	~sl:0.0:4.5~Oh, Jason, my gentrified man, I wrote you a song, man.~sl:0.06:6.5~♪ Do the gentrify, do the gentrify. The gentrify come in, he gonna take our apartment. ♪~sl:0.06~He go... uh... ruin our lifes, yeah. I can´t stand you, bro.
+9454	You scared? It's okay, I won't let 'em bully you too much.
+9455	'Ey, Lucia. You know where I can get somethin' good to eat? My usual spots ain't been cuttin' it.
+9456	You gotta change up the routine, Marv. Gettin' kinda predictable.
+9457	~sl:0:1.68~Last time I got with a couple, bro,~sl:0:1.44~they tried to wear my skin.~sl:0~Yeah, bro, he said he ain't have no melanin so he was gonna use mine.
+9458	You don't say...
+9459	Hey Marv.
+9460	Nice of you to worry. I think I'll be alright.
+9461	~sl:0:2.85~Yeah that was his thing, he would- he would bring people to his bedroom~sl:0:2.87~make them eat frogs with him and I'm like, "why do you like frogs?",~sl:0:2.15~anyway y'all go away from me, please,~sl:0~y'all giving me- y'all giving me some trauma.
+9462	~sl:0:2.49~Man, none of your business, man.~sl:0.16:2.18~You always asking people what they doin' around here.~sl:0~People talkin' about you.
+9463	A'ight, girl, get on somewhere...
+9464	~sl:0:5.13~What's good, shawty? Man, you have been a bright light in these dark days.~sl:0.41~Such a beautiful woman. Stay out of trouble a'ight?
+9465	Hey, Marv. You sure you live in the building and not just out front?
+9466	If we told you, we'd have to kill you.
+9467	What's all this back and forth?
+9468	If we do, you gotta be the flower girl.
+9469	They see a white boy rollin' around with his lil' rice and beans, I don' know... they might try to hit a lick on y'all.
+9470	~sl:0:2~Some stuff that we do in private~sl:0.05:2.02~is not meant for other people to know about.~sl:0~You always asking people "oh what they doin'?"
+9471	Rice and beans is crazy.
+9472	No ideas, huh? Yeah, me neither.
+9473	Damn, Marv, you got us. Now we gotta kill you.
+9474	What's up, y'all? Y'all look good man. Stay out of trouble a'ight? I'm just sayin, them lil' YNs gettin bold.
+9475	I got a feeling we can handle it.
+9476	'Ey, man. You know where I can get somethin' good to eat? My usual spots ain't been cuttin' it.
+9477	Hey, Marv.
+9478	Bunch of good spots around here...
+9479	Don't go rentin' a tux, man. Probably won't fit anyway.
+9480	~sl:0:3.54~What's up, Mister Gentrification, how you doing today, man?~sl:0~What exactly do y'all do for jobs? How y'all paying y'all rent?
+9481	Jeez. And I thought my mom was bad.
+9482	Eh. I don't think too hard when it comes to food.
+9483	This guy.
+9484	~sl:0:0.81~~tone~ [laughs] ~tone~~sl:0.08~Yo, you sound like my tía with all the questions.
+9485	~sl:0:3.1~They see a lil' mama like you walkin' around, they might get a lil' bold.~sl:0.52~And I ain't havin' that.
+9486	Yeah, we'll see about that, man.
+9487	'Ey, what the fuck you doin' that for?
+9488	~sl:0:3.14~Y'all are! Y'all some undercover policeman,~sl:0~I knew it when I saw y'all, 'cause nobody else round here look just like y'all.
+# --- nhom 0x0209169dcc39a820 ---
+9489	~sl:0:7.27~Yeah, I knew it. Honestly nothing hotter to me than a guy driving a fast car.~sl:0.47~Unless I'm in the passenger seat, I guess that's hotter.
+9490	Okay, you can dance! But can you finance?
+9491	Well... thanks for leading me on and being a waste of my fucking time. Dismissed.
+9492	Eh, nothing wrong with a fixer-upper, right?
+9493	Be careful, babe...
+9494	Got it?
+9495	You better not be talkin' to me.
+9496	Um, I wasn't finished! What the fuck?
+9497	~sl:0:3.35~Hell yeah, I'm talkin' to you. Can't you take a compliment?~sl:0.06:3.04~I like the way you look, and I wanna see you dance.~sl:0.06~Will you dance for me?
+9498	Oh, there you are, finally. Ready to continue our previously scheduled conversation?
+9499	Yup. Asswipe.
+9500	Jay? Come talk to this guy before I drop his ass...
+9501	Okay, mute. Whatever.
+9502	This watch? Ahh, it's fake.
+9503	Dude at this point she's gonna hit you, or I'm gonna hit you...
+9504	Okay so? How much do you make?
+9505	Hey there, mamacita! Over here!
+9506	You know what, it doesn't even matter. What car do you drive? I love fast cars. Do you?
+9507	~sl:0:1.62~I own a one hundred and twenty foot yacht,~sl:0.01:2.32~I'm staying in a penthouse on Starfish Island,~sl:0.21~I have a beautiful lodge up in the mountains back home, you'd love it,
+9508	Hey, I'm doing it for free already.
+9509	You tryin' to get away from me? Wait, stop for two seconds...
+9510	You're gonna hit him, aren't you?
+9511	Shut your bitch ass up!
+9512	Then do it. Pay me if you're gonna be fucking rude.
+9513	Acquisitions? Oh God, I am so sick of acquisitions guys, you guys are all psychos. I don't even care if you are rich.
+9514	What are you doing? Buying crypto? Wait... is that how you got all your money?
+9515	What's wrong? We're vibing right now, babe!
+9516	Whew! You are lookin' so fine. How 'bout you slide that ass over to me...
+9517	Looks like you're having a bomb ass night!
+9518	I mean, I think I've seen one like that at Novak Laurent or something? How much was it?
+9519	You can tell me... I won't tell anybody. But I might ask for a ride home...
+9520	Hey, be nice if I didn't have to...
+9521	Umm, you can go bother somebody else with lower standards, thanks...
+9522	Oh, this? Yeah, I dunno. I don't really keep track.
+9523	~sl:0:3.54~I have an extensive collection of rare wines and I own a zoo.~sl:0.08~The only thing I'm missing... is you. Let me give you the world.
+9524	Have you considered not hitting him?
+9526	Umm... no there's not?
+9527	Umm, okay... the fuck?
+9528	Okay, why are you being weird? You're less hot when you're weird...
+9529	I feel like you definitely drive an exotic. Gotta match the watch... am I right?
+9530	~sl:0:2~Okay, let me make my intentions clear.~sl:0.05~I'm only in town for a week. That makes me a limited edition.
+9531	Well, that was just... mmm... I kinda liked that...
+9532	Come on... is it a Pegassi? It's a Pegassi, isn't it? It'll be our little secret...
+9533	Yeah, like, we're talking right now. Don't be rude...
+9534	Okay, what the fuck is your problem? Do you see how hot I am? And you don't have shit to say? Ugh, whatever, bro...
+9535	~sl:0:2.82~Oh my God, it's not like I bite!~sl:0.28~I'm just tryin' to see something real quick...
+9536	Maybe we could keep dancing at your penthouse... or your yacht if it's nearby?
+9537	Umm. Yeah there is. Like... why wouldn't you just buy a new car? I'm so confused.
+9538	Think you made your point...
+9539	Do you have to make a scene everywhere we go?
+9540	Love ya, babe.
+9542	So... how much did it cost? I'm just curious...
+9543	Guess not...
+9544	Yeah, take a pic. Set me as your lock screen... Cha-ching to unlock!
+9545	Love ya too.
+9546	Babe, I'm over you, okay? Don't cry too much.
+9547	I just wanna see if I'm right about you being exactly my kinda vibe or not... can you let me check?
+9548	Honestly you got off easy, bro.
+9549	Alright... You have your fun...
+9550	Ugh, that's not even necessary...
+9551	All you have to do is say “yes”... and let me motorboat a little... I'll be gentle.
+9552	Yeah... I knew you weren't like these other low-budget dudes in here...
+9553	Okay. I feel better now.
+9554	Well I work in, uh... Acquisitions. So I do okay.
+9555	Is it too much to ask for you to be a fucking hot loser billionaire crypto nerd guy who just wants to look at me and buy me stuff? That I could work with.
+9556	I mean, who doesn't like fast cars?
+9557	You ever thought about retraining as a life coach?
+9558	Well, it was... okay meeting you. Bye.
+9559	Hey, I'm worth more than I make, you know?
+9560	I can walk into any club north of the border and motorboat any woman I want! I have a zoo! So... so eff you!
+9561	You really know how to put a look together... love that. Like, look at that watch! Looks kind of expensive?
+9562	You're not shy about it, are you? You should be proud of what you earn... Tell me...
+9563	I might pay you to leave me alone...
+9564	Hey, babe... where you headed?
+9565	Dude take my advice, apologize, and back away slowly.
+9566	Eaugh! Never mind. Didn't realize you were secondhand goods... Excuse me...
+9567	Okay, that's the brokest shit I ever heard.
+9568	More important things than money, lady.
+9569	Ugh! The women in this town! You're unbelievable! Back home I am a catch! A big catch!
+9570	There ya go...
+9571	Learn to take a hint, bro.
+9572	C'mon. Impress me. What is it like... six figures? Seven? Eight?
+# --- nhom 0x7228d992b50e0e3f ---
+9573	Seriously? Come on...
+9574	Come on, stop following me!
+9576	Seriously, again?
+9577	Huh... what was that...
+9578	You're okay... you're okay...
+9579	I know you're following me!
+9580	Hey! What's your problem with us?
+9581	Uh, do you mind?
+9582	Fine! I'm done with this...
+9583	Know what? I'm done with this!
+9585	Yeah, bye!
+9587	Okay, I'm done with you.
+9588	Hey... let's just go! Now!
+9589	Can you just leave?
+9590	See ya later.
+9591	Well? What're you gonna do?
+9593	Hey... stop! Get off of me!
+9596	Let's go, c'mon...
+9597	Hey! What is wrong with you?
+9598	No idea...
+9599	It's okay... it's okay...
+9600	Get out! Go!
+9601	Whatever, man. Get outta my sight!
+9602	Can you just stop? Please?
+9603	Don't! Please! Come on...
+9604	Uh... can I help you?
+9605	~sl:1.69~Oh, holy shit...
+9606	Uhm, you need something from us?
+9607	Okay, police are on their way!
+9608	Whoa... don't mind me...
+9609	No, I'm done... you're insane!
+9610	Oh damn...
+9611	Again? What is wrong with you?
+9612	Uh? Not interested.
+9615	What? Not cool!
+9616	Sorry, not now.
+9617	~sl:0.66:0.9~Hey!
+9618	Okay, I'm done with this!
+9619	Just... leave me alone.
+9620	You want me to call the cops?
+9621	Hello, police? There might be a situation here...
+9623	Ugh, come on...
+9624	Hey! Stop that!
+9625	I need help! Someone! Anyone!
+9626	Agh! Why?
+9627	Uhm, yeah?
+9628	Shit... shit... shit...
+9629	What's wrong with people?
+9631	~sl:0:4.44~Oh! Ugh... Oh shit... Agh...
+9632	Shit! You're crazy!
+9633	Why would you say that?
+9634	So stupid.
+9635	Just be cool...
+9636	Please... just let me live...
+9637	Please... just leave me alone!
+9638	Sure, sure fine! Whatever!
+9640	Hey... don't make me use this!
+9641	Shit! Oh, fuck...
+9643	Uhm... hey again.
+9645	Whoa, hey! You can't be here!
+9646	Uh, are you following me?
+9647	Could you give me some room?
+9648	Don't push me! I mean it!
+9649	Not right now, okay?
+9651	Heh, fine...
+9652	I'm gonna remember this!
+9653	Okay, I'm outta here!
+9655	Know what? I'm outta here.
+9656	~sl:0:2.68~I'm... I'm gonna go, okay?
+9659	Fine... whatever!
+9660	I'll do it! I will!
+9661	Just move on...
+9662	Oh come on!
+9663	Whoa, hey... what are you doing?
+9664	Hey! Can you move?
+9665	We should go...
+9666	~sl:0.2:0.9~Oh God!
+9667	Just leave me alone, okay?
+9668	~sl:1.28:0.92~Anyway...
+9669	So, we good here?
+9670	Uh? Who are you? What are you doing here?
+9671	Seriously, come on, just stop!
+9672	Whoa, whoa, whoa, whoa!
+9673	~sl:1.53~Okay, okay...
+9674	You don't have to do this...
+9675	Police? I need help here, right now!
+9677	Whoa, what's going on?
+9678	Wait, what'd you say?
+9679	Hey! Whoa...
+9681	Hey, uh... don't mind me...
+9682	Run! Just go!
+9683	Okay, whatever...
+9684	Oh, God... don't shoot!
+9685	N-no... no way!
+# --- nhom 0x1ddbd74a0fc46f26 ---
+9686	'Ey, yo! This lady is carrying!
+9687	Some white guy. I don't know. Around six foot. Kinda like in shape. This is so fucking crazy.
+9688	Looked like a lot of money... Wanna go after 'em?
+9689	Asere, who the fuck is this?
+9690	Alright. I got it, let's go! Dale.
+9691	It was like a... Hispanic lady and a white guy. I don't know. It was fucking crazy.
+9692	Shit, I gotta... shit... I gotta call the cops.
+9693	¡Coño! Emilio!
+9694	Want me to take those bags off you? They look heavy!
+9695	Sí asere, got it, I'm going!
+9696	~t~Asere fuck this, bro! In Spanish: We gotta go now!
+9697	They pulled into the boatyard.
+9698	I mean it was right there...
+9699	Oh, look, those guys are helping unload that van. We should give 'em a hand.
+9700	Alright, what happened here?
+9701	Yeah, I think I'm okay. Fuck. That was insane!
+9702	¡Pinga! We gotta go!
+9703	Who the fuck are you? What the fuck just happened?
+9704	~t~What the fuck? In Spanish: Stop that little bitch!
+9705	~t~In Spanish: The fuck you doing? You tryin' to hang around for the cops, huh?
+9706	Nah. Looks like they got it handled.
+9707	Alright, okay... what happened here?
+9708	They pulled into that warehouse.
+9709	Move, ¡dale! Let's go! Let's go.
+9710	Hey! Uh, shit, okay, so these guys started robbing the truck, and then this other guy shows up and fucking takes 'em out...
+9711	Oh, what the fuck?
+9712	Can you guys hurry this up? You're kind of in the way here!
+9713	Hello? Fuck... Okay, yeah, someone just tried to rob my truck... It's my first fucking day, I dunno!
+9714	I got two idiots over here!
+9715	Ohh, they went in that boatyard. Yeah that makes sense...
+9716	Cops! Cops!
+9717	Let's go. Get the fuck out!
+9718	Calm down, bro. Keep your eye on the ball.
+9719	You the guy who does the yapping, huh?
+9720	Couldn't resist, huh?

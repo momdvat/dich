@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan story_p0461 | 347 dong | id 147359-147708
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 347 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0461_ban_dich.tsv
+# --- nhom 0xb07a9993ac25630c ---
+147359	Right on the corner of 5th and 3rd Avenue, near Antoinette.
+147360	Ay, the fuck? Get back in here!
+147361	~t~~sl:0:4.25~In Spanish: I was... I was, but the car broke down, fucking piece of shit...~sl:0.37:3.07~In Spanish: Nah, nah, I got some fine ass bitch driving me around~sl:0:1.77~In Spanish: like I'm her pimp and shit.
+147362	That's another good question, mi niña! Good question.
+147363	That piece of shit finally gave out, huh?
+147364	Ah, fuck! Stop fuckin' shooting me, bro!
+147365	Okay, right here, right here, stop.
+147366	~sl:0:1.97~You! Sir, the driver!~sl:0.14~Hands off the wheel! Do not drive away!
+147367	Yo, calm down! We don't need anymore heat on us.
+147368	Hey, what the fuck? Get back here!
+147369	Nah. I got somewhere to be.
+147370	What the hell is going on, man?
+147371	Okay, screw it, right here! Right here... stop!
+147372	~sl:0:1.5~Okay. Fine.~sl:0.46~We do it your way. Gimme your fuckin' ride!
+147373	~t~~sl:0:3.16~In Spanish: It's all cash, bro! Yeah! Okay...~sl:0.28~Dale, there's room in the safe right? Shit's about to be stacked, bro!
+147374	Hey, we had a good run, uh? Thanks for the whip!
+147375	Wait, wait, wait! I need a fuckin' ride!
+147376	Agh, fuck! Fuckin' cops! We gotta get outta here, let's go.
+147377	Hey, you took care of me back there. You a real one. Here, I got you.
+147378	~sl:0:1.96~That's it, princesa! You got it.~sl:0.22~You know how this goes, this not your first time, right?
+147379	~sl:0:3.99~Oh, I must've missed the part where picking up hitchhikers was illegal.~sl:0.15~Fuckin' assholes.
+147380	Fuck them, bro. Just drive.
+147381	Yeah. That's not "a little heat", bro.
+147382	Bitch. What the fuck?
+147383	Fucking drive! Let's go!
+147384	Okay! Good! You know Little Cuba, right? You know where we're going?
+147385	~t~In Spanish: Eleggua, I'm going to give you a whole coconut for saving my ass.
+147386	~sl:0:1.78~Okay, fine. I don't need you.~sl:0.28~I just need your fuckin ride!
+147387	~sl:0:1~~tone~[scoffs] ~tone~~sl:0~Does it look like my first time?
+147388	Argh, pinga! Fuck this!
+147389	Jason. You?
+147390	Hey, I'm the wrong one, my friend.
+147391	I'll find it.
+147392	Ah damn.
+147393	Wow... That's so nice of you.
+147394	~sl:0:2.37~Shit. You got the cops after you?~sl:0.37~Might have fucking mentioned it, asshole.
+147395	Okay, okay, okay. You got jokes. Thanks for comin' back.
+147396	Whoa, whoa, whoa, put it away bro. You don't want this.
+147397	Hey, can you watch it?
+147398	~sl:0:3.1~Guys! I got no idea who this guy even is.~sl:0.16~Can we just calm the fuck down?
+147399	Fuck, bro. You play too much.
+147400	~sl:0:1.37~What the fuck man...
+147401	~t~In Spanish: Bye-bye!
+147402	The fuck is up with you?
+147403	Alright. Now get the fuck outta here. Seriously.
+147404	Shitty situation, bro.
+147405	Yeah, that's wassup! Multitasking, bro!
+147406	Nah, man. So... why you got the cops all over you?
+147407	Agh! Fuckin' cops!
+147408	~sl:0:2.28~Come on, come on, come on. Step on that shit, bro!~sl:0.37~You never lost the cops before? Shit. C'mon!
+147409	Okay, now what the fuck is this?
+147410	Hey, you drive pretty good. What's your name princesa?
+147411	You're crazy, you know that?
+147412	~sl:0:3.22~Go, go, go, go, go! Fuckin' drive, bro, drive!~sl:0.78~You can smoke them, bro. Trust me, trust me. Don't be a pussy!
+147413	Fuck! Inconsiderate-ass people, bro!
+147414	~t~~sl:0:1.89~In Spanish: Fuck the police!
+147415	Bro, we're here. Stop the fuckin' car.
+147416	You got the cops on you? Fuck you too, bro.
+147417	You hear me? The spot's back there.
+147418	Don't got time for this bro! We gotta lose these assholes.
+147419	VCPD, stop where you are! Put your hands where we can see them!
+147420	Bro, it's busted! Why you think I asked you for a ride?
+147421	~t~~sl:0:4.52~In Spanish: That was me, bro, I just hit it! Yeah, you know how I roll!~sl:0.77:3.36~Like it's the fucking 80's! Ernesto Guardia, right here!~sl:0.09~I'm the legacy, bro!
+147422	Are you stupid? Not in my car, you idiot!
+147423	Sweet! Lemme grab my bag.
+147424	~sl:0:3.14~Hey, hey, hey! Relax, calmate! Just you worry about losing them.~sl:0.16~It's nothing. It's not even my first time today! We're cool.
+147425	~t~~sl:0:3.87~In Spanish: I was, I was, but the car broke down, fucking piece of shit...~sl:0.39:2.7~In Spanish: Nah, nah, I got some white boy driving me around~sl:0:1.34~like he's my bitch and shit.
+147426	~sl:0:4.15~¡Coño! Okay look, so I got a little heat on me. No big deal!~sl:0.12~You lose 'em, I'll pay you, huh? Let's go!
+147427	Sure, I'll help you out.
+147428	I get it. You're goofy. Now let's fuckin' go.
+147429	~sl:0:1.96~Cops, they can't drive for shit!~sl:3.2~Go, go, go, go, go, go, go.
+147430	Agh! ¡Pinga! Goddamn it!
+147431	Fuck this. I'm close enough. Annoying as fuck, bro!
+147432	~sl:0:2.16~You tellin' me you can't lose these pussies? C'mon!~sl:0.1~You the driver now, bro. Dale!
+147433	Ay, ay, stop! The fuck is your problem?
+147434	Bro, you better chill the fuck out.
+# --- nhom 0x7a55f9b881b21d3d ---
+147435	"Guaranteed to help you kick a jock's ass and get the girl?"
+147436	Is that Willy?
+147437	It's whatever, I don't care.
+147438	Just win the game and Ashley might still blow you.
+147439	Oh. If you're gonna flash me, make it quick. Think I need to ice my back.
+147440	Dude, just ask her out. What's the worst that could happen?
+147441	Man, Willy's kinda gone off the deep end.
+147442	Oh Ashley, you're so fine.
+147443	Hmm... yeah, you know what?
+147444	I saw him making the music teacher eat piano keys earlier.
+147445	Alright, Willy. You don't need those pills.
+147446	Oh yes, my voluptuous queen...
+147447	I thought I taught you a lesson yester-
+147448	Psst, kid... over here.
+147449	No, Butch, I'm sorry!
+147450	Nope.~n~~m~Hmm... alright.
+147451	Johnson! Move it or I'll break my foot off in your ass.
+147452	You're right. I'm starting tonight!
+147453	Your violent tendencies are so hot. Wanna be my new boyfriend?
+147454	Heard you took a ball to the nuts and Ashley saw.
+147455	get jacked, beat the hell outta Butch, and she'll fall in love with you.
+147456	Now, none of you are any good.
+147457	He dribbles in... He goes up...
+147458	So the plan is give the ball to Willy.
+147459	There's three seconds left. It's all riding on you!
+147460	Listen up, taint diddlers. I'm terminally ill,
+147461	I almost caught it.~n~~m~Yeah, with your taint!
+147462	No mercy, queers!
+147463	Guaranteed.~n~~m~Listen to your father, Willy.
+147464	Yeah! I'm feelin' goosed already!
+147465	Can't do that with just weights. Try these.
+147466	and my dying wish is to bring home state tonight.
+147467	Hell yeah!~n~~m~Johnson, I see you're on the juice, good.
+147468	So how was school?
+147469	Well, son, I think you learned a valuable lesson.
+147470	Willy got hit in the nuts and the whole school's talking about it.
+147471	Kill each other or fail the class!
+147472	Uh... that?
+147473	Oh man, I knew it.
+147474	Three seconds left, Willy Johnson has the ball...
+147475	God, he's cool.~n~~m~Man, if I was like him, I'd have it all.
+147476	That'll teach you to exist, punk.
+147477	If anyone else shoots the ball, I will kill your family.
+147478	You *******!
+147479	He totally cried! It was in front of this girl he creeps on.
+147480	Not really. Now I'm just a permanently impotent loser.
+147481	Alright, let's win!
+147482	Next state championships, 'cause I'm King Dick!
+147483	If you want to win her, go to the gym,
+147484	No! I'm gonna die a loser!
+147485	Johnson! Get your head in the game!~n~~m~Whoa...
+147486	Huh, teenagers...
+147487	Wasn't that bad, I didn't even cry.
+147488	Nice one, Butch!~n~~m~So hot.
+147489	Saw you trying to get big and strong in there.
+147490	Let's reach out to his family. It's time to save Willy.
+147491	My boy has a crush?
+147492	Argh, my nuts!
+147493	Your muscles are so hot. Wanna be my new boyfriend?
+147494	Mom! Where's my f****** lasanga, you f****** b**** b*****?
+147495	Listen, Willy, women are attracted to alphas.
+147496	Sorry, Coach.
+147497	Can't wait to tell the guys you aren't gay.
+147498	Ashley?
+147499	Son, your addiction's becoming a real problem...
+147500	Ashley!
+147501	The basketball championship's comin' up and I need a new captain!
+147502	Uh, is this stuff legal?
+147503	Oh man, I hate my life.
+147504	She's dating this jock named Butch and he's all big and hard and stuff.
+147505	Yeah, but you're our permanently impotent loser.
+147506	You're just jeaslous, 'cause you're all f***** *****, mother******* p******!
+# --- nhom 0xce7854f6a6be9a87 ---
+147507	Cardio!
+147508	No. Rejected. Dismissed. Primally.
+147509	At least I'll die jacked as fuck...
+147510	Primal! I am primal!
+147511	You wanna? You wanna go full paleo? We can go full paleo!
+147512	Oh, man... ah... I was with my ancestors...
+147513	I am paleolithic!
+147514	This is pussy shit, bro!
+147515	Okay, I'm kinda done though!
+147516	Okay, fine, let's just do a bump or something and call it even?
+147517	Cave strength!
+147518	I am not afraid of cars!
+147519	I don't feel pain. This feeling is... something else... ugh...
+147520	Ah! No surrender... Okay, maybe temporary surrender!
+147521	You are done. You are done!
+147522	Something's wrong with you! You're sick, bro!
+147523	Reaction time engaged!
+147524	Stay primal.
+147525	Don't make me get my dick out!
+147526	Ow! Not before I'm clenched!
+147527	Now! Go! Primal!
+147528	I'm just... taking a break... voluntarily... ugh!
+147529	Wait, focus... Oh yeah...
+147530	What's up? What is it?
+147531	Hypermodern weirdness...
+147532	Feel my muscle tone!
+147533	Zero fear... Cavemen have no fear... Negative fear...
+147534	No pain! I feel no pain!
+147535	Whoa! Pussy move, bro!
+147536	Victory!
+147537	Can you watch out?
+147538	I am ready! Argh!
+147539	No! Fu-fuck you! No! I'm too primal!
+147540	Too fucking primal!
+147541	That's right! Fully acknowledge my primal power!
+147542	Go! You have been verbally defeated!
+147543	You lose! You just lost! I win!
+147544	Wait, what? You losin' it, bro?
+147545	Not cool, bro!
+147546	So close! Inches from being fully unleashed!
+147547	Hypermodern loser confirmed.
+147548	Yes! Walk away! I win!
+147549	Intimidation refused. I am too primal to be intimidated.
+147550	Someone get me some Kill Salt! It's the only thing that... will revive me!
+147551	Fine! I don't even need it.
+147552	Take a break, take a break!
+147553	Okay, that might slow me down a little!
+147554	If you're trying to kill me, mission failed!
+147555	Fuck it! I gotta go train!
+147556	Bro, you'll be killing the last caveman in Leonida... Don't do it!
+147557	Total composure. Paleo.
+147558	Go! Your gun has no power over me!
+147559	Not me... Dying is for hypermodern pussies...
+147560	You can't keep up!
+147561	Denied. Primally.
+147562	Bro, are you blind?
+147563	Nah! Denied! Rejected! I'm done!
+147564	Yes! Primal!
+147565	Maybe if I flex hard enough...
+147566	I order you to stop.
+147567	Too much cardio for you!
+147568	Round two? I'm ready!
+147569	Ugh. You're messing with my gains, bro.
+147570	No... Death rejected... Denied... Cavemen were too hardcore for mortality, bro...
+147571	Ugh, modern bullshit.
+147572	Again? Let's go, bro! Let's go! Paleo readiness!
+# --- nhom 0x171eea5b645f918e ---
+147573	Where you going? I'm just getting warmed up!
+147574	Keep trying it...
+147575	You're done, man!
+147576	Surrender! Make it easy for once!
+147577	'Bout time to head out.
+147578	Where you gonna go, huh?
+147579	Getting pretty good!
+147580	Try to keep it clean.
+147581	See it through, c'mon!
+147582	That's not what I want to hear, my man. What are we doing, what's taking so long?
+147583	Think you can take me on?
+147584	Can't keep running forever.
+147585	~sl:0:4.12~Exactly. He so much as rolls through a stop sign, you put him in cuffs.~sl:0:1.69~Or find someone he pissed o-~sl:0~Why do I have to tell you this? Right on. Don't let me down.
+147586	If you're gonna do it, do it fast.
+147587	Follow 'em, hurry up!
+147589	Yeah, I know you need a reason. And you'll find one... Don't you think? He can't stay clean forever.
+147590	Alright. Stay safe out there.
+147591	Get out here!
+147592	Eyes up!
+147593	Fire at will, ladies.
+147594	Ah, you know. Always something, right?
+147595	Don't fall apart! Not now!
+147596	I know what you're thinking. And that's a bad move.
+147597	Try something, I dare you!
+147598	Let's get this done, we got 'em!
+147599	Shit, my leg!
+147600	Who's got eyes on 'em?
+147601	Yeah, I know how this'll play out.
+147602	Agh! I'm hurt!
+147603	On scene!
+147604	Only gonna end one way...
+147605	You're still at it, huh?
+147606	He's hurt!
+147607	Oh shit... oh, man...
+147608	Stop hiding!
+147609	Get to cover!
+147610	This isn't it. This isn't how I go out!
+147611	Come on out, Duval!
+147612	Stay ready!
+147613	Let 'em try us. Let 'em try...
+147614	Pick this place clean.
+147615	They gotta go!
+147616	Sure. Yeah.
+147617	Yeah, it's me. You wrapped up that thing we talked about?
+147618	Stayin' outta trouble, right?
+147619	Cover the garage!
+147620	Suspect approaching!
+147621	Hunt. Him. Down!
+147622	Look at this fuckin' lowlife.
+147623	Un-fuckin'-believable...
+147624	Something you need?
+147625	Hey! Officer down!
+147626	Clear this place out, we're lockin it down!
+147627	Don't let them get away.
+147628	Be seeing you...
+147629	Never gets old!
+147630	You fucked up, you know that?
+147631	Lock him down, whatever it takes!
+147632	Officer hit!
+147633	Bad move.
+147634	You think you're getting outta this?
+147636	Keep this area secure. Don't give him a way out.
+147637	Whoa, what're you doing?
+147638	Deal with them!
+147639	Watch those exits!
+147640	Yeah, I see you!
+147641	Just wait 'til I'm done with those two.
+147642	Hey... that was funny, I'll give ya that.
+147643	C'mon! Gimme a reason!
+147644	Fuck... fuck this! Fuck!
+147646	I want everything accounted for, you hear me?
+147647	Appreciated.
+147648	Yeah okay, fuck you too.
+147649	Uh, sit tight.
+147650	Try to put up a good fight!
+147651	Did we come at a bad time?
+147652	What? Say that again?
+147653	What are we dragging this shit out for, let's go!
+147654	My arm!
+147655	Need medical!
+147656	Yeah, keep talking. Let's see how that works out.
+147657	Anyway, you were saying?
+147658	Whoa... What was that?
+147659	You're just makin' it worse!
+147660	Duval! Police!
+147661	Watch the fire!
+147662	If you won't come out, we're gonna drag you out!
+147663	Get me some fucking help over here!
+147664	Hold on. Where'd that come from?
+147665	Got him pinned down!
+147666	Do what you're told!
+147667	Got you, motherfucker!
+147668	You think there's another way outta this?
+147669	Forgot something?
+147670	Make some room.
+147671	Hey... you got me, I got you.
+147672	Set a box, let's go!
+147673	Don't tell me you're hiding.
+147674	Alright, keep talking.
+147675	So he's a model citizen all of a sudden? Helping old ladies cross the street?
+147676	Suspect is wounded!
+147677	I will fuck you up!
+147678	Where'd that come from?
+147679	Keep digging that hole, you two!
+147680	Box that motherfucker in!
+147681	What's it gonna be, Caminos?
+# --- nhom 0x1306ed4d5a87cf10 ---
+147682	No, oh my goodness... what the hell?
+147683	Ah! What are you doing in my house?
+147684	Oh, I don't have a clue...
+147685	No touching, okay?
+147686	~sl:0:4.5~Oh, this weather just makes me want to lounge all day.~sl:0:4.08~Doesn't it just make you want to lay out and dream about starfishes?~sl:0~And cows for some reason.
+147687	You've certainly got the right idea! I think it's rum o'clock!
+147688	Just go away, please! Please, please, please, please, please!
+147689	Oh no, no, no, I can't have police here, absolutely not! Please, go!
+147690	Let's just go our separate ways, okay, dear?
+147691	Oh, Jason! What're you doing back here? You've gotta go hide yourself somewhere!
+147692	Help me somebody! Call the ambulance, please!
+147693	Oh um... do you see this?
+147694	Oh, that cut is doing wonders for your bone structure, hon'!
+147695	Wait, no! Are you robbing me? I'm so confused!
+147696	Get 'em, girl! Attack!
+147697	~sl:0:4.8~Maybe you could just point at things you want me to see~sl:0:3.64~or just walk away from your enemies when you see them.~sl:0~The yapping just... Arugula, it just has to stop!
+147698	Holy moly...
+147699	What's the matter with you? Why are you messing with me?
+147700	Oh honey, not right now. I don't have my face on...
+147701	Please don't say bad things about my Arugula. I think I might snap...
+147702	I had no idea you could ride one of those! You're so brave!
+147703	Is that a water gun?
+147704	Oh, how's your house coming with all that work? It's looking snazzy!
+147705	Oh my goodness! What happened to you, dear? Should I call someone?
+147706	Hey, hey! What the hell are you doing?
+147707	~sl:0:4.67~You know, I had a date with a cute tourist the other day, but I had to cancel!~sl:0:5.78~Just so much drama going on with... ugh, just everything.~sl:0~He was such a sweetheart, though, I hope he passes by my house again.
+147708	Oh no! What is happening?

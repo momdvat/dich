@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0062 | 350 dong | id 21383-21738
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0062_ban_dich.tsv
+# --- nhom 0x356252df2b59a9fe ---
+21383	Well, that's gonna freak 'em out...
+21384	Could be fun?
+21385	I never heard anything about rules.
+21386	Hey, I figured your man needed a break.
+21387	Fuck man, you crazy...
+21388	Keep it up, asshole!
+21389	You didn't let me have shit, bro! I took it off you!
+21390	Okay, okay, okay, okay... you win again, I guess.
+21391	Hey, that was fun.
+21392	Bro! You lost twice! Suck my ass!
+21393	Wow, bruh, you for real? On God? Yo...
+21394	Hey, good shit!
+21395	Next time, bro!
+21396	Alright, Lu. Let's see what ya got.
+21397	Okay. You came to win.
+21398	Oh shit, you suck!
+21399	Woo! To exit four, alright? Let's go!
+21400	I bet they're MyWays losers.
+21401	Never know. That could've been the start of a beautiful friendship...
+21402	~sl:0:1.93~Ay, you know Big Pine Barn?~sl:0.16~That's the spot for racin'. Place is tits!
+21403	Hey, you evened the score!
+21404	Damn, twin! Almost got yo' ass.
+21405	'Ey! We clutched that shit, bruh!
+21406	We're not doing this again, are we?
+21407	There, they're pulling ahead.
+21408	Yeah, okay. Let's do it.
+21409	Hey, good race.
+21410	~sl:0:2.59~Yeah, how that L taste though?~sl:0.21~Taste like my nuts?
+21411	Ah, there she is! C'mon, let's smoke 'em again.
+21412	Damn, they won.
+21413	Woo! That was close though...
+21414	Good race!
+21415	Yeah, your man can drive, but he has to put up with you...
+21416	Get off of him! He's on disability!
+21417	Two in a row. Not bad.
+21418	Lady, you're cooked. You got no idea who's driving this thing.
+21419	You killed my only friend! Fuck you!
+21420	Oh, that's music to me, baby! Honk it up!
+21421	~sl:0:0.9~Yeah...~sl:0.31~Where was my coffee, by the way?
+21422	You lost again? She's gonna be pissed on the ride home, man...
+21423	We'll race to exit one!
+21424	Yeah, we got nothing to prove... we would've won, though.
+21425	What you honkin' for?
+21426	You're boring!
+21427	Hey, I won last time, remember?
+21428	~sl:0:0.95~What the fuck?~sl:0.76~I swear you were drivin' somethin' different just now...
+21429	That counts as a win...
+21430	Oh, holy shit! Fuck that!
+21431	Bet they're fuckin' MyWays guys.
+21432	Woo! Woo! Let's Go!
+21433	Does this make me the better driver now?
+21434	You MyWays guys are fucking assholes.
+21435	That'll slow us down.
+21436	Exit two! Let's go!
+21437	Not cool!
+21438	Bet, first to exit sixteen!
+21439	See you at the finish line, exit seven!
+21440	Oh God! Oh God, Justin!
+21441	VC, baby! Party never stops!
+21442	Stay the fuck back, you fucking psycho!
+21443	Way to go. Real fuckin' smooth.
+21444	~sl:0:4.13~Look into MyWays! You're our kinda people!
+21445	We can take 'em. I like our odds this time.
+21446	~sl:0:1.85~Let's race, bruh! You look kinda fast!~sl:0~C'mon, jit, let's see what you got!
+21447	A'ight bet, we finna race to, uhh... exit eighteen!
+21448	Oh my God, Larry!
+21449	You got it, you got it! You got it, man!
+21450	Man, get the fuck on!
+21451	The fuck you doin'?
+21452	~sl:0:2.41~Yeah, you know we ain't playin' out here!~sl:0.19~Straight heat out in this bitch!
+21453	Shit! Watch it!
+21454	~sl:0:2.23~Let's race, baby, you look kinda fast!~sl:0~C'mon, let's see what you got!
+21455	Losers! Bye!
+21456	Hey, still a win in my book...
+21457	That was fun anyway! Bye!
+21458	'Ey... nah, bruh, she trippin'.
+21459	Let's call exit twelve the finish line! Woo!
+21460	Damn. Almost had 'em!
+21461	We didn't even need to be sober to beat you!
+21462	Gotcha this time!
+21463	I'll get you next time!
+21464	Fuck this! We're out!
+21465	We got this, Jay!
+21466	Don't get too smug, that's one-one!
+21467	Shit! Get after 'em!
+21468	Whoa, chill! This ain't no fuckin' Arena Wars!
+21469	You talk all that shit and drive like that?
+21470	Yup, that tracks...
+21471	Agh, so close!
+21472	Bro! You lost so bad!
+21473	A'ight, we goin' to exit seventeen! See your bum-ass there!
+21474	~sl:0:1.75~Y'all wanna do some more racing,~sl:0.06~you should check out Redshaw's. It's litty-titty!
+21475	Ahh, you caught me.
+21476	Hey! Hey! Nice ride, you wanna race?
+21477	Race down to, uhh... exit three!
+21478	We goin' to exit sixteen!
+21479	Yeah, we gonna see!
+21480	Nah, who gives a shit?
+21481	Dead heat, baby! Laters!
+21482	Oh shit! Hey! Chill out we're just racin'!
+21483	'Ey, 'ey, fuck, nigga, hold up!
+21484	~sl:0:2.89~How fast you think that piece of shit can go?~sl:0.01:1.37~Wanna find out?
+21485	I've seen better!
+21486	Oh, you guys had your head in the game this time.
+21487	~sl:0:6.23~Yeah! USA! USA! USA! Woo!~sl:0.04~Boom, boom! Yeah, this one, right here. Woo, yeah!
+21488	You're fucking with them, right?
+21489	A'ight, we goin' to exit fourteen!
+21490	What, ay! Fuckin' get off me!
+21491	Talk shit all you want! You still looked!
+21492	There's my getaway driver.
+21493	Yeah, fuck all that...
+21494	Hey, can't win 'em all...
+21495	Oh, I'm just "the getaway driver" now? Huh? Sure...
+21496	Well shit, I ain't know you had it like that!
+21497	Mm, that's right!
+21498	The fuck you still followin' us for? Go on!
+21499	Hey. At least you looked cute while you were driving.
+21500	Right back at ya! Laters!
+21501	Fun way to die!
+21502	Exit fifteen, let's get it!
+21503	Ohh, c'mon! I thought we had 'em!
+21504	Maybe let her drive next time.
+21505	Exit thirteen! That's the finish!
+21506	Think you can win this time?
+21507	Yes! First to exit eighteen!
+21508	Yeah. Next time.
+21509	Hey, look. The cops wanna race too.
+21510	Anyway... sucks to suck! Bye!
+21511	Hey! This ain't the mud club!
+21512	~sl:0:1.02~We doin' this then?~sl:0.46~Lemme see you hit the gas, yo! Let's run it!
+21513	~sl:0:11.43~Woo! Woo! Let's go! Woo! Woo! Let's go! Woo!
+21514	Woo! Exit two's the finish line!
+21515	Eh, next time, right?
+21516	Yes! That was close.
+21517	Oof... don't worry, we still got it.
+21518	Hey! Hey! Did you fuck up your car racing?
+21520	I'm letting you win, bro...
+21521	You fucking killed her!
+21522	Nah, you're the lucky one, bro! Fuck you!
+21523	You should join MyWays! We need drivers like you!
+21524	~sl:0:2.12~Oh you think you hot shit, huh?~sl:0.35~You actin' like we ain't straight dust yo' ass last time!
+21525	Hey... in another car, you'd have fucking smoked 'em.
+21526	Now it's one to one.
+21527	Now that's a MyWay race! Fuck the rules of the road, right?
+21528	Never gonna happen, bro!
+21529	'Ey, good race!
+21530	~sl:0:1.01~Keep it up, guys.~sl:0.42~Take yourself right outta the gene pool.
+21531	Whatever, asshole!
+21532	'Ey! What you doin'?
+21533	~sl:0:4.18~Woo! Yes! Let's go, let's go, let's go!
+21534	Fuck yeah! See ya!
+21535	Exit nineteen! See you when you get there!
+21536	Fuckin' easy.
+21537	Excuse you? Suck my dick. Bye!
+21538	'Ey, suck my dick, ho! You salty as a motherfucker!
+21539	Ahh, fuck!
+21540	Hey, you noticed.
+21541	~sl:0:2.63~Man, worry 'bout that phone after you race!~sl:0~That ho ain't finna text you back, no way, let's go!
+21542	~sl:0:2.64~You wish you could drive like that, Jay.~sl:1.1~Mm-hmm.
+21543	I'll catch you round, though. Finna run that shit back!
+21545	Yeah, well, I don't remember there being rules...
+21546	Fuck it though, hold that L, twin!
+21548	Nope...
+21549	'Ey! Hope your man can drive, bitch! 'Cause mine can!
+21550	We can race the cops too.
+21551	You raced 'em before? Now I wanna see this.
+21552	Oh my God! Don't touch the car!
+21553	Uhh, you?
+21554	Less ass, more gas!
+21555	Exit four! Let's get it!
+21556	Woo! Let's go! Lemme get a lil' of this here...
+21557	Nah. Try the next car.
+21558	Hey, well played!
+21559	~sl:0:1.99~'Ey, worry 'bout that later, bruh!~sl:0.02~Them niggas in yo' phone ain't goin' nowhere!
+21560	Damn, bruh... that was too close!
+21561	Yeah, we gonna see! Ho-ahh nigga!
+21562	"Not bad." Right...
+21563	Honk if you're a loser, bro!
+21564	You suck!
+21565	Whatever, bro! You got lucky this time!
+21566	That's how it should've turned out the first time.
+21568	Whoa, whoa! Fuck!
+21569	I'm good, thanks.
+21570	You know we gotta drive to win, right?
+21571	The finish line exit one, a'ight?
+21572	C'mon, let's get the fuck outta here.
+21573	Get the fuck on, bruh, chill!
+21574	Eh, anything impresses you...
+21575	Told yo' ass, we nice like that!
+21576	Okay! Go away now! Thanks, bye!
+21577	~sl:1.2~Y'all got got by a bunch of drunk rednecks!
+21578	~sl:0:1.72~I guess you're pretty used to this by now, huh?~sl:0.52~Y'know... losing.
+21579	C'mon! Say yes! Do it!
+21580	Gotta love Leonida...
+21581	Fuck yeah! That's it!
+21582	First one to exit nine's the fuckin' winner, baby!
+21583	Ahh, now I gotta start looking for a new man...
+21584	~sl:0.95~Fuck it though, hold that L!
+21585	Wow, bruh, you for real? On God?
+21586	~sl:0:2.82~Hey! So, you're not really invited where we're going.~sl:0.14~Sorry! Bye!
+21587	~sl:0:2.1~Yo, yo! Fucking chill! What the fuck?~sl:0.3~It's just a race, psycho!
+21589	Hey, you got it!
+21590	Whatever! We smoked your ass last time!
+21591	Hey! One to one!
+21592	Was I supposed to be impressed by that? 'Cause I am...
+21593	Exit nineteen! Hope yo' bum-ass keep up!
+21594	Goddamn, bruh!
+21595	I'mma laugh if you crash that bitch, twin! On God!
+21596	Hey, you did good.
+21597	Bet, first one to exit eight!
+21598	Hey. Gotta let you have one, right?
+21599	MyWay, baby! See you around!
+21600	Hey! You won again, but you're still a bitch!
+21601	Stop playin', bruh!
+21602	Good race.
+21603	This is how we do it in MyWays, baby!
+21604	Look at these bum-ass niggas, man!
+21605	~sl:0:1.74~I see you got a lil' skill though.~sl:0.27~I'll let you hold that dub.
+21606	~sl:0:1.33~If you're into racing, check it out.~sl:0.7~Ask around when you're there, someone'll hook you up.
+21607	Hey, maybe next time. You never know.
+21608	You fast? Let's see what you got!
+21609	On God. Shit was lit.
+21610	~sl:0:1.23~Fuck these hoes, man!~sl:0:2.74~Fuck these hoes! Fuck these hoes! Fuck these hoes!~sl:0~Man, let's get it! Yeah!
+21611	Nah, we out!
+21612	Exit twelve the finish line, a'ight?
+21613	Well. They seemed nice.
+21614	~sl:0:2.5~'Ey, fuck y'all!
+21615	Better get some practice in, babe.
+21616	Motherfucker, I better not see you again!
+21617	~sl:0:1.37~Damn, lookin' like you drive~sl:0~that bitch through straight concrete, shawty, damn!
+21618	You guys need a new hobby...
+21619	That was a fuckin' fluke.
+21620	Alright! Let's see who gets to exit seven first!
+21621	~sl:0:0.9~Damn...~sl:0.52~Wait around for an hour, maybe they'll catch up.
+21622	~sl:0:2.94~Bitches! We win!~sl:0.45~Nice try, though. Bye!
+21623	Oop.
+21624	We goin' to exit four! Let's get it!
+21625	What are you doing? Step on it!
+21626	~sl:0:2.29~'Ey, that wasn't even close!~sl:0.48~The hell was you out there doin' out there, man?
+21627	Hey, just showing you how it's done.
+21628	Got us pretty good this time.
+21629	Damn it... c'mon, Jay!
+21630	Wow. You weren't messin' around.
+21631	'Ey! You take it easy, bruh, you got it.
+21632	~sl:0:4.5~Yo! Man, fuck! Hoes scary out here, man.~sl:0.14~Sorry, y'all. We scarin' the hoes! My bad!
+21633	There ya go, done!
+21634	Yo move, man, damn!
+21635	Hey, fair enough! You win again.
+21636	You wanna play? We can play!
+21637	Damn, they smoked us.
+21638	Don't sweat it.
+21639	You got lucky, bro.
+21640	Fuckin' try-hards, whatever.
+21641	C'mon, c'mon! Take that son of a bitch! Woo!
+21642	I got time if you do.
+21643	They probably souped that shit up anyway.
+21644	Eh, it'll buff out.
+21645	Alright, enjoy the win!
+21646	Hey. Congrats, man.
+21647	Yeah, that shit was cool.
+21648	'Kay, I really hate 'em, Jay.
+21649	Hell yeah, baby! To the wire!
+21650	Anyway... next time! Bye!
+21651	Yo! Try shutting up next time, so your boy can focus on the road.
+21652	Anyway, just be better! Bye!
+21653	~sl:0:3.8~If you really 'bout that action? Go on down to, uh...~sl:0.47:1.65~What's it called? Uhh, shit...~sl:0.11~Vice Vinyl! Near there. They be racin' and shit.
+21654	Couldn't win fair and square, so you had to pull that shit?
+21655	Alright. Let's do it.
+21656	~sl:0:1.33~Niggas out here lit!
+21657	If you don't got it, don't shake it, bitch!
+21658	Mm. We're good.
+21659	'Ey, race that shit, babygirl! Blow that shit up!
+21660	Well, that was an easy win.
+21661	~sl:0:1.48~Damn, lookin' like you drive~sl:0~that bitch through straight concrete, nigga, damn!
+21662	Hey, that's a forfeit if you ask me.
+21663	They're gonna have to peel your ass off the road!
+21664	~sl:1.7:1.58~I'm bored. Let's go.
+21665	~sl:0:3.65~Oh, nah! Look who the fuck it is!~sl:0.04~You tryin' to run this shit back, or what?
+21666	Hey, it's a race and a wet T-shirt competition! Woo!
+21667	Exit six! That's the finish!
+21668	~sl:0:2.58~Oh, so you just wanna be lame, for real?~sl:0~'Ey, fuck on then, bruh. You pussy. That's crazy.
+21669	Good work, bro.
+21670	This is what I live for, baby!
+21671	Yo! You should swing by Greyson Garage. They be racin' out there too.
+21672	I'mma crash these nuts on yo' chin, nigga! Fuck you!
+21673	Nah, not this time though! Bye!
+21674	I'm tellin' you, bruh. Them niggas out there be gettin' it in!
+21675	Whip this shit, nigga!
+21676	~sl:0:1.67~And where's your commitment, Jay?~sl:0.46:1.31~You should've mooned them.
+21677	I like the way you drive, pretty boy.
+21678	Jay. Can we smoke these idiots, please?
+21679	Fuck that!
+21680	Damn! Almost had 'em.
+21681	Fuck wrong with you, bruh?
+21682	The fuck you think you're doing? Get off me!
+21683	Shit. Well now kinda we have to.
+21684	I was gonna, I was just working my way up to it...
+21685	~sl:0:2.59~That's what I'm talkin' about, baby! Woo!~sl:2.04~Woo, yeah...
+21686	~sl:1.07~That may have slowed us down...
+21687	We win!
+21688	~sl:0:2.49~Bro, all you do is lose, huh?
+21689	~sl:0:2.07~Okay, if you win this while you're on the phone?~sl:0.11~I'm officially impressed.
+21690	Shit! My fucking car!
+21691	~sl:0:4.55~Yeah, fuck goin' on? We turnt up in this bitch, twin!~sl:1:4.59~Real shit! Got that gas, real deal type shit, nigga. We out here,~sl:0~we ain't playing no more type of games with y'all niggas, on my mama!
+21692	Ahh, they got ahead again.
+21693	Honk! Honk, honk!
+21694	~sl:0:2.78~Mm-hmm. I recognize that botched BBL.~sl:0.27~We can't lose to these guys twice.
+21695	~sl:1.24~'Ey! 'Ey!
+21696	Honk if you think I'm fucking hot!
+21697	Yeah, fuck this, we're out!
+21699	I'm down if you are...
+21700	Hey, we're done! Race is over!
+21701	This time was a fluke, bro!
+21702	Woo! First one to exit eight! Let's get it!
+21703	~sl:0:4.33~If you're wondering about that dude in your DMs, it's me!~sl:0~I'm right here! Now let's race!
+21704	We can't say no to that, right?
+21705	Huh. I mean... that's definitely a win for us.
+21706	You got lucky last time! Remember that!
+21707	Okay, shit, okay. You got us!
+21708	Hey, it was an off day. Whatever.
+21709	No thanks, guys. I'm good.
+21710	Hey! The fuck you doin'?
+21711	Knew we had to spin back on yo' ass! Good race, yo!
+21712	Hey! No trading paint!
+21713	C'mon, fuck, nigga! We gonna race or not? Let's go!
+21714	Oh. That's a win, if you ask me.
+21715	Shit, they pulled ahead again.
+21716	~sl:0:4.23~'Ey, 'ey, that's what I'm talkin 'bout, nigga, let's go!~sl:0~Yeah! Woo! C'mon!
+21717	~sl:2.11:3.98~Already did! And you know what? She was hotter than you!
+21718	Jay? Damn... I was gonna win.
+21719	Ahh, we can't let these guys beat us!
+21720	Nice try, nice try!
+21721	A'ight, a'ight... you did a lil' somethin'!
+21722	Yeah, yeah... Thanks for the race though! MyWay, baby!
+21723	Hey, a win's a win.
+21724	Whatever you gotta tell yourself, bro!
+21725	Man, y'all crazy as fuck!
+21726	Yes! Fuck yeah!
+21727	Nice try!
+21728	~sl:0:1.31~Shit, ay!~sl:0~If y'all like racin', you need to hit up Ranchers Roadhouse!
+21729	Nice try! Again!
+21730	Hey! Yo, ay, ay!
+21731	Keep going, keep going.
+21732	You wylin', bruh!
+21733	Damn, bro! You ever think maybe your girl's the problem?
+21734	C'mon, you know you love it!
+21735	Damn, Jay. I can't even see 'em!
+21736	'Ey, race that shit, nigga! Blow that shit up!
+21737	Not looking!
+21738	Exit twelve! Finish line!

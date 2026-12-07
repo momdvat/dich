@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan final_p0267 | 350 dong | id 292479-292828
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0267_ban_dich.tsv
+# --- nhom 0xa9edee7ffba41b55 ---
+292479	Actually, I'm leaving the chat! You suck! I'm out!
+292480	Sweetie, that's an HR violation.
+292481	I took a self-defense workshop at my sorority, so uh, fair warning.
+292482	Ew no, you're giving extreme “incel” energy and it's not cute!
+292483	Can we just like, fucking go our separate ways?
+292484	Hot freakin' mess.
+292485	I don't deserve this treatment! I'm a high value woman, goddammit!
+292486	God, you're like an antibiotic-resistant venereal disease!
+292487	All men are dogs, but leave him alone!
+292488	You're so nice!
+292489	Sis, leave my man be, go hump a teddy bear.
+292490	Oh um listen, everything from before... all joking. I'm just a little dramatic, okay, I can't help myself!
+292491	Where are your social skills?
+292492	Work, girl.
+292493	Still single, want to die!
+292494	I'm out... if you kill me, I won't have to pay my credit card debt so...whatever.
+292495	You're not cool on that thing!
+292496	Get your drunk ass to rehab! You're weak! A disgrace!
+292497	Never leave me, that's the dating pool.
+292498	Fantastic car!
+# --- nhom 0xd47b007f3dd8fe13 ---
+292499	Light Bronze
+292500	Swamp Camo
+292501	Antique
+292502	Neon Burst
+292503	Raven
+292504	Multitarn Camo
+292505	Pink Topo Map
+292506	Caution Tape
+292507	Night Camo
+292508	Teclak Coating
+292509	Vintage Floral
+292510	Orange Urban Camo
+292511	Dark
+292512	Battleship
+292513	Zero Day
+292514	Midnight Camo
+292515	Varnished
+292516	Sierra
+292517	Satin
+292518	Earned Stripes
+292519	Natural
+292520	Duck Hunter Camo
+292521	Autumn Stencil Camo
+292522	Dune
+292523	Back to Basics
+292524	Infected
+292525	Bullet Proof
+292526	Stainless Steel
+292527	Extra Dark
+292528	Safari Camo
+292529	Dark Bronze
+292530	Black Woodland Camo
+292531	Disco Cat
+292532	Transparent Camo
+292533	Summer Woodland Camo
+292534	Plum
+292535	Protecting Your Rights
+292536	Dirt
+292537	Jungle Fever
+292538	Chalk Stripes
+292539	Leonida Watersnake
+292540	Into The Wild
+292541	Iridescent Coating
+292542	Abstract Paint Job
+292543	Giraffe Print
+292544	Tropical
+292545	Brick
+292546	Dead Candy Fish
+292547	Cobweb
+292548	Black Dazzle
+292549	Golden Shower
+292550	Fallout Forest Camo
+292551	Aluminum
+292552	Black Oxide Treatment
+292553	Veg Patch
+292554	Summer Stencil Camo
+292555	Glacier
+292556	Serpent
+292557	Stealth
+292558	Sapphire
+292559	Transparent Tropical
+292560	Zaza
+292561	Oxalate Treatment
+292562	Triggered
+292563	Mono Flecktarn
+292564	Wasabi
+292565	Dazzle Me
+292566	Coatrez Gloss
+292567	Oasis
+292568	Santo Capra
+292569	Muted Fashion Camo
+292570	Sandy Storm
+292571	Kaleidoscope
+292572	Coyote
+292573	Behind Bars
+292574	Tagged
+292575	We The People
+292576	Badlands
+292577	Coniferous Forest
+292578	Foliage
+292579	Glydon Coating
+292580	Bottom Feeder
+292581	Woodland
+292582	Deepwater Camo
+292583	Wet Dream
+292584	Mono Dusk Camo
+292585	Cottonmouth
+292586	Gritty Camo
+292587	Sunset
+292588	Wildwood
+292589	Cobalt
+292590	Star Camo
+292591	Shark
+292592	Thrillbilly
+292593	Tungsten
+292594	Gloss
+292595	Maze
+292596	Defenders
+292597	Ragged Camo
+292598	Urban Legend
+292599	Fashion Camo
+292600	Chrome Plating
+292601	Raspberry
+292602	Woodland Camo
+292603	Desert Camo
+292604	To Space and Beyond
+292605	Titanium Nitride Coating
+292606	Splinter Camo
+292607	Born to be Free
+292608	Classic Jungle Camo
+292609	Leaf Stencil
+292610	Coatrez Metallic
+292611	Urban Zebra
+292612	ORCA
+292613	Engine
+292614	Blood Marks
+292615	Underground Camo
+292616	Neon Pop
+292617	Midwestern Forest
+292618	Oiled
+292619	Gold Topo Map
+292620	Browning Treatment
+292621	Ratface
+292622	Geometric Camo
+292623	Sticky
+292624	Gold Plating
+292625	Dune Camo
+292626	Motherland
+292627	Blood Moon
+292628	Off-Road
+292629	Midnight City Camo
+292630	Nickel Boron Coating
+292631	Sharp Lines
+292632	Jaguar
+292633	Restless
+292634	Polished
+292635	Seaweed Camo
+292636	Hexagons
+292637	Elite Force
+292638	Matte
+292639	Brass Plating
+292640	We Bite Back
+292641	Sea Krait
+292642	Game Room
+292643	American Angels
+292644	Rugged Geometry
+292645	Digital Desert Camo
+292646	Hard Anodized Coating
+292647	Dusk Camo
+292648	American Frontier
+292649	Prestige
+292650	Bluing Treatment
+292651	Polymer Dye
+292652	Teal
+292653	Titanium
+292654	Bronze Plating
+292655	Jungle Party
+292656	Copper Plating
+292657	Spring is Coming
+292658	Coatrez Matte
+292659	Stencil Camo
+292660	Marsh Hunter
+292661	Gull
+292662	Lake
+292663	Galaxy
+292664	Electric Cheetah
+292665	Red Fox
+292666	Transparent Hacked
+292667	Huntsman
+292668	Pink Camo
+292669	Transparent Mischief
+292670	Bang Bang
+292671	Mono Tiger Stripe Camo
+292672	Blue Hexagon Camo
+292673	Vice City Sunset
+292674	Jungle Camo
+# --- nhom 0xb44e0a69b7afb90d ---
+292675	On your fuckin' toes, got it?
+292676	Fucking get her!
+292677	That's a fucking order!
+292678	What's that, you hear that?
+292679	You know you're fucked! Just get out here!
+292680	I said stop! Last chance!
+292681	Get out of that fucking building! Right now!
+292682	Bad fuckin' move!
+292683	Target just got on a boat!
+292684	Goin' at 'em from the side!
+292685	Fucking shithead!
+292686	Don't run from me, you piece of shit!
+292687	They're trying to get away! Go!
+292688	Just saw something, might've been our girl...
+292689	Cut the engine, c'mon!
+292690	Come on, lady, at least put up a good fight!
+292691	Wait, I think I got something...
+292692	Look around... where you gonna go? Give it up!
+292693	That's her! Moving in!
+292694	You guys know this isn't going well! Just come out here!
+292695	Cover those fucking exits!
+292696	We got 'em boxed in? Then get 'em boxed in! Let's go!
+292697	What's up, guys? Do me a favor and stick your heads out real quick.
+292698	I'm done asking you! Get the fuck out here now!
+292699	That's them, that's them! Engaging!
+292700	Someone's comin' out!
+292701	Knock some teeth out!
+292702	Comply, motherfucker!
+292703	Heads up, here they come!
+292704	You want me to beg? Fuck you. Just make it quick. Don't miss.
+292705	What was that? Was that him?
+292706	Damn it, lost 'em!
+292707	Checking this room!
+292708	Fuck, I can't get to 'em...
+292709	Gah... fuckin' shithead!
+292710	Checking downstairs!
+292711	Here we go... we're getting close...
+292712	Oh shit... officer down!
+292713	You're done! Don't drag this out!
+292714	I got this one, you take the other!
+292715	Guys, we can do this quick. Doesn't even have to hurt...
+292716	Got eyes on! Moving in!
+292717	You need to come out here and say hi! Let's go!
+292718	You weak little shit, just fucking kill me already!
+292719	ID confirmed! Moving on him now!
+292720	Someone start playing taps for the Marauder!
+292721	You can end this nice and easy! Just come out of there!
+292722	Stomp some pretty off that face!
+292723	Damn it, where are they?
+292724	All the best rappers die young!
+292725	Moving in! Go, go!
+292726	Shut it down, box 'em in!
+292727	Lemme take care of this one!
+292728	Target's got a vehicle!
+292729	Shit... Hey! Over here!
+292730	You wanna try begging for your life, little man?
+292731	You enjoying this?
+292732	Sweeping the stairwell!
+292733	You shithead!
+292734	Here's what you're gonna do... Give up. Come out where we can see you. And end this.
+292735	Moving upstairs!
+292736	Stay right there! And don't pull any of your shit!
+292737	C'mon, do we really have to do this?
+292738	Oh... here! Here!
+292739	Fuck... fall back! Now!
+292740	I don't got eyes on!
+292741	You're surrounded, you're out of options!
+292742	C'mon, guys, let's get this over with...
+292743	You don't wanna know what I'm gonna do when I find you...
+292744	No visual, I lost visual!
+292745	What are you doing? Go get 'em!
+292746	Shit, I lost mine!
+292747	Not running now, are you?
+292748	I'm here. Let's do it.
+292749	I thought you were supposed to be the tough one, Caminos!
+# --- nhom 0x36760948be8d2c8f ---
+292750	Examine Car
+# --- nhom 0xab771cc15d19cf36 ---
+292751	You some kind of guardian angel?
+292752	I'll beat your ass! I don't need to run you over.
+292753	Yeah? Well. Shit. I don't care. Just go!
+292754	We don't have any more to talk about.
+292755	Drive, dumbass!
+292756	I said, out!
+292757	Forget it, lady, I thought you were the cool kinda crazy, but you're the lame kind.
+292758	Hit me hard if you're gonna hit me.
+292759	Get out of that car before I headbutt this glass. I've done it before.
+292760	I'm fucking living!
+292761	Yeah, we're going somewhere too dangerous for you.
+292762	Don't get too excited.
+292763	You think this is a good idea?
+292764	What's up? We meet in a mosh pit or something? Did I headbutt you?
+292765	Fucking shill!
+292766	You're a lame shit-ass square. I'm done with you.
+292767	We can just walk away from this shit, dude! That'd be the chillest thing to do.
+292768	I'm out of here!
+292769	I'm done! Fuck it, I'm done!
+292770	Forget that, I been waiting for a fight.
+292771	Whatever. This shit is pointless.
+292772	Can't even say shit, huh?
+292773	Are we really getting stuck up by this guy?
+292774	That's my four-wheeler!
+292775	What the hell!
+292776	You gonna bounce off me, do that shit harder! Let's go!
+292777	She thinks she's the shit.
+292778	Coming through, open this pit up.
+292779	Try that tough shit with me.
+292780	This shit is weak anyway.
+292781	This your first time out here?
+292782	Fuckin', dumb shit...
+292783	You messed with the wrong one!
+292784	Stop pissing me off!
+292785	I'm just gonna leave before I slap you.
+292786	What's up with you, lady?
+292787	We don't mess around.
+292788	I better not see you at a concert! I'll toss you the fuck out! You don't deserve metal!
+292789	You're lucky I like to fight, dude.
+292790	Sellout.
+292791	The hell are you even doing here?
+292792	You got a fucking problem with me, dude?
+292793	Fine, I don't give a shit.
+292794	Keep staring and watch what happens.
+292795	Fuck it, I'm late to a show.
+292796	Sick four-wheeler!
+292797	Did they pass out or something? Or, like, worse than pass out?
+292798	You think we're gonna talk it out? Fuck no.
+292799	Fucking square!
+292800	Can you talk to this asshole before I headbutt them?
+292801	I come prepared for everything.
+292802	Find a fucking hobby.
+292803	Forget this shit. It's Death Metal Week...
+292804	So? I'm quicker.
+292805	Witnesses get shot, too.
+292806	You drive like a sellout, asshole!
+292807	I should have pulled the trigger.
+292808	Fuck, I carry all my gear in that thing!
+292809	I share this with my band!
+292810	Oh, you messed up bad.
+292811	Learned the hard way.
+292812	You need some help?
+292813	This is what you asked for.
+292814	You messed with the wrong ones.
+292815	Don't fucking try me!
+292816	What's up with you? Chill out! Listen to some sludge metal!
+292817	You think I'm gonna beg? Put my corpse on the fuckin' album cover, bro, let's go!
+292818	Relax, girl. Let me handle this shit.
+292819	Oh, you're getting scared now?
+292820	Back off! My homie's being nice, but I'll fuck you up.
+292821	Yeah, you know what else is funny? A flesh wound.
+292822	You been following me! If you wanna see what I'm getting into, this is it! Fuckin' shit up!
+292823	You're acting like a victim now? Forget this shit.
+292824	Alright, back to crafting this metalcore playlist to trash a truck to.
+292825	You're not in the scene, dude.
+292826	You fuckin' into me or something? This ain't how to show it. Headbutt me in a mosh pit.
+292827	Back off or die.
+292828	Don't push it, dude.

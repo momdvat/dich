@@ -1,0 +1,283 @@
+# GTA6 VIET HOA | phan story_p0571 | 274 dong | id 180999-181272
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 274 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0571_ban_dich.tsv
+# --- nhom 0x9b2c1e599404f44c ---
+180999	~sl:0:2.72~I have to go up and down these steps like I'm on a stair climber.~sl:0.34:2.26~While everyone else sits all day, only ever getting up~sl:0.06~to make coffee or take a shit.
+181000	What business is that of yours?
+181001	All personnel, get outta there!
+181002	~sl:0:2.98~That's what took you so long?~sl:0.2~Don't overcook this, just find a computer.
+181003	If you don't mind waiting, I'll be very quick.
+181004	Oh. You first.
+181005	Is anyone in here?
+181006	Is anybody stuck in there?
+181007	Eh... I guess they gotta make sure everyone gets out of there.
+181008	It's probably nothing. I wouldn't worry.
+181009	I'll come after you guys.
+181010	Then we swapped out those IDs! Your girl's gonna be grateful.
+181011	Would you mind just.. checking again?
+181012	We got someone here!
+181013	Look for the manager's office, Jay.
+181014	Where did I leave... oh, here it is.
+181015	You guys always gotta cause a problem when you're over here.
+181016	Hey, I'm at the computer at the front desk. Doesn't look like this thing works.
+181017	~sl:0:0.85~Oh...~sl:1.18:3.27~No, have you checked in there?
+181018	~sl:0:2.29~Heaven, that's where. And you know what?~sl:0.39:2.63~I'll be looking down on all of you typing your emails,~sl:0.07~while I put my feet up.
+181019	Yes, okay. Heading back up.
+181020	This the data office, isn't it?
+181021	~sl:0:3.12~Shit, okay. Second floor. Go up.~sl:0.22~That terminal probably doesn't have access to the main network.
+181022	You go ahead.
+181023	Y-you can't be back here. Get back over the desk, please.
+181024	Do do do...
+181025	There something wrong?
+181026	Don't panic!
+181027	Karim says once you get access,
+181028	I'm with fire rescue! Answer me if you're in here!
+181029	~sl:0:1.9~Ask me that again in a few minutes, alright?~sl:0.2~We'll see what my colleagues find.
+181030	You know anyone who might be looking for their order?
+181031	What you working on?
+181032	Ninety seconds.
+181033	From where I'm sitting, this looks good enough. But it's up to you.
+181034	I stuck it in. Rubber johnny's working.
+181035	Nobody's in here!
+181036	We sit tight and await instruction.
+181037	I don't think so... There shouldn't be, we're a small office.
+181038	Yeah, just got out.
+181039	If someone is here, please make yourself known!
+181040	It's me, you gonna let me up?
+181041	Neither, I'm getting there.
+181042	Hey, you mind checking in with the workers?
+181043	~sl:0:2.29~I have someone here attempting to enter the building.~sl:0.02~Requesting police assistance.
+181044	I gotta drop off this order.
+181045	Hey, I'm already inside, where do I gotta go?
+181046	~sl:0:3.14~Hey, I'm still here. Let me know if you're having any trouble.~sl:0.1~Remember, computers are on the second floor.
+181047	This is the alarm!
+181048	Is anyone there? Do you need assistance?
+181049	~sl:0:1.74~I'll have to call the police,~sl:0.04~and you will be forcibly removed, sir. Please leave.
+181050	Guess I'll follow you.
+181051	~sl:0:3.35~Or, you know, a hostage situation is still on the table.~sl:0.19~Just pull your gun on someone and get them into a room together.
+181052	Hey, I'm heading out. Already left the building.
+181053	Go on, go make your delivery.
+181054	Huh? Oh...
+181055	I got into it with some cops.
+181056	You know anyone looking for their order?
+181057	Rescue Unit, evacuate!
+181058	You're alright, go ahead.
+181059	Sir, again, you can't come up here.
+181060	It's a mystery. Did you order something here?
+181061	Andrea, how long's this thing take?
+181062	Alright, it's done.
+181063	Where'd it come from?
+181064	~sl:0:2.21~Andrea, think we got a problem.~sl:0.16~This thing's not working. I'm at the front desk.
+181065	You really care about her.
+181066	Hey, did you send me that thing?
+181067	Hey, I'm still in the lobby.
+181068	~sl:0:2.04~And I'm betting nobody remembered to lock their station~sl:0.02~and someone's gonna wanna blame me for it.
+181069	Go on ahead.
+181070	I need you to leave the building, sir. Make your way to the exit now.
+181071	~sl:0:1.71~Just get us what we need.~sl:0.08~You can't do this without one of their computers.
+181072	Head upstairs and find a working computer. Try the device there.
+181073	Shit, I don't know. Can you try another computer? Just keep trying.
+181074	Sir, no! I- I'm not dealing with this. I'm calling the cops.
+181075	~sl:0:2.69~Has anyone seen my "I'm The Boss" mug?~sl:0.23:1.83~My mom got it for me.~sl:0.48~She doesn't know I what I do...
+181076	I came to drop off this order.
+181077	Andrea, I'm on the second floor. There are a lot of workers here.
+181078	Is anyone here?
+181079	Okay. We're gonna double check, make sure.
+181080	Took a detour.
+181081	Okay, we're clear!
+181082	Hey! We got someone up here!
+181083	Everyone okay? Any concerns or injuries, let me know.
+181084	Don't do anything stupid and you'll be fine.
+181085	Sir, please move away and get back over the desk.
+181086	I want everybody out.
+181087	Who let you in here? You can't just walk up here. I mean, WTF?
+181088	Sorry, not much I can do about that. Let me know if you lose 'em.
+181089	~sl:0:1.86~Hey, I'm assuming you know already~sl:0.04:2.43~that you can't do anything with the cops on you, so...~sl:0.38~Keep your nose clean.
+181090	This your main office?
+181091	Just keep going.
+181092	Set off a fire alarm, got 'em all outside.
+181093	Right, I'm gonna head off.
+181094	I'm sorry, you'll have to take it back, or... I dunno, eat it.
+181095	~sl:0:2.83~Do not panic! Everybody away from their desks!~sl:0.06~Leave your desks, leave your belongings, head directly to the meeting point.
+181096	I got in through the roof.
+181097	Alright. Everybody shut the fuck up, and do what I say.
+181098	Hmm, okay...
+181099	~sl:0:2.35~Rescue Unit. Until police arrive,~sl:0.06~we are not authorized to enter the building.
+181100	~sl:0:1.58~Firefighters should be arriving now.~sl:0.05~They see you, you gotta get out of there.
+181101	There's no delivery that important. Back off.
+181102	~sl:0:2.79~You might not have much time before they show up, so get in.~sl:0.06~Whatever computer you use should be able to give you what you need.
+181103	Leave your shit behind and wait in the break room.
+181104	Hey, I'm at the front desk. Computer's not working.
+181105	~sl:0:1.64~This is threatening behavior.~sl:0.08~Please move away, or I'm calling the police!
+181106	~sl:0:3.29~Right. In that case, head up to second floor.~sl:0.09:2.74~I'm guessing that computer doesn't have access to the database.~sl:0.2~Use a computer in the main office.
+181107	~sl:0:4.2~Got word from dispatch. First engine called for a reinforced response,~sl:0.1~so until we have a police presence, we hold our position.
+181108	~sl:0:3.05~Hey, you said you got a delivery. Go make your delivery.~sl:0.61~What you standing around here for?
+181109	Hack should be done by now. Find your way out.
+181110	without any trouble.
+181111	There's somebody up here!
+181112	Don't get too reckless. You need access to one of the computers.
+181113	Yeah, sure. Hope you're right. I'm gonna head off.
+# --- nhom 0x995260a0bb7982b3 ---
+181114	Yeah, let me call you back later. Yeah, okay.
+181115	Nice riding. You hooked on shit now or what?
+181116	It's kinda hard to find a good line out there.
+181117	Okay, cool. I'll hit you up then.
+181118	~sl:0.36:3.27~Yeah, a lot of the jumps are rutted out on the backside right now.~sl:0.16~Hey, you two trying to make some money out here?
+181119	Nice riding, man. Kept it pinned.
+181120	Hey listen, you uh- you interested in making some money?
+181121	Sure. I mean, I guess that depends...
+181122	Yo, Lucia. What's good?
+181123	~sl:0:3.3~Yo, nothing weird, but it's not delivering pizzas, either.~sl:0.41:1.68~It'll be with the crew you met already.~sl:0.49~It's a certain kind of work, but I think you guys know what's up.
+181124	~sl:0:4.08~Yeah, a lot of the jumps are rutted out on the backside right now.~sl:0.42~Hey, you trying to make some money out here?
+181125	Yeah, I get it. We're cool.
+181126	Yeah, it's tough to find a good line out there.
+181127	Okay cool, I'll hit you up then.
+181128	Of course man, we get it.
+181129	Okay, cool, I'll hit you up then.
+181130	Nice riding. You two hooked on this shit now or what?
+181131	I mean... sure, yeah.
+181132	Of course, man, I get it.
+181133	~sl:0:3.11~Who isn't, right? It'll be with the crew you met already.~sl:0.18~It's a certain kind of work, but I think you know what's up.
+181134	Yo, wait up.
+181135	Sure... I mean, I guess that depends.
+# --- nhom 0x3fe407446b118341 ---
+181136	~t~In Spanish: Go fetch Marisol.
+181137	~t~In Spanish: Your strength consumes me,
+181138	~t~In Spanish: How dare you?
+181139	~t~In Spanish: Don Antonio?
+181140	~t~In Spanish: José Luis, enough!
+181141	~t~In Spanish: José Luis... enough.
+181142	~t~In Spanish: your passion pulls me like a raging river, and I...
+181143	~t~In Spanish: Oh Father, I told you so!
+181144	~t~In Spanish: Stick to the plan: distract Marisol
+181145	~t~In Spanish: What the devil is this?
+181146	~t~In Spanish: Come here so I may slap the life from your face!
+181147	~t~In Spanish: and her Swiss bank accounts?
+181148	~t~In Spanish: Take my hand.
+181149	~t~In Spanish: Father! I do believe she is mocking your long-lost daughter.
+181150	~t~In Spanish: Right away, Father.
+181151	~t~In Spanish: Come, sister.
+181152	~t~In Spanish: the return of the long-lost cousin, Kevin!
+181153	~t~In Spanish: Don Antonio, I've put on your daughter's dress.
+181154	~t~In Spanish: Well, I've given my mother enough time
+181155	~t~In Spanish: Do you like it?
+181156	~t~In Spanish: to weave her poisonous webs.
+181157	~t~In Spanish: but a triplet?
+181158	~t~In Spanish: Will Doña Lucrecia succeed in hiding her dark secrets...
+181159	~t~In Spanish: No! No!
+181160	~t~In Spanish: And prepare yourselves for the most shocking revelation of all...
+181161	~t~In Spanish: Your wickedness excites me and destroys me. Stay away!
+181162	~t~In Spanish: My soul won't be able to resist another temptation so impure.
+181163	~t~In Spanish: You are like a concha fresh from the oven, warm and fragrant.
+181164	~t~In Spanish: Seems we have clipped the little bird's wings.
+181165	~t~In Spanish: Your lips are like strawberry gelatine.
+181166	~t~In Spanish: Will Don Antonio remember where he left his keys?
+181167	~t~In Spanish: José Luis...~n~~m~In Spanish: Father?
+181168	~t~In Spanish: You dance upon my daughter's grave... but without respect!
+181169	~t~In Spanish: Ah, Marisol! Oh...
+181170	~t~In Spanish: while I serve this to your father.
+181171	~t~In Spanish: Here, have another drink.
+181172	~t~In Spanish: Will José Luis discover that his true father is not a twin...
+181173	~t~In Spanish: I must see the person who will inherit my fortune immediately.
+181174	~t~In Spanish: Consider yourself disinherited!
+181175	~t~In Spanish: Don Antonio, no!
+181176	~t~In Spanish: They tremble and call out to me.
+181177	~t~In Spanish: You will pay for this, you peasant whore!
+181178	~t~In Spanish: The village maidens lose their senses just looking at me without a shirt on.
+181179	~t~In Spanish: Marisol, you disgust me!
+181180	~t~In Spanish: Keep your composure, son. Soon it will all be yours.
+181181	~t~In Spanish: I don't know if I can contain myself...
+181182	~t~In Spanish: Excellent!
+181183	~t~In Spanish: Easy, my love.
+181184	~t~In Spanish: Father... did my step not please you?
+181185	~t~In Spanish: Where is Marisol?
+181186	~t~In Spanish: What a delight, Marisol.
+181187	~t~In Spanish: Your sweaty chest is giving me an unbearable migraine.
+181188	~t~In Spanish: Will Marisol survive the betrayal of her new family?
+181189	~t~In Spanish: Come closer... your brother longs to taste the very first bite.
+181190	~t~In Spanish: I would never do such a thing.
+181191	~t~In Spanish: I have all the documentation prepared to change your will.
+# --- nhom 0x96dc314be14915ed ---
+181192	They like it...
+181193	Get a hobby...
+181194	Let it go
+181195	Rules
+181196	They don't care
+181197	Who Cares?
+181198	Good song
+181199	Not invited?
+# --- nhom 0xaa45d91b0ef7599d ---
+181200	Dwerk it, baby!
+181201	Mario, I need you!
+181202	Okay, Frankie, I see you!
+181203	Oh my God! Someone get your grandpa!
+181204	Ew! Get the fuck out of here, old man!
+181205	Yass, bitch!
+181206	You're a bad boy! You need a spanking!
+181207	Gross! I hate old balls!
+181208	Whoo! Body is tea!
+181209	Yeehaw! Tie me up, cowboy!
+181210	Come on! If I don't see some cum gutters in the next one minute, I'm throwing hands!
+181211	You think this is a good idea? Keeping a group of horny women waiting? This is how riots start!
+181212	Ha! Penis party!
+181213	Yass, Frankie, yass!
+181214	How is this taking so long? Just lube 'em up and slide 'em out here!
+181215	Is that a nine millimeter or a nine incher?
+181216	Oh, Lucky! Let me pinch those nipples!
+181217	Don't be shy, new boy! Take that thong off too!
+181218	Lucky! Let me touch it!
+181219	You didn't show hole yet!
+181220	Whoo! That was highkey amazing lol!
+181221	Woof, woof, woof!
+181222	Dance away those mommy issues!
+181223	These women are feral. They're actually going to eat these guys. So cringe.
+181224	I've been a bad girl! Hogtie me!
+181225	Lucky! I want to squeeze that ass!
+181226	Whoo, whoo!
+181227	Strip! Strip! Strip! Strip!
+181228	I'm bored, show dick already!
+181229	Whoo! Finally!
+181230	Work it, bitch!
+181231	Fuck, you could read that chest like braille!
+181232	I want you to use me like a stripper pole!
+181233	Oh la la!
+181234	Hey, Martin!
+181235	Ugh, I just know these strippers are gonna single me out because I'm the hottest woman here by a mile. Gonna be so embarrassing.
+# --- nhom 0x4e96e8cfc4b4b5d6 ---
+181236	You built this thing?
+181237	~sl:0:2.77~You ever put jumper cables on your ears?~tone~ [imitates electric shock] ~tone~~sl:0.87~That's what this does, but for fish.
+181238	Come on, I know you wanna see what it can do!
+181239	Or give up on the car just because it kept running people over? I appreciate the feedback, but I can't never give up!
+181240	You didn't see me! Or the Finbuster! I'm out!
+181241	I'm not tryin' to hold you up or nothin'! I'm tryin' to help you.
+181242	I got this. I'll just let my natural charm loose on 'em.
+181243	What's goin' on with you? We're in the middle of something here!
+181244	~sl:0:1.77~Alright, alright...~sl:0.4:2.21~I'mma give you a free demo.~sl:0.97~Check this out.
+181245	Hey! Not the time for that shit!
+181246	Yeah, we're all good.
+181247	~sl:0:2.15~But you give a man the Finbuster...~sl:0.12~that dude gonna be emptying out the ocean in under a week!
+181248	Yeah, you can drop me right up there!
+181249	You tryin' to annoy the fish so they come to you? Doesn't work, trust me, I tried it. Fish are immune to annoyance.
+181250	Oh fuck! Is that the cops?
+181251	No advanced technology and no one died.
+181252	~sl:0:4.02~Could be yours for the low price of ten thousand dollars.~sl:0~Here, I'll let you give it a test run!
+181253	Algae bloom? Right...
+181254	You're just fuckin' with me, right? We're just havin' fun now? Right?
+181255	I dunno bro... They... killed themselves?
+181256	Wow, real nice job. Weird thing about this boat is that it ain't got any fuckin' wheels so it ain't too good on land!
+181257	Nope, yeah, they're dead...
+181258	Yeah, so this guy was trying to sell me a fish electrocutor? Works pretty good. Even killed a couple divers.
+181259	So, who's gonna do the talkin'? You or me?
+181260	Whoa, come on, what's this?
+181261	~sl:0:1.32~Did you see a buoy?~sl:0.02~'Cau.. th-they shoulda said something that they were down there, right?
+181262	Now good luck and fuck off! Don't bring the cops down on me too!
+181263	Oh yeah, all good. Just fishing the regular way.
+181264	Hey, those beers are for relaxing and celebrating and we ain't doin' either right now! Stay focused, come on!
+181265	No no, my friend here is just... uh... kinda stupid. That's all. That ain't a crime!
+181266	Nah, it's all good here. I haven't noticed anything weird.
+181267	No it ain't! It's boring as shit, and you know it! Them fish down there are laughing at you. Fish can laugh. I've seen it myself.
+181268	Oh shit, you just went for it, huh?
+181269	Maybe this'll shut him up.
+181270	I said go another way!
+181271	Since you're gonna have to wait a little while for the Finbuster 2.0, you can have one of my earlier innovations.
+181272	Oh, no, come on! Stop! This boat don't need any more holes than it already got!

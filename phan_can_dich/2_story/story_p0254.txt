@@ -1,0 +1,287 @@
+# GTA6 VIET HOA | phan story_p0254 | 283 dong | id 83141-83423
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 283 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0254_ban_dich.tsv
+# --- nhom 0xebc544fdc92a2b2a ---
+83141	~sl:0:3.19~So you can blow me, princess fucking perfect.~sl:5.97~Okay, maybe just a little bit of weed, but that doesn't count...
+83142	~sl:0:1.06~Well, these should help.~sl:0.62:2.63~I got them from Vicki, the girl from a few doors down.~sl:0.41~She said to start with half, and see how you feel.
+83143	I try not to in public.
+83144	You want peace? Stop charging us to dance.
+83145	What are you, a fuckin Navy ORCA? Put it away.
+83146	Hey. How's that lil' finger?
+83147	~sl:1.29~What happened, tough guy?
+83148	Sorry, coming.
+83149	I gotta figure out how to get his freakin' car out of here.
+83150	I'll never hear the end of it if we bring these cops in there.
+83151	Okay. Who's Vicki?
+83152	~sl:5.5:1.0~Oh, shit!
+83153	Alright, let me just call him real quick.
+83154	~sl:1.06~Agh! What the fuck?
+83155	Hi Jordy! What you need, baby?
+83156	So, where did you get this car? It's nice.
+83157	Cut it out, before they start shooting back.
+83158	~tone~[laughs] ~tone~I'm sure you do.
+83159	Wait here, okay? Just gonna check up on him.
+83160	~sl:0:1.54~Turn there, that's the car wash.~sl:0.49~This time, I'm like ninety-five percent sure he'll be inside.
+83161	Where the hell did I put 'em? Oh!
+83162	Ugh! He's on the move again.
+83163	She's gonna take you home.
+83164	~sl:0:1.06~Like I got shot.
+83165	~sl:0:1.18~Help me...~sl:0:1.55~~tone~ [groans] ~tone~~sl:0:3.93~Jeez, God forbid a girl squeeze in a quick hustle.~sl:0.67:2~As a former "fuckin' junkie,"~sl:0.04~I don't keep that shit in my place anymore, okay?
+83166	~sl:0:3.1~Yeah, that's cause Vicki knows what's up!~sl:0.57~If you're lookin' for pills, then Gellhorn's fuckin' candy land.
+83167	~sl:0:1.53~Oh, yeah, yeah.~tone~ [coughs] ~tone~~sl:0:2.19~Right, so, just make a left to get out of here,~sl:0:2.75~and then another left to head into town.~sl:0.34~We're gonna go see my friend Dunk.
+83168	~sl:0:2.25~They have a bunch of stash houses around here.~sl:0.23~So yeah, wouldn't ring any doorbells if I was you.
+83169	~sl:0:2.35~Yup, just go ahead, just put it in drive. Nothin' fancy.~sl:0.11~Just like any other car.
+83170	Nah, figured I'd just let him sleep.
+83171	Ew, ew, ew, ew, ew, ew, ew...
+83172	Uh, I try not to in public.
+83173	Eight! Eight!
+83174	Let's hang back until these cops are gone.
+83175	Wait, what the fuck happened to my car?
+83176	Deep.
+83177	Oh, jeez. Go ice your balls, Frankie.
+83178	Lemme guess, left the cash in your room?
+83179	Lucia, beautiful.
+83180	Pretty sure the cops are here, too! I gotta try and lose 'em!
+83181	I was hoping we didn't have to come this way.
+83182	~sl:1.61:3.85~Jeez. God forbid a girl squeeze in a quick hustle.~sl:0.83~As a former "fuckin' junkie," I don't keep that shit in my place anymore, okay?
+83183	~sl:0:1.06~See that pawn shop?~sl:0.42~That's where I go whenever I pull a watch or something at Delights.
+83184	Aw, c'mon sweetheart. How do I get you on my stage?
+83185	It's bad enough I'm here when I don't have to be. C'mon.
+83186	Wh-what did I do? I didn't do anything!
+83187	I think it's biting me, Frankie!
+83188	This is it. Just get on the other side of this warehouse so we can drive in.
+83189	Uh... you do know how to drive, right?
+83190	Hey, girl. Long time no see.
+83191	There's gotta be one we can borrow....
+83192	Thanks again!
+83193	Hey, hey, hey, hey. Relax. Vicki, look at this, see?
+83194	Yeah, yeah, I know the place.
+83195	And... five, six, seven, eight.
+83196	To make a couple of deals.
+83197	God... Well, that is a shame, huh.
+83198	God, fucking great.
+83199	We ready to go?
+83200	You tell him the good news?
+83201	Okay. Do you know where?
+83202	~sl:0:2.31~They have a bunch of stash houses around here.~sl:0.21~So yeah, wouldn't ring any doorbells if I was you.
+83203	I got it in the office, Vick, come on.
+83204	Yeah, let's not pull up to a drug dealer with the police.
+83205	Hey. How you feeling?
+83206	And to thank her, you're gonna find her some pills.
+83207	He is a real doctor, with real pills.
+83208	Why? Because of the pill gang?
+83209	You dance, Lucia?
+83210	Tough cookie, huh?
+83211	~sl:0:2.07~But, the good news is,~sl:0.04~you don't gotta worry about any of that with me!
+83212	Cool. Well, thanks again.
+83213	~sl:0:2.66~Plus they kill folks the old-fashioned way, too~sl:0.14~You know, shootin' and stabbin' and such. They love that.
+83214	Trust me, we'd hear him if he was in there.
+83215	How did you end up at an interstate motel without a car?
+83216	Here. Let me show you.
+83217	No, no, that's us we're-
+83218	You could just park up front.
+83219	Lucia. Vicki's neighbor, remember?
+83220	Five, six, seven, eight...
+83221	And then, uh!
+83222	What? I thought we were done.
+83223	~sl:0:1.55~It is my business.~sl:0.09~That's... my boyfriend you're fucking with!
+83224	Who do you think you are, Big Shot?
+83225	Come on, you know how doors work, you're smart.
+83226	You need a ride back to the motel in the meantime?
+83227	~sl:0:1.51~And then pay your dumb-ass fee,~sl:0.08:1.33~and you know what I'm gonna do with the rest?~sl:0.45:3.45~I'm gonna hire a lawyer, and have this place shut down.
+83228	Over by the stage.
+83229	Oh cool, I got this.
+83230	Relax, it's right off the main strip! ~rp~Whole thing'll take five minutes tops, okay? ~rp~No big deal.
+83231	Sure, yup, trash my car. No big deal.
+83232	Sure, hop in.
+83233	Okay! Jeez...
+83234	Unless, of course, you want to get shot in the face.
+83235	~sl:0:2.48~I'm taking Jordy for good. I'm sure you noticed,~sl:0~but the motel isn't exactly the most child-friendly environment.
+83236	Come on, I'm sure he's fine.
+83237	Oh, cool. ~rp~Makes sense. ~rp~No follow up questions here.
+83238	What, Vicki, what's up?
+83239	Oh, phew. I was about to go back inside.
+83240	Okay, now I'm confused.
+83241	Wait, Dunk!
+83242	Yep, Kolt & Associates.
+83243	Hm, always wanted to go to one of those.
+83244	But, hey-
+83245	Yeah, so my car? What are we doing about that?
+83246	~sl:0:1.65~Hey, so just for a heads up?~sl:0.09~Meeting Frankie's kinda... a shock to the system.
+83247	~sl:0:2.95~I could teach you some real simple choreography if you want.~sl:0.03~Nothin' fancy... They just wanna look at ya.
+83248	Who?~n~~m~Bill with the pill!
+83249	He's at the old car wash, Vick! Right off the 404!
+83250	~sl:0:2.16~Look, I'm not some fuckin' junkie looking for a fix.~sl:0.08:1.42~My boyfriend's actually hurt.~sl:0.24~He needs more than that over-counter bullshit you fucking gave me!
+83251	~sl:0.73:3.7~So, we gotta take a little ride downtown. What do you say?~sl:0.15:1.52~But can you drive? 'Cause I'm a little...
+83252	~sl:0:3.18~Okay, look. ~rp~Maybe it's the weed...~lr:0.24:2.74~but I'm seeing, like, this image...~lr:0.41:2.57~It's of me and you being a team or somethin',~sl:0:3.47~and I'm just feeling really strong about that.~sl:0:1.64~I think we should go with it.
+83253	Oh, no way... you came back.
+83254	Don't have a car right now. Long story.
+83255	Oh, yeah, he's totally gonna hook you up after he sees this.
+83256	~sl:0:3.28~Thank you for getting me outta there!~sl:0.75~Those dogs, they were scary as shit, man!
+83257	You take the hand...
+83258	~sl:0:2.02~I mean, they nerf the pills!~sl:0.23~They mix 'em with all sorts of sketchy shit,
+83259	You learned your fuckin' lesson yet? You sorry?
+83260	You good? Got the mirrors right and everything, yeah?
+83261	Alright, well, be careful.
+83262	Cool... should be quiet enough to go find Dunk.
+83263	~sl:2.1:2.23~Nope. Just a lot of fuckin' yelling.
+83264	Poor guy...
+83265	Where's Frankie?
+83266	~sl:0:1.55~I don't know.~sl:0.36~Come on over, if you're comin' in peace!
+83267	~sl:0:2.34~Oh, that's my good little soldier!~sl:1:2.03~Okay, let's take it back from the intro!
+83268	Oh, I'll beat your fuckin' ass, that's what.
+83269	~sl:0:2.13~Okay, I'm ready to go home now!~sl:0.16~So let's, uh, y'know... do that.
+83270	What? You need a tampon too?
+83271	~sl:0:1.47~Gotta be patient in there, though.~sl:0.11~The gems only find you if you're willing to dig for 'em.
+83272	~sl:0:1.68~Hey. I'll make this quick.~sl:0.42~I heard you're the one to see about some pain meds?
+83273	Once I have enough money to get my own place,
+83274	So stupid it hurts.
+83275	Yeah, you're really fannin' the flames aren't you, Frankie?
+83276	Don't shoot at him, he's already freaking out!
+83277	Watch your boyfriend writhe in pain, I guess.
+83278	~tone~[laughs] ~tone~I'm Frankie Delight.
+83279	Oh, would you look at that? It's fucked.
+83280	Uh, hello, what about my car?
+83281	Don't show the cops my trailer, please!
+83282	~sl:0:1.11~Wait a minute...~sl:0.45~Are you still taking me home?
+83283	Here, let me show you. You take the frickin' rabbit,
+83284	Really? You're shooting at them?
+83285	Oh, shit! Go get 'em, boy! Go!
+83286	Let's try this again. Dunk? Where are you?
+83287	You're paying that parking ticket.
+83288	I'm staying at the motel, in Room Six?
+83289	Okay, we're good. Let's go drop in on these fools.
+83290	Oh, put that away, they're fine.
+83291	~sl:0:1.62~Okay, okay, okay.~sl:0.58~I think he got the point anyway... Let's go.
+83292	~sl:0:1.89~We got my check, let's go see Dunk.~sl:0.31~His trailer's just right around the corner on Tanglewood.
+83293	This seems like a bit much, but hey, that's just me.
+83294	And a big mouth.
+83295	That's right, girl. You don't need 'em!
+83296	"Pearl House."
+83297	~sl:0:3.04~I'm supposed to just know that? Help me up.~sl:0.31~C'mon, please, just help me up.
+83298	How 'bout you go take those in the privacy of your nice, shitty room?
+83299	Wait, what do you mean?
+83300	Let's turn right, onto this ramp.
+83301	We could probably head over there now.
+83302	I just gotta make an appointment.~tone~ [laughs] ~tone~
+83303	You think we're friends now?
+83304	He must be inside. C'mon, let's go around front.
+83305	Startin' to think you might be higher than me...
+83306	Well, great talkin' to you, Fred... always stimulating.
+83307	You dance, Lucia?~n~~m~Uh...
+83308	~sl:0:1.29~They just wanna sell cheap,~sl:0.02~they don't care if they kill all their customers.
+83309	Ooh. Uh.
+83310	Mm-mm... You sure you don't dance?
+83311	We just need to scoot by Delights and grab my paycheck.
+83312	There a reason you're still in my bathroom?
+83313	~sl:0:1.4~Oh, jeez.~sl:0.4~Sorry officer, but I'm fresh out.
+83314	Chill, chill, I give up!
+83315	~sl:0:1.5~Woof. Been there, sister.~sl:0.57~There's a pretty good thrift store on the other end of the strip.
+83316	Aren't you with her?
+83317	~sl:0:2.3~Don't get all jumpy, okay? It's fine.~sl:0.34:1.66~He's probably just out with his friends,~sl:0.07~A.K.A. the stupidest people on the Earth.
+83318	Almost. She's taking me into town to find real pain meds.
+83319	You want 'em or not?
+83320	Oh, oh. There we go.
+83321	Hey, we still goin' into town?
+83322	'Scuse me, Miss... Vicki's neighbor? I don't live here.
+83323	I'm still good for it, I swear.
+83324	You're a magician, remember? You gotta pull it out!
+83325	Ooh... who is this?
+83326	~sl:0:3.21~Can I interest anyone in Scampi Night over at Delights?~sl:0.19:3.11~Everybody gets a free shrimp scampi with every lap dance.~sl:0.66~The cover's on me!
+83327	'Kay, bye. Have fun.
+83328	Actual junkie. Totally useless.
+83329	~sl:0:3.6~Phew! I'm glad that's over.~sl:0.08~Uh, hey. Wha- what was your name again?
+83330	That sounds great!
+83331	Ay, watch it!
+83332	Is this revenge, or something? Because I thought we were past that.
+83333	Just pull up to that warehouse.
+83334	~sl:0:2.52~Look, I know this is weird, okay?~sl:0.1~Can you just open the door? I wanna ask you something.
+83335	You wanna keep having this conversation? Then get in here.
+83336	Ooh! There's his car!
+83337	Uh-huh...~n~~m~Oh!
+83338	Our neighbor. She lives in Room Ten.
+83339	Actually, know what? Forget I even asked.
+83340	Uh, when are we... er... what about my trailer?
+83341	Let's get over there before they wander off. We're dealing with very short attention spans here.
+83342	~sl:0:1.96~Hey, that's not what we heard.~sl:0.12~We heard you been running your fucking mouth!
+83343	Eight!
+83344	And... you passed it.
+83345	You hear what I said?
+83346	Now, why would you shoot at them?
+83347	Phew, they're gone. Now we can go to the boatyard.
+83348	Hey there, Vicki!
+83349	Dunk is here, let's just do this!
+83350	Wait, come on.
+83351	Stay strong, man!~n~~m~Thanks, bud!
+83352	Yeah, well, he'd get a kick out of you.
+83353	You were freaking out about a few Zombix. Their pills are cut with some shady-ass shit.
+83354	You'll see. Gonna wish we stayed in the car.
+83355	Okay, are you like, into me or something?
+83356	Nothin' fancy, it's just the ones I got on are getting pretty grungy.
+83357	Yep. It's where all the bouncers get their guns, too.
+83358	~sl:0:0.89~Oh, fuck.~sl:0.17~We can't just roll up on them with cops.
+83359	~sl:0:2.82~I love a good stakeout as much as the next girl, but...~sl:0.27~let's do this some other time, huh?
+83360	Or what, cholo?
+83361	Seriously, we can pull right up to 'em.
+83362	~sl:0:3.6~Might not be the brightest bulbs, but they're definitely scary.~sl:0.1~So we should be really careful.
+83363	Ay, y'all good?
+83364	Probably.
+83365	We'll be right there. Play dead or something.
+83366	Well, come get 'em.
+83367	~sl:0:2.71~Eh, Hank's Waffles only hits in two scenarios.~sl:0.04~Blacked out at three AM, or hungover at three PM.
+83368	I actually got a trim there the other day.
+83369	~sl:0:3.58~You guys are technically "independent contractors".~sl:0.17~We talked about this like, a dozen times, Vicki. Come on.
+83370	'Sup, you forget your warrant?
+83371	Yeah, whatever, Martin.
+83372	~sl:0:3.32~Like, they couldn't possibly still be out there, and then, boom!~sl:0~Frankie's there.
+83373	Uh, fly high, little bird. The rest of the journey is yours.
+83374	I'm tellin' you, he's gotta be back there!
+83375	Yeah, you wanna beer?
+83376	You mean Jason? Complicated, but yeah... What about yours?
+83377	Well, thanks for nothin', Dunk. Bye.
+83378	Bitch, do I look like a cop to you?
+83379	I just cleaned up, too. So, y'know, uh, lucky you.
+83380	~sl:0:3.42~No, like, I think she got these from a 24/7. Look.
+83381	Alright, we need to get goin'.
+83382	She went over there.
+83383	Well, good luck!
+83384	Oh, c'mon. How scary could they be?
+83385	I'll get your truck, Dunk. Just gotta take care of this.
+83386	~sl:0:1~Thanks.~sl:0.17:2.94~Listen, I don't have the money right now, but...~sl:0.12~I'll get you back for this.
+83387	Slowin' me down, chica. Let's go.
+83388	Hey... you know where I can get some new clothes?
+83389	Oh, shit! Go get 'em, boy!
+83390	Good Lord, sister, make up your mind.
+83391	Nothin' to see in here, except things you don't wanna see.
+83392	Well, they usually hang out at this warehouse at the old boatyard.
+83393	Yeah, I went there the other day. Kind of a dump.
+83394	There's gotta be one we can borrow...
+83395	You know what, Frankie?
+83396	Oh, welcome back.
+83397	Take it easy, let's just get closer.
+83398	We can't show up with the cops, that's his nightmare.
+83399	Whoa! Hey! Chill!
+83400	Oh, come on. They're not that scary.
+83401	Oh I know you do, Spartan. Can't wait to hear all about it.
+83402	~sl:0:3~Ah... I just crashed into the shooting range.~sl:0.05~They got me surrounded, Vick! Save yourself!
+83403	I didn't sign up for a gunfight, bitch.
+83404	Lot of beards, right?
+83405	C'mon! Get 'em away, get 'em away!
+83406	You sure you need more drugs? Get in, dummy.
+83407	I don't wanna walk.
+83408	That's how it's done, uh!
+83409	Hey. Here.
+83410	So, uh...
+83411	Hey, Vicki.
+83412	S'up, fuckos?
+83413	No. Any good?
+83414	Just gimme some time, I'll hook you up.
+83415	~sl:0:0.94~Very funny.
+83416	Alright, so... Circling back... Is your non-junkie definitely injured boyfriend your baby daddy?
+83417	Okay, then. Guess not.
+83418	Let's go girl. Vamanos.
+83419	C'mon stud, you got this. Just a little more.
+83420	You're not coming?
+83421	Stop fuckin' lying! We know it was you, Dunk!
+83422	I know how to get there, Dunk. Thank you.
+83423	Hey. I thought you were in a rush?

@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0245 | 350 dong | id 285011-285361
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0245_ban_dich.tsv
+# --- nhom 0xaae9005d191c0219 ---
+285011	Seriously. Just leave, bruh.
+285012	Sorry no pics, no pics.
+285013	Don't! I'm armed too, okay?
+285014	Leave me alone! Please, bruh!
+285015	Come back here! That's my rental!
+285016	What? Fit check?
+285017	Bruh, please just leave, okay? Like, please.
+285018	A'ight, asshole, whatever.
+285019	Yo, let's head out and make moves.
+285020	I'm out. Cops are on their way anyway!
+285021	Please! Bruh! Don't!
+285022	C'mon, cut it out.
+285023	Seriously! Get off of me!
+285024	Naw. Not today.
+285025	Fuck off, bro...
+285026	You're back? Oh come on!
+285027	Fuck it, let's go.
+285028	Ay, go get a towel!
+285029	Wait. Huh?
+# --- nhom 0x0ae1da2ab350c222 ---
+285030	Place the package in front of the ~o~door~s~
+285031	I'd Read It
+285032	You killed a book club member.
+285033	Open the ~o~essentials kit~s~
+285034	Leave Andy's house
+285035	Essentials Kit
+285036	Place the package on the ~o~table~s~
+285037	Bailey died.
+285038	Ring
+# --- nhom 0xf6fb2c468ad52242 ---
+285039	~BLIP_STYLE_LOCK~ Requirement
+285040	~BLIP_ACTIVITY_MEDAL_BLANK|COLOR_TEXT_DARK_EMPHASIS_LOW~
+285041	Racers
+285042	Accepted ~1~
+285043	3rd
+285044	My Vehicle
+285045	Start Race (~1$~)
+285046	Bike
+285047	Rentals Only
+285048	2nd
+285049	1st
+285050	You must rent a vehicle to participate.
+285051	The racers were spooked by the cops. Don't lead cops to the race meetup locations.
+285052	Talk to the organizer ~1b~ to enter a race.
+285053	You can borrow this vehicle from the organizer ~1b~ for a fee to participate in a race.
+285054	Rental
+285055	Rent & Start Race (~1$~)
+285056	This vehicle can be rented from the organizer ~1b~ for a fee to participate in a race.
+285057	Rejected ~1~
+285058	Vehicle (~1~/~2~)
+285059	Rank
+285060	Vehicle (~1~)
+285061	Talk to the organizer ~1b~ to join another race.
+285062	Rating
+285063	Select vehicle
+285065	Owned
+285066	Max Payout
+285067	Laps
+285068	To use your own vehicle, it needs to have a rating of ~1~ - ~2~ ~3b~
+285069	To use your own vehicle, it needs to be ~1~ and have a rating of ~2~ - ~3~ ~4b~
+# --- nhom 0xfa32b2dc1b0914af ---
+285070	What's in your ears? Get out!
+285071	Can't get canned again, c'mon.
+285072	You wanna go again, huh?
+285073	Damn, fine! Uncle! Uncle!
+285074	Nah... I got shit to do.
+285075	Aww you ain't no fun.
+285076	Oh okay then! O-fucking-kay then!
+285077	I will fuck you up so hard if you don't stop!
+285078	You gonna hit me or what?
+285079	Sorry couldn't hear you over the fuckin' engine, man!
+285080	Nah, not doin' this.
+285081	Bet you ain't never even fired that thing.
+285082	Hmph... okay...
+285083	Aww you can't even talk!
+285084	Out the car. Unless you're too chicken dick to talk.
+285085	Oh, you wanna deal with security?
+285086	Shit stick...
+285087	Don't touch my meat!
+285088	Nah, nah, nah, nah, nah, none of that!
+285089	'Ey. Wanna have a word with you.
+285090	One more round?
+285091	The fuck you doin' here, pretty boy?
+285092	I told you to go, so go!
+285093	Nah, shut your bitch mouth up.
+285094	The fuck you doing right now?
+285095	What I do? That was me bein' normal.
+285096	You fucking tweaking? Drive better!
+285097	~sl:0:1.13~Wait, wait!~sl:0.95:2.35~Sorry for whatever the fuck I did to you...~sl:0.51:1.87~I actually think you're alright!~sl:0.6:1.53~We should go fishing, or...~sl:0.65~sunning our nuts together...
+285098	Ah fuck, man, well that's fucking broke!
+285099	Lemme! Lemme!
+285100	Yeah! Walk your ass out of here and then in front of a truck!
+285101	Leave us the fuck alone! Shit!
+285102	Yeah, uh huh, we gotta go.
+285103	Next time, I call the cops! Yeah! Yeah huh!
+285104	Yeah, fuck yourself!
+285105	Say that shit one more time.
+285106	Run the fuck home, little shit!
+285107	Fuck you waitin' for? Just grow a set of balls and do it!
+285108	~sl:0:1.13~Is that what you want, huh?~sl:0:2.23~For me to go up and kill myself?~sl:0.11:1.47~Fuck you, I'm never doing that.~sl:0:3.4~I'm gonna live forever, or die drowning in sauce.~sl:0.07~Fuck you!
+285109	Shut the fuck up! Damn!
+285110	'Ey! Eat my ass hairs!
+285111	Motherfucking... Fucking... Mph...
+285112	You park like a you drive with your ass!
+285113	Show 'em your dick!
+285114	Don't think I know you?
+285115	Fuck's wrong with you, kid? You got head problems?
+285116	Nah, I ain't fuckin' staying here!
+285117	We ain't as friendly as we look, kid. Be real careful 'bout what you say next.
+285118	If you're gonna drive drunk, do it better!
+285119	How do I turn that fucking thing off?
+285120	You all wanna take some bets? I got fifty on myself!
+285121	We ain't takin' any more of this shit.
+285122	Tch... Don't give a shit.
+285123	You pretty females are always psycho. Go get your face run over and start actin' normal and then we'll talk.
+285124	Shut the fuck up! Gah...
+285125	Whatever, man. Whatever!
+285126	You better be blind or something!
+285127	I remember faces, man! Fuck yours!
+285128	What kinda weird-ass drugs you on, fuckhead?
+285129	Yeah hey!
+285130	Nah... Get! Get out!
+285131	The fuck you think you are? You think you own me?
+285132	Fuck it, if you gotta kill me for livin' free and sunnin' my nuts then do it...
+285133	Fuck it. I ain't givin' you what you probably want.
+285134	What the fuck man? I need that to drunk drive!
+285135	I just got her waxed! Shit!
+285136	Oh, so you're a bitch? You're just a big wet bitch?
+285137	Fuckin' stupid fuckin' dickshits.
+285138	I hope the cops make your neck all flat.
+285139	Mmhmm... Thanks.
+285140	Hey, you don't wanna follow me, I might be going to sunbathe my nut sack. You wanna risk seein' that?
+285141	'Ey send the cops, we got someone nosin' around here.
+285142	Nah, you ain't payin' me.
+285143	Go pretty up, girlie. I got this.
+285144	Uh... Yeah?
+285145	Ooh, get closer kid, see what I do.
+285146	Not doing none of this shit!
+285147	Don't be a bitchy loser. C'mon.
+285148	Come on, they look easy!
+285149	The fuck d'you know?
+285150	Nah you get the fuck back!
+285151	Hey uh, thanks, I guess.
+285152	You a pussy or do you just smell like one?
+285153	Fuck! Get!
+285154	Why the fuck we still here?
+285155	Mmhmm, bet I taught you a thing or two, huh?
+285156	Nah, you're done.
+285157	Ugh, I can't deal with you females. Too much yakkin'.
+285158	So hit me already!
+285159	Move! Shit! Move!
+285160	I got this, man. Work on turnin' that pussy of yours inside out.
+285161	Say somethin' that means somethin', pussy!
+285162	Mph, now the cops are gonna fuck up both of our days.
+285163	Eh, I heard worse. Get back to the balls, man.
+285164	You got a problem here?
+285165	We all gotta drive, man!
+285166	C'mon, do it, you skinny bitch.
+285167	Dropped that!
+285168	Whatever, shit. That counts on my winnin' streak.
+285169	I mean... Yeah!
+285170	Another bitch.
+285171	~sl:0:1.76~Where the fuck are the sauces?~sl:0:3.37~Hey! Hey! Look at me! Where are the fucking sauces?~sl:0:2.67~I ordered hot sauce, and regular sauce!~sl:0:2.64~And in the bottom of the bag, guess what? No sauce!~sl:0~Just napkins! Napkins and grease, and fuckin' lies...
+285172	Someone oughta take a dump in your mouth and make you chew.
+285173	Don't take it! I do weird stuff in there!
+285174	Get outta my fuckin' face.
+285175	Why you in the road for?
+285176	Ain't gonna say that shit with a mouth full of mud.
+285177	Alright, go grab a cue.
+285178	Money in my pocket.
+285179	Off! Back off!
+285180	Oh, you bitch! You fucking bitch!
+285181	What, you afraid I'll whoop ya?
+285182	Get the fuck outta my parkin' place.
+285183	Real nice. Bet that hauls some ass. Now just gotta find some ass!
+285184	Look at you two... bet you both eat ass... that's beautiful...
+285185	You totaled my baby!
+285186	You gonna make me call the cops?
+285187	I'm pretty sure I'm allowed to run you over!
+285188	You're bein' a fuckin' moron, man, don't.
+285189	Get outta my face, man.
+285190	Look me in the eye, kid!
+285191	Nah... not this...
+285192	Won't be so lucky next time.
+285193	Stop that weird shit.
+285194	Hey, cut the silly shit out and get down!
+285195	Nah, no more of that.
+285196	Alright, I'll bite.
+285197	You're doin' it all wrong! Lemme!
+285198	I don't trust nobody if I can't see their nips!
+285199	Shit all good here?
+285200	You're the biggest pussy I ever seen. And I seen some big ones.
+285201	Again? Whatever man, sure.
+285202	Not my problem...
+285203	Knew you'd lose. Heh.
+285204	Dog dick!
+285205	Just a job, man, I don't give a shit.
+285206	Man, we doing this shit again?
+285207	Get out! I wanna kick your ass!
+285208	Calm your crazy ass down, lady, pop a pill or something!
+285209	'Ey! Security! Somebody!
+285210	I'll break them fucking fingers, hands off!
+285211	Fuck, hey! You ain't licensed for that shit!
+285212	Hey! The fuck was that?
+285213	Yeah, that's what you get.
+285214	Hmph. Good luck.
+285215	Mmhm. Gonna need a cue first.
+285216	Yeah, nah, I don't wanna.
+285217	I'm chargin' you for parts, bitch!
+285218	Goin' good?
+285219	Yuh huh, right there.
+285220	Oh God's fucking dick, man. You?
+285221	Your shit ain't shit. Your shit is ass. And your ass ain't shit either.
+285222	Maybe try another bar...
+285223	I ain't goin' nowhere so...
+285224	Now get out!
+285225	Yeah you ain't got shit on me. Next time, I'll eat your ass. Buffet style.
+285226	Yeah that way! There!
+285227	Yeah, the cops here kill people, man. Good luck.
+285228	That's a bitch-ass move!
+285229	Huh? The fuck's that?
+285230	Ooh! Don't look like you can afford that!
+285231	Get the hell out here, man! C'mon!
+285232	Hey! Go suck nuts 'til they shine!
+285233	Nah... I'm just'... just' getting' fuckin' started...
+285234	I'mma make you leave if you don't!
+285235	Your ass is lucky I got sauce at home! Got a whole drawer full of sauce. Loose sauce! Sauce drawer!
+285236	Busy, dumbass.
+285237	Looks at this little shit. I bet they eat ass for a living.
+285238	'Ey now! Give it a rest!
+285239	C'mon, get the fuck out! On your feet!
+285240	This fuckin' piss sipper...
+285241	Hey! Hey! Don't ignore me! That'll just piss me off more!
+285242	Lookin' to play?
+285243	Got somethin' to say, fucker?
+285244	Aw, he's kinda cute!
+285245	Yeah-huh.
+285246	You think I can't beat your ass?
+285247	You ain't my fuckin' boss.
+285248	Uh... yeah hey.
+285249	Fuck the hell right off!
+285250	You listen! You listen now!
+285251	Aww c'mon... Don't make me beg.
+285252	Dunno. Normal shit.
+285253	Fuck's goin' on today?
+285254	What wiggled up your ass?
+285255	Drown in shit, fucker!
+285256	Get outta here! Fuck off!
+285257	Shithouse!
+285258	Get outta there, ya pussy!
+285259	We all got junk, man.
+285260	Do it, pussy.
+285261	Shut the fuck up, this is all my strategy.
+285262	The fuck you hanging around for?
+285263	Ha! That's what you get!
+285264	Let us through, damn.
+285265	Fuck waiting, c'mon!
+285266	Man, your ass couldn't handle my ass.
+285267	Fuck you lookin' at me for? I got my clothes on don't I?
+285268	Shut the fuck up and say something!
+285269	Don't get paid enough to judge...
+285270	Nuh uh. Nah. Go! Go!
+285271	Hey, turn this motherfucker's asshole inside out for me?
+285272	'Ey, don' do that shit...
+285273	Yeah, alright, I got nowhere to be.
+285274	Oh you little shit!
+285275	Alright, I was done too.
+285276	Yeah, that's right. Keep that mouth shut or I'll come back and put some dog shit in it.
+285277	Why? Who's asking?
+285278	You got me last time, but I know your tricks now.
+285279	C'mon, bitch. What you waiting for?
+285280	Calm the fuck down! Damn!
+285281	Tch... mmhmm...
+285282	Shut up! Shut up! I don't give a shit!
+285283	Pff. Jackass.
+285284	Fuckin'... 'ey!
+285285	Can't stop!
+285286	Don't try that shit on me, man. I'll go to work on your ass.
+285287	Watch your shit...
+285288	You ain't as funny as you look.
+285289	What the fuck? That's mine!
+285290	Leave us alone, man.
+285291	You fall out the back of a dump truck? We'll throw you back in.
+285292	Whoa hey, easy. Calm down. Jesus.
+285293	Man, fuck this shit...
+285294	Fuck you doin' now? Go eat some ass or something!
+285295	We don't fuck around with psycho bullshit here!
+285296	Uh oh... this looks bad.
+285297	Hey, junky dick, stop fuckin' around!
+285298	Sure, I wasn't doin' shit else.
+285299	You gonna run to the little girl's room next?
+285300	Nah, I'mma show you how we do it 'round here!
+285301	Oh you got big ol' balls.
+285302	Ah! Don't like that!
+285303	Fuck this! C'mon!
+285304	Man do that shit off the clock, c'mon!
+285305	Hey, shit, you got fucked up. You don't need help or some shit do you?
+285306	Your ass is lucky I sunned my nuts earlier and I'm in a forgiving mood.
+285307	What? Shit, why'd I gotta find a body?
+285308	Do I look like I'm cryin'? I'm not! Even if I do!
+285309	Whatever, man. Sooner I die, the better.
+285310	Get the fuck outta here, you can't ride!
+285311	You like pool?
+285312	You tryin' to die right now? Stop that shit!
+285313	That ain't for you, get out!
+285314	You keep following my ass, I'm gonna stomp yours.
+285315	I ain't talkin' to you!
+285316	Pfff... piss-ass...
+285317	You fuckin' want something?
+285318	Fuck this. You're lucky I don't wanna deal with pullin' my foot out your ass.
+285319	Get outta there! Don't work for free!
+285320	I don't like fuckin' talking! Talkin' is stupid!
+285321	Okay... see ya!
+285322	Hey! I ain't no ass!
+285323	Nah, I'm going, man. I'm gone!
+285324	Can't go in there!
+285325	You got ass breath, move your ass face back!
+285326	Let's... uh... not be here.
+285327	You can start.
+285328	Oh you're running now? You even run like a bitch!
+285329	Officer, y'all're gonna wanna come down here.
+285330	Ooh you got out-of-towner money, huh?
+285331	Whoa! Hey! Hey!
+285332	Don't do that shit here, c'mon.
+285333	Mph. Not doing this shit.
+285334	Okay! I'm steppin' in!
+285335	Back for another in five...
+285336	Fuck?
+285337	You gonna be a show-off, show the fuck off!
+285338	Keepin' me waiting!
+285339	You couldn't even handle half of my ass!
+285340	Ugh, fine, shit!
+285341	Heh, yup.
+285342	You fix her up yourself?
+285343	'Ey! Can't do that!
+285344	Yeah, that's right! Go suck some wet ass!
+285345	You sure you know how to use that thing?
+285346	Oh uh... okay...
+285347	What, you gonna throw them? Get a cue.
+285348	Touch me again. Try that shit.
+285349	Do it! Do it, then! Do it!
+285350	Pretty lady like you... You could kill me and I'd like it...
+285351	The fuck you tryin? What? What? Don't you fuckin' look at me.
+285352	Aw, you pussy now?
+285353	Fuck this. I don't owe you shit!
+285354	~sl:0:2.64~And here you are, under-saucing my ass.~sl:0:3.57~How the fuck is my ass supposed to eat without sauce?~sl:0:4.18~Without sauce, there's no point. There's no fucking point to anything!~sl:0:2.13~If there was no more sauce on this earth,~sl:0~I'd kill myself, I would!
+285355	You're gonna die on the concrete!
+285356	I don't think we know you, and I wanna keep it that way. What you want?
+285357	I'm fuckin' waiting!
+285358	Ain't gonna happen.
+285359	Fuck it, I ain't gotta teach you how to act. I ain't your momma or your daddy.
+285360	Give a guy a warning! Shit, fuck this!
+285361	I don't like you...

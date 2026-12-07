@@ -1,0 +1,298 @@
+# GTA6 VIET HOA | phan story_p0333 | 291 dong | id 108190-108480
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 291 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0333_ban_dich.tsv
+# --- nhom 0x6cfc731ed83c0209 ---
+108190	Oh my Lord, I got a home!
+108191	I gotta scratch!
+108192	to let you borrow against future wins.
+108193	And more, and more, and more, and more, and more, and more...
+108194	When life is a lottery, you gotta scratch!
+# --- nhom 0x33259d13d69503cb ---
+108195	Let's just act like we're browsing.
+108196	I mean, we could just go through the window.
+108197	Man... This place smells like easy credit...
+108198	Lu, that's the showroom Randy was talking about. We should check for the car.
+108199	If they have a Banshee, we'll see it.
+108200	We could just drive through the window.
+108201	Hey, that's the showroom Randy told us about. We should check it out.
+108202	Shit, we could just drive through the glass.
+108203	We'll just act like we're browsing.
+108204	We could just go through the glass...
+108205	Banshee should be easy to spot.
+108206	That's the Banshee, Jay.
+108207	There's the Banshee, Lu.
+# --- nhom 0x524597f8dc9a562e ---
+108208	Gimme the roses. That good?
+108209	How long was she inside for anyways?
+108210	~sl:0:1.06~You deliver, right?~sl:0.48~I'm in the green stilt house, by the water off Peach Palm Drive.
+108211	Hey, look who's back. Hey, Romeo, you ready to get serious?
+108212	I got you. Those are on their way to you as we speak.
+108213	Oh, Romeo's not playing around! Wise move.
+108214	So what's next, a bottle of wine, a little weed, pack of jimmies?
+108215	Hell yeah, we deliver. Where you want it?
+108216	Any female will tell you, when it comes to flowers, more is more, bigger is better, trust me.
+108217	You deliver, right?
+108218	Okay, Romeo, I'll be right here.
+108219	You want flowers, I got flowers over here! Look at 'em... beautiful.
+108220	Sure, we deliver. Where you want it?
+108221	Don't leave it 'til after she gets out.
+108222	Good choice, trust me. You're gonna thank me later.
+108223	Green stilt house. By the water, off Peach Palm drive.
+108224	Green stilt house by the water, off Peach Palm drive.
+108225	~sl:0:1.94~You got a girlfriend, you got a boyfriend,~sl:0:2.52~shit, maybe your boyfriend's got a girlfriend,~sl:0~flowers don't judge! All love, baby.
+108226	A'ight, you know where I'm at.
+108227	I got you. Alright, Romeo, check you later. You be good, now.
+108228	Uh, I'll just take a big bunch.
+108229	You tryin' to turn that lay into your lady, get ya ass over here, buy some flowers! Quit playin'!
+108230	~sl:0:3.4~I dunno... if I was you, I wouldn't be cheaping out right now.~sl:0.16:1.79~I say go with the roses.~sl:0.07~Convict comes home to some roses, it's over, trust me.
+108231	~sl:0:2.43~Hey, big man, I know you're smelling these flowers.~sl:0.06~You need some flowers right now?
+108232	Dunno, maybe.
+108233	~sl:0:2.04~Yeah, I'm actually thinking about it.~sl:0.39~My girl's just about to get out of the joint, you know?
+108234	I gotta think about it, I'll be back.
+108235	Yeah alright, screw it, give me the roses.
+108236	~sl:0:3.84~I dunno... if I was you, I wouldn't be cheaping out right now.~sl:0.21~I say go with the roses. A girl sees roses, it's over, trust me.
+108237	Oh, hey there, you ready to treat that little convict of yours like a lady?
+108238	~sl:0:2.76~Okay, Romeo. You're tryin' to be smooth with it,~sl:0.04~treat her like a lady. I like that, you came to the right place.
+108239	You know, I'm good, man. You deliver, right?
+108240	Flowers! Don't be sleeping on these flowers, y'all!
+108241	I'mma think about it a little.
+108242	~sl:0:3.66~Hey, nice flowers. Thinking about getting something for my girl.~sl:0.08~She's just getting out of the joint.
+108243	You be good!
+108244	Uh, I'll be back.
+108245	Picked out what you're gonna wear yet? You're not wearin' that, right?
+108246	~sl:0:3.97~Okay, Romeo! You're tryin' to be smooth with it, treat her like a lady.~sl:0.04~I like that, you came to the right place! Feast your eyes, feast your eyes.
+108247	Yeah, I'll just take a small bunch.
+108248	Ooh, you in for a long night.
+108249	There you go. Look who came back, Romeo.
+108250	Nine months.
+# --- nhom 0x4d25086b9ee215d6 ---
+108251	Ready to check this place out?
+108252	Don't you wanna see the room?
+108253	~sl:0:2.01~Oh, please. You don't know nothing about bottles.~sl:0:3.67~Now, room service? I'll take that every day, all day.~sl:0.03:1.48~Thank you.
+108254	Your personal concierge.
+108255	Hey, looks like Valentina left us some champagne.
+108256	She might grunt less if she lost twenty pounds. Just saying.
+108257	Alright? Alright.
+108258	Yeah? You like it?
+108259	Can you tell us where the lobby bar is?
+108260	~sl:0:1.73~And you should check out the wardrobe.~sl:0.24~Valentina's left us some clothes. Expensive ones!
+108261	Alright. I guess it's ours now.
+108262	Just go ahead and check in at the front desk.
+108263	Okay, 701.
+108264	What is it? What's up?
+108265	Okay. Time to get to work.
+108266	~sl:1.18~Look. That picture, mm-hmm.
+108267	I'm very sorry about that. Let me bring you a new one.
+108268	~sl:0:2.94~Yeah. I don't know too much about that time.~sl:1.15:1.62~I know I haven't asked, it's just...~sl:0.66~You know, I don't really know where to begin.
+108269	Did you just look at my ass?
+108270	I've got your keys right here.
+108271	Oh, you fill that out nice.
+108272	~sl:1.22~I don't really wanna talk about it, if that's okay? Things are good, right now.
+108273	Go to the meeting, say I sent you,
+108274	This way, I think.
+108275	No, hey. We're going up.
+108276	~sl:0:2.1~Yo, BuckMe is blowing up.~sl:0.11~Looks like our first Sinfrontera payment is about ready to hit the account.
+108277	C'mon, I want the tour.
+108278	Oh, you put the bags out on the bed? Thank you.
+108279	Yeah. Not like we have that much.
+108280	Come here, come on.
+108281	Ah, of course. Welcome.
+108282	When we're rich,
+108283	C'mon, I wanna see this place.
+108284	Hmm. "Nice".
+108285	Oh, that's like a black card.
+108286	I'll have someone take care of your bags.
+108287	~sl:0:3.52~I know we still got all kinds of people trying to find us, kill us,~sl:0.01~but hey, we're geting big-ass pay checks and five-star hotel rooms.
+108288	Hey, we're going this way.
+108289	~sl:0:1.5~But you should check out the wardrobe.~sl:0:2.12~Valentina left us some clothes.~sl:0.03~Expensive ones.
+108290	Hey, Lu, c'mon, let's check it out.
+108291	Okay, let's check it out...
+108292	This is Santino.
+108293	I'm not dumpster diving with those chimps. Hold to the fucking moon. Am I right?
+108294	~sl:0.4~Can we?
+108295	~sl:0:1.19~Hey, you mind telling me~sl:0.49~what it was that made you try and hit that check cashing place that day?
+108296	C'mon, let's get you settled in.
+108297	~sl:0:1.37~So we have to move?
+108298	~tone~ [scoffs] ~tone~Yeah, right. What about our son, hmm?
+108299	Sweet. That's gonna last about two minutes on Ocean Beach.
+108300	You ready? I'm ready...
+108301	Hey. We'll explore later, c'mon.
+108302	~sl:0:0.64~I know.~sl:1.96~Me too.
+108303	Yeah, bags out on the bed.
+108304	Hm, no, I don't think it's down there...
+108305	~sl:0:3.23~“Yeah. It's cool.” Jeez.
+108306	Cheers, baby.
+108307	This more your style, huh?
+108308	Whatever you say, Mrs. Walker.
+108309	Come on, I'm dying to see this place.
+108310	Oh, that's business? Right.
+108311	~sl:0:0.61~Yeah, cool.~sl:0.6~I'll call Cal. Let him know he has a crash pad.
+108312	Hey.~n~~m~Hello there.
+108313	Lu, c'mon!
+108314	Hey, Jay, you listening?
+108315	Don't you want to see our room?
+108316	Yeah, don't worry. We look great.
+108317	Hey, sorry. Have you seen Valentina around?
+108318	Room 701.
+108319	~sl:0:1.9~These are not our clothes...~sl:0.38~I think Valentina hooked us up.
+108320	~sl:0.15:3.41~It's a great product. There's a high deposit limit,~sl:0:3.81~and the IRS needs exactly six international warrants~sl:0:1.98~if they want to check your transaction history.
+108321	And it even has its own bathroom.
+108322	Hey, we're meeting someone in the lobby bar. Know where they'd be?
+108323	Yo, BuckMe is blowing up. Looks like our first Sinfrontera payment hit the account.
+108324	Where you going? Where you going?
+108325	Nah. He's happy.
+108326	~sl:0:0.93~Second bedroom.~sl:0.67~I'll call Cal. Let him know he has a crash pad.
+108327	What, you're not even curious?
+108328	~sl:0:1~Oh...
+108329	You see champagne in there?
+108330	Yeah. I think I got all our shit packed.
+108331	I'm pretty sure this is the entrance...
+108332	~t~In Italian: Oh! I love this tune! Woo!
+108333	Ah, yes. Business.
+108334	I'm sure the hotel valet's gonna love it...
+108335	~sl:0:1.02~Mrs. Walker.
+108336	Uh, I'll check.
+108337	If they're staying at the hotel, you should ask at the desk.
+108338	Embarrassing!
+108339	The Y Hotel. That's not where we ended up with Mattia, is it?
+108340	Oh, pour it!
+108341	It's Leonida, babe. Everywhere's got bugs.
+108342	~sl:0:2.57~This is the room we have, right? 'Kay, look.~sl:0.2~Here's the bathroom and boom. Clawfoot tub.
+108343	~sl:0:3.07~Look, I'm really not trying to be a dick or anything.~sl:0.07~You guys are just openly disrespecting us at this point, you know?
+108344	You can leave your vehicle with me, sir.
+108345	This balcony goes all the way around!
+108346	So, this is the lobby, where's the lobby bar?
+108347	then flipping it when it doesn't print. Go figure.
+108348	C'mon, we're here, aren't we?
+108349	Lu, entrance is here!
+108350	if anyone can get you on a non-extradition island,
+108351	Santi! This is Mr. and Mrs. Walker,
+108352	~sl:1.71:1.64~Oh, shit.~sl:0.96~Yo, you gotta check out this balcony.
+108353	~sl:0:2.31~Oh, thank you, Mr. Walker.~tone~ [laughs] ~tone~
+108354	I thought you were like a banker?
+108355	~sl:0.67~Smells better than Boobie's apartment at least.
+108356	You wanna try out the new mattress?
+108357	I was supposed to go in his room if any of them tried to kill him.
+108358	Hey, I'm looking for 701?
+108359	You know, it's fancy because there's “art”.
+108360	You ready to get outta here?
+108361	Everyone's so rich here.
+108362	Wanna read the signs this time?
+108363	Oh, yeah?~n~~m~Yeah.
+108364	Three omelettes, a croissant, you know, a breakfast cinnamon bun.~n~~m~Yeah! Oh, yeah, good grief.
+108365	~sl:0:1.93~Oh, thank you, Mr. Walker.~tone~ [laughs] ~tone~
+108366	Yeah. What do you think?
+108367	~sl:0:2.97~You know, it's not exactly the Starlet Motel...~sl:0.48~Where are the cockroaches?
+108368	Ocean Beach, here we come.
+108369	Where you going? We're here.
+108370	~sl:0:4.24~Dumping 300k into a single strike expiry with a break-even~sl:0.04~well above where the stonk's trading at,
+108371	Don't you wanna do this?
+108372	I set you up with a few things to make you feel more at home.
+108373	I guess money doesn't buy class, huh?
+108374	You know, I'm gonna miss Marv.
+108375	~sl:0:3.26~If there's money involved, it's banking.~tone~ [laughs] ~tone~~sl:0~Speaking of which, I set you up with some new accounts.
+108376	Guess it's time to go.
+108377	I think I'm just gonna go to bed.
+108378	If you want a different bathtub, yes.
+108379	Yeah, I get it. Yeah, of course.
+108380	You know, I never thought we'd get this close to actually being rich.
+108381	He'll probably want something from you, but...
+108382	Well, then, c'mon.
+108383	~sl:0:0.86~Oh, yeah.~sl:0.68:0.95~Eh...~sl:0.7~Do we really want Tommy getting his milk bottles from room service?
+108384	Right, just don't forget where you came from.
+108385	~sl:0:1.94~Stupid...
+108386	Okay, let's see what this place is like.
+108387	I know it was hard. I wish I'd been there, I coulda done something.
+108388	You wanna press the button?
+108389	You gotta press the button.
+108390	~sl:0:2.02~Please. You don't know anything about bottles.~sl:0.02~And I'll take room service every day, all day.
+108391	~sl:0:3~Sir, I assure you that's not what we're trying to do.~sl:0.12~We just can't change some of the permanent fixtures in the room.
+108392	Oh, you had to, did you? Was it amazing?
+108393	We gotta go! Drive!
+108394	Uh, sweetie, that's something poor people say.
+108395	Wanna tell him we're leaving?
+108396	I want him back, Jay...
+108397	~sl:0:2.27~Actually, ma'am, I'm glad you mentioned that,~sl:0.06:3.89~because many of our guests actually requested the marble salt sauna bathtub~sl:0.02~in one of our routine surveys
+108398	Okay then, let's go.
+108399	You just leave it to me, 'kay?
+108400	Follow me, Mr. Walker.
+108401	Yeah. It's cool.
+108402	Yeah, not like we have that much.
+108403	I'll buy you all the shit you want, babe.
+108404	Oh shit, this is nice!
+108405	Do we look okay? Y'know, like, for the Y?
+108406	~sl:1.76:1.65~Ah, it was fine.~sl:0.59:3.06~Spent most of my time with my ear to the connecting door while a sheik or a~sl:0.04~prince or something entertained the local call girl population.
+108407	~sl:0:3.15~Yeah. You know, I don't know too much about that time.~sl:1.04~I hope you don't think that I haven't asked 'cause I don't care. I-
+108408	C'mon. I wanna go in.
+108409	You seriously complaining about this place?
+108410	Yeah, yeah. Later, bro.
+108411	Hmm, what a beautiful, lovely couple.
+108412	It's very... very green.
+108413	We can explore later, c'mon.
+108414	~sl:0.42~You know we gotta start saving for Tommy.
+108415	Someone said they'd meet us in the lobby bar. Where's that?
+108416	Ah, yes. Right down the other end.
+108417	I would love to see the price tags on those.
+108418	Fun neighbors, huh?
+108419	I am not gonna miss this fuckin' place.
+108420	Yeah, we will.
+108421	Yeah. That no-coiner and his fucking Becky portfolio can gamma-squeeze my nuts.
+108422	You good? Can we go?
+108423	Okay, you have no idea.
+108424	Not the minimalist marble bullshit that you have in there now.
+108425	which we distribute via our mailing list.
+108426	Alright, let's check it out...
+108427	Bathroom. No shower.
+108428	BM Premium.
+108429	Are we going in or what?
+108430	I am not going to miss this fucking place.
+108431	~sl:0:2.89~Fabulous! Okay, you'll be in Room 721.~sl:0.01~And I'll send the bellhop now to meet you there.
+108432	Very fun.
+108433	~sl:0:2.51~Stay? Nah.~sl:0.25:3.24~I applied for a housekeeping job at the Crystal Beach Club,~sl:0.24~but I didn't even get an interview. How about you?
+108434	Hmm... guess it's time to go.
+108435	Yeah, thanks for hooking us up.
+108436	Yeah,
+108437	~sl:0.86~Always so observant.
+108438	Nah, he'll understand. Some goodbyes are just too hard.
+108439	Looks pretty good.
+108440	Oh, 'can't?' or just don't want to, hmm? Hmm?
+108441	We're meeting inside, right? Come on.
+108442	~sl:0:2.14~Yeah. Yep.~sl:0.99:2.22~Hey, you mind telling me what it was that made you try and hit that~sl:0.07~check cashing place that day?
+108443	~sl:0:1.02~Yeah.~sl:0.38~Looking good, Mr. Walker.
+108444	You are, ma'am.
+108445	You can buy anything you want.
+108446	Aww, it's a second bedroom.
+108447	Not one bit.
+108448	~sl:3.03~Yeah. Jeez...
+108449	Nice. Everything's changing for us.
+108450	Okay, let's go, then.
+108451	Never could.
+108452	~sl:1.21~I feel bad about Tommy.
+108453	~sl:1.01~~tone~ [scoffs] ~tone~Right. And what about our son?
+108454	~t~In Italian: We need more wine.
+108455	Yeah, I get it, yeah. Of course.
+108456	~sl:0:0.62~Eh...~sl:1.24~What, you really want Tommy to get his milk bottles from room service?
+108457	What's up, you got a cramp?
+108458	the VIPs staying in room 701.
+108459	Well, I'm gonna go check out the new mattress. Goodnight!
+108460	~sl:0.69~Who the fuck complains about this place?
+108461	Hey, Lu?
+108462	BuckMe Premium? Oh, you're kidding me.
+108463	Every stroke! This is ridiculous!
+108464	Did they? Well, why aren't we on this mailing list, huh?
+108465	Thank you, thank you so much.
+108466	Oh, it's the bedroom. Jay, you gotta come see this.
+108467	~sl:0.89~Should we feel guilty? Y'know... Tommy?
+108468	~sl:0:1.49~Not here, but,~sl:0.25:2.56~you know, when I was contracting, they put us up in some nice places.~sl:0.64~One time, I had to stay at this palace in the desert for like a month.
+108469	~sl:1.22~I don't really wanna talk about it, if that's okay?
+108470	Hmm, that's what they want you to think.
+108471	I don't have long.
+108472	So?~n~~m~Yeah, I mean...
+108473	Come back, I wanna see the room.
+108474	~sl:3.03:3.37~I mean, don't you think you should notify your guests of changes like this?~sl:0.01~Why should we have to switch the rooms, huh, hello? C'mon.
+108475	~t~In Italian: Oops.
+108476	Definitely gotta perform some tests on it, though.
+108477	You wanna head down to the end there, can't miss it.
+108478	Oh, shit. Looks like the first payment for Sinfrontera is ready to come through.
+108479	Alright, I'm psyched to see our room...
+108480	Um, I'll check...

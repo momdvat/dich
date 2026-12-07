@@ -1,0 +1,156 @@
+# GTA6 VIET HOA | phan minigame_p0005 | 152 dong | id 872-1023
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 152 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: minigame_p0005_ban_dich.tsv
+# --- nhom 0x8bca4e0f042153ff ---
+872	~sl:0:4.15~Up the stairs, one more time! Just one more time!~sl:0.52:2.52~Tomorrow, well... that was yesterday, right?
+873	No path ahead, I should try something else.
+874	~sl:0:2.8~I swear, it feels as though something is following me...~sl:0.6~I should keep my wits about me.
+875	I misstepped, and the bridge rejected me.
+876	~sl:0:1.66~Old Gramophone records...~sl:0.52:2.8~they don't appear to be the music coming from the locked room.
+877	The Calendar reads the 27th of October...
+878	~sl:0:3.75~The men in the photograph; this must have been their refuge.~sl:0.55:2.57~Did they find peace beyond this concrete tomb?
+879	They feel as though I'm using them for the very first time.
+880	~sl:0:4.1~Ruins misplaced in time, neither ancient nor recent.~sl:0.5:3.09~A temple to forgetting, built by no one,~sl:0.28~yet this place remembers their silence.
+881	I am... Johannes Zuch...
+882	The 23rd of October...
+883	These lights snuffed out act as a record of my error.
+884	~sl:0:4.94~The calendar... it's changed, various days are now marked off...~sl:0.52~yet I feel no closer to the promise of freedom.
+885	October 27th, 1926... Again.
+886	Door number six.
+887	The stones hold a secret; I must find my way across.
+888	~sl:0:1.92~With no lights to guide my journey,~sl:0.07:3.37~that foolish misstep felt as though it could have been my last.~sl:0.5~The world shifts around me, and has somehow changed.
+889	A washed-up shipping container, I wonder what could be inside...
+890	~sl:0:2.31~That eerie feeling strikes me once again;~sl:0.34~that somehow, I'm not quite alone on this isle.
+891	~sl:0:3.58~Success! What do these devices control, though,~sl:0.28:2.24~and what could be their greater purpose?~sl:0.28~I should search for more.
+892	~sl:0:3.8~How can it be... yet another identical radio room...~sl:0.63:2.19~What foul trickery is this?
+893	What strange objects are these? Some appear as though they could be moved.
+894	~sl:0:3.16~I can go on all day, you know. Although at a certain point,~sl:0.05~I'm going to start repeating lines, or simply not say anything at all.
+895	~sl:0:3.4~The strange poem appears to dictate the order in which I must cross...~sl:0.74~I should consider it's words carefully before proceeding.
+896	October the 14th...
+897	~sl:0:4.35~Am I Theseus, making my way to the centre of a labyrinth I don't understand,~sl:0.24~or some ungodly minotaur trapped in a prison for my own protection.
+898	~sl:0:4.69~That voice, it felt eerily familiar, though I cannot place it.~sl:0.5~The air shifts. Something recedes, like a tide giving up its claim.
+899	The door is unyielding; not rusted shut, held fast by intent.
+900	~sl:0:2.78~My only potential connection to the outside world...~sl:0.55~it seems significant to my escape from this place.
+901	Back to October 20th... or is it forwards?
+902	Door number three.
+903	~sl:0:2~No matter how many times I fail,~sl:0.24~I can't shake the feeling that the solution is about respect and distance.
+904	Well... look at that, it's the 27th of October again.
+905	After much deliberation, it's door number four.
+906	It seems that he can't hear a word I'm saying...
+907	Curses, that wasn't the correct path...
+908	~sl:0:6.53~Ruins. Not ancient... or recent. Just strangely misplaced.~sl:0.54~A temple to nothing, built by no one, dedicated to forgetting.
+909	~sl:0:3.04~Impossible. The same room again.~sl:0.43:2.99~I'm starting to have a terrible case of déjà vu.
+910	~sl:0:2.32~I won't make any progress with trial and error,~sl:0.57~I should search my surroundings for further clues.
+911	Blast... wrong again...
+912	~sl:0:4.35~What peculiar device is this... Tene... brae Lux?~sl:0.46~My Latin teacher would no doubt scold me for my ignorance.
+913	That melody, it's distorted somehow...
+914	~sl:0:4.4~Poor fellow... I wonder how long he was trapped in this infernal place,~sl:0.03:1.92~before he finally met his end.
+915	A frightful figure looms in the distance... what strange fellow is this?
+916	~sl:0:2.97~Hark, an unearthly sound beckons,~sl:0.13~like the sirens call, I am fated to find its source.
+917	~sl:0:4.22~A strange verse. Here, nothing is without purpose.~sl:0.67~Whatever meaning it hides, I will have to unearth it.
+918	You know this won't accomplish anything, right?
+919	~sl:0:3.45~The stairs mock me. I return to where I began,~sl:0.31~as though space and time are conspiring to keep me here.
+920	~sl:0:1.78~A flicker of light lies yonder.~sl:0.47:2.24~Is this the flame of civilization,~sl:0.19~or an illusory wisp to lure me to ruin?
+921	~sl:0:3.81~Ah, that's it. It feels as though there is more to do, though.~sl:0.39~I should explore for more such contraptions.
+922	~sl:0:4.42~But seriously, am I going to have to spell this out for you?~sl:0.64~Now where would be the fun in that?
+923	Go forth watcher, for the final door is now open... step within.
+924	I am free to ascend. Though what awaits above may not be much kinder.
+925	~sl:0:3.5~Write it down if you need to... one, two...~sl:0.08~No, no, no... not like that... it's a loop, you see... Ring! Ring!
+926	~sl:0:2.25~How long have I languished here, stranded?~sl:0.45:4.86~My skull pounding, my lips as dry as parchment, and yet...~sl:0.17~hunger eludes me.
+927	On second thoughts, it sounded better in my head.
+928	Ah, just kidding, I almost had you there though, right?
+929	~sl:0:2.5~Hello! Can you hear me?~sl:0.57:3.73~I'm shipwrecked here, please send help as soon you can.~sl:1.06~Can you hear me, this is-
+930	October 23rd... I'm getting a striking sense of déjà vu.
+931	Looks like we're back at the 14th of October...
+932	~sl:0:3.74~Familiar tired tropes, dressed up as revelation.~sl:0.4~Still... something about it feels overly familiar.
+933	~sl:0:2.45~My senses tell me something else lurks near;~sl:0.6~I should remain vigilant.
+934	~sl:0:1.92~Well, if I know it, you must know it.~sl:0.36:3.82~Watch out for the Protocols, they can also change...~sl:0.14:2.47~not for everyone mind, not for me...
+935	The backroom door lies ajar; I should proceed with caution...
+936	~sl:0:2.94~It feels as though the foul odour of this cursed place~sl:0:2~is a clue to the riddle before me.~sl:0.71~Decomposing urea and cleaning products...
+937	~sl:0:2.97~I'm telling you... records used to be cheap!~sl:0.04:3.88~I'd never pay that amount, it's daylight robbery!~sl:0.06:2.67~Daylight robbery, I'm telling you!
+938	~sl:0:2.34~Two that sundered I bind as one,~sl:0.51:2.79~I am neither here... nor there...~sl:0.25~but always and forever in between...
+939	This can't be the route; I should find another way.
+940	~sl:0:2.93~A steel door, half-swallowed by stone.~sl:0.41:2.53~I sense my fate lies beyond its threshold,~sl:0.66~yet I have a growing sense of dread about my path ahead.
+941	Hello? Good fellow, do respond... say something if you can hear me... hello?
+942	Ah, success! Perhaps now I can finally retrieve the notebook page.
+943	~sl:0:3.47~If this message changes... you'll no doubt hear it before I do.~sl:0.39~Therefore, friend... I insist you listen carefully.
+944	Okay, go through door one, that's the one on the far left.
+945	At last, the stones yield to my footfall, allowing my journey to continue.
+946	~sl:0:2.65~Venturing away from the light is surely folly;~sl:0.4~the darkness whispers promises of oblivion.
+947	~sl:0:1.48~Sorry, what's that?~sl:0.26~You can't follow basic instructions? Why not give up already?
+948	~sl:0:3.6~Alone in the darkness, not my preferred pastime.~sl:0.19~I should head towards the light.
+949	And there's another destroyed... the purpose of which remains unclear.
+950	~sl:0:4.13~Each place is somehow stranger than the last. What is this place...~sl:0.43:3.53~A purgatory, a tear in the fabric of space time...~sl:0.56~or an endless nightmare, of which I cannot wake.
+951	~sl:0:3.14~A figure in the distance, by the fisherman's huts...~sl:0.35~I should approach with care.
+952	~sl:0:4.56~A strange verse, its meaning lies buried beneath layers of riddles.~sl:0.74:1.34~Whatever can it mean?
+953	~sl:0:3.24~Locked. Was this meant to keep something out...~sl:0.37~or perhaps trap something within?
+954	~sl:0:2.36~Warmth and danger mingle in these flames...~sl:0.79~their dance is both enticing, yet cautionary.
+955	Listen carefully for the location of the final page you seek.
+956	Hello? You there... Can you hear me?
+957	The slate is wiped clean; a rare gift to learn from such folly.
+958	~sl:0:2.95~While it doesn't seem like the time for fun and games,~sl:0.2:4.04~perhaps this can offer me insight into my own cruel predicament.~sl:0.55~Well... here goes nothing...
+959	An unearthly sound draws near; I must find its source.
+960	I find myself at a geographical impasse, this surely cannot be the way.
+961	~sl:0:4.1~What a strange verse... as with all things in this foul place,~sl:0.24:3.86~I'm sure it must serve a purpose. Whatever can it mean?
+962	It seems this telephone somehow holds the key to my freedom...
+963	~sl:0:4.54~Ruins; neither ancient nor new. They feel misplaced...~sl:0.34~like a temple built by no hand, devoted to forgetting.
+964	~sl:0:4.48~With the last enigma finally mastered, I step forward into the void;~sl:0.37~the shadows swallow, consuming all.
+965	A locked door to nowhere it seems, I wonder how it can be opened...
+966	That wasn't right. And I'm back once again at square one.
+967	It would be folly to continue on this path.
+968	~sl:0:3.38~A bridge lies before me carved with marks I cannot read.~sl:0.51:3.96~Their meaning is locked away... secrets carved in stone.
+969	What's this? A distant figure, or are my eyes playing tricks?
+970	The sirens call grows louder still...
+971	~sl:0:1.78~The water murmurs endlessly,~sl:0.61~a gentle song that promises clarity, yet conceals hidden depths.
+972	Gosh, what an awful sight...
+973	Louder and louder, as I move closer.
+974	~sl:0:3.68~A sundial in a realm of eternal darkness has little use.~sl:0.29:2.35~At least it offers fond memories of the sun,~sl:0.09~which is perhaps its entire purpose.
+975	~sl:0:4.23~Fortune favored me to land ashore and not drift into the void.~sl:0.25~But what is this place?
+976	The door is locked... there must be a way to gain entry.
+977	~sl:0:3.05~They do move, yet in quite a peculiar fashion...~sl:0.33~but what purpose has such a device?
+978	~sl:0:2.97~Seriously though, if you haven't already grabbed your iFruit~sl:0:1.88~to consult a guide or walkthrough,
+979	No... that didn't work...
+980	~sl:0:3.86~The hands cut the clock; the hands cut the circle...~sl:0.15~tick tock, tick tock! Keep an eye on the clock!
+981	One more wasted attempt...
+982	That's it. No more responses. My inner voice is growing hoarse.
+983	I begin anew, the labyrinth resets for yet another attempt.
+984	~sl:0:2.07~The branches twist towards the heavens,~sl:0.07~yet their roots grip the earth with a quiet insistence.
+985	~sl:0:5.54~The world itself ruptures... with a cleansing light, pure and blinding.~sl:0.36~I sense this journey is not yet complete.
+986	~sl:0:4.21~These symbols on the bridge, they also appear on the ruins over yonder...~sl:0.55:3.37~They must be connected in some way... but how...
+987	Curses... the door is locked.
+988	That eerie noise once again, there must be a device nearby...
+989	It seems I can travel no further in this direction.
+990	Curses, it seems I'm back to the start...
+991	The answer you seek... is door number two.
+992	~sl:0:3.22~The machination of the construction of a game of some sorts...~sl:0.35:2.17~set on a mysterious island,~sl:0.29~with a nameless protagonist suffering from amnesia...
+993	~sl:0:2.42~you must be committed to solving this yourself.~sl:0.34~In that case, no spoilers; your journey is yours alone.
+994	A door that leads nowhere... yet it's sealed shut.
+995	~sl:0:2.02~Washed ashore by fate's hand,~sl:0.54~I ponder my solitude in this enigmatic and desolate place.
+996	The Watcher becomes the watched, for you were always watching.
+997	I should investigate further.
+998	A bunker built for a war that never ended... only shifted its battlefield.
+999	But I'll mark it in the calendar... you can't fool me!
+1000	The sound grows clearer and clearer; my path must be true.
+1001	~sl:0:2.3~Ah, a tricky one perhaps...~sl:0.09~but door number seven or number one would both be correct here.
+1002	October 11th, 1928... Again.
+1003	An alien sound fills my ears, growing ever louder as I approach its source.
+1004	~sl:0:3.39~Everything in this place lies... everything!~sl:0.36:4.09~Apart from me... I wouldn't lie to you... would I?~sl:0.76:3~Would I... Would I?
+1005	~sl:0:3.39~A dirt pile... peak mystery...~sl:0.53~now if only I had a shovel.
+1006	~sl:0:5.2~It's all one giant circle... time... it's all one big circle!~sl:0~Shh, shh... keep it down; he'll hear you!
+1007	~sl:0:4.1~Three fellows; and yes, that's another lurking in the background.~sl:0.65:1.64~I wonder what became of them.
+1008	What is this hellish enchantment, my efforts appear all but futile.
+1009	~sl:0:2.23~A strange stench of sodium hypochlorite~sl:0:2.73~and decomposing urea fills the night air.~sl:0.61:2.85~A chemical duel between sterility and waste,~sl:0.26~locked in an eternal conflict.
+1010	~sl:0:2.9~Flickering tongues of light lick the cold night air,~sl:0.24~offering a small respite of warmth in this cursed place.
+1011	~sl:0:3.74~A living column of wood, reaching skyward and rooting deep.~sl:0.33~It's placement feels strangely feels purposeful within these ruins.
+1012	~sl:0:2.63~You have entered the orchard by every gate,~sl:0.19:2.63~and can now can finally taste its fruit...~sl:0.51:2.71~for its sweetness is beyond measure,~sl:0.26~and has always been on the tip of your tongue.
+1013	Locked... it looks quite cosy inside...
+1014	~sl:0:3.12~Well, that's it... at last.~sl:0.63~Don't you feel an incredible sense of achievement?
+1015	~sl:0:1.97~The shattered vessel lies before me;~sl:0.35~as the dreams of Icarus, forever grounded by his own hubris.
+1016	~sl:0:2.9~Another page, torn loose from its origin,~sl:0.62~I should inspect its words carefully.
+1017	The vast abyss near consumed me once, I shouldn't tempt fate any further.
+1018	These records look well-played, I'm not familiar with the artists myself.
+1019	~sl:0:2.84~The air hums with a distant, unearthly noise.~sl:0.19~What could it be? I shall investigate its source.
+1020	~sl:0:2.15~A notebook page amongst the ruins,~sl:0.41~I wonder if its cryptic text can offer me guidance to their riddle.
+1021	~sl:0:1.6~A new page discovered,~sl:0.59~no doubt like the others it both guides and misleads in equal measure.
+1022	Alas, the path ahead is blocked. I can go no further.
+1023	~sl:0:4.47~Right, the pretence is over... my apologies for breaking the fourth wall;~sl:0.24~but I'm as eager to end this torment as I'm sure you are.

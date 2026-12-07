@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0112 | 350 dong | id 37835-38188
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0112_ban_dich.tsv
+# --- nhom 0x99bdfc7339dbed5e ---
+37835	Okay, I'll be watching TV.
+37836	Better safe than sorry.
+37837	They were probably still lickin' their wounds.
+37838	Hey, were you looking at something?
+37839	Hey, you earned it.
+37840	Dunno, just felt right.
+37841	This what you do all day, lady?
+37842	You know... it's not safe around here at night...
+37843	I dunno. Do people actually go in all these stores?
+37844	Look. Delivery. Wanna check it out?
+37845	Lu, we got enough going on, right? Let's not hold these guys up.
+37846	You know that guy?
+37847	~sl:0:2.74~Hey, you live here right? You been having any trouble recently?~sl:0~Wrong people, smoke, bad smells, that kinda thing?
+37848	This works.
+37849	Careful, this thing's worth some money...
+37850	~sl:0.91~I shoulda known we'd end up at the mall...
+37851	Hey. It's over.
+37852	Okay... So you were talking?
+37853	You want a drink? I'm grabbing one.
+37854	Bro, are you serious? Fuck..
+37855	You think they practiced this?
+37856	Long as your havin' fun, babe...
+37857	Yeah, it was nothing.
+37858	Nice kitty...
+37859	Hm, I could use a drink?
+37860	Gun's loaded. This isn't a conversation.
+37861	Okay, we're not doing this, lady.
+37862	Nah, I'm all set.
+37863	Cool, bro. So how bout some cash?
+37865	Could've been worse.
+37866	You wanna go big? VIP?
+37867	By the way, that was pretty hot!
+37868	Yeah that's not good.
+37869	Need you back in the zone, Lu!
+37870	Aw, too bad.
+37871	Pretty cool, right?
+37872	Well, she got off light.
+37873	Uh... okay?
+37874	Out like a fuckin' light.
+37875	Oh, now it's a party.
+37876	Alright safe's clear!
+37877	You hear that? It sounds fun.
+37878	This is like a watering hole for rich pricks.
+37879	Turn around, dump your pockets.
+37880	Alright, settle down!
+37881	Sorry, that's my bad.
+37882	Lady, pipe the fuck down already.
+37883	Why we stoppin', Lu?
+37884	Alright, let's see if you can not piss me off...
+37885	Wow, you're annoying.
+37886	Hey, we good?
+37887	Seriously? Not this way!
+37888	Give me a fucking reason.
+37889	You down to go visit those Cuban guys...? They've always got something worth taking...
+37890	Dumb, dumber and dumbest... who's who, huh?
+37891	Move already!
+37892	Nothin to worry about!
+37893	I bet it wasn't cheap.
+37894	Behind the vehicles!
+37895	The freaks love this place, huh?
+37896	Money. Now. All of you.
+37897	Here, give her some money!
+37898	Ah. He didn't want you to embarrass him in front of his friends, right?
+37899	Sounds stupid.
+37900	What did I say??
+37901	Where the hell did all you come from...
+37902	Hey, you go ahead. It's more your thing anyway.
+37903	Relax. Self-defense.
+37904	I'm all good, thanks.
+37905	Ugh, shit.
+37906	Ask nicely.
+37907	Safe to say you're fucked.
+37908	You thinkin' what I'm thinking?
+37909	Eh, it's cute.
+37910	Woww, bro. Seriously? Now I gotta rob you.
+37911	Let's see some hustle, officer.
+37912	That was cute.
+37913	OK, pretend I'm your grandson and give me some cash.
+37914	Hey chill out. Nothing happened.
+37915	Alright, let's go ruin their day.
+37916	Find some wheels!
+37917	It's not my fault you can't dress.
+37918	Uh-huh, got it.
+37919	Oh, news travels fast. Hand everything over.
+37920	The fuck just happened?
+37921	Hey, shark food.
+37922	Let's see some cash, bro, you look like you got plenty
+37923	Guess I was wrong...
+37924	Hey! I don't appreciate being filmed.
+37925	Whatever you want.
+37926	Ah, wait. I'll call you back.
+37927	Sure, see you later.
+37928	Open it, now!
+37929	Okay, I'm turning myself in!
+37930	Whoa, whoa, not necessary, grandma.
+37931	Think so?
+37932	C'mon. This isn't smart.
+37933	Just taking it easy...
+37934	What's goin' on losers?
+37935	The whole city's lookin' for us, we're right up here.
+37936	Why even go to the beach, right guys?
+37937	Grab the wheel!
+37938	Yeah, they're clueless...
+37939	Yeah, gotta keep it fresh, y'know.
+37940	Okay, take it easy, no need to lose your shit.
+37941	All aboard?
+37942	Actually on second thought, let's not.
+37943	Bad fuckin' time, Lu!
+37944	I see we got something shiny. Looks pretty.
+37945	One for the whole course.
+37946	Wanna take this ride to Randy?
+37947	Okay, we're clear... Nice.
+37948	Take the hint, dude...
+37949	I swear to God, I'm gonna start shooting people!
+37950	Got ahead of myself.
+37951	Ah you're fine, right?
+37952	Hey, hey! Let's just walk away!
+37953	Let's run something cool.
+37954	You guys don't... think this is a little obvious?
+37955	Thanks, don't touch it.
+37956	Whoa, just chill. I'm not here to cause trouble.
+37957	Come on, don't go crazy on me.
+37958	What's it to you?
+37959	Hey, Lu, you missed him...
+37960	New day, huh?
+37961	Dude. You look like a rotisserie chicken.
+37962	We're done here. Go on.
+37963	'Kay. Take the stick out your ass on your own time.
+37964	Don't get involved.
+37965	Sorry, that only happens around losers.
+37966	Okay, let's take a few steps back here.
+37967	Okay, here we go.
+37968	Yeah, get knocked out, that'll impress her.
+37969	Just makin' it happen.
+37970	That really necessary, officer?
+37971	Hey. Gimme a hug.
+37972	Yeah. That'll work.
+37973	You wanna die too? We can make that happen.
+37974	Gotta go that way!
+37975	Wait are we here for me? Nice.
+37976	Tank's almost empty...
+37977	You gonna get us there?
+37978	Hey I go with the flow.
+37979	Alright, think we both got a little carried away here, huh?
+37980	Hey, take the ride and get away from the cops!
+37981	Ah, you know, little quieter up here right?
+37982	Tell 'em I said “hi”.
+37983	We should go home and lay low.
+37984	You still having fun?
+37985	They gotta earn that paycheck, right?
+37986	All that idiot had to do was shut the fuck up.
+37987	No rush, guys...
+37988	You wanna hang out?
+37989	They have no idea...
+37990	My back's against the wall over here!
+37991	Yeah, you're right. Why the hell am I lookin' at you?
+37992	How 'bout some hunting.
+37993	Simmer down, you cheap fuck.
+37994	Take it easy, don't bite off more than you can chew.
+37995	Just park there.
+37996	Solid turnout, huh?
+37997	I should probably run the reds around here.
+37998	This track actually kinda kicks ass.
+37999	I got a plan.
+38000	Why are you talking?
+38001	Get his ass, Lu!
+38002	Alright, just gonna do me.
+38003	Hey. Idiot.
+38004	~sl:0.79~You wanna hand me everything you got?
+38005	'Kay, I guess I'll leave you to it.
+38006	Nah, you're alright.
+38007	From palmetto bugs or people? We'll be fine... I think.
+38008	Wow. Alright then.
+38009	On your right!
+38010	'Sup, dorks?
+38012	Eat shit, bro.
+38013	You're lucky I knew it was you.
+38014	Might wanna clean this up a bit... Could be a problem.
+38015	Hey, cops are gonna be looking for this ride.
+38016	Whoa, something happen?
+38017	Yeah, see ya, motherfuckers.
+38018	They're callin' it!
+38019	Hey, you seeing this?
+38020	Whatever it is, I bet it's important.
+38021	Figured you'd show up. Let's go.
+38022	Take one more look and let's go.
+38023	Uh-oh. Grandma's pissed...
+38024	None of your business.
+38025	'Kay. Watch yourself.
+38026	I need some clothes, you down to come?
+38027	He didn't see that comin'.
+38028	Alright, nice.
+38029	Cops gotta be on the way by now.
+38030	They're headed back to the station.
+38031	You too. C'mon.
+38032	Think we're clear.
+38033	Comin on strong, bro...
+38034	Oh yeah? See what happens if you do.
+38035	Yeah, yeah... you definitely won this one...
+38036	I'm sorry, just having a bad day.
+38037	You think you're in charge here? Well you're not!
+38038	I look like I give a shit?
+38039	Hey, crushed it.
+38040	Now you're just being fucking rude.
+38041	Ah she wasn't that tough.
+38042	Do I have to drag you out too?
+38043	Strip club? It's been a while...
+38044	Alright, I gotta get out of here before you get me in trouble.
+38045	Can't stop here, Lu, they're still after us.
+38046	You tryin to ditch me or something?
+38047	Gotta lose these cops, Lu.
+38048	You can't shoot for shit!
+38049	I doubt this rain's gonna last.
+38050	You always this sensitive?
+38051	Shit, get down!
+38052	Hello? Anybody still there?
+38053	Oh let me guess, I'm being “disorderly”.
+38054	Hey! Oh, you're done.
+38055	Ah well, take it easy then.
+38056	Okay, you win.
+38057	I could listen to you guys all day.
+38058	You guys know you're at a party, right?
+38059	You sweatin' already?
+38060	Hm. She was not into that gun...
+38061	Alright, this isn't gonna work, but... maybe get to the fucking point?
+38062	Keep it up, guys.
+38063	It's fine. We're all good here.
+38065	Stop freaking out!
+38066	Yeah, tough break.
+38067	Might wanna you put your friend there on a leash...
+38068	Next time.
+38069	No big deal, see?
+38070	Lucky I'm gonna let that go.
+38071	Car people are annoying...
+38072	Hell of a neigborhood...
+38073	Some on the left!
+38074	Yo, watch the ride. Needs to work.
+38075	Yeah, so quit yellin' shit at me...
+38076	Yeah, wonder who's on tonight.
+38077	Think I called you pussies.
+38078	You know what? This is getting boring...
+38079	Same thing, c'mon!
+38080	I have to assume they also hate you at home.
+38081	Well that guy was a pain in the ass... Y'know fuck it, we can rob somewhere else.
+38082	Uh, hey guys...
+38083	See you 'round...
+38084	Hell of a night.
+38085	You mind movin' over?
+38086	Gotta rise and shine.
+38087	Walk away!
+38088	Man, you're a knockout.
+38089	That cave's pretty cool.
+38090	Are you commenting on my feet right now?
+38091	You know how good you look?
+38093	'Ey, don't let me interrupt!
+38094	Lookin' classy.
+38095	Hey. All good.
+38096	Why am I even watching this... Keep it up, I'm gonna go.
+38097	Walk away while you still can, idiot.
+38098	Make sure you get the drugs.
+38099	C'mon. Use your head.
+38100	Move, go!
+38101	Looks expensive...
+38102	I'm fine, idiot.
+38103	Alright, douchebag. Spin around, gimme all your money.
+38104	Relax, I'm just walking.
+38105	I love ya!
+38106	Save it before I shit on somebody's lawn.
+38107	You guys got somewhere to be?
+38108	How's that workin for ya?!
+38109	Where are you goin', Lu?
+38110	~sl:0:2.06~Hey, so this car place.~sl:0:3.13~I heard you got some of the wrong kinda people hanging around here recently.~sl:0~You know anything about that?
+38111	You, uh, visiting?
+38112	Okay, I want money, valuables, all of it.
+38113	This place has its moments.
+38114	So is one of you, you know... paid for?
+38115	Got it. So you're rich enough to give me your shit?
+38116	Chill, I'm only joking.
+38117	That means now!
+38118	Okay. Not worth it...
+38119	Uh, you hear that?
+38120	Not very subtle, Lu.
+38121	Classy lady incoming.
+38122	You're kinda freakin' me out!
+38123	No fun at all...
+38124	You seriously need to chill out.
+38125	Now you look even dumber!
+38126	Shitty weather, huh?
+38127	Barkin' at the wrong guy, you know that?
+38128	Yeah, that's not gonna fly.
+38129	Adios!
+38130	You think you can run?!
+38131	I guess we're wrecking it!
+38132	Anyone leave a comment yet?
+38133	Aw, come up! You'll like it!
+38134	Hey, hey, it's not like that.
+38135	Got the motorcycle!
+38136	Uh... When was the last time you showered, babe?
+38137	Uh-huh, for sure.
+38138	Oh, this should be fuckin good...
+38139	Yup, I'm leavin'.
+38140	You're right, didn't hit you hard enough.
+38141	Oh yeah, this is you trying, huh?
+38142	Oh shit, look at that.
+38143	Yeah. I might have to hurt you.
+38144	Yeah, feels good.
+38145	Punch slushie sounds pretty good.
+38146	If that's how you're gonna be.
+38147	C'mon. You think you're special?
+38148	Guess you're walkin'!
+38149	Fuck no...
+38150	Thanks for the food, now open the register.
+38151	Must be a slow day...
+38152	Um, I got it...
+38153	That's a good dog there.
+38154	Hey, buck up.
+38155	See I knew I liked you.
+38156	And what do you have for me?
+38157	Uh, ma'am? She will kill you.
+38158	Hey, no, look, I don't blame you.
+38159	Hot one today.
+38160	Everything's fine.
+38161	Fuck, they got eyes on us!
+38162	What? I can't hear.
+38163	Wow, Lu, you look.. tough.
+38164	Oh, this is where we were headed.
+38165	Eh, pull over for a sec.
+38166	Nice chicken legs.
+38167	You gotta have this conversation here?
+38168	We goin' in, gator girl?
+38169	~sl:1.15~Good smoke.
+38170	You two from around here?
+38171	How we doing?
+38172	You still tryin'?
+38173	Tickets are getting up there, huh?
+38174	Take it easy, I'll just go.
+38175	Damn I thought Ocean Beach is where the pretty people hang out.
+38176	Could go to mall. Do a little shopping.
+38177	I could use one of those.
+38178	Hey, my bad, glad you think I look good though.
+38179	Go ice your balls, gramps.
+38180	Would you be mad if I took a hit?
+38181	You're a fucking idiot.
+38182	Left, park on the left!
+38183	Lu, focus. Halifax, c'mon.
+38184	Energy drink? Really? Man you're gonna be annoying...
+38185	Screw you.
+38186	I think I got something worth our while. Can you come to me?
+38187	Now fuck off and tell your boss you suck at this.
+38188	Hey, nice to see you too.

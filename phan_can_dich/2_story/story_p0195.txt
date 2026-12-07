@@ -1,0 +1,273 @@
+# GTA6 VIET HOA | phan story_p0195 | 269 dong | id 66304-66572
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 269 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0195_ban_dich.tsv
+# --- nhom 0x3235be9c9987314c ---
+66304	Hey, what the hell are you doing?
+66305	Agh! Hey, now... you wanna take it easy there, brother? C'mon...
+66306	~sl:0:1.25~Oh fuck, Kelly!~sl:0.38~Five-twenty-eight. Officer down, officer down!
+66307	Shit... I mean, shit!
+66308	We ain't your friends...
+66309	Think you made your point.
+66310	~sl:0:2.08~Hey, hey, is this the guy? From the call-out?~sl:0.38~We gotta call it in.
+66311	What would you know anyway?
+66312	Bro, you need to know when to shut up...
+66313	~sl:0.35:1.97~I told you, it's my lucky day.~sl:0.32~We just gotta be civil about this.
+66314	~sl:0:1.18~I think you made your point...~sl:0.56~You guys aren't assholes, at all.
+66315	~sl:0:5.49~Bro... that was crazy. Okay, you're a real one.~sl:0.13~I gotta bounce, though. Damn!
+66316	Next time, try getting your money legitimately, huh?
+66317	~sl:0:1.63~Hey! You wanna move along?~sl:0.32~Before you get slapped with an obstruction charge?
+66318	Damn! Shawty crazy...
+66319	You should! Don't make us look for you next time.
+66320	~sl:0:2.24~Dispatch, we have eyes on the suspect.~sl:0.26~Hispanic female, twenties, medium build.
+66321	So, are you like their official bitch, or?
+66322	Man... bet you're glad you ran into those guys.
+66323	Put the camera down. Now.
+66324	~sl:0:2.89~Hey, hey, man, I've got a system for me.~sl:0.2~But look, if you wanna organize some shit while you're back there...
+66325	Jesus, are you insane? They're fucking dead, bro!
+66326	~sl:0:1.81~Ohh shit, Sutton! Fuck!~sl:0.53~Officer down, officer down!
+66327	Hey, yo. Not cool, bro. That's mine!
+66328	Ugh, really? Goddammit, the paperwork...
+66329	Oh, shit! Crazy lady has entered the chat! Woo!
+66330	Hey! Quiet!
+66331	Yeah! Drinking cosmopolitans!
+66332	Oh, that's great. Didn't you forget to shoot my ass too?
+66333	Hey. Out of the vehicle, now!
+66334	~sl:0:2.82~As it happens, yes. We work for our community.~sl:0.43~Just like all public servants.
+66335	Hey, turn that off now!
+66336	~sl:0.64~Serves you right, asshole!
+66337	So, who bullied you in school?
+66338	~sl:0:1.3~'Ey, keep the money!~sl:0.29~I gotta beam my shit up, right now!
+66339	Wow. That kinda shit's gotta affect your bottom line.
+66340	Yeah, excuse me! This is police business.
+66341	~sl:0:1.56~Hey, you seeing this?~sl:0.36~You seeing this persecution?
+66342	~sl:1.21~I am being civil.
+66343	Nah. Turns out they were someplace else.
+66344	Whoa, whoa, whoa... what the hell are you doing?
+66345	Keep walking.
+66346	Move aside, please.
+66347	~sl:0:2.37~Dispatch, we have eyes on the suspect.~sl:0.1~White male, twenties, mid build.
+66348	Ohh, keep my mouth shut, yeah, yeah...
+66349	I mean, for that car? It might be an improvement.
+66350	Police business. Move along.
+66351	Straight to the evidence room... right, officer?
+66352	~sl:0:1.63~Aww, c'mon!~sl:0.2~Don't be like that, you know you and me go way back- ooh!
+66353	~sl:0:1.39~Well, thank you.~sl:0.25~I'm the classiest thing in this goddamn town!
+66354	Oop! We got an eyewitness!
+66355	Fuck you! I been to the country club!
+66356	~sl:0:1.19~And what?~sl:0.37~Do the police work for them now?
+66357	Hey! Wanna stop with the horn?
+66358	Must be really hidden in there, huh?
+66359	Police business, keep it moving.
+66360	Is this like a first responder discount kinda deal, or?
+66361	So, do you guys get a friends and family discount, or what?
+66362	Stay right where you are...
+66363	Get out of my way.
+66364	~sl:0:1.73~Walsh! Fuck...~sl:0.31~Two-six-six, officer down! Officer down!
+66365	'Ey, 'ey, what you doing back there? Can't be searchin' my shit.
+66366	~sl:0.55~That's a big assumption.
+66367	Hey! Put the bag down! Drop it, now!
+66368	~sl:0:1.35~Whoa, whoa, whoa! What you doin'?~sl:0.1~I don't got nothing to do with her!
+66369	Shit, that's him.
+66370	Yeah. Shut up and move along.
+66371	~sl:0:1.63~Shit, it's a good job you said that~sl:0:1.79~'cause I was about to call the cops....
+66372	You good? Need me to deal with this asshole?
+66373	Is that a fact?
+66374	Fuck! S- stay where you are! Hands behind your head!
+66375	Hey! Hey, you blind?
+66376	'Ey, 'ey, 'ey, what the hell? My car!
+66377	~sl:0:1.75~Hey, hey, is this the guy?~sl:0.47~Matches the description. We gotta call it in.
+66378	~sl:0:1.55~Lynch! Oh, God...~sl:0.27~Dispatch, officer down, officer down!
+66379	God, how the fuck do you find anything back here?
+66380	Hey, does this mean I'm your official supplier now or someth- agh!
+66381	~sl:0:2.56~Okay, for the record, I don't know this man!~sl:0.15~But... I do like him!
+66382	~sl:0:4.6~Okay! On second thoughts, how about you just hang onto that, huh?~sl:0.22~Little present from me.
+66383	Stop that noise! You're obstructing police business!
+66384	~sl:0:2.93~Ow! Christ, man!
+66385	No. As a matter of fact, I don't.
+66386	Take your hand off the damn horn!
+66387	~sl:0:1.08~And it's raining?~sl:0.41~Shit, this day just gets better and better, huh?
+66388	~tone~ [exhales] ~tone~Don't I know it...
+66389	~sl:0:1.55~Fuck this...~sl:0.21~I gotta beam my shit up, right now!
+66390	Y'know, if those assholes have got it in for you, I'd take it as a compliment.
+66391	Fuck! Get back! Hands in the air!
+66392	What the hell is wrong with the people in this town?
+66393	Call it in.
+66394	You are... fucking lucky I'm too busy to take you in.
+66395	~sl:0:2.58~And, and, hey! I'm not an idiot.~sl:0.09~You need probable cause to search my shit.
+66396	~sl:0.86~Ha! You people can't handle all this, that's all this is...
+66397	Now why would you hit your own car, with your own golf club?
+66398	You guys seem a little twitchy.
+66399	~sl:3.53:1.13~Nah, you see,~sl:0.2:3.44~I'm thinking we confiscate it all and you get... oh, what's the math?~sl:0.1:1.83~Oh, zero!
+66400	Hey, hey. I'm just messing with you.
+66401	Aww... that's it. That's it. Fuck my life! Goddamn!
+66402	Jesus, can you people please stop?
+66403	Hey! You just assaulted a police officer!
+66404	That's it. I wasn't fucking joking! Let's go!
+66405	Hey, the bag? Hand it over.
+66406	~sl:0:0.9~Wow...~sl:0.42~Thank you for keeping our streets safe, officer.
+66407	~sl:0:1.35~Hey, you take my advice... ~sl:0.73~You see a cop here? You go the other way.
+66408	Shit's not even funny...
+66409	Fuckin' assholes...
+66410	Aww shit... keep me out of this.
+66411	Hey, hey, eyes up, we got a camera.
+66412	Hey, that's the guy they're looking for...
+66413	See ya, crazy! Good lookin' out!
+66414	Chill, chill. I'm just playing.
+66415	~sl:4.9:3.4~You in a mood, huh? You frustrated, I know.
+66416	~sl:0:1.18~Woohoo!~sl:0.25~How d'you like them apples?
+66417	Hey, relax. Nothing to do with me...
+66418	~sl:0:1.36~Aww, shit.~sl:0.43~Hurry it up, I'm not gonna stay out here in the rain.
+66419	Hey, relax. Just picking up a little petty cash, right?
+66420	I said, move.
+66421	~sl:1.03:2.23~That so? You got receipts?
+66422	Next time we say be somewhere? You are there.
+66423	~sl:0:2.98~Oh, sorry. Were you gonna test to see if it's legit?~sl:0.76~You need me to turn around?
+66424	~sl:0:3.02~Hey, come on, man... That's some ol' bullshit.
+66425	Yeah! You fucking go, lady!
+66426	I don't know what you're implying, but I advise you to stop.
+66427	Ugh, fucking rain. C'mon, wrap it up.
+66428	Good... Your status now is "officially warned".
+66429	Shit. Don't move!
+66430	~sl:0:1.07~Can you believe this shit?~sl:0.69~Can't never let a nigga shine, man...
+66431	This doesn't concern you.
+66432	Agh, shit! C'mon, bro! Really?
+66433	Hey! You just picked up an assault charge, asshole!
+66434	Yeah? And what're you smiling for? Something fuckin' funny?
+66435	~sl:0:1.63~Agh! Bruh...~sl:0.77:2.05~It's bolita, man, they don't write shit down.~sl:1.76:3.58~Why can't y'all be happy for a nigga? 'Ey, 'ey, 'ey, 'ey, look.~sl:0.73~Y'all seem like you straight up, how about we split this, huh?
+66436	~sl:2.23~Yeah... any second now...
+66437	'Kay, let me get my shit real quick... See ya!
+66438	~sl:0:1.2~Motherfuckers...~sl:0.1~Get their taxes one way or another round here, huh?
+66439	Hey, that's the girl they're looking for...
+66440	Oh, shit... yo, they're not with me!
+66441	~sl:0:1.94~Five-eight-five, we have eyes on your suspect.~sl:0.13~White male, twenties, medium build.
+66442	What, you guys doing some community work?
+66443	You alright there, dude?
+66444	Hey, don't worry. I'm sure they're gonna donate it to charity.
+66445	You want a fuckin' write up, asshole?
+66446	~sl:0:2.09~You're discriminating against me!
+66447	You guys are really something, huh?
+66448	Look at you, reaching out to the community, huh?
+66449	Hey, that last call... you think that's him?
+66450	~sl:0:2.78~Hey! Obscene and defamatory speech~sl:0.07:2.84~carries a maximum term of five years in this jurisdiction.~sl:0.29~Y-you think about that, asshole!
+66451	Nah, yo, come on! What you doing?
+66452	Hey! 'Ey, my car!
+66453	C'mon, how many times we gotta do this performance?
+66454	Oh shit! Yo, I ain't responsible for this bitch!
+66455	I said, get out of my way.
+66456	~sl:0:1.46~Hey! Hey! I re-~sl:3:0.81~You...
+66457	~sl:0:2.86~You better get these nuts legitimately, bitch!~sl:0.44~Fuck is wrong with y'all?
+66458	~sl:0:1.22~I ain't even done nothing.~sl:0.18~They just hating for real, 'cause I got my money up! Ol' broke asses!
+66459	~sl:0:1.2~I'm sorry, officer.~sl:0.24~Don't let me distract you from sampling the evidence.
+66460	Hey... don't touch that bag! Drop it!
+66461	~sl:0:3.69~Oh yeah, funny! I'm laughing, bro.~sl:0.64~Dumb fuck.
+66462	Who called for backup?
+66463	~sl:0:1.22~I'm new in town.~sl:0.11~You wanna smash my lights too?
+66464	Take it easy. I'm not in the middle here.
+66465	I ain't going to jail for this...
+66466	Right answer. Now move along.
+66467	~tone~ [groan] ~tone~Ah, shit, man! Fuck!
+66468	Oh, great. Rain. That's great...
+66469	How's it feel to be an official donor to the VCPD?
+66470	Looking for something in particular?
+66471	Now, get the hell back wherever you came from.
+66472	~sl:0:0.9~Good.~sl:0.09~Now, you wanna let us do our jobs?
+66473	Hey! Drop the bag, drop it now!
+66474	~sl:0.67~Hey, hey, shit! What I do to you?
+66475	~sl:0:2.42~Yeah, keep filming! Get their faces!~sl:0.16~And make sure I look good!
+66476	Shitty break, bro.
+66477	'Ey! You seein' this, right? This some bullshit here!
+66478	Man... your luck ran out real fast, huh?
+66479	This? Nah, this is mine.
+66480	I said stop resisting!
+66481	Yo, this is not it, bro! You on your own!
+66482	You just tried to hit me, didn't you?
+66483	~sl:0:4~So those motherfuckers were sat in the goddamn 24/7 parking lot,~sl:0.15~followed me all along the freeway,
+66484	Hey... you want me to bust the other light? Even it out?
+66485	Five-twenty-eight, we have our suspect, White male, twenties.
+66486	Hey, welcome to Capri...
+66487	Are you lookin' to be detained?
+66488	~sl:0:2.29~Okay, I'll... I'll be real with you.~sl:0.54:1.39~I need that bag.~sl:0.22~That shit ain't mine to give away, you know what I'm sayin'?
+66489	Just... doing our duty. Now move along.
+66490	What's the nature of your business in Capri?
+66491	Count that as a warning, asshole.
+66492	Oh, I'm sorry. Should I write you a prescription?
+66493	~sl:0~Wait... who the fuck is that, behind the wheel?
+66494	~sl:0:2~And second of all... thank you.~sl:0.2~Keep that money, and 'scuse me while I evacuate my ass.
+66495	Keep it up and I take you in for obstruction.
+66496	Whoa, hey, hey! What the hell?
+66497	And you? Move along.
+66498	You fuckin' crazy, bruh!
+66499	I said, step back.
+66500	Shut your goddam mouth, woman!
+66501	You know you can't drive with a busted taillight.
+66502	~sl:0:1.53~Hey, I'mma handle this!~sl:0.43~We workin' it out! All up in my business...
+66503	Step back, please.
+66504	Hey! Drop it!
+66505	~sl:0:1.44~Hey! Hey, stop filming.~sl:0.47~You can't film us!
+66506	~sl:0.28~Shut the hell up, smart ass! Beat it.
+66507	Didn't do nothing!
+66508	~sl:0:1.61~Oh... shit...~sl:0.59~How many times am I gonna get my ass kicked today?
+66509	~sl:0:3.46~Drug money? Nah, nah, nah! Ah, nah, nah!~sl:0.57:1.75~That money clean. That money clean!~sl:0.11:3.04~I won it at the Botanica, straight up, bruh! Straight up!
+66510	~sl:0:1.42~Whoa, whoa, whoa! What you doin'?~sl:0.42~I don't got nothing to do with him!
+66511	~sl:0:1.66~Hey, hey. Is this the girl?~sl:0.36~Matches the description. We gotta call it in.
+66512	Hey, that's police evidence... Drop it! Right now!
+66513	Hey. Say another word and you're gonna regret it. Okay?
+66514	~sl:0:1.55~Hey, why don't you file a complaint?~sl:0.14~It's all on the website.
+66515	'Ey, 'ey, what the fuck? Don't be doing all that!
+66516	Gotta top up that 401K somehow, right?
+66517	You save my ass, I hook you up. Now we're even. Laters!
+66518	What did she do?
+66519	Bro, you can totally slip that pin...
+66520	Hey! Hey, my car!
+66521	~sl:0:1.38~Stop resisting!
+66522	I gotta get the fuck outta here...
+66523	Aww, man! Rain on my shit... c'mon!
+66524	Ugh, rain. Let's hurry this up.
+66525	Huh... bad luck, bro.
+66526	~sl:0:2.03~Yeah... we're all good.~sl:0.58~Just a little community outreach, ain't it fellas?
+66527	Fuck! Call it in! Get some backup down here!
+66528	Oh, shit! Is them niggas dead?
+66529	Hey, asshole! I've got your details!
+66530	Five-twenty-eight, we have our suspect. Hispanic female, twenties.
+66531	Man... Cops are always the worst fucking customers, right?
+66532	Yeah... I highly doubt that...
+66533	~sl:0:2.32~Oh... my God.~sl:0.71~The hell is happening right now?
+66534	You got something to hide?
+66535	You killed 'em! You're- you're outta your mind!
+66536	Shit! This is bullshit...
+66537	Hey, hey, is this the girl? From the call-out? We gotta call it in.
+66538	Okay, first of all.... are you outside of your mind?
+66539	Yeah, no. This is mine.
+66540	Put the camera down, or you're going in the back of the car.
+66541	Hey! Wanna quit that?
+66542	~sl:0:2.75~Ju- just so you know, if anyone asks,~sl:0.05~I'm gonna say I blacked out and I don't remember a thing.
+66543	~sl:0:1.28~Ohh!~sl:0.1~Caught y'all sleepin'! Let's go, let's go!
+66544	Ah, got it!
+66545	Looking a little shaky there, officer!~tone~ [laughs]~tone~
+66546	~sl:0:2.41~Look, I'm just gonna get my shit, alright?~sl:0.02~I'm gonna get my shit, and I'm gonna go.
+66547	Good. Now get outta here.
+66548	Hey. Hey, look... is that, um?
+66549	~sl:0:1.9~And second of all... thank you.~sl:0.26~Now, 'scuse me while I evacuate my ass.
+66550	~sl:0:2.48~Hell yeah! That's right, film this shit!~sl:0.42~Let the record show, motherfucker!
+66551	Just another day on the force, right?
+66552	~sl:0:1.82~Fuck! Swanson...~sl:0.2~Officer down, officer down!
+66553	No, wait, wait, wait!
+66554	Gotta tell ya... not looking good, bro.
+66555	~sl:0~Six-three-two, we have the suspect here. White male, mid height.
+66556	As far as I'm concerned, none of this ever happened.
+66557	~sl:0:1.71~I'll let you off with a warning.~sl:0.21~If I see you in Capri again, you'll be dealing with the chief.
+66558	Yeah? Well, I'm not in the mood for fuckin' jokes.
+66559	Hey. Watch your tone.
+66560	~sl:0:3.11~Hey, hey, I- I- I got nothing for you!~sl:0.2~They took everything I had. You saw it!
+66561	You want an obstruction charge? Quit it!
+66562	Hey. Gimme the bag. Now.
+66563	~sl:0:2.17~Six-three-two, we have the suspect here.~sl:0.15~Hispanic female, mid-height.
+66564	Listen real quick... there's a 24/7 west of Belville. That's where I re-up.
+66565	You got this, right, bro?
+66566	~sl:0:3.79~They do that? Some fucking Belville cop, also on the take,~sl:0.09~gonna get pissed and phone it in.
+66567	Hey! Drop it, now!
+66568	~sl:0:2.48~Let the record show I don't know this crazy lady!~sl:0.35:1.17~I'm a fan of her work, though.
+66569	Got it. This drug money?
+66570	~sl:0:1.63~Damn right, it wasn't!~sl:0.2:2.04~I gave them stuffed shirts the time of their life!~sl:0.12~Hey, I even had one man proposition me afterwards!
+66571	~sl:0:2.03~If- if you don't stop filming...~sl:0.17~I- I will be forced to detain you!
+66572	Hey! You wanna see what happens if you obstruct police business?

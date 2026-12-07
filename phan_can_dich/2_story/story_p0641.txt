@@ -1,0 +1,359 @@
+# GTA6 VIET HOA | phan story_p0641 | 350 dong | id 202324-202673
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0641_ban_dich.tsv
+# --- nhom 0x2485a510e1b3c094 ---
+202324	Crazy. Damn, yeah alright, well I hope I get either of those.
+202325	So do you... do this often?
+202326	Damn... You're kinda wild, friend. You need to center yourself. Try some sunning, it could help.
+202327	You know why you think that don't you?
+202328	Oop, getting a close-up huh? That's okay! Get in there!
+202329	It's alright, brother. Be proud of what you got.
+# --- nhom 0xdbd6e12dd4fac77b ---
+202330	Like What I'm Hearing
+202331	You Know Your Shit
+202332	I Take It Back
+202333	Stuck In Here?
+202334	Catch You Later
+202335	Keep Practicing
+202336	You Homeless?
+202337	Putting In The Work
+202338	Don't Wanna Disturb
+202339	Dre Here?
+202340	Much Success
+202341	Keep Killing It
+202342	Just You In Here?
+202343	Same Ol' Beats
+202344	Do Your Thing
+202345	What's New?
+202346	Not Bored In Here?
+202347	Sounds Off
+202348	On Second Thought
+202349	No Days Off?
+202350	Real Dimez?
+202351	That's Talent
+202352	Don't Wanna Say Hi?
+202353	Can't Rap?
+202354	Giving Me A Headache
+202355	Hang It Up
+202356	Bored Much?
+202357	Leave You To It
+202358	It's Ok To Quit
+202359	WTF Am I Hearing?
+202360	How'd You Meet D?
+202361	Need Any Help?
+202362	Wack-Ass Beat
+202363	Same Old Beat
+202364	Take A Break
+202365	This Beat Sucks
+202366	My Song Credit
+202367	Chasing Perfection?
+202368	What Do I Know?
+202369	Hardest Working Man
+202370	Get Out More
+202371	Sounds Horrible
+202372	Where's Dre?
+202373	What You Working On?
+202374	Need Some Air
+202375	So Trash
+202376	Not My Vibe
+202377	Actually, Maybe Not
+# --- nhom 0x561e685ddcffc11a ---
+202378	Move! I can't let 'em get me!
+202379	Why you tryin' to kill me?
+202380	Get outta my head.
+202381	What I do? What I do?
+202382	Just go! Leave me alone!
+202383	'Ey... I need help!
+202384	I'm... I'm dyin' yo!
+202385	You-you know me?
+202386	Fuck yo, what the fuck!
+202387	Yo! Chill with that!
+202388	Yo! Fuck's goin' on?
+202389	'Ey, 'ey, fuck!
+202390	You... you got a problem? Huh?
+202391	Chill, bruh... fuck...
+202392	~sl:0:3.79~So them bitch-ass police can carry all they guns and shockers and shit,~sl:0:3.54~but if I take my dick out to hit a motherfucker, now it's a problem...
+202393	'Ey, 'ey, 'ey, 'ey, 'ey! Yo, stop! Chill!
+202394	My brain be feelin' like it's itchin' sometime... How the fuck I scratch that bitch?
+202395	Oh shit, bruh!
+202396	Why da fuck you do that?
+202397	I can sleep anywhere, yo... I'm tellin' you. I-I-I be upside down sometimes, like a bat. Like... it's crazy.
+202398	I can't, bruh...
+202399	Stop yo!
+202400	What you want with me?
+202401	'Ey, man, what the fuck!
+202402	Stop! Damn!
+202403	Man, what you want with us?
+202404	Get off, bro!
+202405	Dumbass hoe!
+202406	You lame as fuck!
+202407	Some bullshit, bro...
+202408	Yo, yo, come on, man!
+202409	Nah, man...
+202410	Least I'm high as shit...
+202411	Punk-ass hoe!
+# --- nhom 0xe009afb739d53b18 ---
+202412	Fine. Don't listen.
+202413	Jason Duval. You should leave.
+202414	Let's see... Wow you are fresh out of prison... Huh... Got a kid. Tomás, is it?
+202415	Alright. Lucia Caminos. I'll be sure to look into you... Now fuck off. We're done here.
+202416	This site is strictly for authorized personnel. Both of you need to leave.
+202417	This site is strictly for authorized personnel. Please leave... and drink some water.
+202418	I said, leave.
+202419	Phone data, sweetie. It's all here. Now, unless you want me making life uncomfortable for you, I suggest you go.
+202420	You can't get to me, but trust me, I can get to you.
+202421	Who the hell is this?
+202422	Alright. Jason Duval. I'll be sure to look into you... Now fuck off. We're done here.
+202423	Wait... who is this?
+202424	Let's see... Ex-military, ooh... kicked out... Some private security gigs... interesting...
+202425	Answer the phone.
+202426	Lucia Caminos. You should leave.
+202427	Alright. Jason Duval. Lucia Caminos. I'll be sure to look into you both...
+202428	Really? You can't get in here. Just go...
+202429	Alright. I can see giving you attention is making this worse. Goodbye.
+202430	Your phone data tells me a lot about you. So, unless you want me making life uncomfortable for you, I suggest you go.
+202431	This site is for authorized personnel. Please leave.
+202432	This site is strictly for authorized personnel. Please leave... and take that thing with you.
+202433	Phone data, sweetie. It's all here. Now, unless you want me making life uncomfortable for you and Mr. Duval there, I suggest you go.
+202434	Phone data, sweetie. It's all here. Now, unless you want me making life uncomfortable for you and Miss Caminos there, I suggest you go.
+202435	This site is strictly for authorized personnel. Please leave... and change your clothes...
+202436	Yeah this place was built to last. I don't know what you're expecting to happen? Just leave.
+# --- nhom 0xc0e89df96f9cc640 ---
+202437	Are we... not going?
+202438	I can't go like this! I hate you, nobody!
+202439	Hey, uhh... this is a marine mammal habitat speed restriction zone, ten knots is plenty!
+202440	Oh, amazing job, Mister Nobody!
+202441	Um, sorry, you're kind of over my boundaries?
+202442	L-Last chance, mister! Stop this vessel!
+202443	Oh, wait, uh, sorry?
+202444	What the hell are my tax dollars funding?
+202445	What are you doing? Aren't we trying to find Kenton?
+202446	Oh no. I am not with you! I am not a criminal!
+202447	What more can you take?
+202448	They're shooting bullets at us! Help!
+202449	Oh, um, what?
+202450	I'm not prejudiced, just cautious...
+202451	The officers didn't find us, that's... so great...
+202452	Ugh. You know, hurt people hurt people.
+202453	Uh sorry, just to wrap up...
+202454	I–I'm sorry...
+202455	I'm not a crier, but this whole thing has been really intense, please can we go now?
+202456	Assault! Illegal!
+202457	Fine, whatever...
+202458	No, no, no, please!
+202459	Why me? I was a good assistant!
+202460	Ugh. No class. Imbecile.
+202461	I mean, we can go home if you want to?
+202462	I'm sorry! I'm sorry! Please, no!
+202463	Help! Assistant in the water! Assistant in the water!
+202464	Ouch! Careful, I bruise easy!
+202465	Sir Todd!
+202466	Please don't please... you'll never see me again...
+202467	You are a disgrace!
+202468	Help! Sir Todd!
+202469	Shoot them, Nobody! With your gun! Please!
+202470	Are you expecting something from me?
+202471	I'm done! I'm going! If you're going to kill me, then kill me!
+202472	Huh? Sorry, what?
+202473	Oh great, back with the insane criminal on the ugly boat.
+202474	I'm done! I'm done! Let me off now!
+202475	The police! Promise you'll tell them you made me do this!
+202476	Do you need something from us?
+202477	Oh no, oh please...
+202478	I–I won't tell anyone! Please! Please!
+202479	Oh thank Neptune this is over! Thank you, thank you, thank you.
+202480	Stop, you're scaring m- you're scaring Sir Todd!
+202481	Sir Todd was speaking, actually?
+202482	Awkward...
+202483	Didn't even ask Sir Todd if he needed the bathroom before we left. Unbelievable!
+202484	Careful! Award winning archeologist and valuable senior assistant aboard!
+202485	I'm sorry I got so emotional earlier. It wasn't professional.
+202486	I'm okay, I'm okay...
+202487	Uh, I thought we were... nevermind, I guess.
+202488	Oh... fuck...
+202489	Uhm, please don't interrupt the greatest marine archaeologist of our generation...
+202490	Umm... I can't come aboard with you there? Maybe I can just, not come, though?
+202491	Please I won't tell anyone! I won't!
+202492	Yeah, you stop that!
+202493	Where did you learn to sail?
+202494	Sorry! Sorry, I'm a little, um, tense.
+202495	No no! No, no, no! It's okay! Please stop? Please?
+202496	No... no...
+202497	Um, wh-where's that coming from?
+202498	Probably doesn't even know basic nautical archaeological regulation...
+202499	Ohh, I wish I was home...
+202500	Fuck... argh...
+202501	M-maybe some music would soothe us? The radio?
+202502	Wonder which top tier school he got his degree from... hmph!
+202503	Um... Nobody? This was your idea, remember? So... can we get moving?
+202504	What would Todd do...
+202505	Ouch! Oh fuck! That hurt!
+202506	I do not upset easily!
+202507	Have you been drinking? Are you drunk?
+202508	Ohh, what was that for?
+202509	I don't care anymore!
+202510	I'm begging you, please I'm sorry!
+202511	Uhh, the water's getting kinda choppy...
+202512	Ugh! Well that's just... ugh!
+202513	Sir Todd, I think his criminal lifestyle has made his mind snap!
+202514	Um, I'm really sorry, could you... move?
+202515	Oh gosh, sorry! Sorry!
+202516	Um, just to finish my thought...
+202517	Maybe we can speed up? The sooner we get there the sooner we can leave?
+202518	S-Sir Todd?
+202519	Literally so childish. I would never.
+202520	I–I won't do this! I don't care! I'm gone!
+202521	You fucking fuck fucker!
+202522	I hate Leonida, I hate Leonida, I hate Leonida.
+202523	Sorry, just circling back to what I was saying...
+202524	If the, uh, 'mission' is over, can you drop me back at shore?
+202525	Hey! Hey! we're helping, we're helping, please don't hurt us!
+202526	Ohh, where is the coast guard?
+202527	Um... I thought you said rescuing Kenton was urgent?
+202528	I don't have my wetsuit, so... I'll... wait?
+202529	Um, professionally, I think we should abandon ship?
+202530	So, can we get a move on?
+202531	Oh, they're gone... I didn't want them to catch us! Fuck you, heroic police officers!
+202532	Hey? Stop!
+# --- nhom 0xca040b4f2cec6ddf ---
+202533	So... you listen to everyone's conversations or what?
+202534	You know what? I ain't tryin' to hear you no more.
+202535	Sorry, what's this?
+202536	Hey! Hey, c'mon! I can help you!
+202537	Hey, the lady is talkin' to you.
+202538	There it goes. All my fuckin' money.
+202539	Not like this... Goddamn, my training never kicked in!
+202540	Would you get down?
+202541	Hang on... What do you want?
+202542	Woo... goddamn it... goddamn it...
+202543	Alright. That gonna be all?
+202544	Goddamn... what is it with you and that thing...
+202545	C'mon. You don't gotta be an asshole.
+202546	That pistol you bought running clean, I bet...
+202547	If you deciding between the Girardi and the Duke... I say go with the Duke.
+202548	Yeah, I'm bein' robbed! I need some cops down here now!
+202549	That's right! We're not gonna let you try this shit with us!
+202550	Hey! Asshole! Get the fuck outta here! We're done!
+202551	Okay, Hillinger... good choice...
+202552	How about you do us both a favor and move up a little.
+202553	Ay... you said it.
+202554	Fuck you, I'm callin' the cops.
+202555	Please don't! You ain't even holdin' the gun right!
+202556	Oh... goddamn it...
+202557	Mm-hm. DRX... Lotta operators carry one these days...
+202558	Seriously. I'm gonna need you to leave.
+202559	Hey, I'd ask you about that pistol you bought but I already know how good it is.
+202560	Jason... The hell are you doing back here, man? They're looking for you...
+202561	Oh c'mon, really?
+202562	Would you calm down? Shit.
+202563	Damn... That was uncalled for though...
+202564	My dad keeps a Shrewsbury under the pillow... I don't know if that's a recommendation or not, but... there you are.
+202565	Goddamn... you okay?
+202566	Help! Someone! Call 911, goddamn it!
+202567	That's that, I guess.
+202568	Perfect. Even more reason to call the police on your ass.
+202569	Uh... my bad, what was that?
+202570	We should hit the range sometime together, man...
+202571	C'mon... I'm good for pictures.
+202572	Yes indeedy!
+202573	Yeah... You... remember that!
+202574	Oh... you must be Lucia? I think I heard Jason mention you.
+202575	Hey, I'll get to ya when I can.
+202576	Fuckin' annoying...
+202577	That's a solid sidearm right there. Weighted real nice.
+202578	Okay, 12 gauge, very nice...
+202579	Woo, shit... my daddy cannot find out about this...
+202580	Hey, How can I help ya?
+202581	Okay, the Verro... Super short, super maneuverable...
+202582	Stop! Please... just stop!
+202583	I can't... I can't go out like this... it's... too... pussy...
+202584	Those extras you bought workin' out?
+202585	You... Okay?
+202586	Uh... we got a problem?
+202587	The fuck you want this time, my pride?
+202588	The hell is wrong with you today?
+202589	You know, Jason... I got your back...
+202590	Ay... what's goin' on, Jason?
+202591	Ay... Ay what the hell are you doin'?
+202592	You gotta tell me how you made it through Marauder selection sometime, man...
+202593	How's that kit? All good I hope.
+202594	Holy shit. You alright?
+202595	Thanks. Bye.
+202596	Fuck! Fuck... that felt like a hollow point!
+202597	Agh... what the fuck was that?
+202598	Fuck! Fine! There's a safe in the fuckin' back, okay?
+202599	VF5, very nice... See a lot of former servicemen got one of these in the nightstand...
+202600	I dunno. I might have to see one of them combat shrinks...
+202601	You think we keep cash on hand?
+202602	You got any questions about any of these platforms, let me know.
+202603	Don't... please! We can work something out! I'll give you whatever you want!
+202604	Sorry. I can't have you in here.
+202605	Some people need to bite a fuckin' bullet...
+202606	Hey! What's up, Jason?
+202607	Damn... Lucia! People were talking about what happened to you... It's good to see you!
+202608	Shit, what happened to 'em?
+202609	Fuckin' nice, dude!
+202610	That's fine... that's fine. We ain't gonna fight ya.
+202611	And you better not come back!
+202612	Hm. Yeah you know what? The less I know the better.
+202613	Jason... dude!
+202614	That vest you bought doin' its job I hope?
+202615	Look, just... just leave me alone, alright?
+202616	Hey... how ya doin'?
+202617	You better be ready for a fight, asshole!
+202618	Aw... you got to be fuckin' shittin' me.
+202619	Hey! You ain't doin' this shit in here!
+202620	You hard of hearing? I said you don't fuckin' scare me.
+202621	Son of a bitch... fuckin' guns, man...
+202622	Jason! I heard you got company at your house? You must have done a deep clean...
+202623	Ay... you wanna knock that off?
+202624	Sure, come on by.
+202625	The fuck're you doin' back?
+202626	I ever tell you about the time I went for MASP? For the Marauders... Nearly made it... This close... I guess I told you already, but... Yeah, it was close...
+202627	Oh... what the hell?
+202628	Okay let's not do anything dumb here...
+202629	Damn, that was cool.
+202630	Great. Go ahead! Take whatever.
+202631	Dude... The cops are after you! You can't stop in here!
+202632	Hey! What the hell are you doin'?
+202633	Whoa... okay now... I'm backin' away...
+202634	You guys let me know if you need anything.
+202635	Motherfucker. Are you gonna pay for that?
+202636	Put that away before you come in here.
+202637	Goddamn... That... your blood?
+202638	M306... if it ain't broke, don't fix it right?
+202639	How's that upgrade you got? Running clean?
+202640	Type 9... Affordable and effective, okay...
+202641	Back so soon?
+202642	You see that new sidearm we got in? Pretty killer.
+202643	Ya'll hear 'bout the guy tried to rob the 24/7 with one of those 3D printed guns? Blew off his hand. Now he's just walkin' around with a nub. Guess that's what happens when you use a vegan gun.
+202644	Argh... Lucia, really?
+202645	Better hope I still serve you...
+202646	Fuck this. This fuckin' job ain't worth it.
+202647	Those accessories you bought workin' alright I hope...
+202648	Hey! The fuck did I say?
+202649	Oh, yeah. Can you please stop takin' the safeties off?
+202650	Okay you are pushing it out there today, shit...
+202651	You been in here awhile, huh?
+202652	Hey... good mornin'.
+202653	Yeah... yeah, nothin' I can't handle.
+202654	Okay... It's a good rifle. Shoots clean.
+202655	Mm... hell yeah...
+202656	How you been? Everything alright?
+202657	C'mon... come on...
+202658	Aw... God! Aw God!
+202659	God... I can't believe you removed the safety on your gun. No wonder you shot yourself...
+202660	Ha... I'm fine. Runnin' on gun powder and beer.
+202661	Jason... this Lucia? Nice to meet you.
+202662	Okay. You wanna be a bitch. Okay.
+202663	Fuck, man... this job attracts the worst fucking people...
+202664	Damn... You look like shit, I can't lie...
+202665	Oh... man! Fuck this! I'm... I'm outta here! You ain't gonna bully me!
+202666	Marauder!
+202667	The hell you still here for?
+202668	Hey, what you been up to?
+202669	Goddamn it. Fine!
+202670	We got some old ammo back there if you wanna fire off some rounds durin' your break.
+202671	That's alright. I'll be here when you're ready.
+202672	Back for more, huh? Test me. See what the fuck happens!
+202673	Just! Get the fuck away from me!

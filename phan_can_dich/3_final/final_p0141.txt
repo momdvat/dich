@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan final_p0141 | 350 dong | id 250830-251179
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0141_ban_dich.tsv
+# --- nhom 0x4976b56a712d196a ---
+250830	Don't move! Hands where I can see!
+250831	846, they're not here. Vehicle's empty.
+250832	You! Leave now!
+250833	Dispatch, we have multiple wounded here!
+250834	Okay, stand back, just let me do my job.
+250835	Hey! No, no, wait!
+250836	No parking there, you need to move that.
+250837	Multiple casualties on scene!
+250838	I'm Done dealing with you. Don't try that again.
+250839	Enough, I'm placing all of you under arrest.
+250840	Hey, hey, hey! You can't be there! Leave!
+250841	Nice. Keep walking.
+250842	Dispatch, I got somebody with a lot of blood on them.
+250843	Don't try this shit again. It won't go well for you.
+250844	They got a rifle!
+250845	Gotta fucking move, get me some cover!
+250846	Roadblock ready on the off-ramp!
+250847	No, that's not it. Never mind, dispatch.
+250848	Hey, you can't have that gun out. Put it away.
+250849	846, got eyes on a woman here, might be our wanted female.
+250850	Leave, or I will make you leave!
+250851	Police! I wanna see those hands!
+250852	846, subject fleeing on foot, I'm on 'em!
+250853	Dispatch, subject ditched their vehicle but they got another one.
+250854	No visual on him!
+250855	Look low, she's on the ground!
+250856	You need to listen, stop there!
+250857	Is there some reason you're hanging around?
+250858	846, chasing runner going south!
+250859	Calm yourself right now.
+250860	Stop, or I will fucking shoot!
+250861	846, any incoming units are needed on the south side.
+250862	846, let's get SWAT here ASAP!
+250863	Dispatch, I got eyes on multiple weapons on these suspects.
+250864	Hey, if you try anything, you're gonna regret it.
+250865	Fuck, I'm pinned down here!
+250866	Let me see your hands right now!
+250867	846, on the scene, no subject in sight.
+250868	You're out of options, we got you surrounded!
+250869	Do it! Drop it right now!
+250870	Gotta move, cover me now!
+250871	Yeah, I'll cover!
+250872	All officers down, it's just me, I need some fucking help!
+250873	Whoa, uh-uh, you don't talk to me like that.
+250874	846, subject running west!
+250875	Dispatch, requesting any nearby officers to assist with an uncooperative subject.
+250876	Hey, calm down, you're fine.
+250877	Wha- Hey! Suspect just made a run for it!
+250878	Look, just tell me why you're acting crazy.
+250879	Whoa, shit, drop the gun!
+250880	846, I got a hostage situation here.
+250881	That's a confirmed ID. Making the arrest.
+250882	Hey! I'm taking you to the pound!
+250883	Dispatch, not seeing anything at this vehicle.
+250884	846, requesting fire-rescue for an injured civilian.
+250885	No, stop, don't run!
+250886	846, responding to the call.
+250887	Vehicle rolled, they're overturned!
+250888	846, got signs of struggle.
+250889	846, subject running, I'm pursuing!
+250890	Hi, excuse me.
+250891	Alright, get down on the ground! Face down! Arms out!
+250892	You're done! Just stop!
+250893	Alright, gotta get back to it.
+250894	Down there! Down there!
+250895	846, I'm seeing some heavy weaponry on our suspect.
+250896	Drop it now or I open fire!
+250897	They bailed! Suspect dove out of the vehicle!
+250898	Yeah, got 'em pinned!
+250899	Dispatch, we're here, can we get a situation update?
+250900	You are not safe, get out now!
+250901	Are you trying to get a ticket?
+250902	Rifle! Eyes on the rifle!
+250903	846, I'm here and I have eyes on subject.
+250904	If you don't drop that fucking gun I will shoot you!
+250905	Dispatch, send backup right fucking now!
+250906	Oh, come on... 846, subject now has a bicycle.
+250907	Next thing I'm gonna do is arrest you!
+250908	Dispatch, suspect is armed, repeat: suspect is armed.
+250909	Gun, gun! He's armed!
+250910	Police! Freeze! Don't move!
+250911	Yeah, you can put your leg down.
+250912	Cars are in position!
+250913	Gun! They have a gun!
+250914	That's enough! You're under arrest! All of you!
+250915	Put your hands way up and come out here!
+250916	I don't have sight of him!
+250917	Ma'am, this vehicle needs to move right now.
+250918	Just let me do my damn job...
+250919	Okay, what I need you to do is raise one of your legs for me. You can put it down when I tell you to.
+250920	No, no, no, don't try that shit with us.
+250921	Can't see either of them!
+250922	I told you to stop!
+250923	Dispatch, be advised, subject is on a boat.
+250924	846, gonna talk to a possible witness.
+250925	846, let's set the box now!
+250926	846, you can cancel that backup.
+250927	You know, a cool part of being a cop is I can arrest people for saying dumb shit like that. Let's go.
+250928	Dispatch, there's an armed person at my location.
+250929	846, we are taking heavy fire!
+250930	846, that did it, suspect vehicle disabled!
+250931	You know anything about what happened here?
+250932	I wanna see those paws in the air!
+250933	Do what we fucking said! Drop the gun!
+250934	Ma'am, I need you to put your gun away.
+250935	You move, you die!
+250936	846, I'm looking at multiple suspects here all armed.
+250937	I can't get to the subject!
+250938	Shots fired! No visual on shooter!
+250939	Whoa, where are you going? I need to talk to you.
+250940	Help me out, I'm fucking pinned!
+250941	Just be smart, you hear me?
+250942	846, subject has taken hostages.
+250943	Fuck, I'm alone, fuck!
+250944	Don't be causing any more problems!
+250945	Pull over now, or we will take action!
+250946	846, I'm looking at a lot of blood here.
+250947	Fuck, stop, stop running!
+250948	Fleeing subject now southbound!
+250949	Dispatch, no eyes on subjects, they're fucking gone.
+250950	846, looking at someone here, pretty sure it's our suspect.
+250951	846, subject headed west on foot!
+250952	Oh shit! Officer down!
+250953	846, subject still on the run now on a motorcycle.
+250954	Hey, hey, you see that?
+250955	Last warning, you hear me?
+250956	846, got suspect vehicle's pinned in!
+250957	Now get on the ground! Face down, right now!
+250958	Stop, stop running!
+250959	You're not getting another warning.
+250960	Figured, just had to ask. I'll be over there if anything comes to mind.
+250961	846, think I found a hostage or something.
+250962	Keep him right where he is, NOOSE will handle him when they get here.
+250963	Time to leave, I'm not playing around.
+250964	I might have a visual!
+250965	846, shot out a front tire!
+250966	846, multiple subjects running, I'm on them.
+250967	Suspect abandoned the vehicle!
+250968	You need to shut your mouth now.
+250969	Police! Put those hands where we can see them and come out!
+250970	846, got a subject here failing to comply, requesting backup.
+250971	846, I got a person down here, civilian, send fire rescue now.
+250972	846, suspect is armed, approach with caution.
+250973	Suspects are coming out now!
+250974	You're okay, it's under control.
+250975	Dispatch, hit the suspect vehicle, it's damaged!
+250976	Ma'am, you can't be here, keep moving.
+250977	846, in pursuit of subject on foot!
+250978	You can't have that out, sir. Put it away.
+250979	He's our suspect! Send additional units! Engaging now!
+250980	You understand what's going on here?
+250981	846, looking at a possible situation here, I'll keep you updated.
+250982	846, roadblock set along suspect's route!
+250983	Stop or you will get shocked!
+250984	846, we need to set the box!
+250985	These guys aren't gonna go easy on you. Hope you like having your shoulder dislocated.
+250986	They're in the area, fan out and find them!
+250987	846, affirmative.
+250988	Stop there. Hands where I can see them.
+250989	846, roadblock all set at the intersection.
+250990	Drop it or you're gonna get fucking shot!
+250991	Gun, gun, gun!
+250992	846, we have a minor accident here.
+250993	If she aims that gun take the shot!
+250994	Can you tell me anything about how this played out?
+250995	846, looks like our suspect just stole a vehicle.
+250996	You either surrender or we take you out!
+250997	Dispatch, reporting a major accident here, multiple vehicles, carnage...
+250998	846, taking another shot on their tires!
+250999	I'm gonna let you off with a warning, okay?
+251000	We just gotta contain them until NOOSE gets here.
+251001	We just need to keep them all right there, NOOSE will handle the rest.
+251002	846, suspect has been up to something because they're covered in blood.
+251003	Shots fired! We have an officer down here!
+251004	ID confirmed! That's them!
+251005	846, at the scene.
+251006	Pull the vehicle over or we will stop you!
+251007	You don't know anything? You're not lying to me, right?
+251008	Got her, I got eyes on her!
+251009	Dispatch, there was definitely a struggle here.
+251010	Drop it or get shot! Right now!
+251011	That's it! Show me your hands! You're under arrest!
+251012	Are you trying to get arrested?
+251013	Want to tell me what you're doing there?
+251014	846, subject got a motorcycle.
+251015	Don't be stupid, okay?
+251016	846, shit, I'm taking heavy fire here!
+251017	Subject now running east!
+251018	Shock them! Now!
+251019	846, all clear on the vehicle.
+251020	Sir, have you seen anything interesting happen around here?
+251021	Dispatch, am I cleared to ram them?
+251022	Dispatch, vehicle is moving fast, it's pulling away from us!
+251023	846, ton of blood here, someone may have bled out.
+251024	I think I saw something...
+251025	Hey, hey, guns! Guns!
+251026	Last chance, you gotta get the hell out!
+251027	Hey, mind if I have a quick word? In the cruiser?
+251028	846, subject's gone, nothing to find here.
+251029	No visual on these two, dispatch... searching now.
+251030	He's done, subject down!
+251031	846, ramming again!
+251032	Dispatch, someone's been riding our ass for a while...
+251033	Dispatch, we need fire rescue now!
+251034	Gonna be OKAY, alright? You're gonna be fine.
+251035	Ma'am, take a deep breath.
+251036	I got an officer down here!
+251037	846, reporting an additional crime scene on my location...
+251038	Hey! Drop the gun, fucking drop it now!
+251039	846, no visual on any subjects, trying to find them.
+251040	Get those hands up and come out now!
+251041	Okay, checks out.
+251042	I'm not playing with you, this is your last chance.
+251043	They're down! Scratch one!
+251044	Keep 'em tied up until NOOSE arrives.
+251045	Yeah, I think I see them!
+251046	846, subject got on a boat.
+251047	Dispatch, we're moving on.
+251048	Right fucking now!
+251049	846, we need rescue over here, got a civilian down.
+251050	Put her down!
+251051	Stay right there. Do not move.
+251052	K9 unit is on scene!
+251053	I need some police here, now!
+251054	846, gonna PIT them now!
+251055	It's not a show, move along.
+251056	Dispatch, I got 'em, they're in custody
+251057	846, I no longer have a visual, still looking.
+251058	Now, now! Take the shot!
+251059	I got eyes on her, she's reloading!
+251060	We're way past talking.
+251061	Right there! Put her down!
+251062	Watch his rifle!
+251063	C'mon, push up!
+251064	That's gotta get handled...
+251065	Shit, officer down! officer down!
+251066	Right there! There!
+251067	Okay, no sudden movements, you hear me?
+251068	Shots fired! Shots fired here!
+251069	Hey, put that away. Now.
+251070	They're still here, spread out and search!
+251071	Don't test me, stay there!
+251072	Stop... resisting!
+251073	You need to listen! Stop the vehicle!
+251074	You get a pass this time, don't try this shit again.
+251075	Dispatch, we're blocking and ready ahead of the suspect!
+251076	846, suspect has a lot of blood on them.
+251077	No good, they're still moving!
+251078	Suspects are in cover!
+251079	Watch yourself out here...
+251080	Hold fire until they move.
+251081	Okay, we'll be here.
+251082	Hey slow down. I wanna talk to you.
+251083	Lost visual, dispatch. Moving to search now.
+251084	846 ready!
+251085	Stay on that gun!
+251086	Where's my fucking backup?
+251087	She's down! Not getting up!
+251088	Suspect stopped! Stay cautious!
+251089	Hey, ma'am.
+251090	Police! You guys really aren't looking innocent!
+251091	846, the suspect just turned violent!
+251092	846, subject is a white male, around 5'10.
+251093	You're hundred percent certain you didn't see anything?
+251094	He could be armed, watch him!
+251095	Okay, you gotta be normal, or you gotta go.
+251096	Ah, fuck...846, found a dead body.
+251097	I can't see them now!
+251098	846, subject has fled, I got nothing here, shit.
+251099	Fuck, oh fuck no!
+251100	What? You using your right to remain silent already?
+251101	Dispatch, got a situation here, someone's taken hostages.
+251102	I got you covered! Move!
+251103	846, we're under heavy fire down here!
+251104	846, seeing multiple blown tires on suspect vehicle!
+251105	846, gonna see what I can get from someone at the scene here.
+251106	Suspect entered a building. They're barricaded in.
+251107	Got something!
+251108	Check there!
+251109	Dispatch, can I get a description of our suspect's vehicle?
+251110	Okay. If you remember anything, I'll be over here.
+251111	That's a confirmed ID! Requesting backup!
+251112	I got eyes on another shooter!
+251113	Hmph. Cute.
+251114	Come on, get out of here.
+251115	846, looks like we might have a furry out here...
+251116	Hey, hey, don't shoot! Don't shoot me! I give up!
+251117	846, ahead of the suspect vehicle, we're ready!
+251118	846, I'm moving.
+251119	846, got a vehicle here that matches the description, running the plates.
+251120	Nothing here, dispatch. I'm going to wrap things up.
+251121	That's one down!
+251122	They got a stun gun!
+251123	Be advised, suspect vehicle flipped!
+251124	Right, okay, thanks. You're gonna want to get out of here.
+251125	Don't lose visual on any of them!
+251126	Subject's wounded, looks bad!
+251127	Weapon! She pulled out a weapon!
+251128	Just hold them here, wait for backup.
+251129	Dispatch, no visual, subject's gone... fuck.
+251130	Put those paws up!
+251131	Shots fired! Fuck, I got hit!
+251132	You're under arrest, don't try anything.
+251133	Go on, keep moving.
+251134	I see them reloading!
+251135	Now! They're in the open!
+251136	846, subject is fleeing in a boat.
+251137	Stop! Do it! Stop the vehicle!
+251138	Right now, drop it!
+251139	Dispatch, suspect's slowing!
+251140	Listen to me! Stop, or you are under arrest!
+251141	846, I need backup!
+251142	We got her pinned, hold and wait for backup.
+251143	846, K9 unit now active!
+251144	If you want to live through this, you need to surrender now!
+251145	That's another tire shot!
+251146	846, I'm bringing someone in.
+251147	Last visual I had they were headed that way!
+251148	You're starting to piss me off. Cut it out.
+251149	I don't have eyes on!
+251150	Now listen, do not move.
+251151	Yes, confirmed.
+251152	Back tire is blown!
+251153	Dispatch, I have the suspect in custody now.
+251154	Wait, this might be something...
+251155	Hey! You gotta keep moving.
+251156	Got her! She's hit!
+251157	Fire! Open fire!
+251158	846, subject in custody.
+251159	Now don't fucking move!
+251160	Shit, drop the gun! Drop the gun!
+251161	Watch the gun, watch the fucking gun!
+251162	Alright, but if you remember anything, you tell me.
+251163	You're under arrest! Do exactly what I say!
+251164	See if there's anything over there!
+251165	Hold up, I need to talk to you.
+251166	Crossfire, watch that crossfire!
+251167	846, shots fired!
+251168	Lady, you gotta move this vehicle.
+251169	I can't get there!
+251170	846, subject is attempting to escape on a scooter.
+251171	Dispatch, subject took a police vehicle.
+251172	You tried to get creative with that one.
+251173	Hamlet PD. We need to talk.
+251174	Listen to me, you need to leave now!
+251175	Don't be a problem I have to fix.
+251176	846, subject headed north on foot!
+251177	You stop right now!
+251178	Dispatch, can't take much more, I need backup!
+251179	Dispatch, I'm at the scene, spotted the subject.

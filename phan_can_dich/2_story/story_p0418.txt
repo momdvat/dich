@@ -1,0 +1,294 @@
+# GTA6 VIET HOA | phan story_p0418 | 288 dong | id 134398-134687
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 288 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0418_ban_dich.tsv
+# --- nhom 0x41e6163ab50b0998 ---
+134398	~sl:0:3.29~Yeah, no. Fuck that. Shit's not kicking off.~sl:0.21~We gotta make sure this thing goes smooth as possible for these dumbfucks.
+134399	Need me to hang around?
+134400	Okay, I'm gonna try from over here. Don't switch over!
+134401	~sl:0:3.5~How much, huh? How much is he paying you to fuck me?~sl:0.92~Worth getting' yo' wig split?
+134402	I got it, allow me.
+134403	No sudden moves.
+134404	Good thing we're going to...
+134405	Whoa, man, no, c'mon. She's one of us!
+134406	~sl:0:2.16~There are good jobs and bad jobs.~sl:0.08:2.14~I mean, I don't know how anyone would choose~sl:0.03~to come to an airport every day, but...
+134407	Let me try that.~n~~m~Yeah.
+134408	Just made it.
+134409	~sl:0:2.84~I got you. I'm gonna head on over soon as I switch uniforms.~sl:0.38~I'll let you know when I'm up on the roof.
+134410	Uh, we're gonna miss our window. Can you go in?
+134412	Okay, delete that. I look blind.~n~~m~What? You look cute!
+134413	~sl:0:1.46~I'm fine, really.~sl:0.4:4.28~This is Milano cashmere, it didn't just fall off the rack at Endzone.~sl:0.09~You wouldn't know where to start.
+134414	No money, bro.
+134415	~sl:0:2.2~Where, um... Wh-where did you learn?~sl:0.44~Actually, y'know what? Never mind. I'll bore you to death.
+134416	I can jump from here! Just hold on!
+134417	We're not done here. Remember, Lucia's still with them.
+134418	I hear gunfire. Is that you?
+134419	Keep going along the rooftops and don't get seen.
+134420	Get out of here. I don't do small talk.
+134421	See that gap under the landing gear?
+134422	Sure, alright. Whatever.
+134423	Nice! Keep it coming!
+134424	Uh, you got a form I have to sign? Or something?
+134425	Yeah, need to be a regular check, at the start of the month.
+134426	Oh, my God. Look, there's a bathroom right over there.
+134427	You got a ride?
+134428	~sl:0:0.82~What do you want me to tell you?~sl:0:1.68~I don't have a record for collection here.~sl:0:1.42~What am I supposed to do?
+134429	Janice, right?
+134430	Gotcha! Piece of shit...
+134431	Alright, let's roll.
+134432	This is baby shit.
+134433	You're not the only one with plans, bro.
+134434	Where are you going? We gotta get loading.
+134435	C'mon, a little sense of urgency!
+134436	Fuck, forget it, we need to abort!
+134437	Yeah, you fucked up.
+134438	~sl:0:2.23~No, no, no time, señor, no time!
+134439	Yours.
+134440	It's just a little nightcap for our sommelier friend.
+134441	Then it's up to us to bring it over the line.
+134442	~sl:2.13~No!
+134443	After that, it won't take me too long to erase Lucia's footprint.
+134444	~sl:1.63~~tone~ [quiet laugh] ~tone~They should fire that fucking guy, man. Fucking joke.
+134445	~t~In Russian: You're powerless! Let go.
+134446	~sl:0:3.7~No, s-seriously. You get to travel, I love traveling,~sl:0~and- and meeting all kinds of interesting people, and the wine.
+134447	Whatever, come on.
+134448	~sl:0:1.16~Yo, Cisco, what's up?
+134449	And by the time that anybody finds the bodies,
+134450	Oh. You mean outside of the Côte-Rôtie?
+134451	C'mon, what're you doing, man.
+134452	The coffee here is more like battery acid.
+134453	~sl:0:2.23~Got it. I'm over here thinking "who's this guy?".~sl:1.05:0.7~Go.
+134454	~sl:0:1.1~The woman in the beige.~sl:0.96~Gate E4. That's Janice.
+134455	Really easy shit!
+134456	Look, next step, we sell the hard drive.
+134457	Can't do nothin'.
+134458	Come on, we don't have a lot of time, man. Get moving.
+134459	Just stay calm.
+134460	Now's the time.
+134461	You don't know that he's not coming back any more than I believe that he is.
+134462	I thought... ah, shit.
+134463	Jason, bag.
+134464	It wasn't you, Juicy, was it?
+134465	It's my money, motherfucker!
+134466	You know how important this is. For all of us.
+134467	That's in. Here.
+134468	Oh... my God.
+134469	You cannot be here. You've been instructed to leave. Now go!
+134470	It's gonna be beautiful, man.
+134471	Jason, you with me or what?
+134472	~sl:0:2.52~When you gonna learn, Raul? It's me, motherfucker...~sl:0~I'm the king of this shit!
+134473	I need you over here!
+134474	Alright, I'm comin'... I'm coming, motherfucker.
+134475	I'm still standing, bitch.
+134476	I can't find my balance if you keep switching.
+134477	Gotta move fast.
+134478	Why? You got a problem with that?
+134479	the most. My money is on Camila.
+134480	Stay down, bitch!
+134481	What's going on? I thought you had him.
+134482	We're totally safe here, if that's your concern.
+134483	We keep going over and over the same issue.
+134484	Steer this fucking thing, will you?
+134485	there is literally something wrong with you.
+134486	Just give a little tap here.
+134487	Oh, shit. Shit.~n~~m~Nate, tell me the money's there.
+134488	Hey, I don't like what I'm hearing, guys.
+134489	~sl:0:4.15~If it's feeling that way, just means we've done our job.~sl:0.07~Getting in was never going to be the issue. It's getting out.
+134490	Like I said, you need me for anything, just shout.
+134491	~sl:0:1.55~It's okay, Carl, it's only me.
+134492	Sure. Spread your legs and let's go.
+134493	~sl:2.9:1.05~No...
+134494	Someone gonna sign for this thing?
+134495	Nice work.
+134496	~sl:0:0.95~Yeah.~sl:5.23~Gimme that shit.
+134497	I'm not even that hungry, anyway.
+134498	Yo, choke on one!
+134499	Yeah, keep talking.
+134500	Easy win!
+134501	Make your move, bro. C'mon.
+134502	We keep this up, we'll be out of here in no time.
+134503	Karim, you there?
+134504	We're here to make sure you can work without any issues.
+134505	Perfect. You see how this works? Mutual respect. Give and take.
+134506	Yeah! I'mma fucking do you, Payday!
+134507	Catch, man.
+134508	~sl:0:1.9~Andrea, Francisco's out of the way.~sl:0.42~I still need to get hold of the truck.
+134509	You and this guy in the front.~n~~m~Ah, sí.
+134510	Don't move, bitch. Nate,
+134511	Gotta check for oxidation.
+134512	They're waiting on you in that elevator.
+134514	Oh, shit! I'm puttin' it in the group, bro!
+134515	Found a... to... inside...
+134516	Oh, you're scared...
+134517	~sl:0:1.08~Are you serious, dude?
+134518	You busy?
+134519	Catch the bag!
+134520	It's totally unacceptable. Someone has to get billed for this.
+134521	C'mon, start swapping these bags.
+134522	The water, that's what we're aiming for, right?
+134523	Hey, Juice? Come grab some bags.
+134524	Know what I'm sayin'?~n~~m~Right.
+134525	Jason, I need you back with me.
+134526	~sl:0:1.77~I said check the fucking bags, man!
+134527	~sl:0:1.19~Oh, my God!~sl:0.27:2.25~Oh, I am so sorry! I-
+134528	Come back over here!
+134529	Theatre major.
+134530	And KG's.
+134531	~sl:0:2.12~I'm gonna remember your face, Janice!~sl:0.79~Whatever the fuck your fucking name is!
+134532	Let's coordinate, man!
+134533	~sl:0:1.51~Jason, what the fuck?~sl:0.13~Lucia's already in the vault. You're out of time.
+134534	Had to cancel his flight last minute.
+134535	Whenever you're ready. I assume you're ready?
+# --- nhom 0xf5f8d15819598ca7 ---
+134536	Please act accordingly if you hear an 'animal' say anything like:
+134537	and all citizens are required to report any suspicious activity.
+134538	Hunting season is here and this year,
+134539	Furry activity of any kind is illegal in the state of Leonida,
+134540	Licensed hunters are authorized to shoot any Furry on sight.
+134541	Uwu. Rawr xD. Or hewwo.
+134542	This message is paid for by the Anti-Furry Association.
+134543	we're taking down the most terrifying beast of all: the Furry.
+# --- nhom 0xaa48e069a8149b5f ---
+134544	What, you wanna take a ride on the Chester train or somethin'? Sorry, not interested. Anymore...
+134545	Man, cut the shit already!
+134546	What a time!
+134547	Oowee... ain't my business...
+134548	~sl:0:3.24~Oh, and maybe I'll also do an Astronomy course, so I can show people the~sl:0:3.19~Dinorama Stintus galaxy that's about to end all life as we know it.~sl:0~Oh yeah, baby... we need to put these tickets on sale today!
+134549	Yeah... what is it?
+134550	I don't mind you following me, but you might not like where you end up...
+134551	This is nothow I like to use my free time!
+134552	Fuckin' dumbass!
+134553	The hell's goin' on over here?
+134554	Hey there, beautiful...
+134555	Make sure you leave 'em your number...
+134556	Pulled out a chunk of my damn mustache... it's just now growing back! All 'cause I read his mind!
+134557	Hey baby, we gotta roll... they only got the free tenders for another twenty minutes!
+134558	Hey, I'm not talking to myself here!
+134559	Need some more beans for my bunker pantry... couple of pintos... mmm...
+134560	Not too sure about that...
+134561	Big ol' orgy at the graduation ceremony. We're cooking with grease, baby!
+134562	~sl:0:3.71~Oh man, I feel that. I was thinkin' the other day how there was some deception~sl:0:2.05~in the marketing of this place. I mean...~sl:0~a bench press by the pool is nice, but “fitness center” is a stretch...
+134563	You better get off me!
+134564	Big Jase, you got some mace?
+134565	Hey, you can't see?
+134566	Me and Shanese sure do love takin' visitors... just, y'know, whenever you get the urge...
+134567	Don't ever let nobody make you feel bad for being yourself, you hear me?
+134568	~sl:0:2.69~It's written all over your face what you're thinking...~sl:0:4.95~me, you, powdered sugar and a high-resolution film camera...~sl:0~mmm, yeah I got a knack for mind reading...
+134569	Why don't we just do this forever?
+134570	Positive vibes only.
+134571	Whoa, huh...
+134572	Howdy!
+134573	Whoa, hey, is this necessary?
+134574	Howdy, stranger!
+134575	Smokestack. Hiya, Lu...
+134576	~sl:0:1.96~was tryin' to run to Spender's to get some new ones~sl:0:2.85~but his leg was broke so then he tried to go to the hospital~sl:0:3.3~but he ain't have insurance so I had to sew him up myself real quick but~sl:0:2.89~I didn't have no needle and thread, just floss and a paper clip~sl:0~but I did a good job he just didn't have no anesthesia...
+134577	Ain't my vibe...
+134578	You goin' the same place as me? Ain't that funny...
+134579	You really been stickin' it to the man lately, huh?
+134580	Uh... howdy.
+134581	Quit while you're ahead...
+134582	Hey! You don't fuckin' talk to my lady like that, you understand?
+134583	Feelin' better today, I see...
+134584	You gonna see 'bout our toilet soon? Whatever you find in there, we are not responsible...
+134585	Okay... to each their own...
+134586	I make 'em swoon, what can I say?
+134587	Honey, let's mosey on over to uh... far away...
+134588	Wait a minute... now what the hell do you want?
+134589	Hey there, Nesey-poo...
+134590	Don't you worry 'bout that...
+134591	Well, he's a wild one...
+134592	Vicki, howdy-do...
+134593	You stop, dammit!
+134594	Just get the hell on away from me!
+134595	Real fuckin' cute... fine then!
+134596	Let's just skip on over to where we s'posed to be...
+134597	Damn, baby, you're too sweet...
+134598	It's a free country, ain't it?
+134599	Nighty-night then...
+134600	You kiddin' me? Somebody sent you to get my bunker plans, huh? Well, they'll never get 'em!
+134601	I can't believe it...
+134602	You are one crazy son of a bitch, you know that?
+134603	Yesiree...
+134604	Oh, I get you. We should at least be able to pay our rents with a damn check. I don't know who Linda thinks she is...
+134605	Gettin' some “me” time in today?
+134606	Danny boy! What's goin' on?
+134607	Made a new friend in the parking lot the other night... you wouldn't believe... a whole fuckin' vampire...
+134608	Oh, uh... this ain't really my good side...
+134609	Whose heart you plannin' on breakin' tonight?
+134610	Goddamn peachy!
+134611	Were we quiet enough for ya last night?
+134612	~sl:0:1.29~He didn't even have to look at me...~sl:0:6.01~I walked by and heard his brainwaves call out to me, “Chester. Chester.~sl:0:7.08~Let me rub this delicious, creamy peanut butter all over your natural.” Golly!
+134613	Alright, well, I'll see ya...
+134614	What the shit, man...
+134615	Let all that foolishness go. It is unbecoming.
+134616	Well, you know where to find me and my lady...
+134617	Them pamphlets ain't just for decoration, you know. Might find some sexy shit to do...
+134618	Fuckin' prick.
+134619	Holy smokes... you okay?
+134620	Just one minute there...
+134621	There's my baby!
+134622	Somebody finally got their head outta their ass, huh?
+134623	You hearing me?
+134624	Think I might build me and Shanese one of these underground... maybe fill it with chicken broth... save water...
+134625	Jeez Louise...
+134626	~sl:0:2.8~Think Danny had to go down to the station today and give a statement...~sl:0~After what he saw in that room, oowee! Who needs that many chainsaws?
+134627	Give it a damn rest.
+134628	You didn't finish driver's ed or somethin'?
+134629	Hey, J, you're lookin' good, man! Right on the mend...
+134630	That is some crazy shit right there...
+134631	Hey, I mean it! I will fuck you up!
+134632	You just don't know what to do, do ya?
+134633	Hey now, hey, hey, hey... we're good... you're good... gimme a good exhale...
+134634	If you're good, I'm great.
+134635	Howdy, J-Dog...
+134636	Vick the Dick! I'm just teasing...
+134637	Just walkin' in the light, my friend... walkin' in the light...
+134638	Why would you even say that? Sheesh.
+134639	You better be fuckin' kidding me...
+134640	Might organize us a lil' community event... Grown Up Prom Night or somethin'... go crazy...
+134641	Oh brother...
+134642	We gotta get back to our shit, huh?
+134643	Yeah, you messed with the wrong one today!
+134644	Could be...
+134645	Nut case...
+134646	Howdy, Lucia, wouldn't wanna be ya, hahaha, just kiddin'...
+134647	You're up mighty late...
+134648	Dammit, man, shit...
+134649	You know what... I don't deserve none of this shit here! I ain't dealing with it! Sue me!
+134650	Ah, back to our regularly scheduled program...
+134651	I got some red velvet shroom cupcakes for next weekend we can feed each other... rub on each other... mmm...
+134652	Well, till next time...
+134653	Mmhm, don't embarrass yourself out here...
+134654	You bring the mean outta everybody you meet, I reckon!
+134655	Oh shit... fuck...
+134656	Get it all out your system then...
+134657	Oh man... you just let me know who's responsible for all that and I'll go kick their ass!
+134658	Oh... yeah...
+134659	Think it's gonna be a fine night tonight...
+134660	This is my spot, bud... you're gonna have to roll out...
+134661	I hear that...
+134662	Pardon me...
+134663	Hey, wait... you alright?
+134664	~sl:0:3.31~Gotta have it. Plus, who knows... by the time we find you, you might have it...~sl:0:3.37~the disease, the mutation, the lumpy growths on your privates...~sl:0:3.13~whatever the hell it's gonna be, but believe you me it's gonna be something...~sl:0.07~and you need to see it coming. So, get the damn camera...
+134665	Oh hey...
+134666	~sl:0:2.88~It's getting closer, Nesey-poo... I can feel it!~sl:0:4.73~The vibrations of the universe, mmhmm... the end is around the corner!~sl:0:2.61~I think we should start planning our Last Day party,~sl:0:2.87~and I already made a shortlist of all the essential elements we're gonna need.
+134667	Mmm. Don't like that...
+134668	Hey... you see this?
+134669	I can't prove it, but I know she did it...
+134670	Hey there, Lu!
+134671	Crazy motherfuckers out here... when the end comes, it's just you and me, baby... I ain't saving nobody else...
+134672	How 'bout you just leave me be?
+134673	The hell are you doing out here?
+134674	Can't all be winners...
+134675	That you callin? Can't get enough of me, can ya?
+134676	Oowee!
+134677	~sl:0:2.54~Giant fuckin' water slide filled with Logger.~sl:0:2.67~Two hundred pounds of rib tips for the eating contest.~sl:0:4.84~Couple of breastfeeding strippers, a spanking station, and a tattoo booth...
+134678	How's it goin' for ya so far today?
+134679	Ain't no need to carry 'round here, you know...
+134680	You sure do have an interesting sense of humor...
+134681	~sl:0:1.69~I had to pour some mouthwash on the wound,~sl:0~but I don't think it hurt him too bad, he was just screaming... loud.
+134682	Hey, are you okay? I'm sensing a lil' hostility this way...
+134683	Dammit... I knew that was coming...
+134684	Hands off, before I take that as an invitation...
+134685	Ain't nothin' over here for you, understand?
+134686	We're gonna dip... just... just right now...
+134687	~sl:0:4.23~I'd have followed up with her, but I was in a rush... Nesey needed her Sugartips.~sl:0:3.73~But I also ran into a fella on the condiments aisle... my favorite aisle...~sl:0:2.29~looking at some natural peanut butter.

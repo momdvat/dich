@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan final_p0845 | 350 dong | id 456259-456609
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0845_ban_dich.tsv
+# --- nhom 0x5d9e90b6d1695111 ---
+456259	Tactical Shirts
+456260	DNWPLY x Eris High Tops
+456261	Cut Off Shorts
+456262	Transmission
+456263	This will free up a spot in one of your garages. ~1~ can't be recovered after you sell it. Any stash bags stored in this vehicle will be lost.
+456264	Back Right Leg
+456265	Dangles
+456266	Mini Dresses
+456267	Frames
+456268	Track Jackets
+456269	Scoop
+456270	The main body, receiver, or frame.
+456271	Halter Neck Tops
+456272	Improves ranged damage.
+456273	Plain Spinner
+456274	Hood Pins
+456275	Screws, adapters, and other details.
+456276	Heavy, belt-fed military firepower.
+456277	Canards
+456278	Basketball Sneakers
+456279	Chains
+456280	Rim Layouts
+456281	Forends
+456283	Future Vintage Cargo Pants
+456284	Complete all races at Hit 'n' Run VC - Ocean Beach
+456285	Customs 90~case_lower~s~case_end~ Sneakers
+456286	Origins Shorts
+456287	Loafers
+456288	Grillz
+456289	Improves recovery speed after firing.
+456290	Suppressors
+456291	Respray
+456292	Color
+456293	Repair Unregistered Vehicle for ~1$~?
+456294	Birch
+456295	Changes ammo capacity.
+456296	Triggers
+456297	Sidearms
+456298	Lounge T-Shirts
+456299	Wildlife
+456300	Basic Hoodies
+456301	Tennis Shoes
+456302	You need to restore the bodywork for a one-off fee of ~1$~ to buy this mod.
+456303	Football Jersey
+456304	Basketball Jersey
+456305	Upholstery Layouts
+456306	Future Vintage Crop Tops
+456307	Sports Shorts
+456308	Basic Baseball Caps
+456309	Traditional frames and attachments.
+456310	Improves stability while aiming.
+456311	Trim
+456312	Removes the Pay 'n' Spray paint applied.~n~Since you don't own this vehicle, any money spent on it may be lost.
+456313	Dresses
+456314	Receivers
+456315	Bad Paint
+456316	Training Sneakers
+456317	Decals
+456318	Shirt Jackets
+456319	Underglow Back
+456320	Henley T-Shirts
+456321	Brakes
+456322	Brand Merch
+456323	Bras
+456324	Motor
+456325	Graphic Sweatshirts
+456326	Mirrors
+456327	Calipers
+456328	Aftermarket visual styles.
+456329	Forged
+456330	Real Dimez Merch
+456331	This is a unique vehicle. Are you sure you want to purchase this mod and lose the unique name?
+456332	Elite Crop Tops
+456333	Tank Tops
+456334	Short Nails
+456335	Retro T-Shirts
+456336	Window Tints
+456337	Colored Combos
+456338	Chinos
+456339	Mini
+456340	Maple
+456341	Reduces recoil and noise.
+456342	Plaid Shirt
+456343	Stocks
+456344	Spare Wheels
+456345	School
+456346	Froogal Sleeveless Tops
+456347	Evening Pants
+456348	Front Lights
+456349	Front Legs
+456350	Lounge Hoodies
+456351	Rim Colors
+456352	Basic
+456353	Wheelie Bar
+456354	Sell for ~1$~?
+456355	Basic T-Shirts
+456356	Cropped
+456357	Tailored Pants
+456358	Strapless Tops
+456359	Phone Cases
+456360	Magazines
+456361	Primary Frame
+456362	Elite Bodysuits
+456363	Origins Classic Sneakers
+456364	~1~ (Restore)
+456365	Windows
+456366	Baseball
+456367	Cargo Pants
+456368	Cropped Lounge Hoodies
+456369	T-Shirts
+456370	Suit Pants
+456371	Exhaust Flame
+456372	Leather Jacket
+456373	Plate Position
+456374	Baseball Caps
+456375	Origins High Tops
+456376	Elite T-Shirts
+456377	Launcher Ammo
+456378	Win every Gellhorn Raceway race
+456379	Maxi
+456380	Saddles
+456381	Attachments
+456382	Repair for ~1$~?
+456383	Basic Leggings
+456384	Brogues
+456385	Makes manual targeting easier.
+456386	Firearm Ammo
+456387	Jumpsuit
+456388	Powerful, bolt-action, scoped weapons.
+456389	Hairstyle
+456390	Handlebars
+456391	Colorful
+456392	Interests
+456393	Induction
+456394	~1~ ~BLIP_STYLE_PERSONAL_VEHICLE~ can't be recovered after you sell it.
+456395	Elite Ripstop Track Jackets
+456396	Large metal parts attached to the frame.
+456397	Elite Bomber Jackets
+456398	Plate Style
+456399	Magazine Styles
+456400	Right Leg
+456401	Retro Hoodies
+456402	Baldur Tires Tank Top
+456403	Retro Sweatpants
+456404	Bundles
+456405	Snowflake
+456406	Plate Mount
+456407	Lightbars
+456408	Shifter Heads
+456409	Intakes
+456410	Rim Size
+456411	Baseball Jersey
+456412	Casual Shirts
+456413	Layout
+456414	Flat Brim Caps
+456415	Evening Jackets
+456416	Retro Sweatshirts
+456417	Earn a medal in every racing challenge except those at the Mud Club
+456418	Brake Rotors
+456419	247 Tank Top
+456420	Diffuser
+456421	Mod Shop Modifications
+456422	Stitching
+456423	Designer
+456424	Tactical Pants
+456425	Facial Hair Color
+456426	Head & Neck
+456427	Removes the Pay 'n' Spray paint applied to this vehicle.
+456428	Nerf Guards
+456429	Truck Bed Lights
+456430	Bargain Sweatshirts
+456431	You'll need to repair your vehicle before making modifications.
+456432	Pistol Grips
+456433	Finish in the top three in every superbike race at Gellhorn Raceway
+456434	Front Fairing
+456435	Steering Angle
+456436	Adds extra cosmetic flair.
+456437	Retro Jeans
+456438	Dye
+456439	Secondary Parts & Attachments
+456440	Vintage Leather Boots
+456441	Melee Weapons
+456442	Suit
+456443	Muzzles
+456444	Bolts
+456445	Back Legs
+456446	Changes individual areas and materials.
+456447	Drive Type
+456448	Splitter
+456449	Basic Shorts
+456450	Side Steps
+456451	Roof Rack Lights
+456452	Ask To See My Rod Cap
+456453	Adjusts pull weight and feel.
+456454	Hats
+456455	Installing this will remove ~1~
+456456	Modifications to optimize airflow to the engine.
+456457	Restore Paint Job for ~1$~?
+456458	Vintage T-Shirts
+456459	Team Shorts
+456460	Bargain Sneakers
+456461	Longarms
+456462	~1~ ~BLIP_STYLE_PERSONAL_VEHICLE~ can't be recovered after you sell it. You'll keep any stash bags in the trunk.
+456463	Bikinis
+456464	Crop Top
+456465	Close Range
+456466	Patterned Leather
+456467	Ammo & Equipment
+456468	Spoked
+456469	Retro Sunglasses
+456470	Facial Hair Style
+456471	Automatic magazine-based firearms.
+456472	Buy and change name?
+456473	Bargains
+456474	90~case_lower~s~case_end~ Sneakers
+456475	Underglow Front
+456476	Semi-automatic, accurate, and versatile.
+456477	Steering Wheel
+456478	Drift
+456479	Jeans
+456480	Novelty
+456481	Machine Guns
+456482	Six Panel Curved Peak
+456483	Customs High Tops
+456484	Patterned T-Shirts
+456485	Vintage Sleeveless Tops
+456486	Rear Window
+456487	Forks
+456488	Jackets
+456489	Sarongs
+456490	Barrels
+456491	2 Wing Spinner
+456492	Skirt Splitter
+456493	Origins Track Shirts
+456494	Pastel
+456495	Recommended
+456496	You need to restore the engine for a one-off fee of ~1$~ to buy this mod.
+456497	Coatings and platings.
+456498	Rear Accessories
+456499	Necklaces
+456500	Evening Suit
+456501	Elite Hoodies
+456502	Emission Effects
+456503	Long Nails
+456504	Hazmat Suits
+456505	Assault Rifles
+456506	Wood Furniture
+456507	Elite Sweatshirts
+456508	Patterned Short Sleeve Shirts
+456509	Complete all races at the Mud Club
+456510	Windshield Tints
+456511	Vintage Sneakers
+456512	Turbofan
+456513	Basic Low Tops
+456514	Collectibles
+456515	Future Vintage Tank Tops
+456516	Rear Bed Lights
+456517	Extras
+456518	Vibrant
+456519	Mid Range
+456520	Snorkel Head
+456521	Vintage Cutoffs
+456522	Shaves
+456523	Adds a patterned cosmetic skin.
+456524	Skinny Jeans
+456525	Full Body Paint
+456526	Palettes
+456527	Illuminates targets in the dark.
+456528	Hair Color
+456529	Lip
+456530	Linen Blazers
+456531	Curb Feelers
+456532	Elite Shorts
+456533	Sleeveless T-Shirts
+456534	Stored at ~1~
+456535	Mag
+456536	Beadlock
+456537	Shotguns
+456538	Linen Shirts
+456539	You need to restore the wheels for a one-off fee of ~1$~ to buy this mod.
+456540	Installing this will remove an existing mod.
+456541	Upholstery Color
+456542	Polo
+456543	Strut Brace
+456544	Large-caliber explosive projectiles.
+456545	Skid Plate
+456546	Replace Unique Livery For ~1$~?
+456547	Complete all races at Animal Crackers - Redshaw's
+456548	Torso
+456549	Front
+456550	You don't currently own this vehicle so any money spent on it may be lost.
+456551	Bull Bar Skid Plates
+456552	Shifter Arms
+456553	Evening Suits
+456554	Fade
+456555	Classic Runners
+456556	Sprocket
+456557	Handguards
+456558	Rings
+456559	Novelty Star Shades
+456560	Foregrips
+456561	Magwells
+456562	Pattern
+456563	Stored Vehicles
+456564	Bracelets
+456565	Remove Unique Livery & Stickers For ~1$~?
+456566	Rear Mudguards
+456567	Submachine Guns
+456568	Cargo Shorts
+456569	Basic High Tops
+456570	This is a unique vehicle. Are you sure you want to register this vehicle and lose the unique name?
+456571	Eyebrow
+456572	Exhaust
+456573	Front Mudguards
+456574	Long Sleeve Trucker
+456575	Elite Track Shirts
+456576	Bangles
+456577	Vintage Eyewear
+456578	Sump Guards
+456579	Elite Sports Bras
+456580	Finish in the top three in every Hit 'n' Run VC race
+456581	Applies popular color combinations.
+456582	Earbuds
+456583	Traditional material options.
+456584	Front Window
+456585	Earn a medal in every Mud Club racing challenge
+456586	Restore Paint for ~1$~? (Unregistered Vehicle)
+456587	Elite Track Pants
+456588	Finish in the top three in every Animal Crackers race
+456589	Vintage Leather Jackets
+456590	Plain Color
+456591	Midi
+456592	Bolts and barrels within the frame.
+456593	Short Sleeve Shirts
+456594	Mom Jeans
+456595	This will remove any unique livery, wrap, and stickers from the vehicle. They can't be purchased again if removed.
+456596	You need to restore the interior for a one-off fee of ~1$~ to buy this mod.
+456597	Complete all races at Hit 'n' Run VC - Salton
+456598	Basketball Jerseys
+456599	Origins Baseball Caps
+456600	Earn gold in every racing challenge except those at the Mud Club
+456601	Gilets
+456602	Retro Denim Jackets
+456603	Suspension Kits
+456604	Origins T-Shirts
+456605	Buy and Restore for ~2$~?
+456606	Rim Style
+456607	Win both races at Ambrosia Raceway
+456608	Compact, fast firing, and inaccurate.
+456609	Spoiler

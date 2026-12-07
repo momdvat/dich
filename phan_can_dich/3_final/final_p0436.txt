@@ -1,0 +1,295 @@
+# GTA6 VIET HOA | phan final_p0436 | 290 dong | id 346850-347139
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 290 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0436_ban_dich.tsv
+# --- nhom 0x5cc2b01908233324 ---
+346850	Displays an arc when you aim a ~b~throwable item~b~.~n~~n~~b~Always Off:~b~ Arc will never display.
+346851	Detonate Explosives
+346852	Audio Descriptions
+346853	Quick Draw
+346854	Horizontal Follow Speed (Passenger)
+346855	Speaker Names
+346856	Choose the direction of the camera when using ~INPUTGROUP_LOOK~ to look around.~n~~n~~b~Horizontal:~b~ Push left to look right, and right to look left.
+346857	This is a subtitle.
+346858	Hold Assist
+346859	Activities
+346860	Choose whether to open the ~b~map~b~ or toggle the ~b~camera view~b~ when pressing ~INPUT_39~
+346861	Choose the background for subtitles and closed captions.~n~~n~~b~Transparent:~b~ Displays a partially transparent background.
+346862	Wanted Stars
+346863	Unrestricted
+346864	The horizontal speed of the camera when returning behind your character while flying an aircraft.
+346865	Medium View
+346866	Choose the direction of the camera when using ~INPUTGROUP_FRONTEND_MAP_ROTATE_ALL~ to rotate the 3D map.~n~~n~~b~Both:~b~ Push up to look down, and push down to look up. Push left to rotate right, and right to rotate left.
+346867	The frequency of the slow motion, cinematic view during certain vehicle crashes.
+346868	Controller Cop Scanner
+346869	Choose the movement direction when using ~INPUTGROUP_MOVE~ on foot and in a vehicle.~n~~n~~b~Default:~b~ Push up to move forwards, and down to move backwards. Push left to move left, and right to move right.
+346870	Slows down the movement of the ~b~reticle~b~ while aiming at a target.
+346871	Combat Movement Speed
+346872	Choose when to display subtitles.~n~~n~Off: Subtitles will never display.~n~~n~Mission Only: Subtitles will only display during speech critical to ~b~gameplay~b~ and ~b~story~b~.~n~~n~On: Subtitles will display for all speech.
+346873	Phone Display
+346874	The movement speed when using ~INPUTGROUP_MOVE~ during combat.~n~~n~Your default movement speed will override this setting if it's faster.~n~~n~~b~Walk:~b~ Your max speed will be a walk when ~INPUTGROUP_MOVE~ is fully pushed.
+346875	Closed Captions
+346876	Lock-On
+346877	UI Text Size
+346878	GPS Voice
+346879	Front Brake
+346880	Story Only: Displays with task destinations.~n~~n~Player Only: Displays if the player sets a destination.~n~~n~Any: Displays with any destination.~n~~n~Never: Minimap never displays with destinations.
+346881	Draws your last equipped weapon when using ~INPUT_AIM~ and pressing ~INPUT_DRAW_WEAPON~ If carrying two longarms, your off-hand weapon will be drawn instead.
+346882	In-World Marker Size
+346883	Applies a high contrast shader to threats.
+346884	Choose when the compass displays on the HUD.~n~~n~The compass can be used to support the minimap or as an alternate method of navigation.~n~~n~~b~On:~b~ Compass will always display, except during ~b~cinematic moments~b~ and ~b~cutscenes~b~.
+346885	Choose when to display subtitles.~n~~n~~b~Off:~b~ Subtitles will never display.
+346886	Aim Acceleration
+346887	Horizontal Aim Sensitivity
+346888	The camera height while on foot.
+346889	Parachute
+346890	Autosave Overwrite Warning
+346891	Persistent Center Dot
+346892	Left-Handed
+346893	Requires controller speaker to be on
+346894	The volume of all sound effects.
+346895	Displays a stylized area name on the HUD when you first discover it.
+346896	Displays a notification when a new vehicle is discovered.
+346897	Nitrous
+346898	Choose the background for subtitles and closed captions.~n~~n~~b~Solid:~b~ Displays an opaque background.
+346899	Speed (1080p)
+346900	Altimeter
+346901	How far you have to move ~INPUT_26~ to register movement. A higher deadzone means you'll have to push ~INPUT_26~ further.~n~~n~This can help with controllers experiencing ~b~stick drift~b~ to not register smaller movements.~n~~n~Lowering this value can result in unexpected movement from the stick.
+346902	The intensity of motion blur effects when moving your ~b~character~b~ or the ~b~camera~b~ quickly.
+346903	How much the camera bobs in situations such as ~b~walking~b~, ~b~running~b~, or ~b~swimming~b~.
+346904	Aiming Reticle Visibility
+346905	Restore All
+346906	Reticle
+346907	Displays instructional prompts to complete certain actions, such as ~b~hotwiring~b~, ~b~lockpicking~b~, and ~b~cloning keys~b~.~n~~n~~b~Warning:~b~ Turning this off may make parts of the game more difficult to play.
+346908	Choose how to complete actions requiring holds.~n~~n~A hold will register as a full hold when the button is pressed for 2x, 3x, or 4x less time than the default.
+346909	Map Blip Size
+346910	Super Fast
+346911	Equally balances audio across left and right channels.
+346912	Deutan
+346913	Displays feedback and confirmations on the HUD for interactions, such as for ~b~pick-ups~b~ and ~b~purchases~b~.
+346914	Zoom Scope Out
+346915	Height (On Foot)
+346916	Choose the direction of the camera when using ~INPUTGROUP_FRONTEND_MAP_ROTATE_ALL~ to rotate the 3D map.~n~~n~~b~Default:~b~ Push up to look up, and down to look down. Push left to rotate left, and right to rotate right.
+346917	Controller Speaker
+346918	Choose the audio type for any GPS directions while driving.
+346919	Run & Sprint
+346920	Aim / Strafe
+346921	Choose whether you hold or press ~INPUT_INTERACT_LOCKON~ when interacting with people and items.
+346922	The size of blips on the map.
+346923	Choose when the compass displays.~n~~n~On: Compass will display except during ~b~cinematic moments~b~ or ~b~cutscenes~b~.~n~~n~Dynamic: Compass will display only when required for gameplay.~n~~n~Off: Compass will never display.~n~~n~Turning this off will make parts of the game more difficult to play.
+346924	12 Hour
+346925	Holster
+346926	Rockstar Games
+346927	Displays ~b~vehicle name~b~, ~b~fuel~b~, and ~b~condition~b~ when you enter a vehicle.~n~~n~Can be recalled by pressing ~INPUT_REVEAL_HUD~
+346928	Vertical Follow Speed (Driver)
+346929	Show Compass while Wanted
+346930	Simplifies the interactions needed for situations such as ~b~exercising~b~, ~b~hotwiring~b~, and ~b~basketball~b~.
+346931	Displays the compass when wanted.
+346932	The unit of measurement used for temperature.
+346933	The way ~INPUTGROUP_LOOK~ responds while aiming.~n~~n~~b~Precision:~b~ Aim responsiveness is slower when partially pushing ~INPUTGROUP_LOOK~ and will increase quickly when fully pushed.
+346934	Drive-By Assist
+346935	Distance and height is measured in inches, feet, yards, and miles.
+346936	Partial
+346937	Horizontal Look Sensitivity
+346938	Choose how to access your loadout.~n~~n~~b~Hold:~b~ Hold ~INPUT_OPEN_WHEEL_MENU~ to open your loadout.
+346939	Choose when the minimap displays on the HUD.~n~~n~~b~On:~b~ Minimap will always display, except during ~b~cinematic moments~b~ and ~b~cutscenes~b~.
+346940	Choose the movement direction when using ~INPUTGROUP_MOVE~ on foot and in a vehicle.~n~~n~~b~Horizontal:~b~ Push left to move right, and right to move left.
+346941	Block / Dodge
+346942	Show Compass on HUD Reveal
+346943	Challenges
+346944	Dismount
+346945	Cellphone
+346946	Dive
+346947	Displays how much money you have on the HUD.~n~~n~Can be recalled by pressing ~INPUT_REVEAL_HUD~
+346948	Display Adjustments
+346949	Reduces enemy health and damage taken by your character.~n~~n~~b~Warning:~b~ This will significantly change the balance and experience of gameplay.
+346950	The volume of in-world media, such as the ~b~TV~b~ and ~b~radio~b~.
+346951	Zoom / Throw Path
+346952	Precision
+346953	Mini Game UI
+346954	Automatic
+346955	Interaction Markers
+346956	Cinematic Vehicle Crash Frequency
+346957	The camera height while in any vehicle including aircraft.
+346958	Temperature
+346959	Choose whether the game will display a warning message before overwriting your autosave in situations where it might cause you to lose progress.
+346960	Choose when the compass displays on the HUD.~n~~n~The compass can be used to support the minimap or as an alternate method of navigation.~n~~n~~b~Dynamic:~b~ Compass will display when driving, wanted, or when pressing ~INPUT_REVEAL_HUD~
+346961	Screen Narration
+346962	Choose the direction of the camera when using ~INPUTGROUP_FRONTEND_MAP_ROTATE_ALL~ to rotate the 3D map.~n~~n~~b~Vertical:~b~ Push up to look down, and push down to look up.
+346963	The movement speed when using ~INPUTGROUP_MOVE~ during combat.~n~~n~Your default movement speed will override this setting if it's faster.
+346964	Choose the point of view when using the phone.
+346965	Displays on-screen indicators for ~b~threats~b~ nearby or when they're in combat with you.
+346966	Ultra Fast
+346967	Privacy Policy
+346968	GTA+ Boosts
+346969	Vehicle Only
+346970	Flashbang
+346971	Choose the state of the radio when entering a vehicle.~n~~n~Turns the radio off when entering a vehicle.
+346972	Vehicle Name & Status
+346973	Automatically equips your helmet when getting on certain vehicles, such as ~b~motorcycles~b~ and ~b~bikes~b~. The helmet will be unequipped when you get off.
+346974	Displays updates on the HUD for any changes to Jason and Lucia's criminal profiles.
+346975	The volume of the UI.
+346976	Player Vitals
+346977	Free Aim
+346978	Drives you automatically to your set destination. Auto Drive can only be enabled when in ~b~cinematic camera~b~.~n~~n~~b~Unrestricted:~b~ Available in all scenarios, including situations that are less safe or may lead to collisions.
+346979	The clock format used for time.
+346980	Vehicle camera follow type.
+346981	Choose whether the camera orientation is considered when finding a position to take cover.
+346982	GTA+ Membership
+346983	The volume of the controller speaker output.
+346984	Inverts the movement of ~INPUT_MOVE_UD~ when swimming underwater.
+346985	Applies boosted colors on trails to assist with visibility and colorblindness.
+# --- nhom 0x72b2b86184bb1ba4 ---
+346986	You're a bag of shit!
+346987	Tryin' to hold on.
+346988	Aww, baby, how you feeling?
+346989	Let's get out of here before my head explodes.
+346990	Here you go, enjoy.
+346991	Just leave. Please and thank you.
+346992	You might as well smile for the camera while you're at it.
+346993	Please, okay, we're good people, don't do this.
+346994	Exactly, fuck you!
+346995	Yeah well, you can go to hell.
+346996	Oop, wrong turn.
+346997	If you don't need anything please keep it moving.
+346998	God. I don't make nearly enough for this!
+346999	No! Why did you do this?
+347000	Let's, uhh, get to that-that  thing we had at that place we love.
+347001	Just leave me be, ya hear?
+347002	Take your head out your ass, please, and watch where you going.
+347003	He saying something, better listen.
+347004	So... this ain't a thing.
+347005	Come on, walk away!
+347006	Honey, it's goin' be okay, just go pray about it. But you gotta take your goofy ass out the street!
+347007	God, yes.
+347008	What the hell you want from me, huh?
+347009	Huh, baby? What's up?
+347010	I'm tryin' to give you a chance before I call security.
+347011	Holy shit, we need to get out of here.
+347012	Better get from behind me! I ain't playin'!
+347013	Who raised you...
+347014	I can't believe this!
+347015	Got my eye on you.
+347016	Okay! This has gone far enough.
+347017	You're gonna get it!
+347018	Okay, hope you're happy!
+347019	Oh hell nah, you can take it up with him, shit.
+347020	Very true.
+347021	Now, you know that ride needs work.
+347022	Damn chump.
+347023	The hell is wrong with you? Stop!
+347024	Sorry, pay me no mind.
+347025	Can't you just- just leave me alone!
+347026	I don't even know what to say to that.
+347027	One second, dear.
+347028	Uh, yes? You lost?
+347029	Well there's a safe in the back if you really wanna press the issue.
+347030	Let's go ahead and head out, please.
+347031	There, got your wish.
+347032	I'm calling the cops! I'm gonna do it!
+347033	Let's go, I'm tryin' to get to work goddammit!
+347034	Well they went that way, 'cause you took so fucking long!
+347035	You robbing the wrong one if you think I'mma move faster just 'cause you asked.
+347036	Alright, dear.
+347037	Fuck that and fuck them, we ain't going like that!
+347038	Whatever you want, take it!
+347039	Was it me?
+347040	Uh-huh, better put that thing away.
+347041	Last bit.
+347042	Uh- I'm doing my job, being a contributing member of society, which is more than I can say for you.
+347043	Uh-huh, don't come over here.
+347044	Please, I'd just like to be left alone.
+347045	Yeah, you handsome.
+347046	Oh you sassy, huh?
+347047	Last chance here, then I'm calling the cops.
+347048	We got places to be and people to see.
+347049	You greedy motherfucker, now you already done bled us dry.
+347050	Must've lost your damn mind.
+347051	Yeah, I need to get to work.
+347052	Aww, shit okay... alright.
+347053	Police on they way, you understand?
+347054	Yo, smug lookin' ass.
+347055	C'mon, that shit worth your life? Do what they say!
+347056	My day can't get any worse.
+347057	Are you back there again?
+347058	She not wrong!
+347059	Can an old lady get by?
+347060	Look, you see these old hands? I can't move but so fast.
+347061	Huh? The hell you doin knockin' things outta people's hands?
+347062	Excuse me, need something?
+347063	Come on, I need your license, registration and insurance info.
+347064	Hey again, what's up?
+347065	I will shoot! I promise, don't press it!
+347066	Don't you mess with my people!
+347067	Ahh, you don't see me right here?
+347068	You can have whatever you want in this store, just please don't hurt the customers.
+347069	Let's fix our energy, okay?
+347070	I'm begging you, please baby, don't do this.
+347071	You- see you got me fucked up, what's the problem?
+347072	Get to moving!
+347073	Okay, well I'll be here if you change your mind.
+347074	'Ey! I worked hard for that fucking car, come back!
+347075	I feel you, sister, keep ready, that's what I say.
+347076	Excuse me, this area is off limits.
+347077	Throw them under the jail!
+347078	'Ey, 'ey, come on, really?
+347079	What- why would you do that?
+347080	You scaring me, you know that?
+347081	Listen, we ain't doing all that in here! Not today. Now if you want to fight and act a fool, go do that on your own time!
+347082	Police? I got another trespasser.
+347083	Not now, please.
+347084	Let go of me, what are you doing?
+347085	Okay, I'm not giving this any more of my energy.
+347086	Sure, you got it.
+347087	Ah! I was being complimentary, dammit!
+347088	What the fuck! Get out! You lucky my son ain't here, he'd shoot yo' ass!
+347089	So help me God, you better act like you got some damn sense.
+347090	Jesus, get out the road, what you doing?
+347091	Oh no, excuse me, you can't be there.
+347092	Hold on, baby, let me handle this.
+347093	So, you wanna get caught or? 'Cause the cops on they way.
+347094	Don't touch me with those dry ass, wrinkled, dirty fingers!
+347095	Lil' punk.
+347096	Good luck. I'm done with all this nonsense.
+347097	Look at me. There's forgiveness with the Lord, or, or he's gonna kick your ass!
+347098	Ahh! Oh, you a lunatic!
+347099	Uhh, you got something you need to get off your chest?
+347100	You got what you came for, just go now.
+347101	Wha-? You need to leave now!
+347102	You wanna say something?
+347103	Oh. You ugly inside I see.
+347104	There, right there!
+347105	Y-y-you need help with something?
+347106	Sorry, not interested.
+347107	Lord give me strength.
+347108	Keep slaying.
+347109	I'm going as fast as I can.
+347110	Absolutely, wanna step in here?
+347111	You got it, I'll just excuse myself.
+347112	Umm, your mama ain't teach you no manners?
+347113	What the fuck, what you doing? Is this 'cause of what I said?
+347114	I'mma kill yo' ass!
+347115	Come on now, all that ain't necessary.
+347116	Cut it out! Bullies always get what they deserve.
+347117	Keep those ashy ass hands off of me!
+347118	Let us do our thing in peace, dang.
+347119	What the hell? Why are you torturing me?
+347120	Don't start with me, I'm old enough to be your mama.
+347121	Young man, get away!
+347122	Yes dear.
+347123	I'mma let the boys handle your sweet ass.
+347124	Who you think you walking up on?
+347125	I ain't bothered a lick...
+347126	What's happening over here?
+347127	These eyes getting old.
+347128	I better get going.
+347129	Would you mind moving back a little?
+347130	Oh my god, that was nasty.
+347131	Have a good rest of your day.
+347132	Umm, are we good now?
+347133	I can't, I won't. I'm done!
+347134	What the hell! Shit hard enough as it is for me, why would you go and do that?
+347135	What the hell you doing with that?
+347136	No weapons in the store, please.
+347137	Are you following us?
+347138	Oh my God, what the fuck was that?
+347139	Yeah, yeah, I got it.

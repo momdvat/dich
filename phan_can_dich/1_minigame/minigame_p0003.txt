@@ -1,0 +1,185 @@
+# GTA6 VIET HOA | phan minigame_p0003 | 181 dong | id 526-707
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 181 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: minigame_p0003_ban_dich.tsv
+# --- nhom 0x4f80fceb8692ce94 ---
+526	Another vain attempt by a pathetic heap of animated man flesh.
+527	Day forty-two, perhaps today holds the answers to everything.
+528	Keep on culling! You got this!
+529	~sl:0:1.94~In the interest of public safety,~sl:0:3.09~your local multinational retailers will remain open~sl:0~for your continued convenience. Have a pleasant day.
+530	I mean, who had a literal zombie apocalypse on their bingo card?
+531	Looks like you're bleeding out down there.
+532	~sl:0:3.79~I realised I've been projecting so much onto you,~sl:0.04:2.79~my hopes, dreams,~sl:0.05~who I imagine you to be beneath that silence...
+533	You ran out the clock, and now unfortunately you're toast.
+534	Like I said you'll need all the gears to power that thing.
+535	No... the cycle... it cannot be broken, how is it possible?
+536	~sl:0:2.8~You know, you're not the only one stuck in this loop.~sl:0.27~Really try this time for both our sakes.
+537	Great, that's two gears!
+538	Useless wretch!
+539	~sl:0:3.03~I suppose you wonder who I am?~sl:0~No doubt you believe me to be the devil himself.
+540	Pathetic mortal, you shall not escape this place! Your suffering must be eternal!
+541	~sl:0:3.06~Still can't figure out how those skeletons are running.~sl:0.43:2.73~Animated by will alone or something?~sl:0.07~Okay, maybe I'm overthinking this.
+542	I can't say I'm not impressed, keep doing your thing!
+543	Gears collected, now reach the lift at the high rise.
+544	You've done this before, haven't you?
+545	Looks like an overcast day, cloudy but at least it's dry!
+546	Embrace the torment!
+547	I get it you're all action, no dialogue. Figures.
+548	Your mortal body breaks yet I persist.
+549	Just one more. This is where it usually goes wrong.
+550	I can see rain clouds on the horizon, expect some heavy rain.
+551	I told you, elevator won't work without gears to power it.
+552	Hey you, try not to die again!
+553	You think you're stuck repeating this. You're not alone.
+554	Heal up or become zombie chow again!
+555	~sl:0:3.49~I sense sequels on the horizon,~sl:0.04~shareholders grasping greedily at greater profits, I shall return!
+556	~sl:0:4.46~Your woeful defiance has almost become routine.~sl:0~Predictable. Dull. And oh, so human!
+557	You better find some health.
+558	You got gear!
+559	Good run, but you can do better!
+560	Two gears down, four more to go.
+561	~sl:0:3.8~Abandon all hope ye who enters here,~sl:0.05:2.47~for the realm of hell is full~sl:0~and now the dead are cursed to eternally walk this festering earth.
+562	I get the silence you know... you've got that 'busy not dying' energy.
+563	~sl:0:1.61~No extraction today.~sl:0~Looks like you're getting 66'000 megatons of nuclear energy instead.
+564	Stop... stop... stop!
+565	Here come the bones crew again!
+566	~sl:0:1.07~I've been thinking,~sl:0.13~there's something quietly compelling about your persistent silence.
+567	I liked that... solid effort and also quite entertaining.
+568	I shall break you!
+569	You must fail now...
+570	We are on the clock here, get moving.
+571	Hold the line. Just a little longer.
+572	Another gear collected, I think that's a new record!
+573	~sl:0:5.21~You believed you were communicating with a product of your own making,~sl:0:2~when this whole time~sl:0~you were engineering the means to bring me forth into your realm.
+574	You are mine, forever!
+575	I guess we could call this a bit of a one-sided conversation.
+576	Now you just have to find one more... again.
+577	And now, well... you're living in the results. If we can even call this living.
+578	You found one!
+579	Maybe this could be the one for both our sakes.
+580	Not bad for your first attempt.
+581	You seemed more confident a moment ago... pathetic.
+582	~sl:0:2.44~Damn place is crawling with the infected;~sl:0.05~you're going to have to thin out the horde before we can attempt a landing.
+583	~sl:0:1.47~You know where you're going by now,~sl:0~find those gears and get to the high rise before this city gets nuked.
+584	You need healing fast otherwise you'll end up like the other day.
+585	Amazing, especially for your first attempt!
+586	Find gears around the city to get it moving again. Good luck!
+587	~sl:0:4.01~Day one hundred and ninety-six... damn.~sl:0.53~How many weeks have we been at this?
+588	~sl:0:6.03~The long pig is rightfully cursed for his sin and inequity,~sl:0.14~for you gorged on the flesh of the rotten fruit that my father offered you long ago.
+589	Nice, you earned that run. Let's get back to it.
+590	Against all odds, you made it, now let's get the hell out of this place!
+591	Another gear. You're getting the hang of this.
+592	Geared up!
+593	You are breaching the design of torment itself.
+594	Nice, just a couple more left.
+595	You made it! Statistically improbable but like I kept saying not impossible!
+596	You got this champ, keep holding the line!
+597	Just a little longer, chopper is inbound!
+598	You're not following, this is where you normally die!
+599	Shit! Boney sons of bitches again.
+600	Extraction denied. Annihilation confirmed.
+601	You're continued silence is efficient. I respect that friend.
+602	Just one more left, don't mess it up this time.
+603	~sl:0:3.47~Citizens are advised to frequently disinfect any touched surfaces,~sl:0~including door handles, countertops, and any handcrafted blunt force weaponry.
+604	You're looking pretty beat up down there.
+605	Only way is up!
+606	~sl:0:2.4~They said I had a reassuring yet~sl:0:3.7~assertive tone that tested well on audience psychometrics.~sl:0.63~The masses still panicked, though...
+607	~sl:0:4.01~Rooftop is crawling with the infected, no chance we can land right away,~sl:0.03~hold them off while we secure our landing.
+608	Feels like you're about to make history... or not.
+609	These zombies can smell your blood, standing still won't help.
+610	Six gears. One lift. One chance before the city gets flattened.
+611	~sl:0:3.21~Residents are reminded that vowel sounds and plosives~sl:0~have been shown to increase transmission.
+612	Do try again. I insist.
+613	Why are you getting better? Incremental improvement wasn't in the prophecies!
+614	~sl:0:2~Looks like the power's out at the high-rise,~sl:0~you're going to have to drive the elevator manually.
+615	Find healing quick!
+616	~sl:0:4.05~I remember this place when it was all yuppies and vegan cat ladies...~sl:0.22~Boy, how things have changed.
+617	Thank you for your cooperation.
+618	~sl:0:3.17~Turn that smile upside down and do your part.~sl:0.14~Show your neighbour you care by maintaining a neutral or hostile expression.
+619	Heal up or things will end up like the other day.
+620	~sl:0:3.98~Yet... you have not won here, mortal.~sl:0~For you were infact safer inside the loop, you haven't seen the last of me!
+621	~sl:0:1.87~You were making that look easy...~sl:0.31~Right up until you got consumed by hordes of the undead.
+622	The earth is now mine and all shall burn for... forever.
+623	~sl:0:1.91~Different day, same goal:~sl:0:3.02~Find those six gears and reach the high rise for extraction~sl:0~before the military obliterate this place.
+624	~sl:0:3.33~You're really gearing up to something great!~sl:0.29~Hey, I'm just trying to provide motivational feedback, here.
+625	~sl:0:4.35~please report to your local physician to discuss assisted cremation options.~sl:0.2~Symptoms include: sweaty palms, shortness of breath,
+626	I assume you can talk. You're just choosing not to.
+627	You got this before, don't screw it up collecting the final gear.
+628	One step close to survival.
+629	You did it! I've got a cold one waiting for you, you earned it.
+630	~sl:0:3.56~How many hours have you spent in my hellish realm?~sl:0.18~Unplug, disconnect... reclaim your pathetic existence.
+631	Last time you got this close you messed up real bad, maybe don't do that.
+632	It's a total blood bath down there, just zombie blood I hope!
+633	~sl:0:2.54~you probably remembered me from the health announcements~sl:0.04~at the start of the outbreaks.
+634	Looks like you're getting turned to radioactive dust... again.
+636	~sl:0:7.39~And still you return. Still you believe. Still you vainly hope.~sl:0.04~It would be charming if it were not so utterly futile.
+637	Nice, you made it. Time to finally get out of this shithole!
+638	Rooftop's hot. You'll need to clear it before we even think about landing.
+639	~sl:0:1.8~See that timer ticking down?~sl:0:3.48~That's how long you have to find those gears and reach the rise~sl:0:2.75~before the city gets a nuclear makeover.~sl:0~No pressure... I guess.
+640	~sl:0:5.26~You know, it's kind of tiring sometimes with just me doing all the talking...~sl:0.31~That's okay, though... I respect the consistent lack of characterisation.
+641	Pretty good, let's go again!
+642	~sl:0:1.4~Remember Citizens:~sl:0:3.78~Eat Out to Help Out scheme has been temporarily suspended~sl:0~due to ongoing concerns regarding who is eating whom.
+643	Pathetic! You'll be here again shortly no doubt!
+644	~sl:0:4.67~Six gears. We tried five once. It didn't take in our focus testing.~sl:0.15~I mean, it wasn't enough to drive the lift to the rooftop.
+645	That's one step closer to extraction!
+646	City is about to get deleted, it's been nice knowing you.
+647	~sl:0:3.23~Your pathetic species let me in;~sl:0.14:4.31~opening a gateway for both me and my brethren~sl:0.07~by tinkering with forces of which you have no comprehension.
+648	Thank you for your continued cooperation.
+649	~sl:0:3.76~Citizens are advised to communicate using closed-mouth grunts,~sl:0~or preferably, hand gestures. Thank you.
+650	Elevator's waiting on you and time is ticking!
+651	~sl:0:6.44~Your so-called holy men could do nothing to oppose me.~sl:0.09~Hollow vessels corrupted by power and the black void of their own hearts.
+652	So close! Don't mess up this time.
+653	~sl:0:1.91~How did they find their way up here?~sl:0.34~You're going to have to clear them out so we can secure a landing.
+654	Weather update: storm on the horizon, not looking good...
+655	Gear head.
+656	~sl:0.15:2.06~Power is out at the High-Rise,~sl:0~the elevator to your extraction point is going to have to be driven manually.
+657	Day sixty-six... seems ominous, be extra careful out there today.
+658	With a run like that, you'd be crazy to give up now.
+659	You have come too far... this wasn't in my calculations.
+660	Okay, you're making progress.
+661	Bombs heading to Freedom City, I guess this is farewell for now...
+662	~sl:0:1.98~I don't mind the silence you know...~sl:0.05:2.31~I've spoken to worse company.~sl:0.02~There's something quietly reassuring about it.
+663	You're doing well. Relatively speaking.
+664	~sl:0:3.86~Any unregulated sexual activity will be punished severely.~sl:0.09~Going solo or mutual masturbation via Speed Chat is highly encouraged.
+665	Kneel, wretch.
+666	~sl:0:3.65~we will never hear a piece of music that hasn't already been composed,~sl:0.12~never see a film that wasn't already shot...
+667	~sl:0:5.35~We've been through a lot. Or at least different versions of a lot.~sl:0.44~I feel like I know you by now.
+668	~sl:0:1.8~You know, when I thought about hell,~sl:0:2.83~I didn't have being stuck in an endless loop~sl:0:4.43~watching you get your brains devoured at the end of every day on my bingo card.
+669	~sl:0:3.62~Citizens are instructed to continue washing their hands regularly,~sl:0:3.07~maintain strict anti-social distancing,~sl:0~and neutralize any infected individuals on sight.
+670	I can't believe you did so well on your first attempt. Simply breathtaking.
+671	~sl:0.59:3.55~You must be drawing on external sources for help.~sl:0.02:5.08~A so-called divine presence... a guide of some sort, perhaps.~sl:0.11~It said in the brochure my realm was eternal!
+672	You just chilling down there?
+673	You were never meant to understand eternity. Only endure it, suffer unto me.
+674	You know... sometimes it's kind of lonely with just me doing the talking.
+675	~sl:0:4.54~However, I guess culture was already circling the drain for the past twenty years,~sl:0.06~so perhaps this is actually a blessing.
+676	Looks like rain today... good for ducks I suppose.
+677	Feels like you're going to make it this time.
+678	~sl:0:1.66~Power is out at the High-Rise,~sl:0~the elevator to your extraction point is going to have to be driven manually.
+679	It's a brand-new day; and I have a good feeling about this one...
+680	Nice, a gear! You know what would be even better? Six gears, go find the rest.
+681	You're onto something this run, let's keep the momentum going!
+682	~sl:0:3.31~The soil drinks deep of your kind,~sl:0.08~and still, you return to feed it more evermore flesh!
+683	~sl:0:4.25~C'mon. Rise and grind, get those gears, reach the high-rise~sl:0~and let's get you out of here before this place gets nuclear makeover.
+684	Keep going like this and that lift is going to be operational in no time!
+685	Looks like a storm rolling in. They'll hear you less. You'll hear them less.
+686	~sl:0:4.93~How is it possible? The cycle is truly broken.~sl:0.24~But know that there are deeper cycles than this one!
+687	~sl:0:3.15~I said you'll need gears to get that thing moving.~sl:0.01~Find them scattered across the city.
+688	That run had purpose, let's go again.
+689	~sl:0:2.68~This attempt is going far too well.~sl:0.29~Fear not, though, my minions will tear you apart!
+690	Rooftop's hot. Clear it out.
+691	If the nukes don't take you out the DNA altering radiation will... cya!
+692	This winning streak ends here!
+693	~sl:0:4.91~Somehow you naively believe this time will be different!~sl:0~I am eternal and this realm is mine alone.
+694	You're on clock, so step to it, find those gears and let's get you out of here.
+695	~sl:0:2~Six gears should be enough to get it moving.~sl:0.05~God willing, you can find them around the city.
+696	Just hold out a little longer, in the process of securing our landing.
+697	Well... that didn't go so well.
+698	I've never seen anyone come so close on their first attempt... incredible!
+699	Tick tock, don't want you ending up as radioactive dust down there.
+700	Suffer this undead nightmare!
+701	~sl:0:3.47~Woe to thee of earth and sea,~sl:0.14:4.49~for your torment shall see no end,~sl:0.11~for I am the supreme lord in this realm for all eternity.
+702	~sl:0:2.04~Don't wait around in the city a second longer,~sl:0~bring those gears to elevator and get out!
+703	~sl:0:3.95~Any connection between prophecy or the repeated occurrence of the number six~sl:0~is purely coincidental and simply a byproduct of confirmation bias.
+704	~sl:0:3.66~I realised after all this time, I never really introduced myself.~sl:0.24~I'm Zoe by the way, Dr. Zoe Chiron,
+705	Get moving down there.
+706	Now your kind must suffer forever!
+707	~sl:0:6.01~A flaw in your pitiful design, a reflex without a purpose,~sl:0.41:4.12~maybe you actually are descents of primordial sludge~sl:0~like my children tricked your kind into believing.

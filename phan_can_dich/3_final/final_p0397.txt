@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan final_p0397 | 350 dong | id 334055-334404
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0397_ban_dich.tsv
+# --- nhom 0x78e15e94a3da6455 ---
+334055	Simple Padded Sissy Bar
+334056	Torq Wheels Special
+334057	Sport Ducktail
+334058	Void Deluxe
+334059	Custom Skirting
+334060	Turbo Lines
+334061	TORQ Advancers
+334062	Squared 3
+334063	Triple Emergency Lights
+334064	Low Muscle Seats
+334065	SFW Endo Successors
+334066	Hurricane Anime
+334067	Vintage Flames Purple 1
+334068	Atomic Off-Road Tires
+334069	Retro Sky Blue
+334070	Street Racing Build - Standard
+334071	Army Tanker 1
+334072	Atlantic Volatus
+334073	Side Stripe 5
+334074	Two Tone Fill 3
+334075	Seafare
+334076	Street Steelies
+334077	Ruff-Weld 5
+334078	Raptorade Rage 2
+334079	Tessellation 2
+334080	Engraved Davis Wires Tri-Wing
+334081	Tartan Leather
+334082	36 Retro
+334083	Twinstripe Vigero
+334084	Bolt-on Splitter Elements
+334085	Finned Splitter
+334086	Off-road build with a paint job, raised suspension, and enhanced all-terrain performance.
+334087	Pale Rose
+334088	Blue Flames 2
+334089	Green Tint
+334090	Off-Road Flames 1
+334091	Spade Disc Rims
+334092	Flat Disk Donk Rim
+334093	Large Dry Carbon
+334094	Suiko Dragon 1
+334095	Roof Mounted Ducktail
+334096	Dazzle Glitch
+334097	Squared Side Steps
+334098	Super Meshes
+334099	Armory Blue Inverted
+334100	Own It
+334101	Standard 10~case_lower~s~case_end~ SUV Rims
+334102	Chicano Deluxe 4
+334103	Two Tone Splice 2
+334104	Forgbilt Saisoku
+334105	Helles Sponsored
+334106	Terrain Trekker Bergkante Edition 1
+334107	Dori Jungle 2
+334108	Transmission Upgrade Level 1
+334109	Desert Storm
+334110	Tall Blast Pipes
+334111	Restore Rear Bumper
+334112	Two Tone Underline Red
+334113	Classic Ultra Stripe
+334114	Flower Donk Rims
+334115	Regal Tint
+334116	Shuriken Striker 3
+334117	Top Mounted Wing
+334118	Angled Wing
+334119	Road Killer 1
+334120	Zenshin Sticker
+334121	Phoenix Flagship White Inverted
+334122	Zenshin Drift Tires
+334123	Damascus Tools Truck 1
+334124	Rollin' Up Right Small
+334125	Slate
+334126	Cosmopolitan Red Inverted
+334127	Street Front Mudguard
+334128	Traditional Flames
+334129	Pointed Off-Road Front Mudguard
+334130	Spec Ops Boomazoom
+334131	Pro Champion Racer
+334132	SOB Gigamesh Rims
+334133	Two Tone Splice
+334134	Off-Road Gripper
+334135	Full Pushout Rims
+334136	Retro Street Canards
+334137	Comic Book
+334138	Dice-Tipped Aerial
+334139	Viper Fangs
+334140	Full Interior
+334141	White Reinhart
+334142	Retro Outline Blue
+334143	Rider Flames 2
+334144	Verus Sports 1
+334145	10~case_lower~s~case_end~ Standard Rims
+334146	Verus Road 4
+334147	Sunset Sanchez
+334148	NVSpeed Off-Road Sand Tires
+334149	Pomegranate
+334150	SFW Retro Stars
+334151	Burning Banshee
+334152	Tall Off-Road Bumper
+334153	Pointed Handlebars
+334154	Yellow Zenshin
+334155	American Racer
+334156	High-end build with a custom paint job, and enhanced performance and aerodynamics.
+334157	Chrome Street Blazer
+334158	SOB Large Track Turbofan Rims
+334159	Two-Faced Inverted
+334160	Restore Doors
+334161	Eastside Plaque
+334162	Dirty Rugged Bush 3
+334163	Ridged Hood
+334164	Contemporary Print 2
+334165	Hyperpoly Racer 1
+334166	Psychedelic Fade
+334167	Race Windshield
+334168	Checkered Leather
+334169	Jungle
+334170	Squared
+334171	Blazing Mallard
+334172	SFW Beaded Concave Fives
+334173	Lime
+334174	Poly
+334175	Long Split Snowflake Rims
+334176	Brand Collection 4
+334177	18K Brushed Gold
+334178	Murica Dominator
+334179	Shard Blast 1
+334180	Gellhorn Raceway Rally Racer Inverted
+334181	Spikes Black Outline
+334182	Rimbalzo Spray
+334183	Camo Spring Dawn
+334184	Go Postal '87 Racer
+334185	Sandking Off-Road 1
+334186	Cpr Anime Super-Racer
+334187	Custom Scooter Rear Fairing
+334188	Flame Fill Top 3
+334189	Barb Wire Slash 1
+334190	Memento Mori 2
+334191	Sissy Bar with Cargo Bars
+334192	Faded Stripe
+334193	Stock Headlights
+334194	Bison Deluxe 3
+334195	NEDS Road Monster 2
+334196	Bed Wall Multi Mounted Cage
+334197	Fractal Sprocket
+334198	Race Track Flag 1
+334199	Güffy Pro Racer 1
+334200	Vigilante
+334201	Classic Mirrors
+334202	Top Fill Underline
+334203	Tribal Flames 1
+334204	Wolfen Sports Racer
+334205	Dirt Track
+334206	Random Crossed Spoke Rims
+334207	Burning Flag 2
+334208	Vintage Flames Orange 2
+334209	Speeder 3
+334210	Phoenix Spikes Blue Inverted
+334211	Wire Mount Mirrors
+334212	Half Fill
+334213	Cherry Pie
+334214	Standard Steelies
+334215	Open Coffin Rims
+334216	Muscle Intakes
+334217	Cross Tank Cap
+334218	Laced Up Uniform Wire Eight-sided Nut
+334219	Jason's Squalo
+334220	Sports Stripe 2
+334221	CPR Edition 1
+334222	Palm Tree Plate Frame
+334223	Aggressive Ducktail
+334224	Rally Stripe 4
+334225	Metallic
+334226	Zenshin Pro Racer 1
+334227	Short Aerial
+334228	Two-Tone Off-Road Rims
+334229	Speed Demon
+334230	Vintage Stripes 4
+334231	Scythe Flames 1
+334232	Flat Rear Mudguard
+334233	Donk Build - Elite
+334234	Restore Tires
+334235	Lava Flames Green
+334236	Chevron Strip Blue
+334237	Competition Splitter
+334238	Berserker Rush Green
+334239	Henshaw Rhode
+334240	Body Color Fork, Black Bars
+334241	Lectro Bolts 1
+334242	Rabbit Hole
+334243	Coquette Signature Stripes 2
+334244	Dogfight FCR
+334245	Speed Spikes Black Inverted
+334246	Dirty Devil 3
+334247	Güffy Catgirl
+334248	Bolted Plate Frame
+334249	Pro Moto-Racer Sponsored 2
+334250	Ivy
+334251	Kowaachobee Airboat
+334252	Pill Shaped Air Filter
+334253	Karin Rally Racer
+334254	Cylindrical Muffler Exhaust
+334255	Sizing: 6
+334256	Classic Two Tone Upper
+334257	Traditional Flames 2
+334258	Tokyo Street Racer 3
+334259	Rear Facing Exhausts
+334260	Cyberlines 8
+334261	Classic Muscle Rims
+334262	Pacific Manchez
+334263	SOB Track Master Rims
+334264	Hardy Wheels Company
+334265	Frag
+334266	Top and Side Stripes
+334267	Sky
+334268	Benefactor 00~case_lower~s~case_end~ Rims
+334269	Gilded Dubsta
+334270	Zenshin Bright
+334271	Jet Kitten
+334272	Artist Typoe
+334273	Retro Soft Flames 4
+334274	Retro Outline Yellow
+334275	Roadside Romeo 3
+334276	Team Terada Drift Racer 3
+334277	Dual Pipe Exhaust
+334278	CSI (Car Style Ichiban)
+334279	Brute
+334280	V Stripe 1
+334281	Heritage Leather
+334282	Bound + Stiff Carbon Sponsored 2
+334283	Tiled Stripe 1
+334284	All-Terrain Lift Kit
+334285	Americana
+334286	Buck And Bait '13
+334287	Modern GT Wing
+334288	Dual Exit Tuner Exhaust
+334289	Split Ducktail
+334290	Alternate Litebeam Spray
+334291	Retro Stripes Yellow
+334292	Raptorskin 3
+334293	Bergkante
+334294	Pointed Front Mudguard
+334295	Red Flames 2
+334296	Grenade Shifter Head
+334297	Latte
+334298	Tweed
+334299	Red Queen Dubsta
+334300	Sea Wash
+334301	Two Tone Top Fill
+334302	Yellow LEDs
+334303	Top Fill Outline
+334304	Phoenix Flagship
+334305	American Explorer 2
+334306	12K Gold
+334307	Red NVSpeed
+334308	Tokyo Racer 2
+334309	Engine Upgrade Stage 4
+334310	Obey
+334311	Total Baddie
+334312	Front & Rear Curb Feelers
+334313	Vapid Classic Plate Frame
+334314	Coin Flip 2
+334315	Tribal Flames Purple Inverted
+334316	Standard Skirts
+334317	Top Lines
+334318	Orchid
+334319	Flesh
+334320	VBLVD Racer
+334321	Ink Dash 1
+334322	Filleted Hood
+334323	Short Stub Exhaust
+334324	Twin Stripe Double Outline
+334325	Diamond Jubilee
+334326	Takio Race Track
+334327	Inset Turbofan Mesh
+334328	Donk Throwing Star Spokes
+334329	Custom Short Pipes
+334330	Futuristic 2
+334331	Stanier 10~case_lower~s~case_end~ Rims
+334332	Reptile Fade
+334333	Larger Street 3 Spoke
+334334	Restore Engine Bay
+334335	Team Terada Drift Racer 2
+334336	Chain Hot Rod Wheel
+334337	Chavos XS Sports Racer 2
+334338	Pro Moto-Racer Sponsored 3
+334339	Aggressive Splitter w/ Bolt-on Fins
+334340	Terada Sport Tires
+334341	Rugged 10~case_lower~s~case_end~ SUV Rims
+334342	Frag 2
+334343	Sidestripes
+334344	Luxury Stripe
+334345	Savage 1
+334346	Tokyo Racer
+334347	Damascus Tools Truck 2
+334348	Rally Racer 2
+334349	Antrax Sports X-Treme
+334350	TORQ Turbofan Rims
+334351	Oval Roof Scoop
+334352	Somber
+334353	Flame Fill Bottom 2
+334354	Ruff-Weld 3
+334355	Brand Collection 5
+334356	Classic 3 Spoke With Horn Switches
+334357	Bolted Scooter Rear Fairing
+334358	Piped Sump Guard
+334359	Güffy Catgirl 2
+334360	Strictly Half Tone
+334361	TORQ Ruff Weld Mega Deeps
+334362	Relic
+334363	Small Swivel Spotlights X5
+334364	Strike
+334365	Single Bash Bar
+334366	Euro Style 2
+334367	White BJ
+334368	Tessellation 1
+334369	Jagged Layered 1
+334370	Chicano Circular 1
+334371	Grid Leather
+334372	Gloss Green
+334373	90~case_lower~s~case_end~ Aero Rims
+334374	Retro Stripes Mocha
+334375	Forgbilt Turbines
+334376	Perforated Muscle Pipes
+334377	Tactical Caddy
+334378	Americana 1
+334379	Western Flagship 3
+334380	Bionic Skin
+334381	Square Slanted Exhaust
+334382	Baldur All Terrain Tires
+334383	Regal Tint 1
+334384	Gellhorn Raceway Pro 5
+334385	Concave Muscle Rims
+334386	Sleek Lines
+334387	Leonida Krusher
+334388	Steelie
+334389	Reptile 2
+334390	Double Canards
+334391	DriveShaft Youga
+334392	Wide Fill 1
+334393	Smush! Ganado
+334394	Antrax Sports X-Treme 1
+334395	Tartan Suede
+334396	Donk Aero Discs
+334397	Cocoa
+334398	Aggressive Mirrors
+334399	Vanguard
+334400	Stockyard Edit
+334401	Sliders Special 1
+334402	Viper Stripes 2
+334403	Cross-Dyed Zebra
+334404	Rugged Exhausts

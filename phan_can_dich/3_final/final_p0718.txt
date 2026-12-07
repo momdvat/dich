@@ -1,0 +1,127 @@
+# GTA6 VIET HOA | phan final_p0718 | 123 dong | id 422855-422978
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 123 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0718_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+422855	By Rowena Blackmore~n~~n~Drinks giant Sprunk caused waves in the markets when news first broke that it was partnering with biotech conglomerate Mutandis. The venture was shrouded in mystery, prompting speculation over the nature of the collaboration. But with the joint project now revealed as an egg, there's a whole new wave of hypotheses about what it could be.~n~~n~One theory suggests that Sprunk is simply moving into the Easter candy egg market. A more radical proposal is that Sprunk will now be growing its beverages in their own egg containers, leading to a revolution in organic packaging. And perhaps the most exciting hypothesis is that the collaboration is a bold attempt to create the world's first fizzy egg.
+422856	Your cash will be safer if deposited at an ATM ~BLIP_AMBIENT_ATM~
+422857	Partner Heat
+422858	Crystal can be found in a known dealer spot in the trailer court.
+422859	~BLIP_STYLE_LOCK~ Shoulder Press
+422860	Dead Sharks
+422861	Did you sit on your phone?
+422862	By Rebecca Nollis~n~~n~There are fears that gang activity is spiraling out of control in Leonida, with Port Gellhorn experiencing an unprecedented wave of violence.~n~~n~For decades this Kelly County town has suffered from the classic ailments afflicting blue-collar America, with declining local industries – including fishing and the oil refinery – replaced by criminal activities.~n~~n~But now things appear to have gone from bad to worse, with police reporting a worrying uptick in violence along this already blighted stretch of the Leonida coastline. "We used to just see guns used in stick-ups and street muggings, but now you pull over a jaywalker and they'll pull out a gun," said Officer Marty Bosko of Port Gellhorn police. "We got opioid use up the wazoo, which is also how they smuggle it into the country."~n~~n~It may not be all bad news, however, with Port Gellhorn community leader Hector Valdez pointing to the benefit for hard-up residents that drugs have become a lot cheaper. But so too are the lives of the people who call this backwater home.
+422863	Aleja's Cafe
+422864	Burg Industries~n~~n~One more thing, everyone. I do just want to be clear from the outset how hard I/we work. I actually think the bottom of the ocean is kind of perfect for us, because it gets us out of the day/night cycle and allows for a full optimization of our time. Forget 24 hours. That's the tyranny of the surface world. Down there, there is no time. Just like I'm living eternally up here, you're living timelessly down there. When I'm "asleep" up here (but actually working overtime on protein synthesis and collagen production) you're "asleep" down there (but actually working overtime on finding pieces of ancient meteorite on the ocean floor). Are you starting to see the vision here?~n~~n~OK, I know that's a lot for your third orientation email. I'll check back in soon.~n~- ZB
+422865	Don't crash just yet Ima come back now.
+422866	'95 Willard Trotter
+422867	Approach a body of water and press ~INPUT_JUMP~ to dive in, or hold ~INPUT_JUMP~ to perform a trick.~n~~n~When in the water, hold ~INPUT_DIVE~ to dive deeper or ~INPUT_DIVE_ASCEND~ to surface.~n~~n~~b~Tip:~b~ While underwater, hold ~INPUT_AIM~ to strafe in the water or swim backwards.
+422868	Hot Rods ~BLIP_STYLE_STORE_MOD_CAR_HOTROD~
+422869	Cash is in the box.
+422870	Loud music was coming from the back room of this liquor store, overheard something about cigars.
+422871	@leonida.loverXX
+422872	@jizzonme
+422873	Souvenir City
+422874	Hook
+422875	KD was just fighting security trying to get in. Got his goofy ass banned from the club.
+422876	Run down the mud strip as fast as possible, against the clock or other runners.
+422877	@WittleMikey
+422878	Disastrous Duo
+422879	Griffin - Villa Range - Intermediate
+422880	[bed clanks]
+422881	Barbershop
+422882	@Anita_Fauq09
+422883	I'll just see you later.
+422884	Beat the other racers and take home the cash.
+422885	No concerns from me. I'm good to go.
+422886	~b~Tip:~b~ Hold ~INPUT_INTERACT_LOCKON~ to interact with people, animals, and items.
+422887	P. B. Luxury Condos
+422888	Lake Leonida Lock Southwest
+422889	Fuck it. See anything you like keep it.
+422890	NW 4th Ave - A
+422891	~BLIP_STYLE_PSI_SPECIAL_ABILITY~ Recovering Focus
+422892	Southside West
+422893	Wut?
+422894	No shit. That's a serious nest egg. Amazing babe
+422895	@karenjizzy
+422896	Sweeeet
+422897	Thanks Giorgio. Will do
+422898	@BigBaller225
+422899	Basketball Tour
+422900	One-of-a-kind Lapwing Mallard with custom flame decals, found at an airport in Bobcat Key.
+422901	I lost the acid...
+422902	There were gunshots coming from this island.
+422903	Breakwater Quarry Tower
+422904	Bar at the Grand Majestic Aparthotel, serving champagne, cocktails, and other drinks.
+422905	Samba Nights
+422906	All bottles explode when damaged.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_LEFT~
+422907	Leonida Straits
+422908	VINTAGE VICE CITY PACK
+422909	AudaCity is going viral! Did you see this? It's chaotic, it's violent, it's technically indecent exposure, and it's perfect! DacityCoin is going UP UP UP. Check the AudaCity app, you two should have a Founder account set up. No buying needed, the engineers will load you up with DacityCoin the more you promote. Selling is disabled until the official launch. Keep the truck and spread the word about AudaCity. I'll be in touch about the next stunt. Be ready.
+422910	@coreysuxit
+422911	Headshots will increase your focus bar ~BLIP_STYLE_PSI_SPECIAL_ABILITY~ depending on your criminal profile.
+422912	Heavily modified assault shotgun, mislaid by its owner in a suburban residence in Key Lento.
+422913	Portuguese Man O' War
+422914	Meet up or see you later? Oh, and I sold the bag.
+422915	Preciate it big time. Check yuh mail!
+422916	Check the map index ~INPUT_MAP~ to view tasks and locations you've found across Leonida.
+422917	Shared an article
+422918	Great line up this weekend: Daddy Long Limbs, Simon and the Supercats, Andrea's Daughter - from 7 til sunrise, bring your dancing shoes. Half off pitchers and nachos. $$$
+422919	A bronze legacy card featuring Demario Richardson, a basketball player for the Liberty City Penetrators.
+422920	Kettlebell Swings (28kg)
+422921	Alright. You're buying
+422922	LATER, RATFACE RETURNS TO LANG MANOR AND HIS SECRET LAIR, THE RATCAVE!~n~(VROOOM!)~n~~n~"Rough night, Master Lang?"~n~~n~"It sucked! Everybody's making fun of my Pussy Palace plans."~n~"Switch to BJ mode I-Fred, I'm in a mood."~n~"Suction initiating..."~n~~n~MUCH LATER... LANG MANOR MASTER SUITE.~n~"Will you rate my most recent BJ, Master Lang?"~n~"Two stars. You're no Swallow. But thanks anyway, I-Fred."~n~NEXT: SUPER SIDEKICK SWALLOW!
+422923	A special bronze card featuring Right Wing, a hero from the ED Comics Universe.
+422924	@AndiW2
+422925	Side-by-side shotgun with promotional John Samuels liquor branding. Purchased at Gellhorn Outfitters.
+422926	~BLIP_PICKER_JASON~ Jason's ~1~
+422927	Gotta go, Papa. Hope the digital utopia works out.
+422928	@FarmMonsterMan
+422930	Sum slight.
+422931	@BallHandler
+422932	Don't be deterred by those who claim that the parole process is murky, confusing and essentially random. Remember: in a casino the house always wins, but sometimes people get lucky! In the meantime, it's essential for your mental wellbeing to do everything you can to give yourself the illusion of agency.~n~~n~Follow the simple steps below to enlist your guards' support when it's your time in front of the parole board:~n~~n~- Laugh at their jokes~n~- Compliment their hairline~n~- Downplay their weight gain~n~- Gift them your spread~n~- Listen to their mumble rap freestyle~n~- Proofread their fairy smut manuscript~n~- Pretend you didn't see their spouse offering live cam sessions on Peekhole~n~~n~Show sympathy to your C.O. at all times. Remember that they too are under tremendous amounts of stress, live in the same environment as you, and hold a status in civilian society that is only just above your own, if not, in fact, actually a little lower.
+422933	Food truck at Thrillbilly Mud Club serving pizza by the slice.
+422934	Pete Wozniak
+422935	Armchair 489 - Bayside
+422936	You just left???? Heading to meet D. Come meet me there.
+422937	By Yasmin Delgado~n~~n~Awkward questions are being asked of South Leonida law enforcement, after a spectacular high-speed chase through the Grassrivers swamps ended in failure. Despite deploying a fleet of cars and helicopters, local agencies were unable to catch a pickup truck towing a suspected drugs consignment.~n~~n~The camouflaged vehicle made its way through the wetlands before disappearing into a dense thicket of trees. Chief Deputy Julia Hernandez from the Mariana County Sheriff's Office said she was frustrated that the police had been unable to apprehend the suspects.~n~~n~"There's a lot of criminal activity in the Grassrivers – we know illegal drugs and animal imports are coming through here. And we also know the gangs who operate in these parts, and the businesses who support them. So, here's my message to all of you swamp filth: your days are numbered," said Hernandez.~n~~n~When asked exactly how many days, given that a pickup truck had just managed to evade police helicopters and surveillance drones, the Chief Deputy took a call on her cell, even though it did not appear to be ringing. "I'm sorry, I have to respond to an emergency... that no one else in the Sheriff's Office knows about," said Hernandez, swiftly exiting the press conference.
+422938	Cats & Dogs
+422939	By Matías Alfonso~n~~n~A spate of small planes crashes across rural Leonida could be related to gang activity, police now believe.~n~~n~When forensic officers examined wreckage from a recent crash in the Grassrivers just south of Hamlet, they found evidence that the plane had been transporting narcotics. ~n~The frequency of the crashes, and their illegal cargo, has alarmed locals, with resident Wes Cooper saying, "Will the Mariana County Sheriff's Office remain silent and let these gangs flood our communities with drugs!? These planes might look small but they are over 200 cubic feet! Do you know how many bricks of cocaine would fit inside? Or how many opioid pills could fit in the overhead compartment?"~n~~n~A spokesperson for the MCSO said that if police were being silent, it was because they were concentrating on catching drug smugglers, rather than wasting time answering bizarre math puzzles.
+422940	Garage offering repairs and resprays to lower ~b~recognition~b~ ~BLIP_STYLE_HEAT_VEHICLE~ They also buy and register tracked vehicles ~BLIP_STYLE_VEHICLE_STAT_TRK_INT~~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~
+422941	Get back in the ~o~vehicle~s~
+422942	Crying face
+422943	Gang Hideout
+422944	Shit ok. Do me a favor take it to my lockup beside the Isla Tropical Private club. Code is 7700.
+422945	FREE
+422946	Retirees
+422947	I'm not leaving the house. Fuck this.
+422948	An orange base card featuring Fornicator, a hero from the ED Comics Universe.
+422949	[bottle rattles]
+422950	~BLIP_STYLE_COLLECTIBLE_CARD~ Sell Cards x~1~ (+~2$~)
+422951	Yeah, down for getting paid!
+422952	Valdemar
+422953	Mud Club Swamp Run Trial
+422954	Spawns a Nagasaki Sea Sparrow at a nearby body of water.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~
+422955	By Bill Russo~n~~n~Members of the hacking group Cheeky Bear have said they plan to lodge a formal complaint with financial regulators after they were paid in a crypto coin that plunged in value.~n~~n~The shadowy Eastern European cyber group hacked the 24/7 convenience store chain earlier this year, bringing operations across the country to a complete standstill. However, it reportedly had its ransom demands paid in a cryptocurrency that subsequently tanked in price by 70%. In a bid to raise awareness, Cheeky Bear then hacked the 24/7 corporate website and posted the following statement:~n~"We cannot believe how over-hyped that cryptocurrency turned out to be. These digital cowboys are playing havoc with the ransomware market. There are dedicated, hardworking professionals in our operation who were planning to buy a fleet of speedboats with that cash – now they'll be lucky to get a used dinghy. It's daylight robbery."
+422956	Search the community center for all the unique valuables.
+422957	Applies neon highlights to the world.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_LEFT~
+422958	Massive and powerful, the polar bear is native to the arctic and is considered the world's most dangerous bear.
+422959	Cancel Ryde
+422960	Cash Only ~BLIP_STYLE_CASH_TYPE_POCKET~
+422961	SHUT UP
+422962	Bet Junkie discourages the killing of most profitable gamblers
+422963	Tattoo parlor known for their modern take on classic designs, also offering facial jewelry.
+422964	~BLIP_EMOJI_RELATIONSHIP_INC_POSITIVE_STATIC~ Building Your Relationship
+422965	@PinkBank
+422966	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~This sculpture on the shorefront of Vice City's Ocean Beach depicts a gigantic fishing bobber landing in water, with the grass and ground shaped to represent ripples of liquid caused by the impact. The use of a bobber to attract and catch fish is one of many methods employed in the popular human activity called "fishing". Fishing is dependent on the continued existence of water, unlike "phishing", which is a cybercrime that involves identity impersonation to steal valuable data.
+422967	[pigs munching]
+422968	Tyrone has some leads on where to steal narcotics around Vice City.
+422969	Land the jump with a ~b~2-star~b~ wanted level using a ~b~Maibatsu Sanchez~b~
+422970	Join Donnie on a Job
+422971	Were you two idiots trying to destroy evidence or something???? That car wasn't even registered!
+422972	Detach ~1~
+422973	Steal the Scooter
+422974	@TouristBlowhole_Content
+422975	[whirring]
+422976	DO NOT USE THE LEFT LANE IF YOU CANT AFFORD THE TICKET BITCH
+422977	Jojo's Bait Shop
+422978	Fisheye

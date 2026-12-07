@@ -1,0 +1,330 @@
+# GTA6 VIET HOA | phan final_p0311 | 322 dong | id 306721-307042
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 322 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0311_ban_dich.tsv
+# --- nhom 0x75ee4f342c48a555 ---
+306721	Well, now that I've sent you spinning into PC orbit, my work here is done.
+306722	Oh no, are you gonna cancel me? Is a conservative, non-reptilian woman not even allowed to take a photo now?
+306723	Okay, what do I have to do for you to leave me alone?
+306724	Whoa okay, are you some sort of, like, depraved communist who doesn't believe in personal space and liberty?
+306725	Oh, man, I thought we settled this!
+306726	Yeah! 2A patriot coming through!
+306727	That's right! Teach 'em!
+306728	Congrats, jerk! You're on our shit list!
+306729	Alright, they need me at Liberty HQ.
+306730	Aw, did I hurt your precious tender feelings? Yeah well, you're lucky! I eat feelings for breakfast!
+306731	Whoa, don't block my light!
+306732	I, uh, gotta go check on the pot roast...
+306733	God, this really is a surveillance state... stop lurking near me!
+306734	And that's why there's no ring on your finger.
+306735	That's my car, you animal!
+306736	Agh, no! If you've messed up my beautiful Nordic bone structure, I hope you fucking die!
+306737	Kids these days.
+306738	Ow! What? That's the electric chair for you, buddy!
+306739	Uh, are you talking to me?
+306740	I'm an American taxpayer! You have no right to make me feel uncomfortable by following me!
+306741	Oh, save it for the jury!
+306742	Ask someone who cares.
+306743	Lady, you're beyond my help. But I hope to God your husband straightens you out! Good luck to him!
+306744	You're back? Talk about a low information voter. Seriously, bring back literacy tests at the polls, because someone as brain addled as you, clearly can't be trusted with democracy.
+306745	Yes! This is what I've been saying on Snapmatic... women are fragile and need to be protected! Please do something!
+306746	Woo! You go gun-girl! I'd take my Duke 556 over equal rights any day of the week.
+306747	I've never felt more victimized in my life! Let the record show I was speechless with agony! Speechless!
+306748	Buddy, I call the police so often we're on a first name basis. They'll shoot you on sight if I ask nicely.
+306749	Not so easy outside your precious bubble, is it? You just got reality-slapped!
+306750	I do Pilates six days a week, punk! Do you really want a piece of me?
+306751	Ugh, enough of this! Thoughts and prayers, loser.
+306752	Hey loser, go be a drain on society somewhere else.
+306753	Patriots coming through!
+306754	Heck, yes!
+306755	Act like a man, go drink a protein shake.
+306756	Sorry, I don't donate to charity.
+306757	Are you trying to rile me up?
+306758	Good gravy, you alright?
+306759	You disgust me!
+306760	Yeah, it'll take a lot more than that to ruffle my feathers.
+306761	Holy hell, should I be scared?
+306762	That's it! I refuse to give you any more of my brain space.
+306763	You... you dirty, filthy... sewer rat!
+306764	Do you think the rules of polite society don't apply to you? Is that it?
+306765	Um, are you fucking sassing me?
+306766	Give me liberty or give me death. Wait, fuck, I didn't mean that, I submit!
+306767	Hey, Peeping Tom, we see you back there.
+306768	Oh, you just assaulted the wrong white lady. I'm gonna sue you silly. You better pray the police come and put you out of your misery before I get to work on you!
+306769	Take a hike!
+306770	Nothing? Well, that, my pathetic friend, is just typical!
+306771	This is un-be-lievable! You... psycho!
+306772	Okay, I am officially terminating whatever this is. It's over. It's done. Just like your whole plan to cut America's dick off and replace it with a vegan sausage. It's over, you just don't know it yet.
+306773	Oh, hell. Did an illegal do that?
+306774	What on Earth has gotten into you?
+306775	Nothing owns the libs like a girl with a gun.
+306776	You outta be put to death!
+306777	All of a sudden, you're a pacifist? You're lucky I don't waste my time on sniveling cowards.
+# --- nhom 0x954203c832d9c496 ---
+306778	Time
+306779	Targets Remaining
+306780	TARGETS MISSED (+~1~s)
+306781	~e~Seconds~s~
+306782	Move on to the ~o~next area~s~
+306783	Gold Medal
+306784	Shoot the ~e~targets~s~
+306785	Return to the ~o~pistol~s~
+306786	Move and shoot the ~e~targets~s~
+306787	~COLOR_THEME_ACCENT_PRIMARY~X5 Multiplier
+306788	Pick up the ~o~rental weapon~s~
+306789	Time bonus
+306790	Instant knockdown
+306791	Previous Score
+306792	Bullseyes
+306793	Score
+306794	Bullseye
+306795	Shoot the targets
+306796	Milliseconds
+306797	Timeout
+306798	Go to the ~o~SMG~s~
+306799	Hipfire bullseye
+306800	No Medal
+306801	Return to the ~o~shotgun~s~
+306802	Extra hit
+306803	Silver Medal
+306804	Start Line
+306805	Pick up the ~o~weapon~s~
+306806	Reach the ~o~finish~s~
+306807	Pick up the ~o~shotgun~s~
+306808	Go to the ~o~rifle~s~
+306809	Go to the ~o~weapon~s~
+306810	Return to the ~o~weapon~s~
+306811	Penalties
+306812	Cross the ~o~starting position~s~
+306813	Pick up the ~o~rifle~s~
+306814	Return to the course
+306815	Shoot the ~e~target~s~
+306816	~COLOR_THEME_ACCENT_PRIMARY~X2 Multiplier
+306817	Go to the ~o~shotgun~s~
+306818	Find and shoot all the ~e~targets~s~ in the range
+306819	Go to the ~o~~1~~s~
+306820	Full combo
+306821	Pick up the ~o~~1~~s~
+306822	Griffin Shooting Range
+306823	~COLOR_THEME_ACCENT_PRIMARY~X3 Multiplier
+306824	Hit
+306825	Return to the ~o~SMG~s~
+306826	Bronze Medal
+306827	Return to the ~o~rifle~s~
+306828	Pick up the ~o~pistol~s~
+306829	Previous Time
+306830	Shoot all targets as fast as possible
+306831	~COLOR_THEME_ACCENT_PRIMARY~X4 Multiplier
+306832	Go to the ~o~pistol~s~
+306833	Return to the ~o~~1~~s~
+306834	Incapacitated
+306835	Pick up the ~o~SMG~s~
+306836	~e~Penalty~s~
+# --- nhom 0x1c57b3f1b5a7e9c2 ---
+306837	Take out the ~e~M7 gang members~s~
+306838	Go to the ~o~penthouse~s~
+306839	Clear a path to the ~o~warehouse~s~
+306840	Shoot
+306841	You brought the cops to the penthouse.
+306842	Escape the ~o~precinct~s~
+306843	Dardan died.
+306844	Watch the CCTV stream with Giorgio
+306845	Go to the ~o~precinct~s~
+306846	Statewide Prosecutor
+306847	Drag
+306848	Tackle
+306849	Escape the ambush
+306850	Take out the ~e~Guardia Brothers affiliates~s~
+306851	Sit on the ~o~bench~s~
+306852	Go to the ~o~armory~s~
+306853	Jason failed the delivery.
+306854	Stay Together
+306855	Take out Méndez' ~e~task force~s~
+306856	Resist arrest
+306857	Go to the ~o~drop location~s~
+306858	Return to Jason
+306859	Escape ~o~upstairs~s~
+306860	Take out ~e~Méndez~s~
+306861	Proceed
+306862	Return to ~o~Dardan~s~
+306863	Get to ~o~Jason~s~
+306864	Defend the precinct
+306865	The hard drive was damaged.
+306866	The deputy died.
+306867	Go to the ~o~warehouse rear exit~s~
+306868	Barricade
+306869	Escape the grapple
+306870	Wait for the contact to arrive
+306871	Escape the restraints
+306872	Go to the ~o~cell~s~
+306873	Lockers
+306874	Escape through the ~o~warehouse~s~ with the deputy
+306875	Take out Méndez or accept the deal
+306876	Survive the NOOSE assault
+306877	Go to the ~o~east exit~s~
+306878	Escape over the ~o~railing~s~
+306879	Postpone
+306880	Wait for the deputy
+306881	Barricade the ~o~door~s~ with the lockers
+306882	Sink the 8-ball
+# --- nhom 0x94d2a6da9c2b9eed ---
+306883	Probably Drugs
+306884	A Lot of Things
+306885	You Showed Him...
+306886	Overreacting?
+# --- nhom 0xd6e8f380dacb596d ---
+306887	No, no, no! Ahh!
+306888	Why are you doing this? Is it because I'm rich? That's just nature...
+306889	I mean it! I fucking mean it!
+306890	Whoa, that outfit looks good on you, sweetheart!
+306891	~sl:0:3.74~Wow, that's quite an outfit. But you pull it off.~sl:0.09:2.83~Y'know maybe I could pull it off... of you?~sl:0.06~Hm? You know what I mean?
+306892	Ugh, public beaches are the worst... could you go away?
+306893	Well unlike you, I actually know about photography! You should see some of the prints I have in my penthouse in Liberty City...
+306894	Sure. Just stick around. Look even freakier, why don't you?
+306895	You're really bringing down the tone just hanging around there!
+306896	Uh, what is your problem exactly?
+306897	You can't do this to us! Do you know what our combined worth is? It's mostly mine, but it's a lot!
+306898	You got this! Screw 'em!
+306899	~sl:0:0.77~You know what?~sl:0.06:2.63~On the flight out here I read an audiobook that said not to~sl:0:2.24~waste energy on low-net-worth people,~sl:0.06~so I'm done with you!
+306900	Oh shit, please, don't... not again.
+306901	'Ey, just-just get outta here! Now!
+306902	Okay, whatever it is you want, no. Okay? No!
+306903	How 'bout you leave us alone, loser?
+306904	Who the fuck-? This doesn't concern you, okay?
+306905	Alright, you do you, handsome...
+306906	I'm a bit busy right now, k?
+306907	Hey, you-you don't wanna mess with me!
+306908	I told you, no one has class down here!
+306909	See? You do have some sense up there after all!
+306910	What are you even doing, get out of the way!
+306911	Hey, get your hands off her!
+306912	Back up! You smell like physical labor...
+306913	Damn sweetheart, you drive that? I'm impressed...
+306914	Ugh, whatever! This is beneath me...
+306915	Okay, yeah, whatever...
+306916	Okay, how 'bout this. You quit bothering me, I won't press charges. Deal?
+306917	~sl:0:4.35~Hey, hey, hey, I'll have you know buddy, she is a very respectable escort- uh, woman!~sl:0~Sh-she's... she's a very respectable woman so just watch your mouth!
+306918	Lookout! This bike's Italian!
+306919	I'll just get a new one, I don't even care! Asshole!
+306920	Oh God, are you... are you okay?
+306921	Uh sorry, no, we're actually very busy right now, y'know? Busy people...
+306922	Ah! Only women I pay are allowed to hit me like that!
+306923	Love the ride. That's how a man of distinction gets around.
+306924	Uh, hey, yeah, right... What's up?
+306925	Seriously, just fuckin' shine that somewhere else, asshole!
+306926	Hey, people like you don't ignore people like me, okay? That's not how this works!
+306927	I mean remember when I said the girls were trashy down here? I was clearly right...
+306928	Why don't you fuck right off?
+306929	No more... no more...
+306930	~sl:0:2.72~You know, I only hung out with that guy 'cause he had a yacht hook-up,~sl:0:1.77~but we already went out on the yacht, so...~sl:0.44~I think I'm just gonna bail...
+306931	Uh, no, no, no, thank you, man. Not interested.
+306932	~sl:0:2.61~Do you think you're funny or something? 'Cause you're not.~sl:0.1:3.6~I'm funny. I'm the funniest guy at the firm,~sl:0~all my direct reports say so!
+306933	Yeah. Okay. Junior high is that way.
+306934	This is a fucking bike line, moron!
+306935	Enjoy getting beaten up by the cops!
+306936	Cops are on their way... you realize your life is about to be over, right?
+306937	Okay, looks like you take good care of yourself. Wanna take care of me?
+306938	Just-just leave me alone!
+306939	Yeah, no, just... I'm sure someone else can help you...
+306940	Are you serious? That really hurt!
+306941	Argh! You psyho! Have fun when the cops get here, asshole!
+306942	Ah shit, you're-you're not allowed to do that to me!
+306943	C'mon! This is making me late!
+306944	I'm kind of dealing with something right now!
+306945	Oh, came to your senses?
+306946	Yeah, I'm outta here.
+306947	I'll see you next month, okay? Send me those dates, I'll take you out on the town!
+306948	Argh! What the f- Are you fuckin' on crack?
+306949	Police? Yeah, some degenerate loser's over here causing all sorts of problems, and I'm wondering why you haven't shot them yet.
+306950	No. No. Absolutely not! I demand an apology right now!
+306951	Oh God, get off! Get off!
+306952	Hey, what the fuck? It was a compliment!
+306953	That's right, sweetheart, I'm talking to you...
+306954	Sorry to do this to you, but I've got to bail.
+306955	Just remember, without my taxes you wouldn't have shit!
+306956	What, again? Have you lost your mind?
+306957	Uhh, not cool?
+306958	They've been shot!
+306959	Um, a little help here?
+306960	Y-yeah.
+306961	We are not the kind of people you want to follow! Okay?
+306962	My lawyers are gonna find you!
+306963	Yeah, Mr. Perfect, I'm talking to you...
+306964	Argh! What the fuck was that about?
+306965	I've got a friend in County. Don't think I won't call him!
+306966	One sec, what is it, huh? What's soo important that you had to interrupt me?
+306967	Excuse you, asshole!
+306968	Some women just can't take a compliment, I swear...
+306969	Don't worry, babe... I got this.
+306970	~sl:0:1.74~Whoa, whoa, whoa, wait, are you listening to us?~sl:0:2.32~I mean, could... could you even follow our conversation~sl:0:1.88~or did those big words trip you up?
+306971	Hey! You cannot do that to us!
+306972	~sl:0:3.09~W-w-w-wait, wait, wait, wait! I-I can get you money in an offshore account.~sl:0.1:3.04~Oh shit, that's probably too complicated for you to understand.~sl:0.05:2.49~Look, there's lots of secret money for you!~sl:0~Just don't kill me, please!
+306973	Can no one drive in this goddamn state?
+306974	Alright, this is all just so beneath me. C-can we just not?
+306975	~sl:0:3.72~Oh, I-I bet my hotel suite is bigger than your entire house!~sl:0~Or apartment or I don't- tent, whatever shithole you live in!
+306976	Don't shoot me! Please!
+306977	Whoa, looking good! Do you work out?
+306978	Okay, yes, this outfit is very expensive, and no, you can't afford it. You can stop staring now.
+306979	What? Why? Why? Why?
+306980	~sl:0:1.14~What's up, girl?~sl:0.3:1.78~You'd look good on my jet.~sl:0.31~Yeah, that's right, I have a jet...
+306981	~sl:0:3.44~Whoa, whoa, hey, come on! No girl-on-girl conflict here!~sl:0.08~That's not the kind of girl-on-girl stuff I'm into!
+306982	Go crawl back into whatever swamp you came out of!
+306983	I will pull the trigger, you psycho fuck!
+306984	This was so great...
+306985	Oops, wrong way!
+306986	You get your kicks outta this? Is that it?
+306987	Oh my God... oh God...
+306988	Umm, yes? Hello?
+306989	Please don't kill me! I'm a major shareholder! I matter to so many executives!
+306990	Okay then, girl... You have a good one.
+306991	Listen up sweetheart, no one talks to my man like that, okay?
+306992	Uh, in case you're wondering, you couldn't pull this off.
+306993	Just leave me alone, jeez!
+306994	Hey! That was my company phone, jerk!
+306995	Pay attention, loser!
+306996	~sl:0:1.51~Please, don't, I... I take it back!~sl:0.31:1.77~You're ugly! You're, no, wait, wait, ah...~sl:0.07~I don't know what to do, to say, to fucking make you not hurt me!
+306997	Argh, watch it, I just got laser eye surgery...
+306998	Babe, he's just jealous of how much of a power couple we are. Ignore him...
+306999	You're a real fucking space cadet aren't you?
+307000	Why don't you just tell me what the problem is here, okay?
+307001	~sl:0:2.13~No, no, you don't understand, th-this was expensive!~sl:0.03~Which-which means it's good!
+307002	You're really pushing me here. I am this fucking close!
+307003	Umm, I'm talking to you?
+307004	You're really gonna pull this silent shit? Wow. Wow...
+307005	I'm not letting go!
+307006	I said get your hands off me!
+307007	We'll just leave, okay?
+307008	Come on, come on, move it!
+307009	Aren't there prisons for men like him?
+307010	Pick up your trash, asshole!
+307011	Aw for the love of- God, what the hell do you want?
+307012	Oh my God! You psycho fucker!
+307013	Oh my God! Oh God!
+307014	~sl:0:3.17~Oh my God, your outfit!~sl:0.05:2.3~You really can't afford something better than that?~sl:0~Wow... just wow.
+307015	Get a job, asshole!
+307016	Wait, what did you say to me?
+307017	~sl:0:0.97~Hey, honestly?~sl:0.05:2.73~She was kinda trashy, so I get it, but uh...~sl:0.24~I should probably go...
+307018	Okay, I don't want any weirdos following me, is that too much to ask?
+307019	Ah! What the hell? Get-get away from me!
+307020	Oh you like the fit? Yeah, it was very expensive...
+307021	I hope you're loaded because you're gonna fuckin' pay for that!
+307022	Hell yeah. You getting ready to spend some money?
+307023	Say what you want, I'm a good-looking young professional and I know it...
+307024	Are you like, slow or something? Stop talking to me, it's not that hard!
+307025	Look, just leave us alone. We won't tell anybody. Promise!
+307026	You're fucking trash! Trash!
+307027	Okay, what's it gonna take for you to go away huh buddy?
+307028	What is in the fucking water down here?
+307029	I don't know if you want money or something, but I'm just trying to get a photo here...
+307030	Listen, I'm just trying to enjoy my vacation, okay?
+307031	Oh my God... I did it!
+307032	Ugh, trashy women... So desperate...
+307033	Ugh, honestly pathetic...
+307034	Ew, out of my space!
+307035	Ew, hands off!
+307036	Just...fuck off! We do NOT have to put up with trash like you!
+307037	Are you trying to kill someone?
+307038	You've got the wrong guy!
+307039	I, uh, I'm late for my massage, I gotta... go...
+307040	Ugh, fuck, everyone down here is so lame!
+307041	Enough! We're leaving, right now!
+307042	Fucking Leonida drivers!

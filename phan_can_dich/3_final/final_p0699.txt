@@ -1,0 +1,210 @@
+# GTA6 VIET HOA | phan final_p0699 | 206 dong | id 419151-419356
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 206 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0699_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+419151	Not done, yet. Gotta get some furniture
+419152	Seabell Ave - A
+419153	@ScaredShit!
+419154	Serisly tho fuk those Kingfishers!
+419155	Non Lethal ~BLIP_EMOJI_TEMPERAMENT_POSITIVE~
+419156	Mural Tour
+419157	Press ~INPUT_PHONE~ to use your phone.~n~~n~Keep track of any important notifications or calls you may have missed by checking your ~b~Reminders ~BLIP_APP_AI_ASSISTANT~~b~~n~~n~Stay in touch with people via the ~b~Contacts app~b~ and on ~b~WhatUp~b~.~n~~n~Keep an eye on the ~b~News app~b~ and ~b~Snapmatic~b~ for the latest around Leonida.~n~~n~~b~Tip:~b~ Each app offers specific features worth checking out, and more will unlock as you progress.
+419158	@juicydripz
+419159	Camper
+419160	@Taylor_Family_Social
+419161	@Ultimate_Grind7
+419162	El Jardin
+419163	Store or register Wyman's car to keep it. It'll be returned to his scrapyard if it isn't saved.
+419164	GRANIAN BEACH~n~~n~STAR ROOKIE~n~LOS SANTOS POUNDERS
+419165	Rob the ~o~safe~s~
+419166	@jamielynnhandy
+419167	12508~n~$0.75~n~Minky
+419168	Two Wheel Fury Motorsports
+419169	Discount Liquors
+419170	Wells Rosa
+419171	Land the jump going over ~b~65mph~b~ using a ~b~personal vehicle~b~
+419172	Bald Eagle
+419173	You need to come back! Abandoning the trial counts as an immediate failure! And it took forever for us to set all this up!
+419174	Cardio
+419175	It's time grab a protein shake! ~BLIP_EMOJI_FLEX~
+419176	THEY~n~~n~Strength | 89~n~Patriotism | 00~n~Bigotry | 00~n~Speed | 83
+419177	You need a vehicle with a winch to rip out an ATM ~1b~ and steal the ~b~marked bills~b~ inside.
+419178	Coach
+419179	Hugo's Quick-Mart
+419180	SETTINGS
+419181	Food & Drink Consumed
+419182	Meet Brian & Lori
+419183	Kettlebell Swings (53lbs)
+419184	Anyone around? Waiting outside.
+419185	Left some things in the lockup for you
+419186	Popular bakery and cafe serving fresh coffee and baked goods.
+419187	Casual restaurant serving authentic Cuban meals and drinks.
+419188	I'm right here, just wait a sec
+419189	Split Up & Fence Loot ~BLIP_EMOJI_CASH_BAG~
+419190	Arrow Gas - La Perle
+419191	The ambulance used to escape the hospital is still nearby. Get rid of it or the cops may find it.
+419192	Incendiary
+419193	Coral Avenue's little sister.
+419194	@PRExec
+419195	Health recovery is affected until fed.
+419196	~BLIP_STYLE_OBJECTIVE~ Call
+419197	I know you didnt just dip on the way to the club. Bro!! I need u.
+419198	A special silver card featuring Drake, winner of America's Next Top Hooker 2019.
+419199	Gustavo died.
+419200	Shorts
+419201	Pixel Art
+419202	Protein Bars
+419203	All-time classics, uniquely modded and customized for the 21st century.
+419204	And hey, might wanna use that W-22 I got you on the turkey and skunk. Thing is good for dropping small game without blowing out all their good organs in one shot.
+419205	@MariahIzFyah
+419206	The ever-adaptable ginger tabby has been a staple of Leonida's streets for most of its history, and is a common sight across the region.
+419207	You can't use your safehouse while wanted. Come back when it's safe.
+419208	Quickly press ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~ to reel in the fish while it's tired.
+419209	Dodo. I've been watching you. You've been at the heart of our most important missions. You have prevailed despite flawed leadership. You have proven yourself. Now it's time for a mission of your own. A rescue that will show the plunderers of nature that nature can steal from them the way they steal from her. There is an operative outside of Emerald Springs. He will give you the details. Do this, and you will receive the gratitude of all of nature's living beings, and also the money you're owed.
+419210	Locations operated by La Polilla Negra. Investigate for cash, weapons, and valuables.
+419211	@brad.not_chad3
+419212	Compete in drone time trials around the tourist spots of Buckskin Swamp.
+419213	Encyclopedia
+419214	Curl Bucket
+419215	Shit something came up. I'll see you later! Sorry!
+419216	Jack of Hearts Dancers
+419217	'95 Grotti Cheetah with a one-off 1010 finish. Awarded for solving his Snapmatic art puzzles.
+419218	By Jaylen Taylor~n~~n~Howe Dairy in Gellhorn might be well known for its milk, yogurt, and cheese but you should definitely add thick, creamy manure to that list now. Co-owner of the dairy, Stacey Jenkins was recently sprayed with the brown stuff, along with her home.~n~~n~"I just don't know why anyone would want to coat my house in dung," said Jenkins, who said that despite showering constantly, she still feels like she smells of manure. "It may have been one of the farmhands who used to work here. We suspected that he was interfering with the cows so we had to let him go. Just sickening. Why would anyone do something so depraved in a wholesome dairy farm?"
+419219	@ILOVEBAELUX
+419220	Old Fort Rd
+419221	A mid-sized wading bird with a curved orange beak, the American white ibis can be found in bodies of fresh water in coastal regions and wetlands.
+419222	Outdoor market stall selling lemonade and fruit juices.
+419223	Coastal, Forest, Urban, Wetland
+419224	Cereza Manana
+419225	The Ripe Guys
+419226	Ready to work. How do you wanna do this?
+419227	@graffartist1
+419228	@BertTrapp356
+419229	Fleeca in Washington Beach. SW 4th and Vickery. Guard timetables have been temporarily disrupted. Comms in, get movin'.
+419230	Need u bathroon emergenzyy
+419231	I understand now. I was a fool not to see it. Node sent you to steal my vans because he knew we were getting too close. Well tell him he can have the vans! I will never stop! Enjoy being his puppet!
+419232	Found Headphones
+419233	Sawed-off shotgun haphazardly repaired with electrical tape. Purchased at Zenon's Pawn Shop in La Perle.
+419234	Had to get a medium freshwater lure from Phil's Ammu-Nation.
+419235	You guys go ahead
+419236	Megamundo stars will join Rolo Cristóbal in new season of La Ruleta del Millón.
+419237	By Oliver Fairfax~n~~n~Stretch out on a lounger by the pool of Vice City's Doigt d'Or for some prestige people watching and who will you see? A high-end model or influencer floating towards the bar? A Liberty City crypto-bro, using the penthouse as his base while he scopes out Starfish Island mansions? The buzziest star of the Art Oregano, fending off admirers?~n~~n~It takes someone with vision to create a hotel for guests like these and Talbot Jennings, the architect who designed the Doigt D'Or back in 1949, certainly had that vision. Whether it's the elegant seafront edifice, drenched in glamour and history, or the cavernous arched entrance, popular with Vinewood's jet set in the 1950s, the hotel's allure has remained a Vice City constant through the decades.~n~~n~Those stars of Vinewood's Golden Age would have stepped from their limos, through the gateway, to be regaled with fountains and statues. Now, the lobby is festooned with more contemporary décor: with nightclub stylings, all pumping music, giant flatscreens and neon strip lights. The theme? Tasteful and opulent.~n~~n~If the guest goes downstairs, the nightclub vibe continues with the nightclub VYB. Currently closed for renovation, promoter Royce Jones promises future guests a cascade of light and intoxicating atmosphere.~n~~n~Overseen by legendarily meticulous manager Klaus Fischer, the Doigt d'Or may endlessly transform itself to keep ahead of the times, but there's one thing that never changes: its status as preferred home-from-home for Vice City's glitterati.
+419238	[button clicks]
+419239	just saying hiii. ~BLIP_EMOJI_FACE_KISS~
+419240	The High Life Hotel
+419241	@Brit_lovez_Dimez
+419242	Vice Beach Park In
+419243	Pants or shorts
+419244	View
+419245	@Br33zy__
+419246	The clerk in this liquor store was yelling at someone in the back.
+419247	Use ~INPUTGROUP_LOCKPICK_SINGLE_STICK_ALL~ to fill the semi-circle and hotwire the vehicle.
+419248	Kalaga River South
+419249	Lucia, were you on your phone when I was telling you the plan? It's alright, someone got some footage of you jumping off the ramp. He has like, fifty followers, but that's better than nothing. Just means the next one really needs to generate some hype. Alright? Alright.
+419250	Carlos Larios
+419251	The Wonder Whale Picnic Area
+419252	[emergency alert rings on phones]
+419253	Primed and ready.
+419254	@DefaultRaulph
+419255	A silver legacy card featuring Rider Butler, a football player for the Los Santos Pounders.
+419256	Hey Billy. I found EJ's bike. And his body.
+419257	Head to Sundown Airfield to make some drops.
+419258	Green Bokeh
+419259	OFFER
+419260	Purchase for ~1$~
+419261	Figure 8 Blitz
+419262	Harbor Environmental Center Tower
+419263	Backroom Weed Front
+419264	Road Tolls Paid
+419265	@lauri_castilloo_24
+419266	Northbrook Dr - A
+419267	I like being around assholes. Keeps you on your toes.
+419268	I was killin it for like 5 seconds. it was ~BLIP_EMOJI_FIRE~~BLIP_EMOJI_FIRE~~BLIP_EMOJI_FIRE~
+419269	Ay u out here thinkin gas money grow on trees lmao. Hml when u back around VC
+419270	Supercars
+419271	NW 3rd Ave & 5th St
+419272	@Vannara_ohbaby
+419273	Sweat Juicy, Jason
+419274	Why u adding randos to the chat bro
+419275	Clown face
+419276	Move Camera
+419277	~b~Capri Classic~b~ offers exclusive builds to style and tune vehicles into muscle cars ~BLIP_STYLE_STORE_MOD_CAR_MUSCLE~
+419278	Actually it's late. Get some sleep. Do what you gotta do. But I better still see you at the Crastenburg in the morning, got it?
+419279	Tasty Temaki - Tequesta
+419280	Land the jump over a ~b~motorhome~b~
+419281	54th Floor
+419282	[♪ Wildflowers – Tom Petty ♪]
+419283	V. C. Boat Storage
+419284	NW 21st Pl
+419285	@SimonSaysssss
+419286	Attend Eddie Acosta's Party
+419287	Fleeca Banks
+419288	A new generation of clout-chasing Vice City gangsters based out of Southside, PTT Youngin$ are as recognizable from their chaotic viral content as their street presence. What they lack in years, they make up for with sheer recklessness and an instinct for demeaning, unpredictable violence.
+419289	Ocean Beach MVP Park North
+419290	Duval, I've been hearing about a bunch of unsolved deaths around South Pelican Valley. People on Snapmatic are thinking serial killer, but I sell Gator Brain Focus Pills to an investigator and he thinks it's probably a crocodile. I think he's right. I've consumed enough crocodile spinal fluid to know how they think. Its hunting ground is between Wetman Bay and Cottonmouth Lake. Go take a look. Be careful though. Let me know if you need Crocodile spinal fluid to get into its headspace.
+419291	Get back in the ~o~plane~s~
+419292	A card featuring Vicki, one of the dancers at Delights.
+419293	Guns Aplenty!
+419294	Local PDs here.
+419295	[♪ Had a Dad – Jane's Addiction ♪]
+419296	Hole 10
+419297	Catalan Bay
+419298	NW 1st Ave
+419299	Complete the Eris store basketball challenge
+419300	Fresh Evidence
+419301	[bottle shatters]
+419302	@BummyBoiii
+419303	One-off tactical rifle with a modern forest camo design, purchased from Barrage Gun Supply in Southwind.
+419304	Nah it's just my friend Cal. We're playing video games.
+419305	@edging_lord100
+419306	Switch Cover
+419307	Named for its forked, brightly-colored tail, the yellowtail snapper lives in coastal waters to the south and deeper waters to the west.
+419308	@redkingburn
+419309	Outdoor market stall selling hot and cold beverages and baked goods.
+419310	@BigBackBetty
+419311	Steal the Truck
+419312	Richardson Hunting Supplies
+419313	Flip the ~o~~1~~s~
+419314	Poolside restaurant at the High Tide Hotel serving beer, cocktails, and other drinks.
+419315	ON/OFF
+419316	They didn't catch HIM!
+419317	@beefslap_official
+419318	FB
+419319	Kettlebell Swings (18kg)
+419320	Plaza Island Motel
+419321	NW 18th Ave - B
+419322	Tusi Taufua
+419323	Wanted Star (No Visual)
+419324	Shit really went down at the pussy palace huh??
+419325	Dumb product
+419326	Fircroft Capital
+419327	~COLOR_GREY~None~s~
+419328	Lyrics
+419329	[water sloshing]
+419330	Chopper shocker – Vice City high rise residents alarmed at copter chaos
+419331	Oleander Blvd
+419332	Saltrock Bridge West
+419333	@eat_sleep_offroad
+419334	Rita the psychic lady
+419335	Super
+419336	So a friend of mine thinks somethings up at the 24/7 in Emerald Springs. Said he saw a buncha dudes goin in there askin for crank. Maybe they're dealin outta there?? Wouldn't be the first time
+419337	~b~Tip:~b~ Hold and release ~INPUT_REVEAL_HUD~ to set a destination or switch camera views.
+419338	@Aythatswassup
+419339	@D_Eric
+419340	Mount Kalaga - Cycling Trial
+419341	For Sale
+419342	Jason. Lucia. Great news. We have everything we need. Ready to ship. Ready for payday. I want you both here for this. Come by.
+419343	Yeah, says they got enough cash to give us some!
+419344	A silver legacy card featuring Zaria "RI RI" Luckett, one of the dancers at the Jack of Hearts.
+419345	Multiple fences are available and will offer different prices. Check your ~b~drop-offs~b~ in the Robberies section of the map index.
+419346	Shots.
+419347	A55 - Downtown to Balsero~n~1050 - Balsero to Washington Beach
+419348	Food truck near the Downtown marina popular for its flame-grilled burgers.
+419349	Just got distracted. See you later.
+419350	By Greg Beaumont~n~~n~When Ryan Hortlin met 'Teresa', an 18-foot Burmese python, he said it was love at first sight. Or maybe that should be bite.~n~~n~"I was walking home and saw this big, beautiful creature eating a whole boar. The way that jaw just got bigger and bigger, I couldn't take my eyes off her," said Hortlin, who married Teresa in a private ceremony on his family farm.~n~~n~While content to clear up long lines of python excrement, Hortlin had to draw the line when he felt Teresa was making a move on his sister. "I heard this muffled thump and ran out to the front porch. There was Teresa all coiled and squeezing Lulu-Jane," explained Hortlin. "I ain't gonna stay married to some big old lesbian snake. Not only that, Lulu-Jane is her sister-in-law. Is nothing sacred in this world?"
+419351	Yo this is Jason and Lucia. Adding them to the chat.
+419352	By Rebecca Nollis~n~~n~Port Gellhorn has been rocked by a brutal shootout at local institution the Starlet Motel.~n~~n~Tragedy struck the budget hotel with guests and bystanders cut down in a hail of gunfire. Police say that, given the amount of ammunition expended, casualty figures could have been far higher, but this is small comfort to the surviving residents of the Starlet.~n~~n~Witnesses describe how two suspects were seen leaving, having slain several armed men, with one of the suspects observed shooting the rider of a motorcycle and then stealing the vehicle. While some of the fatalities are believed to have been connected with organized crime, police are still trying to establish their identities.~n~~n~The Starlet Motel has never enjoyed a reputation as a particularly safe establishment. Shunned by families and tourists, its long-term residents have tended to be living on the margins of society.~n~~n~But owner Linda Sykes hopes that the latest mass shooting will mark a turning point for the motel. "I'm truly baffled as to how this happened at my reputable business. I love my guests and treat them like members of the family," said five-times divorced Sykes, speaking on the phone from an undisclosed location. "But surely this now makes the motel the safest in Port Gellhorn, because what are the chances of a shootout like this happening again sometime soon?"~n~~n~With the motel uninsured due to the criminality of most of the regular clientele, it is up to Sykes to find the funds to pay for repairs. Local contractors estimate the damage to the property could run into the dozens of dollars - a price Linda is reluctant to pay.
+419353	@MikeBboarding
+419354	Face with cash signs on eyes and tongue
+419355	[case locks]
+419356	Kettlebell

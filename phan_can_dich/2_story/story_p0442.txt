@@ -1,0 +1,285 @@
+# GTA6 VIET HOA | phan story_p0442 | 277 dong | id 141645-141921
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 277 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0442_ban_dich.tsv
+# --- nhom 0xf8d25ccd3d5827af ---
+141645	Loading up on every punch, bro. Keep 'em short.
+141646	So, where'd you learn to fight?
+141647	Like that.
+141648	If you're that out of your depth, walk away.
+141649	Very good! You win every fight you walk away from!
+141650	Okay, I see you.
+141651	Kinda wish I'd just shot you...
+141652	Now... where were we?
+141653	Okay. I'm gonna let you walk away...
+141654	Lu, I think maybe let this one go.
+141655	Alright. Here. Go buy some boxing classes. Tighten up that footwork.
+141656	Don't you try and grapple me. We're not rolling here.
+141657	Okay, this has been fun, but I'm gonna have to wrap this up in a sec.
+141658	Pussies!
+141659	Go on, no way you were doing this on your own, so!
+141660	C'mon, with your size, you can be right in the pocket.
+141661	Pair of fucking pussies!
+141662	Now, Jay!
+141663	'Ey, I really don't feel like hurting you, man.
+141664	Go ahead, take your fucking shot!
+141665	You're honestly quick, bro, but you're heavy.
+141666	Dude, you don't gotta do this.
+141667	Go check out Coral King! In Tequesta!
+141668	Okay, bro, come on, dial it in, let's spar a little.
+# --- nhom 0x251cfffebbea9596 ---
+141669	I don't see anything out here.
+141670	Where's that Paragon at?
+141671	Hey! Hey! Who are you? You're a Lost Cause, aren't you?
+141672	This place is nice. Might have some kind of security.
+141673	Paragon...
+141674	Oh, okay! I'm calling the police!
+141675	Okay... a Paragon...
+141676	How about we make a deal? Three hundred bucks, you help me out and disappear.
+141677	Look, just tell me where your boss's Paragon is and I won't hurt you.
+141678	Hey! Stop right there! I'm calling the police!
+141679	Very swanky... wonder if they have security...
+141680	Hey! I just cleaned this place! Ms. Stanford's gonna kill me!
+141681	~sl:0:2.02~Well, I'm the Tender for Ms. Stanford.~sl:0.35:2.72~She has a Paragon but, she didn't tell me you were coming by.~sl:0.31~You're gonna have to come back when I have you on my books.
+141682	Let's make a deal. Three hundred bucks, you help me out and take a hike.
+141683	~sl:0:0.5~Hey!~sl:0.74:2.24~You know this is a Cellerica household, right?~sl:0.44:1.41~You're not a Lost Cause, are you?~sl:0.43:0.96~'Cause if you are,~sl:0.46~I'm going to report you for trespassing.
+141684	Yeah, I'm with Vice Vinyl. Mobile Detailing. I'm looking for a Paragon. All these houses look the same.
+141685	Just tell me where your boss's Paragon is and I'll let you walk away.
+141686	That's it. That's the car.
+141687	Hey, what the hell? Stop!
+141688	You're going to have to come back when I have you on my books.
+141689	~sl:0:1.01~Uhh...~sl:0.6:2.9~I'm... actually kinda lost.~sl:0:1.64~All these houses look the same.~sl:0:2.56~I'm with Vice Vinyl. Mobile Detailing.~sl:0~I'm looking for a Paragon.
+141690	Where's the Paragon at?
+141691	Excuse me. Don't believe I've seen you before. Who are you?
+141692	Three hundred bucks? Hell yeah. What's up?
+141693	Well, I'm the Tender for Ms. Stanford, she has a Paragon but she didn't tell me you were coming by.
+141694	Hey, that's Chateau Cellerica. Randy said the Paragon would be at one of the houses in there.
+141695	We should check the garage.
+141696	It's probably in the garage.
+141697	That's Chateau Cellerica. Randy said the Paragon should be there at one of the houses.
+141698	That's the car.
+141699	Hey! Hey, that's my van!
+141700	I'm not seein' it out here.
+141701	In the garage. Door's locked but... uh... the side window's open.
+# --- nhom 0x73bc51a8d77f3bf7 ---
+141702	Coast guard tends to hang around out in those waters, so y'know, you might wanna scoot on round them.
+141703	Oh, I'm sorry, I was practicing my cha-cha.
+141704	Between the cartel and the government, though, I'd say the cartel is more forgiving.
+141705	Glad you're enjoying retirement...
+141706	He should've stashed the goods in the safe. Code's 3718.
+141707	Good good, those folks'd be foaming at the mouth if we missed 'em.
+141708	The waterways. You swoop down under the radar, they buzz off in their boats, everyone goes home for margaritas.
+141709	Okay, brother. This is a buddy of mine's hangar. Doesn't ask any questions.
+141710	When you're done, I'll send you the others,
+141711	'Kay. First package delivered.
+141712	Yeah, long gone are my days of my IAA sponsored transponder codes...
+141713	I'm jealous, I wish I was up there with you but, ah, my ass has been in that seat long enough.
+141714	On quiet days they like to shoot at planes for target practice,
+141715	You're going over Big Pine next. Now, the boys at Big Pine, they're, well, they're local boys.
+141716	Wait, it's not him! Who the fuck is this guy?
+141717	I guess you are. Good luck.
+141718	On the ground! On the ground! On the ground!
+141719	You'll be fine. Good luck.
+141720	so they might take a pop at you but yknow, it's all in good fun. They got shitty aim, anyhow.
+141721	Yeah, well... A few of us ended up workin' for the cartel, some of us ended up working for the IAA.
+141722	but remember to keep good and low so radars don't pick you up.
+141723	Guess I'm flying solo.
+141724	Gotta do this old school, man! Skill and balls! Woo!
+141725	Yeah, so those feds we talked about...
+141726	So, how d'you get started in this kinda thing, Pete?
+141727	Coming in loud and clear, Jaybird.
+141728	~sl:0:2.53~one of those turned out a hell of a lot better than the other!~sl:0.21~But, that's the kinda thing they don't teach in school, these days.
+141729	Were they there for you?
+141730	Hey Pete, I'm here
+141731	Pete, you there? You hear me?
+141732	I'll send you the first. Just make a pass and kick the package out.
+141733	Oh I'm sorry, brother! My bad.
+141734	Hell yeah! Okay, we got three drops to make.
+141735	You done good, Jaybird.
+141736	Look, if it's any consolation, I hardly touch this stuff anymore, professionally.
+141737	Just set her down in Port Gellhorn and I'll send you a pilot's fee.
+141738	We've got you, Wozniak! Drop it!
+141739	doing pliés, sipping beer and making sweet beautiful love. We all gotta do our time, don't we?
+141740	I'm mainly a munitions fella these days. Just got a few loose ends to tie up, is all.
+141741	Many are called but few are chosen. Guess I was one of the lucky ones.
+141742	Drop the bag! Hands on the ground!
+141743	Okay, second drop's done.
+141744	Okay. Classic wetlands drop. That's your Leonida bread and butter right there, yknow?
+141745	Yeah, I guess we do...
+141746	Yeah. I get that.
+141747	Oh, yeah. That's the best view. Pretty much all the dusters did it on the weekend.
+141748	Pretty loose, Pete. But I've got it and I'm in the air.
+141749	~sl:0:3.37~Once you double crossed the dude who's double crossing you enough times,~sl:0.09~you figure out the only one who's got your back, is you!
+141750	Ah, don't worry about it. They're expecting some dirty old man.
+141751	It's your time now, brother.
+141752	Just go on and load up, radio when you're in the air. The feds have been watching the place but...
+141753	Those were pretty much the two standard career routes. And honestly, they both ended up in pretty much the same place.
+141754	Tornado hunting, in a plane?
+141755	I could fly a single prop before I could spell. And hey, if we're looking at career skills,
+141756	Okay. That's a wrap.
+141757	Alright, just made the third drop.
+141758	Anyway, where I'm from, it's a pretty easy step from there to tornado hunting.
+141759	Trust me, brother. Give it thirty, forty years-  you'll be on the IAA's Most Wanted,
+141760	You seeing Belpoint on your GPS? That's your last drop.
+141761	No room for a copilot, huh?
+141762	I don't doubt it, brother. You'd be a natural for this gig, if you wanna be.
+141763	Ooh. How long you got, brother? My brother was a crop duster back home. Hell of a pilot.
+141764	If I got more work, I'll send it your way. Over and out!
+141765	And that's all there is to it. Easiest money you've ever made, right?
+# --- nhom 0xcef43b1c6ddb9511 ---
+141766	~t~In Spanish: Bad move, asshole!
+141767	Hey! Get out of there and fight me!
+141768	Don't go down! I'm not done with you!
+141769	Yeah, I bet you're thinking twice, now, huh?
+141770	Hey! Get out of there! Oh, you're so fucking dead!
+141771	No! My car!
+141772	Uhh... know what? You can keep it, bro.
+141773	Hey! Hey! Just come out! I won't shoot you! I promise!
+141774	Fuck it, you're too much of a bitch! This isn't over! I'm out there! One day i'll come for you!
+141775	Hey! No! My car is way nicer! You get over here, so I can kick your ass!
+141776	No tap outs! Ain't no ref in here, bitch!
+141777	Okay. What if I said keep the car?
+141778	I sprint marathons, bitch!
+141779	Nice try! I'm too fast!
+141780	You done? Can I take the car now?
+141781	Hey! I thought you wanted my car! Don't give up!
+141782	Wait, what? Fucking really? Fuck this fucking city!
+141783	Fuck you! I can run faster than you can drive!
+141784	Uhh. Okay. You know what? Keep the car.
+141785	There you are! Stop fucking around and punch me in the face!
+141786	Yes! Fucking take it!
+141787	If i could swim, I would maul you like a fucking shark, you pussy bitch!
+141788	Come out! My fist just wants to talk to your teeth!
+141789	Stand up straight when I'm kicking the shit out of you!
+141790	I'm late to work anyway.
+141791	You see that? That's how you do it! Come on!
+141792	Want me to sober you up?
+141793	~sl:0.6~Yeah!
+141794	Hey! Hey cop! Fucking do something! This psycho tried to take my car!
+141795	Mm.... first blood! Yeah! Now we're getting somewhere!
+141796	I can't even feel it! I can't feel shit!
+141797	After I fuck you up I'll take the gun, too.
+141798	I know you're in there!
+141799	No! No fucking way!
+141800	Hey! No! Shoot at me!
+141801	Argh! Fuck! Fuck it!
+141802	Yeah! Woo oh yeah, let's go!
+141803	Hey! Fuck! You sneaky bitch!
+141804	I'll shove that phone down your fucking throat!
+141805	Ay cono! Fuck you!
+141806	Get out of the car, so I can shoot you, you fuck!
+141807	Oh yeah, fight me! You got somewhere to be, huh?
+141808	I fucking love you, woohoo!
+141809	Nothing! Didn't even feel it!
+141810	Fuck you! I'm the law now!
+141811	Yeah! Fuck you!
+141812	Go ahead! You think I give a fuck?
+141813	Denied!
+141814	Oh, fuck yeah! I missed you too! Let's go!
+141815	Yes! Fucking yes! Run, you sack of shit!
+141816	You still want my car? Huh?
+141817	~t~In Spanish: Fuck it! Fuck you!
+141818	Fuck you, fuck you, fuck you, hit me!
+141819	Come on! You make me flinch! I'll fucking give you the fucking car!
+141820	Okay. Let's... not.
+141821	Fuck! My coke!
+141822	Come out here! I wanna cave your skull in already!
+141823	When I catch you, I'm gonna break your legs!
+141824	Found you!
+141825	Try it! I will fucking skin you.
+141826	Yeah! That's right! Now what did we learn today, huh?
+141827	Oh are we not done? I'm still fucking ready! Let's go!
+141828	Yeah! That's it! Come on!
+141829	Ow! Ahh! I'll fucking kill you!
+141830	Yo. Let me know when you're done going psycho, so I can take the car.
+141831	Ow! Fuck! Okay! I felt that!
+141832	Do it! Shoot me! I'm hungry!
+141833	Fuck you! I'm faster!
+141834	Yeah! You learn your lesson, you fucking asshole!
+141835	~sl:0:2.46~~tone~ [growls] ~tone~Damn straight.~sl:0~Now leave me the fuck alone.
+141836	Try this on!
+141837	Hey. Can we hurry up with the mental breakdown, so I can take the car?
+141838	Get up! I'm not done!
+141839	I'm gonna crush your fucking skull!
+141840	Hold on, hold on! Yeah, baby, re-up!
+141841	This is not fucking funny!
+141842	I fucking hate it here! Fuck, fuck, fuck! Shit!
+141843	I know you're here! I'm a predator! I can smell cortisol!
+141844	Whoa, whoa, whoa... err, wrong car.
+141845	Can't stay in there forever!
+141846	Okay, psycho, I'm gonna take your car now.
+141847	Argh! I'm gonna rip your fucking face off!
+141848	Are you filming? Whoever finds this video, I'm the guy who killed this fucking asshole!
+141849	Yeah! You like that?
+141850	~sl:1.75:2.63~Fuck you! Fuck you! Die!
+141851	This just gives me more time to think of ways to hurt you!
+141852	You want some more?
+141853	Oye, that was pretty tricky, huh? You're a quick one! Now get the fuck out!
+141854	~t~In Spanish: No! Get the fuck back!
+141855	You sneaky fuck! Get outta there!
+141856	Fuck you! Fuck this fucking city!
+141857	Fuck this! You're... too much of a bitch to even finish the job! Oh god... fuck...
+141858	Come on then! You want it, fucking come and get it!
+141859	Dale! Dale! Film it! Show people what happens!
+141860	No! No, no, no! Get the fuck out!
+141861	Yeah that's right! I am the fucking alpha bitch in this town! As of now!
+141862	Hey, nice gun. I'll take that too.
+141863	Let's do it! Fucking-I'm fucking jacked! Let's fucking go!
+141864	Argh! No, no, no, no!
+141865	Yeah, you know what? I already have this model.
+141866	You wanna find out, imbecile? I'll fucking do it!
+141867	And if I ever see you again, I will shit down your throat.
+141868	I won't take this anymore!
+141869	Ohh, this should be good.
+141870	Dismissed!
+141871	Holy shit. Know what, lady, just keep the car, alright?
+141872	Fuck you! Fuck you! You can't have it! Argh!
+141873	That's right! Let's do this old school.
+141874	You can fuck off now.
+141875	Oh fuck! No, no, no, fuck this!
+141876	Hey! Come over here so I can fucking kill you!
+141877	Where are you? Hiding's a bitch move, bro!
+141878	In Spanish: You don't fuck with me... Eat shit!
+141879	Wrong fucking car, bro! Wrong car!
+141880	You're being such a little bitch!
+141881	~t~In Spanish: Fuck, I'm not getting arrested again...
+141882	Cojones! No! My fucking car!
+141883	Go ahead! Try and take it! I will stomp the teeth out of your fucking head.
+141884	Okay, bro, you keep the car.
+141885	Yeah? You want this?
+141886	See, I disagree. This is the right car.
+141887	I'm going to fucking kill someone! You fucking asshole!
+141888	Let's go! I'll fight you for the fucking car!
+141889	Ah fuck! Fuck it! You're lucky i've lost so much blood, bitch! Shit, ow...
+141890	Go ahead! Break your knuckles on my face! Come on!
+# --- nhom 0x2c4934ea44cee33a ---
+141891	Ohh... Okay, that's kinda fucked?
+141892	You're gonna be tripping balls, lady.
+141893	Urm... it's a big swamp. Can't you move over a lil'?
+141894	~sl:0:3.09~I'm basically just a Grassrivers Girlie, y'know?~sl:0.39~That's just kinda my aura right now...
+141895	Yeah, you're so fucked.
+141896	You know those toads are toxic, right?
+141897	You smell just like my ex and look like him too.
+141898	Oh... oh, wow... that's the bacteria communicating.
+141899	Ooh, yeah, cool. Good luck with that.
+141900	Well... she's unplugged...
+141901	More for me then!
+141902	Like the beautiful amniotic fluid of the Earth Mother.
+141903	Yeah, I see it now. Very big tense energy... You need some swamp and unwind...
+141904	~sl:0:3.97~I'm so self-sufficient it's, like, honestly kinda hot.~sl:0.38:4.18~I make essential oils from sweat, herbal soap with foot skin.~sl:0.26~Just super basic, wholesome, cool stuff.
+141905	~sl:0:1~Not even a little.~sl:0.24:2.28~I would never even think about it.~sl:0:2.41~I don't even know why you're talking about it.~sl:0~Can you not?
+141906	Oh my God, stop! Do you want me to die of thirst?
+141907	Alright... If you last another day I'll be impressed...
+141908	Great job. Really.
+141909	~sl:0:2.05~I'm trying this whole breathing exercise~sl:0:3.92~and I've been manifesting all kinds of things, but, whatever...~sl:0.12~What I meant to say was, hey, what's up?
+141910	Oh okay, bye... again...
+141911	~sl:0:4.52~Swear to God. This is the secret “Doctors” don't want you to know.~sl:0.33:3.05~You can tell what part of her lunar cycle Mother Earth is in~sl:0:2.63~just by smelling her swamp.
+141912	Yeah, look at you! Wear what you want!
+141913	~sl:0:4.03~Just come back in a few days and you'll see. This is my evolution.~sl:0.51:3.7~Like, for real though. I'm so deep into it.
+141914	~sl:0:5.15~Like, in VC I'm a seven point nine, but out here? Solid ten.~sl:0.1:5.44~So this whole alt-swamp vibe is obviously working for me.
+141915	~sl:0:3.8~and this is exactly the kind of space that could really take off.~sl:0:4.5~It just needs a grassroots marketing team and it could be huge.
+141916	Is that a cane toad? You know they're toxic, right?
+141917	You're ruining my calm!
+141918	Oh! They really splat, huh? Yurgh, gross...
+141919	Wait, what? That explains the visuals.
+141920	~sl:0:2.45~Jesus, I...~tone~ [nervous laugh] ~tone~~sl:0.53:1.88~I thought I manifested you...
+141921	Well, bye I guess.

@@ -1,0 +1,325 @@
+# GTA6 VIET HOA | phan story_p0154 | 317 dong | id 52070-52389
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 317 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0154_ban_dich.tsv
+# --- nhom 0xf1cf9ed2e543eb92 ---
+52070	~sl:4.4~I need another beer.
+52071	Nah, I been hittin' 'em! Them back scales are thick!
+52072	Yeah he does... You know his cousin's in the coast guard?
+52073	'Ey! You a long way from home...
+52074	~sl:0:2.71~Holy shit, that's it! That's all of 'em!
+52075	~sl:0:1~You see that?
+52076	~sl:2.29:3.68~See? That's why you shoot 'em in the head...
+52077	~sl:0:1.28~I dunno. Hey!~sl:0.62~You wanna see if you can dodge quicker than a gator?
+52078	We tagged out now!
+52079	~sl:0:3.57~Shit, true that. Ain't quite the same though.~sl:0.41~Besides, how much you get for Zak's cubs? A dollar?
+52080	Ahh! Fuck!
+52081	Hey! Who's that?
+52082	~sl:1.95~You can't shoot worth a shit!
+52083	No shit... He look like a cane toad, too?
+52084	~sl:0.97~Nah, he just eats 'em. For a snack, like a fuckin' cane toad.
+52085	~sl:1.79~Goddamn...
+52086	Agh, too tough on top!
+52087	~sl:0:2.43~I think Zak's got some bandages?~sl:0.4:3~But... you gonna need a shot for that!
+52088	Shoot for the head, you idiot!
+52089	Yeah, heh. Oh!
+52090	~sl:0:1.23~Too damn easy!
+52091	~sl:3.55~Alright, right, right... Okay, that's enough.
+52092	~sl:0.72~Aww, fuck. Goddamn it.
+52093	~sl:1.49~Hell yeah!
+52094	~sl:0.53:2.21~Agh... fuck!~sl:0.34~Son of a bitch got me good... I gotta go fix this up.
+52095	He moved!
+52096	~sl:0:1.5~Woo!
+52097	Lemme get him.
+52098	~sl:0:2.69~Woo, that one move quick!
+# --- nhom 0x1d36dcd928870aab ---
+52099	Show's over! We gotta go!
+52100	The fuck? The shit is blocked! Somebody's tryin' to get us clipped!
+52101	All of you, get out! I've called the cops, alright. Now, get out!
+52102	Brap!
+52103	Yo! Yo! Cops is outside!
+52104	Wait, what? Now you're robbing me too? This is some bullshit!
+52105	Grab what you got and let's go!
+52106	Damn, you dumb as fuck tryin' this shit!
+52107	'Ey! Uh-huh.
+52108	Shit, guess I gotta fuck some dumb bitch up now!
+52109	Ay, y'all see what it is. PTT mob takeover. We out this bitch!
+52110	Yo, homie lookin' bugged out, just watching us! Shit wild on this side!
+52111	Let's go, let's go, let's go, let's go, let's go!
+52112	No, no, no one's dead! Shit!
+52113	Hey, hey, shit! No one has to fucking die here!
+52114	Only smart thing for you to do is go.
+52115	I dunno... it's a goddam brawl down here!
+52116	They got this rundown place on southwest 3rd avenue behind the Xero station. They probably got half my store in there by now.
+52117	Do I look alright? Goddamn “PTT” punks, Pull The Trigger, whatever they call it.
+52118	Man, I don't even want this shit, dog...
+52119	Yo, why you so fuckin' close? I'll fuck you up.
+52120	I'm 'bout to up it on your bitch ass!
+52121	Ay, this store trash, for real, ain't even got nothin' I want!
+52122	Send the goddamn police right now!
+52123	Me neither...
+52124	Oh shit! Shawty ain't fuckin' around!
+52125	Keep following us and you gonna go missing! Fuck off!
+52126	Yo, yo, this dude's strapped, gang!
+52127	Dude. Loudest. Robbery. Ever.
+52128	~sl:2.0~Yeah... Yeah... Let's go! Oh, shit...
+52129	You guys really need some snacks, huh...
+52130	Aww, hell no! Come on, don't do that!
+52131	~sl:0.0:2.0~Yeah, let's go!~sl:0.4:1.6~Oh, shit...~sl:0.3~Let's go, let's go, let's go...
+52132	'Ey! Don't fuck with us! You fuckin' dead!
+52133	This shit dead, we out!
+52134	Look, look at this fool right here, man. He ain't finna do nothing!
+52135	Back up, bruh, don't you see me tryin' get to it?
+52136	'Ey, c'mon... let's go to the community center, I wanna smoke it up.
+52137	Ah, hell nah! Yo, she bust open the register!
+52138	Hello? Yeah! A bunch of punks are robbing my store!
+52139	Oh c'mon... oh hell no... You too?
+52140	Look at this place, man...
+52141	'Ey, 'ey, this motherfucker on some hero type shit!
+52142	Motherfucker! It's over for you!
+52143	Oh shit, homie over here just pulled out on us!
+52144	Yeah, we taking over, baby!
+52145	Oh, believe me lady, I would.
+52146	Yeah, you already know. Pull up to the store! Ain't nobody gonna do shit!
+52147	I called the cops, asshole... they comin'!
+52148	'Ey! You about to get fucked up, lady!
+52149	Yo, boom his ass!
+52150	Grab your shit, let's go!
+52151	Holy... You just put them to sleep.
+52152	You should call their moms.
+52153	Real fuckin' cool, guys.
+52154	Yeah, well, they're all gone now. Not that you was gonna show up anyway, huh?
+52155	Uh-huh, yup.
+52156	Yo! Kill this crazy lady!
+52157	Yo, yo! We got a shooter!
+52158	Yo, today your lucky day, that shit's free right now!
+52159	Send the police right now!
+52160	Oh nah, bruh, homie trippin', we gotta fuck him up!
+52161	Yo, he ready to air this shit!
+52162	They got this warehouse across town where they stash all the shit they steal. They probably got half my store in there by now.
+52163	Yo! Homie not fucking with that bitch-ass clerk either!
+52164	'Ay! Join in on the fun, gang! Ah!
+52165	Nah, nah, nah... I saw you! In the register! You just as bad as them!
+52166	Yo! Shit is crazy! They shootin'! Let's go!
+52167	Hello? Yeah, I just called a second ago about my store being robbed.
+52168	We done here anyway! Let's go!
+52169	~sl:1.0:1.0~Shit!~sl:0.5~Uh-huh. Woo! Yeah, yeah, baby...
+52170	Yo, shut the fuck up, we showin' everybody how we do!
+52171	Yeah, damn right! Kick their asses!
+52172	We gotta get the fuck out!
+52173	Goddamn... Swear to God, one day, man...
+52174	Yo, What the fuck? Where's my fuckin' ride?
+52175	Yo! Move your shit, we gotta go!
+52176	Well, I better go clean this up...
+52177	Everything's free as long as we runnin' this shit!
+52178	Yo, you in my fuckin' way, move!
+52179	Yo! Stay out the way before somebody drop yo' ass, man...
+52180	You know the rundown community center across from the Übermacht dealership?
+52181	You crazy for that shit!
+52182	Hell... hello? My store was being robbed and... and... somebody showed up and... oh God, people are dead!
+52183	Yo, that was dumb as fuck! You about to get fucked up!
+52184	Yo, what the hell he doing? Kill this little bitch!
+52185	You guys must have the munchies bad...
+52186	Damn, the hell got to you?
+52187	Man, I like you. You can hang out here any damn time you like.
+52188	They probably got half my store in there by now.
+52189	Think you scared 'em off, good job.
+52190	Yo, she think she hard with that shit!
+52191	Listen... I'mma thank you, alright? I mean it. But look... if you think the cop are gonna thank you too, keep thinkin'.
+52192	Damn, this lady strapped, y'all!
+52193	Yo, this shit finna be all over the news, bruh!
+52194	Yeah, catch my angles, let everybody know we runnin' shit!
+52195	Aww... I don't need this shit, go to hell.
+52196	~sl:3.8~Woo... yeah, yeah, baby!
+52197	Yo, the fuck you followin' us for?
+52198	~sl:0.0:2.0~Oh, shit...
+52199	Fuck, this bitch is ready!
+52200	Yo, move, I'm stockin' up for the week here!
+52201	Really? With the goddamn phones!
+52202	Yo, she ain't fuckin' around! Get her ass!
+52203	PTT! Up... in... this... bitch!
+52204	Grab your shit and go!
+# --- nhom 0xf748ae07d43f46e2 ---
+52205	Argh! Shit, man!
+52206	~sl:0.42~Oh, shit! Come on... Shit!
+52207	Fucking take the truck!
+52208	Yeah, yeah, whatever!
+52209	The fuck you say?
+52210	Stay the fuck away! Fuck!
+52211	We're just messin' with you! Fuck!
+52212	That the best you can do?
+52213	Keep talking, stupid-ass! See where it gets you!
+52214	Shit! We didn't mean it!
+52215	Damn! This girl's mad!
+52216	Take the truck!
+52217	Look what you did!
+52218	You couldn't just leave it, huh?
+52219	Hold on, hold on, hold on- it was a joke!
+52220	We were just fucking around!
+52221	Get the fuck away from there, now!
+52222	Fuck y'all, I'm goin' home!
+52223	Come on, seriously?
+52224	Hey! Chill the fuck out!
+52225	Hey! Get away from there!
+52226	Yeah, come and get it, bitch! Woo!
+52227	~sl:0:1.97~Probably most action you had all week!
+52229	Come on! What the fuck is wrong with y'all?
+52230	Hey! I can give you some lessons, if you want!
+52231	Now that was fucking stupid, wasn't it?
+52232	Really, guys?
+52233	~sl:0.33:2.34~What do you mean this isn't hard enough?~sl:0~It stinks, it's sticky, it's all over me, man...
+52234	You're lucky I didn't do worse!
+52235	Say it again!
+52236	~sl:0.94~Junkie fucks.
+52237	Wait! Let me go!
+52238	No, no, no! Don't do that!
+52239	Shit! I was- I was kidding!
+52240	You gutter-bunny-ass ho!
+52241	Wait! You can't do that!
+52242	What were you doing, hm? Tryin' to be clever?
+52243	She ain't no paramedic, no way!
+52244	What else you got? Come on, I wanna hear it!
+52245	What's your fuckin' problem, lady?
+52246	Hope you crash into some shit!
+52248	She's fuckin' crazy!
+52249	Hey! Don't kill me!
+52250	You wanna keep it up?
+52251	Where the fuck you going?
+52252	Urgh.
+52253	Damn, baby!
+52254	Yo! Get out the truck! Come on!
+52255	Give it up, motherfucker!
+52256	Fuck, bro? Relax!
+52257	Holy shit, bro!
+52258	Bro! Fuck!
+52259	That thing's mine!
+52260	Shit! Move, move!
+52261	~sl:0:3.32~You want some? Come on, let's get it!~sl:0.46:3.29~What you gonna do, motherfucker? Let's go!
+52262	Fuck! Wait!
+52263	'Ey, how 'bout you get some OJ? Leave us alone!
+52264	Shit, dude! What the fuck?
+52265	Psycho bitch, get outta here!
+52266	You drunk or something?
+52268	You can have it when we're done! Psycho!
+52269	~sl:2.66~Oh, shit!
+52270	Knew it!
+52271	How bad you want it, huh? What you gonna do for it?
+52272	What else you know how to ride, hmm?
+52273	~sl:0:1.51~You gotta suck on it, bro.~sl:0~Like, suck, you're not sucking hard enough!
+52274	You ain't no cop!
+52275	~sl:0:1.95~Fuck. Come on!
+52276	Drivin' circles around your ass!
+52277	Shit! Shit! Skank!
+52278	You gotta be shittin' me, dude!
+52279	~sl:0:1.5~Farm's right there, lady!~sl:0.19~You made it home!
+52280	Never should have tried!
+52281	Told you! I knew it! I fucking knew it! Fuck!
+52282	Lemme make sure I heard that stupid shit right!
+52283	Can't drive for shit!
+52284	~sl:2.36~Yeah, that's what you get!
+52285	Knew you couldn't keep up!
+52286	Shit. Hey!
+52287	Damn, you're worse than I thought!
+52288	Did you just- Oh, fuck!
+52289	~sl:1.03:2.1~You gonna do something, huh?~sl:0.28~Come on then, bitch! Come and get it!
+52290	~sl:0:1.75~Ah, fuck off!~sl:0.6~Asshole.
+52291	Lemme see you work for it, lady! Come on!
+52292	Bro! What the hell?
+52293	Fuck this! I'm out.
+52294	Holy shit! Hold on wait, wait!
+52295	That's what you get!
+52296	Oh look, even more cows! Found your friends!
+52297	Fuck! No!
+52298	Shit! Shit. Skank!
+52299	Yeah, try drivin' it now!
+52300	~sl:0:2.18~The hell was that?
+52301	~sl:0:0.76~What the fuck was tha-~sl:0.22~Go, move! Move! Get on the goddamn bike!
+52302	You're a dick.
+52303	Stop! Come on!
+52304	She don't look like no EMT!
+52305	Shit! She's insane!
+52306	We gonna take you for a little ride-along!
+52307	I'm done, yo! You got it.
+# --- nhom 0x7338ee30f68c7678 ---
+52308	For a while, I didn't even know if we were gonna get 'em all out. I put in some calls though.
+52309	~sl:0:1.59~It shouldn't cost too much to flip.~sl:0~I can get a few Mexicans or- oh, sorry, “Cubans”, to gut this shithole,
+52310	Oh fuck me. Lemme guess, you don't have insurance! Of course you fucking don't! I'm just gonna have to take the fucking hit.
+52311	Oh, okay, well if you said it was you I was gonna give you a bonus. Super low-red-tape option. So streamlined.
+52312	All right here if we attract the right investors.
+52313	Hey, lady, see this thing in my hand? It's called a phone. And clearly, I'm using it.
+52314	Is... am I... am I speaking English? Do I need to call my gardener down here to translate? Fuck off!
+52315	Listen, I don't carry cash, alright? Go be homeless somewhere else!
+52316	And, you know, even the thrift store across the street. Today, it's a thrift store. Tomorrow? It's the next Rockridge. Art, fashion, beauty.
+52317	Uh, that's mine, thanks. Maybe if you work hard for a few decades you can afford one too.
+52318	~sl:0:3.38~I say we make an offer at nine hundred K and go from there, don't you think?~sl:0.11:2.06~Factor in the brokerage splits, taxes...~sl:0~the margin on this thing is gonna be insane!
+52319	~sl:0:2.67~Yeah, can you hear me? Yeah. No, no, no, like I- like I was saying,~sl:0~once we dump a little money in this place, get everything renovated,
+52320	Maybe it's time to shut up, huh?
+52321	Know we can all hear you?
+52322	Hey, jackass, on the phone here, can you let me do my job? Maybe you should get one of those.
+52323	I need you to come and shoot them. Make a statement. Thanks.
+52324	Ya know, I got a nice trick to shut people up.
+52325	What are you trying to do, go viral?
+52326	Hey, that's real interesting.
+52327	Hey, yeah, police? I need you down on Southwest 7th Avenue.
+52328	Oh, and get this, we might even be able to ink up a little TV deal around this whole thing. I'm tight with a few producers,
+52329	Really? What do you need that for?
+52330	Hey! No one fucks with the car. That's a diamond-flaked paint job and it costs more than you make in a year! I'm gonna kick your ass!
+52331	You deserve it!
+52332	Hey, don't let me distract you. That coke habit isn't gonna fund itself.
+52333	Hey, no cops, unless they wanna harass the homeless people, that's fine.
+52334	Yeah the piece of shit motel. I just bought it and some random member of the public is trying to get in.
+52335	You're a biohazard, just... stay away.
+52336	~sl:0:2.05~throw something up for a fraction of the usual cost.~sl:0:2.05~Now, if we get the walls finished with microcement?~sl:0.07~We're breaking even already! Clients love throwing money at this shit!
+52337	Okay fine, coke! See you tomorrow morning. Love you, baby!
+52338	Sounds like a fun conversation.
+52339	Hey, no one touches the phone. Fuck you!
+52340	Who the hell let you out in public?
+52341	Hey, what the fuck, that's my car!
+52342	Street people, you know? Anyway, what was I saying? Oh...
+52343	~sl:0:3.31~I mean, I'm looking at this place now and it just oozes potential.~sl:0:2.59~You might see the overpass I've been looking at and think noise,~sl:0~but what I'm thinking is access.
+52344	~sl:0:2.95~No, n-n-n-n-n-n-n-n-n-no!~sl:1.22:3.29~Yeah, no... No, yeah...~sl:0.9~Absolutely...
+52345	Okay, lunch! No, brunch! No! Cocktails! Cocktails?
+52346	we do lunch, I say the word and boom, we're on Poverty Flippers. Easy money!
+52347	But yeah, okay, no bonus for you. Take notes. Do better next time.
+52348	Hey! Hey! Get outta here! As of yesterday I own this shithole! Which means you're trespassing, and I get to legal kick your ass!
+52349	Hey! Hey! Get outta there! As of yesterday I own this shithole! You're trespassing, I'm calling the cops!
+52350	Yeah, you're just great.
+52351	~sl:0:3.31~Well no, yeah, the tenants were the big roadblock. You know how they are.~sl:0:2.89~“I don't wanna go, I've lived here for twenty years!”~sl:0:1.46~Blah, blah, blah, blah, blah.
+52352	Okay yeah... Yeah! Yeah, yeah, for sure...
+52353	Yeah. I noticed.
+52354	~sl:0:3.22~Yeah, yeah, then apparently there was some kind of drug lab here,~sl:0:2.82~but, someone blew it up? Was that you?~sl:0.27~I didn't ask anyone to do that...
+52355	Hey! What the hell?
+# --- nhom 0x211eb21aff76bfa3 ---
+52356	Yeah, this'll hold me over...
+52357	Hello? Yeah, can you uh, get an officer down here?
+52358	Shouldn't be up there.
+52359	Yeah. But hey, you keep that between us for now.
+52360	Oh, shut the hell up...
+52361	What the hell are you doin this for?
+52362	Hey, Vick.
+52363	Uh, can't talk now.
+52364	Everything all good?
+52365	Well damn... What crawled up your ass and died?
+52366	Ya know I'm talkin' to you right?
+52367	Enough of that.
+52368	Stop makin a fool of yourself!
+52369	You think I'm just gonna take this shit from you?
+52370	Drop it.
+52371	Everything all good with your room?
+52372	Hope everyone's stayin' outta trouble.
+52373	Lemme get back to it...
+52374	Oof. Tough luck.
+52375	Oh, you're talkin' to me?
+52376	The hell got into you?
+52377	What ya lookin' for, an autograph?
+52378	Gimme a sec, what is it?
+52379	Ah, don't waste your time on women like that. Plenty more where that came from.
+52380	~sl:0:1.19~Look, I hear ya!~sl:0.38:3.29~I hear ya... I'll see what I can do, alright?~sl:0.33:1.51~Just let me have a look at it...~sl:0.13~In the meantime, let's have a beer or something...
+52381	You butt-dialin' me?
+52382	Think it's best you leave us alone.
+52383	Sorry, don't got too much gossip for you here.
+52384	Yeah, whatever you say.
+52385	Lookin good you two. Hope ya got a hot date tonight.
+52386	Boy...
+52387	Shanese. Always a pleasure.
+52388	Oh, whoa.
+52389	Alright, look... just calm down.

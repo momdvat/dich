@@ -1,0 +1,360 @@
+# GTA6 VIET HOA | phan story_p0551 | 350 dong | id 174912-175261
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0551_ban_dich.tsv
+# --- nhom 0x04db0bd202835cbd ---
+174912	In Spanish: Look who's here!
+174913	In Spanish: What's wrong with the women here?
+174914	I kill you and go make a sandwich, bro.
+174915	In Spanish: I got your back!
+174916	In Spanish: Hey, hey, you... stop it!
+174917	~sl:0:0.92~Whoa, whoa, whoa, whoa, whoa!~sl:0.03~In Spanish: Don't let that asshole escape!
+174918	In Spanish: Bastards killed David!
+174919	In Spanish: Quit talking and hurry up!
+174920	In Spanish: Fucking fool...
+174921	Try and run away! Go on!
+174922	In Spanish: Hey, get down!
+174923	In Spanish: Looking over here...
+174924	In Spanish: Agh, my fucking head...
+174925	In Spanish: Get rid of them already!
+174926	In Spanish: Someone else get round there!
+174927	In Spanish: Where the fuck did they go?
+174928	In Spanish: Who let this happen?
+174929	In Spanish: Stay down!
+174930	In Spanish: Let's wait 'em out.
+174931	~sl:0:1.75~In Spanish: Is that guy from the IAA supposed to be~sl:0~In Spanish: coming to visit any time soon?
+174932	In Spanish: Look who's talking.
+174933	In Spanish: Easy, easy! Back off!
+174934	In Spanish: Who the hell are you, chica?
+174935	Kill me, and you're killing your mother, father your brother, your sister... everyone.
+174936	In Spanish: Who sent this asshole?
+174937	In Spanish: Fucking die!
+174938	I'm gonna fucking hurt you!
+174939	~sl:3.2~In Spanish: I'm hit!
+174940	~sl:2.23~In Spanish: Finally!
+174941	What you waiting for, eh?
+174942	You comfy in there, friend?
+174943	In Spanish: This is a big fucking mess...
+174944	In Spanish: Go suck some dick!
+174945	In Spanish: You like that, lady?
+174946	In Spanish: Hey, brake... brake... brake!
+174947	You fucked up today, niña!
+174948	In Spanish: Ah, shit... Fuck!
+174949	In Spanish: What's all the noise about?
+174950	Mnrgh! Fuck! Okay!
+174951	In Spanish: This asshole robbed us!
+174952	Okay! Too slow!
+174953	In Spanish: Are you stupid or what?
+174954	In Spanish: Shit! Anybody see them?
+174955	You want me to stop?
+174956	In Spanish: Argh! Gone.
+174957	In Spanish: Get out here, woman!
+174958	In Spanish: Yo, need someone on me here.
+174959	In Spanish: Follow those bastards!
+174960	In Spanish: Shit! I'm stuck here!
+174961	In Spanish: Hey! No one's coming in or out, understand?
+174962	In Spanish: It's over! They're fucking gone.
+174963	In Spanish: She's not fucking around... take it seriously!
+# --- nhom 0x31ebab11eeab2cb3 ---
+174964	Just admiring the view.
+174965	~sl:0:0.96~C'mon.~sl:0.41~Let's just take this down.
+174966	We gotta get on that boat.
+174967	We're coming out.
+174968	Anybody behind us?
+174969	No. Think we're okay.
+174970	Yeah, they better.
+174971	Somewhere they can't just come and knock down the door and start shooting.
+174972	The road.
+174973	~sl:0:1.31~Alright.~sl:0.28~We're gonna get to Cal, jump on that boat and disappear.
+174974	We need to be somewhere safe.
+174975	~sl:0:1.63~There's no one else left,~sl:0.4~it's just you and me.
+174976	I said get out of the car!
+174977	We'll take one of those, get the fuck out of here.
+174978	Yeah, well, will you watch the road, please?
+174979	We always do.
+174980	Hey. We got a boat waiting for us.
+174981	Get a deal for both of us. And get Tommy back.
+174982	What? What're you looking at?
+174983	They'll give us anything we want if these files are legit.
+174984	What? You forget where he lives?
+174985	Hey. Think this elevator works.
+174986	We need to be somewhere safe, somewhere they can't find us.
+174987	It was at this airfield. Always had planes lying around.
+174988	Sure we gotta leave the country?
+174989	So we're out. That's it.
+174990	We need to go. Now.
+174991	I know. That's why any talking's gotta be on our terms.
+174992	Yeah. It's a good view, though.
+174993	Nothing else matters right now.
+174994	~sl:0:1.11~Hey, listen.~sl:0.3~Brian used to send the Dodo down to Southwind for repairs.
+174995	We only did what we had to do.
+174996	That doesn't mean shit if we're cornered like this.
+174997	Yeah. Yeah, Lu.
+174998	It's too late. Someone tipped off the cops.
+174999	Come on. There's cops everywhere and more on the way.
+175000	Let's just get to Cal. He'll be happy to see us.
+175001	So, it's really over. We're out.
+175002	Then any talking's gotta be done on our terms.
+175003	We gotta get the hell out of here.
+175004	Change of plans.
+175005	But why? We got the keys to the city now.
+175006	No. Not while we're cornered like this.
+175007	~sl:0:0.89~C'mon,~sl:0.07~we're finally gonna see what's on this thing.
+175008	You! in the car! Get out of the vehicle, slowly, with your hands where we can see 'em!
+175009	I mean, we have the files. Can't we negotiate?
+175010	We'll try again with the Statewide.
+175011	~sl:1.12~Came out on top, didn't we?
+175012	Think so, we did it.
+175013	We'll start a conversation, once we're far enough away.
+# --- nhom 0xd9aa4c94c405e2c9 ---
+175014	Wait... hey, hey, wait!
+175015	That music starts goin' haywire that means they're comin' back...
+175016	Just... just-just leave me alone, okay?
+175017	Why're you actin' so weird? What did they do to you?
+175018	Don't! Don't kill me! Please! I need to s- I need to see them again!
+175019	Oh, piss off!
+175020	Ah! The hell was that?
+175021	No! Don't do this to me! You'll... you'll piss of the aliens!
+175022	I'm... I feel... amazing...
+175023	Hey! No... what're you doin'?
+175024	Yes, I'm fuckin' naked! I don't know what they did with my clothes!
+175025	Oh shit... oh shit here I go!
+175026	Hey! Hey, help me! Aliens come back and help me!
+175027	Okay... that's... I'm done! Enough of this shit!
+175028	Ugh... what the hell... not again...
+175029	They'll bring me back... they'll... bring... me... back...
+175030	Oh, like I give a fuck about worldly possessions anymore!
+175031	I hope they abduct you and turn you into a better person.
+175032	Yeah, I-I-I guess...
+175033	Hey! Stop it, I'm freakin' naked here!
+175034	Hey! I need that to get home!
+175035	You saw that right? You had to have seen that...
+175036	Okay... bye...
+175037	Fuckin' insensitive prick!
+175038	Why...
+175039	I won't be silenced! The world needs to hear my story!
+175040	Oh... fuckin'... are you kiddin'?
+175041	Oh my God! Hoo my God, you saw that right?
+175042	Mngh... that light is fuckin' annoyin'! It ain't like theirs!
+175043	You won't stop me from telling the world my story!
+175044	Hey! Calm down! Do I look like I'm a threat to you?
+175045	What? Who are you? What do you want?
+175046	Jesus, what's wrong with her?
+175047	Help me! Someone! Help!
+175048	Stop tryin' to see my nipples!
+175049	Last thing I fuckin' need...
+175050	Oh, my cooter!
+175051	This is why I hate bein' on Earth!
+175052	Really? Now? After all that?
+175053	Hey! What'd I do?
+175054	No please! Okay! No more! I don't have the energy!
+175055	If you saw what I saw... If you saw what I fuckin' saw...
+175056	What's wrong with him?
+175057	Can you not? I don't need this right now.
+175058	Stop! What the hell is your problem?
+175059	Ah! Why? Why?
+175060	No! Please don't! I need to see them again!
+175061	Get off me, goddamn it!
+175062	Fuck you too... you screwed everything up, asshole.
+175063	Aliens! Come back! I need you! Heal me with your light!
+175064	This has been one hell of a night...
+175065	You're a real fuckin' piece of work!
+175066	Yeah well it's not like I planned for this to fuckin' happen to me, okay?
+175067	You can't be serious right now...
+# --- nhom 0x2d158bf09edf8b2c ---
+175068	He is a good man, very smart.
+175069	It's cold. Eh?
+175070	~t~In Russian: Yes, it is Vice City.
+175071	Yes, I do.
+175072	~tone~[distant exertion] ~tone~
+175073	It was good to meet you.
+175074	~tone~[rhythmic yelling] ~tone~
+175075	Hey, I'm supposed to drop this car off here.
+175076	We've never met before?~n~~m~Nope.
+175077	I talk more about
+175078	Which car are you here to drop off?
+175079	Yeah, but I'm not a mechanic.
+175080	For me.
+175081	I'm here to drop off a car?
+175082	supply and demand.
+175083	This is Vice City.
+175084	Me and him, we go back, long way.~n~~m~Oh.
+175085	Very good businessman.
+175086	Okay. Come on in, sit.
+175087	Right. Uh, you got something for me?
+175088	Let me give you my number.
+175089	~t~In Russian: Yes.
+175090	Perhaps we can help each other?~n~~m~Alright.
+175091	It's for Raul.
+175092	The car will be ready for Mr. Raul soon.
+175093	It's for Raul?
+175094	Randy. Is your first time working for Mr. Raul?~n~~m~Yeah.
+175095	No, no, no. no, no, mechanics... I have.
+175096	No, thank Mr. Raul.~n~~m~Mm-hmm.
+175097	Cheers.~n~~m~Uh-huh.
+175098	Is there someone I should talk to?
+175099	Hey! You like to work with cars?
+# --- nhom 0x9547ed9485cf1447 ---
+175100	You don't want to fucking do this, asshole!
+175101	Fucking... fuck this... you gonna do something, do it!
+175102	In Spanish: Fucking motherfuckers...
+175103	In Spanish: What else you want from me?
+175104	Fucking get 'em!
+175105	Alright. We're clear.
+175106	You're dead, you son of a bitch!
+175107	Ay fuck you!
+175108	Ay, listen when I'm talking. Let's go.
+175109	Enough of this.
+175110	Yeah, you do what the fuck you want...
+175111	This motherfucker!
+175112	You fuck with me?
+175113	Time to move, uh?
+175114	No... no, fuck you!
+175115	Cops incoming!
+175116	Fuck... What was I saying? Oh...
+175117	What? Too fucking pussy to finish it?
+175118	Could use some ammo over here!
+175119	Here. Don't go dying yet, uh?
+175120	In Spanish: More of these motherfuckers!
+175121	The fuck is the matter with you, uh?
+175122	Fine! Fucking shit!
+175123	Ho... fuck!
+175124	C'mon! Let's move!
+175125	Fucking... get help!
+175126	Fucking hate these parties...
+175127	Lay down cover fire!
+175128	Ay... come on... what the fuck is this, uh? Fucking stop!
+175129	In Spanish: Whoa... Ay...Whoa! Son of a bitch!
+175130	In Spanish: Fuckers!
+175131	Keep your eyes open, uh? There's a lot of people here...
+175132	Ay. Gimme a drink.
+175133	In Spanish: Ah! Fucking shit!
+175134	Ay, ay... think about what you are doing.
+175135	You fucking kidding me? We don't need this shit right now.
+175136	In Spanish: Fucking piece of shit loser!
+175137	Ah... hell!
+175138	You wanna play?
+175139	Come on! What now?
+175140	You can fucking shoot!
+175141	Let's go, you stupid woman!
+175142	Fuck! Help me out!
+175143	Ay, mind your surroundings, uh?
+175144	In Spanish: Go to hell, motherfucker!
+175145	Hang on! Reloading!
+175146	Ay... take this!
+175147	You're good?
+175148	In Spanish: This fucking asshole...
+175149	In Spanish: Holy shit! Nice!
+175150	In Spanish: Argh! Motherfucker!
+175151	Cover me! I'm reloading!
+175152	You or me! It's you or me!
+175153	That's it, uh?
+175154	In Spanish: So fucking rude!
+175155	In Spanish: Son of a bitch. These fucking dumbshit cops...
+175156	Argh! Help!
+175157	Agh! The fuck is going on?
+175158	You good? Just fucking breathe, uh?
+175159	Here, reload. Just in case.
+175160	Oh... fuck.
+175161	Don't let the fucking cops distract you!
+175162	Ay! You die right now I will fucking kill you!
+175163	The fuck'd they go?
+175164	Fuck. I might not make it through this!
+175165	I hope you're done fucking around.
+175166	Who cares! Keep shooting!
+175167	In Spanish: Fuck. I might be fucked...
+175168	Fuck! I'm taking too much fire!
+175169	Out! Out! Get out!
+175170	I'm warning you! Quit now!
+175171	Fucking... Mm...
+175172	Oh... you think I'm fucking stupid?
+175173	The fuck are you doing? You... you don't want to do this with me...
+175174	Fuck... they got me. they fucking got me...
+175175	Fucking idiots!
+175176	In Spanish: All these losers... doesn't even matter...
+175177	In Spanish: Shut up, you little shit!
+175178	In Spanish: Maybe next time, suckers.
+175179	Stay on your toes. It's not done.
+175180	Careful. Pay attention, uh?
+175181	Too fucking close, uh?
+175182	In Spanish: That's right! Go climb back into your mother's pussy!
+175183	Okay... we lost them...
+175184	Try to hang on, uh?
+175185	In Spanish: These fucking cops. Couldn't catch their own fucking balls.
+175186	Mm! Fuck!
+175187	Aw... shit... fucking got me...
+175188	Fucking shit...
+175189	Hey! I'm the wrong fucking guy!
+175190	Agh... We got cops fucking coming.
+175191	Hey... hey... it's not fucking funny.
+175192	Keep trying me. I won't put up with it.
+175193	All of you motherfuckers!
+175194	Fucking get out! ¡Idiota!
+175195	Ah! Mother... you wanna play with me?
+175196	Focus... damn it, focus!
+175197	Ay, here. Can never have enough.
+175198	You gonna fucking do it do it!
+175199	I'm leaving, uh? We end this here...
+175200	Ay... these fucking assholes are protected!
+175201	Ay... ay! You really want to do this? Uh?
+175202	Fucking motherfucker! Come on!
+175203	In Spanish: Go! Get out of here!
+175204	Shit! I need some help here!
+175205	In Spanish: Fuck you! And your fucking mother too, idiot!
+175206	In Spanish: Fucking move, assholes!
+175207	The fuck is your problem? Act like a fucking professional, uh!
+175208	No blood... no holes. Okay...
+175209	In Spanish: Goddamn it. Keep fucking around. Keep fucking around.
+175210	Look... we're leaving. That's it, uh?
+175211	I'm almost empty!
+175212	Hey! Hey! What the fuck is this, uh?
+175213	This shit isn't funny, uh!
+175214	Back up, uh? I'm telling you.
+175215	In Spanish: Ay! Ay! Motherfucker!
+175216	Might need this!
+175217	We fucking got them!
+175218	Look... just... just leave, uh? I'm not someone you want to do this with...
+175219	Ay! What the fuck are you doing?
+175220	No more video games for this little shit!
+175221	I need a magazine!
+175222	Pray I don't find you!
+175223	In Spanish: Come on! You fucking losers!
+175224	Come on, Gustavo...
+175225	In Spanish: You like that, cocksuckers?
+175226	In Spanish: Fucking loser! Come on!
+175227	Tsk... fuck was I talking about? Oh, yeah...
+175228	This fucking little brat will learn today!
+175229	Gracias!
+# --- nhom 0xbe77d515d257d7b9 ---
+175230	You're okay... you're okay.
+175231	Don't! Please! C-come on!
+175232	Oh... Oh shit... Ah!
+175233	Hey! Whoa, whoa!
+175234	Um, do you need something from us?
+175235	Oh God, don't shoot!
+175236	Shit... shit... shit!
+175237	No, I-I'm done, you're insane!
+175238	I-it's okay... it's okay.
+175239	N-no! N-no way!
+175240	S-seriously, come on, just stop!
+175241	Uh, who are you? What are you doing here?
+175242	Hey, uh, don't mind me...
+175243	Just be cool.
+175244	Huh... what was that?
+175245	Well? What you gonna do?
+175246	Whoa, hey! W-what are you doing?
+175247	Seriously? Come on.
+175248	You don't have to do this!
+175249	Just move on.
+175250	Fine! I'm done with this.
+175251	Always something.
+175252	Fine, whatever!
+175253	Don't push me! I-I mean it!
+175254	~sl:1.18~Okay, okay.
+175255	Please... just let me live!
+175256	I'm... I-I'm just gonna go, okay?
+175257	Um, yeah?
+175258	Um... hey again.
+175259	~sl:1.95~Shit! Oh, fuck!
+175260	Whoa! Don't mind me.
+# --- nhom 0xc71347756129e106 ---
+175261	This town's fucked up...

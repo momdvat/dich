@@ -1,0 +1,307 @@
+# GTA6 VIET HOA | phan story_p0299 | 298 dong | id 97244-97542
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 298 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0299_ban_dich.tsv
+# --- nhom 0x2352c4f716c9b0a7 ---
+97244	Yeah... Let's see what they got...
+97245	You got it...
+97246	Who the fuck is this, y'all?
+97247	Oop, carry on, didn't mean to interrupt...
+97248	Argh! Fuck it, take 'em out!
+97249	Sounds good. See you later.
+97250	Been needin' this rain.
+97251	You're talkin', but sure as shit shouldn't be...
+97252	Take the other road back...
+97253	Hey wait, who the fuck? What the fuck are you trying to pull?
+97254	So... you guys buying something?
+97255	Hey. Turn around. You're lost.
+97256	Aww, fuck! Grab the shit and go! Back to the camp!
+97257	Hey, so which one of you guys swiped right?
+97258	Go, go, go, go! Get it started, get it started!
+97259	Yeah about that.
+97260	I do my shopping on Sahara, but that's just me...
+97261	Hey... What you guys up to?
+97262	Serial number's all gone.
+97263	The fuck? The hell you come from?
+97264	Wait... am I interrupting something?
+97265	Take the van! Back to the warehouse! Now!
+97266	Nothing! Shit! They're not with us! I swear!
+97267	Run on back to town...
+97268	Give it to 'em.
+97269	They're probably screwing you over, I know I would.
+97270	Okay. Right behind you.
+97271	As you were?
+97272	Okay, I'll take it. I'll catch you later.
+97273	Huh. You see that plane? Real low...
+97274	Relax. I just saw the plane, was gonna check it out.
+97275	Cuidate, brother.
+97276	All to spec.
+97277	Okay, so... where's the money?
+97278	'Ey, 'ey, back up, back up.
+97279	Tató. We good.
+97280	So we splitting this fifty-fifty, or?
+97281	Fuckin' right...
+97282	Would you believe me if I said I was just trying to get to the beach?
+97283	Uh-huh... huh...
+97284	Well this is shady as shit, huh?
+97285	Alright, we good here?
+97286	You speak Chinese?
+97287	One of us should take the van, whatever they were buying, it's gotta be worth something...
+97288	Turn your ass around, beat it.
+97289	Yeah, we want 'em.
+97290	A'ight y'all, shut the fuck up this time, I'm talkin'.
+97291	Take the van! Back to the car wash! Now!
+97292	Uh-oh. I wasn't sposed to see this, was I?
+97293	Hey, where the fuck d'you come from?
+97294	Or, I go where I want and you shut the fuck up.
+97295	Hey, wanted to make sure I got home safe?
+97296	Who we got here...
+97297	Ah, fuck you got to worry about? Just tell 'em it's for personal use. It's your culture, brother.
+97298	Yeah. Let's go say hello...
+97299	Think that's the last of them...
+97300	Hey, you seeing that plane? Flying pretty low...
+97301	Yeah, give it to me, Come on. Well, let's see what we have here.
+97302	Fuck are these assholes?
+97303	Hey, it's cool. Saw the plane going down is all.
+97304	Huh. Look who finally decided to show up.
+97305	'Kay, I'll take it. We'll catch up later.
+97306	Yeah. Stippled.
+97307	C'mon, in the van! Let's go!
+97308	Ohh shit... who the fuck?
+97309	Coast guard, you know.
+97310	Yeah, that's the last of 'em.
+97311	Hey! Hey! Heads up!
+97312	Cool, you take it. We'll catch up later.
+97313	We're here, right? You get bored scratching your balls while we dodge the feds?
+97314	Yeah, we're good...
+97315	You good to drive?
+97316	Fucking shoot 'em, asshole!
+97317	Yup. Boy can't fly for shit in it though...
+97318	Buenos fucking dias... took y'all so long? I figured you was ass-down in the swamp.
+97319	Whatever. Learn some fuckin' English!
+97320	~sl:0:2.47~Nothing! Shit! They're not with us! I swear!~sl:0.46~Hey!
+97321	Hotbox delivery, who ordered the tacos?
+97322	~sl:0:3.55~Now that there is a negotiation, fellas...
+97323	Piece of shit plane, man, no wonder they're late.
+# --- nhom 0x13dc65e99926896e ---
+97324	Follow Wyman's instructions
+97325	Wait for Wyman
+97326	Car Trouble?
+97327	Junk?
+97328	You Drive That?
+97329	Grease Monkey...
+97330	That A Dominator?
+97331	Get in the ~o~car~s~
+97332	Start the engine
+97333	Know What To Do?
+97334	You A Mechanic?
+97335	Wyman
+# --- nhom 0x459a137b0c67dfbb ---
+97336	You find 'em, I'll take 'em, baby.
+97337	I'll ask around.
+97338	I gotta get you some painkillers. Real ones. Someone in this shithole's got to have drugs.
+97339	How ya doing'?
+# --- nhom 0x67eae355c9265185 ---
+97340	Lotta dudes round here look like my uncle. And not in a good way.
+97341	So, you in or out?
+97342	Nah, bro, get the fuck outta here.
+97343	Okay. Pussy.
+97344	This place feels like a good spot to race and get murdered.
+97345	Why don't you rent one of ours?
+97346	~t~~sl:0:1.46~In Spanish: If you need to buy some weed,~sl:0.04:1.91~In Spanish: Luis Ángel is around here somewhere.~sl:0.36:1.75~In Spanish: He's by the toilets, maybe?~sl:0.33~In Spanish: I don't know, he's here somewhere.
+97347	D'you think this place smells of weed enough, or you still working on it?
+97348	Okay. I'll be here if you change your mind.
+97349	Ayo! I knew you'd be back. You can go next.
+97350	I counted, like, half a dozen felonies coming in here.
+97351	There's some for rent. Just don't ask how we got them.
+97352	Some of these guys look pretty serious.
+97353	You're new here, so, start with the classic Oval circuit and then see if you can handle it.
+97354	I mean you can race, just not in that.
+97355	~t~In Spanish: It's your loss.
+97356	Get this clown outta here!
+97357	It's an elimination race. Every lap, the slowest rigs are out, until we get the winner. That's it.
+97358	~t~In Spanish: 'Ey. Where are you going?
+97359	That ride will do, if you wanna use it.
+97360	Guessing you guys aren't big on paperwork down here.
+97361	No, sorry. You need something else to drive.
+97362	You're good to use that rig, or you can rent if you want.
+97363	~t~~sl:0:1.95~In Spanish: Hey Jorge, you here?~sl:0.15~In Spanish: Your mom says you have to win the next race to pay the rent.
+97364	~t~~sl:0:3.19~In Spanish: If you're looking for the concessions stand, go home.~sl:0.61~In Spanish: You're in the wrong place.
+97365	~t~~sl:0:0.95~In Spanish: This is easy.~sl:0.24:2.17~Each lap, the slowest ones get eliminated,~sl:0.04~so try to stay at the top, and maybe you win.
+97366	~t~~sl:0:2.5~In Spanish: Boone Speedway takes no responsibility for stabbings,~sl:0:1.95~In Spanish: shootings, assaults, drug abuse,~sl:0~In Spanish: indecent exposure, or basically anything that happens here.
+97367	Coño, they said you were dead. You in or out?
+97368	Would I drive that here? No. But you sure can.
+97369	I'm guessing you need a rig? You can rent one.
+97370	Oval race. Real simple if you got CTE or anything.
+97371	I don't love the color, but you're good to use it if you want.
+97372	My friend! You goin' in?
+97373	~t~~sl:0:2.06~In Spanish: To the tourists who arrived here by mistake,~sl:0.27:4.21~In Spanish: we will give you five minutes of grace to pick your shit and leave.~sl:0.29~In Spanish: After that, you are on your own, and may God be with you.
+97374	Yeah, that ride is fine to use here.
+97375	You need a rig? You can rent one.
+97376	I can run it with my eyes closed.
+97377	Need to rent a rig? We got some for you if you do.
+97378	Sure, that rig's okay, if you wanna use that.
+97379	~t~~sl:0:2.37~In Spanish: The ones who get the fucking vibe are here~sl:0:4.47~In Spanish: at Hamlet Boone Speedway, the paradise of four-by-four races.~sl:0.12~In Spanish: Yes sir!
+97380	Oye, looks like you need a rig. Why don't you rent one? We got a bunch.
+97381	Oval. That's easy money if you're fast.
+97382	~t~~sl:0:3.3~In Spanish: Yo, who put coke in the carnitas in the food truck?~sl:0.46:2.5~In Spanish: Goddamn it, you're banned until tomorrow.~sl:0.11:1.67~In Spanish: We don't play with the carnitas.
+97383	No, no, no! What are you doing?
+97384	Figure eight. Gonna see some crashes.
+97385	It's a good one.
+97386	~t~~sl:0:2.28~In Spanish: 'Ey, if you're gonna shoot up drugs,~sl:0:3.06~In Spanish: can you not do it in the office, okay?~sl:0.36~In Spanish: Now we need a new accountant.
+97387	~t~~sl:0:3.22~In Spanish: At Hamlet Boone Raceway, we don't believe in laws, or physics.~sl:0.09:1.86~In Spanish: Here, speed is God.~sl:0.18:2.94~In Spanish: Come witness the fastest four-by-four in Leonida,~sl:0~In Spanish: and possibly the world.
+97388	Lost half my teeth racing that one. Good times.
+97389	Your ride is good for the race. But we have rigs for rent, if you need 'em.
+97390	~t~~sl:0:2.56~In Spanish: If you're thinking about throwing things at the race,~sl:0.27~In Spanish: go for it, dogs!
+97391	You need a rig to race. You can rent one if you like.
+97392	Heh. Look who came back for more.
+97393	You in charge here?
+97394	~t~In Spanish: Whoa! What's your problem?
+97395	~t~In Spanish: Fuck, bro, take it easy!
+97396	The fuck you sayin'?
+97397	Chill spot you got here.
+97398	I got room for one more.
+97399	If you wanna use that rig, cool. Or you can rent.
+97400	~t~~sl:0:2.62~In Spanish: Hey, this is Hamlet Boone Speedway.~sl:0.17~In Spanish: Each race is unique and only the fast ones survive.
+97401	~t~In Spanish: Oval race. A classic.
+97402	You're kinda smart, eh?
+97403	~t~~sl:0:2.08~In Spanish: Get closer to the track and don't miss~sl:0~In Spanish: the incredible races we will have today.
+97404	You can rent a rig, or use your own.
+97405	~t~In Spanish: Yeah, and what else.
+97406	~t~~sl:0:0.88~People...~sl:0.54:3.04~In Spanish: Wash your hands after you use the drinks machines.~sl:0.28~In Spanish: Don't be assholes.
+97407	Yo! You really like this shit, huh? Or did you come down here to practice some Español?
+97408	~t~In Spanish: The eight, my lucky number.
+97409	Bro, fuck you.
+97410	You wanna use your own rig? It'll work, or you can rent one if you want.
+97411	This is a real Hamlet spot, huh?
+97412	~sl:0:1.65~Okay, lemme tell you how this works.~sl:0:2.69~After each lap, the ones at the back get eliminated,~sl:0~until there's only one of you left. Easy peasy.
+97413	~t~In Spanish: Attention all tourists. Fuck off. Who told you to come here?
+97414	~t~In Spanish: Tell me, you in or what?
+97415	You can use that ride, or you can grab a loaner.
+97416	Now if you got money? You can rent something decent.
+97417	~t~In Spanish: Shut he fuck up.
+97418	You guys are pretty big on offroaders.
+97419	~t~~sl:0:2.73~In Spanish: You know how it is, fam.~sl:0.39:2.22~In Spanish: To triumph here, you've gotta have “a good pair”.~sl:1.11~In Spanish: Only one way to prove it.
+97420	~t~In Spanish: Nah, c'mon. Get a real rig.
+97421	We're 'bout to line up.
+97422	~t~In Spanish: Out! To the street with that bullshit.
+97423	This place is sketchy as shit, bro.
+97424	Figure eight. Gotta think fast.
+97425	~t~In Spanish: Has anyone seen Maria's ATV? She lost it again.
+97426	Wrong ride, my friend.
+97427	Step back, yeah?
+97428	Just rent one of our rides.
+97429	Real classy energy round here.
+97430	This place is popular.
+97431	So we got two routes: Oval or figure eight.
+97432	Oval circuit or Figure eight, which one's it gonna be?
+97433	Coño. Why you do this shit?
+97434	~t~~sl:0:3.59~In Spanish: Remember, the cops don't come here,~sl:0~In Spanish: but if they do, the first person to let me know gets fifty bucks.
+97435	Nice tent, bro.
+97436	This place looks like it's been here for a while.
+97437	~t~In Spanish: Don't overthink it. Just pick a route.
+97438	Umm, nah, bro. That ride is a no-no.
+97439	~t~~sl:0:2.43~In Spanish: Remember, if they look like they're in the mara...~sl:0.72:1.35~In Spanish: he's probably in the mara.~sl:0.44~In Spanish: No eye contact, and you'll be alright.
+97440	We got dope rigs for rent. Check them out.
+97441	So who sponsors this place, the funeral home?
+97442	Umm, we don't need to be this close.
+97443	So you too pussy to race?
+97444	The route's not important when you know what you're doing. Just sayin'.
+97445	~t~In Spanish: Hey! You fucking crazy?
+97446	~t~In Spanish: Yo, is anyone here a doctor? No? Well, never mind...
+97447	You just gonna watch, like a tourist?
+97448	Too close, bro.
+97449	~t~In Spanish: So there's money in this game. We don't race just for fun, you know?
+# --- nhom 0x8d4d9f48012eb73b ---
+97450	So, it's one thing to find a few pounds of cocaine,
+97451	which was heading toward Vice City.
+97452	Drugs. Where do you stand?
+97453	you can blame it on the band,
+97454	Many are violent criminals, mentally ill, or stealing American jobs.
+97455	Unless, of course, you've just smuggled yourself into Leonida under a tarp.
+97456	and they are great friends of Leonida.
+97457	in the instrument cases used by the ship's resident band.
+97458	There are some "kind-hearted" liberals out there
+97459	Right now, there are so many individuals flooding into Leonida.
+97460	dramatically interrupted the festivities on a cruise ship, the Reef Clipper II,
+97461	of twenty tons of cocaine on a Bilgeco container ship?
+97462	Thousands of undocumented trespassers
+97463	They say it's a medical issue, not a criminal one.
+97464	but what do you make of the recent discovery
+97465	An astonishing twelve pounds of cocaine was later found
+97466	who believe nothing can be done about the illegal drugs trade.
+97467	Leonida's immigration problem, right?
+97468	And I'm guessing less drugs flooding onto our streets
+97469	Good luck with that when your daughter's teeth fall out!
+97470	Oh, thank you! I guess you could say I am dressed to kill...
+97471	which is stopping trade, when we've already got these drugs off the streets.
+97472	And can I just say, you look wonderful in that outfit?
+97473	So we have to do a lot more than close the windows,
+97474	They say that society needs to “start healing.”
+97475	Marissa, of course not - but try and look at the bigger picture.
+97476	They don't even make it up the driveway.
+97477	is by only letting in the right kind of people.
+97478	are pouring into our beautiful state every day.
+97479	pull the drapes and sit back, hoping they just go away.
+97480	Talk about hitting the high notes!
+97481	Luckily, the state of Leonida knows it's a criminal issue.
+97482	This is Jerry Turner, for Weazel News.
+97483	To be honest, I am a little disappointed by the decision to impound these ships,
+97484	and of course I cannot discuss an on-going investigation.
+97485	is “music” to the ears of Leonida Senator Camila Fuentes.
+97486	The Coast Guard, the Police Special Investigations Division,
+97487	Absolutely. That's why I've got electric gates.
+97488	So, let in the drugs?
+97489	Wow, meme much?
+97490	the only way we are going to make Leonida the right kind of state,
+97491	to stop the flow of illegal drugs into the state.
+97492	Some are all three. Imagine!
+97493	And I'm Marissa Tercio, hoping you enjoy the rest of your day.
+97494	But I know Bilgeco's owners, the Gallo family,
+97495	and the Drug Observation Agency are now working gun-in-hand-in-glove
+97496	That should be our focus.
+97497	I'm sorry to say it, but that's just the inescapable truth.
+97498	Well let's just hope those gloves stay on tight!
+97499	No, we need to take action, and quickly!
+97500	Do you believe its board of directors should be held responsible?
+97501	Senator Fuentes really does have a knack for the soundbite.
+97502	Last month, these partners in crime-fighting
+97503	Senator, thanks for being with us today.
+97504	Thank you, Marissa,
+97505	As I've said many, many times.
+97506	Thanks for that, Senator. Rousing words.
+# --- nhom 0x8422baee4e3c2685 ---
+97507	C'mon, I'll-I'll give you a free show! I won't move at all!
+97508	Can you move? Sorry.
+97509	Let's just... be mindful of each other... After everything...
+97510	Don't... don't be like the fucking cops!
+97511	The hell is with people?
+97512	Oh my God! Oh my God!
+97513	Oh, whatever. Whatever.
+97514	That's it. I may be a statue but I will not stand for this!
+97515	Hey, wait... what is that for?
+97516	What the hell... what the freaking... hell...
+97517	Please! Let a statue live! People deserve to see my art!
+97518	Sorry, sorry.
+97519	What the heck...
+97520	Oh my God... oh my God... oh my God...
+97521	That was literally insane...
+97522	Don't... please don't do this!
+97523	Hey, easy now.
+97524	Just... just let us go.
+97525	Wait... wait! Just leave them alone!
+97526	Ah! Why? What I do?
+97527	No... no, no, no, no!
+97529	Go to hell! Leave me alone!
+97530	Whatever. It's fine.
+97531	Hey! What I do?
+97532	Oh shoot!
+97533	I can't... I can't even!
+97534	Just... just leave us alone!
+97535	Do you need us to do anything?
+97536	It's fine. It's fine.
+97537	Whoa... wait... what?
+97538	Get off me you psycho!
+97539	Wait... no... please! I can't die! I'm a statue!
+97540	This is the last thing I need...
+97541	Ah... shoot!
+97542	Hey... hey!

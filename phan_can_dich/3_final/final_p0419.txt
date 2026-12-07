@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan final_p0419 | 350 dong | id 341185-341534
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0419_ban_dich.tsv
+# --- nhom 0xd702e900ff1182de ---
+341185	Not like they'll do anything...
+341186	You not hearing me? Or just trying to get on my nerves...
+341187	You trying to die here? You stupid?
+341188	Disobey and you will get shocked!
+341189	Step off the scooter, c'mon.
+341190	No following. Stay out of police business.
+341191	In Spanish: Hey, you! Clear the area!
+341192	¡Oye! Move your vehicle!
+341193	Alright, relax and stay there...
+341194	I'll drop this, just stop being so stupid.
+341195	She's armed, be cautious!
+341196	Listen to 'em. Go.
+341197	I said shut up!
+341198	¡Oye! Leave this area, right now!
+341199	Stop your vehicle, immediately!
+341200	That means stop right now!
+341201	Final warning! Leave right now!
+341202	Hey, can you tell me what's happening here, miss?
+341203	Alright! Hands up, fucker!
+341204	Stop running! Don't be stupid!
+341205	You're back? Mierda, now I gotta take you in...
+341206	Uh? I know you didn't just say what I think you said.
+341207	That's our guy!
+341208	Dispatch, got wounded here.
+341209	Send me some Goddamn back up, dispatch!
+341210	Uh... leave me out of your business.
+341211	Oye, turn around and face me.
+341212	Oye! You!
+341213	Okay, so now I'm starting to think you might know something...
+341214	'Ey! Get out of there!
+341215	Suspect's now in a car!
+341216	Come on now. Speak up.
+341217	Stay still. Just stay still.
+341218	Hey! Caught in the act, huh? What you got to say?
+341219	No more, you're out, let's go!
+341220	I'm speaking to you. That means you gotta answer.
+341221	C'mon. You need to leave.
+341222	Mm-hmm, yeah, we got a casualty here.
+341223	In Spanish: Stop it! I'm surrendering!
+341224	Stop your fucking vehicle!
+341225	Put it fucking down!
+341226	Setting off a flash!
+341227	We got a lot of bodies here...
+341228	Hey, no, we do the following.
+341229	Wait, let me check something out...
+341230	What are you doing? Get down!
+341231	These dumbasses get excited over nothing.
+341232	Look out, perps incoming!
+341233	Fucking listen! Drop it!
+341234	We're dead in the water here!
+341235	Send back up! Now!
+341236	Get out from there and leave! Now!
+341237	531's on scene, dispatch!
+341238	Can you not hear me?
+341239	Repeat the vehicle description for me, dispatch.
+341240	Lost visual on her!
+341241	In Spanish: Watch it! Suspect's got a knife!
+341242	Oye, ey, wait!
+341243	Looking for the perp now!
+341244	Police! Get out here with your hands up!
+341245	I'm going in!
+341246	You don't like talking to cops? Alright. Maybe we don't like talking to you.
+341247	You wanna make this into a problem?
+341248	531, just a small car accident. Nothing too bad.
+341249	Don't move. Hands behind your back!
+341250	Watch out for him!
+341251	Don't move, fucker!
+341252	You're in some real trouble now!
+341253	Hey! Remember me?
+341254	Listen to us! Put those fucking hands up!
+341255	Where are they, come on? One of you has something, right?
+341256	Don't complicate things... take it easy now...
+341257	Aw, come on, you could do better than that.
+341258	Uh, hey! Don't do that!
+341259	Yup, okay.
+341260	The truck's done! We're stuck here
+341261	Taking their tires now!
+341262	I know the guys that're coming, and they got anger problems.
+341263	Need the police for something?
+341264	Shit! Another armed perp!
+341265	Stay still! Do not move!
+341266	Any of you see what happened?
+341267	Crime scene just expanded, dispatch...
+341268	Er, hello.
+341269	I'm telling you to leave! Now!
+341270	No way, I'm not dying over this.
+341271	531, I made it.
+341272	Don't have eyes on 'em!
+341273	Got shots fired! Shots fired!
+341274	I might have our perp here, stand by.
+341275	They ran in there!
+341276	That's it, you're under arrest, let's see those hands.
+341277	Got someone that fits description, dispatch.
+341278	Wait- You got a reason for interfering in police business?
+341279	Dispatch, I got nothing.
+341280	Okay... You're free to go. Get outta here.
+341281	You hear me? Move!
+341282	You lost 'em? Fucking dumbasses!
+341283	Anyone got them in sight?
+341284	Uh-huh. Real clever.
+341285	Drop it or I'll fucking shoot!
+341286	Set a perimeter! Box 'em in!
+341287	Damn it, they got a stun gun!
+341288	I got no idea.
+# --- nhom 0xb52783686d6b33b1 ---
+341289	Nice Shot
+341290	Photo Spot
+341291	Still Crazy?
+341292	Go to the ~o~photo spot~s~
+# --- nhom 0xe311ff3d66023c3c ---
+341293	Dr. Merle...
+341294	Dr. Merle?
+341295	I Flushed You?
+341296	Andrew Node?
+# --- nhom 0xb0a9c16a3b6882ce ---
+341297	In Spanish: Where is Isabela?
+341298	In Spanish: Ah. These Americans...
+341299	In Spanish: Shut the fuck up, bitch, and you might live!
+341300	In Spanish: Just do it, motherfucker.
+341301	In Spanish: Agh! Fucker!
+341302	I'm ready, you ready?
+341303	In Spanish: Coming! What's happening?
+341304	In Spanish: Don't fuck with us.
+341305	In Spanish: Go in, come on.
+341306	In Spanish: Bueno...
+341307	In Spanish: Kill them all!
+341308	Leave now, en serio.
+341309	In Spanish: Run, bitch's escaping!
+341310	No, no, no. In Spanish: Out!
+341311	In Spanish: See you in hell, my friend...
+341312	Go away. No time for this.
+341313	In Spanish: What's wrong with her?
+341314	In Spanish: Better go to sleep now.
+341315	In Spanish: These fuckers want to get shot.
+341316	In Spanish: I'm in position!
+341317	In Spanish: There are more, there are more!
+341318	In Spanish: Someone killed the dog.
+341319	In Spanish: Easy, I got it.
+341320	Okay... Very scary.
+341321	In Spanish: 'Ey! Look in here!
+341322	In Spanish: Be good out there, dickface!
+341323	In Spanish: Let's raise the stakes. Double. Nah. Triple it.
+341324	In Spanish: Coming now!
+341325	What, they won't sell you a gun?
+341326	In Spanish: I can deal with him... easy.
+341327	In Spanish: Dude, they are not here, stop wasting time...
+341328	In Spanish: Is it me or this fucker is disrespecting us?
+341329	Don't try it.
+341330	In Spanish: 'Ey! There's a dead body here!
+341331	In Spanish: Come with me, bro.
+341332	No tourists.
+341333	In Spanish: How is it nobody see those fuckers?
+341334	Shh, shh, shh. No, no. You walk away.
+341335	In Spanish: Ay, look who's here.
+341336	In Spanish: Last week I bought something called “Kitty Litter” off this Filipino kid. It's been six or seven days, and I think I'm still drunk. I gave some to an alligator and the alligator died...
+341337	Okay! We do this?
+341338	You don't speak Spanish huh? In Spanish: You're going to die here.
+341339	In Spanish: Come investigate this now!
+341340	In Spanish: If I win, I don't want your money, I just want you to owe me. That's the kind of thing you kids don't understand.
+341341	In Spanish: Laugh now, motherfucker...
+341342	In Spanish: Go, go hard, fucker!
+341343	Okay... No one gonna pray for you.
+341344	Shh! Ya!
+341345	Okay, fuck you, what?
+341346	This is private. Go back to town.
+341347	In Spanish: They don't take anything from here!
+341348	In Spanish: These new kids are not going to last in this life. I mean, they work. But they want you to see them, you know? I mean... just kill the guy. Why you gotta have an audience? Social media did that shit...
+341349	Speak. In Spanish: Americans love talking, come on...
+341350	Shh, shh, shh. Don't be stupid.
+341351	Hey. This? Over. You understand? Finished.
+341352	Come back, cobarde!
+341353	Whoever you working for... quit now.
+341354	In Spanish: Fuck it... I think they're gone.
+341355	In Spanish: Get outta here, bunch of dickfaces. Fuck off!
+341356	In Spanish: Fuck this, you're a nobody, fuckface.
+341357	In Spanish: Just shoot them, we got other stuff to do.
+341358	In Spanish: I've been seeing this little 20 year old gringa. I can barely keep up. That's why I'm napping so much. She's either gonna keep me young or kill me.
+341359	You? You don't come back.
+341360	In Spanish: Get out, dickface, come on now!
+341361	In Spanish: Dumbass, go home.
+341362	In Spanish: Shit, lost 'em!
+341363	What? Who are you people?
+341364	You want to die today huh?
+341365	In Spanish: Must be close...
+341366	In Spanish: You make me want to fucking puke!
+341367	In Spanish: I'm in, I'm in!
+341368	Walk away! You don't walk... y'know. It's a big mess.
+341369	In Spanish: Where did everyone go?
+341370	In Spanish: What was it?
+341371	In Spanish: Hurry, come with me!
+341372	In Spanish: It was just there...
+341373	In Spanish: Peck the eyes!
+341374	In Spanish: Stay alert...
+341375	In Spanish: Careful. Stay in cover!
+341376	In Spanish: Where that bitch go?
+341377	Jueputa, I warned you!
+341378	Oh. Do we have problem?
+341379	You go or you die. Very simple.
+341380	Jueputa. Come out already!
+341381	Fuck you! I got work to do!
+341382	You came here to die, yeah?
+341383	In Spanish: No one steals from us!
+341384	You listen now? Go.
+341385	For you, big mistake.
+341386	In Spanish: It's that son of a bitch again!
+341387	Leave. Now, dale.
+341388	In Spanish: Fucker, no time for bullshit.
+341389	You should go while you still can.
+341390	Friends... this place is not for you.
+341391	In Spanish: Can you believe these pussies are trying to fight?
+341392	In Spanish: No! My fucking car!
+341393	No, jueputa, not you again.
+341394	In Spanish: These fuckers are gonna be a problem...
+341395	You not understand? I make you understand...
+341396	I don't think you supposed to be here...
+341397	In Spanish: Did you see that shit?
+341398	In Spanish: Ay, ay, ay. My friend, you didn't understand after last time?
+341399	In Spanish: You gonna keep going, fuckface?
+341400	In Spanish: Lock this shit down!
+341401	In Spanish: Next one is yours!
+341402	In Spanish: Okay. Go home, dickface!
+341403	Last warning, carechimba.
+341404	In Spanish: You don't see the other fucker or what?
+341405	Ay! No! You!
+341406	You just out for a fucking walk, huh?
+341407	Who are you? What are you doing here?
+341408	In Spanish: What is it, boy?
+341409	Very good choice.
+341410	I will put you in the ground, gonorrea.
+341411	Nowhere to go, my friend...
+341412	Listen now.
+341413	In Spanish: Yo, we got a situation here.
+341414	Un momentico, who are you?
+341415	In Spanish: For being an asshole!
+341416	Final warning here.
+341417	In Spanish: Like a child. Leave.
+341418	Ah, like this huh?
+341419	Hey! How did you get in here?
+341420	¿Qué? You don't understand me?
+341421	In Spanish: Somebody's here.
+341422	You steal from me?
+341423	In Spanish: It's nothing, forget it!
+341424	In Spanish: Here we go...
+341425	Man, okay...
+341426	In Spanish: Don't lower your guard... Keep an eye out...
+341427	In Spanish: Shit! I lost mine!
+341428	In Spanish: Ach! Motherfucker!
+341429	You answer when I speak to you!
+341430	Agh! You motherfucker!
+341431	In Spanish: We told you...
+341432	In Spanish: Yo, stop these fuckers!
+341433	In Spanish: Now it's a real party!
+341434	In Spanish: Go in closer!
+341435	In Spanish: Again, fucker?
+341436	Why you still here? Go!
+341437	What is your problem? Huh?
+341438	Very nice. In Spanish: You have license for that?
+341439	You want a problem? Huh?
+341440	In Spanish: Move your legs.
+341441	In Spanish: I'm going through the side.
+341442	Hey. Enough.
+341443	Come out! It's time!
+341444	I told you to leave!
+341445	In Spanish: That fucker didn't leave, I know it.
+341446	Run to mami! Little baby!
+341447	In Spanish: Okay, let me do it.
+341448	In Spanish: Ach, forget it.
+341449	In Spanish: I'll enter through the flank!
+341450	In Spanish: Look...
+341451	Stop talking. Fuck off.
+341452	Good. No talking is good.
+341453	Well. Keep walking.
+341454	In Spanish: We should see if they'll put us in their will!
+341455	In Spanish: Now or what?
+341456	In Spanish: Wake up! We have company!
+341457	In Spanish: I thought this bitch had died!
+341458	In Spanish: Shit's tough, dude.
+341459	In Spanish: You think I got time for this? Fucking moron...
+341460	In Spanish: What do they think?
+341461	In Spanish: Here, come!
+341462	In Spanish: Yo, come here!
+341463	No stopping.
+341464	In Spanish: All under control!
+341465	In Spanish: Go for it!
+341466	In Spanish: Spread out and find the bastard!
+341467	In Spanish: Who you gonna call? The cops? Go ahead!
+341468	In Spanish: Fuckers! Gotta work!
+341469	Move. Go.
+341470	Jueputa... Are you crazy? Back up, back up.
+341471	In Spanish: Where's Emiliano?
+341472	In Spanish: Piece of shit, man...
+341473	You got lucky, gonorrea!
+# --- nhom 0x5c3e0ffb6cc29e79 ---
+341474	Wait, wait... you talking to me?
+341475	You getting laid tonight? You look like a guy that gets laid regularly. I'm more of a “you never know” type guy.
+341476	Pfft... like you can afford a data plan.
+341477	Move! I have a passenger to pick up!
+341478	Aww true love... Fuck you! We're born alone, we die alone, and we orgasm alone.
+341479	Damn, that looks bad, you should sit down or something...
+341480	Can't you just fuck off?
+341481	Last chance, bro... put the weapon away.
+341482	Oh, oh... what... the bitch is bitching out. Crazy!
+341483	You... you dipshit!
+341484	Bro, we're like, strangers.
+341485	Okay, how about I ride around town on your back? Because I'm all out of options!
+341486	I can already tell I hate that asshole.
+341487	How about fuck you?
+341488	Bro... your whole face is microplastics.
+341489	Cool. Great use of time.
+341490	Like you even care; no one cares about me!
+341491	Trying to fuck up my day? Take a number, pal! I'm a freakin' RydeMe driver, my whole life is assholes... you're not special.
+341492	You can't just like, do that! There are rules, bro.
+341493	Hey wait up, bro!
+341494	Jesus you're a miserable piece of shit. I'm over it.
+341495	Shut up already! No one cares!
+341496	Great. What is it now?
+341497	You can't be here company policy.
+341498	That's it! I can't take it anymore!
+341499	Angry bitch.
+341500	Fine, fuck it, make the world your rage room!
+341501	I don't care! I don't care about you! I'm done!
+341502	Oh nice, yeah, just show off. Some of us are paying money for dating apps out here. Actual money!
+341503	You're lucky you're a smoke show or no one would deal with you! If I was as hot as you, my life would be amazing!
+341504	Your day going better than mine?
+341505	You got nothing? That's fucking rich, bro. Fucking rich!
+341506	No, I hate small talk.
+341507	Does this like, get you hard? What is this?
+341508	You're talking a fucking lot but saying nothing!
+341509	Why don't you go choke on your own tiny dick!
+341510	Fuck this. You're like, so beneath me it's sad.
+341511	Hope and pray you never get me as your RydeMe driver... I'll drive us off a cliff!
+341512	Hope Jack of Hearts pays you under the table... take it from me, the freelance tax rate is obscene.
+341513	Whoa... you pulling the rip cord?
+341514	When you die literally no one is going to care.
+341515	Shit, if that was my ride you'd be dead.
+341516	Go fuck with some other fuck.
+341517	Greasy motherfucker.
+341518	You think you're like some lone wolf and we're all sheep? Fuck that!
+341519	Hey, chill out back there.
+341520	Like I give a shit about any of this!
+341521	Yo, what'd you got going?
+341522	Enough, okay? We're over it.
+341523	You suck, dude! You suck so hard it's like, a mystery of science!
+341524	Yeah, all yours! I'm over it, bro.
+341525	Get out of my head space, man!
+341526	We're total nonfactors... leave us alone.
+341527	Shit! Shit, man!
+341528	Be honest... you scamming, bro?
+341529	Fine, fine, I accept your terms!
+341530	Thought you'd never ask.
+341531	Hey, hey, say hi to my bro!
+341532	~sl:0.28:4.24~Enough! I won't take any more shit from you, I'm sick of it!~sl:0.17:3.63~Every fucking day I get served a hot stinky shit sundae~sl:0:4.11~and I just have to chow down, but you're the fucking dingleberry on top,~sl:0.18~and I'm not eating the dingleberry!
+341533	I uh, gotta get to work.
+341534	Fuck it, man, I hate this gig.

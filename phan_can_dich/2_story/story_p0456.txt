@@ -1,0 +1,291 @@
+# GTA6 VIET HOA | phan story_p0456 | 285 dong | id 145775-146059
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 285 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0456_ban_dich.tsv
+# --- nhom 0x869ff26d0a8264a0 ---
+145775	Just waiting for the next breakthrough to manifest...
+145776	You're creating a really chaotic vibe in here, stop!
+145777	Yeah... I don't know you...
+145778	Whoa, whoa, the fuck?
+145779	Can you move? I've got calls to make.
+145780	Please, don't... please!
+145781	Ah... what...
+145782	Oh! Welcome...
+145783	I think people are genuinely scared of how passionate I am.
+145784	Whoa, are you serious?
+145785	Ugh, whatever...
+145786	~sl:0:3.8~And yeah, manifestation is totally having a moment right now,~sl:0:2.6~but Cecilia knows that actualization~sl:0~is the way forward if you're feeling kind of stuck.
+145787	Yes, girl! You make that cart look sexy!
+145788	God... what the fuck...
+145789	~sl:0:3.49~By the way, I realized that when I have a glass or two of red~sl:0:4.69~when using my Manifestick I can reach like a new level of creative synergy.~sl:0.27:1.01~You should try it.
+145790	Hola, newbie!
+145791	I am obsessed with your fit! So cute!
+145792	Don't! You're stopping so many women from unlocking their true potential!
+145793	No, no, no fucking, no...
+145794	Hey... how's it going? Just checking in...
+145795	Okay... I'm not doing this! I'm going, okay? I'm done!
+145796	~sl:0:3.3~Hm, it sounds like you're having trouble actualizing.~sl:0.15:2.96~When you manifest, you can see the woman you want to be,~sl:0:2.25~but you just don't know how to become her yet.~sl:0.08~That's okay! Unlocking your highest potential isn't easy...
+145797	Chill, loca...
+145798	What the... PEACH!
+145799	Ooh! Hello, handsome!
+145800	~sl:0:2.85~Feeling just... a lot of anxiety at the moment.~sl:0.22~I've gone through like five Manifesticks but nothing's working...
+145801	~sl:0:4.39~Okay, babe? I know this is confusing for you, but like, honestly,~sl:0~I need you to stop asking questions about money. Relax!
+145802	OMG I heard you made Whisper! You're totally winning at life!
+145803	What's going on, girl?
+# --- nhom 0x2b4c2e21e41f7d1f ---
+145804	♪ I'm a road rage villain, ♪
+145805	♪ Skull on my belt buckle, ♪
+145806	♪ Fuck, That, Shit... ♪
+145807	♪ freedom in my eyes. ♪
+145808	♪ Got a wicked grin. ♪
+145809	♪ No face, no case. ♪
+145810	♪ Smoke coming out the windpipe. ♪
+145811	♪ Rebel running through my blood, ♪
+145812	♪ I'm a shirtless menace, ♪
+145813	♪ Yeah, I'm pissing on your grass. ♪
+145814	♪ I'mma get my chips. ♪
+145815	♪ American Honey, ♪
+145816	♪ I'm the neighborhood badass. ♪
+145817	♪ I'm ridin' down the street, ♪
+145818	♪ And some big-ass tits. ♪
+145819	♪ If it ain't about the money, ♪
+145820	♪ Won't back down, ♪
+145821	♪ I'mma jump right in. ♪
+145822	♪ Yeah, tattooed skin. ♪
+145823	♪ Jumping out the car, ♪
+145824	♪ With my hands to the sky. ♪
+145825	♪ Whiskey on my breath, ♪
+145826	♪ I ain't asking for permission, ♪
+145827	♪ Living on the edge, ♪
+145828	♪ Double R runnin', ♪
+145829	♪ Gears grinding all summer. ♪
+145830	♪ On the Fourth of July. ♪
+145831	♪ Then, Fuck, That, Shit. ♪
+145832	♪ Smoke in my lungs, ♪
+145833	♪ Ain't a mountain too high, ♪
+145834	♪ No, Fuck, That, Shit. ♪
+145835	♪ Ah, fuck. I'm all in. ♪
+145836	♪ Four AM, waking babies up. ♪
+# --- nhom 0x0d7e42c6766ee544 ---
+145837	Yeah, our shipment.
+145838	I'm waitin' on you, brother! Let's go! Get to the plane!
+145839	~sl:0:0.8~Oh...~sl:0.58~I'll tell you anything. I'll tell you everything. Oh no!
+145840	That shit'll kill ya.
+145841	Man, why you actin' all weird? Come on.
+145842	Quit acting like a fuckin' dipshit!
+145843	Donnie! Get this thing turned around, I'll hold 'em off.
+145844	Not high enough, take her up!
+145845	Have fun explainin' this to the old dog! I'm out!
+145846	Uh, Pelican River. Up ahead.
+145847	Everything we agreed.
+145848	~sl:0:2.23~Look, don't start getting your own ideas.~sl:0.02~We need to be on the same fuckin' page here, man.
+145849	We're too high here! Get her lower.
+145850	Man, c'mon. I got shit to take care of.
+145851	~sl:0:1.96~Hey, man! What's your deal?
+145852	Take a long, hard look. Jason. Show him.
+145853	Think I'm okay behind this!
+145854	I got this, there's nothing to worry about.
+145855	What with them Kingfishers out there and their...
+145856	A'ight, good. Smart move, dumbass.
+145857	The fuck are these guys doing?
+145858	Dickheads.
+145859	We do. And it stays till we get the money.
+145860	That seemed to go well.
+145861	Alright, we gotta get back on the plane.
+145862	~sl:0:0.7~What?~sl:1.36:1.14~You talked to Brian?~tone~ [sniffs] ~tone~
+145863	You're not close enough, get closer.
+145864	Just cover the plane!
+145865	It's gonna look like a leisure cruise to air traffic control.
+145866	~sl:0:4.09~It's me, baby! It's all good, Donnie is on the case.~sl:0.43~It's under control... Brian!
+145867	Thanks, Donnie.
+145868	Who exactly is this plug?
+145869	So, how well do you know this guy?
+145870	And how many friends you got coming?
+145871	I'm gonna fix this, man, I'm gonna take care of this, alright?~n~~m~Donnie.
+145872	Watch out, Jay!
+145873	Just keep an eye on me.
+145874	What are you even still doing here?
+145875	Oh fuck, man. What's with all the fucking questions, man?
+145876	If I were you, I'd stop fucking around.
+145877	Hey! C'mon, man. Who's waiting on who here?
+145878	I don't know about you, but I'm ready to get the fuck outta here!
+145879	~sl:2.48~They buying what I'm selling?
+145880	Where'd you think you're going? We got somewhere to be.
+145881	~sl:0:1.53~Where the hell you flying to, buddy?~sl:0.61~I thought you was supposed to the responsible one.
+145882	Are you kidding me? Get fuckin' rid of him.
+145883	Start the fucking plane, Jason.
+145884	~sl:0:1.92~Do me a favor and hold that position.~sl:0.05~Y'know? The thing I'm fucking paying for?
+145885	We sure this is even gonna work?
+145886	~sl:0:3.42~Listen, you gotta understand the kinda people you're dealing with.~sl:0.03~They're cool unless you come off sketchy.
+145887	How you supposed to have my back from way over there? C'mon.
+145888	Let's make this a fair one and untie me, shall we?
+145889	Goddammit, Flamingo! You had one fuckin' job!
+145890	Just tell us what the fuck you done!
+145891	You're gonna need to get higher than that!
+145892	So... is that what I think it is?
+145893	They laughing at me?
+145894	~sl:0:2.26~You don't gotta wander around out there, dude.~sl:0.07~Just stick with the Snowman.
+145895	I get it. "Eye contact".~tone~ [laughs] ~tone~
+145896	I'm waitin' on you, let's go!
+145897	I will take care of all of it, all of it!~n~~m~Yeah.
+145898	Kingfishers?
+145899	Alright, alright, I'm good here!
+145900	~sl:0:2.88~Now is not the time to be pointing fingers!~sl:0.05:1.13~Help me up, would ya...
+145901	Almost outta here! Keep shootin'!
+145902	~sl:0:3.92~You understand what I'm saying? Different club, different patch.~sl:0.15~You say the wrong thing, I can't help ya.
+145903	I know a biker, alright.
+145904	Okay, soldier boy!
+145905	Steady now, get lower down to Pete.
+145906	Get your money inside. In.
+145907	You gonna do this job right, or what?
+145908	Hey, keep up with me here.
+145909	We'll need to get higher than this.
+145910	Woo! Come on, baby!
+145911	~sl:0:2.55~Okay, yeah, man, I'm fucked up, I'll admit it!~sl:0:2.6~You know, I've done a lot of bad shit.~sl:0.25:1.81~I'm ashamed of myself, man.
+145912	Well enough. Hell, I don't mean to brag,
+145913	They weren't there to buy it, they were there for my fucking head, man!
+145914	Bye, Brian, it's good to see ya.
+145915	Brian didn't say anything about this.
+145916	Okay. Back on course.
+145917	~sl:0:2.15~Ain't this supposed to be your fucking thing?~sl:0.22~Show you can handle this type of job?
+145918	He's fixing up the plane next door and I need you
+145919	~sl:0:0.7~What?~sl:1.39:1.16~~tone~ [sniffs] ~tone~You talked to Brian?
+145920	No hijinks this time.
+145921	C'mon back, man. We gotta go. Pronto.
+145922	Look, all you got to do is escort that plane in today. Okay?
+145923	Floor that fuckin' thing!
+145924	Donnie, let 'em bring it out.
+145925	Get outta here, Donnie! I'll catch up!
+145926	~sl:0.32:1.37~I'm being straight with ya!~sl:0~You wanna clue me in, maybe fuckin' help me out here?
+145927	~sl:0:2.13~Just... don't get us trapped, okay?~sl:0.21~They show us, then we show them. Got it?
+145928	the Kingfishers right now? Long, and loud, and fuckin' hard as my dick...
+145929	~sl:0:3.15~NL74573, we're picking up a signal.~sl:0.28~You see anything in your periphery?
+145930	Drop the fuckin' attitude man, c'mon.
+145931	Alright, I'm down, buddy. Come to papa.
+145932	~sl:0:1.15~Fuck that guy.~sl:0.42~There's another airstrip we gotta be at. Head northwest.
+145933	Hey, you gonna take us back up so we can get some real work done here?
+145934	You coming in, or what?
+145935	Just stick with me, baby. Everything's gonna be alright.
+145936	~sl:0.25:2.91~Go on. Old dog's in the bar, go to him,~sl:0.08:2.63~come back here, and we can get the fuck on.
+145937	~sl:0:2.11~I can't believe these motherfuckers, man.~sl:0.2:1.48~I dunno what the hell they were thinking.~sl:0.63~I guess all them gas fumes are in their head. Fucking 'em up.
+145938	You been on the pow-pow without me? You're going the wrong way.
+145939	Fuck, I'm takin' off! Just follow me!
+145940	Bri! Well, where the hell you been?
+145941	~sl:0:0.81~That shit'll kill ya.
+145942	What are you waitin' for, an invitation? C'mon!
+145943	Whoa, man! Hey!
+145944	Comin' up behind you!
+145945	It's you, man! The Kingfishers, they are laughing!
+145946	Well, maybe them swamp people ought to
+145947	We got vice grips in there, right?
+145948	where the coke came from, a'ight?~n~~m~Yeah.
+145949	Donnie, I'm on my way.
+145950	You gotta get your shit together, man.
+145951	I owe 'em a favour here. That's the buy-in.
+145952	Fuck, fuck, f-shit.~n~~m~Donnie.
+145953	Takin' cover!
+145954	But I ain't waiting around to die.
+145955	~sl:0.5~Nobody, man! It's all made up!
+145956	~sl:0:3.89~NL74573, please ignore. Must have just been some static.~sl:0.07~Signal's now clean.
+145957	You sure Brian's still over at the bar?
+145958	but we tag-teamed a couple of PG pros, once.
+145959	~sl:0:3.64~Jason! Come and get me. I can't move here.~sl:0.65:2.23~They got me tied up. You remember?~sl:0.24~Remember that, remember me? Remember Donnie over-fucking-here?
+145960	~sl:0:2.98~Oh, like, one time, I fly around a lot, you know?~sl:0:1.05~And so, like,~sl:0.97:3.8~I-I-I-I might've once or twice, or a whole bunch of times, fuck it,~sl:0:3.1~bought used panties out of a vending machine.~sl:0:1.57~It's bad and I know it!
+145961	~sl:0:0.7~Donnie.
+145962	to keep an eye on him for me.
+145963	~sl:0:0.7~Just got here.
+145964	Yeah, you keep handling 'em! I'll just be right here...
+145965	Uh, now's not the time to be taking in the scenery.
+145966	Jason? I need you front and center, buddy!
+145967	Where the fuck are we freakin' flying to, man?
+145968	Not this shit. C'mon, I got people waiting on me.
+145969	Well, thank you, sir. I wholeheartedly agree.
+145970	take counting lessons, once they learned how to read,
+145971	This is NL74573. That's a negative.
+145972	Hey, Donnie?~n~~m~What?
+145973	Oh, this guy's so fucked.
+145974	Hurry up and get in.
+145975	Okay. I'm gonna land in Pelican River, hang tight.
+145976	Go on, get your orders.
+145977	C'mon, Bessie!
+145978	~sl:0:2.62~Hey, what do you just say we put this behind us? Alright?~sl:0.03~I don't wanna hear no "I told you sos" or nothin' like that, okay?
+145979	~sl:0:1.28~Would you just do me a favor~sl:0:3.28~and leave this negative-ass energy in the fuckin' plane, okay?~sl:0.54~Makin' me nervous...
+145980	~sl:0:2.87~Yeah, man, goddamn, what'd I say! The Kingfishers!~sl:0.06~You know, what, you don't believe me?
+145981	~sl:0:1.06~Help you out?~sl:0.69:1.17~I don't even like you...~sl:0~I've known you all of two minutes and already I want you dead!
+145982	Donnie, just keep your fucking head on.
+145983	So, Pete; You ever gonna get your ass out of the jungle,
+145984	~sl:0:3.1~make him a legitimate bus driver!~sl:0.55:3.45~They were ladyboys, man! There! I said it, goddammit!
+145985	It's me, baby, it's all good! Donnie is on the case.
+145986	No delays, get out of here!
+145987	~sl:0:2.16~That way, air traffic control thinks~sl:0.03~they're only picking up one bird in the sky, instead of two.
+145988	~sl:0:3.44~Of course he was. Talkin's about all he's good for.~sl:0.13~So, your first time, huh?
+145989	Get back in here, this thing's time-sensitive.
+145990	Hold 'em off while I get the plane ready!
+145991	Are you crazy? We can't just leave Brian's plane!
+145992	I thought you had product to sell.
+145993	You gonna stop fucking around and get back over here?
+145994	Oh, hey, Jason. You want something? I'm having a bushwacker.
+145995	That was a narrow escape.
+145996	Alright, you look out for each other.
+145997	I'd bet my life on it.
+145998	~sl:0:2.21~What did I tell you? Stick with me.~sl:1.18~The fuck is with him?
+145999	~sl:0:2.55~'Cause I'm not wanting to be up any longer than necessary.~sl:0.26~Send my regards to the chief! I'm out.
+146000	Yeah, well, I had to have something to take the edge off.
+146001	Don't you do nothin' stupid, Donnie.
+146002	~sl:0:1.71~Got so much respect for you guys,~sl:0.05~still just going strong after all these years, they don't make
+146003	Hey, hey! You got one more over here!
+146004	Donnie, I'm trusting you on this!
+146005	~sl:0:0.99~Hey, c'mon, man.~sl:0.08~We take too long doing this, Brian's gonna start getting suspicious.
+146006	I'm comin', Donnie!
+146007	Fuck, they just keep on comin'!
+146008	This whole mess, I'm gonna clean it up.
+146009	Hey man, he's right here!
+146010	That looks better. Now let's go get it did.
+146011	~sl:0.32~About what, chief? I don't even fuckin' know!
+146012	Let's go, hermano! Plane's waiting!
+146013	Hey, Pete.
+146014	Don't be a dumbass. Get in here.
+146015	~sl:0.7:1.76~Another time, I had to learn the hard way,~sl:0:3.36~just 'cause a guy has a moustache and a mohawk,~sl:0~and driving around a bus load of gorgeous women, that don't
+146016	Brian! What you drinking?~n~~m~Hmm.
+146017	I'm right here! Hang on!
+146018	We need some tools. He ain't got no more back brake.
+146019	'Kay, you're gonna get us right up in front, there.
+146020	Now we just gotta make sure ATC doesn't spook this idiot.
+146021	Oh, is it your round, is it?
+146022	He's, you know, in the driver seat.
+146023	~sl:0:1.98~And do me a favor, keep your gun in your pants.~sl:0.02~These are friends of ours.
+146024	Here I am, saving your ass again.
+146025	C'mon, you fucking with me right now? I'm out here, wide open.
+146026	Better than anything Bean Machine ever shat out.
+146027	~sl:0.67:1.92~~tone~ [laughs] ~tone~That's just a superstition!
+146028	Just have my fucking back. Is that so hard to do?
+146029	There's some pissed off swamp people out there.
+146030	Donnie?
+146031	Donnie, get this thing turned around,
+146032	Just got here.
+146033	Let me just handle these guys following me.
+146034	~sl:0:2.65~Okay, I might have fucked up, just a hair.~sl:0.23~But I mean, fuck, man! What the fuck is up with these bikers anyway, man?
+146035	Alright, now. Take her down the ramp, onto the water.
+146036	~sl:0:1.47~Man, what the fuck, man?~sl:0.28~I mean who the fuck does that, man? Feedin' somebody to an airplane!
+146037	Jeez. Take a bump, man. Relax. We gonna be in and out.
+146038	Do not let these assholes kill me!
+146039	~sl:0:1.79~They got me all tied up over here.~sl:0.07~I don't even know what to fuckin' do. This shit is fucked up!
+146040	Uh... we're over here, man.
+146041	Donnie! Donnie, what did I say?
+146042	Burn 'em!
+146043	Will you get back in the plane? We gotta fuck off.
+146044	Wish me luck!
+146045	Careful, man! I'm right behind ya!
+146046	You are fuckin' ridiculous, you know that?
+146047	~sl:0:1.8~Hey, you're gonna screw this thing!~sl:0.12~They come for me, I'm coming for you, Donnie!
+146048	This is NL74573, that's a negative. No bogey in sight.
+146049	Never leave home without 'em.
+146050	What're you waiting for? Fly the goddamn thing.
+146051	Thank fuckin' God, man.
+146052	He's right, we're too fucking far from him, dude!
+146053	I'll take a look for ya.
+146054	C'mon, pull up to hangar.
+146055	~sl:0:3.31~No, man! They showed me their little pee-pee's...
+146056	~sl:0:1.6~Did you get any of that back there?~sl:0.41~We're gonna meet Pete just off the coast.
+146057	Don't fret. Everything's under control and taken care of.
+146058	That is officially your job, amigo. Let's go.
+146059	What the hell, son? Get back in!

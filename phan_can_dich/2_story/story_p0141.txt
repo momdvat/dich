@@ -1,0 +1,314 @@
+# GTA6 VIET HOA | phan story_p0141 | 308 dong | id 48046-48353
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 308 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0141_ban_dich.tsv
+# --- nhom 0x99bdfc7339dbed5e ---
+48046	APC's toast!
+48047	Am I missing something here?
+48048	So far so good people!
+48049	Hey, chill out!
+48050	That bird's buggin' out!
+48051	Seriously, are you on something?
+48052	Oh, yeah, I think it's your turn.
+48053	We goin' all night?
+48054	Don't panic. This is a hold up.
+48055	Yeah I'll take a shot of paint thinner.
+48056	Just couldn't believe how stupid you sound.
+48057	Lookin' like a bunch of BBQ, guys.
+48058	Just keep winning, man.
+48059	Whoa, let's not take it there, okay?
+48060	~sl:1.36~You're sweet.
+48061	Hey, you hear that?
+48062	Okay! Calm down!
+48063	You think that car makes you look cool?
+48064	Ah thanks. I'm alright.
+48065	Why would I look at you?
+48066	That one, too. Give me everything.
+48067	You too. Hurry up.
+48068	Thing's half-empty.
+48069	Sweating like a bitch under that suit, aren't ya?
+48070	And here we go.
+48071	Okay, I gotta hit the sack.
+48072	Babe, you're flying.
+48073	Wait, which part of that made sense?
+48074	Oh. Right where I left you.
+48075	~sl:0:4.27~Hey. You live around here? I heard some of you guys got some new neighbors recently.~sl:0~They're probably causing trouble, making a mess. That right?
+48076	Go get 'em, tiger!
+48077	Just grab the shit!
+48078	Hold right here.
+48079	Are you gonna puke?
+48080	One sec, gotta take this.
+48081	Okay, time to get serious.
+48082	Bet we could take this spot.
+48083	If I don't have a holster, can I shove it up your ass?
+48084	Shit. They got our car.
+48085	Ha. Yeah, thanks.
+48086	Might wanna get on that career change, bro.
+48087	Easy, my bad.
+48088	You guys must see some crazy piles of shit.
+48089	S'how we like it.
+48090	You know you're fuckin' dead now, right?
+48091	Hey, drama queen.
+48092	Sure, you wanna stay?
+48093	You drop the anchor by mistake?
+48094	Good eye.
+48095	Okay, how's that?
+48096	Yeah sure, tell me.
+48097	How 'bout we hit the club for a little bit?
+48098	Ooh, now that's a good question.
+48099	C'mon, motherfucker. Give me your shit.
+48100	Oh yeah. I'll never tell.
+48101	Oh yeah. Ahem, sorry. I said “you suck.”
+48102	C'mon then. Swing!
+48103	I think he was showin' off for you.
+48104	You're gonna need a bigger knife.
+48105	Think I know a place.
+48106	Mm, guess not.
+48107	Fuckin' with the wrong people!
+48108	Just kidding. Go fuck yourselves.
+48109	If I had it I'd give it to you.
+48110	Fuckin' get down! Hurry up!
+48111	Always something going on around here.
+48112	For real, I think you might need therapy.
+48113	What're you thinking for today?
+48114	Damn it...
+48115	What? I got mud in my ears.
+48116	Could go through there.
+48117	Uh, what was I saying?
+48118	The hell off of me!
+48119	I gotta stock up.
+48120	Oops!
+48121	Yeah that's a problem...
+48122	Hey you manage to get all the hardware back to Raul's?
+48123	You got a problem with me being here?
+48124	Stop fuckin whining! Pissing me off...
+48125	Whoa! Come on!
+48126	My bad, I'm just going this way too.
+48127	Hey, let's head to the ferry terminal.
+48128	Your friend don't look so good!
+48129	Hey, c'mon, we all have bad days...
+48130	Roof, up top!
+48131	If you're gonna have a heart attack could you hurry the fuck up?
+48132	Park on the right.
+48133	Keep pickin 'em off!
+48134	Fine, you're no fun.
+48135	Yeah, smart.
+48136	C'mon, you serious with that?
+48137	Hey. Sticks and stones, right?
+48138	This was on you.
+48139	So... You're annoying...
+# --- nhom 0xc66139a876176a67 ---
+48140	Really? Aw fuck, just take it! Haven't I suffered enough?
+48141	~sl:0:1.72~Yeah but if I talk, you won't get shit.~sl:0.5~Way I see it, that's worth half the payout.
+48142	My package better not be late!
+48143	~sl:0.55:1.47~Won't budge.
+48144	I could be dead right now! You're gonna back me up, right?
+48145	No, no, no, wait, that's too much! Ahh!
+48146	~sl:0:1.57~You missed out, you hear me?~sl:0.46~'Cause I could have gave you a cut of the payout after I sued Sahara!
+48147	Half? Fucking... fine, just... relax, okay? Don't screw this up for me.
+48148	~sl:1.14:1.12~Stuck pretty good.
+48149	Nah, I'm all good, bro. You seem like you need it.
+48150	Wait, what the hell are you doing?
+48151	Wait... is that a Sahara truck? Oh, fuck yes!
+48152	Least you got a free tan outta this. You needed one.
+48153	~sl:0:2.85~For fuck's sake, just open!
+48154	Thanks. That's the last thing I need right now.
+48155	Shit. Shit! Come on!
+48156	Still won't give.
+48157	Smells like hotdogs...
+48158	~sl:0:4.28~Holy fuck! Ow! Oh God!
+48159	What are you gonna do, shoot the fire out?
+48160	Oh, look. You got a little tan now, jackass.
+48161	Agh! I don't want to die!
+48162	You missed out, you hear me?
+48163	You're the best they could send? Some med school dropout?
+48164	~sl:0:3.45~I uh, yeah... I can, I can do that.~sl:0.13~Yeah, yeah, yeah. No problem. Just... just be cool.
+48165	~sl:0:4.6~Ahh, fuck, this hurts. It hurts so bad...
+48166	It's not your fault, man. It's that two-day shipping.
+48167	No, no, no, keep trying!
+48168	Let's go, dumbass.
+48169	~sl:0:1.49~But you couldn't even do that.~sl:0.27~So now, I'm gonna go be a millionaire, and you can just stay poor!
+48170	~sl:1.63~Just fucking help me!
+48171	~sl:0:2.43~Oh shit! Oh shit!~sl:0.3:1.49~~tone~ [laughs] ~tone~~sl:0.14:1~Fuck...
+48172	That works for me.
+48173	~sl:0:2.09~Do these look like third degree burns to you?~sl:0.11~This one, what about this one?
+48174	Say please.
+48175	~sl:0.26:2.16~I'm gonna sue their dick off...
+48176	What? I'm fine. I'm better than fine, I'm fucking rich!
+48177	~sl:0:2.71~Robbie! Baby! How's the family?~sl:0.11:2.57~Tell me later, I don't really care. What I care about, my friend,~sl:0.04~is the fucking assload of money we got comin' our way!
+48178	~sl:0:1~Oh...~sl:0.98:1.27~Oh, shit.~sl:0.97~I'm so fucking fired.
+48179	Hey! Don't- don't leave! What the fuck?
+48180	~sl:0:3.39~Do you- do you have any idea how much money Sahara has?~sl:0~Oh, my lawyer's gonna cream in his khakis when I tell him about this!
+48181	~sl:0:0.9~Shit.~sl:0.1:1~It's jammed...
+48182	You get calls like this a lot, huh?
+48183	~sl:1.19~Alright, come on, you're good.
+48184	~sl:0.26:1.3~What the fuck?~sl:0.37~You were just gonna let me die in there? Asshole.
+48185	Get this. Get this. A Sahara driver ran into me.
+48186	~sl:0:2.35~Sweet fucking compensation!
+48187	~sl:0:2.31~Hey! Why the hell did you do that?~sl:0.37~I could have made millions in court!
+48188	Ow! God! As if the burns weren't bad enough!
+48189	Are you dying? No? Then fuck off.
+48190	Still in one piece, right?
+48191	~sl:0:5.84~Oh, thank fuck! You gotta help me! The door's stuck!
+48192	Wait... there still might be time!
+48193	Hey, were you in the crash? Are you able to walk, sir?
+48194	~sl:1.76~Wait, it won't open. It's stuck! Help!
+48195	Come on, dumbass.
+48196	Might wanna update your resume.
+48197	Bro, how are you not dead?
+48198	This isn't time for a fucking photo shoot!
+48199	~sl:0:2.26~Look, look. I'm gonna go to the hospital,~sl:0.12:4.03~you start lubing up to fuck these guys in court!
+48200	That was pretty close.
+48201	Just you wait. I'm taking this all the way to the bank!
+48202	Look at you, fresh outta the oven.
+48203	~sl:0:1~Whoa...~sl:1.08~Oh fuck, that- that shit's on fire! Fuck. Fuck! I'm out! Fuck!
+48204	~sl:0:1.95~Oh, I didn't miss out on anything.~sl:0.29:2.58~'Cause you're gonna cut me in on that Sahara payout,~sl:0.13~or I'm gonna finish what they fuckin' started...
+48205	Well... good luck with everything.
+48206	~sl:0:2.24~Wait, can you at least take some pictures?~sl:0~Make them look really bad.
+48207	No, no, wait! I can't sue you if i'm dead!
+48208	~sl:0:2.04~What the fuck is that supposed to mean?~sl:0.67~You know what, who cares? I'm set for life!
+48209	Bro, are you for real? This is like a whole new level of broke.
+48210	Oh, burn me! Yes! Yes, make me rich! Yes!
+48211	~sl:0:1.5~Sir, get in.
+48212	Someone's in a rush. What, you trying to hit your numbers?
+48213	~sl:1.09~Stop it, I can't get out!
+48214	~sl:0:2~Of course I'm not okay, I feel like shit.~sl:0.7~I know, it's amazing!
+48215	Funny thing about bad days, they get worse. Gimme your wallet.
+48216	Here's my number, okay? I'll... I'll let you know...
+48217	There goes your paint job.
+48218	~sl:0.73~Okay, there ya go, you're good.
+48219	~sl:0:1.35~Wait, I can I take pictures?~sl:0.22~I need to collect evidence for my brief.
+48220	I'm coming, in extreme pain, I'd like to point out!
+48221	Alright, you're freaking me out. I'm outta here.
+48222	Look at you, you're glowing.
+48223	~sl:0:4.95~It's not fraud, okay? It's creative financing. Look, look, just back me up,~sl:0.14~and when I sue the piss out of those fuckers at Sahara,
+48224	~sl:0:1.15~Come on, sir.
+48225	Sit tight, I'll help you out.
+48226	Make sure you document that!
+48227	Watch it, what the fuck are you doing?
+48228	I ain't do nothin'! Stop followin' me!
+48229	Shit, it's jammed...
+48230	~sl:1~Hurry!
+48231	~sl:2.08~Oh my God. That was crazy.
+48232	This is nothin'. Trust me.
+48233	Are you actively trying to kill me?
+48234	Good luck with all that.
+48235	I'll get my lawyer to send you some of the payout.
+48236	Wait, wait, wait, Robbie, the ambulance is here, I gotta go!
+48237	They ain't gettin' me on this shit!
+48238	Can you shut up?
+48239	Uh, I'm all good. You seem like you need it.
+48240	Oh, you gotta be kidding me.
+48241	~sl:0:2.55~Piece of shit fucking door!~sl:1.06~Just fucking open!
+48242	Hold on, I'll see what I can do.
+48243	Dude... you serious right now?
+48244	~sl:0:2.21~You're a first responder? Shit.~sl:0.32~I wouldn't want you to respond at all.
+48245	Oh God! Shit!
+48246	Okay, let's see.
+48247	Get me out!
+48248	~sl:0:0.83~Yeah!~sl:0.06~And all you had to do was just not watch me burn to death in my car!
+48249	~sl:0.69~Wait, wait, my money! My compensation! My lawsuit... no!
+48250	Whoa, what the fuck is this? I gotta get outta here!
+48251	~sl:0:3.05~What is that, some kind of nervous tic?~sl:0.83~Can you do it somewhere else?
+48252	Really? You're pretty desperate for a payday.
+48253	Well, bye then! See you when I'm rich.
+48254	~sl:0:2.03~Well... too late.~sl:0.79:1.65~What you need is a coroner, buddy...~sl:1.97~Better go call it in, this guy's not in a rush anymore...
+48255	Uh, could you... put that away?
+48256	~sl:0:8.4~Ahh! Ahh! Ahh!~sl:0.04~Fuck you!
+48257	~sl:0:1.9~This is a seven-figure settlement easy!~sl:0.06:1.87~And- and really, if you think about it,~sl:0.02~I could've gotten eight if I got some really fucked-up burns!
+48258	Yeah, lemme get back to you on that.
+48259	~sl:0:4.55~Wait, wait, wait, that's a Sahara truck! I can't believe it...~sl:0.47~I'm gonna be so fucking rich! I'm gonna sue their dicks off!
+48260	Come over here, we'll check you out.
+48261	~sl:0:2.38~'Ey. You want me to keep my mouth shut?~sl:0.28~I want half of whatever you get.
+48262	~sl:2.03~Come on, I can't die here!
+48263	Ahh! Shit, my fucking arm! Fuck!
+48264	Fucking help! I'm gonna fucking die! Help!
+48265	Think your brain might be well-done, man.
+48266	~sl:1.98~Come on.
+48267	~sl:0:2.48~Nah, see you're gonna wanna cut me in on the Sahara payout.~sl:0.06~That way, you won't have a whole new set of burns to worry about.
+48268	Oh okay, I'll just die then! Try harder!
+48269	~sl:1.42~Oh God, it won't budge.
+48270	~sl:0:2.3~Holy shit, I was gonna fucking die.~sl:0.8:1.32~You saved my life.
+48271	~sl:0:3.03~You're back? Oh man, when my lawyer gets here,~sl:0.12~we're really gonna get this show started.
+48272	You're gonna kill me!
+48273	Not even your worst call today, right?
+48274	~sl:0:3.95~Ugh... Oh, fuck. Nah, bruh.~sl:0.69~I ain't goin' back to jail!
+48275	~sl:0:2.47~Wait, if the driver's dead or whatever,~sl:0.17~is that gonna affect my case?
+48276	Well, shit... Might have to get another bus over here.
+48277	Can you move, so I don't die?
+48278	~sl:3.65~Come on! Come on! Fuck!
+48279	Fuck you, I almost died!
+48280	~sl:0.5:1.05~Okay, I can do it.~sl:0.31:4.57~Just get back in there, burn my dick a little, get out, get paid.~sl:0.58~Come on.
+48281	~sl:1.94:3.69~Wait, hey! When this goes to court, I need witnesses...~sl:0.71~You saw what happened here. I'm traumatized!
+48282	Ugh... ugh, someone is about to get so fucking sued.
+48283	Yeah, that's too bad.
+48284	Hey, hot stuff.
+48285	Hey! Hey! I need some fucking help! Help me! Now!
+48286	Put the phone down and help me!
+48287	Think you're all set, man.
+48288	You know what? Gimme your wallet.
+48289	Doin' okay in there?
+# --- nhom 0x12d6e237d2fba177 ---
+48290	I have the only twink in Vice City coming round later and having a burglar in the house is going to really ruin the vibe...
+48291	Oh... sorry...
+48292	Seriously, are you getting off on how freaking awkward this is? I-I don't wanna have to call the cops... just go, okay?
+48293	You gotta be fucking kidding me!
+48294	Okay, okay, who the fuck are you?
+48295	Hey. At least you have your dignity.
+48296	Whoa, what the fuck? Are they dead? Oh my God!
+48297	Hey! Hey! You can't just leave me tied up here!
+48298	~tone~ [struggling] ~tone~
+48299	Godammit...
+48300	Hey, so I appreciate you helping me out but... uh... can you... leave?
+48301	Hey, hey! No! Get away from that safe! Don't you dare!
+48302	Yeah, and it's mine now.
+48303	Honestly! You send out one dick pic next to a stack of bills and suddenly you're a mark!
+48304	I got you...
+48305	Aw c'mon! Shit...
+48306	Who the fuck? What are you doing in my house? Fuck just... untie me!
+48307	What? I didn't tie you up...
+48308	Got a little carried away on the first date, huh?
+48309	"Am I okay? Am I okay?" What the fuck do you think? Isn't it obvious? Whoever the fuck you are, just untie me!
+48310	What are you doing? Are you on the-?
+48311	Ahh! What the fuck is going on?
+48312	Uh, I came in here with this. Didn't you notice?
+48313	You break in here to rob me? Yeah well, bad fucking luck. You're too late.
+48314	Yeah, man... can't trust these dating apps...
+48315	Oh shit, did he?
+48316	Now would you please get the fuck outta my house?
+48317	Stop it! Stop it stop it stop it!
+48318	Okay, you know what? Fine. I'm gonna have someone call the cops right now.
+48319	I'm sorry. Did I interrupt something?
+48320	Don't, please don't!
+48321	Oh shit, my stuff! No, no, no, no....
+48322	Here... just-just take it and go.
+48323	Whoa! Can you not take a picture of me you creep?
+48324	Hey, it's a small price to pay for your freedom, right?
+48325	Oh, thank God. I don't need this day to get any worse.
+48326	Who the fuck-? Yes! Yes, you're interrupting! What are you doing in my house? Fuck just... Untie me!
+48327	~sl:0:2.6~Look, if you're waiting for something to happen, you're outta luck.~sl:0.14~I'm fucking tired and you're not my type. Just... go please.
+48328	This is why you don't fuck with dating apps in this town...
+48329	Argh, get off! Get off the bed and untie me!
+48330	You can't just leave me here!
+48331	Yeah guess so.
+48332	Whoa, hey, uh... you don't need that in here...
+48333	Uh... this is my gym bag.
+48334	~sl:0:7.48~~tone~ [grunting] ~tone~Okay, who the fuck is it? Untie me!
+48335	The hell? He didn't take anything?
+48336	Just consider this my reward for untying you.
+48337	How about you open that safe?
+48338	Holy fuck! That's it! I'm getting the cops!
+48339	~sl:0:2.75~Well excuse me for trying to get laid!~sl:0.2:3.28~You know back in San Fierro sending dick picks next to a stack of bills~sl:0~meant you got treated with respect.
+48340	Alright, that is enough! I do not want you here, you... you creepy, weird, fucking... thief! Go away!
+48341	Hey! Can someone call the cops? I lost my phone and I'm being robbed!
+48342	Ugh... okay. Sorry. I guess that Pester Date really did take it...
+48343	At least he didn't get the safe.
+48344	Sorry, am I interrupting something?
+48345	I'll... I'll call the cops!
+48346	This is such bullshit...
+48347	Argh, what is wrong with you? You just left! Fuck off!
+48348	Nothing! I'm butt naked and I have nothing! Now can you just get the hell outta here?
+48349	Wait, what's in that bag? Did you steal from me?
+48350	I know you're there! Untie me!
+48351	Please don't kill me!
+48352	~sl:0:2.06~Gah! Fucking Pester Date!~sl:0.1:2.15~I knew he was too good to be true!~sl:0.8:3.7~“Oh, you like being tied up? Ever try shibari?" Motherfucker!~sl:0.03~From now on it's rent boys only!
+48353	Uh, this is mine. I came in here with it.

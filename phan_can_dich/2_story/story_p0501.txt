@@ -1,0 +1,359 @@
+# GTA6 VIET HOA | phan story_p0501 | 350 dong | id 159987-160336
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0501_ban_dich.tsv
+# --- nhom 0x08851230c39c8777 ---
+159987	Come on! I-I-I just wanted a nice salad a-a-and to boss people around.
+159988	No! Sh-shit! No!
+159989	I just realized you don't matter.
+159990	Oh shit, what are you doing?
+159991	Stop! I can feel your calluses! They're disgusting!
+159992	Can you step back? Your gas station deodorant is making me nauseated.
+159993	Hold on. This is important.
+159994	Wait... are they allowed to do that?
+159995	Hey. Do you want something?
+159996	No! Stop! My helicopter!
+159997	No! Get your gross hands off me!
+159998	I'm sorry, okay? I'm sorry you're so worthless that it's made you insane!
+159999	Go die, you loser!
+160000	Barely even a person...
+160001	I'm done looking at you!
+160002	You can't do this... ow... I'm just so much more important than you...
+160003	Stop that shit now!
+160004	Can you clear a path?
+160005	I don't have to take this! I refuse to be threatened by people who smell like a gas station.
+160006	Yeah, I don't care.
+160007	Shit... this is ridiculous...
+160008	You can't do this!
+160009	Hey, excuse you.
+160010	No! Don't! I'm rich!
+160011	No problem. You can go now.
+160012	Ow... I shouldn't have fired my bodyguard...
+160013	Ugh, the riffraff.
+160014	Okay. Yeah.
+160015	Ugh. What? Don't keep wasting my time.
+160016	Hey! Wh-what do you think you're doing?
+160017	Fuck... unbelievable...
+160018	Hey, whoa, stop! Y-you can't treat me like that!
+# --- nhom 0xd79c8a16e82623a8 ---
+160019	~sl:0:1~It was awesome!~sl:0.05:2.76~We'll definitely see a spike when we post the footage.~sl:0.12:3.35~Successful stunts almost always get as many views~sl:0~as fatally unsuccessful stunts.
+160020	That's, uh, not the kind of video we want to shoot, okay?
+160021	~sl:0:2.99~So, to get those tourists buying DacityCoin,~sl:0~we need a jump over the Vice City sign while I film you. Sound good?
+160022	~sl:0:2.67~Great, great, making a lot of progress on DacityCoin.~sl:0:1.96~The ecosystem features are gonna be awesome.~sl:0.33~You probably don't care about that though.
+160023	Hey, Lucia! Come over here.
+160024	~sl:0:4.85~I think people just like a big sign that says where it is, makes them feel smart.~sl:0.09~“That's in Vice City.” People love that.
+160025	Wasn't the perfect jump. How'd it look?
+160026	You know, it was alright! Don't worry, videos with this sign get crazy views. We check the metrics.
+160027	Yeah... I don't. Sorry. So, what's the plan here?
+160028	~sl:0:3.56~Alright. Anyone who lives in Vice City couldn't care less about that sign,~sl:0~but for everyone else, it's the first thing they think of.
+160029	Whoa! Uh, I don't think you should do that!
+160030	~sl:0:2.78~Anyway. People love content with this sign,~sl:0~this is gonna get awesome engagement.
+160031	~sl:0:2.63~Great, great, making a lot of progress on DacityCoin.~sl:0:2.03~The ecosystem features are gonna be awesome.~sl:0.34~You probably don't care about that though.
+160032	Should I call Papa?
+160033	Jason! Hey! Come on over.
+160034	~sl:0:1.6~Oh nice! That looked great!~sl:0.3:4.34~I don't know how you did that, I would've died. Just fully dead. Splat. Corpse.~sl:0.09~Really bad for promotion.
+160035	Did that look alright?
+160036	~sl:0:3.11~Cool! Hop on the AudaCity bike, head around the other side,~sl:0~and come back for the jump. You got this!
+160037	Did the jump look good?
+160038	We're good to go here. See you soon! Exciting times!
+160039	People will definitely watch that! People watch anything, really.
+160040	~sl:0:2.98~So, to get those tourists buying DacityCoin,~sl:0~we need a jump over the Vice City sign while I film you. Sound good?
+160041	Okay, yeah. You got it.
+160042	Oh, wow, that was, you know, pretty good! Better than I could do, that's for sure!
+160043	Yeah. No problem.
+160044	Yeah... you're right. I don't really. What's the plan?
+160045	Oh nice! I already sent the video, so we're good. But that was still cool!
+160046	Alright, we're all set to record. All you gotta do is take that jump.
+160047	Hey, so, you ready to do this?
+160048	I'm ready when you are. Just do that jump.
+160049	~sl:0:3.14~Cool! Hop on the AudaCity bike, head around the other side,~sl:0~and come back for the jump. You got this!
+160050	Is this part of your warm up process? Just jump whenever you're ready.
+160051	That was a little iffy. Did it look okay?
+160052	Could you stop that, please?
+160053	~sl:0:3.55~Alright. Anyone who lives in Vice City couldn't care less about that sign,~sl:0~but for everyone else, it's the first thing they think of.
+160054	Hey, man, how's it going?
+# --- nhom 0x42d13dfcb1103d82 ---
+160055	You can watch, you don't have to be sneaky.
+160056	I'm gonna get changed.
+160057	Kinda feeling this...
+160058	Don't mind me. Just enjoying the view...
+160059	Oh, I gotta change.
+160060	How 'bout you just keep going 'til I say stop?
+160061	You should do this after me.
+160062	Sure am, let's hit it.
+160063	Get like me, bro! Take notes!
+160064	Kinda want a snack instead. You have fun.
+160065	Where those gains at?
+160066	You see me working?
+160067	Go off. I'm gonna rest for a bit.
+160068	Hey, shake it off.
+160069	Okay, we're on.
+160070	Killed it.
+160071	Enjoy, babe. It's my rest day. Again.
+160072	Think I pulled my hamstring. Gonna sit this one out.
+160073	Take a breath, you're good.
+160074	~sl:1.5~Ah shit.
+160075	Yeah, I'm dead.
+160076	Um, close your eyes while I change.
+160077	Cool, I'm gonna think about what I want for dinner.
+160078	Time to work off those donuts...
+160079	Mmm. Alright.
+160080	Let's get it going.
+160081	I'm gonna doom scroll. Have fun.
+160082	Working hard or hardly working?
+160083	Alright, that's good.
+160084	Mmm, I'm just gonna visualize my workout over here.
+160085	You still warming up over there?
+160086	Okay, babe, let's put in some work.
+160087	After that one, another set.
+160088	Gotta change first.
+160089	Alright, let's go...
+160090	Hoo, I'm thirsty.
+160091	Breathing kinda hard, Lu...
+160092	You train. I'll watch your form.
+160093	Gotta get changed.
+160094	Just gotta change.
+160095	Why? You planning on kicking my ass?
+160096	Might add on another hour.
+160097	Let me change real fast.
+160098	~sl:0.91~Okay. Let's get it.
+160099	Looking kinda tired to me...
+160100	Hope you took your pre-workout.
+160101	I'm feeling pretty good over here.
+160102	Okay. Let's hit it, you ready?
+160103	You're strong. Work out for both of us.
+160104	Uh, I gotta handle some stuff. You work out.
+160105	Two secs, I'm coming.
+160106	Mmm, you can go harder.
+160107	You taking notes?
+160108	Just gonna get changed real quick.
+# --- nhom 0x330719bc55ef4674 ---
+160109	You know what? I'm telling my wife about you!
+160110	No! I can tell you don't even mean it! Screw off!
+160111	You're crazy! You're fucking crazy, you know that? I'm outta here, man!
+160112	Whew... that was too much... I hated that...
+160113	Whatever! I won't let you get the best of me!
+160114	Please just let me live! I kinda have nothing to live for, but I'll find something, I swear!
+160115	You're a real piece of work! I hope you know that!
+160116	Okay, okay, you got it!
+160117	Ugh... it hurts but... it's not the kind of pain I like...
+160118	Can you just... can you just get out of here?
+160119	What is with people?
+160120	I'm gonna tell my wife!
+160121	Good! Good! You stay quiet and I'll walk away!
+160122	What? What do you want from me? Who are you?
+160123	Stronger than I look, huh?
+160124	My goodness... I need to get my heartrate down...where's my ballgag when I need it...
+160125	Stop! Please just stop!
+160126	Mm, that was kinda hot...
+160127	Save your apology! I don't want it!
+160128	What? No! No way!
+160129	Do it like my mommy!
+160130	Fuck you, man! This is bullshit!
+160131	Ah... ahh...
+160132	You're a psycho!
+160133	Okay, no! I let everyone at work walk all over me and you know what? This. Isn't. work. So you better be ready!
+160134	You jerkoff!
+160135	Whoa, whoa! Whatever you got going on, don't take it out on me!
+160136	Please, I'm-I'm gonna throw up.
+160137	Hey! Rude!
+160138	Someone! Call 911! 911!
+160139	Whoa, a gun? Really?
+160140	Yeah and don't come back! Hmph!
+160141	Ah fuck! Oh my God! Oh my God, I'm shot! I'm shot!
+160142	I said I'm done!
+160143	Not again! C'mon! I gotta put up with enough shit at work!
+160144	Okay wait, please, I'm done!
+160145	Oh my God! Oh my fucking God!
+160146	Agh! That is reserved for my wife!
+160147	Fuck, oh fuck don't do this to me!
+160148	Ugh... holy crap...
+160149	Oh no, oh no, no, no...
+160150	Hey, hey... stop!
+160151	Fuck! First my job now this? God why?
+160152	It doesn't feel good... fuck it doesn't feel good.
+160153	Just-just leave me alone, alright?
+160154	Fucking... whatever! Fuck you!
+160155	No, I'm-I'm out of here, you understand me! Today! I stand up for myself!
+160156	Wait, please! Please don't kill me!
+160157	Oh no! Oh please God, no!
+160158	Hey! Leave me alone! Only my wife gets to do that!
+160159	Ugh... can't wait to tell Juliet about this...
+160160	Whoa hey, hey! Stop!
+160161	Tsk, you asshole!
+# --- nhom 0xc8774ee08fde1f50 ---
+160162	That's it. Stop the car!
+160163	What you doing? Hey watch yourself!
+160164	Enough! Quit it, lemme in!
+160165	In Spanish: Again? Good God.
+160166	Oy! What the fuck?
+160167	This not funny!
+160168	In Spanish: Watch out.
+160169	Why you doing this?
+160170	Oh God! She can't drive! I try to teach her, but she doesn't listen!
+160171	Lucia, no! Keep driving.
+160172	C'mon, baby.
+160173	What is this? Can you drive?
+160174	I mean it! Don't fuck with me!
+160175	Okay, what was I saying... yeah...
+160176	Cop, cop baby, cops.
+160177	Ahh! For real?
+160178	Pay attention! Stop with the phone!
+160179	Why you do this to me?
+160180	I don't feel like talking, like, at all. So let's just listen to something, okay?
+160181	In Spanish: Shit, what are you doing, Lucia?
+160182	You making me tired looking at you.
+160183	So... go on.
+160184	Lucita!
+160185	Drive better, we gonna die!
+160186	Ay, bendito. You trying to go back to Prison, Lucia.
+160187	What is this? Hey!
+160188	Um yeah, anyways...
+160189	What you saying?
+160190	Hello? This the wrong way, you hear me?
+160191	In Spanish: Oh Lord. You actin' crazy.
+160192	Okay, we walk from here.
+160193	Excuse me! Watch the car!
+160194	What is this driving? You crazy?
+160195	Whatever, I'mma pray for you.
+160196	Ay, Lucita.
+160197	Forget what you're doing? C'mon we gotta go!
+160198	Where you take us?
+160199	Stop honking! You giving me a headache with that!
+160200	You crazy! I still got payments on this!
+160201	You know, fuck this. I'm done!
+160202	You crazy, baby.
+160203	Where you going? I got a meeting, baby. Pick it up.
+160204	This is not how I taught you to drive!
+160205	In Spanish: Lucia, careful.
+160206	What you smoking now? Put that out!
+160207	I can't listen to this, something else.
+160208	Nah, I'm done with this.
+160209	Okay, okay. Now get to my house.
+160210	Please don't, please!
+160211	Cops? We never gonna get to this house!
+160212	In Spanish: What the fuck is this?
+160213	You crazy, watch it!
+160214	Hey! Stay in the lane!
+160215	Oh God! They dead?
+160216	Look where you going? C'mon!
+160217	How you get us stuck?
+160218	You trying to kill me? Don't drive so fast.
+160219	You don't have to do this, please!
+160220	Damn it, Lucia! Now we gonna be late.
+160221	Gah! What you doing?
+160222	Oh, Lucia...
+160223	Sorry, baby.
+160224	Now the cops on us, Lucia. You hear that?
+160225	What you doing? Stuff to do!
+160226	Now the police? Really, Lucia?
+160227	Whoa! Easy, baby.
+160228	Hey, pick it up, let's go!
+160229	Uh, what's up baby. What you need?
+160230	Watch where you going?
+160231	We close now.
+160232	Stop playing around. We got somewhere to be!
+160233	Get off me! You crazy?
+160234	Bien. Now to the house, Lucia!
+160235	Go away! I don't need any of this!
+160236	Move, baby.
+160237	Eyes on the road!
+160238	Go, go, go! They gonna hit me!
+160239	Ah! Shit, shit!
+160240	I'm not laughing. Stop it!
+160241	Ay! Back off her!
+160242	C'mon, baby, I got somewhere to be.
+160243	Whoa, baby! What's happening?
+160244	Shoot them! Shoot them!
+160245	Watch the driving!
+160246	You gonna total this thing!
+160247	Oh God! Ahh! What the fuck?
+160248	Oh my God! What you do that for?
+160249	Hey! Hey! You don't gotta do that!
+160250	Ay! They okay! Don't stop.
+160251	Get your ass of her right now!
+160252	We here.
+160253	Now, that made a dent.
+160254	Ah! No, no, no, no, no!
+160255	Ooh! It dead?
+160256	Move it a little, how am I supposed to get in like that.
+160257	Where was I? Yeah...
+160258	Oy! Okay!
+160259	In Spanish: Okay, what you want. What is it?
+160260	Hello Lucia? Why you abandoning me?
+160261	Again? You aiming for them?
+160262	Okay, fine! I wanna go!
+160263	Okay, okay. Now get me to my office.
+160264	¡Mierda! It hurts! It hurts! It hurts!
+160265	Now we gonna be late.
+160266	This could have been nice, okay? You messed up!
+160267	Ah no! ¡Dios Mio! Oh my God!
+160268	What? Baby what you doing?
+160269	Stop being crazy, Lucia. We don't have time for all that!
+160270	So where was I?
+160271	Ooh, I like this.
+160272	In Spanish: Oh shit. Why you doing this to me?
+160273	This not your car, Lucia!
+160274	In Spanish: Honey, really?
+160275	Come back right now!
+160276	We stuck?! No... how you do that?
+160277	Oh shit, c'mon we gotta go!
+160278	Lucia! Fucking... drive better!
+160279	Whoa? What?
+160280	Baby! What was that? Don't do that?
+160281	What you doing! Drive normal!
+160282	You tryin' to kill us, Lucita?
+160283	Hey! Why so fast?
+160284	Jesus, Lucia. Okay, now get me to my office.
+160285	Where you going? This the wrong way.
+160286	Lucia! You even trying to miss?
+160287	Ahh! Lucita!
+160288	Oh God! Keep going, don't stop.
+160289	In Spanish: Oh Lord.
+160290	In Spanish: Oh God, please, please, please God.
+160291	Ooh, watch the car Lucia.
+160292	Excuse me, you driving. What you doing?!
+160293	Right now? Mierda.
+160294	Lucita! That's not funny!
+160295	That's it! You need help!
+160296	Ay no turn that off. I got a headache.
+160297	You tryin' to get us killed? C'mon, drive good!
+160298	What? Hey! Hey!
+160299	Lucia, you the driver! Come back!
+160300	I don't want this.
+160301	Turn on the radio, baby.
+160302	What you doing? We got somewhere to be! I thought you were helping me?
+160303	Watch the car!
+160304	Come on, let's go, baby?
+160305	God! Saint Francis gonna be angry, eh?
+160306	Oh no... no, no, no.
+160307	Lucia, shh, come back here!
+160308	Fuck you, okay? Fuck you!
+# --- nhom 0x61e2e324a5460d05 ---
+160309	Listen, listen, I got a deal for you. Hear me out.
+160310	Yeah sure. I-I'll just wait here. Oww, ohh it hurts so bad...
+160311	C'mon! Don't make me do it myself!
+160312	Listen, listen, I ain't gonna give you no trouble. I wanna make you a deal.
+160313	~sl:0:3.3~Aw, fuck yeah! Woo!~tone~ [slow laugh] ~tone~
+160314	Mm, I can do better, lemme go again...
+160315	Argh! Oh okay... knuckle duster... yep, yep... I see ya... smart... oof...
+160316	Aw fuck, you gotta be kidding me...
+160317	Maybe he's still in here... he should probably fucking run, though!
+160318	Maybe she's still in here... she should probably fucking run, though!
+160319	Errr... err... Hey officer, officer this guy, he robbed me. Look, he beat me up!
+160320	Err yeah, yeah I figured that'd be the case...
+160321	Okay, okay, stop! Like a fucking cat...
+160322	~sl:0:4.41~~tone~ [groans] ~tone~Alright, look in the back room.~sl:0.6~There's a bunch of stuff in there.
+160323	Hey... you look familiar...
+160324	Shit I know you! You're that couple robbing everyone, that's you guys! This is so cool!
+160325	You cut me in... I'll get you into that safe full of cash in the back.
+160326	Well, that's gonna spice up the police report...
+160327	Oh my G- I just told you the code!
+160328	Whoa, whoa! I said punch me. Punch me!
+160329	Fuck you! I'm calling the cops for real!
+160330	Jesus, are you, y'know... okay?
+160331	So... you wanna do this?
+160332	Or... I take it all.
+160333	Okay, don't go too nuts, we still gotta do this thing...
+160334	It's through the door back there. Go on.
+160335	I'll take care of the alarm...
+160336	You gotta leave a mark, but-but wait, wait! Don't, y'know, like, maim me or nothing. Just a nice normal punch in the face.

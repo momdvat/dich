@@ -1,0 +1,269 @@
+# GTA6 VIET HOA | phan story_p0546 | 264 dong | id 173342-173605
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 264 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0546_ban_dich.tsv
+# --- nhom 0x097a68ecff7c4fd7 ---
+173342	Of the three of you, the dead guy's still the fuckin' smartest.
+173343	Hey! Hey! Do not touch my fucking bike!
+173344	Motherfucker! You're dead for that!
+173345	Fuck you, man, we got it, didn't we?
+173346	Hey, shut up! We got a civilian here!
+# --- nhom 0xde4b6c15aaf2b416 ---
+173347	~sl:0:3.94~just leave in the trunk of my car, the... the one parked behind the trailer.~sl:0.48~I'll sell it all and give you a cut.
+173348	The ones you used to hand out like candy.
+173349	~sl:0:3.96~At the store right over there. Me and Dr. B go way back, so,~sl:0:3.58~it's all gonna be super chill. Nothin' but business.~sl:0.2~You just be cool... and follow my lead.
+173350	~sl:0:3.62~You better fix this, man! Call your fuckin' boy!~sl:0.32~Or it's curtains for you... and the dog!
+173351	Dunk, you're good. You've helped me enough.
+173352	~sl:0:2.72~Now, I don't want anything to happen to him,~sl:0~but you got something we want, you understand?
+173353	Okay, okay. We're here now. Let's get this done.
+173354	The pills. Those are legit new boxes?
+173355	Yeah, yeah. Cool as a cucumber.
+173356	I don't think that's how spaceships work.
+173357	~sl:0:0.73~That way?~sl:1.79~Okay.
+173358	You do not wanna know who I got these from.
+173359	Okay. Back to the trailer, right?
+173360	Are you... shooting? Why?
+173361	~sl:0.45:3.25~Alright. Hey, uh, look, I-I'd invite you in,~sl:0~but my social battery is kinda dead. I need to recharge, y'know?
+173362	~sl:0:2.96~Fuck you! And fuck you!
+173363	I was about to come help, but you're killin' it out there!
+173364	Reverse! Reverse! Let's get the fuck out of here! Shit! Shit! Let's fucking go!
+173365	~sl:0:3.45~But tell you what... now, if you get your hands on any product...~sl:0.04~theirs, anybody's...
+173366	Passenger side. Now.
+173367	Stop fuckin' around and get him in the trunk!
+173368	No, not the dog! Please, I'm sorry, I'm sorry, I'm sorry! Please!
+173369	That's pretty braindead, Dunk.
+173370	Fuck you, lady! Deal's off!
+173371	~sl:0:1.06~Keep the window down.~sl:1.05~And shut the damn dog up.
+173372	Hey, what's goin' on, why is everyone so jumpy today? Y-you guys know me.
+173373	Nah, nah, this shit ain't right. These fuckers trying to pull something!
+173374	~sl:0:3.8~Oh, man, I can't wait to pop these babies open,~sl:0:3.53~take my fucking pants off, and shake my ass~sl:0~to some seriously funky shit.
+173375	~sl:0:0.48~What?~sl:0.62~Do you see a cop?
+173376	Guess I'll deal with them myself, Dunk! Fuckin' chicken shit!
+173377	~sl:0:4.3~He'll be in and out of there, so we gotta move! I'll do the talking, okay?~sl:0.23:4.35~You just kick back and let the Dunkmaster work his magic.
+173378	~sl:0:2.34~Yeah. Yeah, we're straight.
+173379	Exactly. 'Cause that's how the Dunkmaster handles shit.
+173380	~sl:0:0.7~Okay...~sl:1.8:1.53~Well, I don't know how long you've been using,~sl:0:2.2~but you seem way straighter than that idiot in the back,~sl:0~so listen to me, okay?
+173381	Okay, but no more detours, Dunk. I take you home and that's it.
+173382	~sl:0:0.93~Gimme that!~sl:0.76~The doctor's been called away.
+173383	Fucking classic.
+173384	Hell yeah, scary lady, let's roll the fuck out of here!
+173385	Of course they're fuckin' legit?
+173386	Get 'em out of here!
+173387	~sl:0:3.02~Victory, baby! Yeah!
+173388	I'm out.~n~~m~What?
+173389	Drive up to the office... slowly. I'm gonna walk with you.
+173390	Not fucking cool, Dr. Bill, you need to fix this shit!
+173391	~sl:0.68~Damn it... that was my chance.
+173392	Is he in there yet? 'Cause we gotta go!
+173393	Fuck is she lookin' at...
+173394	Yep, right behind that dumpster so we don't spook him.
+173395	What are you waiting for? A group hug?
+173396	~sl:0:2.76~I will, I am, I am! Just please...~sl:0.75:1.19~Don't hurt Peaches.~sl:0.35~What is your name, Mrs... Driver?
+173397	Yo, who are they?
+173398	Hey, hey, hey! There's no airbag back here, you know.
+173399	Can we go already?
+173400	What? ~rp~Weird. ~rp~Okay. ~rp~Try and call him. ~rp~Yeah, for sure.
+173401	I don't wanna stick around here, do you?
+173402	Okay, here we go. The guy dropped a pin.
+173403	Dr. Bill!
+173404	Get that fuckin' gate shut!
+173405	What's up? Did you change your mind?
+173406	~sl:0:1.91~Okay, here's the new plan...~sl:0.33~we give these guys Dr. Bill, and then they give us the pills.
+173407	Hey... hey, don't, don't leave me in here!
+173408	~sl:0:1.5~You're right about one thing though...~sl:0.23~I can't go back there. You know, I got too much to live for!
+173409	Ten minutes, max.
+173410	~sl:0:3.13~Okay, this is perfect. Hunker down for a minute.~sl:0.26~Watch, he'll be coming over soon.
+173411	~sl:0:3.19~Declan. Hi, it's... Bill.~sl:0.18~Hi, uh, yeah. Y-yeah, n-not... Not too bad...
+173412	Today, it's this. Tomorrow, you're giving hand jobs for a hit of rat poison.
+173413	A lot of fucking guys here, Bill.
+173414	Whatever you want, commandant.
+173415	Ah shit! I ain't lying, man! The Doc for the pills, that's what we agreed!
+173416	Dr. Bill.
+173417	You first. Where's the stuff?
+173418	Yo! Need some hands over here. Something's up with this bitch.
+173419	Things are just going my way.
+173420	Shit. Go back and get him!
+173421	Put him in the trunk.
+173422	They can still catch up to us! Don't stop yet!
+173423	Nothin' to see here, people. Just an old dude with a drinking problem.
+173424	~sl:0:1~But tell you what...~sl:0.17~now, if you get your hands on any product... theirs, anybody's...
+173425	Yeah, sure. “We.”
+173426	Atta girl. We got this shit!
+173427	Yeah, he's alive. Still breathing.
+173428	~sl:0:3.07~It's about to get weird in that trailer, baby.~sl:0.01:1.65~~tone~ [laughs] ~tone~~sl:0.23~We earned it, right?
+173429	That hard part's over, all we need to do now is collect.
+173430	Okay, place is just up here on the left.
+173431	Hey! Dr. Bill!
+173432	~sl:0:2.91~Oh, th-th-th-they're with me. It's all good.~sl:0:2.17~They're, um, yeah, it's no... it's nothing to,~sl:0:1.76~it's nothing to worry about, at all.
+173433	So, we're okay out there?
+173434	This is like gold dust, man.
+173435	Wh-wh... seriously? I-I-~rp~I just talked to him. Uh, h-~rp~how about Guy, ~rp~is Guy here?
+173436	No, we fucking don't, Dunk.
+173437	Come on, get us out of here!
+173438	~sl:0:0.5~Agh!
+173439	Nah, nah, the fuck is this chick doing?
+173440	Where's the doctor?
+173441	~sl:0:2.68~We gotta get the fuck out of here, man!~sl:0.03~Like "other-side-of-the-planet" out of here!
+173442	Dunk, it was already weird.
+173443	Yeah... Alright, doc.
+173444	~sl:0:3.08~Okay, this is perfect. Hunker down for a minute.~sl:0.23~Watch, he'll be coming over soon.
+173445	This shit is sick, man, what a day.
+173446	~sl:0:0.75~Cool.~sl:1.6~You know, you and me, we make a pretty good team.
+173447	Hurry! The gate's still open!
+173448	He-he-hello? Hello? Hello? Are you letting me out?
+173449	I can't! It's jammed or something!
+173450	Are you insane? These guys'll fuckin' kill us!
+173451	~sl:0:4.44~Ah, they probably forgot about me already, but you? Ohh...~sl:0.02:2.91~They're gonna remember you for a long time.~sl:0.08:4.3~Gangster girl! I'd keep those peepers open.
+173452	Who the fuck shot the doctor?
+173453	Works with the Kolt boys, but he owes me.
+173454	Nah... nah, nah I don't like this shit. Yo, light 'em up.
+173455	That doofus knocked himself out!
+173456	Aw, come on, pretty please, sister? I got an injury.
+173457	~sl:0:2.44~Ah, yeah. S-sorry about that.
+173458	We might have hit the jackpot, it's sealed!
+173459	Ah, who needs him? I could probably be a doctor if I tried a little.
+173460	Faster, come on, they're still on us!
+173461	~sl:0:2.38~Aah, aah, shooting! Shooting! They're shooting!~sl:0.01~They're shooting us! They're shooting us!
+173462	~sl:0:3.26~Me? I don't think so. I...~sl:0.87:2.71~I just got one of them faces.
+173463	Jackpot!
+173464	~sl:0:3.06~And who needs that fat, retired doctor anyway?~sl:0.26~We can just go straight to the source now, right?
+173465	How'd you even do that?
+173466	~sl:1.41~Whatever you say, gangster girl. Whatever you say.
+173467	Now just rest.
+173468	Barbara Kolt sends me a Christmas card, for Pete's sake.~tone~ [laughs] ~tone~
+173469	Why are you being weird?
+173470	Yeah, Dunk, that literally just happened.
+173471	I- I can call someone who can help you.
+173472	~sl:0:2.57~Dunk, if you go back in there, those Kolts will kill you,~sl:0.08~and you definitely won't have me to carry your ass.
+173473	~sl:0:3.55~Alright, everybody's here, the dog smells good.~sl:0.19~We're all just gonna stay cool and head over to...
+173474	Come on! I thought you wanted to do this fast!
+173475	Yeah. I said I'll think about it.
+173476	Don't know. Not exactly a rare sight around here, Dunk.
+173477	We gotta get out of here!
+173478	So, guess you need a new doctor, huh?
+173479	Dr. Bill, it's Dunk. How many scripts you write for me, man?
+173480	Lil' mama back!
+173481	Back up! Reverse! Get us out of here!
+173482	He's lying!
+173483	Sorry, Peaches!
+173484	Oh, shit. Hey, you wanna give a man a ride home?
+173485	So send your fucking location, or else...
+173486	~sl:0.44:4.46~Fuck... hey, you holdin'? Help a brother out?
+173487	Alright, there he goes, this is it. Come on.
+173488	~sl:0:2.31~You know, you really didn't have to go this far, man.~sl:0.21~I mean, come on... my dog?
+173489	What are you doing? You shot the fucking doctor!
+173490	~tone~[panicked] ~tone~Reverse! Reverse! Let's get the fuck out of here! Shit! Shit! Let's fucking go!
+173491	Is this guy expecting us?
+173492	And don't forget to Buck Me when you flip them. I know what they're worth!
+173493	Those boxes are sealed, right?
+173494	Holy shit. You remember when they shot Dr. Bill?
+173495	~sl:0:0.49~Sure.~sl:0.8~Listen, you gonna be able to handle this?
+173496	~sl:0:3.17~Lady, you got serious nuts comin' back here after that shit show.~sl:0.3~That, or you're a fucking junkie for real.
+173497	~sl:0:0.99~~tone~[sighs] ~tone~~sl:0~Okay, head to the docks.
+173498	It smells like piss back here, Dunk. It's gross.
+173499	The pills are working.
+173500	Half that stuff out on the street is poison right now.
+173501	Oh man, you gotta lose these fuckin' Kolts!
+173502	Okay, fuck this! This bitch is on one!
+173503	How soon?
+173504	and suddenly you're popping and dropping like it's oh-five, baby.
+173505	Where's the Doc? I don't see him.
+173506	Alright, take a right here. Go under the bridge.
+173507	~sl:0:3.97~Alright, I don't think I see his car... but he'll be here.~sl:0.29~All we gotta do is wait for him to swing by.
+173508	Please get in the car.
+173509	You're gonna get in the car with us.
+173510	Yo, I ain't afraid of you! Come on, you pill poppin' bitch!
+173511	Hey, let me out! I can't breathe!
+173512	Shut up, dog!
+173513	~sl:0.39:6.17~Yo! Shit... you freaked me out. I thought you was a cop or somethin'.
+173514	~sl:0:2.74~Yeah... I'm sorry it got fucked up.~sl:0.19:3.98~You know, I've been known to fuck things up sometimes, but~sl:0.17~that was really just fucked up.
+173515	I'm tryin'! It's stuck!
+173516	~tone~[euphoric groan] ~tone~
+173517	Ah, come on. No one's innocent. Your dog's done plenty of shit.
+173518	Hey, hey, look. That's his dog. Look casual. I'll sort this whole thing out.
+173519	~sl:0:2.27~Yes, of course you can drink on those...
+173520	Okay, okay, the car is nearby. I got him in the trunk.
+173521	~sl:0.46:2.71~'Course! I know how to deal with these guys.~sl:0.29~I killed it back there on the phone, didn't I?
+173522	~sl:0:2.75~No, no, no, shut up! I said, shut up!~sl:0.29~Listen, you got the good pills and we want 'em.
+173523	I gotta try 'em first, but, yeah.
+173524	~sl:0:0.9~Shh!
+173525	your luck has finally run out,
+173526	~sl:0:2.59~Don't sweat.~sl:0.14~We go way back, alright? He'll take care of us. No problem.
+173527	~sl:0.74:4.02~Nice try, Dr. Bill, but this isn't a spaceship.~sl:0.19~You got plenty of air in there.
+173528	No, still not a cop, Dunk.
+173529	Yo, I don't like how she's movin'!
+173530	Okay, come on, let's get goin' already!
+173531	~sl:0:2.55~The guy sent us a pin, so let's go there,~sl:0.02~make the trade, and this shit is done, baby.
+173532	~sl:0:3.92~just leave it in the trunk of my car... the, the one parked behind the trailer.~sl:0.45~I'll sell it all and give you a cut.
+173533	I don't do that anymore. No one does.
+173534	Whoa, whoa, whoa. What's, what's going on? Are we... are we in a shootout?
+173535	Sounds like you know what happened.
+173536	Dunk. Remember, I just called about the pills?
+173537	I'll call him right now and tell him to take care of you.~n~~m~No, no, no, no, no.
+173538	Junkie fucking idiot.
+173539	~sl:1.38:3.3~Some mild... side effects...~sl:1.25~Blindness...
+173540	Hardcore sucks.
+173541	Sorry, yeah, I was just coming to find y-
+173542	Are you gonna get him out of the trunk or not?
+173543	~sl:0:2.58~Dunk, if you go back in there, those Kolts will kill you,~sl:0.06~and you definitely won't have me to carry your ass.
+173544	Shut the damn dog up, man!
+173545	He still alive?
+173546	Why the fuck is that gate still open?
+173547	Come on! Chuck that fat sack of shit in the trunk.
+173548	Oh, you in pain, Dr. Bill? Why don't you take a pill for it, huh?
+173549	We gotta keep makin' moves here! Just throw him in the trunk.
+173550	~sl:0:3.72~Guys, guys, I thought... I thought...  I thought we were cool!~sl:0.06~Aren't... aren't... aren't we cool?
+173551	You fucking with me? That's what you came here for?
+173552	We'll get it as soon as we see the doctor.
+173553	I just need one.
+173554	'Ey, whoa, whoa...
+173555	~sl:0:4.4~Dude, that was crazy. I don't even know what happened!~sl:0.04:2.43~He just ran out there like, "ahh!"~sl:0:2.74~and then they just popped him, like, "boom"!
+173556	Hey, what the fuck you doing with that gun?
+173557	Get some sleep.
+173558	I am acting natural.
+173559	Guys, close that fuckin' gate!
+173560	~sl:1.55~Well, that plan kinda came together, right?
+173561	Y'know I'm thinking, Dunk,
+173562	This is not what I signed up for, Dunk.
+173563	Yeah, I know about the bowling alley.
+173564	~sl:0.71~No... no, no, no, wait... no, wait, let me out!
+173565	Fuck are you doing? 'Ey yo! We got some suspect shit over here!
+173566	I want boxes, sealed ones!
+173567	Is this for real?
+173568	from the planet!
+173569	I said I'd hook you up. When I say I'm gonna do something, I'm gonna do it.
+173570	~sl:0:2.19~Hey, who you think you are just walking in here?~sl:1.81~Hey guys, I think shit is poppin' off!
+173571	Are you crazy? You're gonna go in there alone?
+173572	Ah, fuck this!
+173573	Seriously? Can we just get one deal done tonight?
+173574	He's around, don't worry about it. Where are the pills, man?
+173575	Come on, guys. I got bad knees!
+173576	~sl:0:2.68~Uh, little help here? Come on.
+173577	Oh! Uh...
+173578	I-ignore him, h-he's a junkie.
+173579	Yeah, that's not how a spaceship works, idiot!
+173580	~sl:2.34~Shit. Act fucking natural.
+173581	~sl:0:2.76~Any minute! Like, soon-soon.~sl:0.14~Every day he goes in, buys his dog some shit, comes right out.
+173582	Whoa, you got 'em all! Crazy!
+173583	~sl:0:1.54~Huh, I hear that.~sl:0.29:4.55~I got dull pain, sharp pain, chronic pain, all the pain...~sl:0.35:3.13~These motherfuckers was lining up to prescribe me,~sl:0.11:1.96~till one day they wasn't.
+173584	~sl:0:0.96~Need help with that?
+173585	When you was running the clinic I was in and out, like, two times a day.
+173586	I know you got 'em. You're a dirty doc, come on.
+173587	Like... like...
+173588	Wait, don't I know you from somewhere?
+173589	Kill those junkie fuckers!
+173590	we should get the fuck outta here.
+173591	Pussy motherfuckers! You're not gettin' shit!
+173592	~sl:1.19~That is a generous summary of what went down.
+173593	Shh, just trust me, he'll be here.
+173594	Fuckin' morons!
+173595	Hey! I know you got 'em!
+173596	Where are you, Mr. "It'll Only Take Ten Fucking Minutes"?
+173597	Huh, okay. I'll think about it.
+173598	~sl:0.69~I can't believe I'm doing this.
+173599	~sl:0:1.41~Uh-huh, right.
+173600	So where are we meeting this guy? Mister, uh, 'Bill with the Pill'.
+173601	Just because it's simple doesn't mean it's not dumb.
+173602	You asked to go to the source, I'm taking you to the source.
+173603	She's pedigree.
+173604	No I... never mind.
+173605	Alright, alright, alright, alright.

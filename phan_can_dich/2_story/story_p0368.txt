@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan story_p0368 | 350 dong | id 119022-119371
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0368_ban_dich.tsv
+# --- nhom 0xc04a3e0e2987f452 ---
+119022	Lu, no flashing lights. Just blacked out SUVs.
+119023	No, get out!
+119024	~sl:0:2.03~Yes, uh, sorry. Um...~sl:0.56~Could you ask one of the other nurses? Sorry.
+119025	Don't... fuckin' move.
+119026	One of 'em is still around.
+119027	That got their attention!
+119028	 What the hell is in that bag?
+119029	Didn't I tell you to stay up there and wait for me?
+119030	Got him, keep going.
+119031	~sl:0:0.9~Shit.~sl:0.37~Jay? There's a train coming this way!
+119032	~t~Unknown Language: That's them! Get them!
+119033	Give me the gun. And keep your head down!
+119034	Jay! Shoot!
+119035	I'm doing you favor. Don't ask me why.
+119036	Where do the fuckin' ambulances come in?
+119037	~t~Unknown Language: Oh, shit.
+119038	The bag... and the, uh...
+119039	~sl:0:0.8~Huh?~sl:0.24~Everybody down!
+119040	Hi, I'm looking for somebody in one of the rooms here?
+119041	Ah, fuck... Lu!
+119042	I don't know if my dick works...
+119043	~t~Unknown Language: Fuck you! This fucking door, man.
+119044	~sl:0:0.7~Come on.
+119045	~sl:0:1.25~C'mon, push!~sl:0.5~Push faster.
+119046	~sl:0:0.82~Come on...
+119047	Shit! What else you got, Lu?
+119048	Aim at the lights.
+119049	Psst... over here!
+119050	Shit, Jay!
+119051	That'll stop 'em.
+119052	~sl:0.02:0.7~Jay.~sl:1.02:1.02~Babe, wake up.
+119053	Why? What's going on?
+119054	We have an active shooter in the building! Clear the area!
+119055	Unknown Language: Motherfucker!
+119056	Shit. Get off.
+119057	Only way is up.
+119058	Oh, uh... have you been seen to already?
+119059	~t~Unknown Language: Die, fucker!
+119060	~t~Unknown Language: They got the fucking bag, I see it!
+119061	Watch out, through the door!
+119062	Oh, fuck, uh...
+119063	There's guys coming out!
+119064	Argh, shit! Lu?
+119065	Do you have a medical wristband?
+119066	~t~Unknown Language: There!
+119067	Not this shit...
+119068	Come this way, bitch! Huh?
+119069	Oh, shit! It's her!
+119070	Alright, I'm gonna try to find us a ride.
+119071	~tone~ [groans] ~tone~What the fuck was that?
+119072	~sl:0:3.1~Goddammit, you're not getting any fuckin' lighter!
+119073	Alright, we gotta get out of here.
+119074	This the ER? There's gotta be a way out.
+119075	Gonna try through here.
+119076	Don't tempt me!
+119077	Hey, hey! Move out the way!
+119078	Come on.~n~~m~Do not do that again.
+119079	Fucking cops.
+119080	Shoot this guy!
+119081	Don't die on me now. You hear?
+119082	Miss? If you don't leave, I'm going to have to call security.
+119083	Fuck this guy!
+119084	Put it in! Put it in!
+119085	Ugh... Lu?
+119086	Babe, wake up.
+119087	Jason, you here?
+119088	I don't, you know?~n~~m~Yeah?
+119089	Not morphine.
+119090	Hey, Jay?
+119091	Can I get security over here, please?
+119092	~t~Unknown Language: There, look on the floor!
+119093	Ma'am, if you don't leave I'm going to have to call security.
+119094	~t~Unknown Language: Hold up.
+119095	Guys don't know what the fuck to do!
+119096	No, Jay! Get up!
+119097	~sl:3.59:1.08~Urgh...
+119098	Alright... come on.
+119099	Oh, we're in the ER? Gotta be a way out from here.
+119100	Miss?
+119101	Go up to the second floor and ask.
+119102	~tone~ [soft panting] ~tone~
+119103	Can't make any promises.
+119104	~sl:1.61~Please, no! Please, don't shoot!
+119105	~sl:1.02~Not ready to walk just yet.
+119106	C'mon, Lu, I'm freaking out here.
+119107	Move, move! Get out of our way!
+119108	Alright, this way.
+119109	Lu, on your right!
+119110	I'll, um, I'll call you if I need you, okay?
+119111	Train's headed towards us! Hold on!
+119112	Fuck, how many?
+119113	Ooh, pressure's really getting to me, I'm starving.
+119114	~t~Unknown Language: What, just two kids, that it?
+119115	Look who it is... where do you think you're going?
+119116	I need you to get it together.
+119117	Think you got away?
+119118	I don't know... if...
+119119	~t~Unknown Language: Don't let them run out of here!
+119120	Excuse me, ma'am?
+119121	But, um, look, shit's fucked up. I- I mean...
+119122	Look what I found!
+119123	~t~Unknown Language: I got him. He's over here! He's alone.
+119124	The second floor ma'am.
+119125	Not a patient. Just visiting. Name's... John Doe?
+119126	~sl:0:0.9~Push!
+119127	Eh, I got itchy feet.
+119128	~sl:0:1.12~Oh, I don't know!~sl:0.08~Tell 'em to hold still, so I can count.
+119129	Shit... I'm gonna try to beat this train. Hold on!
+119130	Hey, Cal, it's me.
+119131	Would you talk to me?
+119132	This thing working?
+119133	Get out the way, coming through!
+119134	Not Mattia and Kat, but the people they work for.
+119135	~sl:0:1.78~Officer report. Check in.~sl:0.42~Do you copy? Hey, hey! Check in.
+119136	Baby! Wake up.~n~~m~Shit.
+119137	Oh... shit, uh...
+119138	You can't be back here.
+119139	Quicker if you take the stairs.
+119140	We're gonna get through this, okay?
+119141	Yeah, just a second.
+119142	Or- or maybe try the front desk?
+119143	~sl:0:0.88~~tone~ [sighs] ~tone~~sl:0.13:2.23~Listen, just be very quiet about it, alright?~sl:0.4~He's not supposed to have "visitors." Room 203.
+119144	Guy on your right!
+119145	We are under fire!
+119146	~sl:0:2.01~Back off! Back the fuck off!~sl:2.19:1.29~Oh, shit...~sl:1.26~Stay the fuck away!
+119147	Lucia, hey. They're saying Jason just got out of surgery, so I, uh-
+119148	Ugh... I'm trying.
+119149	Security! I need somebody in here!
+119150	~t~Unknown Language: We're here. What's he look like again?
+119151	And I think you're gonna need this, too.
+119152	The door! They're coming!
+119153	They're here already. Guess they weren't bluffing.
+119154	~sl:1.14~Shit!,
+119155	Hey! You still awake back there?
+119156	Give me the fucking bag!
+119157	Just take the stairs, honey.
+119158	Got two on my front, Lu!
+119159	~t~Unknown Language: Hey, they're right here.
+119160	Help us get the fuck out of here!
+119161	God... where the hell are the cops?
+119162	Hope your, er... "someone" is okay.
+119163	No, I'm uh... I'm looking for somebody.
+119164	I just-~tone~ [grunts]~tone~ I just need to rest up.
+119165	Hey, thanks for visiting, Lu.
+119166	What the hell were you doing?
+119167	~sl:1.23~Fuck you!
+119168	That's fuckin' her!
+119169	You got this, Jay!
+119170	Oh. Um, yeah. Just follow the pink line through the doors.
+119171	The other way is the "I-can't-feel-my-dick" department.
+119172	Fuck, the cafeteria.
+119173	~t~Unknown Language: I'm in!
+119174	Oh, shit... Gimme the gun!
+119175	Just hold tight a sec!
+119176	Guy's coming our way!
+119177	You're fine. Hold this.
+119178	One of the other nurses should be able to help?
+119179	Hi, I was told I could visit?
+119180	~sl:0:1.27~Pull, I'll cover.
+119181	Alright, where's his room?
+119182	They're ramming us off the road!
+119183	Come, come, they're over here!
+119184	Shit, Lu? Where we going?
+119185	I'm going to ask you to leave.
+119186	Hey... hey, Lu?
+119187	You knew they were coming?
+119188	~t~Unknown Language: Come on. We'll knock on every door if we have to.
+119189	Don't these guys take a fucking day off?
+119190	Jason? C'mon! I need you to try!
+119191	~t~Unknown Language: Look, he's got a gun!
+119192	Just rocking the bloodstains, huh?
+119193	Seems fine to me.
+119194	~sl:0:3.41~Hi, um, I'm visiting someone. He just came in.~sl:0.61~Uh... John Doe?
+119195	Hon, you ok?
+119196	I'll come and find you.
+119197	I got two guys in front!
+119198	~tone~ [wincing] ~tone~
+119199	You'll mess with a guy in a wheelchair?
+119200	C'mon, do something!
+119201	You got this guy?
+119202	Yeah. Got it. Ugh, this is fucked.
+119203	More cops just showed up.
+119204	How do you know?
+119205	Don't fucking get up.
+119206	~sl:0:1.91~Don't... don't stop.
+119207	~sl:0:4.14~Oh, I see... Look, just be very quiet about it, okay?~sl:0.22~These aren't visiting hours. Room 203.
+119208	I-I'm sorry. I'm just busy with another patient.
+119209	Just watch our tail, okay?
+119210	It's up on the second floor. I'm, I only left for like a minute, you-
+119211	Wha- what the hell?
+119212	Over this way, I got them!
+119213	Yeah? And I just loved getting bodyslammed.
+119214	Can't go in that way, Lu.
+119215	Just head straight up. You'll find it.
+119216	Nobody's gonna try anything in a fuckin' hospital, you know?
+119217	Get out the way or stay down, people!
+119218	~sl:2.24:1.69~Don't stop for nothing.
+119219	Gonna need you with me just a little longer.
+119220	~sl:1.9:1.14~Okay.
+119221	~sl:0.94:1.81~Jay, take him out!
+119222	I think you ripped me open again.
+119223	You're not helping, Jay!
+119224	There! You got him?
+119225	You can have the bag.
+119226	Yeah, I think we're good.
+119227	I don't think I'm gonna be able to drive.
+119228	Suspect's here. No sign of Dillard.
+119229	Alright I'll be, like, two minutes. Sit tight.
+119230	Hey, Jay... you hit again?
+119231	Can I get a hand over here?
+119232	Coming through that door, Jay.
+119233	~sl:0.85~C'mon!
+119234	Is he okay?
+119235	Shh...
+119236	Not getting away that easy!
+119237	~tone~ [groggily] ~tone~Lu, is that you?
+119238	My heart might explode.
+119239	I, for one, am in need of a foot spa.
+119240	A lot of cops, Lu. We gotta go faster!
+119241	This the bag?~n~~m~Yeah.
+119242	~sl:0.96~Just shut up and shoot.
+119243	Fuck yeah, Lu! Keep going!
+119244	~t~Unknown Language: It's them! It's them!
+119245	Guess these guys brought friends. We're not clear yet.
+119246	Lucia, over here.
+119247	I actually expected you to fly us out. Air ambulance.
+# --- nhom 0x9c67e5ff22cb48d4 ---
+119248	Ohh dear.
+119249	Find peace my friend!
+119250	I return it! Now!
+119251	Oh God... Oh God!
+119252	Godfrey! Godfrey, if you can hear me!
+# --- nhom 0x010582b1483f5ca2 ---
+119253	Hey! Not freakin' cool!
+119254	Hey! What that- That really hurt!
+119255	Please! I'm not trying to die, man!
+119256	Yeah, yeah, sure. Whatever.
+119257	Ugh, fuck you after all...
+119258	Shoot. Sorry.
+119259	Why?! Why do all this?
+119260	Just tryin' to get through... get home.
+119261	What the heck do you want from me, man?
+119262	Oh, jeez... What now?
+119263	Tsk, screw you!
+119264	This is- This is not cool!
+119265	Hey! Come on!
+119266	What the heckers?
+119267	So, uh... what's up?
+119268	You will get through this... you will get through this...
+119269	Whoa! Whoa, whoa, whoa, whoa!
+119270	Don't end me, bro! Freakin' pretty please with a cherry on top!
+119271	I can't anymore! Freakin' forget this! I'm done letting you mess with me!
+119272	Hey, hey, 'ey, 'ey, 'ey! T-t-t-take it easy!
+119273	Oh shoot... oh shoot, oh shoot, oh shoot, oh shoot, oh shoot, oh shoot...
+119274	Uh... what's goin' on?
+119275	Not cool! Not cool!
+119276	Wait the- The heck?
+119277	Everything still... ya know, cool?
+119278	Ah, what the heck?
+119279	Whoa, whoa, whoa! What the heck?
+119280	Uh... we good?
+119281	Pfft. Freakin' jerkhead.
+119282	You could've broke my hands!
+119283	Oh, shoot, shoot, shoot, shoot, shoot.
+119284	Oh shoot.
+119285	Don't! D-don't, c'mon, man! I-I'm not trying to go out like this! I would definitely prefer old age!
+119286	The ass hairs are a little tight on that one.
+119287	Oh crap!
+119288	Oh God! Oh God, man!
+119289	Whoa, whoa, whoa, what? I... I thought we were cool?
+119290	Ah! Ah! I'm hit! I'm hit! I'm hit...
+119291	Man... that was lowkey scary...
+119292	No freaking way!
+119293	Are you shartin' me, bro?
+119294	You know what? Whatever...
+119295	Oh man... oh man, oh man...
+119296	Tsk... dang it!
+119297	Freakin' stop!
+119298	Okay... can you just leave me alone? That'd be cool.
+119299	Mm... not cool...
+119300	Hey, hey, hey, hey, hey! Hey! What're you- What're you doing?
+119301	My... oh my drums...
+119302	Whoa! Hey, hey! M-maybe stop!
+119303	Oh, man! This is not cool! Don't do me like this!
+119304	Whoa... what's that about?
+119305	Ah shoot!
+119306	Whatever. I don't even care.
+119307	Some people walk to the beat of their own drum.
+119308	Man... I wish... I just wish I never... I never came here...
+119309	You're like all in my orbit...
+119310	Whoa... hoho!
+119311	Whoa... my fault.
+119312	You're a jerk!
+119313	Please, please, please, please, please, please! I-I-I'm just a drummer! I'm just a drummer!
+119314	Man, this whole thing has everyone strung out...
+119315	Okay, you-you know what would be dope? If you just left us alone...
+119316	Hey! Okay, okay!
+119317	Whoa... hoho... haha.
+119318	It's fine, it's fine. We've been through a lot.
+119319	Help! Help, man down! Man down!
+119320	Whoa... that is too much...
+# --- nhom 0x12526bb0c9df0588 ---
+119321	Next time won't be so nice!
+119322	Hey! You can't be here!
+119323	For real? You want this?
+119324	Aw, damn.
+119325	Yup, sure.
+119326	Hey, you need to leave!
+119327	Hey, what's wrong with you?
+119328	Again, for real?
+119329	Goddamn it, this shit now?
+119330	Nope, none of that...
+119331	Grow the hell up.
+119332	Ah, nope.
+119333	We really doing this again?
+119334	Huh, what was that?
+119335	Hey! What was that?
+119336	Oh shit, shit!
+119337	I don't care what you got to say!
+119338	Hey! What's goin' on?
+119339	Hey, hey, hey, whoa, whoa, whoa!
+119340	Nah, not interested.
+119341	Hey! Get outta here.
+119342	I know you heard me!
+119343	Don't try me...
+119344	Hey, I see you following me...
+119345	Hey! We gotta go!
+119346	No! Fuck you!
+119347	Man, don't talk to me!
+119348	Uh-huh, yeah...
+119349	Man, just... leave me alone, man!
+119350	Back it up.
+119351	You're insane!
+119352	Get out! Now! Go!
+119353	You need to leave me alone.
+119354	I don't like being followed!
+119355	Hey, don't ignore me!
+119356	No, no way!
+119357	Don't shoot!
+119358	Hey come on, man, don't do this...
+119359	Okay, thanks...
+119360	'Ey, the hell?
+119361	Yeah! Smart!
+119362	Yeah, we're done here.
+119363	Ah... Oh God, fuck... Fuck please, fuck...
+119364	You know what? Your bitch ass ain't even worth it.
+119365	The hell is wrong with you?
+119366	Oh yeah? What else you got to say?
+119367	Oh shit... so fucked.
+119368	Yeah, fine, whatever...
+119369	C'mon, you don't have to do this...
+119370	I'm not playing with you!
+119371	A'ight, back to it...

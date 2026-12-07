@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0371 | 350 dong | id 325435-325784
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0371_ban_dich.tsv
+# --- nhom 0x1a3e4cf08e2521a9 ---
+325435	Drop it! Come on! Drop it!
+325436	I dare you to act stupid. I got the stun gun ready.
+325437	Hold her! Don't let her get loose!
+325438	You fuckin' need something? Why you following me...
+325439	Over there! They're headed that way!
+325440	Hey! Stop there! We gotta talk again!
+325441	You need to stop that vehicle!
+325442	Stop! Fuck! Please!
+325443	I'm shooting at the tires!
+325444	Save that shit for your lawyer...
+325445	I think I saw something!
+325446	Dispatch, it's them, I'll approach.
+325447	Weapon! They pulled a weapon!
+325448	Everyone calm down!
+325449	Hey, come on, hey!
+325450	Shit, I lost them in there!
+325451	I can't see them, be careful.
+325452	Shit, dispatch! I see a furry's vehicle! Requesting immediate support!
+325453	Do what we say and drop the gun, asshole!
+325454	I'mma try to take the tires out.
+325455	Sir, keep it moving.
+325456	Stop or you're getting shot!
+325457	Jesus, dispatch, I think I have a furry here!
+325458	Hey, drop it! Drop that shit now!
+325459	Okay I'm done here, don't call us when you getting robbed!
+325460	You need to stop immediately.
+325461	Get those hands! Hold 'em!
+325462	They got on a motorcycle!
+325463	Police, drop that fucking gun!
+325464	Okay! Hands up! Come on! Neither one of us wanna keep doing this!
+325465	Excuse me, you can't be here!
+325466	Fuck! They lost me!
+325467	Hey, sir, you know what happened here?
+325468	Okay now I gotta take you in. You wanna act like a suspect then I can treat you like one.
+325469	Police, drop the gun!
+325470	What are you doing? I don't need more problems.
+325471	231, remind me of the vehicle? I think I see it.
+325472	Weapon on the fucking ground!
+325473	Fuck, are y'all okay?
+325474	Do it! Put it on the ground!
+325475	You see that fucking gun, right?
+325476	They took off on foot!
+325477	What's going on here? Why you carryin' people?
+325478	Hey, you need to go!
+325479	Fuck! Hey! Police! You're all fucking suspects!
+325480	One sec... Did you not see me talking?
+325481	I'm going to kill you!
+325482	Is everyone okay?
+325483	Alright, enough, get out!
+325484	Move along please.
+325485	You know how much bullshit I gotta go through to get a new one? I should arrest you for this!
+325486	Dispatch, all good here, it was nothing.
+325487	Hold on, hold on, I swear I seen something.
+325488	Keep still! Stay right there!
+325489	You gotta move this vehicle! Now!
+325490	Fucking asshole! They started running! They're on foot!
+325491	Stop now! Get back!
+325492	They're shooting! Shots fired!
+325493	Hold up a sec, I still think that's them!
+325494	Clear! I'm clear!
+325495	Hey, stop, we're working here.
+325496	Seriously? Hey, can you please put that away?
+325497	C'mon, y'all, push in.
+325498	231, I really need backup! Come on!
+325499	I will shock the shit outta you and not blink!
+325500	231, false alarm. Never mind.
+325501	I lost visual.
+325502	Okay, back to the bullshit.
+# --- nhom 0x3e296f41cff844a4 ---
+325503	No, no, no. Your actions have consequences...
+325504	Oh yeah, obviously.
+325505	Police! Got you, fucker!
+325506	Put it away. I won't be intimidated.
+325507	We're on it, dispatch.
+325508	Back away from her!
+325509	Step away from that body now!
+325510	Seriously, leave now!
+325511	Come out with your fucking hands up!
+325512	Drop it now!
+325513	Gonna shoot their tires!
+325514	Fuck you, idiot!
+325515	Someone gotta have visual?
+325516	Off-limits! Get out of there!
+325517	Freeze! Stop running!
+325518	No, no, no! Not again!
+325519	Hiding from something?
+325520	Dispatch! Where the fuck is backup?
+325521	Yeah, dispatch, 279 seeing the suspect too...
+325522	Come on, speed it up.
+325523	I'm gonna let you go this time...
+325524	279! I'm pinned down! Fuck!
+325525	I'm not done until I have this fucker's throat under my boot!
+325526	Alright, you're good this time...
+325527	Confirmed! I have a furry! Send backup now! We gotta euthanize it!
+325528	It's a fucking furry vehicle, dispatch! Need backup! As many as you got!
+325529	Don't resist it!
+325530	Wait, no, it is our suspect. Almost sure of it.
+325531	Who the fuck? Stay out of this!
+325532	279, lost visual, moving to search!
+325533	Anything in here I should know about? Just tell me now so I'm less angry later.
+325534	Go. Don't piss us off.
+325535	I wish I had enough stun guns for every civilian.
+325536	Dispatch, I lost them. But I will find them!
+325537	Okay, I'm not scared, I just... I have more dangerous criminals to deal with.
+325538	Shut the fuck up before I punch those teeth out!
+325539	They're in the car now!
+325540	Put it down now, fucker!
+325541	You're fucking asking for it, aren't you?
+325542	Hey, you got anything you wanna tell me?
+325543	Keep going. See what happens to your pretty little face...
+325544	Cancel that, dispatch, it ain't a match.
+325545	You wanna get cuffed?
+325546	Hope you had fun, 'cause you'll never be driving again.
+325547	Moving in, stay sharp!
+325548	Dispatch! 279! I'm being shot at by... I don't know!
+325549	I hate civilians...
+325550	748, found the furry!
+325551	I'm a cop you know!
+325552	Hey. Let's head down to the station. Got a couple questions for you...
+325553	Eh. A little angry today, won't lie...
+325554	It's him! I'm going in!
+325555	I ain't intimidated. I just got more important shit to deal with.
+325556	Alright, all done.
+325557	Fuck! They're too fucking fast! Fucking meth head or something!
+325558	I'm writing you a ticket.
+325559	Everyone calm down or I will calm you down!
+325560	Hey! Found you!
+325561	We got another psycho!
+325562	Stop! You need me to crack your skull?
+325563	Very funny... I'll remember that...
+325564	Come out! Hands up! Move slowly! Screw it up and you will be shot!
+325565	Ugh, you're fucking pathetic...
+325566	279 needing backup right now!
+325567	Leave! Keep moving!
+325568	Oh fuck! Right here!
+325569	I got eyes on the suspect!
+325570	I asked you a simple question.
+325571	You're nothing! You're shit!
+325572	Give it up! You're done, fuckhead! Hands up or I start shooting!
+325573	Dispatch, 279, bringing in a real moron.
+325574	Good, good, just like that...
+325575	What? Say something!
+325576	Freeze, dumbass! Thought that was you!
+325577	You blind? Can you not see my uniform?
+325578	Get that gun out of my face now!
+325579	Uh huh, don't make me smash your teeth in...
+325580	Suspect is on a motorcycle!
+325581	I'll stomp your fucking throat!
+325582	Bitch is behind cover!
+325583	I'm stuck, I'm pinned down!
+325584	Don't! I surrender! I deserve to live!
+325585	Asshole's in cover!
+325586	Get out of here, pussy!
+325587	Everyone needs to back up!
+325588	Hold on, dispatch, I don't like the way they look...
+325589	Don't move or I will fuck you up...
+325590	That's a goddamn felony, you moron!
+325591	Oh shit! Suspect is violent and at large!
+325592	Hey! We doing this again, huh?
+325593	Shut the fuck up. You'll get what's coming...
+325594	Hit 'em if you need to!
+325595	What's up with them? What did you do?
+325596	Fuck. Fuck! Dispatch, they're fucking gone.
+325597	Dispatch! Suspect fleeing on foot!
+325598	Put the gun away. Don't try to scare me.
+325599	Oh, you are fucked now! I'll put you in a coma for that!
+325600	You have five seconds then we're coming in!
+325601	Fuck! Suspect's on the fucking train!
+325602	Let me guess, you need help?
+325603	Don't be getting into no fights you can't finish...
+325604	Stop filming and delete that before I beat your ass for obstructing police business.
+325605	Alright there?
+325606	Last guy who talked to me like that experienced some severe head trauma. We'll just start with cuffs for you...
+325607	You got a problem? Call 911.
+325608	They just got on a goddamn boat!
+325609	What did you say? Say it again!
+325610	They've gone in there!
+325611	Everyone move up!
+325612	Come back here, dickhead!
+325613	There's the fucking fur-vert!
+325614	They're right above us!
+325615	All of you! Out now! I'm not fucking asking again!
+325616	Shut the fuck up! It's way too late for that.
+325617	Please don't kill me! I was just doing my job!
+325618	No, not today, please no!
+325619	Hold on, slow down. We ain't done here yet.
+325620	Those our guys, confirmed! Going for arrest!
+325621	Hey, no, drop it!
+325622	You in the wrong spot. Go back to where you came from.
+325623	Dispatch, I might have our perp... Stand by...
+325624	Keeping out of trouble?
+325625	Leave! Or I'll fuck you up!
+325626	That's them! Send backup right now!
+325627	Oh no, we're finishing this now. We're about to have some real fun...
+325628	Hey! Dispatch, they're running!
+325629	Goddamn it! Dispatch, they're gone! Fuck! I wanted that one...
+325630	Ma'am, you wanna explain why we got a call here?
+325631	Fuck! Officer down, officer down!
+325632	Stop! I have a clear shot at your ass!
+325633	There's nowhere to go! You're done!
+325634	Let's see if I get to take you in.
+325635	Ma'am, I need you to leave.
+325636	Oh! Suspect just ditched their vehicle!
+325637	Definitely our suspect. Moving in!
+325638	Fuck off before I electrocute the shit out of you!
+325639	You're starting to piss me off.
+325640	Confirmed! Going for her!
+325641	Fuck! I can't reach them!
+325642	Last fucking chance to put the weapon down!
+325643	Move! Do not block the police! It's illegal!
+325644	I wanna smash your head so bad, but I got real shit to deal with.
+325645	They really think we give a shit!
+325646	Don't try shit, you hear me? I'll put you down just like that...
+325647	Dispatch, got a couple goons I can't wait for you to see.
+325648	Move before I throw you in the back!
+325649	Actually dispatch, forget it. It's nothing...
+325650	Fine! You're under arrest!
+325651	Looking pretty fucking suspicious with that mask on.
+325652	Fuck this! Fuck it! Hey, dispatch? I'm fucking done!
+325653	You really want me to fuck up your life, don't you?
+325654	I have a visual on all of them!
+325655	You are about to get shocked!
+325656	This is stupid! Pull over now!
+325657	I'd love to beat you senseless... But I've already hit my quota for today.
+325658	Careful, they're armed!
+325659	You really want that excessive force, don't you?
+325660	Over there! I saw them!
+325661	Crazy we let dumbasses like that just walk around.
+325662	Cut the engine off!
+325663	Don't you fucking dare! Little fuck like you can't kill me!
+325664	Do not move. This could get violent very easily...
+325665	Again! Shock them in the skull!
+325666	Pull over now, fucker!
+325667	Remember, I'm always watching...
+325668	I will lock you up. You sure you wanna do this?
+325669	Don't! You want me to take you in?
+325670	Wait, I hear something...
+325671	Hey! I saw that!
+325672	Yeah, you got something to say about it?
+325673	Watch out, they've got a shocker!
+325674	You got five fucking seconds before I cuff you! And I ain't gonna be gentle!
+325675	If you move I will shoot!
+325676	Huh. Under. Guess you're just a shitty driver.
+325677	Stop! Back up!
+325678	Slow down! Slow down! Slow down!
+325679	Trust me, you're really gonna want to comply.
+325680	Oh please, please start some shit. I'm so pent up...
+325681	Come out! If we come in there it's gonna be real fucking bad for you!
+325682	Keep still!
+325683	Good. Put your leg back down.
+325684	Put that phone away before I smash it.
+325685	Okay genius, let's see if you can walk in a straight line, one foot in front of the other, and then turn around and do the same coming back towards me. Shake your ass a little too.
+325686	What did I say? Shut the fuck up!
+325687	You do not want to fuck around with me! Move along!
+325688	Okay. Raise one leg and keep your hands by your side.
+325689	Better not have any contraband on you...
+325690	Next time...
+325691	How? I lost all of them!
+325692	Suspect swapped their car! Dumbass probably thought we wouldn't notice!
+325693	It's them, confirmed! Here we go!
+325694	Let's go! We need this whole area clear!
+325695	Fine. Go. You're so fucking lucky I'm letting you leave with all your teeth.
+325696	Where are they? Where could they even have gone?
+325697	Hey, dispatch, 279 looking at a potential disturbance. Stand by...
+325698	Goddamn it! Dispatch, I lost 'em. I'll find 'em.
+325699	Step off the fucking scooter right now!
+325700	The fuck are you, you fucking animal?
+325701	Oh, you got more to say?
+325702	Unless you're being murdered, we ain't got the time.
+325703	Sir, move along.
+325704	Paws up, freak! I will put you down!
+325705	Hey! Get in on this!
+325706	Calm down. You should have nothing to worry about, right? Right?
+325707	I'm done with this bullshit!
+325708	Okay, now don't fucking move!
+325709	Y'all see anything suspicious? And don't bullshit me.
+325710	You! Out of here!
+325711	Suspect is getting in a vehicle!
+325712	You better keep that thing holstered...
+325713	Huh? That was suspicious...
+325714	Police! Hands up, you fuck!
+325715	Dispatch, looking at a wanted vehicle I think...
+325716	Hold on to her real tight!
+325717	Y'all behaving?
+325718	Any problems?
+325719	What? You wanna hit me? Do it! I want you to!
+325720	Police! You're all going down!
+325721	That's the vehicle! Taking 'em down, dispatch.
+325722	Stand by, I might have something!
+325723	Sir, what's going on here?
+325724	Everyone clear the area!
+325725	Stay calm. I'm taking you in...
+325726	Drop the gun, or I will take action!
+325727	Empty-headed freak!
+325728	I'll remember this. Move along. See you around.
+325729	Jesus! You're going away for a long time!
+325730	You do not ignore an officer!
+325731	Why are you on my six? That's aggressive behavior!
+325732	Keep this up. I need to let some aggression out.
+325733	Hands where we can see them!
+325734	Don't be a problem. Move along.
+325735	Back up your vehicle!
+325736	Show me those paws or I will drop you!
+325737	Dispatch! I think I'm looking at our suspect right now...
+325738	I don't believe a single word that just came out of your mouth.
+325739	Hey! Hey! Stop! Stop!
+325740	Jesus, officer hit!
+325741	Keep all your eyes peeled!
+325742	Don't make me repeat myself! Go!
+325743	Do not fuck with an officer!
+325744	Shit! I lost visual!
+325745	Not for nothing, but this brings me a lot of joy.
+325746	Very impressive.
+325747	Hey! Suspect's running!
+325748	Show me your blowing skills.
+325749	I think I see something!
+325750	Next time, you won't be leaving conscious.
+325751	Don't know, don't care, don't ask again.
+325752	Dispatch, think I just saw one of those fucking furries.
+325753	Dispatch, 279, I might have eyes on a suspect...
+325754	Bastard's using cover!
+325755	Dispatch! 279! Some asshole just stole my car!
+325756	Enough! Get out!
+325757	Stay out of trouble!
+325758	What did I say last time? Come here, show me your hands.
+325759	I need backup now! I'm dying out here!
+325760	Police! Drop it!
+325761	Okay... Go before anything else happens...
+325762	No! Out right now!
+325763	What? I got a quota to fill.
+325764	Ain't that true.
+325765	Dispatch, 279 cancelling that last request.
+325766	Dispatch, it ain't them, but they probably did something...
+325767	Hey, no, you cannot be here!
+325768	Wait... why are you interrupting here?
+325769	Oh fuck! Help! Help!
+325770	Put the knife down, fucker!
+325771	Slow down! That's an order!
+325772	Stop! Not here! Turn it around!
+# --- nhom 0x5933e93841a2a003 ---
+325773	Hold On
+325774	Fight Back
+# --- nhom 0x0e58fb986a3bd182 ---
+325775	Oh, that's it! I knew it! You're fuckin' weak! You're basically admitting it! You're saying I dominated you! Because I did!
+325776	Oh, you again, yeah, 'sup?
+325777	You goddamn freak. Are you in a polycule? I bet you're in a polycule! I hate polycules! It's a molecule, you fucking deviant!
+325778	Yo, last warning, you gotta put that shit away...
+325779	Who the fuck you think you are, talkin' to me like that, huh?
+325780	Yo, hands off the chick! She's kinda hot!
+325781	Just take your time, I guess...
+325782	What the fuck y'all get up to? You dominated the fuck outta them...
+325783	What the fuck? You got a problem with me, huh?
+325784	Ay! Outta my fuckin' way!

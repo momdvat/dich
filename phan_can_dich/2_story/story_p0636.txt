@@ -1,0 +1,325 @@
+# GTA6 VIET HOA | phan story_p0636 | 317 dong | id 200697-201013
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 317 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0636_ban_dich.tsv
+# --- nhom 0x46d7680f9331f257 ---
+200697	But you know I'm serious, right? I really wanna start learning how to use 'em right.
+200698	She's a snake, not a lizard.
+200699	~sl:0:0.94~I feel you.~sl:0.41:1.35~Like, "Damn, did I die?"~sl:0.08~Nah wait, no. I'm just bored as shit.
+200700	Yeah, I heard all about the... mess.
+200701	And... we're here.
+200702	Ah, that's my ride. See you around.
+200703	I dunno. The Key Lizards.
+200704	Who's gonna stop me?
+200705	Ooh, and some gold rings and shit. Like, one for each finger.
+200706	What about your coworkers? They cool?
+200707	Appreciate the lift.
+200708	You're taking too long and I gotta pee, so see you later.
+200709	No, Lu. For me.
+200710	What's your band's name?
+# --- nhom 0x26d941506d5e91a4 ---
+200711	In Spanish: Put that shit down.
+200712	In Spanish: 'Ey, dickface! Don't be stupid.
+200713	What's that for, motherfucker?
+# --- nhom 0xd969530e1884684b ---
+200714	I went to my plastic surgeon for a BBL,
+200715	and I ain't gotta pay him. Thanks Mister Garcia!
+200716	Justice is pain with payback.
+200717	my credit, and my emotional damage.
+200718	Oh, this was my surgeon. Now he's my butler...
+200719	To help you!~n~~m~Help! Help me!
+200720	at 1-999-Revenge.
+200721	the house, the kids, crypto.
+200722	I'm Geraldo Garcia. And if someone ever wronged you,
+200723	~t~In Spanish: I also speak Spanish.
+200724	Mr. Garcia said “you deserve everything”! It's kind of scary.
+200725	a crooked doctor, an annoying landlord, or a cheating spouse...
+200726	Anyway, I don't know how he did it or what he did, that's between him and God.
+200727	And if you want payback for your pain...
+200728	~t~In Spanish: Give me a call,
+200729	I feel your pain, and then pass it along.
+200730	Now, I own the whole building. I didn't ask for that, but...
+200731	Because...~n~~m~Oh, shit!
+200732	Then I called Geraldo. Now she sends me alimony.
+200733	I care hard. Believe me, here's what some of my happy clients have to say.
+200734	And the kids?
+200735	I make them pay.
+200736	My wife took everything in the divorce,
+200737	HR told me it was my fault.
+200738	your pain is my purpose.
+200739	and my ass hardened like day-old Cuban bread.
+200740	I called Geraldo, and he got me enough money to fix my culo,
+200741	I burned my tongue at the office with their coffee.
+200742	They're around here somewhere...
+# --- nhom 0x2c5f0f12b013b55f ---
+200743	~sl:0.69~Looks like I'm gonna need to come back when I have a little more cash.
+200744	Come back if you change your mind. Get you some range candy.
+200745	What's up, Andrew, how ya doing?
+200746	Hey, soldier. Sure, if you still want it, I still got it.
+200747	Alright, when you said you stepped in some shit you weren't joking, okay.
+200748	If that's what you're after we got some mods for that too, take a look. Make you feel like you're back in the field.
+200749	Need a minute? Okay, here when you want 'em. Plenty of platforms to choose from.
+200750	Long gun, alright...
+200751	Oh okay, okay, that's a good choice too. Fooled around with one of those goin' through MASP.
+200752	~sl:0:1.58~I know all about that.~tone~ [laughs] ~tone~~sl:0.61:1.72~Guys like us gotta stick together.~sl:0.31~Let's get you somethin' that runs clean.
+200753	Hey, man. Just back to take another look.
+200754	Shotgun, okay...
+200755	Rough? Shit, you got a lot of heat on you! IAA might even be lookin'.
+200756	Take a minute, at ease...
+200757	~sl:0:1.74~So... got some good rifles.~sl:0:3.24~The Hawk & Little there, the Mediator, hell of a carbine.~sl:0.09~They ran that in the sandbox. All these babies shoot true, though.
+200758	Yeah. Kinda stepped in some shit...
+200759	Yeah, been a while. Good to see you, Andrew...
+200760	Hey, employees only, c'mon now, Jason.
+200761	Okay, I see what you're going for, yep. Smart.
+200762	~sl:0:4.14~Or... if you want a platform that just does what it says on the tin,~sl:0:1.96~you could go with the Moreland 850 there.~sl:0.22~Pump action, thing's got stoppin' power.
+200763	Yeah... yeah, maybe those could work.
+200764	We'll get you strapped, whenever you're ready, soldier...
+200765	Anyway, What do you need, brother? I'll hook you up then you gotta skedaddle.
+200766	Think twice, buy once, that's smart. Exactly how a Marauder should shop.
+200767	See ya next time, Marauder. Hooah.
+200768	~sl:0:3.28~No worries, soldier, I'll hold that discount for you.~sl:0.11~Head on back whenever you can. We'll make sure you ain't set up for failure.
+200769	~sl:0:1.81~For you? Oh yeah,~sl:0.04:2.45~as long as it's under a thousand or some fuck~sl:0~from a three letter agency gonna be up my a.s.s.
+200770	Or whatever you want, brother, you tell me.
+200771	Well shit, look who it is. The Maruader! Kiddin'. Been a minute!
+200772	~sl:0.12:2.46~I'll take a few bucks off an upgrade too, if you want.~sl:0.25:2.61~Mag, white light, muzzle brake, sight.~sl:0.28~Take your pick, Marauder.
+200773	You good, soldier?
+200774	I'm good soldier, I'm good. You said you needed something?
+200775	Okay. Cash is good, right?
+200776	Yup, you can hammer nails with that.
+200777	And look, you're an operator, I'll take a few bucks off 'em for ya, how's that?
+200778	I know, 'cause I was almost an agent. Got a headache during the psyche eval, though.
+200779	I know, 'cause I went through the trainin', but you know that. Fuckin' shin splints.
+200780	Got it, thanks, man.
+200781	Come on, soldier. You can follow orders. Don't make me ask you to leave.
+200782	The hell's goin' on out there?
+200783	Stay frosty out there, Jason.
+200784	Oh and don't forget, we got the gun lockers right over there, if you need to store anything, switch anything up.
+200785	~sl:0:3.54~I got a couple things I'd recommend at that kinda price point.~sl:0~Gonna be iron only, though.
+200786	Sure, for the smaller end of things or some fuck from a three letter agency gonna be up my a.s.s.
+200787	Hey there, lemme know if you need anything. We can kit out anything you're runnin'.
+200788	So, what do you like the look of? Between us, most of what I got are what the ORCAS are runnin'.
+200789	Hey, Andrew... We still good on that discount you mentioned before?
+200790	Whoa, Jason? Shit... I didn't think I'd see you again, brother, after what happened... guess Marauders really do live through anything.
+200791	Just let me know when you're ready. I got your six.
+200792	Yeah, thanks, man.
+200793	Hey, don't you go bringin' that shit in here.
+200794	And the Marauder is back in the house, I'm kiddin'.
+200795	I know all about that, haha. Guys like us gotta stick together. Let's get you somethin' that runs clean.
+200796	Oh, Jason the Marauder.
+200797	Okay, a rifle...
+200798	C'mon, brother. You know you can't smoke in here.
+200799	Careful there, please.
+200800	Yeah, it's been rough for a minute ...
+200801	Let me know if you need anything. You get it and send it.
+200802	S'alright, take your time, get back to me. Just goin' through old Marauder school drills in my head.
+200803	You said you needed something on the phone? Let me know. Get you the specs on whatever you want.
+200804	That's a big 10-4. I got a couple things I can knock a few bucks off for ya. Take a look. Let's get you kitted out.
+200805	Gonna be iron only, though. And look, you're an operator, I'll take a few bucks off 'em for ya, how's that?
+200806	So, you wanna take a look? Plenty for a Marauder to choose from.
+200807	~sl:0:2.78~Oh shit, Jason D.~sl:0.38:2.74~Didn't recognize you for a sec. These eyes.~sl:0.03:3.11~Fucked up my chance at ORCA school. Failed the eye exam.
+200808	Wha-? What the fuck, Jason? Don't bring that in here! Are you crazy?
+200809	Take a look, I got a couple things I'd recommend at that kinda price point.
+200810	Smart choice. Get it and send it.
+200811	Alright, watch your six, Jason! I'll hold them discounts for ya.
+200812	~sl:0:2.54~Marauders are hard to kill, am I right?~sl:0.59:0.96~Hooah!~sl:0.87:0.95~Anyway,~sl:1.32~what can I do for ya?
+200813	Later, soldier.
+200814	Jesus, Jason... The hell happened to you?
+200815	Just couldn't stay away, could ya? I get it.
+200816	~sl:0:2.06~Good to see you too, brother!~sl:0:1.64~We didn't know if you were coming back.~sl:0.41~Well, I kinda knew you were, though.
+200817	Hey, come on now. No photos. Opsec, brother.
+200818	Hmm. You already got a long gun there. Well, take a look anyway, get yourself a secondary.
+# --- nhom 0xfb2a4cdf047c624c ---
+200819	Hey, pretty lady.
+200820	~sl:1.78~Get 'em off.
+200821	~sl:0.52~Like, anatomically, or?
+200822	Mm. Marble, high ceilings, the view? Yeah, this is my kind of place.
+200823	You know, I'm almost done actually.
+200824	What? Like fighting?
+200825	Ooh, they got some with motors in them.
+200826	Alright, suit yourself.
+200827	Mmhmm. Could use some company...
+200828	~sl:0:2.15~Mm-mm. But hey...~sl:0.29~I'm starting to get to know all the construction dudes.
+200829	Mm, I bet you will.
+200830	Oh, do I?
+200831	I'm not letting go.
+200832	~sl:0:0.99~Yeah.~sl:0.63:1.57~I gotta admit, I...~sl:0.65~Yeah, never mind.
+200833	Oh my God. You're such a turn-on, bro.
+200834	~sl:1.31~Maybe...
+200835	~sl:0.98~Not just today.
+200836	Nope, just like looking at ya.
+200837	Feels good to chill a minute, huh?
+200838	Oh. Any new ones?
+200839	Does it ever gross you out that this was basically Boobie's bed?
+200840	Yeah... a good deal as long as Gigi's not here.
+200841	~sl:1.29~Oh, is that right?
+200842	Don't jump.
+200843	Very sure. You've got nothing to worry about.
+200844	Do something about it.
+200845	It's kinda sad right now. Gotta pick that up.
+200846	Okay. I'll see you tonight...
+200847	~sl:0.82~I'm a new woman, Jay. Brand new.
+200848	Ah, you know.
+200849	Uh-uh, sorry, babe. Not in make-out mode...
+200850	Bedroom, let's go.
+200851	~sl:1.28~Course.
+200852	Eh, better now.
+200853	Savings account.
+200854	~sl:0:4.45~Oh... you're all about breaking the rules now, huh?~sl:1.43~What, you wanna get some?
+200855	You're taking me to bed...
+200856	Doing good.
+200857	~sl:0.64~I grill a pretty mean steak myself.
+200858	Hey, want some company in there?
+200859	Okay, I'll be out there if you need me.
+200860	~sl:0:0.88~Hey!~sl:1.11~I wouldn't have gotten halfway without you, though.
+200861	Even if you can't ask nicely, I'm gonna help you out.
+200862	Yeah, sure, okay.
+200863	Yeah, we'll see how long you last with that.
+200864	I'm about to put you to work.
+200865	Ha, ha. Fuck you.
+200866	Hell yeah, jump in.
+200867	Ah, I see him.
+200868	I'm glad I'm up here with you.
+200869	Hey, I got an idea...
+200870	Mmm... I bet you do.
+200871	Hey! Get in here.
+200872	Yeah, okay, hell of a week, huh?
+200873	Plenty of room.
+200874	I might get a drink, you want something?
+200875	I want you so bad.
+200876	~sl:0:3.16~Nah, you go solve your little construction mystery.~sl:0.28~I'm good over here.
+200877	Mmm, I was waiting on you.
+200878	You're good, Lu.
+200879	~sl:1.2~Very smooth.
+200880	Eh... it was okay.
+200881	~sl:1.36:3.79~Now, if you fuckin' say you got kicked in the balls...
+200882	Hey, handsome...
+200883	Yeah, yeah, you got it.
+200884	Yeah, lie back, enjoy yourself.
+200885	Eh, okay.
+200886	Oh, hi there.
+200887	~sl:0:1.8~I mean, it's alright.~sl:0.94~You wanna hop in?
+200888	Alright, give me that foot.
+200889	Uh-uh, right here.
+200890	Mm. You're so corny.
+200891	~sl:0:1.43~Yeah, me too.~sl:0.58~Your- your ass, not... not mine.
+200892	Look at this view.
+200893	~sl:0:1.9~Mmm, depends...~sl:0.99~why you asking?
+200894	You look comfortable.
+200895	You're pushin' it right now, you know that?
+200896	Alright, lie down.
+200897	You look beautiful.
+200898	Mmm, ah, yeah.
+200899	~sl:1.36~Mm-hmm.
+200900	Yeah, you're still kissing me though, aren't ya?
+200901	You and me, Lu.
+200902	You fuck with me, I'll fuck you up.
+200903	You're a damn smoke show.
+200904	Hang on, I'm almost done.
+200905	You know, I was thinking...
+200906	Man, I am beat.
+200907	"My penthouse, my cars, all yours." It's a good deal. I get why he stuck around.
+200908	You know what had a good view?
+200909	~sl:0.88~They could be picking me up any minute.
+200910	Take this shit off.
+200911	Sorry, boring?
+200912	Mmm, look at you.
+200913	Not right now... I'm just about to get out.
+200914	~sl:0.0:1.0~Oh yeah?
+200915	Get this shit off.
+200916	~sl:0:1.87~Yeah, you feel these sheets?~sl:0.56~What do you think the thread count on these is?
+200917	~sl:0:1.27~Aww. Like what?
+200918	~sl:0:2.53~When I have money, I'll buy you nice things.~sl:0.48~Really nice things.
+200919	Oh, hey, Lu, what was that for?
+200920	Hey, I'm home!
+200921	Ah... you are a good man.
+200922	Get back here...
+200923	Bedroom, yeah?
+200924	~sl:0.6~We talkin' cash, or...
+200925	No one I'd rather have in my corner, you know that?
+200926	~sl:2.1~Mm-hmm.
+200927	Man, you're too damn much.
+200928	Well, it looks good.
+200929	Oh, I am, am I?
+200930	~sl:0:2.74~Mm-hmm. You know, it's crazy.~sl:0.09:2.18~They could have done alright building this up on their own.~sl:0.42~People eat this shit up.
+200931	Get in here.
+200932	~sl:0:2.64~Oh my God, if you don't shut your mouth...
+200933	Taking a shower?
+200934	Yup, right behind ya.
+200935	So, uh... you got any more rules for me?
+200936	Sorry, gotta stay in the zone.
+200937	Hey, no hogging the water.
+200938	The Keys house had a pretty good view...
+200939	Take off your pants.
+200940	Mmm, you kiss good, Duval.
+200941	You're my man, you got that?
+200942	Shuddup.
+200943	Oh, hey. We good?
+200944	What you doing right now?
+200945	Banged him up pretty good, huh?
+200946	~sl:0:1~Mm-hmm...~sl:1.78~I'm going to sleep.
+200947	He's good. He's straight.
+200948	~sl:0:2.14~Oh. Nearby businesses.~sl:0.48:4.46~Clocking entrances, exits, locations of registers...~sl:0.58~You know the stuff people choose to post on social media, so dumb.
+200949	Mm, get in here, hot stuff.
+200950	I gotchu.
+200951	You looking to get some practice in?
+200952	~sl:0:2.7~Relax, I was real vague about it.~sl:0.84:4.7~But I might have told her what you used to do, back when we broke up.~sl:0.91~And well, c'mon, she's not stupid.
+200953	~sl:1.16~Oh...
+200954	What, you got something to say?
+200955	Okay, good, I'm tired anyways.
+200956	I ran to get something to throw at it, but it was too far away.
+200957	Love you right back.
+200958	Hey, you change your hair or something?
+200959	Oh, I'm ready...
+200960	~sl:0:2.78~Yeah, I think it's better for your safety I remain inside the bathroom,~sl:0.06~and keep an eye on you.
+200961	~sl:0:1.23~Alright, I know my cue.~sl:2.17:1~Well, y'know...~sl:4.71~Mm-hmm.
+200962	Where you going? C'mere.
+200963	~sl:0:0.83~Oh.~sl:0.63:3.02~So, uh... you decided where we're gonna go?~sl:0.27~Once we get all this settled and we pick him up.
+200964	~sl:0:1.5~How 'bout you come back here~sl:0.03~and make us a couple of drinks, sweet cheeks?
+200965	So, how was your day?
+200966	After saying I'm sexy and all.
+200967	Yeah, but I'm not that tired, if you know what I mean...
+200968	~sl:0.56~Hand cramp.
+200969	I fucking love you, Lu.
+200970	~sl:1.51:1.02~Okay, okay...~sl:1.55~Just tryin' to enjoy myself here, you know?
+200971	Mm, okay. Okay, we gotta be quick.
+200972	Yeah, might have been.
+200973	~sl:1.56~I missed your ass today.
+200974	Little room here?
+200975	Mmm, thank you!
+200976	~sl:1.47:3.27~C'mon, double time, let's move.
+200977	Mmm, yeah, get in here.
+200978	Me neither.
+200979	What, you tryin' to get a morning quickie before I head out?
+200980	Kiss me.
+200981	Damn, you could break my heart, man.
+200982	~sl:1.05~Wow...
+200983	Hey, quick question.
+200984	I want it, baby.
+200985	Doing alright.
+200986	If you want some company, you just gotta ask.
+200987	~sl:1.12~First thing tomorrow, we're getting some good curtains.
+200988	Real bad.
+200989	Wow, you in a hurry, huh?
+200990	~sl:3.43:1.38~Yes...~sl:2.95~Let's go.
+200991	I don't gotta admit nothin'...
+200992	You're a good man, Jason Duval.
+200993	~sl:0:3.72~Uh... maybe a mini bike. A little trike or something.~sl:0.54~A good one, none of the plastic bullshit...
+200994	Oh, I got somethin' for ya.
+200995	I'm like attached to this couch right now.
+200996	~sl:0:0.9~Yeah,~sl:0.6~do that.
+200997	~sl:0:2.52~You know, once we get Tommy,~sl:0.06~we probably gotta be a bit more careful about when we... well, you know.
+200998	Damn, construction dust is thick today, huh.
+200999	Mm-hmm. You don't need to tell me.
+201000	Aww, fuck.
+201001	Ah, you're no fun, Duval. No fun at all.
+201002	~sl:1.29~You're no fun, Duval.
+201003	Hopping in the shower!
+201004	Mmm, I'm so tired.
+201005	Hey, what you doing, huh?
+201006	Home sweet home.
+201007	~sl:0:1.69~Nothing, just...~sl:1.02~Hard work in the gym is really paying off.
+201008	Ooh, okay. Let's go.
+201009	Get 'em off. Off!
+201010	So, what you doing right now?
+201011	I'm gonna grab a shower... if ya wanna join.
+201012	Oh, you're real funny.
+201013	What time you getting up?

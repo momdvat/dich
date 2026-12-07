@@ -1,0 +1,327 @@
+# GTA6 VIET HOA | phan story_p0373 | 319 dong | id 120639-120958
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 319 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0373_ban_dich.tsv
+# --- nhom 0x64588032713dc4e8 ---
+120639	You actually drive around in that thing?
+120640	Okay! Hopefully you can stick around this time.
+120641	Aww, c'mon now. Don't hate on my baby like that.
+120642	She's gonna stall! Give her some foot!
+120643	Yep. A '67. She's my baby.
+120644	I cut her again. Just need to be a little gentler. Give her a lil' foreplay, y'know? Can't just hit her with the jack hammer.
+120645	What'd I say?
+120646	That's too much! Ease off a bit!
+120647	Welp. Now what am I gonna do?
+120648	Oh shit. Alright then, no worries. See you around!
+120649	Ease off the gas! She's gonna go over!
+120650	Okay, okay! We hear ya!
+120651	Hey, where are you goin'? I thought you were gonna help? Alright then! Nice to meet ya!
+120652	Get that foot down! She needs more!
+120653	Don't be intimidated. She don't bite.
+120654	C'mon. You messin' with me?
+120655	Oh, hey. You're back. Let's give this another go.
+120656	Hey, look who it is. Come back to give me a hand?
+120657	Sorry, I gotta... do a thing. Good luck with the car.
+120658	Give it to her! Give it to her!
+120659	~sl:0:1.94~Well jump on in and start her up.~sl:0.33~I'm making a couple of last-minute tweaks before the Mud Club race.
+120660	~sl:0:1.06~~tone~ [laughs] ~tone~~sl:0~Will do.
+120661	Okay, let's edge this girlie! Gonna get her right on the edge.
+120662	You're a regular grease monkey, huh?
+120663	Are you sure you know what you're doing?
+120664	Too much! Drop the gas!
+120665	You wanna hear this baby purr?
+120666	Okay, I'mma flick her bean and switch her over to something a little different! Okay, rev her up!
+120667	Hold it! Hold it!
+120668	Well shit, I gotta get back to it. Thanks again.
+120669	Okay, calm down! I might end up havin' to fix that for ya.
+120670	More gas! More gas!
+120671	~sl:0:1.61~Damn thing's like my ex.~sl:0.02:2.62~Except she ain't gonna hog-tie you to the air mattress~sl:0:2.25~and shove you into the Buckskin Swamp.
+120672	Clean dirt baby, it's clean dirt. I got a scrapyard over near Capri. If your fella likes cars, y'all should swing by.
+120673	Give her some more gas!
+120674	~sl:0:0.99~Hell, yes!~sl:0.02:0.88~~tone~ [laughs] ~tone~~sl:0.02~Ooh, you smell that? That's racin' fuel, baby!
+120675	Ain't that the sexiest damn thing I've seen all day. The car, of course.
+120676	What you want a picture of me for?
+120677	Okay, cool. You know if I offended you earlier, I didn't mean to. Let's just keep things chill this time.
+120678	It'll only take a minute.
+120679	~sl:0:3.93~Woo! If this baby don't take first place, that race is rigged!~sl:0.12~~tone~ [laughs] ~tone~
+120680	C'mon, baby, talk to me...
+120681	Oh shit! Please, just not near my car!
+120682	Shit! Let's try that again!
+120683	Shit, I'm outta here!
+120684	Appreciate ya. I'll try and be quick. I know you got shit to do.
+120685	~sl:0:2.75~Alright, I'mma holler at ya from out here~sl:0~and I need you to give her just the right amount of gas.
+120686	Give her gas! We gotta keep her goin'!
+120687	Okay... what is next?
+120688	Get that from the junkyard?
+120689	The fuck? I didn't notice that...
+120690	You know what, if you have a minute, I could use a quick hand.
+120691	I know you got better things to do than be here. If I need some help again though, I'll let ya know.
+120692	~sl:0:2.8~That ought to do it. Thanks for the assist, young lady.~sl:0.25~You staying here at the motel?
+120693	~sl:0:1.63~We gotta get this just right, though.~sl:0.01:3.59~Too little and she'll stall, too much and... well...~sl:0.1:1.79~let's just steer clear of too much.~sl:0~~tone~ [laughs] ~tone~
+120694	Alright, welp. I'll be here if you wanna help.
+120695	Just go ahead and turn that key.
+120696	Let's get this done.
+120697	Just a little bit more!
+# --- nhom 0xf78551f883be1ffb ---
+120698	I need to try the chicken sandwich immediately!
+120699	More mayhem today at a downtown Peewee's,
+120700	once again once again sparked by their new chicken sandwich.
+120701	Yo, people goin' nuts over a damn chicken sandwich. I'm in!
+120702	Y'all must've put crack in this sandwich.
+120703	This new Peewee's chicken sandwich goes crazy!
+# --- nhom 0x619e0d2d6bc5a880 ---
+120704	Hi there, how you doing?
+120705	So, what you think? You wanna lock that in today?
+120706	Oh, hi, you want that necklace after all?
+120707	Gold necklace, spells out Tomás. For my girl, it's our little boy's name...
+120708	...and gold plate.
+120709	No trouble at all, you have a nice day now.
+120710	You be good, honey.
+120711	If you need any assistance, I'm right over here.
+120712	Okay... That's no problem. Let me see...
+120713	With our beautiful brass pendant...
+120714	Etched right on her heart. Right there. For all time.
+120715	I'm over here if you need anything.
+120716	Hi there. You still after that necklace?
+120717	We're ready when you are.
+120718	Something she'll really treasure.
+120719	Yeah, I got the money. Let's do it.
+120720	That chain is eight karats by the way.
+120721	Now, you're looking at our finest .9mm aluminum gold alloy chain...
+120722	You need anything else, just let me know.
+120723	Don't be a stranger now.
+120724	Hi again.
+120725	If you need any more help, I'm right here, sweetie.
+120726	We'll be here.
+120727	See you real soon now.
+120728	Oh, hi! I'm doing just fine. Can I help? Necklace, right?
+120729	Let me know if I can help you with anything.
+120730	Hello, come on in, look around!
+120731	You have an address for delivery?
+120732	Yeah, sure. You know that green stilt house by the water, off Peach Palm Drive?
+120733	I'm just gonna give it a little think over.
+120734	Hey, I heard you guys do like, custom jewelry?
+120735	Oh, Brian's place. Perfect, we'll have it sent there then.
+120736	You know, I'll be back for it.
+120737	Sure, we got a guy for that, what you got in mind?
+120738	Uh, yeah, sure, I can do it.
+120739	You know, I'll get back to you on that.
+120740	Great, thanks for taking the trouble.
+120741	Great, thanks! We'll get that ready for you, should just be a couple a days.
+# --- nhom 0xe01e47013ee2150c ---
+120742	Aw, thanks!
+120743	Um... 'kay, sure...
+120744	Nope, nope, nope, nope, nope.
+120745	Hey... Hey! Unfair!
+120746	Oh no... oh shit!
+120747	Do you want the police involved? I'll call them! Right now!
+120748	Really? Oh my God.
+120749	Okay, creep. What?
+120750	Okay, anyways...
+120751	You don't wanna do this! You don't!
+120752	Fuck this, you're fucking crazy!
+120753	I can't with this. I can't. Fuck this! Fuck you!
+120754	I didn't even do anything!
+120755	Oh my God, what the hell?
+120756	Uh... what is going here?
+120757	I can't do this, I'm not doing this.
+120758	Don't! Leave me alone!
+120759	Fuck it, we gotta go!
+120760	Get off me! Get off!
+120761	Oh my God! You can't be here!
+120762	Hey, just pay no attention.
+120763	Get your hands off of me!
+120764	Oh, just fuck you!
+120765	Hey, I'm not part of this...
+120766	Um, no.
+120767	Like, what's your problem?
+120768	Most definitely.
+120769	Oh God, run!
+120770	People are such fucking idiots sometimes.
+120771	Yeah, I am being harassed by some freak, so I need the police like, yesterday!
+120772	Please! Just leave me alone, I'm not gonna do anything!
+120773	Okay so you're an asshole! And I'm done!
+120774	Yeah... Yeah! What now?
+120775	Oh hell no... fuck this shit!
+120776	Fuckin' serious right now?
+120777	Okay, not my problem.
+120778	Okay fine. Are we done here?
+120779	I'm telling everyone what you did!
+120780	Ugh! I'm over this.
+120781	Hi, yeah, could you send an officer?
+120782	What's going on, is this drama?
+120783	We gotta go.
+120784	Get out right now! I'm serious.
+120785	Again? What the hell is your issue?
+120786	Hey, move!
+120787	You lost me. I'm done.
+120788	Alright, alright, whatever you want.
+120789	Back off! I'll shoot!
+120790	Oh God... argh... I can't die...
+120791	Fuck it. I'm done.
+120792	Enough! Just stop!
+120793	Yeah. Bye!
+120794	Uh... what the hell?
+120795	Ow... Ow!
+120796	Whatever, fuck off.
+120797	Whatever. You do do.
+120798	Whoa, whoa, hey hey!
+120799	Grow the fuck up!
+120800	Someone call 911! I need help!
+120801	We're fucking done here, okay? We're done.
+120802	Do you know what? Not right now.
+120803	Uh? Was there something else?
+120804	Go fuck yourself! I'm outta here!
+120805	Um, not sure?
+120806	You're too close, what the fuck?
+120807	Um... what is this?
+120808	What the hell do you want from me?
+120809	Uh, thank you...
+120810	Fuck off already!
+120811	Okay, I didn't like this the first time. Will you stop?
+120812	You ugly stupid piece of shit!
+120813	It'll be okay... I'm okay...
+120814	Ew, no, thanks.
+120815	Okay, just fuck off.
+120816	Um... could you move?
+120817	Anyways... what was I doing?
+120818	Sorry, I've got a boyfriend.
+120819	'Kay, see ya...
+120820	Uh... we good? I guess.
+120821	Oh God please...
+120822	Are you crazy? No!
+120823	'Kay, whatever.
+120825	Yeah, no, not interested. On ya go.
+120826	Hey! I can see you, stop fucking following me.
+120827	Like, the fuck?
+120828	Big mistake, asshole!
+120829	Umm, what was that?
+120830	Oh my God, leave me alone!
+120831	Uh... are you talking to me?
+120832	I'm done here.
+120833	I fucking can't... I'm out of here.
+120834	I will not stand for this, I'm warning you!
+120835	I'm begging you not to do this...
+120836	Look! Let's not, okay? Fuck!
+120837	Just let it go...
+120838	Oh shit... Ohh shit!
+120839	Yeah, whatever you said.
+120840	We need to leave now.
+120841	Okay, two steps back at least.
+120842	It's over, asshole, I'm outta here!
+120843	So... we're done, right?
+120844	Y'know what? I'm outta here.
+120845	Um, bye-bye!
+120846	Get the fuck out! Get the fuck out!
+120847	Leave me the hell alone.
+120848	Fuck. Fuck. Oh my God, fuck!
+120849	Oh God, oh God, oh God, oh God, oh God!
+120850	I can feel you're following me by the way.
+120851	Ugh, I can't with this today.
+120852	Stop it, okay? Stop!
+# --- nhom 0xa18cc5d3b1c170be ---
+120853	Let's try this again.
+120854	BJJ beta boy! Bro-zilian Jiu-Jitsu! Pure technique!
+120855	Whoa, whoa, whoa! Illegal move! Forfeit match!
+120856	Ready. Let's go again.
+120857	If you wanna be humiliated, they have places for that.
+120858	Bro-zilian ju-jitsu double champ, right here! You think you got what it takes to choke me out?
+120859	C'mon, queen! A thousand bucks! I'll let you get in the perfect posish.
+120860	Who wants it? Choke me out make some money!
+120861	You ever considered grappling with a bullet?
+120862	Bro... Oh! Oh, what the fuck? Oh, what the fuck? I tapped! Asshole...
+120863	Hey! Try that with me, punk!
+120864	What's wrong, big boy? Too afraid for round two?
+120865	"Are you sure? Are you sure?" Yes, I'm sure! Don't second guess me!
+120866	~sl:1.09:1.51~Now what you're gonna find is...~sl:0.1~My neck muscles are like a steel cage... around my carotid...
+120867	Get outta here bro.
+120868	Hey, douchebag! I want a rematch!
+120869	If you couldn't tap me then... You can't tap me now...
+120870	So, is this what you do all day?
+120871	I just got my neck strength punked by a chick. There is literally nothing more emasculating that can happen to a man.
+120872	I'll tell you why. Fact, there's a strong correlation between the size of a man's taint and his levels of testosterone.
+120873	You have to announce you've had training, otherwise it doesn't count. I'm not paying you shit.
+120874	Where you going? Don't bitch out on the rematch! That's double beta!
+120875	Seem like you got a lot to say, bro.
+120876	What are you waiting for? Get in here!
+120877	Don't believe me? You choke me out, I give you a thousand bucks. I'll let you set it up and everything. A thousand bucks.
+120878	Shut the fuck up and gimme your wallet.
+120879	Whoa! I recognize those beta arms!
+120880	Same as before? A thousand bucks!
+120881	Seriously? A thousand dollars! No strings attached!
+120882	Seems like you just have a choke fetish, my dude.
+120883	Dude I swear to God, if you're just paying me to choke you...
+120884	Okay... Here we are again...
+120885	I've been training since last time... Training every day... Every day I'm better...
+120886	Tap! Motherfucker! Tap!
+120887	~sl:0:4.66~Wrestle you? Bro, if we wrestled for real, I'd kill you.~sl:0:2.36~I'd take your back in a heartbeat, bro. I'd put you to sleep.~sl:0~You'd be helpless, bro. There'd be literally zero point in doin' that.
+120888	Dear god you're annoying.
+120889	Alright. OSS, bro! Get behind me and let's roll!
+120890	Whoa, sneak attack!
+120891	Ready. Squeeze your arms together. Try and touch your elbows.
+120892	Really thought I'd get you this time.
+120893	C'mon, mami, you ever choke someone unconscious? It's a science! The science of being a fucking badass.
+120894	Hey, man, you put up a real fight.
+120895	I knew you liked rollin' with me.
+120896	See? This is why you can't trust women. Even after you let them choke you! That should mean something, baby...
+120897	OSS! Let's go!
+120898	Aww. This is, like, your thing, and you suck at it.
+120899	~sl:0:2.1~Alright, you know how to do a rear naked choke?~sl:0.04:3.05~Okay, one arm around my neck, under my chin.~sl:0~Other arm up over the back of my head. Then just squeeze!
+120900	Are you serious? After we've been in combat together? That's supposed to be a bond, bro...
+120901	Bro... what the fuck?
+120902	Dude, can you shut up this time?
+120903	Bro. You bitched me. If I don't have unbeatable neck strength, I have nothing...
+120904	OSS! Round two!
+120905	BJJ mami! Bro-zilian Jiu-Jitsu! Pure technique!
+120906	Okay, maybe you've been practicing more...
+120907	No! I don't! I can't even get hard! From this! I can get hard from other things! Like women! Ugh, just- get outta here!
+120908	I'm good, man. I don't really do dick measuring contests.
+120909	Alright, baby girl. I get it. I traumatized you the first time.
+120910	That's enough, bro, if you're not gonna give it a hundred percent? Stay in bed.
+120911	Remember how to do it? Get behind me. One arm around my neck, the other over the back, and squeeze.
+120912	Yeah, I suck at losing, bro! I admit it!
+120913	Shut up! Get outta here!
+120914	Then let's get it!
+120915	What, train? Yeah. All day every day. Perma train, perma gains.
+120916	That's right. Your body is the only weapon you should need.
+120917	Let's go, mami! Don't be scared! It only hurts if you don't got the technique!
+120918	Fucking threw me off! Gotta get back in the zone!
+120919	So... why do you do this?
+120920	Whatever! You couldn't take it anyway!
+120921	So you can drop all the bombs you want... But my isometric strength endurance... Makes me functionally... unchokeable...
+120922	Told you! Untappable, baby!
+120923	Here we go again.
+120924	Okay... That's good...
+120925	Man, shut the fuck up and gimme your money.
+120926	Thought I'd get you this time.
+120927	~sl:0:5.33~Deep neck flexors... my straps... everything in there...~sl:0.69:2.06~Once I'm like locked in, bro...~sl:0.33:4.39~My arteries are not so dissimilar to a nuke-proof bunker, bro...
+120928	C'mon! Let's go again!
+120929	Aww! No shot, bro! No shot!
+120930	Why're you wearing a mask? We're not wrestling, bro! This is BJJ!
+120931	Yes! I'm sure, beta boy! Don't second guess me!
+120932	~sl:0:3.12~That's right, baby. I'm that fucking ju-jitsu guy.~sl:0:4.87~I'm the guy no one wants to roll with 'cause it's a foregone conclusion.~sl:0.55~They call me double tap.
+120933	Okay... You got good technique...
+120934	Whatever! I knew you were a pussy!
+120935	Tsk... no way a chick made me tap...
+120936	Oh! You really wanna go? 'Cause we can go!
+120937	Well you think a lot of yourself.
+120938	So... why do you do this exactly?
+120939	Yeah. Let's go another round.
+120940	That's right! It is!
+120941	~sl:0:3.11~Hey, you think you got what it takes, bro? Huh?~sl:0:4.48~A thousand bucks says you can't choke me out! I'll let you set it up and everything, huh?~sl:0.07~Thousand bucks.
+120942	Whoa. Fine. Beta move though, bro...
+120943	Nope! Make me! Crush that carotid and I'll shut up!
+120944	C'mon, bro! A thousand bucks! I'll let you get in the perfect position.
+120945	So what? You wanna wrestle me?
+120946	If you just wanna get choked, they have places for that.
+120947	Get outta here, bro. You're probably not even really a chick, bro.
+120948	Mami! Play it cool all you like but we all know you can barely keep yourself off me.
+120949	You don't pay me, we go again. No tapping out this time...
+120950	Pfft. Whatever, bruh. I knew you were a pussy.
+120951	Hey! How about a rematch?
+120952	Ohh, wassup my thicc queen? Just couldn't stay away from the king, huh?
+120953	Annoying is just what success looks like from the point of view of failure, mami.
+120954	Who thinks they got the pressure? Try it!
+120955	One thousand bucks says you can't choke me out!
+120956	Yes! Still untappable, baby!
+120957	Okay, maybe it's gonna happen, bro...
+120958	It's time to get a new kink, bro.

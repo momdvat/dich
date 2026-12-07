@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan story_p0048 | 350 dong | id 16787-17138
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0048_ban_dich.tsv
+# --- nhom 0x229c47ebc000f976 ---
+16787	Got something?
+16788	Thanks, but... I was gonna get away without you!
+16789	Fuck! I'm in trouble.
+16790	Oh. Someone failed the physical...
+16791	Oh. Ten out of ten for effort though...
+16792	The fuck is up with this bitch?
+16793	Not today, motherfuckers!
+16794	~sl:1.71~Stop running...
+16795	Wh-what the?
+16796	~sl:0.63~Lookie, lookie...
+16797	Hey, this is a crime scene!
+16798	You need to hit the gym...
+16799	You're lucky I'm not arresting you for obstruction.
+16800	M.V.P, coming through...
+16801	Whatever you're accusing me of, don't.
+16802	Jackpot.
+16803	Damn! Go get cleaned up, homie.
+16804	You gonna put that in writing?
+16805	I can call an ambulance, if you need one?
+16806	What did you guys do?
+16807	Let's go! I can run all day!
+16808	You really thought you were gonna catch them?
+16809	I'm talking to you. Put that down.
+16810	Not the car!
+16811	Aw... aw, no...
+16812	Save some evidence for me, huh?
+16813	Wow. Blink and you miss 'em, huh?
+16814	Hey. There's always next time, right?
+16815	You fuckin' dead!
+16816	Another day in Vice City, huh?
+16817	~sl:0.6~Yep. You should keep moving.
+16818	I mean, you guys are trying to get arrested, right?
+16819	So, what are you looking for?
+16820	Man, fuck all that, pussy!
+16821	If you ain't have that fucking badge on, I'd beat the shit outta you!
+16822	I said, don't.
+16823	Got a carbine here...
+16824	~sl:0~Get your old ass the fuck back, before you break a hip or somethin'!
+16825	Anything good in there? Guess it's yours now, huh?
+16826	You! Stop, get out of there!
+16827	So, what they have on them anyway?
+16828	You got this!
+16829	Ooh, so close!
+16830	You're under arrest!
+16831	~sl:0.44~'Ey, don't know you, but I'll take it!
+16832	Shit... Look like you could use some help, my G.
+16833	What's up, guys?
+16834	Urgh, Christ... these fucking guys...
+16835	Fuck, they got him?
+# --- nhom 0x2032de26006e750b ---
+16836	Uh, three of 'em.
+16837	You good, Jay? C'mon!
+16838	I'm 'bout to get on your ass now.
+16839	~sl:0:4.53~Oh, there he is! I'm just fuckin' with you. Take it as a compliment.~sl:0.19~Case you ain't heard, we are in a fertility crisis.
+16840	No! Next time, baby, next time.
+16841	An inmate at:
+16842	Oh, bye.
+16843	~sl:0:0.7~Pfft.~sl:0.58:0.76~Seriously?
+16844	Put your down quarter and wait.
+16845	~sl:0.97~Yeah, well, you're used to this bullshit table.
+16846	Thanks, fella.
+16847	you think I'm about to let you go to sleep?
+16848	Got my hands full.
+16849	~sl:0.67~So where are you taking me?
+16850	You gotta tell me more about him, how is he?
+16851	Shit, okay.
+16852	Yep, geometry in motion.
+16853	Oh, uh, yeah. Thanks for the advice, man.
+16854	Oh yeah. Jason, Andy made it!
+16855	Hey! Andy, this is Jason.
+16856	I'm serious though...
+16857	Y'know... it's good to know she'll never change.
+16858	~sl:0:1.62~Don't you love Kat?~tone~ [laughs] ~tone~
+16859	I dunno. I think Cal's been texting everyone Lu's out.
+16860	You taking a breath, too?
+16861	Observe...
+16862	Fuck me in the ass, man, you two can fight!
+16863	I'm here for Lucia Caminos. She's supposed to be getting out.
+16864	If I told you half of it,
+16865	~sl:0:1~Okay.~sl:0.19:1.63~No-no-no-no, I'm here. I'm here.
+16866	That's a miss. Duval playing the long game here.
+16867	Oh, I know. How about I do ya a celebrity shot, huh?
+16868	I am not complaining.
+16869	Just being friendly.
+16870	Come here...
+16871	'Ey, careful!
+16873	Ch- chill! Chill, baby, chill! He's blacking out.
+16874	Is that text that important? Thought we were talking...
+16875	Damn, when'd you get this much game?
+16876	I'll be back soon. Hang tight.
+16877	~sl:1.44~That's brutal.
+16878	What is going on with the side business? I'm hearing things. So crazy.
+16879	~sl:0:2.7~Uh-oh! You done pissed off baby mama!
+16880	Oh, damn. Tango spotted. Time for a recon...
+16881	Then the sea called...
+16882	C'mon. She won't pop or anything.
+16883	You gonna show me where I'm sleeping?
+16884	This is a nice spot, Jay.
+16885	You might've.
+16886	I can just wait out here.
+16887	Why aren't you staying with us?
+16888	Hey, gimme a little room here, alright?
+16889	I didn't know if you got my messages. Your lawyer's a dick.
+16890	~sl:0:1.06~Uh, sure.
+16891	Hey, where you going?
+16892	Well,
+16893	I'll see you back here, then.
+16894	Yeah, you're out! What am I supposed to be, like a stone-cold bitch?
+16895	You sure you want your girl seeing what's about to happen?
+16896	Ah, she does it all the time.
+16897	~sl:0.05:1.13~Of course!
+16898	You still on that dating app? You should show Lu, get her opinion.
+16899	~sl:0:3.12~I had a, one of those big ole Pindayho Ritas there,~sl:0~bunch of bottles of liquor in it.
+16900	Okay, well, that was kinda fun.
+16901	Hey, grab a cue and break.
+16902	Fuck it. You know what? I'mma toot some blanco, you comin'?
+16903	Mm... Whoa.
+16904	~sl:0.12~Yeah, okay.
+16905	Cheers.
+16906	Y-you flew the plane? After all that?
+16907	Roger.
+16908	Catch me later, alligator.
+16909	Go over there and make sure he don't get in any trouble.
+16910	~sl:0:1.87~Hey, Jay... one sec...~sl:0.6~Nope, can't do it. Slim fuckin' pickings. How's it going?
+16911	~sl:0:3.91~Oh, I got all the time in the world for you, darlin'.~tone~ [laughs] ~tone~
+16912	~sl:0:2.39~I should have known, you know?~sl:0.03~But it still fuckin' sucks, right?
+16913	~sl:0.61~You know I do. Let's get you goin', baby.
+16914	What you getting out for?
+16915	~sl:5.42:2.09~I forgive you.
+16916	Uh, you know what?
+16917	Sorry, just got some air. I'll be right back.
+16918	Oh, look at that.
+16919	Okay, how much time do you need?
+16920	I understand if you wanna...
+16921	How's business? Good?
+16922	You did something cute with your shirt.
+16924	Try it, come on, fuckin' try it!
+16925	~sl:0:4.09~Hey, if there's a better networking place than the pen, I ain't heard of it.~sl:0.18~Trust me, she's got the hook up.
+16926	Man, I already love this place.
+16927	What you having?
+16928	Oh, yeah. What about her?
+16929	~sl:0:4.7~Oh, hey! Let's go cook up some tacos! Fat ones!
+16930	Hey, Cal, what are you doing?
+16931	And most of all...
+16932	~sl:0:1.92~Yeah. Yeah, she is.
+16933	They weren't joking about how strong these drinks were... sheesh.
+16934	~sl:0:1.99~Uh, this doesn't look like a bar.~sl:0.46~Let's go see your friends first. I want a drink.
+16935	What are you hiding out here for? Oh. Wuick vape hit, huh?
+16936	~sl:0:2.82~Latin chicks eat my ass up.
+16937	My cup's behind the bar... the one with the iguana on it.
+16938	~sl:0.38~Can I have a sip?
+16939	Alright, how 'bout a little taste?
+16940	People who don't get caught,
+16941	~sl:0:1.94~Shit, there you are.~sl:0.22:3.02~Thought you'd cut and run out on that little cutey Latina.~sl:0.23~Something she said?
+16942	Okay, fifty bucks says he doesn't get the next one.
+16943	Hey, Mario, we're gonna need you to step off the table, capeesh?
+16944	Some soft-cock shit.
+16945	Yeah, go away!
+16946	Oh, those drinks gotcha, did they?
+16947	In case you ain't heard, I'm about to offload our shit onto some Navy fellas.
+16948	You do look good, though.
+16949	Uh-oh, can't go round missing those.
+16950	~sl:0:3.82~That, uh... that Donnie over there with them flyboys?
+16951	We're a long way from Vice City, bro.
+16952	You have not changed.
+16953	~sl:0.99~Time to go!
+16954	Where's the baby?
+16955	You want a smoke?
+16956	~sl:0:2.56~'Kay... give me some space here.~sl:0.09~Go hang with your girl, I gotta get into character.
+16957	Mattia, concentrati!
+16958	Hey, I got moves, bro. You don't know.
+16959	You want a Key Lento Iced Tea...
+16960	Yeah... great.
+16961	Where did you go? This band's legit! Get back here!
+16962	Yeah, I'm kinda ready to get out of here, Jay...
+16963	~sl:0:3.9~Look, I'm sorry. Okay? I just say whatever comes into my head.~sl:0.18~I don't think! I'm just a motor mouth! Okay?
+16964	Catch you round.
+16965	~t~In Italian: But we are just here seeing Kat's friends...
+16966	Just one sec, okay?
+16967	it's non-negotiable.
+16968	Damn, girl. How'd you get so fast?
+16969	~sl:0:2.44~Oh. Yeah, man. I got you.
+16970	It's cool, bro.
+16971	'Cause they're gonna help us!
+16972	~sl:0:1.02~What? Ba-Baby?
+16973	I moved out by the time I knew.
+16974	I'm kinda stuck around here.
+16975	Okay. I'll see you at the bar.
+16976	Oh my God! I can not with you. Lose the fucking heat!
+16977	Thanks, it's not our first rodeo.
+16978	and... you know...
+16979	~sl:0:2.67~I'm fine with ladies... I'm kidding.~sl:0.16:1.95~I need all the help I can get.
+16980	Hey, Duval? Get me my drink! Please...
+16981	~sl:2.93~~tone~ [laughs] ~tone~Yeah, that's when you know.
+16982	~sl:0.03:3.09~You should go, this is... this gonna be a while. Okay?
+16983	Hi! Nice lizard.
+16984	Oh. That's ugly, Jay.
+16985	Take the car back to VC, we gonna call a cab.
+16986	~sl:0:1.72~You bet your sweet ass, baby.~sl:0.22:3.08~Give me a holler in a couple of minutes and we'll strap on the skis,~sl:0.05~carve up some fresh powder.
+16987	~sl:0:1~What?~sl:1.33~Okay.
+16988	~sl:1.7~Nah, nah...
+16989	She's so cute, though!
+16990	~sl:0:1.48~Hey, lemme ask you a question.~sl:0.04~Aren't you tired of buying us drinks?
+16991	Oh, he's going down!
+16992	~sl:0:1.52~Sì.
+16993	Right, come on, let's go!
+16994	We should look for those.
+16995	Oof! You good, you good!
+16996	~sl:0:2.88~Well, Lu, if you're looking for a good time,~sl:0:1.55~we're shooting some pool over there.~sl:0:2.62~We could get you a drink... or two.
+16997	So, how's it feel being back together, huh? Nervous? You gettin' butterflies?
+16998	Keep playing, Jay.
+16999	Aye aye. Keep following orders, you morons.
+17000	How's the game?
+17001	~t~In Italian: Let's go, baby.
+17002	~sl:0:1.9~Oh... okay.
+17003	~sl:0:1.36~Turns out there's not much to it.
+17004	some pretty heavy stuff.~n~~m~Huh?
+17005	Get outta there!
+17006	'Course.
+17007	Okay, y'had your chance. Follow me.
+17008	~sl:0:2.65~I keep telling Brian, it ain't worth the trouble.~sl:0.05:2.81~We make plenty of money off the rentals.~sl:0.1~And that Donnie, he is wild. Not like you.
+17009	That's just her way.
+17010	I gotta replace that.
+17011	Oh fuck, this is fucking good, taste that, bro?~n~~m~Have we got a deal?
+17012	Man are these fuckin' sticks duds, or what?
+17013	This is just dumb, I'm not getting in that.
+17014	Ooh, easy, Andy!~tone~ [laughs] ~tone~
+17015	~sl:0:2.86~Oh, uh... Lucia, this is Rhonda.~sl:0.64~Rhonda, um... she basically lives here.
+17016	You need Donnie to get you some little blue pilly-pills?
+17017	Uh, is this the way to the Keys?
+17018	Hey, come on, man. Move.
+17019	~sl:0:3.13~Shit... you want to get paid or not? We're sellin' to 'em,~sl:0.05~not tryin' to be their fuckin' boyfriends, goddamn. Man up.
+17020	I heard that!
+17021	Yeah, you don't wanna waste it.
+17022	I hear ya, I hear ya.
+17023	~sl:0:1.69~Two Patriots comin' right up!
+17024	I'll put you on the visitors list.
+17025	You playing? Go on, I'll be over in a minute.
+17026	Probably gonna come to our houses and, like, sit on our windowsill
+17027	Your ankle bracelet? It is not a problem.
+17028	You aren't joking around, huh?
+17029	That's fuckin' scary.
+17030	Good, good, let's go!
+17031	Yeah, yeah. I told Cal, I'm just getting some air. I'll be right back.
+17032	~sl:0:1.39~What? Nah.~sl:0.66~Hey, she got any friends getting out anytime soon?
+17033	~sl:0:2.11~Well, don't you worry.~sl:0.17~Gonna keep the sale on the low, low. He won't suspect nothin'.
+17034	~sl:0:2.3~Oh, shut the fuck up. I'mma figure it out.~sl:0.37~Just leave it to your boy Donnie. Donnie always delivers.
+17035	Help, I can't get rid of her.
+17036	~sl:0:1.68~After that bullshit with the aviators...~sl:0.37~I tried a little distribution of my own, in the Dodo...
+17037	Guess that's bye, then.
+17038	How's your mom?
+17039	Hey, asshole. Stop hogging the table.
+17040	Well, Jason is putting me up. You know, see how it goes.
+17041	Give me a call from the bar,
+17042	Thanks a lot. You guys were awesome. We'll see you later.
+17043	Nah, fuck that. If anybody leaves, it's gonna be these guys.
+17044	Keep up! Shit!
+17045	Have a good day!
+17046	Okay, we done here?
+17047	Jay! Game in progress.
+17048	Okay, okay, yeah. That was fun.
+17049	Come on, try something.
+17050	Welcome... to my... office.~n~~m~Jesus.
+17051	Uh, nope!
+17052	~sl:0:1~Oh.~sl:0.52:1.56~Right. Sorry.
+17053	Yeah... probably.
+17054	Jay, c'mon... what are you doing?
+17055	Well, take it easy.
+17056	Damn... and you know I just got out?
+17057	~sl:0:4.44~What? You're a goddamn pains in the neck.~sl:0.14~What- what does that even mean?
+17058	Yeah, yeah... about that... Uh...
+17059	Better hope I don't fall in love with one of these barflies!~n~~m~What?
+17060	~sl:0:0.51~Oh...~sl:0.84~Yeah?
+17061	I think that girl from before was looking for you.
+17062	Drinking's cheating.
+17063	His boss.
+17064	~sl:0.06~Oh, come on, you're leaving me with no options, dickhead!
+17065	Away from these fuckin' sirens!
+17066	~t~In Italian: Yes, I understand, but what do you want me to do?
+17067	~sl:0:2.26~Shit, my ankle monitor's beeping, Jay.~sl:0.36~Where you going? I gotta stick near your place!
+17068	Oh, he's going go talk to him.
+17069	Oh yeah, this is some great weather we're getting.
+17070	No, no, I'm just making-
+17071	Oh my God, are you crying, girl?
+17072	Again! Again! Keep on the attack!
+17073	Not when you're C.O., you don't.
+17074	~sl:1.07~Could have said something, bro.
+17075	Come on!~n~~m~Oh.
+17076	Come on, now!
+17077	Aw, shit. Jay, you good?
+17078	What? Nuh-uh! Hey, hey, come back! You can be right after that.
+17079	Dude... I gotta get past.
+17080	~sl:0:3.43~If we can get, like, an air base contract for this shit,~sl:0.04~we don't need to sell to nobody else.
+17081	I seen you here before?
+17082	Where you going, pussy?
+17083	C'mon, show me what you got.
+17084	~sl:0:2.3~Dorean, get ready with a double for me!~sl:1~You listening?
+17085	Uh-oh! Nerves are getting to the batboy.
+17086	Wrong time.
+17087	I-I'm sorry I ran off,
+17088	Damn, your stick a dud, or something?
+17089	Good, baby, good!
+17090	~sl:0:2~Help you forget about your problems.
+17091	That was hot. You were sizzlin', mister.
+17092	~sl:0:1.93~Jay!~tone~ [laughs] ~tone~
+17093	~sl:1.02~God...
+17094	~sl:1.38:3.18~~tone~ [choking] ~tone~Hey! Get off of me!
+17095	~sl:0:2.2~What? Um... No.~sl:0.53:3.87~I mean, I don't know them... like I, like, a little, maybe, really. I don't...~sl:0.22~Not really at all, though, y'know?
+17096	Cool. First day of the rest of my life.
+17097	You only get one, man!
+17098	W-we'll be... just down there, at the end there.
+17099	Hey. You got any left?
+17100	Eh, actually not now.
+17101	Shit, can't a brother take a break?
+17102	You should go.
+17103	Don't go running off on me.
+17104	~sl:0:3.63~Yeah. Winner gets to choose the slam-pig for the loser.~sl:0.2~No back-outs. Gonna be epic, we already got one picked out.
+17105	He's playing with him, he's playing with him... it's all good!
+17106	Whatever, Chief.
+17107	You speak to him yet?~n~~m~Who?
+17108	See, dude? That's how you write a fuckin' Pester profile. Yes please.
+17109	You fucked up now, I'mma kill ya!
+17110	You talkin' to a lady?
+17111	~sl:0:4.38~Oh hold up, hold up... I'll be right back. Okay?~sl:0.09~Don't go anywhere.
+17112	is my ability to fuck shit up.
+17113	Sweep the leg!
+17114	But I'm your motor mouth, guys.
+17115	Yeah, so we got a little problem.
+17116	Guess that told him.
+17117	~sl:0.72:1.05~We were just wondering...~sl:0.49:1.84~have you done anything for your country lately?
+17118	Now you're just being rude.
+17119	Hey, over here!
+17120	Being a little shit as always, but I love him to death.
+17121	Nice. Thanks for that.
+17122	I'll be here!
+17123	Weak break, man.
+17124	That's bullshit, I did not, shut up!
+17125	You gonna have some more, Lu?
+17126	Okay, sounds good! Been waiting to see this island paradise.
+17127	I gotta get this one home, have fun!
+17128	Damn, you're putting me to shame with those moves.
+17129	Here she is. Lucia, this is Cal.
+17130	Whoops.~n~~m~Mamma mia, bro.
+17131	Move those hips!
+17132	~tone~ [scoffs] ~tone~You joking, old timer?
+17133	It's coming... you fuckin' ready?
+17134	That's my girl, Princess, right there.
+17135	~sl:0.52:0.56~C'mon!
+17136	Whoa, dude.
+17137	Vodka, gin, tequila and rum.
+17138	Ooh, that was smooth.

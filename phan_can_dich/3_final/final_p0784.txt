@@ -1,0 +1,342 @@
+# GTA6 VIET HOA | phan final_p0784 | 333 dong | id 436367-436699
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 333 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0784_ban_dich.tsv
+# --- nhom 0x38bf57a3deb029ed ---
+436367	Unknown Language: What's happening?
+436368	Unknown Language: Show them who you are!
+436369	Unknown Language: Target's over there!
+436370	Unknown Language: I'm in!
+436371	Nowhere to go! Give up!
+436372	Agh! Bitch!
+436373	Unknown Language: I see the target!
+436374	Unknown Language: Take them out! Let's go!
+436375	Unknown Language: Shit! I missed!
+436376	Unknown Language: Fucking hell!
+436377	Unknown Language: Agh... What the fuck?
+436378	Unknown Language: Stay on the guy, the guy!
+436379	Just give up, lady!
+436380	Unknown Language: Almost there! We're close!
+436381	Unknown Language: Lock it down!
+436382	Unknown Language: Grab them!
+436383	Unknown Language: Someone help me!
+436384	Unknown Language: You can die then!
+436385	Unknown Language: Don't stop! It's not over!
+436386	Unknown Language: You're dead! Dead!
+436387	Unknown Language: Need backup?
+436388	Unknown Language: We don't need to taker alive!
+436389	Unknown Language: No one has eyes on them? Seriously?
+436390	Unknown Language: Motherfuck! Too quick!
+436391	Unknown Language: Lost sight! Where's the other one?
+436392	Unknown Language: Here! Here!
+436393	Unknown Language: Eyes on the target!
+436394	Unknown Language: Don't let this fucker get around!
+436395	Unknown Language: Here's one more!
+436396	Unknown Language: You're fucked!
+436397	Unknown Language: Does anyone see the guy?
+436398	Unknown Language: Stay alert!
+436399	Unknown Language: On me! On me!
+436400	Unknown Language: You're all next!
+436401	Unknown Language: Come on, come on, come on!
+436402	Unknown Language: Get her now!
+436403	Unknown Language: Now! Go!
+436404	Unknown Language: The guy can shoot... watch out!
+436405	Unknown Language: Target is wearing armor!
+436406	Unknown Language: Follow after them!
+436407	Unknown Language: Run to mommy!
+436408	Unknown Language: Follow my lead!
+436409	Unknown Language: I'm good here, get the other one!
+436410	Man, you're fucked!
+436411	Unknown Language: Block off over there!
+436412	Shit, this fucking girl!
+436413	Unknown Language: Closer! Closer!
+436414	Unknown Language: Shit! I'm hit!
+436415	Unknown Language: I don't understand?! How the fuck is this happening?
+436416	Unknown Language: Stop the fucking vehicle!
+436417	Unknown Language: Can anyone see the girl?
+436418	Unknown Language: Come on, show yourself...
+436419	Unknown Language: Motherfuckers...
+436420	Unknown Language: Where are they hiding?
+436421	Unknown Language: Don't let them go!
+436422	Unknown Language: Argh.... Stupid fucking place to die...
+436423	Unknown Language: Back off now!
+436424	Unknown Language: Stay tight!
+436425	Unknown Language: Are they all there?
+436426	Do it already, pussy!
+# --- nhom 0xb6c25be08df34720 ---
+436427	The Zorrusso was destroyed.
+436428	The Zorrusso was abandoned.
+# --- nhom 0x7672c8b715284714 ---
+436429	You went back to the penthouse.
+436430	Dardan realized you stole the fob.
+436431	Offer or refuse to help ~o~Mattia~s~
+436432	Wait for ~o~Mattia~s~
+436433	Wait for Lucia to distract ~o~Dardan~s~
+436434	Go back to ~o~Mattia~s~
+436435	Steal the ~o~key fob~s~
+436436	Go back and regroup with ~o~Mattia~s~
+436437	You could not leave the penthouse.
+436438	Mattia did not get to the hospital on time.
+436439	Wait in the elevator
+436440	Get Mattia to the ~o~hospital~s~
+436441	Use an ~o~elevator~s~ to find a vehicle
+436442	Kat was injured.
+436443	Get in the helicopter
+436444	Drive out of the penthouse
+436445	Tell ~o~Mattia~s~ you failed to steal the key fob
+436446	You angered Dardan.
+# --- nhom 0xe84166702686b6ac ---
+436447	WHAT REALLY HAPPENED?
+436448	IT'S ON TAPE...
+# --- nhom 0x926fdebf85e6149f ---
+436449	Come the fuck out here, it's over, you're done!
+436450	That's our girl! Let's get her.
+436451	Let's get a perimeter up, come on!
+436452	Can we hurry this up, guys?
+436453	Try not to cry, bro!
+436454	That asshole got a ride!
+436455	Gonna take their flank!
+436456	Final warning, asshole!
+436457	That means right now!
+436458	Are you seriously just gonna hide? Come on...
+436459	Gonna be messy if we have to come get you!
+436460	Looking upstairs.
+436461	Just another dead girl!
+436462	Where'd this asshole go?
+436463	You really fucked up your life, Lucia!
+436464	That's him! Let's take him down.
+436465	Hey... yeah, I think I have her.
+436466	You're not surviving this one, Jason!
+436467	Don't move! Not feeling so tough now.
+436468	Might be something here...
+436469	Hey, don't, don't do it... We can work something out, right?
+436470	Oh yeah, that's them. I'll get 'em.
+436471	Go! Move closer!
+436472	Beg for your life, you little fuck.
+436473	There's our target!
+436474	C'mon, let's just talk this out.
+436475	He's trying to run! Get him!
+436476	You guys wanna just shoot yourselves and save us all some time?
+436477	They're here. Don't fuck up.
+436478	Where the fuck you gonna go?
+436479	Fuck, in there!
+436480	Don't you run from me!
+436481	Yeah, we'll find you! We'll fucking find you!
+436482	Fuck! One of ours just went down!
+436483	Their gonna have to identify you from those gold teeth!
+436484	Not telling you again! Stop!
+436485	Got a runner! Go!
+436486	Set a box. This asshole isn't going anywhere.
+436487	I'm here, where we at?
+436488	You're gonna be breathing through a tube when we're done!
+436489	Gimme a turn!
+436490	Get the doors!
+436491	It's over! Time to come out here!
+436492	Yeah. That's the target. Moving in.
+436493	Let's go then...
+436494	Shit, lost this one!
+436495	Hey, new target!
+436496	One down! Halfway there!
+436497	Feeling pretty ballsy, huh? Come the fuck out, you guys.
+436498	I think I see him...
+436499	Just come talk to us! There's nowhere to go!
+436500	Shit, lost them!
+436501	You're fucked, okay? Out of the building! Let's go!
+# --- nhom 0x321236d26afde58d ---
+436502	Wait, wait, wait look...
+436503	Hello? I need police, I'm getting harassed.
+436504	No, like, if you wanna take care of this, go ahead.
+436505	Literally no, not again. No.
+436506	Get down! Stop being so weird.
+436507	You're literally barely even a man!
+436508	Go, you fucking weirdo!
+436509	You're just... oh fuck, bro, chill.
+436510	Move already, bro, like seriously!
+436511	Literally, like...
+436512	Okay, sit there and think about what you did then. Weirdo.
+436513	You should be fucking, embarrassed!
+436514	You know what, I cannot even believe I've been wasting this much time on you. Like who even said you were worth it?
+436515	Whoa, hey, hey, you have to chill.
+436516	Okay, so like I'm busy? Can you not act like a bratty tourist right now?
+436517	Uhh, I'm not tryin' to talk right now.
+436518	Stop, like what the fuck is wrong with you?
+436519	I mean yeah, I guess.
+436520	I actually can't right now, I'm like, traumatized, you're insane.
+436521	Ugh. What was I even doing?
+436522	Hello? I'm still here.
+436523	Go away, okay?
+436524	Can you grow up? Like...
+436525	Oh my god, back up, I can literally smell you.
+436526	No, but like seriously, go away.
+436527	Okay, no we're done, so leave us alone.
+436528	Do you not see that I'm trying to, like, decompress right now?
+436529	Hello? Personal space?
+436530	No, no, wait, say what you just said again.
+436531	Ow... why?
+436532	Okay no, let's go. 'Cause we're not doing this.
+436533	What is up with you? Huh?
+436534	Are you, like, lost or something? Like I don't get why you're so heavily like, on my ass right now.
+436535	Um, yeah? What is it?
+436536	Like fucking sad!
+436537	Please stop...
+436538	Are you ready to order?
+436539	No... you already did enough, okay?
+436540	We want you to leave, bro, go!
+436541	Wait, they went that way I think.
+436542	No, no, no, no, no, no, you cannot be here again!
+436543	Fuck off! Who are you?
+436544	That's my friend, what the hell?
+436545	So, now you're quiet? You don't have anything to say? Well good because nobody wanted to hear you anyway.
+436546	Okay wait, no, are you talking shit?
+436547	Oh wow, so many of you, love that.
+436548	Are you dumb? Like what's not adding up here?
+436549	You're literally pissing me off, bro!
+436550	You, don't know what's wrong with you, so I'm gonna be the one that tells you, okay? Like I'm doing you a favor, you should be thanking me
+436551	I wanna go, let's do something.
+436552	No, like for real.
+436553	God please!
+436554	That's them right there! Please use your gun, bro.
+436555	Try not to cry, okay?
+436556	Oh my god, what happened?
+436557	Argh fuck it!
+436558	Oh my god, why'd you even do that? Like okay, you proved you're a piece of shit, do you want a fucking medal?
+436559	It would be nice if you could, like, not bulldoze your way past me, you literal neanderthal.
+436560	You're not even pretty!
+436561	Like are you this desperate for attention that you have to go around harassing people?
+436562	Ugh, can you go help them?
+436563	You're doing way too much, okay?
+436564	Um, who's even listening to you? Like...
+436565	I don't even wanna see you anymore, you're like, scarring my eyeballs.
+436566	Okay no, you're like, beyond help. I'm so done.
+436567	Ohh my fucking god, no, you didn't come back. You cannot be that dumb.
+436568	Yeah, you know what, actually, you go and process all that, I'm gonna continue being fucking amazing.
+436569	Wait, did we meet somewhere before?
+436570	We're talking, that doesn't mean you listen.
+436571	Um, excuse me? What did you say?
+436572	You want me to notice you that bad?
+436573	Stop! Why are you even doing that?
+436574	Oh good, now everybody here can see how big of an ass you are.
+436575	Yeah, no, I'm leaving.
+436576	Are you tryin' to, like, ask for my number or something? 'Cause why are you just like “over” there?
+436577	Yeah, no we're busy.
+436578	Are you trying to break me in half with your wide-ass shoulders, like, why are you built like a square?
+436579	See okay now, I'm gonna have to put you on Snapmatic, like, no, you're getting exposed.
+436580	Oh my god! What did I do?
+436581	Aw, you're sweet.
+436582	Oh, and by the way, I was just doing this 'cause I was bored. So, fuck you.
+436583	Okay, you can go if you're gonna be nosy.
+436584	Okay no, I'm not even gonna do this.
+436585	You're not doing this!
+436586	Okay, fuck off, nobody wants to hear you.
+436587	Okay, you have fun with that, 'cause I'm so done.
+436588	No, yeah.
+436589	Oh, um, did you need something?
+436590	The cops are on their way, so...
+436591	I'm literally gonna call the cops on you right now. I'm not even playing!
+436592	My phone, are you dumb?
+436593	Oh, and by the way, your skin looks like shit. Fucking moisturize, you fucking hag.
+436594	Can we please just go! Come on!
+436595	Gah! Are you... serious?
+436596	Such a scrub...
+436597	Okay, so anything else or are we done here?
+436598	Hello, can you like, do something?
+436599	Imagine thousands of people seeing you be this much of a loser, like wow, that could not be me.
+436600	This is exactly what you get for trying to like, victimize me, fucking weirdo.
+436601	I'm fine, I deal with people like this all the time at my job.
+436602	You know what, no, I'm not wasting my energy on you.
+436603	You're pathetic, bro! Like a complete loser.
+436604	Have fun going viral, weirdo.
+436605	Look, I can just go, okay? Like I'm not even here.
+436606	I can't wait to see your mugshot online.
+436607	Okay, no, no, no, no, I'm done, okay? I'm done!
+436608	This thing's kinda messed up, but I think you like already know that.
+436609	Bro, you need to chill, like, seriously!
+436610	Why are you sloppy-drunk in public, that's so embarrassing.
+436611	Um, I'm talking to my friend, what do you want?
+436612	I honestly can't. No, I'm leaving.
+436613	Is that all you want?
+436614	You did not just do that.
+436615	Dude, if you're gonna pussy out, just let me handle it.
+436616	Are you fucking back? Seriously?
+436617	Okay look, we're not dealing with you or your shit anymore, so fuck off.
+436618	You're a fucking psycho, what the fuck?
+436619	You know what? Some of us have jobs and don't have time to waste on losers like you.
+436620	Do you really wanna push my buttons right now? Like do you really?
+436621	I hope your parents are dead. So, they don't have to see how pathetic you look right now. I also just lowkey hope they're dead.
+436622	How am I supposed to know?
+436623	Wait, you're talking to me?
+436624	Thanks for scooting with us, babe!
+436625	Actually, no, I'm not done telling you everything that's wrong with you
+436626	Fine, bro, it's fine...
+436627	Um, wait...
+436628	Okay wait, so about what I said before, it was just like, banter okay? Like jokes... They weren't even funny though I know...
+436629	That was like, too extra...
+436630	Okay, you're pissing me off, so can you go?
+436631	Bro, why are you being like this?
+436632	You know what? I'm just gonna go, 'cause you're doing too much.
+436633	Um, wow, you sound like my mom.
+436634	Okay. Okay. What else do you have to say, since you wanna be a fucking comedian.
+436635	Don't touch her, what's wrong with you?
+436636	So, do you like, need something, or what?
+436637	Um... are you okay?
+436638	Oh my god, imagine if you weren't bitching right now, wouldn't that be like, wild.
+436639	Stop being so annoying, bro.
+436640	Bro, yes...
+436641	Can you stare any harder? Damn.
+436642	Oh, and in case you're wondering, you're like, such a turnoff. Like I'm literally dry now, thanks.
+436643	Be grateful we're letting you off easy!
+436644	Thanks for using Scooter Bros! Drive safe!
+436645	Oh... my fucking god...
+436646	Oh my God, you're a premium member, I like, love you.
+436647	You're not gonna freak me out with whatever you're doing.
+436648	Are you trying to like, follow me?
+436649	Are you... for real?
+436650	We won't say anything, please, just go!
+436651	Back off, what the fuck?
+436652	Who fucking said you could talk?
+436653	You need, like, mental help!
+436654	I... don't even have to do this. Like you're literally not worth my time.
+436655	Just relax, girl, I'm gonna handle this, okay?
+436656	Okay, I know I'm like a baddie or whatever, but you're looking like, way too hard.
+436657	Bro, I didn't even see you!
+436658	People like you just have, like, no manners, like honestly why are you like that, were you raised like that? Did you not get enough attention at home?
+436659	Don't even, 'cause I was leaving anyway, like...
+436660	Okay, if you're gonna be weird, then go ahead.
+436661	You're fucking sick, bro.
+436662	Yeah I didn't even see anything, so...
+436663	Come on, you're gonna make me late!
+436664	Literally a ho...
+436665	Stop, why are you even doing that?
+436666	No, no, no, no, wait, what did we even do? We were literally minding our business, like, what the hell is wrong with you?
+436667	Okay, and you literally look like the palmetto bug I stepped on the other day, so you can't even talk.
+436668	Hello? I need a SWAT team, I just got like, mauled
+436669	Okay, well be chill next time, jeez.
+436670	Can I help you, like?
+436671	Oh my god, bro, what do you want now?
+436672	I'm still not done!
+436673	Yeah, and don't even think about trying me again!
+436674	Please, please just leave me alone!
+436675	Is this like for a prank video or something? 'Cause those are super lame.
+436676	Where do you even think you're going? Like you wanted a bitch and you got her! You can't deal with it anymore? Your feelings are hurt now?
+436677	I would hate to be as cringe as you, like honestly, it's giving, like, complete meltdown, like the second-hand embarrassment is crazy.
+436678	You're so lame, bro, like why do you even have to be rude? Or is this like just your personality or something, cause no wonder nobody likes you.
+436679	I don't even need this right now.
+436680	No seriously, what's your problem?
+436681	What was that? I mean, go off, I guess...
+436682	You know what, no, I'm done with you, man. Go to therapy, maybe then you won't be such a dick.
+436683	Okay, well good luck with the cops.
+436684	Oh my god, are you good?
+436685	Oh my god, if you like me just say that.
+436686	You know what? No, you're not even worth it.
+436687	Literally no, why, are you like this? Like imagine being this shitty of a person.
+436688	Honestly, I've heard worse at work so you're gonna have to do, like, way better than that.
+436689	Fix your fucking hair!
+436690	Don't just act like I'm not talking to you!
+436691	Look at you, you're literally so gross, like, put on some fucking deodorant before you burn my fucking nose off. You smell offensive.
+436692	Okay, so I can hear you just buzzing around me like a mosquito, like can you fuck off?
+436693	Can you get off? What the fuck?
+436694	Did you like want something, or... what?
+436695	Your table's over there, try not to get lost.
+436696	Oh my god, you know what? I am blocking you, but like, in real life. So, bye.
+436697	Is this what we're doing?
+436698	I can't, like...
+436699	Okay, you might have a crusty little dollar store trap phone or whatever the fuck, but my phone costs more than you, okay? Because I actually work for a living, you fucking junkie.

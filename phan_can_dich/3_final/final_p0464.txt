@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0464 | 350 dong | id 354961-355310
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0464_ban_dich.tsv
+# --- nhom 0x4451b89c525f7612 ---
+354961	REC
+354962	HHH
+354963	PIS
+354964	JMM
+354965	SPK
+354966	ALX
+354967	WCB
+354968	PYN
+354969	PAT
+354970	HRD
+354971	BLY
+354972	TAM
+354973	MAC
+354974	MON
+354975	RDY
+354976	ZIG
+354977	RED
+354978	TIM
+354979	JAM
+354980	CLD
+354981	CMC
+354982	DRM
+354983	LOW
+354984	ARH
+354985	CHS
+354986	ZUC
+354987	BBL
+354988	RES
+354989	HLW
+354990	JMA
+354991	SMS
+354992	SUX
+354993	GAM
+354994	FIS
+354995	JLL
+354996	STD
+354997	TNK
+354998	CAM
+354999	HGW
+355000	FEL
+355001	RSG
+355002	KJB
+355003	BEA
+355004	HIR
+355005	DIV
+355006	MAT
+355007	BUK
+355008	FNL
+355009	APP
+355010	S4S
+355011	TNY
+355012	DOG
+355013	JNA
+355014	CNT
+355015	N/A
+355016	HRB
+355017	EZZ
+355018	BNK
+355019	GMH
+355020	SEA
+355021	STE
+355022	HLP
+355023	SPH
+355024	SII
+355025	ARD
+355026	KTY
+355027	JBP
+355028	UNC
+355029	BUN
+355030	FUN
+355031	COK
+355032	CUM
+355033	CRV
+355034	GON
+355035	BSU
+355036	KAT
+355037	RAC
+355038	CHA
+355039	DOX
+355040	CAT
+355041	HOT
+355042	UFO
+355043	LLS
+355044	SBF
+355045	ARW
+355046	REN
+355047	FNW
+355048	AND
+355049	TMI
+355050	BEL
+355051	ELC
+355052	LJG
+355053	ABE
+355054	AGM
+355055	CRG
+355056	SKU
+355057	UPY
+355058	LIL
+355059	CAR
+355060	RAH
+355061	TTH
+355062	KEN
+355063	KTH
+355064	ETH
+355065	CIM
+355066	RAN
+355067	TED
+355068	TNA
+355069	JYL
+355070	EBS
+355071	JAC
+355072	ALB
+355073	MRC
+355074	GIO
+355075	MAD
+355076	FNG
+355077	CHP
+355078	CHI
+355079	BIL
+355080	KIX
+355081	GME
+355082	MUM
+355083	CSC
+355084	JHN
+355085	CBA
+355086	ALC
+355087	JWA
+355088	POM
+355089	HJG
+355090	USA
+355091	GER
+355092	BNG
+355093	CRS
+355094	HNT
+355095	BYE
+355096	CHD
+355097	ULP
+355098	TIT
+355099	BCH
+355100	SHY
+355101	TRV
+355102	CJH
+355103	YTT
+355104	TJR
+355105	PAM
+355106	LEO
+355107	ASS
+355108	DON
+355109	BBY
+355110	OSC
+355111	MAR
+355112	WYM
+355113	SAL
+355114	YUE
+355115	DRG
+355116	FUD
+355117	MDY
+355118	TZM
+355119	CHK
+355120	CHE
+355121	SPC
+355122	SAB
+355123	STN
+355124	YLD
+355125	NAT
+355126	LAW
+355127	FLS
+355128	MIA
+355129	BNY
+355130	ZAC
+355131	JAY
+355132	BBT
+355133	LVD
+355134	ECO
+355135	PTT
+355136	MRS
+355137	HAM
+355138	FRY
+355139	YNG
+355140	GZL
+355141	GAR
+355142	GOR
+355143	DCR
+355144	EMG
+355145	FOX
+355146	BEE
+355147	DRE
+355148	MRV
+355149	TOM
+355150	FET
+355151	APX
+355152	AIL
+355153	KNG
+355154	EPM
+355155	WKT
+355156	END
+# --- nhom 0x1939cc33a041f6d7 ---
+355157	I'm about ready to fuck you up!
+355158	'Ey someone broke in!
+355159	Help me look for this fucker.
+355160	Someone fucking with the Pinoy boys?
+355161	Guys, come here! Someone broke in!
+355162	Bodies on me, now!
+355163	Guys come here, let's show this fool what's up!
+355164	Yeah, fuck with us! See what happens!
+355165	Nah who the fuck are you guys?
+355166	Guys get the fuck over here!
+355167	Where you at, bro...
+355168	Is this attack of the fucking junkies? What the fuck?
+355169	Yo, help me light this fucker up!
+355170	Is this asshole a cop?
+355171	I find this fucker, they're toast!
+355172	'Ey, I found them!
+355173	Nah this my fight now too!
+355174	Funny shit, bruh.
+355175	Yo, deal with the fucking junkies c'mon!
+355176	Yo, I'm being for real! No freebies! Get the fuck outta here!
+355177	How the fuck did I lose them?
+355178	Nah it's nothing, forget it.
+355179	I'm talking to you, fool. No freebies... beat it!
+355180	Fucking junkies, man...
+355181	Yo, how the fuck you get in here?
+355182	Pinoy boys don't play!
+355183	Protect the fucking goods!
+355184	Get those fuckers!
+355185	Fuck! Shoot their tires!
+355186	Fuck this, we're done.
+355187	Ergh, gross.
+355188	'Ey... fuck you doin' in here, junkie?
+355189	'Ey come over here!
+355190	Chase her! Come on!
+355191	Keep walking, fools.
+355192	'Ey! Fuck you!
+355193	'Ey, the fuck you think you're doing here?
+355194	You know what I'm saying? You feel me?
+355195	Fuck it, it's on!
+355196	Find them, spread out!
+355197	Nah, you're done now!
+355198	Fuck outta here, pussy.
+355199	Come here, look at this!
+355200	Yo... the fuck is your junkie ass sniffing round for?
+355201	Yeah, where you going? Where you going?
+355202	I think they're gone! It's done...
+355203	Last chance, dog! Say you're sorry or say your prayers!
+355204	I got this one, you get the other!
+355205	'Ey, 'ey, stop! Don't fucking move!
+355206	Ayo, we got a live one!
+355207	Found 'em! They're right there!
+355208	Go, you know what I'm saying?
+355209	Leave before I fuck you up!
+355210	Yeah, dog, fuck outta here!
+355211	Take your jokes and fuck off, clown.
+355212	You heard 'em! Let's go!
+355213	There's a weird vibe around here, man...
+355214	I'm not fucking around! Bounce!
+355215	Yo, another one!
+355216	Coming, bruh, chill.
+355217	You fuckers are cooked!
+355218	Come out and play already!
+355219	Shit I lost mine!
+355220	You hear that? The fuck?
+355221	Come, check it!
+355222	Don't shoot the fucking tank, bro!
+355223	'Ey, you snuck in the wrong spot!
+# --- nhom 0xaeff3d5e080218c2 ---
+355224	Move, fool! This all me!
+355225	Get the fuck away from 'em.
+355226	Aye, bitch!
+355227	Aye! Stop your vehicle!
+355228	Your bitch ass ain't getting in here!
+355229	Stop acting stupid, fool.
+355230	Who the fuck's there?
+355231	Sup, Jay? What you been on, big dog?
+355232	Whatever... Fucking lame.
+355233	Bro! Fucking leave!
+355234	Fuck you tripping for, dawg?
+355235	You fucking tweaked out, stupid?
+355236	Aye, let's go.
+355237	Fuck, fine... Fucking bitch.
+355238	Keep being a bitch then, all quiet and shit.
+355239	Fool, you're such a bitch!
+355240	In Spanish: Calm down! Fucking relax, boy!
+355241	Yeah, well stay fucking quiet, bitch...
+355242	Fucking bull shit, dog...
+355243	I know your lame ass ain't VIP! Get out!
+355244	I ain't afraid of getting locked up! You?
+355245	Aye, yeah!
+355246	Keep staring and see what happens, fucker!
+355247	Don't even try it, bro...
+355248	Aye! Get outta there!
+355249	Fool! I ain't doing this shit again!
+355250	In Spanish: Shit! Fuck this alarm.
+355251	Forget this shit, I'm fucking over it.
+355252	You fucking serious, homie?
+355253	Fuck you looking at, dog?
+355254	Fuck your bitch ass! I'm outta here.
+355255	Head in.
+355256	Hell nah, fool! Fuck this stupid ass job!
+355257	Get out the car, pussy! Let's fucking go!
+355258	How about you talk to me, huh? Bet you fucking won't!
+355259	Buster...
+355260	A'ight, I need to stay lowkey...
+355261	Hell nah! I ain't doing shit for you!
+355262	Fuck it, a'ight. Just don't fuck with us...
+355263	Oye! Wait for a sec!
+355264	Shit! Chill, fool!
+355265	Fuck outta my house before your ass gets got!
+355266	You ain't gonna do no stupid shit, right?
+355267	Fucking stop! For real!
+355268	Fool! I'mma snap those legs if you don't fuck off!
+355269	Bro, don't fucking touch me!
+355270	I'mma 'bout to say fuck it and call the cops! For real!
+355271	I'mma take that head off next time!
+355272	Fuck you being a bitch for? Move!
+355273	A'ight, weirdo.
+355274	Get the fuck! Off! Me!
+355275	Fuck's with the staring?
+355276	Mark ass bitch!
+355277	Aw hell nah! You fucking wild!
+355278	Nah, fool, take your ass home.
+355279	Nah dog... Let's run it...
+355280	Fuck off, bro. Try another spot.
+355281	Aye nah! You need to fucking leave!
+355282	You trying to get active, dawg?
+355283	Stupid fucking lame!
+355284	A'ight, fool! What you want?
+355285	Yeah, neither of us got time for you.
+355286	I'mma beat your ass if you don't get down!
+355287	In Spanish: Yeah, boy! Show that bitch what's up!
+355288	That shit sounded crazy, god.
+355289	The fuck you doing, dumbass?
+355290	Yeah, nah, this ain't worth the shitty ass pay.
+355291	A'ight! I'm always fucking down!
+355292	Hey! One of you fools gotta get on this bitch!
+355293	In Spanish: No way! You trynna get knocked out?
+355294	What, fool? In Spanish: Fuck off!
+355295	Let's get it jumpin', fucker!
+355296	I'mma beat your ass to death!
+355297	Nah,  nah,  nah,  you think again my friend...
+355298	Nah, yeah, you gotta go.
+355299	Fuck it, vámonos.
+355300	Nah dog, fuck outta here.
+355301	Hell nah, bitch, fuck that!
+355302	Fine. But no dumb shit, 'kay?
+355303	In Spanish: Come here. I wanna chat with you.
+355304	Shit, alright, we don't got no beef...
+355305	Leave, mother fucker!
+355306	Step the fuck back, homie!
+355307	Fuck you gonna do now, pussy?
+355308	I'll smoke your ass right here, fucker! This is my house!
+355309	I'll take another body bro! Fuck it!
+355310	Don't fucking come back!

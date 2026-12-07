@@ -1,0 +1,226 @@
+# GTA6 VIET HOA | phan story_p0573 | 219 dong | id 181477-181695
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 219 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0573_ban_dich.tsv
+# --- nhom 0x4e96e8cfc4b4b5d6 ---
+181477	Just a danger to those cocky ass fish you're tryin' to catch... so you wanna try it?
+181478	Hope the next innovation turns out better.
+181479	Oh... ah... damn... that's not great...
+181480	You doing a little diving? You notice how all the fish down there look at you like you're an idiot? I got something that'll fix that, let me show you!
+181481	Ergonomic design. Increased range. Decreased diver lethality. You just watch out.
+181482	Woo! There she blows!~tone~ [laughs] ~tone~
+181483	~sl:0:3.02~Ah. You know what you need? This.~sl:0.01:1.96~This here is the Finbuster.~sl:0.04~This thing waits for no fish, it hits 'em with a electromagnetic pulse.
+181484	So you wanna talk to them, or do you want me to?
+181485	Shit, okay, you've gone tongue shy on me. It's alright.
+181486	Just enjoying some time on the water. It's kinda nice out here.
+181487	~sl:0:1.57~Hey, come look at this!~sl:0.04:4.32~Huh? Try catching all this with a rod!~tone~ [laughs] ~tone~
+181488	Oh fuck! That's how it's gonna be? Goddamn!
+# --- nhom 0x322869c4edc354f3 ---
+181489	I ain't hearin' any tickin' or knockin'. You?
+181490	Hey! Look what the cat dragged in!
+181491	Wyman. Man. She's looks great.
+181492	Yeah. Good mounts. She's holding steady.
+181493	~sl:0:1.1~Boom!~sl:0.71~Healin' hands, boy. Healin' hands.
+181494	Nah. New hoses are good.
+181495	No leaks?
+181496	Man, this thing's better than when it rolled off the lot back in '67.
+181497	~sl:0:0.61~Yeah.~sl:0.15:1.23~She's holdin' steady!~sl:0.29~Good mounts!
+181498	C'mon, Sparks! Let's grab a beer! I'd say we earned it!
+181499	You fuckin' said it.
+181500	Yep. Carb rebuild did its thing.
+181501	She's all yours. Don't get into too much trouble.
+181502	Wyman. Man. She looks great.
+181503	~sl:1.2~There ain't nothin' smoother!
+181504	She's all yours. Don't get into too much trouble, huh?
+181505	She ain't runnin' hot either.
+181506	~sl:0:1.17~That's a good idle.~sl:0.59~Smooth as uh, dick skin.
+# --- nhom 0x8cab1891e5a5c624 ---
+181507	~sl:0:1.03~I know, but...~sl:0.16~we could do something less likely to put you back in the hospital?
+181508	~sl:0:2.31~I'm just remembering our house in the Keys.~sl:0.29~That new carpet, new curtains, even that stupid coffee table...
+181509	Yeah, sure. I love dirt bikes.
+181510	You know, I lived near a place like that when I was growing up.
+181511	Please. You know I'm competitive as shit...
+181512	Let's see.
+181513	~sl:0:1.8~Hey, you didn't tell her about what's going on, right?~sl:0.41~Probably not safe.
+181514	You think she'll spend it all on more Zombix?
+181515	~sl:0:1.55~Mattia fucked up so bad,~sl:0.1:2.8~I bet he's wearing some concrete boots one hundred feet under that yacht.~sl:0.21~All that noise, someone's gotta pay.
+181516	How about paying a visit to those pill dealers at the bowling alley?
+181517	Oh, was it now?
+181518	~sl:0:1~Be honest,~sl:0.47~are you ready to get out of this town as much I am?
+181519	~sl:0.66:1~Yeah,~sl:0.33:2.87~it's feels like there's no way out for us without some serious cash,~sl:0.07~but, if it makes you feel any better...
+181520	It's hot though so, we gotta be fuckin' careful.
+181521	Cool. After you.
+181522	Babe, are you sure you're ready for something this physical?
+181523	Yeah, I mean... wasn't all bad, but yeah. Time to go.
+181524	No, I mean it. It was working for me.
+181525	Don't look back, Lu. There's no point.
+181526	Let's try the mud park that guy Wyman was talking about.
+181527	How 'bout trying to get some of that prize money at the mud park?
+181528	But really, Lu, I think this is our ticket.
+181529	You think they could have someone watching her?
+181530	So, what you think's on the drive?
+181531	~sl:0:3.68~My mom has been texting me, she wants to meet up and get coffee.~sl:1.41~I figured when I get to the city, I'll reach out.
+181532	Easy. I got this, no problem.
+181533	~sl:0.93~Nope...
+181534	Ehh, I don't know.
+181535	~sl:1.95~Oh please, stop.
+181536	So you're not pissed at me?
+181537	~sl:0:3.13~Yeah, that's how it goes when you have money, life treats you different.~sl:0.41:2.12~There's no way to exist in this world~sl:0~without a fat bank account with all the zeros.
+181538	Let's see what else they got here first.
+181539	Uh huh. Are you ready?
+181540	~sl:0:1.7~The place blew up with him in it.
+181541	Yo, how about hitting that pawn shop I told you about?
+181542	~sl:0:1~Not really.~sl:0.44:2.55~One time, the cook told me my skin looked delicious.~sl:0.7:3.02~Ugh. I thought about trying to steal some of their cash,~sl:0~but some other guy tried before I could.
+181543	~sl:0:1~Are you kidding me?~sl:0.74~She does not need to know about any of this.
+181544	Eh, we can come back sometime. Let's call it.
+181545	Keep practicing and maybe we'll find out.
+181546	~sl:0.97:1.18~I'm gonna text Dre'Quan,~sl:0.24~see if he's had any luck finding us somewhere to stay in the city.
+181547	~sl:0.57~What? You think they're scary?
+181548	Heh. I'm curious.
+181549	Sounds like he didn't know how to improvise.
+181550	Wanna head to the motel, start packing up?
+181551	~sl:0:1.41~Yeah I know, but,~sl:0.43:1.38~I swear if I keep putting her off~sl:0:3.12~she's gonna call the cops and tell 'em I was fucking kidnapped or something.~sl:0.14~You know how she is.
+181552	~sl:0:1~Really?~sl:0.14:2.28~Seems like exactly the kinda place she'd be into,~sl:0.44~with the scary tattoos and everything...
+181553	Thanks. I can't imagine it's super high security.
+181554	~sl:1.27~Okay, I'll think about that.
+181555	Well, I'm intrigued.
+181556	~sl:1.13~I like how you're thinking.
+181557	Some part of this has gotta be easy.
+181558	You two came a long way, huh?
+181559	~sl:0:2.74~What good's that gonna do, we just keep rolling.~sl:0.38~Look for opportunities, keep our eye on the endzone.
+181560	Wanna head back to the motel, pack our shit?
+181561	I think it's blackmail. That's what's on it.
+181562	Huh, I wonder what he's got goin' on...
+181563	~sl:0:2.54~Trust me, you're gonna love this place.~sl:0~Just uh, try not to get too distracted in there, alright?
+181564	Careful. You know she's gonna be asking a lot of questions.
+181565	How'd it go for him?
+181566	~sl:0:1.74~Oh yeah? How much you paying?~sl:0.19:1.24~I don't do this shit for free.~sl:0.3~Or, y'know, maybe you could do a dance for me?
+181567	~sl:0:2.27~Listen, that many people after it, this much stink,~sl:0.64~the trick will be finding the right person to fence it.
+181568	That's cool. We could always come back.
+181569	Yeah, I been waiting.
+181570	You kiddin'? I'm a laser, baby. Focused.
+181571	Mm. Fair.
+181572	~sl:2.81:2.86~I still have no idea why she wanted to meet here though.~sl:0.51~Shit's creepy.
+181573	Mind if we go pickup my ride from the impound?
+181574	Yeah. We got stuff to do.
+181575	Yeah, well, I guess we'll see.
+181576	~sl:1.31~Ugh. There's dirt in my teeth.
+181577	Passkey to some Swiss bank account, something like that.
+181578	Yeah, let's join the crew. If he ever actually calls.
+181579	~sl:0:1.76~If this guy D's working for can't do it,~sl:0.24~we'll find someone else.
+181580	After all those robberies in the area, these guys mighta beefed up security.
+181581	Yeah, a little bit.
+181582	~sl:0:1.53~As long as it's not cooking meth or something,~sl:0.01~I think we should do it.
+181583	~sl:0:1.36~Just worry about the prize money.~sl:0.49:1.39~If it's as good as he says it is,~sl:0.05~we're gonna need you to bring it, too.
+181584	~sl:0:3.05~Just try not to get too distracted in there, alright?~sl:0.43~'Cause you're gonna love this place.
+181585	~sl:0:2.4~Since she tried to scam me? Yeah.~sl:0.81~But we got something beautiful now.
+181586	~sl:0:2.13~How about we swing by that bowling alley,~sl:0.34~see what's up with those pill dealers?
+181587	~sl:0.67~For what?
+181588	~sl:0:1.94~They're on the clock. It's like a factory in there.~sl:0.27~I'm surprised they didn't have lab coats.
+181589	So, you wanna walk around? Or are you ready to go?
+181590	Aw, okay, yeah. I can't imagine it's super high security.
+181591	What you thinking about?
+181592	~sl:0:1~Sure, yeah.~sl:0.42:1.61~After all those robberies in the area,~sl:0.07~these guys mighta beefed up security.
+181593	You just want it to be that, cause it's easy.
+181594	~sl:0:1.1~Tighten up our riding?~sl:0.51~What the fuck, it was chaos out there.
+181595	How 'bout we walk around a bit first?
+181596	~sl:0:2.91~Yeah, gas-station-turned-meth-lab.~sl:0.27:1.85~It was across the street from a shitty apartment~sl:0~me and my mom were in for a second.
+181597	~sl:0:1.62~For linking us up with Mattia.~sl:0.54:2.36~For bringing this world of shit down on our heads.~sl:0~I mean, I'd be a little pissed.
+181598	~sl:0:2.9~Yeah. There were a lotta guys in there.~sl:0.22:1.61~Some serious equipment.~sl:0.39~You'd think pill dealers would be a little more relaxed.
+181599	No way, they have swamp buggies?
+181600	You wanna hit up that pawn shop you told me about?
+181601	Ah, yeah. That does make me feel better.
+181602	You kidding? I'm a laser, baby. Focused.
+181603	~sl:0:5.21~Yeah, how they're probably like back on that yacht, partying, living the life,~sl:0.18~while we're out here grinding and eating shit.
+181604	Oh, like robbing people at gunpoint?
+181605	Tell me.
+181606	Not if she wants her kid out of that dump.
+181607	Well, they don't make it easy, huh?
+181608	Hey, you ready to go see Vicki?
+181609	You think they're still partying on that yacht?
+181610	For real though, you looked pretty good up there.
+181611	Yeah. Let's see what she's got for us.
+181612	Our retirement plan, that's what's on it.
+181613	Wait, seriously? So what, you don't want me to reach out?
+181614	The hard drive in the bag? What you think's on it?
+181615	You know, I keep thinking about Mattia and Kat.
+181616	So, you ready to go see Vicki?
+181617	You don't wanna know.
+181618	I guess it's that time.
+181619	What you think about going to pick up your ride from the impound?
+181620	Man... They got all types of shit in here...
+181621	Those pieces of shit?
+181622	~sl:0:1~Tommy's crib.~sl:0.57~You don't know how good you got it when you do, huh?
+181623	~sl:0:0.9~What're you thinking?~sl:0.04~Check it out, or you wanna get out of here?
+181624	~sl:0:1.73~Place like that, it's good have a plan.~sl:0.12:1.85~You know what you're bringing in and how you're getting out.~sl:0.25~Or just know how to improvise.
+181625	I just fuckin' love you.
+181626	Were they nice neighbors?
+181627	Mmhmm. Maybe you uh, put on a private show for me later?
+# --- nhom 0xe8f9df6c8ee7fe3d ---
+181628	Okay, Grab a drink. Make yourselves at home.
+181629	Mmm, sí, we was gonna do that anyways, but thanks.
+181630	You love us real bad! Why this gate still closed? You ain't enjoying the show? You might just need a private one. Buss this thang open, boo!
+181631	Fucking animal, bro.
+181632	No, the fuck? You don't know how to follow directions?
+181633	Sí, pero like... we just wanna see where the magic happens... and we don't wanna get lost on the way...
+181634	You be a good piggy now...
+181635	~tone~ [laughs] ~tone~How could I forget these gorgeous faces?
+181636	Thank you.. mmm...
+181637	This little piggy went to the market...
+181638	Probably snorting it out one of their asses right now. Or off Blingy...
+181639	You're winners for sure. You want a tour of the place?
+181640	Oh, no, that's our driver 'cause we bad, hello, buenos dias? We don't drive ourselves, the fuck? They 'bout to leave.
+181641	You both good?
+181642	Coño manín, we gotta find another tiger. I didn't even know they could OD like that...
+181643	~t~In Spanish: Come on dude. Let him be, this is his first threesome this week. He's warming up. Forget 'bout the electrolytes... He got what he needs!
+181644	They probably throw one in for free, we sell em that much weight. I'm 'bout to go do my round right now and then I'mma call Dariel.
+181645	I'll go then... Bye.
+181646	Mmm, you dirty boy...
+181647	They with you guys?
+181648	I don't think it OD'd... I think it just crashed the fuck out. No soportó. Too much ass around here, bro... that's not their habitat.
+181649	Dime a ver, ladies... so glad you could make it.
+181650	~sl:0:3.31~Our presence was requested. By Julio.~sl:0.22~And Ricky, but we don't really give a fuck about Ricky...~tone~ [giggles] ~tone~
+181651	You weren't supposed to fucking kill him!
+181652	Mmm, I see a snack. And I ain't talkin' 'bout no baby carrots, neither...
+181653	So fucking good...
+181654	'Preciate the ride! You can go. We're in safe hands.
+181655	~t~In Spanish: This dude's in the room again?
+181656	~sl:0:1.45~~tone~ [oinking] ~tone~
+181657	And is! That's papi right there...
+181658	~sl:0:1.05~That shit be having me on the~sl:0:2.56~floor with my coochie out in point five seconds.
+181659	Thought you two ladies were gonna be here a while ago...
+181660	And this little piggy went to the town...
+181661	No, bitch! Didn't we say be sneaky?
+181662	'Cause that thang juicy, eow! I want a cat face. Wait, that's obvious. What about a bow? Merry Christmas, zaddy! Dinner is served.
+181663	De una manín, yo soporto. Listen. Those fucking swamp freaks man. Dariel says they got a bunch of tigers.
+181664	~sl:0.1:3.4~Ooh, this that good shit, bitch!~sl:0.15:2.56~Even though, girl, I might be allergic to tequila now.~sl:0~So just pour me a lil' sprinkle.
+181665	Knock, knock, who's here? Two bad bitches, ay! Let us in, mi amor, mi vida, you love us...
+181666	~sl:0:2.49~'Ey, and ask him to get us the fucking tiger, too.~sl:0.24:2.58~I'm not putting another tiger on a plane by myself again, bro.~sl:0~I had to stitch my own fucking shoulder up...
+181667	Damn, it's so much hotter up here, wow. You not hot, papi?
+181668	I saw this girl on Snapmatic that does any design you want. I wanna get a watermelon on mine.
+181669	~sl:0:1.61~Oh yeah...
+181670	Make these bitches kiss it. Julio's gonna love that shit. I'm about to go call Dariel like, “Dame un baby tiger chain, bro...”
+181671	Oh my God, what did you do?
+181672	Mmm, you too papi, eoww...
+181673	~sl:0.91:3.17~Well, bitch, it's supposed to be out. Why do you think we here?~sl:0.3:2.79~You 'bout to be on this tequila and yo' coochie 'bout to be out~sl:0:1.77~and it's 'bout to sparkle, puta.
+181674	You know, lowkey, Julio just gotta build a fence or some shit at the next party. Separate the wildlife from the wild life.
+181675	You guys should get outta here.
+181676	~t~In Spanish: Is Ricky around? He gotta get some of this...
+181677	~sl:0:2.83~Me...~tone~ [oinking] ~tone~
+181678	Well, well. Let's go to my room. Do something about that...
+181679	Okay, okay, okay, ladies, jeez. Come in.
+181680	You guys might wanna dip.
+181681	Wait, that reminded me... have you ever gotten a vajazzle? They're coming back for real! 2010 energy!
+181682	Who's a good little piggy?
+181683	Yeah, no shit! Ugh, let's go, Selina...
+181684	Alright, ladies... you know we don't just let anybody in here...
+181685	Alright, I'm out, bye.
+181686	Fuck the fence, mamaguevo. It's never too much ass.
+181687	Nah, he got that new iced out rifle up there, that's what they're snort off today, trust me.
+181688	And this little piggy went all the way... down.
+181689	Mmm, I don't think we can stay up here with all these clothes on.
+181690	Who's looking for me? Here the fuck I am! Rapa tu mai!
+181691	Wait, can you tell I been doing that juice cleanse? I been working hard, bitch, all that fucking celery and shit...
+181692	Uh, excuse me, we ain't just anybody. Jordan and Selina.
+181693	~t~In Spanish: How many bitches we counting? Thirty or forty? Gonna need some electrolytes...
+181694	~sl:0:2.26~We just need to get a baby tiger we can train~sl:0:2.22~to get used to the hoes and to the coke,~sl:0:3.81~'cause it's some good fuckin' shit, bro... it can't miss out!~sl:0.44~We gotta build its tolerance.
+181695	We got drinks. We got a fine man. We got a mansion. Oh, we up, baby! We winning!

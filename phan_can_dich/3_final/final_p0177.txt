@@ -1,0 +1,338 @@
+# GTA6 VIET HOA | phan final_p0177 | 333 dong | id 262357-262689
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 333 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0177_ban_dich.tsv
+# --- nhom 0x162f6826e686802a ---
+262357	Agh... Why?
+262358	Run then! I will get you!
+262359	You are brave, lady! Just not enough!
+262360	Another target!
+262361	Go close!
+262362	Get behind if you can!
+262363	I need some fucking help over here!
+262364	Faster, please!
+262365	Make some room!
+262366	Unknown Language: Bitch.
+262367	We got you! Nowhere to go!
+262368	Unknown Language: Agh fuck! It got me!
+262369	Fuck! They're quick
+262370	Unknown Language: What... What?
+262371	Unknown Language: Argh... bullshit...
+262372	Unknown Language: Pussy!
+262373	~sl:1.14:0.73~What?~sl:0.9:0.85~Fuck you!
+262374	Found them!
+262375	Who dies now? Huh?
+262376	Body armor!
+262377	Unknown Language: Fuck it. I'll take hell over Leonida.
+262378	Where... Where are they?
+262379	What're you gonna do now, huh?
+262380	No! Fuck! Lost them!
+262381	Ah! Here!
+262382	They all die!
+262383	Don't do it! Don't be stupid!
+262384	Break them!
+262385	Shut up and shoot!
+262386	Keep her guessing... don't stay still!
+# --- nhom 0x7dff0286a0e6d996 ---
+262387	I'm out. I'm gone. Like a ghost! Poof!
+262388	Oh God, please save me!
+262389	What the-? Not you followin' me again!
+262390	I'm leavin'!
+262391	Just leave me, a'ight? Leave!
+262392	You tryin' to intimidate a lil o'l lady. Ain't that somethin'...
+262393	You done messed with the wrong ones, demon!
+262394	You ain't right, huh?
+262395	Sick of classless fools lookin' down on me 'cause I'm homeless. Well I'm homeless, and I'll whoop ass!
+262396	Man, addicts make us all look bad.
+262397	See you in fucking heck!
+262398	You ain't have no daddy growin' up to slap the demons out of you. That's why you like this.
+262399	Oh you know. Things is always changin' at my age. Someday you wake up, and they changed the color of the sky again!
+262400	Watch this ol' lady work, honey.
+262401	Stop that! Stop it now!
+262402	You got lucky! Beatin' on an old woman. What kinda loser that make ya?
+262403	I been on the streets for a while. Ain't nobody bested me yet!
+262404	Devil spawn need to stop that foolin' round and go back to bed!
+262405	Your dick get hard for wrinkles?
+262406	You want the ol' bitch you gonna get her!
+262407	You just trash huh?
+262408	Okay you 'bout to have an old lady whoop yo' ass!
+262409	Now who the heck are you? We ain't supposed to be takin' new members.
+262410	C'mon! Do something already!
+262411	Sick of you scum thinkin' they can treat people any kinda way! It's on!
+262412	Before you know it, you gonna be right where I am and then what you gonna say?
+262413	Your girlfriend is a tacky lady, sorry but it must be said.
+262414	Leash your animal before I have to kill it!
+262415	Go for the demon eyes!
+262416	You better pick that up right now.
+262417	Now you go pay it forward, okay?
+262418	Get out our way.
+262419	Now what the hell I do to you?
+262420	Fuck off! I don't even curse but... damn!
+262421	Let an ol' lady get a good night's sleep if you know what's good for ya!
+262422	Now what was that for?
+262423	Now back off if you know what's good for ya!
+262424	Your woman never went to charm school, I'll tell ya that!
+262425	Property damage is the devil's work! You a demon!
+262426	Pick that up! Have some class.
+262427	Respect old people if you know what's good for ya.
+262428	Alright then ya scum!
+262429	My God, help me. I'm still here. I'm still here...
+262430	Sending you to heck!
+262431	Got more to say?
+262432	Weird, ugly ass. Lookin' like something Granny May ran over.
+262433	Move out the way. A lady's comin' through!
+262434	Told you I don't play!
+262435	You asked for it now!
+262436	We're leavin'. Okay? We're goin'!
+262437	Mm... can't see right anyways...
+262438	You wouldn't kill an old woman for no reason...
+262439	Put yo' goodies away, goddamn!
+262440	Nope. Nope. Nope. Not gonna suck me into some mess.
+262441	We tussled with the devil last week. Ain't we had enough?
+262442	Now how did- Get goin' now!
+262443	Leave me. Be.
+262444	Dancing like that in public, they'd call you a whore back in my day!
+262445	Sky ain't blue like it used to be huh...
+262446	Guns used to be dignified. Now the young folk pleasure each other with 'em. I've seen it.
+262447	A'ight, time to die!
+262448	I'm leavin'. This ain't how the authorities gonna find me!
+262449	Ow, my hip!
+262450	You dirtier than me and I live on the street.
+262451	Now get down for you break yo' neck!
+262452	Honey, how's it goin'?
+262453	Let's go. This trash ain't gonna act right no way no how.
+262454	Now get outta here and leave us to our business!
+262455	Leave us alone. We won't be docile for long!
+262456	Burn in heck!
+262457	No. No. No. No. No! No!
+262458	Get your peasant hands off!
+262459	I'm done with this. Done. Done. Done!
+262460	I'm leavin', okay? Okay? Not gonna treat me any kinda way no more!
+262461	Naw you ain't comin' after my daddy's gold.
+262462	You know what? You a waste of time and energy and I ain't got much left these days.
+262463	No goddamn manners!
+262464	You better start movin'!
+262465	You need somethin'? 'Cause you actin' like you need help.
+262466	Cat got your tongue?
+262467	Go away... yankee scum!
+262468	Keep followin' me and I'll peel your face off, show everyone you a demon.
+262469	Okay what now? Try this ol' lady if you don't value your life!
+262470	Yeah that's right. Walk away now.
+262471	Peasant!
+262472	Fuck you, devil's spawn.
+262473	Wait... now wait just a minute!
+262474	Out I say!
+262475	Hey! Don't touch her!
+262476	Hey what now?
+262477	They free to do what they want, this ain't no yankee state!
+262478	All that gun and not a lick of sense. I can tell.
+262479	Get away from us. We ain't got nothin' to lose!
+262480	Are you trying to kill me? On the sidewalk?
+262481	Just trash. That's all you are.
+262482	Somebody needs to slap you so hard your brain stops working right!
+262483	Hey, hey, what? What we doin' here?
+262484	Don't need to yell, I hear everything!
+262485	What? What now?
+262486	Stop! I'm just an old lady.
+262487	Oh well f... goddamn.
+262488	What the hell do you want from me? I ain't got nothin' for ya!
+262489	Hold on... now who the heck are you?
+262490	Am I gonna have to come over there and handle you?
+262491	Leonida trash!
+262492	You better leave me alone now. I ain't got shit to lose at this age, okay?
+262493	Aw go to heck!
+262494	Keep it movin'. Leave us holy folk alone! We God's children!
+262495	So do we have a problem? 'Cause I'm ready if so.
+262496	I'm leaving, you got devilish intentions.
+262497	Come back for more anytime!
+262498	Devil's spawn! Devil's spawn!
+262499	Hey! We think you look uglier than a mud fence!
+262500	Y'all both deserve worse!
+262501	You see 'em? What I say about yanks?
+262502	Leave us alone, good God!
+262503	Yeah, we don't wanna know any demons!
+262504	Do better next time you encounter a real lady.
+262505	Now watch it.
+262506	Enough. I said enough!
+262507	Gonna put that thing away now?
+262508	Just like a trashy woman like you... you got a problem with class? Sophistication? That it?
+262509	I'm leavin'. You got what you came for.
+262510	Oh hell! Do you ever shut up? All that demon yappin' nobody tryin' to hear. Shut your devil mouth.
+262511	Thank ya...
+262512	Heck naw. You one of them.
+262513	Oh, hey darlin', you feelin' frisky?
+262514	Hello? This the authorities? Well I have seen some shit. Let me tell ya!
+262515	Hey, you makin' a mistake, I'm just a lil old lady.
+262516	You got the devil right up in you, little girl. Up to his elbow.
+262517	What? You work for the government or somethin'?
+262518	What? You goin' to heck talkin' like that! Straight to fuckin' heck!
+262519	I will have you know you are talking to a bona fide Leonidan aristocracker! Now you show some deference!
+262520	Leonida ain't got Southern manners no more...
+262521	I'm in pain!
+262522	Hello there! Come to join us?
+262523	Somebody need to take yo' license!
+262524	Yeah! Keep it movin'!
+262525	We're done. We're done. Done. Done!
+262526	Get out. Leave us alone. Devil's spawn. Devil's spawn.
+262527	Wh... what time is it?
+262528	A'ight, got shit to do. Nightcap in my RV and all.
+262529	Devil's spawn...
+262530	Let's go. They could be here.
+262531	What? You tryin' to get somethin' out of us, well you got it now!
+262532	Now you gotta deal with me! And I ain't got nothin' to lose!
+262533	Tell this man that he needs to mind his manners!
+262534	My phone? Are you crazy?
+262535	Move before I move ya!
+262536	We ain't messin' around!
+262537	Devil's spawn, devil's spawn!
+262538	Back off of them! They with me!
+262539	Well that's enough for me. But you'll get yours! By God and the devil both, the crackers shall rise again!
+262540	Nice try, Yankee trash!
+262541	When I was little the clowns dressed like that. And they was all perverts.
+262542	You crazy? How you expect me to run the demons down now, huh?
+262543	Oh! The devil sent you back, huh? He crafty...
+262544	Well fine! Just stand there and look stupid. Typical.
+262545	Why yes...
+262546	If you don't look, you don't know what you'll find...
+262547	Wha... wha' you gonna do to me? Devil's spawn!
+262548	Call me whatever you want, I know all you demons' tricks. You just like the judges or the taxman.
+262549	No, no, no, no. Get the heck away from me!
+262550	No. I won't. That's what the devil wants!
+262551	Absolutely not. I got demons lookin' for me and you could be one of them.
+262552	Exactly the problem with people today, no home trainin'.
+262553	Shut that deathtrap up!
+262554	Shh. Shh. Shh... Are you listening to us?
+262555	Don't think I seen ya before...
+262556	What you still doin' here? You wanna see how I treat a demon?
+262557	What was that now?
+262558	Off the road 'cause if I don't kill ya, someone will!
+262559	Hey, hey, hey, I was just havin' some fun. Can't an old lady make a joke? That's the problem with young people today. Learn to live a little!
+262560	Fine. Here. This why I buried all my money.
+262561	Let's rumble. This what you been itchin' for this whole time!
+262562	Goddamn! There goes my nose!
+262563	You ain't got no class!
+262564	I'll kill you. Devil's spawn! Devil's spawn!
+262565	No, no, no, you ain't gonna do that here!
+262566	Get off of me, demon!
+262567	Well I've had enough. I know you a demon. I don't even need to cut your skin off to know.
+262568	Get yo' grimey, thievin', yankee, demon hands off my stuff!
+262569	What the heck? Move out the way!
+262570	C'mon, let's go. Somethin' ain't right...
+262571	Your boyfriend is plumb crazy.
+262572	You're too close. I can feel your devil breath on me.
+262573	Do I look like I need your help?
+262574	Do you know where ya at right now? Ain't the place for your kind!
+262575	That thing gonna put worms in your brain if you don't watch out.
+262576	Hello, darlin'!
+262577	I'm walkin' away with my head held high! I'm a aristocracker, goddamn it!
+262578	Enough of this! Made it this far in life standin' up to demons, not gonna stop now.
+262579	Nu uh. I don't listen to the devil.
+262580	Keep starin'. I'll pull them demon eyes out your head.
+262581	You banished, devil spawn!
+262582	Really? That's how you talk to a lady? I know you're a demon...
+262583	Out of my face before I peel yours off.
+262584	Pff. You think about the kind person you've become.
+262585	Now what you sayin'?
+262586	Gotta leave before they find me.
+262587	Out the car! Out! We gonna do this face to face!
+262588	Watch this so you know what to do when you get to my age.
+262589	I know you got a little demon penis. Not even a big one. You a reject demon. Go get spanked by the devil!
+262590	I was leavin' anyway. Don't have to tell me twice!
+262591	Whoa, yeah got one too!
+262592	Keep talkin' that mess and I'll twist that tongue off.
+262593	Keep followin' us and see what happens.
+262594	Yeah! Well back in my day when I had money a deputy would have arrested you for looking at me.
+262595	Public indecency! Public indecency!
+262596	Hey! Hey! Come help a lady out!
+262597	Nothin' to say? Guess ya learned your lesson.
+262598	You too far gone, lil lady. Whoopin' your ass wouldn't even do nothing. You riding that devil's dick until you're dead.
+262599	I'll kill ya! I ain't got nothin' to lose at this age!
+262600	Yo' problem is you don't know how to dress for the occasion!
+262601	Are you crazy? I'm an old woman!
+262602	Yeah, yeah, now you feel bad.
+262603	Hey, I don't like when people just loiter around me, go do somethin' with your life.
+262604	You don't hear me? How about I knock yo' ears, maybe you'll hear that.
+262605	My word!
+262606	You're dealin' with me now!
+262607	What now, dirty-ass demon spawn?
+262608	Women today got no class. It's sad.
+262609	That ain't no house pet, it's a new day, huh?
+262610	I'll pull the trigger, done it before! Today in fact!
+262611	Okay, so what's your problem?
+262612	What do I look like, some jabbering yankee? I ain't! So go away.
+262613	Ain't got diddly squat on my old ass!
+262614	What the hell? Why, just, why?
+262615	Child, you ain't sayin' nothin' I ain't hear before.
+262616	Go to heck!
+262617	Tell me then, boy. What's your problem with your betters?
+262618	Yeah. You right.
+262619	Leave. I will make ya.
+262620	That's my car, the hell you doin'?
+262621	Do I look like I'm in the mood? No!
+262622	Too old to skateboard! Too damn old!
+262623	Cut it out. It ain't right...
+262624	You one of them?
+262625	Now how I get down here.
+262626	Even I'm in better shape than you!
+262627	What you do to them? Somethin' plumb crazy I bet.
+262628	Ain't never backed down from a fight since I got out here!
+262629	I'm the wrong old lady to follow, I'll tell ya that!
+262630	Get movin', get a job, get a life.
+262631	Alright, alright, I'll do it, you devil spawn!
+262632	Nah. Don't back out now! You wanted this. And you goin' get it!
+262633	We're leavin, c'mon! Can't save people these days.
+262634	What? What you say? What you say?
+262635	Don't you touch me! I am a lady!
+262636	Don't you dare touch me. I'm an aristocracker!
+262637	Now where an ol' lady supposed to rest her head, ya devil's spawn?
+262638	You piece of dookie!
+262639	Now what is goin' on?
+262640	You ain't never gonna be the same again, huh?
+262641	What you lookin' at? You tryin' to seduce me? Demon.
+262642	You ain't worth my limited time left on earth!
+262643	If that's how you feel, you entitled to it.
+262644	Oh hecky naw! Out ya goddamn mind!
+262645	Trash people, whole state done gone to hell...
+262646	No. No. No. Fuck you.
+262647	Move it! C'mon now!
+262648	To heck with this bullshit!
+262649	You want some attention, well here ya go! All the attention you can get!
+262650	I will call the authorities and make sure they kill the heck outta you!
+262651	You ain't never lied!
+262652	This ain't Liberty City! Have some respect!
+262653	Y'all remind me of me and my first husband back in the day. We divorced now. Man took all my money.
+262654	Well... leave the devil his due...
+262655	Yo' ears broke or what?
+262656	Now what you want?
+262657	Who are you? Get out!
+262658	We in a sad age...
+262659	Oh you need a snuggle with MeeMaw bad, huh?
+262660	That one of those robot ciggies? They got the chemicals that make you fruity. You know that right?
+262661	Devil got you bad! Shaking it like the devil likes! I ain't turned on by it! I ain't!
+262662	Whatever you done to your face just gonna make you look like everybody else. Whole state full of clones.
+262663	Who gonna pay for that? You ever consider that?
+262664	I said get off of me!
+262665	Better not see you around here again!
+262666	Come back here and finish your business.
+262667	You think you can come here and treat us like we ain't worth nothin'? Well lemme tell ya. We good people. And you? You a demon's plaything.
+262668	Ugh. You back for more?
+262669	Where you learn to drive?
+262670	Beg for mercy, yankee!
+262671	You got more problems than me...
+262672	Whoa! You got the devil in ya, huh?
+262673	Keep messin' 'round, I got no problem killing a demon...
+262674	Toodle-oo! Glad you got some sense! Not enough people do these days.
+262675	You're making me angry. Just leave me be before I do somethin' I don't wanna.
+262676	Yeah, don't let 'em off easy!
+262677	Apology not accepted. I want you to learn a goddamn lesson.
+262678	Nice to see someone who respects a sophisticated lady.
+262679	Devil got you tweakin'. Stay away from us holy folk.
+262680	Better hope you don't see me again in this life or in heck!
+262681	Probably don't even wipe his asshole right...
+262682	I know you can hear me. Ain't nothin' wrong with ya ears.
+262683	Look at this devil demon.... demon doggie.
+262684	Keep followin' me and I'mma be the last person you ever see.
+262685	That's my friend's private property, ya hoodlum!
+262686	You again? Oh go to heck, you fuck!
+262687	Leave us be. We won't tell anyone.
+262688	Don't do this! Push the devil's hand out your ass! Push it!
+262689	Mind yo' manners 'cause I will fight. Happily!

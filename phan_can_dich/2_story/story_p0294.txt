@@ -1,0 +1,293 @@
+# GTA6 VIET HOA | phan story_p0294 | 288 dong | id 95555-95842
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 288 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0294_ban_dich.tsv
+# --- nhom 0x9715315da372f948 ---
+95555	~sl:1.1~Faster, Jason!
+95556	We doing this or what, Jay?
+95557	Just tell me which way!
+95558	No! Argh...
+95559	Oh, you heard her. Fuck 'em both.
+95560	~t~In Italian: Come on, darling. Do the breathing exercises, darling.
+95561	~sl:0:2.35~No, I'm getting out of these clothes.~sl:0.19~Besides, they'll definitely notice if we're both gone.
+95562	Please, the pain. Is it normal?
+95563	~sl:0:2.54~What the hell is wrong with these people?~sl:0~Why are they making this so fucking hard?
+95564	~t~In Italian: Shh! Shut up, Kat is calling again!
+95565	Okay. Amore, good luck!
+95566	Ugh! Pull up her chart.
+95567	What's going on? I heard-
+95568	Leave them! We have to go!
+95569	~sl:2.84:1.97~Shit. Mattia, stop.
+95570	~sl:0:4.14~I will not miss this because you took too long to pick a fuckin' car.~sl:0~Cazzo...
+95571	~t~~sl:0:4.25~Bah, you wouldn't understand this. You feel nothing.~sl:0.6~In Italian: How shameful...
+95572	~sl:0:2.16~I swear to God, if that baby is born without me...~sl:0~I will lose my fuckin' mind.
+95573	~sl:0:2.27~Shh, Mattia! I don't want to see anyone.
+95574	~sl:0.14~Hello?
+95575	We need a car now, Jason!
+95576	Are you her doctor?
+95577	C'mon, c'mon, we are so close!
+95578	I thought you weren't gonna be nice.
+95579	What the fuck is taking so long?
+95580	Okay, sir. Just take a deep breath now, y-
+95581	only to die coming down from... this- this fucking roof?
+95582	Oh, Lucia, you know I didn't have a choice.
+95583	You're not! You're standing here talking to me!
+95584	Is it coming? Are you sure?
+95585	We stole a fucking chopper to get to you!
+95586	No, no, what are you doing? Fuck them!
+95587	I will not miss this because you're too fuckin' slow.
+95588	~t~In Italian: Love! My love! I'm here, love!~n~~m~You're here! Oh, I'm so happy!
+95589	~t~In Italian: Ah, there!
+95590	~t~In Italian: Honey!
+95591	Get out, we need to find something else!
+95592	Us, we need that deal from Giorgio, that's our only way out of this.
+# --- nhom 0x19187b70fd644259 ---
+95593	Let's get this done
+95594	Excuse me, buddy. Can I help you?
+95595	Beautiful place.
+95596	Okay, we're almost done. What you missing?
+95597	~sl:0:3.15~Mr. Ignacio! Miss Ignacio...~sl:0.1:4.39~I am so sorry to keep you waiting but Ms. Park is caught up in another project,~sl:0.01~so she won't be able to come down to this meeting today.
+95598	Cameras, a lot of 'em.
+95599	If you got some business to do here, please do it and leave.
+95600	C'mon, what you doing? Get over here.
+95601	Excuse me, can I help you?
+95602	Ah, no. I'm fine.
+95603	Tellers are right over there. They'll be happy to assist you with that.
+95604	Agh, whatever.
+95605	Jason, you still on with us?
+95606	Next.
+95607	Good, good, that's enough.
+95608	~sl:0:2.22~I see an undercover. He's packing.~sl:0.12~Eyeballing everyone like he owns the place.
+95609	Nah, I'm alright.
+95610	Yes sir.
+95611	Karim's found her.
+95612	~sl:0.65:2.2~Not without setting off the alarm,~sl:0.27~and we don't want no fuckin' cops.
+95613	Big fuckin' bank.
+95614	We got an address for this house?
+95615	Sorry, um... you guys closing early today?
+95616	Uh, hi. You, uh, bank here a lot?
+95617	You see your way to the vault? C'mon, look.
+95618	You pay someone to make you look like that?
+95619	Nice to be out of the heat.
+95620	What now? Coño... I need you in the bank!
+95621	Yup. Copy that.
+95622	Check out the security, eh?
+95623	~t~~sl:0:1.76~In Spanish: That's it. Good spot.~sl:0.2~This place has got a little extra security. Gotta stay sharp.
+95624	Uh, thank you ma'am.
+95625	Oh, no. I'm okay.
+95626	We can't blow it?
+95627	Agh... she's still cheating on me.
+95628	Mm. You know, in a way, I see where she's coming from.
+95629	~sl:0:2.34~However, if you step into my office,~sl:0~I can answer any security concerns you may have.
+95630	~sl:0:3.83~No one in, no one out. Zip tie the doors.~sl:0.37~We seal this place off first thing.
+95631	Coño, now he got his eye on you.
+95632	Stay away from him.
+95633	Got it. No problem.
+95634	Love this bank.
+95635	Yes, sir. Can I help you with anything?
+95636	C'mon, look.
+95637	You have a good day, now.
+95638	~sl:0:3.52~Okay. Long story short, this a cartel bank.~sl:0.29~Polilla Negra owned and operated.
+95639	Hey, hey, you okay there?
+95640	Yeah, nah, I'm fine.
+95641	~t~In Spanish: You okay?
+95642	~t~In Spanish: Yes... See you, fucker.
+95643	Hi, love the decor. That chandelier. Whoever designed it: amazing.
+95644	~t~In Spanish: My goodness, you bad at this.
+95645	The main doors, look at the doors.
+95646	~sl:0:3.45~But you know, cracking the vault downstairs gonna take some time,~sl:0.03~so you gotta keep a handle on things.
+95647	~sl:0:2.2~A lot of entry, exit points here.~sl:0.42~A lot of foot traffic. Crowd control's gonna be a job.
+95648	Eh, we can wait.
+95649	We goin' the right way!
+95650	You wanna take a look at it?
+95651	~sl:0:1.69~So funny...~sl:0.03~Scope the fuckin' bank, man.
+95652	~sl:0:2.74~Yep. Might be better to grab her in the evening, less attention?~sl:0~Try and make this is clean as possible?
+95653	~sl:0:3.51~Okay, looks like we're heading north to Waning Sands.~sl:0.81~Andrea's right, we should grab her at night.
+95654	~sl:0:2.24~I don't think we have an appointment.~sl:0.25~Maybe try the front desk.
+95655	~sl:0:2.36~I came in two months ago,~sl:0.21~and cased this whole joint in thirty seconds.
+95656	Yes, I'm well. Thank you. Can I help?
+95657	That's the bank right there. Looks closed.
+95658	~t~~sl:0:3.78~In Spanish: Girl, this is so fancy.~sl:0~You sure they gonna give you that loan?
+95659	Shit, yeah, makes sense.
+95660	~t~In Spanish: 'Ey, excuse me, I don't English.
+95661	~sl:0:2.18~Yeah, that's a biometric reader.~sl:0.06:3.5~Real pain in my ass. But we gotta get past it.~sl:0.27~It's our only way to the vault floor.
+95662	~sl:0:3.17~I told you. I knew he was pulling something.~sl:0.3~I got a nose for this shit.
+95663	That guard's got his eye on you. Walk away, real casual.
+95664	~t~~sl:0:2.33~In Spanish: Yes, girl. How you think I got these titties?~sl:0.03~In Spanish: They finance everything here.
+95665	Okay, enough messing around.
+95666	Lucia, you still on with us?
+95667	The guards. Not just mall cops. They look trained.
+95668	Mostly deposits. Some money orders, couple early ones. All under 10k.
+95669	Sloppy. We don't want attention right now.
+95670	~sl:0:2.04~No one in, no one out.~sl:0.27~Zip tie the doors. We seal this place off first thing.
+95671	Nah, nah, I'm all good.
+95672	Thought we were set to see this place.
+95673	Take a look around, tell me what you see. Don't start any shit.
+95674	Good. Can I help you?
+95675	~t~In Spanish: Sorry, no English.
+95676	I'm ready for you, ma'am.
+95677	Okay, Lucia, low profile.
+95678	Just chillin'.
+95679	~t~~sl:0:2~In Spanish: Yes, yes. The transfer is done.~sl:0.38~What do you mean? Everything's safe. You're fucking dumb.
+95680	Still here.
+95681	~t~In Spanish: What you need a break? Christ...
+95682	~sl:0:0.7~Maybe.~sl:1.5:2.18~Get Karim to get them that address.~sl:0.89:1.6~Look, do what you want,~sl:0.3:2.87~but it's best if it looks like she snuck off on her own.~sl:0.03:0.75~In Spanish: Understand?
+95683	We gonna do this?
+95684	What a day, am I right?
+95685	That's a bank, alright.
+95686	Yo, stick with me.
+95687	~sl:0:2.26~A lot of entry and exit points here.~sl:0.2~And the foot traffic? Crowd control's gonna be a bitch.
+95688	~sl:0:3.28~No. No, no, no, no. Not at all. Not at all.~sl:0~She got caught up in an urgent matter at one of our downtown development sites.
+95689	Okay, that's enough.
+95690	~sl:0:0.71~Got it.
+95691	Okay, Jason, low profile.
+95692	~sl:0:1.84~Act natural and blend in.~sl:0.1~Stand by a table, fill out a form or some shit.
+95693	Fine, thank you. How can I help you?
+95694	Check it, elevator. More than just an up and down button.
+95695	You should.
+95696	Get back from the elevator.
+95697	Look up, to your right. Second floor balcony.
+95698	~sl:0.4:2.93~No. No, no, no, no. Not at all. Not at all.~sl:0~She got caught up in an urgent matter at one of our downtown development sites.
+95699	~sl:0:1.73~Why don't you wait outside?~sl:0.34~I'll see if I can find someone to help you.
+95700	Yeah, no, I'm fine.
+95701	~sl:0:2.78~This is what I like to hear. Okay!~sl:1.04~How are things at home? Good?
+95702	~sl:0:1.94~Whoa, you guys are bad at this.~sl:0.52~Look up. Look at the ceiling.
+95703	You think you funny? C'mon, focus.
+95704	~sl:0:4.3~Slow down, mamita. It's not like that. We're here for a meeting.~sl:0.6~We got a couple of minutes.
+95705	Excuse me, señor. Can I help you with something?
+95706	Sorry for the wait. How can I help you?
+95707	Good to hear it.
+95708	Nah, I'm alright. Thank you.
+95709	Look up, behind you. Second floor balcony.
+95710	You know, I'm good. Thanks.
+95711	That is unfortunate... she have somewhere more important to be, huh?
+95712	Yeah! You can leave me alone.
+95713	Eh, they'll be open soon.
+95714	What's up? We doing this?
+95715	~t~In Spanish: No thank you.
+95716	~sl:0:1.42~We're here to see Nicole Park...~sl:0~Security expert for the cartel, and designer for the vault downstairs.
+95717	Can I be of assistance?
+95718	No, no, no. Downstairs. Case the joint, like I said.
+95719	Hi! Can I assist you?
+95720	~sl:0:3.55~We knew they'd have to pull the plug and move it all here eventually.~sl:0.27:4.15~They're dumping every last dime they got into the vault downstairs.~sl:0.27~Beautiful.
+95721	This is the spot we're meeting Raul, right?
+95722	~sl:0:0.7~Maybe.~sl:1.51:2.24~Get Karim to get them that address.~sl:0.73:1.67~Look, do what you want...~sl:0.33:2.86~but it's best if it looks like she snuck off on her own.~sl:0:0.77~In Spanish: Understand?
+95723	Yeah... I don't do negs. Run along, douchebag.
+95724	~t~~sl:0:1.74~In Spanish: That's it. Good spot.~sl:0.26~This place got a little extra security. Gotta stay sharp.
+95725	Whew, that AC feels good, huh?
+95726	Hey.~n~~m~Welcome.
+95727	How can I help you, today? Love your guys' hair, by the way.
+95728	Great office.
+95729	Uh, could I help you, sir?
+95730	~sl:0:2.65~But this ain't no normal day. Security's up.~sl:0.39~Seems somebody's been hitting their money hauls, cash houses, transfers...
+95731	No, you can't. Just back off.
+95732	Back off, get away from him.
+95733	~sl:0:2.36~Okay, always gonna be some shit.~sl:0.48~So what do we do now?
+95734	~t~In Spanish: Exactly. There are more of them fuckers in the wings too.
+95735	What you doing? Stop fuckin' around.
+95736	~sl:0:4.68~Yeah, you've been helping us lay the ground work, rattling the cage,~sl:0.1~letting them know their money's not safe nowhere in the city.
+95737	You know, actually I'm all set.
+95738	~sl:0:2.66~We got undercovers? This guy here's carrying.~sl:0.22~Got his eyes on everybody like he runs the place.
+95739	Yeah. Yeah, yeah. We'll be in your office in a minute.
+95740	~t~In Spanish: Shit, you trying to get noticed?
+95741	~t~~sl:0:0.7~Okay.~sl:0.43~In Spanish: Let's see what we can get out of this cocksucker.
+95742	Yeah, whatever, get back in there.
+95743	Hey.~n~~m~Hey, let's go.
+95744	Okay... can I help?
+95745	~sl:0:2.74~Yep. Might be better to grab her in the evening, less attention?~sl:0~Try and make this as clean as possible?
+95746	Yo... I bet they got a bathroom if you're bursting.
+95747	Okay, earbuds in.
+95748	~sl:0:2.37~However, if you step into my office,~sl:0~I can answer any security concerns you may have.
+95749	Might need some help, but we can take it.
+95750	Pretty heavy.
+95751	Yeah. You can get out of my face.
+95752	You want the vault.
+95753	That was us, huh?
+95754	Lu, back over here.
+95755	~sl:0:3.12~There must be something you're not doing to fulfill her.~sl:0.28~That is why I've been sleeping with Amanda over there.
+95756	What about surveillance?
+95757	Look up, to your left. Second floor balcony.
+95758	Guards look legit. Like they're soldiers, or something.
+95759	Hey, chill out, man.
+95760	We think she wants out.
+95761	Take a closer look at the crowd, really look.
+95762	~sl:0:1.32~Thank God.~sl:3.14~Ridiculous.
+95763	~sl:0:4.74~Okay, fun's over. Look up. Second floor balcony.~sl:0.62~Come here, we got a meeting.
+95764	They lost or something?
+95765	~sl:0:2.61~When we come out, we'll go one way, she'll go another.~sl:0~You just do what you gotta do, and get her back to the lock up.
+95766	Hi, how you doing?
+95767	Bank's over here...
+95768	Where you at? You here too or... are we on our own for this?
+95769	Real smooth.
+95770	Drawers are good, but that's not why we're here.
+95771	Hey. How you doing?
+95772	~sl:0:4.41~No, sir. Those floor guards are Colombian special forces.~sl:0.17:2.75~The undercovers you spotted? Sicarios.~sl:0.09~This a cartel bank. Polilla Negra owned and operated.
+95773	~sl:0:3.14~Yeah, so maybe think twice before fuckin' around,~sl:0~acting like a dumb-ass kid, huh?
+95774	She makes me feel like I'm in my twenties again.
+95775	Nah, nah, I'm alright.
+95776	Did I ask for help?
+95777	~t~In Spanish: Goddammit, what you do now?
+95778	Yeah yeah, my bad.
+95779	Just fine, thank you. How can I help you?
+95780	~sl:0:4.06~Yeah, that's a biometric reader. Real pain in my ass.~sl:0.28~But we gotta get past it. It's our only way to the vault floor.
+95781	Payday! Just dropping off my check.
+95782	~sl:0:1.47~We're here to see Nicole Park...~sl:0~Security expert for the cartel, and designer for the vault downstairs.
+95783	~sl:0:2.36~She's not at one of their downtown properties.~sl:0.06~They've got her locked up in her house, under "observation."
+95784	Excuse me, señorita. Can I help you with something?
+95785	Okay that's it. You gotta go.
+95786	Leave the doors.
+95787	Oh, no. I'm good.
+95788	Come on. Don't look like you're looking.
+95789	'Ey, it's not your turn. Get back in line.
+95790	Wow, that was smooth.
+95791	Not without setting off the alarm and we don't want no fuckin' cops.
+95792	I'm kinda in the mood for some banking.
+95793	You know Raul.
+95794	Okay. Line of tellers.
+95795	What's the flow looking like?
+95796	About time. I need a roll of quarters.
+95797	Ah, this the spot we're meeting Raul, right? That's a bank...
+95798	I thought we were gonna do this?
+95799	~sl:0:4.67~Look, on any normal day they use this place to clean dirty money.~sl:0.05~Transfer it back home, stuff like that.
+95800	So, it's not your momma's bank, huh?
+95801	Okay, shit... maybe I need to switch banks.
+95802	Check it, the security panel on that elevator looks serious.
+95803	Making a deposit.
+95804	Oye, I told you to scope it out, not put on a show.
+95805	See him anywhere?
+95806	Okay, listen up.
+95807	Big bank, huh?
+95808	What's the hold up? Over here.
+95809	E-eight thousand.
+95810	Yeah, you can leave me alone.
+95811	Nice office.
+95812	Big place like this, those drawers gotta be stacked, huh?
+95813	Yeah, those are just the ones you can see.
+95814	Hello. Sorry, do we have an appointment?
+95815	Perfect. Let me grab those for you.
+95816	Got to be more than that.
+95817	You think it's going down right now?
+95818	Love the hair.
+95819	Oh, no. I'm fine, thanks.
+95820	This is what it's been all about. C'mon, over here, look up.
+95821	Karim counted a hundred and five points of coverage, just on this floor.
+95822	Hola. C'mon, meeting's upstairs. I don't wanna be late.
+95823	Next customer, please.
+95824	Nice hair.
+95825	Hey, come here a lot?
+95826	~sl:0:3.18~Mr. Ignacio! Miss Ignacio...~sl:0.06:4.4~I am so sorry to keep you waiting but Ms. Park is caught up in another project,~sl:0.01~so she won't be able to come down to this meeting today.
+95827	Yes, it's our flagship branch. Can I help you?
+95828	A'ight, c'mon. The guards, look at the guards.
+95829	So, we're kidnappers now?
+95830	Yes ma'am. Can I help you?
+95831	~sl:0:1.65~Okay, great. We're back.~sl:0.79~What you see?
+95832	~sl:0:3.44~Tsk. C'mon... the fuck is taking so long?
+95833	~sl:0:2.12~Sure, yes, sir. Thank you, sir.~sl:0.19~No problem.
+95834	You know, maybe in a minute. Thanks.
+95835	Thank you, sir.
+95836	In the chairs.
+95837	~sl:0.97~Get over here...
+95838	Hey, you need help, blink twice.
+95839	Whoa, where you going?
+95840	Sorry, no English.
+95841	No, I'm good.
+95842	A hundred and five? Shit.

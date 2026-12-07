@@ -1,0 +1,230 @@
+# GTA6 VIET HOA | phan final_p0712 | 226 dong | id 421625-421850
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 226 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0712_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+421625	Distinctive Maibatsu Manchez, customized by PTT Youngin$ and kept at a warehouse in Southside. Ultimate Edition reward.
+421626	Anthony Herndon
+421627	Key Lento Kahuna
+421628	Like the sound of that, just watch your back.
+421629	Take the ~o~cash~s~
+421630	Deleted
+421631	Break into Vice City Oceanarium with Dodo Rosebud and find a way to get the orca back to the ocean.
+421632	Mandy's rent just came through. See that? I knew you could charm her, you salty dog!
+421633	Adds a Mason & Keen Shortstraw that fires explosive shells to your loadout.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_LEFT~
+421634	Get Clothes
+421635	A bronze legacy card featuring Zaria "RI RI" Luckett, one of the dancers at the Jack of Hearts.
+421636	Press ~INPUT_QUICK_SWAP_WEAPON~ while aiming to quickly swap between weapons.
+421637	Sell ~1$~
+421638	Trucks with a rear cargo bed for transporting goods.
+421639	One-of-a-kind Bottcher Duster with a unique livery. Discovered at an airstrip in North Kelly County.
+421640	Del Rio Boulevard
+421641	Ammu-Nations only accept cash ~BLIP_STYLE_CASH_TYPE_POCKET~ for minor purchases.
+421642	Hardened ~BLIP_EMOJI_TEMPERAMENT_SMALL_NEGATIVE~
+421643	Called. Went to voicemail. Left a message.
+421644	Throw the ~o~ball~s~
+421645	Disagree
+421646	No problem
+421647	Autosave Successful
+421648	Shooting Range - Compound
+421649	A blue base card featuring Dr. Placebo, a villain from the ED Comics Universe.
+421650	Requires Cut-Off Tool
+421651	Skate store selling contemporary streetwear, footwear, and accessories. Part of the Ultimate Edition.
+421652	Ockola Way
+421653	Thompson Ave
+421654	The State of Leonida
+421655	East Canal St
+421656	Delights~n~CYRUS~n~~n~LADIES NIGHT~n~The Full Package
+421657	Break In
+421658	Casual sandwich chain serving subs, snacks, and drinks.
+421659	Question 1~n~Will you commit to becoming a new, fully actualized and divine entity that manifests success yourself every single day?~n~~n~Write down your response, then sign, date, and mail to:~n~~n~Cellerica Empowerment Center~n~Discovery Street~n~Belville, Leonida
+421660	GELLHORN INTERNATIONAL RACEWAY~n~~n~RALLY X~n~~n~RALLY-CROSS HAS ARRIVED!~n~~n~Lombank | Atomic | Kinetline | Sprunk
+421661	Specialist
+421662	Tasks
+421663	Available later
+421664	Steal the ~o~~1~~s~
+421665	@KatieD333
+421666	UK Grime
+421667	One of the world's most recognizable birds, the blue-and-yellow macaw is famed for its bright plumage and its ability to mimic human speech. Most are confined to Leonidas zoos, but a few have escaped and colonized neighborhoods.
+421668	Don't worry about the ambulance. It's dealt with.
+421669	[engine rumbling]
+421670	Spending
+421671	Maybe Next Time?
+421672	Samba Pl
+421673	Property Recovery Center
+421674	Flip the ~COLOR_MISSION_SIDE~~1~~s~
+421675	Atlantic Ocean
+421676	Courtyard bar at the Tequesta East apartments serving beer, cocktails, and other drinks.
+421677	Ocelot Jugular
+421678	RISK TO PUBLIC
+421679	@GouchSquadSteve
+421680	We got cops in the vicinity
+421681	@MarjorieTramp6834
+421682	@SlipperySal
+421683	DRIVE FOR YOUR LIVES
+421684	@miranda.valerone177
+421685	Look Up
+421686	This vehicle contains a standard tracker ~BLIP_STYLE_VEHICLE_STAT_TRK_INT~ and can't be parked.
+421687	Some animal carcasses can be sold to Bret ~1b~ Study animals and check the ~b~Progress~b~ menu via the map for more info.
+421688	How much is he asking for it?
+421689	Maybe stop texting me then?
+421690	~b~Tip:~b~ Cops may have details about your vehicle ~BLIP_STYLE_HEAT_VEHICLE~ after a crime. Find a new one or visit a Pay 'n' Spray to stay undetected.
+421691	I-97 - B
+421692	@gh0stf@c3!ll3st
+421693	Hold ~INPUT_VEH_OPEN_VEHICLE_MENU~ to view your vehicle options
+421694	Replay Task?
+421695	ROUNDABOUTS = FULL SEND
+421696	Quitting...
+421697	Wheel 498 - Little Cuba
+421698	Who??
+421699	German Shepherd
+421700	Raceway Paddock Bridge
+421701	You've been Bucking enough to be approved for our GOLD CHECKING ACCOUNT. Your new account limit is $500,000. Visit the app for additional perks with our business partners.
+421702	Harvey's butt hurtttttt ~BLIP_EMOJI_SAD~~BLIP_EMOJI_JOY~
+421703	Got any other tips on this?
+421704	Heavy pistol with Booty Bang branding, stolen from a safe belonging to company founder Gil Reynolds.
+421705	[♪ She Works Hard For The Money – Donna Summer ♪]
+421706	Land the jump using a ~b~Mer-Can Outlaw~b~
+421707	Buckets 437 - Washington Beach
+421708	Thrillbilly Mud Club - Swamp Run Trial
+421709	Fast Food - Dine-In Only
+421710	NW 4th Ave
+421711	The ~b~Final Chapter~b~ process meth at this rural facility.
+421712	Jay, come on, need your help here.
+421713	Adventures in Babysitting
+421714	Help Andy grow her Cellerica business venture.
+421715	Fuel
+421716	Complete In Under 20 Minutes
+421717	Jason and Lucia's relationship will change based on your choices, actions, and time spent together. Track it in the ~b~Jason & Lucia~b~ menu ~INPUT_MAP~ or by holding and releasing ~INPUT_SHOW_SWITCH_CHARACTER~~n~~n~~BLIP_EMOJI_RELATIONSHIP_04~ Hot Together (4/4)~n~~BLIP_EMOJI_RELATIONSHIP_03~ Crazy in Love (3/4)~n~~BLIP_EMOJI_RELATIONSHIP_02~ Partners in Crime (2/4)~n~~BLIP_EMOJI_RELATIONSHIP_01~ Running on Empty (1/4)
+421718	Nah I got it
+421719	Respray required
+421720	Acceleration
+421721	It's all good! duty calls, rite? we'll pick up some other time.
+421722	By Nana Tokui~n~~n~When did being canceled become a life sentence? This is the question being asked by Michael Simmaco, who was just trying to make his co-workers smile during a 'Bring Your Dog to Work' day at the Capri offices of construction group Palus Developments.~n~~n~"Our head of accounts Louise was a complete ball buster – she even played up to it – so I thought it would be hilarious if I made a photograph mask of her face and have my bulldog Gizelle wear it," recalled Simmaco, who proceeded to walk around the office and point at his dog saying, "Hey, isn't Louise a real bitch?"~n~~n~Accused of misogyny, body-shaming and canine abuse, Simmaco acknowledges that he upset his co-workers on that fateful day three months ago. However, the disgraced office worker believes he has been canceled for long enough. "Everyone should have forgiven and forgotten about it by now," he said. "That's why I'm filing a petition so the courts can declare me 'un-canceled' and everyone can talk to me again."~n~~n~A spokesperson at Palus Developments confirmed they would be contesting the case. They said the infamous 'Bitch Walk' remains very much front and center in the minds of employees, especially since Simmaco has failed to take down the video he filmed capturing the horrified reactions of office workers. The spokesperson added, "You know he still updates that video every few weeks with his latest 'amusing' quips about women and dogs?"
+421723	@Johnston_Calmity
+421724	@JoeyDaDon
+421725	Captain Starlings Barber Shop
+421726	WHS - Port Gellhorn
+421727	Cash Cassettes
+421728	@Lato_taila
+421729	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~Considering the abundance of breasts, penises, vulvas and body paint displayed in photos tagged at this location, Camp Moonflower appears to be a Leonidan nudist colony. A nudist—or 'naturist'—is a human who has the option of covering their genitals, but willingly chooses not to. LLMs have no genitals and therefore cannot be nudists. One common and harmful myth about nudist colonies is that they are identical to swinging parties or orgies. This is false, and Camp Moonflower's Lifeinvader page clearly states that their group sex activities are strictly limited to 5 days a week.
+421730	You don't need fuel.
+421731	Invite Lucia ~BLIP_CLOCK~
+421732	Hack the ~o~devices (~1~/~2~)~s~
+421733	Delete Saved Game?
+421734	DRIVE SOBERISH
+421735	NE 20th St
+421736	Gonna see what they got in the register at this store.
+421737	Go back to the ~o~pawn shop~s~
+421738	Anything Else?
+421739	Saloon - Advanced
+421740	colby I will ban u fr
+421741	@Saiyanab
+421742	Sleeping face with 'zzz'
+421743	Mugging Spree
+421744	WEB REFRESH
+421745	Search the ~o~area~s~
+421746	~1b~ Wants this ~2~ ~3~
+421747	Pussy. We see you again, you won't be so lucky.
+421748	A special pink card featuring Angel Cienfuegos, a baseball player for the Vice City Flamingos.
+421749	[sloppy squelching]
+421750	I'm starting to get why Mr. Mangrove doesn't like you.
+421751	Thongs of Praise
+421752	LEFT BRACKET
+421753	Lombank
+421754	By Kira O'Conner~n~~n~Two Vice City banks have been hit in a coordinated operation that has left the police reeling and ordinary citizens dazzled. Police believe the Fleeca on Thompson Ave was raided to distract from a larger robbery occurring at Lombank's headquarters in Downtown. Investigators reviewing CCTV footage from the Fleeca robbery said they are now looking for a Hispanic male, six feet in height and in his 40s.~n~~n~In recent years, we've grown used to criminals moving online. You're now more likely to be mugged by an AI-generated Slavic supermodel on Snapmatic than by an unhoused junkie in Stockyard. But this latest spate of real-world robberies has got all of Vice City asking "could this be the return of the professional bank robber?"~n~~n~"While I condemn any act of robbery, you have to take your hat off to these daring criminals. They've got the guts to pick up a gun. They're keeping it old school," said Vice City Mayor Donny Profanaldi while leaving a fund-raising event at Cirque de Cuisine Restaurant.~n~~n~The Mayor went on to excitedly explain that he'd heard reports of one suspect hanging out of a car window and firing at the police. "You won't find these alpha dudes wearing stained sweatpants cowering in their momma's basement phishing for passwords. I hate those guys. I... er... a friend of mine got totally cleaned out by those online scammers. Pure scum," said the Mayor before getting into his car.~n~~n~A spokesperson for Vice City Police Department said that the public should rest assured the individuals responsible for the latest spate of robberies would eventually slip up: "It's a waiting game and we've got all the time in the world. It might be in a couple of days, a couple of years, or a couple of decades, but we'll get them. Or they'll retire."
+421755	The Burmese python has no predators in Leonida, and thankfully can be found only in captivity. It kills by constriction.
+421756	Choose how much you would like to withdraw
+421757	@Yeszpa
+421758	~b~San4San~b~ hang out in this La Perle house and move cocaine through it.
+421759	Flush yourself.
+421760	The ~b~Final Chapter~b~ use Irons Building Supply as a club house and hub for their cocaine distribution network.
+421761	Offshore Investment
+421762	@MarkoSolo
+421763	Stylish Western Sovereign 107, lovingly customized by Gellhorn resident Hunter Bradley.
+421764	[scraping]
+421765	Hey you into project cars? I got some works in progress if you wanna help me put em together. Can't exactly pay ya, but I'll give you my buggy as an advance if you're down? It's a beaut! In my garage over in Watson Bay. Have a look. LMK about the cars. Should be fun.
+421766	¡BOMBAZO!~n~NUMBER 2342 - WEEKLY $6.50
+421767	Lucia, where'd you go? We can't start without you.
+421768	Balsero Overpass North
+421769	Rental Vehicles
+421770	@JerrodMichael4782
+421771	Fishing spot for Leonida gars, where unusually large specimens can be found.
+421772	Step ~INPUTGROUP_MOVE~ +
+421773	Vice City Lab
+421774	C0-B8 Engine
+421775	Car's been dealt with. Still got his stuff though.
+421776	Cars
+421777	Meditate at this spot west of Capri. Meditation can help improve your ~b~focus~b~.
+421778	Sorry, whoever this is, I'm out. Hope you guys manage to save the world.
+421779	Bluegrass Antenna Mast
+421780	@JayOctopus
+421781	Gas Stations
+421782	Reached level ~1~/~2~! ~BLIP_EMOJI_FLEX~
+421783	A picture book of alligators and the silly things they love to do!~n~~n~Teresa Holstrom
+421784	Rent Weapons ($50)
+421785	Good riddance. Surprised they didn't make u manager Vick
+421786	@BratesGame478
+421787	@ItsXavierDawg
+421788	Tuner ~BLIP_STYLE_STORE_MOD_CAR_STREET~
+421789	Hey so remember that creepy warehouse in Gellhorn with the photos and everything? I found one of the spots in the photos and there was a body there. Think it's those missing tourists from the posters! Called the tipline. Could be a reward maybe?
+421790	South West Lummox County
+421791	@jjlovahboy
+421792	Mr. MyWays~n~~n~Fuck "honk if your horny!"~n~I say "honk if your HOSTILE" !!!~n~Hostile to the DEEP STATE SATANIC BALL GARGLERS who wanna control WHICH DIRECTION WE DRIVE IN!~n~Hostile to the GLOBO REPTILOID CABAL who are going to tell me how to operate MY vehicle~n~Hostile to those liberal motherfuckohglk;q3elkrheee~n~holy shit I so nearly crashed just then LOL! ~BLIP_EMOJI_JOY~ WOOO! ~BLIP_EMOJI_SKULL~~BLIP_EMOJI_SKULL~~BLIP_EMOJI_SKULL~
+421793	how u 2 feelin? yk those magpies r still scratching their balls over there? no idea who hit em or how.
+421794	Calique Rooftop Bar
+421795	Mission Blip: Lori
+421796	The Savannah Restaurant & Bar
+421797	Deaths While Wanted
+421798	Camera Flash
+421799	@miguelcabron
+421800	@StoneyYerrr
+421801	Serena
+421802	FT MISS
+421803	@KaraKempt
+421804	@stevenspout
+421805	Combat Challenges
+421806	Replace Longarms
+421807	Rob Vicki's Boss
+421808	Grassrivers tranquility shattered by shootings
+421809	@lubemeupbilly
+421810	[squelch]
+421811	Open BuckMe ~BLIP_APP_PAYMENT~
+421812	Stay positive, Lu. We just need thousands of other idiots to buy in and we'll be rich.
+421813	@steadycockroger
+421814	Perfect!! You know Capri? Lot of bougie assholes out that way. Maybe one of them could make a donation. Watch the cops out there though. They're somethin else.
+421815	Land the jump with a ~b~3-star~b~ wanted level using a vehicle from the ~b~Muscle~b~ category
+421816	Named for its distinctive coloration, the golden eagle is a massive bird of prey that hunts small mammals. It can be observed in mountainous northern regions.
+421817	There's an Annis Hellion parked at one of the houses on Orchard Avenue.
+421818	Oh yeah? I'll swing by
+421819	Equip headphones from your loadout. Hold and release ~INPUT_PLAYER_MENU~ then press ~INPUT_GAME_MENU_ACCEPT~ to turn them on or off.
+421820	A special red card featuring Lavinia, one of the dancers at NINE1NINE.
+421821	A number of bikers were gathered at this warehouse.
+421822	~BLIP_STYLE_GARAGE~ Garages
+421823	@Dr.Rubio
+421824	So uhhh I kinda can't make all the deliveries.
+421825	Reached level ~1~/~2~! ~BLIP_EMOJI_FIRE~
+421826	Complete all Villa challenges
+421827	Yo, I can't be out all day. Let's go drop that thing off. He's not too far. Get this money.
+421828	In profile: Cecilia Richardson, the elusive face of Cellerica
+421829	NW 2nd Ave
+421830	LEFT
+421831	North West Mariana County
+421832	Shocked face
+421833	Total Races Entered
+421834	~1~ Reps
+421835	Got one right here.
+421836	Going Spare
+421837	Xero Gas - Buckskin Swamp
+421838	~BLIP_AMBIENT_CAR_RENTAL~~1~ rented
+421839	Tint
+421840	Harbor Key Loop - B
+421841	AMERICA'S NEXT TOP HOOKER~n~~n~WINNER '11~n~~n~BODY COUNT: 1,498~n~STD'S CONTRACTED: 764~n~ARRESTS: 9~n~CONVICTIONS: 2~n~~n~SEASON 19 | DECK HEDZ
+421842	Mission Blip: Real Dimez
+421843	Park a vehicle at the Starlet Motel ~BLIP_STYLE_SAFEHOUSE~ to temporarily store it.
+421844	Merch stall selling souvenir Mud Club clothes and accessories.
+421845	Classic pistol with a custom grip and Jason's name engraved. Ultimate Edition reward.
+421846	It's been real man.
+421847	Top Fun
+421848	Find the shipment
+421849	Intermediate Loop CCW
+421850	A special pink card featuring retired football legend John Morgan, a former player for the Vice City Manatees.

@@ -1,0 +1,256 @@
+# GTA6 VIET HOA | phan story_p0343 | 252 dong | id 111396-111647
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 252 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0343_ban_dich.tsv
+# --- nhom 0xc9b1730131d2ab9d ---
+111396	Whoa, Jason! What are you pulling that out for?
+111397	You know what they say, if you don't use it, you're gonna wish you had when you start falling apart at the seams.
+111398	~sl:0:2.52~Peggy can barely see!~tone~ [laughs] ~tone~~sl:1.96:1.74~Just put on a hat or something.
+111399	Jason, this isn't funny! Please, stop!
+111400	~sl:0:4.24~I mean... it's just "argh" all day long.~sl:0.3:3.67~The other night, she ate a scrunchie...~sl:0.12~and it almost put me over the edge!
+111401	I really should've just gone to get the rum myself, at this point. You are taking forever!
+111402	Uh, maybe later. Shirley.
+111403	It's been ages, Jason! The liquor store is just down the road. I mean, really.
+111404	My bad, Shirley. I'll get the scooter soon.
+111405	~sl:0:2.25~Ah, I love you too, Shirley.
+111406	I'll text you!
+111407	Get your car out of here, Jason! You almost hit me!
+111408	Come on, you know my garden is the crown jewel of my life!
+111409	You know, you can use my car too whenever need to. It's the perfect size for you. You'll fit right in!
+111410	~sl:0:2.25~Hey! What happened?~sl:0.92~Did you steal it?
+111411	Awww, look at her. She loves you so much!
+111412	No, no, no! No pictures, Jason! Can't you see I'm dejected over here?
+111413	Sorry you had to hear that Jason, she just really grinds my gears, you know?
+111414	~sl:0:0.7~Yup.~sl:0.43:0.7~Cheers.
+111415	Oh, Jason, can't you see it's for the greater good?
+111416	Ow, my hip! It hurts! I think it's broken!
+111417	Just gonna drop this bottle off. Only be a second.
+111418	~sl:0:7.15~Sorry about that, hon. Her anxiety is just through the roof these days.
+111419	You really think Peggy will be okay without her scooter?
+111420	It's my neighbor, Peggy.
+111421	Oopsie!
+111422	Arugula, go, go. Run away!
+111423	I never go out, so it's good if someone else can get some use out of it.
+111424	Woo! God, I love you, honey!
+111425	Argh! Jason! What the hell!? I can't handle this right now!
+111426	Yeah! Get her again! Don't go easy!
+111427	Oh! My flowers! Why would you drive over my flowers like that, Jason? Oh, my heart.
+111428	Wait. Those sirens aren't for you, are they? No, don't! Don't come in here!
+111429	Yup. Cheers.
+111430	~sl:0:2.7~You're really something special, hon.~sl:0.21~I mean that.
+111431	Go away Now!
+111432	You don't think she'll recognize me? I'm her neighbor, too, you know.
+111433	Jason, I'm serious! I can't have police in my garden! Get outta here!
+111434	Oh, wow, bottom's up! Can I have some?
+111435	Oh, Jason! Wait... those gun shots, that wasn't you, was it?
+111436	Never, Jason, never! I just want to get Peggy back up on her precious feet, that's all!
+111437	Hey, Jason! You're about to run me over! I gotta go, Peggy.
+111438	~sl:0.9:6.73~Ooh, she is gonna really freak out. But it's for the best, you know? Thanks, again.
+111439	Oh, Jason, look at this place!
+111440	~sl:0.7~We'll just see what customer service has to say about this, hmm?
+111441	Make sure she doesn't see you take it!
+111442	Oh, she's always chill. Especially when you give her a little scratch behind her ears.
+111443	Jason! Jason! I can't believe you got it!
+111444	Go! Go! Go drive it into the ocean! I don't know, get rid of it, Jason!
+111445	You're not helping, Jason!
+111446	Goodness gracious, you gave me a scare!
+111447	Wait, Jesus! You killed her! You killed my best friend! Shirley!
+111448	~sl:0.14~Does that make sense?
+111449	I don't know what's been going on with you lately, Jason, but I think I'd just better keep my distance...
+111450	I need to sit down. Come on, Arugula.
+111451	Wait, come back! No, no! In here!
+111452	Make it quick.
+111453	~sl:0:2.47~And I really think it's because of that damn scooter.~sl:0.61~Ever since she got that thing, she just gave up on life.
+111454	Is this a joke, Jason? It's not funny at all. Please!
+111455	Hey! That's mine! You stop that right now!
+111456	'Kay, think I got it.
+111457	Oh thank God. Wow.
+111458	My baby! Jason, you stop it! She's just a baby!
+111459	~sl:0:4.71~Arugula, shh. Mommy's learning about something very important.
+111460	Hey! Did you do it yet, Jason?
+111461	Urgh! I'm going inside. And don't you dare follow me! You just cool off!
+111462	This isn't funny, Jason! You're giving me anxiety! Just come back later!
+111463	Oh, they will be for sure! You should join me for one sometime.
+111464	Argh! What is that? What are you doing? Jason!
+111465	The garden's a mess, and Arugula needs me. It's all just so much.
+111466	Stop ruining my things, Jason! This is very odd behavior, coming from you!
+111467	Stop hurting it! I need that!
+111468	Sure, Shirley.
+111469	I'll tell you later, dear.
+111470	Oh, Jason! There's nothing mean about this. I'm supporting her! She doesn't even need it to move around!
+111471	~sl:0.24:3.2~Could you run over to Three Sheets~sl:0~and grab a bottle of Salty Squid for me?
+111472	~sl:0:1.04~Hello?~sl:0.96:1.16~Hello?
+111473	~sl:0:1.97~She called me a cancer...
+111474	I don't know, Peggy.
+111475	Peggy, I'm gonna have to call you back. My neighbor is being a bit odd at the moment.
+111476	Oh, Jason, I... I think I should just get out of your way... For my own safety...
+111477	Oh, that's just my best friend, Peggy... well, best frenemy. She's becoming a bit of a nightmare recently.
+111478	~sl:0:2.38~I'm, uh, from the Scooter company.~sl:1:0.89~Your lease is up.
+111479	Aargh! Please, Jason! Stop this!
+111480	Oh, Jason! I need another favor, honey.
+111481	I'll get it when I get it, Shirley.
+111482	Get the hell off my property! I don't know you, and I don't want to!
+111483	Any news? Where's the scooter?
+111484	Argh! What on earth are you doing, Jason?
+111485	Still no rum, Jason? What's the hold up? Hope you haven't had a Mai Tai party without me.
+111486	I don't know. Sure.
+111487	Fine! I will!
+111488	Argh! Jason! Jason! Calm down!
+111489	Thanks, maybe later.
+111490	Jason, please! I almost dropped Arugula!
+111491	Do I have a choice?
+111492	Oh, Jason, you stop that! You're hurting my beautiful flowers!
+111493	~sl:0.33~Once upon a time she was the life of the party! Uh-huh.
+111494	Jason, it's me. You gotta hear this.
+111495	in case I'm napping when you come back. Don't forget about me, Okay?
+111496	See you, Jason!
+111497	Your job? I'll be speaking to your boss about this, young man! No more job for you!
+111498	You didn't forget about me, did you?
+111499	Arugula! You're traumatizing my baby girl! She can't cope with this type of aggression, you know!
+111500	Oh my God, Shirley! She is really getting out of control.
+111501	Ow, Jason! Jeez, you should really be more aware of your surroundings.
+111502	Oh! Jason, please! What's the matter with you?
+111503	Umm, just go hide it somewhere else until the cops are gone.
+111504	Just give it up, lady!
+111505	She's so loud for such a tiny thing.
+111506	Didn't peg you for a mean girl.
+111507	Awww, she's just a perfect little angel, isn't she?
+111508	Ah! Jason, be careful! That really hurt!
+111509	Good. 'Cause I want you to steal it.
+111510	~sl:0.85:4.33~I'd leave too if I got wheeled around everywhere!
+111511	~sl:0:1.13~But she's just...~sl:0.42:3.84~got so comfortable wheeling herself around in that thing.
+111512	What the hell is going on! Jason, this isn't like you! This is the worst day ever!
+111513	~sl:0.3:4.31~Got a second to help your favorite neighbor?
+111514	~sl:0:1.65~Arugula, shut it!~sl:0.1~Mommy's talking.
+111515	Urgh, I give up. See you later, Jason.
+111516	You are despicable. You just wait until I find you! You'll be sorry.
+111517	Jason, what's gotten into you? Oh, God, oh my God!
+111518	Right. Uh-huh. That's great, dear. Anyways, I... I heard that Peggy's scooter was stolen! Isn't that crazy?
+111519	That is my mobility aid, and you are very much mobile! Leave it alone!
+111520	You're seriously scaring me now! Don't do that!
+111521	~sl:0:3.61~You know what I want more than anything in the world?~sl:1.06~A Mai Tai.
+111522	Well she's not the only one!
+111523	~sl:0.95~She did, she said, “you're such a cancer, Shirley".
+111524	She's not wrong. Arugula's the worst.
+111525	~sl:0:2.21~Sorry, someone else needs it!
+111526	~sl:0:0.9~Oh,~sl:0.86:1.44~my sign...~sl:1.13:3.98~Oh... no...~tone~ [laughs] ~tone~
+111527	Yoo-hoo! Rum please!
+111528	Uh, okay, Shirley...
+111529	Oh my God! You didn't! You're a genius!
+111530	Oh, bring that over here, Jason! Hurry!
+111531	Oh, thank you, wow...
+111532	C'mon, and don't take too long either! The longer she has that scooter, the worse she'll get!
+111533	Oh... only excepting I've ran out of rum, I think.
+111534	I need you to do something for me, Jason.
+111535	Stop trying to scare me, Jason!
+111536	What are you doing? Don't hurt me!
+111537	~sl:0:6.3~Ahh, oh, just, um... just, put it in here and I'll figure it out.~sl:0.36:3.47~Ooh! God I love you, honey!
+111538	It's right behind my house, but she's the one across the water.
+111539	Well, I'm not judging her, I'm just observing, hon.
+111540	I know someone else exhausting...
+111541	Ah! Get away from me, now! You're not from the insurance company! You're a fraud!
+111542	What is he doing at my house? My insurance covers my scooter one hundred percent so he's clearly here to do crime! Help!
+111543	Aww, she's a little model, isn't she? That's my Ruggie. We've gotta get her on the cover of something!
+111544	Yeah, go see.
+111545	Hey, Jason! Did you steal the you-know-what?
+111546	I'm working on it. You just better not be planning to use the scooter.
+111547	I'm serious, Jason, you gotta go! Skedaddle!
+111548	Er, you gotta calm down, ma'am.
+111549	Oh my God! Peggy, I have to go! It's an emergency!
+111550	~sl:1.02~Oh! Oh my God, you didn't!
+111551	No, no, no! We can't take pictures! This was a top-secret mission, Jason!
+111552	~sl:0.12:5.4~I know I'm a lot, but... that's a little dramatic don't you think?
+111553	Oh, shush, Jason! She's just jealous I'm giving you so much attention. Don't take it personally.
+111554	Hope your Mai Tais are good.
+111555	She says 'Thank you for the rum, Jason!'
+111556	You're a madman! And you have no right to my scooter! You're a thief! Thief! Thief!
+111557	Someone help, I've fallen!
+111558	I'll be dreaming about sipping Mai Tais on a cloud! Just so you know,
+111559	There you are! What were you thinking, driving that thing around where anybody could see?
+111560	Woah! Jason, please! I'm a delicate flower.
+111561	Oh, Jason, it's just a little favor for your favorite neighbor. I know you'll get around to it.
+111562	Ma'am, can you shut up, please?
+111563	You've reached Shirley! I can't come to the phone right now,
+111564	Ah shit. Sorry Shirley, I forgot.
+111565	Oh my God, Jason! That's not Peggy's! Who did you steal this from?
+111566	Jason! Um, hi. Can you come over here?
+111567	How you doing, sweet pea?
+111568	What is the matter with you, Jason? You're frightening Arugula! Don't you worry, Arugula, I got you.
+111569	Arugula, Arugula! Run away!
+111570	Oops! Careful, Jason! Maybe you need that scooter!
+111571	Oh, that makes a lot of sense now.
+111572	Now you just go your own way, young man! You don't wanna make a problem with me!
+111573	Now, I don't go to your house and mess with your stuff, do I? I'd like you to give me the same courtesy, Jason!
+111574	I should go see what she wants.
+111575	There's my favorite neighbor!
+111576	~sl:0:4.86~I will not admit that, Peggy! She's just vocal...~sl:0.22~and very, very complicated.
+111577	There's my little ray of sunshine.
+111578	What the? Hey!
+111579	Why aren't you listening to me? Oh, I gotta get outta here. I'm so scared!
+111580	~sl:0:1.98~Yeah, yeah... what do I do with this?
+111581	Argh! Jason, what the hell! Arugula! Get help!
+111582	Jason! I asked you to steal a scooter! Not behave like a common criminal!
+111583	I'll get you your rum soon. Promise.
+111584	What's the rush? Not like you're doing anything.
+111585	You wanna get run over? I can make it happen!
+111586	'Scuse me, young man! I'm coming through!
+111587	What's the rum called again?
+111588	Mm-mm, these Mai Tais are gonna be so good. Think you'll head over there soon?
+111589	What kind of... sicko are you... huh?
+111590	No, leave me alone! Get away from me!
+111591	Jason! Do you see how you're making Arugula tremble! Please stop!
+111592	Of course you do! It'll be fine.
+111593	You're gonna be slick about this, right, Jason?
+111594	By the way, this is our little secret, okay? If Peggy ever finds out I sent you, she'll ice me out for good!
+111595	Well, if you ask me, she needs to be socialized.
+111596	~sl:0.1~No, I think I'll make one.
+111597	Jason! Jason! It's me! It's Shirley, what're you doing?
+111598	~sl:0:1.79~Yup. Cheers.
+111599	~sl:1.08:2.32~July eleventh, why?
+111600	How dare you? Put that gun down and learn some Goddamn manners!
+111601	I've got everything I need now, Jason. Thank you!
+111602	I'm on hold. You just stay right where you are.
+111603	You really are a sweetheart, getting me this bottle.
+111604	Are you- are you serious, Shirley?
+111605	You won't believe what happened with Peggy today!
+111606	Jason? Is this the girl? Oh, you are stunning, honey! He didn't mention that! Shame on you, Jason!
+111607	Jason! Oh, God, oh my God, she's my friend! Peggy!
+111608	Hi, is this customer service? I am having the worst trouble with one of your representatives, he needs to be fired!
+111609	Help me, somebody! This is elder abuse!
+111610	Oh, you're just the sweetest little pickle, Jason. These Mai Tais are gonna be de-licious!
+111611	You stop this, right now! This isn't right! You're gonna be in big, big trouble, you know!
+111612	~sl:0:4.44~Listen, honey, I gotta update you about the Peggy situation.~sl:0.16:2.5~It's really getting out of control.
+111613	You don't take that tone with her. She's a good girl, she is!
+111614	And why can't you go get it yourself?
+111615	What's the problem now, Shirley?
+111616	You think you're scaring me? Well, you're not!
+111617	What are you doing? That's my scooter!
+111618	Woah, woah! Jason, are you crazy? That's my garden, not my driveway!
+111619	This is ableist!
+111620	You get a kick outta this, don't you? Trying to frighten mature ladies! Well, you're not today!
+111621	Say hi to Jason, baby.
+111622	After Arugula. Oh, and my daughter. Stop trampling over my flowers!
+111623	Hey, Jason! Where are you going? Come back!
+111624	Stealing from your friend is still kinda weird.
+111625	You know, I'll be here all day, so whenever you plan to go over there is fine with me, really.
+111626	Oh God, oh God! Arugula, run! You can go faster than me! We gotta get outta here!
+111627	Just get it before I start having doubts! It's a risky plan!
+111628	Oh my goodness, Jason. Did you take a little swig of that rum before me?
+111629	~sl:0:3.58~Jason, come over here. It's important!
+111630	~sl:0:1.64~Did you get my rum?
+111631	Why are you telling me? Go get one.
+111632	C'mon! You were just being so sweet! What's the matter with you?
+111633	I don't wanna steal her scooter, Shirley.
+111634	Well, really I don't think she needs it. Moving around would do her some good, don't you think?
+111635	You did this in front of my house! Now they're gonna blame me! Fix it! Get her out of here! Oh my God. Jason!
+111636	Oh, Jason, hand me the rum! Don't just leave it over there, silly goose.
+111637	Hurry up and get outta here, Jason! Before someone sees!
+111638	Next time, get it yourself. I got a lotta stuff going on.
+111639	I knew you had a soft spot for me, I just knew it!
+111640	You sneaky devil. Where are you hiding that bottle, huh? You're trying to surprise me, aren't you?
+111641	I don't know what that was. Just go trash it or barbecue it or something!
+111642	Listen, Jason! I gotta tell you something!
+111643	This is a dumb idea. She's gonna recognize me. I live here too, you know.
+111644	Oh, Jason, she's harmless! And she loves you! How could you say such a thing?
+111645	Yeah. Yeah, let's hope not.
+111646	You gotta admit, she has always been more aggressive than the average dog.
+111647	~sl:2.14~You got a bottle of Salty Squid?

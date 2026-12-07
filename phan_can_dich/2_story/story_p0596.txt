@@ -1,0 +1,322 @@
+# GTA6 VIET HOA | phan story_p0596 | 318 dong | id 188748-189065
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 318 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0596_ban_dich.tsv
+# --- nhom 0xbd97bfdc2315125f ---
+188748	~sl:0:3.05~For beers? Really? Don't worry, I brought some.~sl:0.18~I got you... broke ass.
+188749	~sl:0:2.58~How 'bout when we're out there we, I dunno...~sl:0.67~Say a few words? Have a moment.
+188750	Ah, I think they got those at the place across the street from his house.
+188751	Little pregame?
+188752	That's a bite.
+188753	Cool, just give me a sec.
+188754	Not this again...
+188755	Well, take me home, while we still have one...
+188756	Eh, it's not too far.
+188757	~sl:0:1.61~Okay, got some good fish.~sl:0.04~How about we cook some homemade fishball burgers?
+188758	Oh. Cool...
+188759	Okay, who wants to fuckin' fish?
+188760	~sl:0:1.99~You know, Donnie really liked you. He...~sl:0.78~he really liked you a lot.
+188761	J-Dog, let's roll.
+188762	Yeah, it's just me.
+188763	You hooked your finger, thinking it was bait.
+188764	Cal, calm down. You're fine. We're fine. Donnie's dead. Spot's around here...
+188765	~sl:0.73:2.78~Actually... I'm not that hungry.~sl:0.28:4.08~You guys eat mine... I'm, uh... I'm gonna go for a walk...
+188766	Jay, let's go! We're hungry!
+188767	~sl:0:2.85~But not any of that stuff you guys were listening to before.
+188768	Wait. Now I'm thinking you guys got me out here where no one can hear us.
+188769	I'm tired. I just wanna go to bed.
+188770	It's superstitious bullshit.
+188771	and I don't wanna be responsible for anything,
+188772	Welcome. Let me know if you need any help.
+188773	Hey. The store's this way, right?
+188774	Why don't you put the beers down, Jay?
+188775	Shouldn't have asked.
+188776	Just don't get any heat, okay?
+188777	They're beneath you. The only one who can't see it is you.
+188778	Alright, just wind up.
+188779	~sl:0.74~Right here.
+188780	Ooh, I think you got something.
+188781	~sl:1.01:1~I should have told you.
+188782	~sl:0:1.26~Yeah, I bet.
+188783	God, thought you were Cal's sister again.~tone~ [sighs] ~tone~
+188784	Hey, thanks for cookin', bro.
+188785	Oh, got somethin'.
+188786	Not when you're calling it a bucket.
+188787	Oh my gosh!
+188788	Aww. It's okay, sport. We can tell everybody you caught mine.
+188789	Hold up. Do you ever lie to me like that?
+188790	Yo, you better lose these fuckers. I'm not going back inside.
+188791	I thought we were getting beer.
+188792	I said c'mere.
+188793	You're burning the shit out of that one, okay- that one's Lu's!
+188794	Yeah, it's better in person anyways.
+188795	What are you doing? We got plenty of fish.
+188796	Yup. Let's do it.~n~~m~Alright.
+188797	Oh! Look at you...
+188798	Yeah, I probably should.
+188799	Please! Don't do anything!
+188800	I'll get the next one.
+188801	~sl:0:2.13~Yup... but it's instinct, too.~sl:0.15:2.87~Y'know, if you get a feeling that you should reel in, fuckin' do it.~sl:0.11~Y'know? You got nothin' to lose.
+188802	That's Chuck's. In case you ever want your own rod, or something.
+188803	Oh... yeah.
+188804	~sl:0:3.09~Right... right, y'know, I just been thinking. I...~sl:0.43:3.38~Look, I checked the signals on his phones and stuff and they're dark, but like...~sl:0.52~Hey, uh, did my sister come visit you guys by any chance, or?
+188805	Uh... the beer?
+188806	It's a bit further, man.
+188807	~sl:0:1.27~Oh, o-okay...~sl:0.69:2.16~See you, Lu! Cheers for the beers!
+188808	Hey. Respect the fish, bro.
+188809	~sl:0:2.02~Are you kidding? That was a classic.~sl:0.08:1.59~I listen to that shit all the time.
+188810	~sl:0.83:0.7~~tone~ [laughs] ~tone~Yeah, for...~sl:0.92:1.58~for sure... Wait, what do you mean, man?~sl:0.97:1.35~Like, like, murder?
+188811	Let's take him tomorrow.
+188812	~sl:0:4.27~Damn. Yeah, his sister told me he's like, losing his shit now.~sl:0.05:4.62~Talking about false flags and psy-ops, dropping into k-holes,~sl:0~"looking for answers."
+188813	Is that true?
+188814	~sl:0:4.46~Forgive me if I zombie out for a minute, guys, your boy is hungry!
+188815	So, are we going to walk all the way there?
+188816	Let her fly!
+188817	Alright, there you go.
+188818	Draw her back. Keep those feet apart.
+188819	Yup, nearly there.
+188820	I'm glad you can fish. I'll never go hungry.
+188821	Woo! That's huge!
+188822	Dude. Are you seriously gonna bail on me when I'm at my most vulnerable?
+188823	~sl:0.82~Good, 'cause I'm getting hungry.
+188824	She came in here looking for you,
+188825	Yeah, I thought we'd take Lu out fishin'.
+188826	Not answering?
+188827	Hey, have fun.
+188828	For being too clever? What the fuck are you talking about?
+188829	Yeah, I dunno...
+188830	Good, now we're thinking big picture.
+188831	The hell is he doing?
+188832	~sl:0:0.8~Again?~sl:0.7~I mean, can't he just smoke a joint or somethin'? I got plenty.
+188833	Oh, shit! I think you got a bite, dude.
+188834	Jay, focus. Beer.
+188835	Hey, you're not with Cal, are you?
+188836	~sl:0:0.88~I'll drive us out.~sl:0.95~Let's go, bud.
+188837	~sl:0:2.89~Sweet. You doing o-okay, Lucia?~sl:0.28~Como estas, or whatever?
+188838	Huh? Oh. Um... I dunno.
+188839	'Ey, this is Cal's truck. Easy.
+188840	There's always a way.
+188841	No, I want mine burnt.
+188842	~sl:0:3.02~So... if it tugs the line, I got something, right?~sl:0.29~Then I just start reeling it in fast?
+188843	~sl:0:1.46~I need you to listen to me.~sl:0.46~You know you're better than those jobs you've been doing, right?
+188844	~sl:1.51~Sounds like Donnie.
+188845	Quit playing around, come on.
+188846	You gonna open it?
+188847	It'll be fine, I promise.
+188848	He's probably around back.
+188849	I agree.
+188850	Boat? You don't wanna drive?
+188851	~sl:0:1.82~And don't you tell him, either.~sl:0.18:1.61~I'll- I'll handle it.~sl:0.13~Look, a couple beers, some fresh air and he'll straighten right out. Trust me.
+188852	~sl:0.21:0.94~Catch you around, man.
+188853	Now that? That's a fish.
+188854	Seriously? You can't just pay for your friend?
+188855	~sl:0:2.17~Wouldn't it break up if you did that and it was cooked?
+188856	It's a joke!
+188857	The fuck's going on? Don't worry, I'm sure Cal will be stocked.
+188858	We walking back?
+188859	Hm. I don't know what's going on with you that you can't see that.
+188860	Pull her back. Be loose. Relax.
+188861	Looks like you got somethin', bro.
+188862	Let's see if he's up to go fishing.
+188863	Don't think they sell beer in here.
+188864	Think we could, uh, stop somewhere around here?
+188865	she is like if Cal was a soccer mom.
+188866	Good, real good. It looks good.
+188867	Don't we need beer?
+188868	You going that way? Alright, meet you down there.
+188869	while we still have one...
+188870	We can pick up some cold ones on the way.
+188871	~sl:0:1.05~Sounds good to me.
+188872	~sl:0:3.13~I'm fine. Just heatstroke... or something.~sl:0.85~Wanna get home, lie down.
+188873	Yeah, I'm ready. I'm ready for a beer!~tone~ [laughs] ~tone~
+188874	Oh, there he goes...
+188875	Don't drop it!
+188876	~sl:0:3.2~I mean, how's a guy supposed to earn a real living out here otherwise?~sl:0.24:1.84~Brian's boat yard ain't gonna cut it.
+188877	Man. What kinda bait are you using?
+188878	Just up ahead, Jay.
+188879	I wasn't thinking.
+188880	Whatever it is you're doing, make it quick.
+188881	Guess we're walking...
+188882	Fishing, and beer! Come on.
+188883	Alright, alright. Don't have to tell me twice.~tone~ [laughs] ~tone~
+188884	Of course they did.
+188885	~sl:0.11:1.27~Yeah, be my guest.
+188886	Hell yeah, dude. Get these fishies.
+188887	Dude, that was a really good flip. Nice work.
+188888	Well... okay. I hope you have a fun time.
+188889	Isn't there a store like right across the street from Cal's?
+188890	~sl:0:2.11~Y'know, I prefer to let my work speak for itself,~sl:0:2.92~but, correct. I have caught way bigger.
+188891	Just take it! Go on!
+188892	He won't mind.
+188893	If he's really freaked out, might have nuked his phone.
+188894	To the fuckin' pigs?
+188895	Easy on the car. She's gonna be pissed.
+188896	Yeah, he was worried.~tone~ [laughs] ~tone~
+188897	Nothing. C'mon, we're almost there.
+188898	I've come just at the right time.
+188899	Come on, we going to Cal's?
+188900	~sl:3.68~Nah, don't worry about it. It'll be fine.
+188901	Not if it's good fish.
+188902	We're gonna start drinking without you!
+188903	I knew Cal would have some.
+188904	~sl:0:1.57~Hey, you're not with Cal, are you?~sl:0.33:2.02~I'm still thinking about his sister showing up here.
+188905	This is horrible, but yeah, no, you should've just said somethin', man!
+188906	Alright, come on. Let's get this over with.
+188907	I'll just meet you down there.
+188908	Perfect cast right there.
+188909	You wanna fly there? It's like two minutes away.
+188910	You gonna get my ass locked back up.
+188911	Hey.~n~~m~Hey!
+188912	Jay? Where you at?
+188913	Now I know why you guys like this spot.
+188914	Mysterious plane crash? That's like, conspiracy 101.
+188915	~sl:0:0.84~Hello?~sl:1.3:0.7~Yeah?~sl:1.04:1.63~Yeah, no, I'm with my friends.
+188916	Hey.~n~~m~Oh, look who's back.
+188917	~sl:0:1.74~Are you guys talking about murdering someone right now?~sl:0~Dude, this thing probably is picking up audio, man. You don't know!
+188918	Um... I think you missed the pad, bro.
+188919	~sl:0:1.39~Yeah, there we go. Nice.~sl:0.26~Not how I would have done it, but...
+188920	~tone~ [blows raspberry] ~tone~
+188921	Start on foot, see what we run into.
+188922	~sl:0:1.02~You know what?~sl:0.62~I'm not fine.
+188923	~sl:0:0.7~I could eat.
+188924	You hear that music?
+188925	~sl:0:2.06~Yeah... you know I...~sl:0.78:2.94~I kinda lied to him a little about how Donnie died, you know?~sl:0.2:1.65~I didn't wanna upset him.~sl:0.06~And he's not, um, he's not taking it like I hoped he would.
+188926	Dude, go tend to your girl before she ghosts you again.
+188927	It's just a hobby.
+188928	It's fucked up, I know. That's why I didn't wanna say.
+188929	~sl:0:0.7~Thanks.
+188930	Yeah! Reel that sucker!
+188931	~sl:0:1.12~I told you so.
+188932	We'll figure something out.
+188933	~sl:0:1.66~Alright, well... whatever.~sl:1.16:0.86~Fine!
+188934	Yeah... look, I mean, dude was a dick, but he was our dick, y'know?
+188935	Yeah, but you gotta reel slow.
+188936	Uh, you don't just wanna take the car?
+188937	So, Brian's wrapping up. You looked into any other work?
+188938	You wanna go after her? Cool if you wanna.
+188939	Fun day, huh?
+188940	Okay! My boy came to play!
+188941	What, do I look dumb?
+188942	Just had to get in, didn't you?
+188943	~sl:0.51:3.59~And you know what? There's always a bigger, better fish out there.~sl:0.35:1.35~Waitin' for me to strike.~tone~ [laughs evilly] ~tone~
+188944	Oh. Snacky snack?
+188945	Aw... well, you'll get the next one.
+188946	Thought we were taking the car?
+188947	Mr. Fun-employed. 
+188948	~sl:0:3.53~You got all these new friends. What happened to Dre'Quan, huh?~sl:0.34~We used to have so much fun when we all went out.
+188949	Maybe I'll cook next time!
+188950	Sent that one.
+188951	Wow, now it's a party.
+188952	~sl:0:0.7~You do?
+188953	Nah, that'll take too long. Just throw 'em on the grill.
+188954	That guy still being an asshole?
+188955	I'll be waiting at the store.
+188956	Okay, chef!
+188957	~sl:0:1.35~It generally does, yeah.~sl:0.84~Liquor store's right across from his place.
+188958	~sl:1.51~~tone~ [laughs] ~tone~You fuck.
+188959	Get your ass back on the boat, please.
+188960	We're out back.
+188961	Well, good. 'Cause I'm not going anywhere.
+188962	~sl:0:4.69~Oh. Yeah? uh, sorry for your loss, Cal.~sl:0~You guys were close, huh?
+188963	Where'd you go? I didn't even wanna fish.
+188964	Your line's tuggin', Jay.
+188965	How do I attract the fish?
+188966	~sl:0:3.97~D's busy. He's got this new job. He's doing well.~sl:0.63:1.8~I wanted to give it a go out here.~sl:0~See if I could put down some roots down.
+188967	~sl:0.08~I don't know! You know, with you two guys, I'm not sure!
+188968	~sl:0.45~Let's go then.
+188969	Ooh, somethin's biting, Jay!
+188970	I just wanna go to sleep.
+188971	Dude, were you like a chef?
+188972	Oh, do your thing.
+188973	Just drive me home.
+188974	Get back in here before the fish catch you.
+188975	Guess we're showing up empty-handed, huh?
+188976	You are something else.
+188977	Damn. Down that bad, huh?
+188978	Around here?
+188979	Yo, wait up!
+188980	Straight to voicemail.
+188981	~sl:0:1.89~Why don't we just sit back and enjoy the rest of the ride and~sl:0:3.66~not talk about what I would or wouldn't do in the event of you guys,~sl:0:3.09~doing whatever it is you wanna do. Okay?
+188982	Lucia? What are you doin' here?
+188983	Man, just wrap your hands around that thing and hold on tight.
+188984	That's why I didn't think...
+188985	Like from Marbles?
+188986	~sl:0:3.87~I mean, it's his job isn't it? Wish he'd just fuck off.
+188987	Unless- I mean, are we even sure he's dead?
+188988	Where is he going?
+188989	I'm just... I'm glad you're around.
+188990	Just watch and learn, Lucia. Watch and learn.
+188991	Yeah, I know. Okay...
+188992	~sl:0:1.76~Shouldn't we go to the one near Cal's?~sl:0.45~I think it has those beers he likes.
+188993	I think you were worried she wouldn't like it.
+188994	Will you stop playing around?
+188995	~sl:0:2.16~Oh my God.~sl:1.59~Yeah, I bet it is.
+188996	So you don't wanna do this now?
+188997	You can twitch your line a little. Just give it yank back, like- yoink!
+188998	For real? What you not telling me?
+188999	She was nice, Cal. She cares about you a lot. Real sweet.
+189000	You ever gonna let me drive this bucket?
+189001	Is that gonna make it less boring?
+189002	~sl:0:3.42~Dude, what the fuck is happening right now? You guys are being weird!~sl:0.13~Okay, I know.
+189003	Yeah, well, I'm not fuckin' around.
+189004	Jay, I'm hungry. Come on.
+189005	Oh. I thought you could fish?
+189006	~sl:0:3.51~Forgive me if I zombie out for a minute, guys. Your boy is hungry!~tone~ [laughs] ~tone~
+189007	Good shit, bro.
+189008	Cal, get your boy.
+189009	Let's go. This was your idea.
+189010	What? You getting cold feet?
+189011	Ooh... I love me a man that can cook.
+189012	~sl:0:2.22~Ah, you know, just hanging out with a homie.~sl:0.52~Talking him off the edge.
+189013	~sl:0:1.45~Wow.~sl:1.08:1.84~Damn, that looks good.~sl:0.88~Thank you.
+189014	Well, do you agree?
+189015	Hey, Cal's my guy. He's just- he's a little dramatic. He'll be alright.
+189016	Not picking up.
+189017	Do we gotta get you a leash?
+189018	Let that baby rip!
+189019	More beer.
+189020	~sl:1.79:2.01~What a beauty!
+189021	Dude! Take 'em off!
+189022	Not all the time.
+189023	It's actually funny every time.
+189024	~sl:0:2.05~Smart place to put a liquor store, huh?~sl:0.36~Right next to Cal's place.
+189025	Nah, man. I got it. Just hang out.
+189026	~sl:0:2.18~Sorry. That must really suck.~sl:0.62:1.72~You got some probation officer,~sl:0~you know, just monitoring your every move?
+189027	Aww, you were worried?
+189028	~sl:1.92~Oh, okay... see you, Lu! Cheers for the beers!
+189029	You still sleepy?
+189030	Reel! Fuckin' reel, bro!
+189031	~sl:0:0.98~They got tech for that!
+189032	Guy's a natural, and that's not even the biggest one you caught, right?
+189033	Me! I am.
+189034	Agh... you little shit.
+189035	~sl:0:0.89~Yeah...~sl:0.41~A lot of Cal's loves are proximity-based.
+189036	~sl:0:2.7~Yeah... yeah. It was a very Donnie way to go out, huh?
+189037	Pretty chill, right?
+189038	We really do gotta put a leash on you.
+189039	Yeah, I know...
+189040	How was she?
+189041	Now you're talking like a fisherman.
+189042	This is what he would've wanted.
+189043	Get that spatch' in there, dude.
+189044	like, I don't know, acting like he was gonna do something.
+189045	What you laughing at? This is serious.
+189046	Good news, Kat just called. The job, it's on.
+189047	~sl:0:3.56~Oh, y'know... with what happened to Donnie, God rest his soul,~sl:0.3:2.25~Brian's decided he's out of the cocaine bizz.
+189048	Better face to face anyway.
+189049	~sl:0:2.62~Bro! Any experienced fisherman knows they bite more~sl:0~on certain phases of the moon.
+189050	Those the ones from the house?
+189051	Don't worry, there's plenty more where that came from.
+189052	Sure, yeah, sure.
+189053	~sl:0:2.54~Bullshit. You're just looking for an easy out.~sl:0.3~Sometimes you just gotta be straight with people, even when it sucks.
+189054	Happens?
+189055	~sl:0:0.8~Right?
+189056	Can we go eat? Please?
+189057	~sl:0:3.51~No plug, no dinero to score with even if we had one.~sl:1.18~Hard times are comin', my friends.
+189058	Uh-oh... going straight for the hard stuff, huh?
+189059	Like, how slow?
+189060	Welcome. Let me know if I can help.
+189061	~sl:1~Anyone else gettin' hungry now?
+189062	The Kingfishers...
+189063	~sl:0.31:0.7~Ugh.
+189064	~sl:0:2.47~Just lift the lid, bro. You forgot how to operate a barbecue?~sl:0~What the fuck is happening?
+189065	~sl:0:2.88~Yep, she's coming in. She's coming in.

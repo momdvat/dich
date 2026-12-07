@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0088 | 350 dong | id 30007-30360
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0088_ban_dich.tsv
+# --- nhom 0xc7e3e241bcc6a7f1 ---
+30007	Ay, leave him alone.
+30008	How the fuck we gonna both need a ride.
+30009	Yeah, you bad.
+30010	It don't make sense to pull up to this dude's house with the cops on us.
+30011	Don't crash out tonight.
+30012	I ain't even gonna say nothin'. Do what you gotta do.
+30013	I gotta break cover.
+30014	Yo, this thing moves.
+30015	The hells wrong with you?
+30016	Man, these cops.
+30017	Lu, watch out.
+30018	Hurry up, load it up,
+30019	Yeah, now we rockin'!
+30020	Whoa, watch out.
+30021	We gotta be clear now.
+30022	That fat bald headed nigga pay up yet?
+30023	Ay, watch my back!
+30024	A'ight, smooth. Now we go meet these crosstown niggas.
+30025	~sl:0:3~I ain't gonna lie, I can't be around no firearm,~sl:0~I ain't supposed to be around no firearm.
+30026	God! C'mon!
+30027	Watchout.
+30028	More of 'em pullin' up!
+30029	Man it's these fuckin' cops now.
+30030	Fuck 'em! Ain't shit police ain't  stopin' me. Slide over to the autoshop fam.
+30031	Yo, I'mma need some shit!
+30032	Man, motherfucker make me wanna get a scooter.
+30033	Ay, woo!
+30034	You still tryna put me on camera, put that shit away!
+30035	Shit... oh nah, nah.
+30036	Ain't nothin'.
+30037	She find her ID?
+30038	Baby girl!
+30039	Follow me, let move.
+30040	'Sup, dog?
+30041	Back the fuck down and we all walk.
+30042	C'mon, bruh, let's get this bag and be done with it.
+30043	You standing around looking like you waiting for somethin'. What's up? Get in!
+30044	Oh Fuck! Am I stupid for still letting you drive?
+30045	A'ight, cool, I got you.
+30046	Ay, I'm down bad!
+30047	Jay, I ain't even hearing you, dog.
+30048	Yo, go easy on the ride, I gotta pay to fix it up.
+30049	Here that's you.
+30050	Yo, Loony, I need to eat what's taking so long? Foot to gas, c'mon.
+30051	Nah just chill, c'mon y'all.
+30052	It ain't even all that.
+30053	Ay, nah, you trippin'.
+30055	Can you move, please?
+30056	It's hittin'.
+30057	Got to be a little careful, dog.
+30058	Put yo phone away, drive.
+30059	Stop playin' and get your ass behind the wheel.
+30060	Get cover.
+30061	Ay, what y'all tryin' to hide from? You don't see this shit?
+30062	I told 'em we on our way, bruh.
+30063	Cheers, salud.
+30064	Bruh, you fuck up this ride the money come straight out my pocket fam.
+30065	Don't be eating that shit. The fuck?
+30066	Cop ain't finna catch up. Slide to the autoshop.
+30067	Oh yeah, this one takes me back.
+30068	Man, if they knew what we was about to do... Haha, fuck...
+30069	I don't know what you did, but whatever it is... you did that shit.
+30070	Bitch, you dead!
+30071	Why we stop? Let's drop this shit off.
+30072	Jay, you buggin', let's go!
+30073	We cool, let's link up with these crosstown niggas.
+30074	Ay, stop playin', where your ride?
+30075	Aww! 'Ey, lose the cops before we get to Dante's crib.
+30076	How come we stopped? I need to see this watch guy.
+30077	Lu, the fuck is you tryin' to do?
+30078	A'ight, yup. A'ight Loony, you got it, I ain't trippin'.
+30079	Ay, you straight?
+30080	Yo? Hello? I said we going the wrong way!
+30081	You being serious right now?
+30082	Warp speed, man.
+30083	Ay, bruh, we good! Let's go see these guys.
+30084	Lately these cops too slow.
+30085	A'ight, Loony, I'mma get at you, a'ight?
+30086	Better lose the cops before we get to Ty's
+30087	Ay, c'mon, bro, drive us to this niggas crib!
+30088	Ay, fuck it, let me know.
+30089	C'mon, who got this?
+30090	Damn, bruh, glad I ain't let you drive my shit.
+30092	Yo, been a minute.
+30093	I'm reloading here.
+30094	Not the dog! Oh my God.
+30095	Yo, help me out!
+30096	A'ight, fuck the police, dog, we sliding to auto shop, fam.
+30097	Don't be bringing no police over here.
+30098	I think we're good.
+30099	Jay get in and let's get the fuck on, man.
+30100	~sl:0:2.37~I'm sayin' though everybody need to know how to fight.~sl:0:2.81~Soon as a nigga think, like, you a square or some shit,~sl:0~a nigga start tryin' to size you up, wanna take advantage and shit.
+30101	Ay, for real today I'm lookin' kinda handsome though.
+30102	Yo, you a'ight?
+30103	Oh, shit! You ain't see you just hit 'em?
+30104	Jay, watch out.
+30105	This way, let's go.
+30106	Yo chill, chill.
+30107	Damn, what the fuck? Ease up on that peddle.
+30108	Sometimes you just gotta say fuck it. Know what I'm sayin'?
+30109	So what you sayin'?
+30110	Ay, Loony, c'mon drop me off to get some food. Forget about all that other shit.
+30111	~sl:0:2.89~Dimez got a show comin' up so gotta make sure they prepared for all that.~sl:0.2:2.51~They talking about wanting to switch up they whole sound.~sl:0.17:1.93~Like they done rappin' 'bout coochie or somethin'.~sl:0.08~It's some bullshit, but I'mma shoot you the flyer though.
+30112	It's to the point where like I'mma gladly walk cause you all the way off.
+30113	Ay! What's up with that? Switch it back.
+30114	Oh, oh. Hold up, what's happening?
+30115	Ay don't be poppin' off on nobody!
+30116	Get behind, stay low.
+30117	Yo, Loony!
+30118	Oh, nah! This how you drive yo' shit?
+30119	Cops, slow as hell. Pull up to the autoshop.
+30120	That's fucked up, dog. A nigga just wanna eat.
+30121	Mm, bah, bah! Dumbass motherfucker.
+30122	You ain't gotta leave the car we good. Drive to the store!
+30123	Ain't no time for this shit, c'mon.
+30124	You feel better now?
+30125	They talking 'bout yo' ass, bruh. Lose 'em before we get to where we going.
+30126	Ay, that ain't comin' out my pocket.
+30127	Ay look man, look, look, look, don't go putting on no bullshit now.
+30128	So you just gonna blow that shit in the air while I'm here?
+30129	Bruh, this way not getting us to the Nola store, bruh.
+30130	Yo? Fuck!
+30131	Ay, you gotta find somewhere to relax, take a seat, go lie down or somethin'.
+30132	We not even gonna get into it.
+30133	A'ight, Star Island, let's hurry it up.
+30134	Put it down, bro. Be gonna have my shit smelling' like gunsmoke.
+30135	Yo! You ain't seen me right here?
+30136	Okay, for sure.
+30137	Yo, lets pull up to this niggas house right now, no stalling.
+30138	Please don't let cops start fuckin' with us.
+30139	You still driving, bruh. Get in.
+30140	A'ight, you was sayin' somethin'.
+30141	The fuck? Damn, c'mon now!
+30142	C'mon not today, not today.
+30143	Ooh yeah, chill, chill, y'all gotta chill.
+30144	~sl:0:2.8~It got to a point where I had to stop smokin' in the stu though,~sl:0:1.4~'cause I was smokin' out there,~sl:0~ain't nothin' getting done, I be leaned up for the whole night.
+30145	Ay, I know for a fact Peewees this way. C'mon, what's going on?
+30146	Loony!
+30147	Yo, I said stop. What the fuck?
+30148	Why we stop? Let's pull up to this niggas crib.
+30149	Ay, ay, slow down.
+30150	A'ight, c'mon, do what you gotta do!
+30151	Ain't no way we showing up to this dudes party with cops, bruh.
+30152	You this see, right?
+30153	Kinda hard to drive, huh?
+30154	For real c'mon you don't gotta do all that.
+30155	Yo, what're we stopping for? Let's get the fuck on, I need me something to eat.
+30156	Shit we getting it on!
+30157	Goddamn! Stupid me, my ass is still sitting here with you.
+30158	A'ight, safety.
+30159	Ah nah.
+30160	Ain't no lackin'.
+30161	Nah, this ain't it, switch over the station.
+30162	We not going the right way at all.
+30163	Yo! You good, Jay?
+30164	Ahh shit, these cops, man.
+30165	I'm movin'!
+30166	Now they coming. We can't lead 'em to the next spot.
+30167	Hol' on, sorry.
+30168	Let's speed it up, and get to this mansion fast.
+30169	Loony, watch out.
+30170	Why you got yo' gun out?
+30171	Bruh, where the fuck we at right now?
+30172	What was I sayin'?
+30173	Man, these cops ain't shit. Pull up to the autoshop.
+30174	~sl:0:2.84~Listen, I'm so used to snappin' on niggas for real.~sl:0:2.02~Got me feeling like I wanna be quitting this shit,~sl:0~taking my money and just hitting it.
+30175	Ay, you got your eyes open?
+30176	I'm low, I'm low!
+30177	Stop ringing my phone.
+30178	They letting' off shots!
+30179	Quiet the fuck down!
+30180	Ay, why you do him like that for?
+30181	Shit, handling mine, you feel me?
+30182	'Sup, Loony?
+30183	A'ight, drive to the parking lot and let's see these watch dealers.
+30184	Yeah! Run, pussy!
+30185	What you look at with your fine ass?
+30186	Ay, look man, we good on that.
+30187	Nah, we done.
+30188	Yo, you serious?
+30189	Get whatever you want, I'm good.
+30190	Ay, what you tryin' to get into?
+30191	C'mon watch out.
+30192	Yo, autoshop ain't finna let us through with these cops, fam.
+30193	Ay! Yo! What's up, you straight?
+30194	Do somethin' then!
+30195	They got the word out on you, bruh.
+30197	Damn, fuck!
+30198	You good? What's up?
+30199	A'ight, bruh, I'mma holla at ya.
+30200	A'ight, a'ight lock in.
+30201	Yo, fam!
+30202	So yeah, what you were sayin'?
+30203	A'ight, so anyway...
+30204	Shit, what I was sayin'?
+30205	Say it again?
+30206	Yeah, fuckin' 'drop 'em all.
+30207	Whew, man.
+30208	Come on, man.
+30209	Ay, you ain't gonna drive, I'mma walk.
+30210	Bro, which way we going, bro?
+30211	Got me fucked up.
+30212	Woo yeah, goddamn! Ooh, hear my shit!
+30213	Okay playboy! That's that swag.
+30214	Shit, shit...
+30215	Ay, I need help!
+30216	Oh that motherfucker done got that liftoff feeling, huh? Your soul done left yo' body.
+30217	A'ight, Loony, I'mma hit you up, a'ight?
+30218	C'mon, dog.
+30219	Ay, that's all you got?
+30220	Look just pull around here. I'mma make my own way,
+30221	Oh nah.
+30222	Fuck... my head.
+30223	You loved to stay strapped, huh?
+30224	Damn. It ain't usually this dead at this time.
+30225	Stop! You fuckin' the whole place up!
+30226	Fuck! C'mon.
+30227	Fuck the cops, bruh. Get to the party. Wherever this dude crib at.
+30228	You fuckin' right!
+30229	Fuck was I talkin' about? Oh yeah.
+30230	Y'all ain't seeing us! Let's head to Tyrone.
+30231	The fuck goin' with you?
+30232	C'mon you drippin' all over the place.
+30233	Ay. what's good with it, baby?
+30234	Eat a dick.
+30235	Man, you already know what the fuck time it is! I want all the smoke! I'm ready!
+30236	Ride look good, bruh.
+30237	I ain't finna die over no bullshit
+30238	Yo, move out the way!
+30239	Why we stopped? Lose the cops!
+30240	C'mon, hit the gas, let's speed this up.
+30241	This shit it ain't supposed to go down like this!
+30242	You gotta chill on that.
+30243	The fuck you need all that?
+30244	You know this not how we getting to store.
+30245	Get the cops off us before we get tot the autoshop.
+30246	Yo finna get the cops called on our ass, fam.
+30247	Keep droppin 'em.
+30248	Damn, we almost fucked up.
+30249	Yeah, that's my phone.
+30250	Get in the car, bro. Why I gotta tell you for?
+30251	All y'all dead!
+30252	Now that was some shit.
+30253	Ay, I needed that.
+30254	C'mon, bruh, this just like how we used to do it when you first got out.
+30255	Ay, bruh, they talking about you.
+30256	Yo, let's just chill, aight? Let's just take it easy.
+30257	Ay, gotta tell 'em watch out for you.
+30258	Run, let's move!
+30259	We don't need no cops around when get to the store.
+30260	Ay we not about do this again!
+30261	Loony, I'm lovin' the look. Powerful.
+30262	Huh? What you said?
+30263	You might need some of this.
+30264	We not stoppin' here, dog, stop over by Eris! C'mon.
+30265	Fuckin' for real?
+30266	They keep letting of shots!
+30267	For real, for real?
+30268	Damn, see that's what I be sayin'. Gotta take care of yourself.
+30269	Mm! Goddamn!
+30270	When you done fuckin' around, let's go.
+30271	Ay, ay, stop the car, stop the car, I'm good! I'mma walk!
+30272	Probably gonna need that for sure.
+30273	Yeah! Go fast enough to duck these cops.
+30274	Bruh, why we can't just get to the hotel?
+30275	Oh shit! They playin' it! You hear that? We did that shit!
+30276	What y'all gotta say?
+30277	'Scuse you.
+30278	Ay c'mon.
+30279	I don't know nothin' about that.
+30280	These cops ain't worth a damn. Let's hit up the store.
+30281	We done stallin' c'mon.
+30282	Yessir! Speed it up.
+30283	Stop trippin'.
+30284	Yeah, I gotta go.
+30285	There he go, there he go, there he go!
+30286	No problem, you good.
+30287	Oh shit, it's the re-up! Yeah, do the damn thing!
+30288	C'mon, throw them hands!
+30289	A'ight, a'ight, chill, chill!
+30290	Chill, dog. Save all that until we check the watch dealer.
+30291	Yo, damn.
+30292	Yeah, c'mon, get 'em!
+30293	Jay we can't we pull up to the block with no police chasing us, man!
+30294	I'mma let y'all know what's up?
+30295	Man, fuck all that breadcrumbing, throw them up!
+30296	Damn, I ain't ever seen no shit like that
+30298	Yo, they got on a vest!
+30299	Yeah, anyway, like, uhh...
+30300	Nah, don't be recording me.
+30301	Yo, Loony.
+30302	Fuck, man! Please!
+30303	Woo, boy, we 'bout to set it off!
+30304	Ay, bruh, you really rockin', them fake gold joints? Oh, hell nah.
+30305	I know we can go faster than this, hit it!
+30306	Let me live, I ain't going out like no bitch-ass nigga
+30307	Ay, a'ight, fuck it. I'm with it. C'mon.
+30308	We need to stop fuckin' around, and get the fuck out.
+30309	Man, what you want?
+30310	Ahh, this shit, c'mon.
+30311	Bruh, I know you not from the city, but everybody knows this not the way to the Doigt d'Or.
+30312	Oh, nah, nah... nope.
+30313	Better to have than need it.
+30314	Still goin'...
+30315	On some real shit let's go.
+30316	You just like that nigga Dook. You gonna get fat like him too.
+30317	A'ight, we here, this it...
+30318	You straight? You need another drink?
+30319	This not the way to the car park.
+30320	Oh shit, somebody called the police!
+30321	Ay, we ain't with none of this shit, aight? We ain't see shit.
+30322	Damn! Fuckin' up this man's car, dawg.
+30323	Ay, Tip!
+30324	Look, I said what I said.
+30325	Man, y'all worried 'bout the wrong thing.
+30326	Wrong way. There still a tracker on this thing, remember.
+30327	Ay, yeah, what's good with y'all?
+30328	They over there.
+30329	Cops done fucked up. We gone.
+30330	Cops ain't finna do shit!
+30331	You good, you good.
+30332	We gotta hit the road before more of Play security pull up!
+30333	Damn, fuck-up the paint job.
+30334	Watch out, c'mon.
+30335	Um, I was sayin' some shit... a'ight so...
+30336	Mann this what I do!
+30337	What we stopping here for? Drive to the store, bro.
+30338	I just need 'em to keep playin' this song. Y'all keep playin' our song! On and on and on!
+30339	Fuck, c'mon, dog.
+30340	I thought you knew where we going?
+30341	Ay, what's good?
+30342	Urgh, nah, nah.
+30343	Yo, Jay, c'mon, bruh. You know we not heading the right way.
+30344	Shut yo' bitch ass up!
+30345	Bruh, you don't gotta be waving the shit around. We gotta get fly.
+30346	Motherfucking police finna pull up, bro. They on us. You know what that mean right?
+30347	Fuck, man, c'mon. we late enough as it is.
+30348	Y'all stupid.
+30349	How long it take you to think that up?
+30350	Ay, the fuck is this shit?
+30351	Why stop over here?
+30352	Yo, what's good, dog?
+30353	Why you wanna go drop the top in a storm. That's what crazy people do.
+30354	Ooh shit, watchout! Watchout! Watchout! Let's get it!
+30355	Watch out, my fault.
+30356	Wax, we working? What's up?
+30357	A'ight they gone. Get the fuck up outta here, a nigga hungry!
+30358	How you offer me a ride in this?
+30359	We ain't nowhere near the store, Jay.
+30360	Bruh, you gonna die!

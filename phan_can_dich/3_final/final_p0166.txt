@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0166 | 350 dong | id 258792-259141
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0166_ban_dich.tsv
+# --- nhom 0x5659649287843dfe ---
+258792	~sl:0:2.21~You hear about that other store that got robbed?~sl:0.65:2.48~You know what I'd do if someone tried that shit here?~sl:0.49:1.54~Honestly, not much,~sl:0.25~they don't pay me enough to deal with that...
+258793	What the hell? Why?
+258794	Really don't care...
+258795	You think I'm scared? I mean, I am, but I'll still do it!
+258796	You're gonna make me blush! Nah, but thanks for that...
+258797	Ah shit, what the hell was that for?
+258798	You can keep talkin' if you want, but I'm done listenin'...
+258799	Hey, hey, I got no problem with you...
+258800	No thanks, I'm all good...
+258801	Thank fuck I don't gotta deal with this shit anymore... good fuckin' luck!
+258802	No problem, always happy to help.
+258803	What, you ignorin' me now? You got the manners of a dog. Not one of the smart ones either!
+258804	Fine! If you're gonna be a dumbass, then I'm fuckin' leavin'...
+258805	Take it easy, lady, I piss you off somehow?
+258806	Psh, nah, I'm not gettin' into this...
+258807	Yeah, we don't care, just take whatever you want...
+258808	Oh damn. Are they good?
+258809	You coulda just been chill, avoided all this shit. Now the cops are comin'...
+258810	Whoa, no need for that!
+258811	Whoa, hey, you really ain't supposed to be there!
+258812	Oh come on, those are my tips! I got those for bein' nice...
+258813	Seriously though, this's off limits!
+258814	Oh shit, look at that! I've been tryin' to get my hands on one of those, heard the kick can be a bitch, though...
+258815	This dumbass thinks they got it all figured out, huh?
+258816	Jesus Christ, are you high or somethin'? Trip balls outta the damn road!
+258817	Alright, yeah...
+258818	Last chance... just put it away and we're all good, okay?
+258819	Sorry, you can't be in here like that. Not my rules, I just gotta enforce 'em...
+258820	Aw, shit, again? It wasn't fun the first time...
+258821	Listen buddy, you take what you wanna take, I'm not doin' this...
+258822	Hey, uh, what ya need?
+258823	Goddamn dumbass!
+258824	C'mon now, what ya doin' all that for?
+258825	Agh, fuck! What was that for?
+258826	Oh, uh, hey!
+258827	Why you makin' this hard, just listen to him...
+258828	Oh great. You think of some more shit you wanna start?
+258829	You better straighten out your shit!
+258830	Sure, sure, whatever...
+258831	Hey, calm your shit!
+258832	Agh! What the hell was that for?
+258833	Why're you actin' like this?
+258834	Hey, don't try to pull that shit in here, alright? It would really bum me out...
+258835	What, you don't think I'll do something about it? 'Cause I will!
+258836	I may be a lazy fuckup, but at least I don't act like that, right?
+258837	C'mon now, think it's time for you to leave...
+258838	Since when is complimentin' someone a bad thing? Makes no sense...
+258839	Whatever, I'm done with this. Only got so many hours in the day...
+258840	We're all good here, you can ramble on...
+258841	Look I ain't in the mood, okay?
+258842	Whatever, I'm not about to get worked up over all this...
+258843	What the? Hey, you can't be there...
+258844	Whoa, shit! Not cool!
+258845	Phew, shit... I'm good... I'm good...
+258846	Can you just let me get back to watching my life please?
+258847	Yeah, uh, okay...
+258848	All good... buying stuff is overrated.
+258849	Man, screw this shit! I ain't doin' this...
+258850	Damn, whatever you took is hittin' hard, huh?
+258851	What the hell're you on, c'mon! Outta the way!
+258852	Someone pissed her all the way off...
+258853	Careful, don't hurt yourself now, I'd feel bad if you broke your foot...
+258854	Hey, hey, hey, shit! Shit, hey!
+258855	I'm just... I'm gettin' outta here, okay?
+258856	~sl:0:2.67~Wait, wait a sec, I don't got a problem with you...~sl:0.31:1.84~We don't gotta do this again...~sl:0.3~We don't gotta do this again!
+# --- nhom 0x8404f66d1b798e47 ---
+258857	He wants to play!
+258858	Go, motherfucker!
+258859	Yeah, we all hear you...
+258860	Fuck that... Just go.
+258861	Don't say shit about this. Got that?
+258862	Hey, get the fuck out!
+258863	You won't do shit...
+258864	Now we got you...
+258865	Don't do that tweaker shit here.
+258866	Take a swing, c'mon.
+258867	Fuck, did you guys get the other one?
+258868	Who the fuck're you?
+258869	Dumb little girl...
+258870	Stay out of our business.
+258871	One of you come get this asshole!
+258872	I see someone...
+258873	Hey, the fuck you doing? You didn't hear any of that. Fuck off.
+258874	Did you decide yet?
+258875	Ah shit... Dog's dead!
+258876	Come out here! C'mon!
+258877	What a fucking tweaker...
+258878	Still feeling tough, lady?
+258879	I'm not dealing with this, fuck off.
+258880	Exactly, keep quiet.
+258881	None of these bitches will step up.
+258882	Fuck them, man...
+258883	Keep going, pussy!
+258884	I'm coming, I'm coming...
+258885	You can fuck off.
+258886	Hm? I don't know you.
+258887	Thanks. Fuck off.
+258888	Get off! Asshole!
+258889	No. Fuck that.
+258890	I knew you knew fucking better!
+258891	People love to piss me off...
+258892	I know you're close...
+258893	Fuck was all that?
+258894	Yo! Get outta my fucking way!
+258895	I don't have time for games...
+258896	I want to see you walk.
+258897	Yeah. I know that's fucking right...
+258898	Am I gonna have to use this?
+258899	Uh huh, keep going.
+258900	What're you doing over there?
+258901	I'll find you later, bitch!
+258902	Fuck are you doing here?
+258903	You in here?
+258904	This is stupid. Get lost.
+258905	Go! Get your ass somewhere safe.
+258906	Stay the fuck out...
+258907	Don't start lagging now...
+258908	You should really fuck off.
+258909	He's on some shit!
+258910	Got something here...
+258911	You won't get another chance...
+258912	Can I get some fuckin' backup?
+258913	Get lost, bitch!
+258914	Let's keep it going!
+258915	I got them over here!
+258916	Shit! You got it! Okay? I'm done!
+258917	Something's going on...
+258918	Don't even try it, just go.
+258919	I saw something...
+258920	No one sees them?
+258921	I bet your boyfriend likes to keep his dick in your ass.
+258922	Stay on them!
+258923	Oh fuck, man...
+258924	Fuck are they thinking...
+258925	What do you smell?
+258926	Yeah? I see you.
+258927	You're not supposed to be here!
+258928	Hey, hey, hey, just relax...
+258929	Now you know what's up!
+258930	Shred them up!
+258931	You're not leaving with that shit.
+258932	There's no need to act tough, lady...
+258933	Fucking tweaker...
+258934	Do you want me to beat your ass?
+258935	Wait... who're you?
+258936	There's a body here!
+258937	That's not my problem.
+258938	What bullshit...
+258939	I'm not bothering with this shit...
+258940	You don't want to piss me off...
+258941	This the shit you want?
+258942	I said what I said!
+258943	Don't give me that bullshit!
+258944	Who is she looking for?
+258945	Heh. Stupid move.
+258946	I'll pull your ass out!
+258947	Don't start annoying us...
+258948	I hear you breathing...
+258949	See something?
+258950	I already told you, get lost!
+258951	Uh, it's nothing...
+258952	Uh huh, fuck off.
+258953	Shit, my bad, man, you doing good?
+258954	Let's get them!
+258955	Hey! Someone got in over here!
+258956	You guys need to see this!
+258957	Don't do that shit again...
+258958	Hey! Don't fuck with our van!
+258959	Move it, let's go.
+258960	Let's go, dumbass!
+258961	He's a bitch...
+258962	Stop playing around...
+258963	I know you know what this means.
+258964	You've fucked up bad...
+258965	You're out of your league, man...
+258966	Next time we ain't gonna talk so much.
+258967	Nice, now go.
+258968	Don't make us tell you again.
+258969	Maybe if you beg, I'll take it easy on you, bro.
+258970	I lost him...
+258971	You couldn't stay gone, man?
+258972	You're going in the fucking ground this time.
+258973	Why are you in my business?
+258974	Shut that fucking mouth and go.
+258975	You're not about to ignore me!
+258976	I'll get everybody over here!
+258977	Let's make them regret everything...
+258978	Tell his dumb ass to fuck off.
+258979	I'll easily pull this trigger...
+258980	Y'all got something to prove?
+258981	I'll take you all on.
+258982	So? What?
+258983	This isn't a game, c'mon!
+258984	Stay your ass outside!
+258985	Where did you guys come from?
+258986	I got this one! Get the other!
+258987	Put that away before you hurt yourself.
+258988	We got one here!
+258989	There's nothing here for you guys.
+258990	Yeah! Walk away!
+258991	This asshole thinks they're tough?
+258992	Don't let her take it!
+258993	Tourists shouldn't be here.
+258994	This fucker's asking for it...
+258995	You should be careful with that.
+258996	And what the fuck do you want?
+258997	It gets deadly out here, man.
+258998	You're all fucking done.
+258999	Need y'all over here!
+259000	Quit bitching and go.
+259001	You want this, bitch? Do you?
+259002	I've had enough of you, lady. Get lost.
+259003	You're fucking with the wrong guy...
+259004	Keep your distance...
+259005	Yeah, I don't like them.
+259006	Don't try that shit with me again!
+259007	Don't drag your feet!
+259008	Stop acting like you're going to do something!
+259009	What's this guy about to do?
+259010	Now we can settle this...
+259011	This lady's fucking lost it!
+259012	Why are we talking to this bitch?
+259013	Who invited these bitches?
+259014	They're still here...
+259015	You're not allowed here...
+259016	You came back for me, baby?
+259017	You don't need to hide...
+259018	What is this...
+259019	Go grab her!
+259020	Walk. Now's the fucking time.
+259021	Here. How'd you like that?
+259022	Catch them!
+259023	Hand it over! Let's go!
+259024	Enough bullshit...
+259025	Yeah! Do something about it!
+259026	Are they serious right now?
+259027	Yo! Break in! Somebody's here!
+259028	Hey! Fuck you too!
+259029	Don't make me come find you!
+259030	This means fuck off.
+259031	Fuck off! You snuck that shot in!
+259032	Yeah, I stay strapped too.
+259033	No one's talking to you.
+259034	I'm done with you, man. Fuck off.
+259035	Shit! Hey! They got it!
+259036	I didn't forget you still owe me!
+259037	This... this is bullshit!
+259038	What am I doing? Fuck this...
+259039	Swallow that pride and go.
+259040	Who's this dumb fuck...
+259041	Someone find her!
+259042	Hey! Look at this!
+259043	Leave, bitch!
+259044	Walk away or get put down. Which one you want?
+259045	Nah, nah, you're leaving.
+259046	Wait, stop! Stop!
+259047	We'll put you fucking down!
+259048	All of you need to fuck off.
+259049	Yo, just found some asshole here!
+259050	Oh! You fuck!
+259051	Whoever wants this bitch, come through!
+259052	Uh. You gotta go.
+259053	I say kill them.
+259054	They high or just stupid?
+259055	Shout if you see him!
+259056	Someone's pulling up! They're packing!
+259057	Now you want to settle this?
+259058	Let me...
+259059	Damn... asshole!
+259060	Yeah, fuck out of here!
+259061	This asshole... Takes forever to do everything...
+259062	We can do this right now...
+259063	You know where you're fucking at right now?
+259064	You're a little angry, huh? Do something then.
+259065	We lost them?
+259066	Is this how you want to go out, lady?
+259067	Alright, done with you, you can go...
+259068	You got some luck, man...
+259069	Out the car! Out!
+259070	How do you make her shut up?
+259071	Out, shit ass!
+259072	Do you really need to bother us?
+259073	Just settle this bullshit already...
+259074	Fuck off means fuck off!
+259075	How did we lose her?
+259076	You know what this is!
+259077	You need some?
+259078	Keep fucking looking...
+259079	This asshole needs to learn...
+259080	Hey! Go in!
+259081	We can go there.
+259082	The fuck is she? She's always just fucking off...
+259083	Forget this shit...
+259084	Damn. They got away...
+259085	Y'all should be scared...
+259086	Oh, so you wanna die then.
+259087	I don't want to see you here again...
+259088	Shit-ass...
+259089	You shouldn't be here, lady.
+259090	Can't park here. Move this shit.
+259091	Alright, fuck it, I'm here. What now.
+259092	Someone needs to tell these bitches what's up.
+259093	They're gone?
+259094	Yo, that's them...
+259095	Get this place on lockdown!
+259096	Lady's real confident...
+259097	Try again later!
+259098	I'll take all of you! Fuck it!
+259099	You want to start shit with me? Do you?
+259100	Do you have something to say?
+259101	Use your fucking brain.
+259102	You weren't going to do shit anyways!
+259103	I want everything.
+259104	I'll take everything!
+259105	Stop fucking stalling!
+259106	You going to do something?
+259107	Set this motherfucker straight...
+259108	Fuck you, bitches!
+259109	Guard this with your life.
+259110	We're coming for you...
+259111	You're taking our shit too, huh?
+259112	Wanna just go?
+259113	We're not doing this. Walk.
+259114	Alright, here's mine.
+259115	I'm through with this.
+259116	They better not have left me hanging...
+259117	She's not a threat.
+259118	Leave... Before I make you.
+259119	Hit me already! Come on!
+259120	Don't piss me off more...
+259121	Don't let them get the whip!
+259122	Now, who is this...
+259123	Okay, fucker!
+259124	Look the other way!
+259125	Can you hurry up?
+259126	That gun won't protect you...
+259127	You want to test me?
+259128	Bitch needs to hurry up...
+# --- nhom 0xa9fa8a79ed418d32 ---
+259129	Go to the ~o~TSS office~s~
+259130	Pass the ~o~security check~s~
+259131	Hide nearby
+259132	Find the ~o~Airport Security Department~s~
+259133	Pick up the ~o~delivery bag~s~
+259134	Return to the ~o~TSS office~s~
+259135	Go to the ~o~security gate~s~
+259136	Cause an evacuation
+259137	Trigger
+259138	Find a computer at the TSS office
+259139	Follow the ~o~receptionist~s~
+259140	Wait for the hack to complete
+259141	Go to the ~o~Airport Security Department~s~

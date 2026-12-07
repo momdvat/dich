@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan final_p0291 | 350 dong | id 300171-300520
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0291_ban_dich.tsv
+# --- nhom 0x44dcdf35f21c8338 ---
+300171	I hope you get help, because you really need it, but in the meantime, I'm leaving!
+300172	I'm through with this, let's go!
+300173	Oh God, again?
+300174	Um, excuse me? A little help?
+300175	Sir, this is all incredibly inappropriate...
+300176	What? Okay...
+300177	Oh God... what do you want?
+300178	Alright, well we have places to be...
+300179	Well! it just so happens I brought my husband's gun out with me today! So there!
+300180	What the hell did you do? That's my husband's!
+300181	Oh my gosh, really? Again?
+300182	Come on, there's no need for that!
+300183	No. No. No! People do not talk to me that way! I don't accept it!
+300184	Yeah, walk away! And get your goddamn life together, you're a mess!
+300185	I'll call the police! I'll call them right now!
+300186	I can tell you're troubled, this isn't your fault, in fact I'm happy to accept full responsibility just... let me go!
+300187	You know what, I don't deserve to be treated this way, so I am going to remove myself from this situation...
+300188	I will not be a victim!
+300189	Um, I'm sorry, have we met? Were you at my last soiree?
+300190	Okay, well... fuck you, too.
+300191	Eww... are you okay?
+300192	It's days like these I am so thankful we live in a gated community...
+300193	Oh God, get your hands off me!
+300194	Truly, thank you...
+300195	Look, I support those less fortunate than me, unless it makes me uncomfortable, and this is making me very uncomfortable.
+300196	You do not mess with my sailing buddy!
+300197	Ugh, really? Fine, fine, I have better things to do!
+300198	Hey, you better watch it, I know people...
+300199	Um, sorry but you're in the way...
+300200	Yeah, I'd say so...
+300201	Should we get going?
+300202	Oh, um, a little too close there...
+300203	Uh... you can't be here! You need to go!
+300204	How about we just chalk this up to a misunderstanding and go our separate ways, 'kay?
+300205	I'm...  going to leave now, okay?
+300206	Oh God, stop, stop!
+300207	Why aren't you saying anything? Ugh! This is too much!
+300208	No, I... I won't do that...
+300209	What a thug...
+300210	You're deranged, you know that?
+300211	I've just been amazing... In such a creative space right now.
+300212	Nothing? Nothing at all? God, I will never understand people like you...
+300213	Enough! That's enough!
+300214	I don't carry cash, apologies...
+300215	Oh, please don't make me do this!
+300216	Oh, um, sorry did you need something?
+300217	How about that!
+# --- nhom 0x72c73aff7a813cb5 ---
+300218	Okay! Yeah! Whatever!
+300219	Nah, I'm not doing this. I'm leaving!
+300220	This isn't a charity, you have to have the money.
+300221	Okay, but only 'cause I wanna see how drunk you can get.
+300222	Why are your toes so long?
+300223	Okay, I kinda like you now.
+300224	Ugh, here we go...
+300225	Ugh, alright, guess we'll go there.
+300226	One sec, damn...
+300227	Okay. You tryin' to get me to smash your head in the door or what?
+300228	Oh good, you're done. You can get the fuck out now.
+300229	So where we goin?
+300230	Do not fucking touch me!
+300231	Cool. You can leave now.
+300232	No! I'm not giving you shit. Try harder, bro.
+300233	If you want my number just ask... the answer is no but I'd respect you more.
+300234	Yeah, show that door how mad you are!
+300235	Bro, no amount of chicken is worth wearing that fuckin' outfit.
+300236	I been wanting to shoot someone! Is it gonna be you?
+300237	I was off my game, but I guess you did alright.
+300238	Ugh! What now?
+300239	Alright, enjoy doing your crazy shit.
+300240	Okay... Hi again.
+300241	Here. Drink it.
+300242	Aw, I'm a little disappointed!
+300243	Yeah, I already hated this shitty job, I'm out.
+300244	Bro. I know.
+300245	Ugh... the fuck?
+300246	Ugh! You should've just choked on it and died!
+300247	Hey. What you doing, bro?
+300248	That's it. I know, this place sucks.
+300249	You need to put that away, not playing.
+300250	How about a rematch?
+300251	Hope it brings meaning to your life.
+300252	Okay, well let me know when you want something, I guess.
+300253	Just stop this shit, come on, leave me alone!
+300254	Bro, you gotta pay money to hang out here. You gonna order?
+300255	I'll get another then.
+300256	Uh-huh. Think I care about this shit?
+300257	Okay, go take it outta the register, what you want me to do?
+300258	What? You gonna buy something now? Get the fuck out!
+300259	Nah, nah, that ain't how this is gonna go!
+300260	You wanna close that door or you tryin' to fall out?
+300261	This isn't gonna end well, and I don't wanna be here to see it.
+300262	Yeah? You getting a closer look at how much I don't give a fuck?
+300263	Damn. They good?
+300264	Yeah, you don't suck at that.
+300265	Need more?
+300266	What, bro, you forget something?
+300267	Yeah, congrats, you got it all, can you just go?
+300268	Okay, almost time to get out.
+300269	Yeah, alright, take what you want, I'm gonna fuck off.
+300270	What is this? What're you doing, bro?
+300271	Just sit down. We'll bring it over.
+300272	Ugh. You're dirty in a not sexy way.
+300273	Yeah. I'mma go then.
+300274	You can get the fuck out now.
+300275	Ugh, you ain't shit.
+300276	Hey! Get the fuck off my shit!
+300277	Hey, do your job. Take 'em.
+300278	Don't do anything weird. I will break fingers...
+300279	Nah, I'm not driving right now.
+300280	Hey... I was in the middle of sayin' something.
+300281	Bro, I'm ready to kill, die, whatever, my life is bullshit!
+300282	Ooh, let's do it then.
+300283	Whoa, what's your issue?
+300284	Ignoring me just gonna piss me off more!
+300285	Hey, hey! Don't do anything crazy!
+300286	Why do customers like you think I won't beat their ass?
+300287	Don't be scared.
+300288	Cool. Go ahead and fuck off now!
+300289	Yeah okay, have a shitty life.
+300290	Ohh... can't wait till you fall...
+300291	Alright, literally what is your problem?
+300292	Bro, are you literally stupid? You got everything! Go!
+300293	Yo, do we have problem?
+300294	What are you running from, bro?
+300295	Do we know each other?
+300296	Be there soon.
+300297	Oh, you're back! You wanna fuck with me then?
+300298	You just kinda making it up over there, huh?
+300299	Uh-uh, think you finna rob me too? Nah, leave. I don't want the cops in here askin' questions.
+300300	Okay punk.
+300301	Late one, huh, Mrs. Walker?
+300302	Have a good one, ma'am.
+300303	Need a ride or what?
+300304	Nah, go try this on someone that enjoys their life.
+300305	We going big or small?
+300306	Nope, we already did this. Step back out that door.
+300307	Hey! I was keepin some Ps and Qs in there!
+300308	So what you want?
+300309	Listen to him. He's trying real hard to be intimidating.
+300310	Scared, huh?
+300311	Don't remind me...
+300312	Don't try to fuck with us, bro!
+300313	Okay. I was done talking too.
+300314	'Ey, stop that shit.
+300315	Make good investments.
+300316	They're kinda crazy, so get ready to get your ass beat.
+300317	You two have a good one.
+300318	Okay, take your little purchases and leave before I get blood on the floors.
+300319	Did I win?
+300320	Literally fucking psycho...
+300321	So how fucked up you gettin'?
+300322	Oh, you better get on your knees and pick that up.
+300323	What a rude thing to say, you fuckface.
+300324	Chill the hell out, bro, life sucks enough already.
+300325	Hey, can I get some psycho cops over here, we're being robbed!
+300326	You wanna get shot? 'Cause I kinda want to shoot you!
+300327	For sure, I'm down.
+300328	Just don't.
+300329	Just vape away the pain, bro.
+300330	Umm, you done?
+300331	Okay, you made your point, you're a hardcore psycho, alright? Lemme live the rest of my shitty life!
+300332	You just say some stupid bullshit?
+300333	Wow, you look so cool.
+300334	I'm crazier than you!
+300335	Oh good. You already can't handle your shit.
+300336	You two getting sloppy for date night?
+300337	Nah, nah, I ain't picking up psychos right now.
+300338	You good here?
+300339	Getting a good look? Want me to slap you around? You pervs love that.
+300340	Hey, another asshole's trying to rob this place, send some angry ass cops!
+300341	It's giving... insecure... it's giving pathetic.
+300342	'Ey, yo, damn, I'm out. Literally fuck this.
+300343	Cut the freaky shit out.
+300344	Okay, what's everybody drinkin'?
+300345	You saw the cameras, right? I hate those things.
+300346	Just making your trash other people's problem? I should shove that down your throat.
+300347	Good afternoon, Mrs. Walker.
+300348	You know, tryin' to get paid, tryin' to not to crash, occasionally threatening passengers. Not you, you seem cool.
+300349	Wow, what a good use of your money.
+300350	Just let us all live our shitty ass lives! Come on!
+300351	Good morning, Mrs. Walker.
+300352	Yo, stop, stop.
+300353	You wanna come drive, and I'll just sit there and look at some more nasty ass shit on my phone?
+300354	Okay, okay, I'm going, I don't wanna even be here!
+300355	Hey friend!
+300356	Sorry, no cash today, maybe try again tomorrow, on my day off...
+300357	I'm doin' it. You need to chill your ass out.
+300358	Hello, Mr. Walker.
+300359	Hey! If you're gonna fuck each other up do it outside!
+300360	Hey, take whatever, just don't hurt people! I don't like 'em either, but let 'em live!
+300361	Get in. Let's go.
+300362	Hey, you're super fucked up, just so you know!
+300363	I'm not doing this shit again!
+300364	Bro. Get out the way.
+300365	Uh? Forget what you're here for?
+300366	Fuck it, I will call the cops!
+300367	Oh, you know, trying not to murder anyone.
+300368	And this is why the planet should just explode.
+300369	Ugh! So annoying!
+300370	They went over there! You even trying?
+300371	Alright, fuck this, fuck this job. Take everything, bro.
+300372	Having a late night, Mr. Walker?
+300373	Oh my god, babe, can we do stuff to each other's faces?
+300374	Hey, finally someone I don't hate.
+300375	We doing matching drinks or something?
+300376	Yeah, good luck with the next place you try!
+300377	Alright. Hold up.
+300378	Whatever. All I hear is the screaming in my head.
+300379	Are you always a fuckhead or is it just with me?
+300380	You wanna chill out back there?
+300381	How's your day going? Better than mine?
+300382	Hop in. Come on.
+300383	Hey? Is it threesome time already? I can bring toys! I have some really scary toys!
+300384	This a date? Should we make it a threeway? I'm fuckin' with you. How's it goin'?
+300385	Ay. Excuse me.
+300386	Okay. Maybe leave then...
+300387	Hey! Can't be over there!
+300388	Oh, so you wanna live. Good for you.
+300389	Okay. I was done hanging out too.
+300390	Oh, I really wanna do it!
+300391	You better not be stalking me!
+300392	There you go, have fun with that.
+300393	Fine. I'll drive boring.
+300394	Leave or I shoot!
+300395	Hey there, Mr. and Mrs. Walker.
+300396	I hope smoking kills you soon.
+300397	You buying or what? What we doing?
+300398	I'm good on that.
+300399	No! Suck my dick!
+300400	Nah, you're not getting nothing! I've been wanting to shoot a customer all day!
+300401	Sorry, I can't help.
+300402	Good afternoon, Mr. Walker.
+300403	Want something else?
+300404	Good evening, Mrs. Walker.
+300405	So what you steal? I'm kidding. My boss says I'm not supposed to say that anymore.
+300406	Ugh! Loser!
+300407	Hey, that look open to you?
+300408	Yeah, I'll take that off you.
+300409	Sure, do whatever, our boss is a dick.
+300410	I'm talking to you. Do you practice being this annoying or does it come natural?
+300411	Nah, do not do that shit here.
+300412	Doin' any cool shit, girlie?
+300413	Actually, this is bullshit, I'm done.
+300414	Get the fuck off me, what're you doing?
+300415	Still more balls to hit.
+300416	Ay, fuck you, psycho!
+300417	Not interested, bro.
+300418	Someone order a ride here?
+300419	Always nice to see you both.
+300420	I hate every customer...
+300421	Grab a stick.
+300422	What a dickhead.
+300423	Too bad, but smart move.
+300424	Okay, you playin'...
+300425	Yup, right there.
+300426	Y'all part of a tour group or something?
+300427	Let's speed it up.
+300428	You better listen to her. She can get kinda crazy, not gonna lie.
+300429	Man, you don't know what you tryin' to do, huh?
+300430	So good to see you two.
+300431	Man, back to it...
+300432	One sec... The fuck do you want?
+300433	Ugh, fine, you're lucky I don't give a fuck about this place.
+300434	Nah, get out! We're closed to you!
+300435	I'm a pretty horny person, and this is too much for even me, bro.
+300436	Forget it. I'm so fucking done.
+300437	Do that to the wrong person and you're gonna get strangled to death.
+300438	I know someone out here is gonna kill your ass eventually.
+300439	Sure. Who cares what I wanna listen to.
+300440	Oh, you ain't enjoying losin', huh?
+300441	Y'all looking for a taxi?
+300442	Cool, the freaks are out today.
+300443	Watch out... douche...
+300444	Woah, crazy, I'll just let y'all finish...
+300445	Yup, there they go.
+300446	Just play the game!
+300447	Nice, you don't suck.
+300448	What, are we fucking hanging out right now? Run, bro, leave!
+300449	Finally someone was dumb enough to do it!
+300450	Enjoy yourself, sir.
+300451	Okay... deep pockets.
+300452	Okay, I'm done here.
+300453	Hey, send some asshole cops over here, they got work to do.
+300454	Someone's robbin' places around here. I should rob places, I'd be good at it. I should just rob customers as they come in. They're like “Can I get a-” and I'm like “Nah, you can't, actually gimme your shit.”
+300455	Oh shit. You again.
+300456	Ahh, tough luck!
+300457	Oh shit! You tryin' to kill yourself too?
+300458	Umm, thanks...
+300459	You waiting for a RydeMe?
+300460	You better have run already!
+300461	Remember to moisturize!
+300462	Wanna run it back?
+300463	Last chance to walk without a bullet in you!
+300464	It's cash only because we hate our customers. ATM is over there.
+300465	Hey! Don't try that shit with me. Fuck off!
+300466	I will call the fucking cops, I'm not playing!
+300467	Study long, study wrong.
+300468	You say somethin' to me?
+300469	Okay, I'll try.  Always get the weird ones...
+300470	Yo! Gotta get out!
+300471	Look at you with your opinions.
+300472	The hell you doin'? Can't be here.
+300473	Hey! Do not make my bullshit job worse!
+300474	Wow, so desperate for attention with those injuries.
+300475	Ay, relax!
+300476	Just stop, bro, don't make me call the cops!
+300477	Fucking fight me then!
+300478	Okay, I got you on the discount.
+300479	Come on. We should fuck them up.
+300480	Yeah. Hot. You went from okay to me being into you.
+300481	Can't get in with that weapon.
+300482	Hottest couple around, what's good.
+300483	Gotta get your skills up!
+300484	Ooh, can you take me home? I'm sexually psychotic.
+300485	Wanna shoot?
+300486	What the fuck dude?
+300487	Fine, this place isn't even worth fuckin' someone up over. What do you want?
+300488	They can help you.
+300489	So what you got? Better not be fake shit.
+300490	Fuck that challenge, it's rigged anyway.
+300491	Yeah, get the fuck out.
+300492	This shit again?
+300493	Wait, huh? Okay!
+300494	Okay, I'm two seconds away from calling security!
+300495	Okay, weird.
+300496	Feel free to not come back.
+300497	Come on, you don't gotta do this!
+300498	Oh yay, now I have to get that for you.
+300499	Okay. I'm gonna poison your next drink.
+300500	Whatever. I ain't doing this.
+300501	Come on, lets go.
+300502	Just wait till the freaks show up...
+300503	You better listen. Don't be a dick.
+300504	Security! Mess this asshole up!
+300505	Great, now we both gotta deal with cops. Probably gonna be worse for you.
+300506	Hey, only thing you're getting from me is a fractured skull!
+300507	Bro, what you want?
+300508	You're a fuck up aren't you?
+300509	Good evening, Mr. Walker.
+300510	You gonna drink it?
+300511	Oh you piece of shit!
+300512	Sure. Take whatever. You can have my job if you want it.
+300513	Wanna play a game?
+300514	What're all y'all getting' up to?
+300515	Nope, I know what you're up to. Go rob another spot. Shit's a lot of work and I ain't doin' all that.
+300516	Go the fuck away, asshole.
+300517	Can't play without one.
+300518	Nah, put your shit away. You need that to feel tough?
+300519	Ooh, I'll gladly take that.
+300520	I seriously advise you to fuck off!

@@ -1,0 +1,150 @@
+# GTA6 VIET HOA | phan minigame_p0006 | 146 dong | id 1024-1169
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 146 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: minigame_p0006_ban_dich.tsv
+# --- nhom 0x8bca4e0f042153ff ---
+1024	Once again, I find myself at the wreck; the darkness plays cruel tricks.
+1025	~sl:0:2.63~These Protocols might hold the key to my escape.~sl:0.7~I should read them closely and carefully.
+1026	~sl:0:2.24~The fire crackles with a life of its own...~sl:0.5~a solitary source of warmth, on this desolate isle.
+1027	Locked.
+1028	~sl:0:3.27~Another device... but what are these things?~sl:0.22~Some kind of ancient artefact, or perhaps a test?
+1029	~sl:0:2.45~Alas, I have no one to call.~sl:0.47~And if I did, whatever would I tell them?
+1030	Numbers... arranged not by reason, but by the strange chronology of this place.
+1031	~sl:0:4.01~A mound of earth... this is either profound symbolism,~sl:0.29~or someone got lazy with their landscaping.
+1032	~sl:0:2.93~Something about... darkness and light?~sl:0.78~The note nearby seems to indicate a time, denoted in minutes and seconds.
+1033	Right, back to the drawing board...
+1034	Wrong number again, it seems.
+1035	Yet how peculiar that this game would resemble my own fate...
+1036	~sl:0:3.02~I seem to be piecing together the logic of these devices,~sl:0.43:2.13~yet their greater purpose eludes me.~sl:0.63~I should explore... for further clues.
+1037	~sl:0:2.25~Both pairs of lanterns are now extinguished.~sl:0.36~I feel my next decision is critical.
+1038	~sl:0:1.95~What on earth is this place?~sl:0.79:4.63~The surroundings feel eerily familiar, as though I spent many hours~sl:0.17~toiling on a gargantuan task... in this quiet abode.
+1039	~sl:0:3.04~Curious, this sundial points me back at the one thing~sl:0~that will outlast these ruins; the sun itself.
+1040	What more could one wish for, than a moon on stick.
+1041	~sl:0:2.4~It was fortunate for me to be washed ashore~sl:0:2.61~rather than left adrift in the great abyss.~sl:0.38~But what cursed place is this, and am I truly alone?
+1042	~sl:0:4.8~As I edge ever closer to my destiny; all doubts are cleared from my mind.~sl:0.48:2.59~The journey to the light brings with it a clarity.~sl:0.4~With shadows at my back, I press ever onwards.
+1043	~sl:0:2.76~The text appears to be leading me towards something...~sl:0.5~Perhaps a cryptic solution of sorts to these nearby contraptions.
+1044	October 11th, 1921... Again.
+1045	~sl:0:2.26~Maybe a heavy-handed clue is warranted...~sl:0.23~a breadcrumb of sorts to lead the way?
+1046	~sl:0:6.07~All I'm saying is, you can't step out the circle... when you are the circle...~sl:0.47:3.24~Well, that sounds clever, I should write that one down...
+1047	October 15th, 1926... Again.
+1048	~sl:0:3.73~What cruel torment... these stairs defy all logic.~sl:0.48:1.67~The radio room returns,~sl:0.16:3.3~both time and space appear to be folded in on themselves.
+1049	October the 11th... once again.
+1050	~sl:0:4.8~Another notebook page; perhaps it can offer me precious guidance in my journey,~sl:0.55~or perhaps further riddles to drive me deeper into madness.
+1051	There's no path ahead for me in this direction.
+1052	~sl:0:4.57~And then... finally, the sweet embrace of darkness...~sl:0.3~of which there is no end.
+1053	~sl:0:3.12~Well, this is starting to feel like a downright piss-take.~sl:0.5~Both in jest and in stench.
+1054	~sl:0:4.56~Washed ashore by a capricious fate, yet spared from the great abyss.~sl:0.22~But what cursed place is this, and am I truly alone?
+1055	Whatever happened in this place, I must unpick its logic and find my freedom.
+1056	The fellow in the bed is no more...
+1057	Back where I began... the wreckage is my only anchor in this abyss.
+1058	Curses, no more moves to make with the device in its current state.
+1059	~sl:0:3.76~What new domain is this? I've never been here before.~sl:0.38~And yet it feels like I've never left.
+1060	~sl:0.36:3.29~And yesterday, well, that was last week...~sl:0.15:3.64~and tomorrow, well, that might not come for two weeks more...~sl:0.35:2.71~so, when exactly was yesterday?
+1061	October 11th, 1926... Again.
+1062	A foolish misstep in the darkness, and now the world it seems has changed.
+1063	Locked tight.
+1064	~sl:0:3.81~I should probably seek water, food, or better shelter,~sl:0.46~yet these devices are strangely alluring.
+1065	This fiendish puzzle, speaks of rules unspoken...
+1066	~sl:0:2.4~Remarkably it still has its dial tone,~sl:0.63~yet I doubt no one's called in a very long time.
+1067	~sl:0:4.07~A simple mound of earth, patient and unyielding,~sl:0.55~yet I sense it has a purpose within this place.
+1068	Ah, perhaps not this time.
+1069	I gather another page, likely the further scrawlings of a madman.
+1070	~sl:0:5.34~Each step feels rehearsed. The path remembers me, even if I forgot.~sl:0.5:3.72~I walk not towards salvation, but a duty,~sl:0.2~long folded into the relentless tide of memory.
+1071	~sl:0:3.71~Success! The shipping container door grinds open,~sl:0.47~I wonder what treasures lie within.
+1072	~sl:0:2.52~These stone steps I sense will lead me deeper...~sl:0.29~into a forgotten history and my inevitable fate.
+1073	~sl:0:2.35~What an incredible team we make,~sl:0.16~me with the answers, you with the basic comprehension and posable thumbs.
+1074	~sl:0:3.42~The last bloke though... I wonder what happened to him...
+1075	~sl:0:4.46~This place... it feels oddly familiar. Uncomfortably so.~sl:0.6~Like a memory I don't remember living.
+1076	It seems this tile can be moved...
+1077	~sl:0:3.85~Carefully now, careful... They tried to trick me, you know...~sl:0.37:2.94~telling me today was yesterday and yesterday was tomorrow!
+1078	~sl:0:3.89~No time for childish games. I should explore my surroundings,~sl:0.07:3.64~fire, fresh water perhaps, yet somehow,~sl:0.05~I feel drawn to these fiendish devices.
+1079	~sl:0:5.89~You... can't... step... out... of... the circle...~sl:0.28:3.65~when... you... are... the circle...
+1080	~sl:0:5.04~Hurrah... you successfully mastered the art of following basic instructions.~sl:0.32~Achievement unlocked.
+1081	Wasted... so many wasted on red fish! Red fish! Red fish!
+1082	~sl:0:3.78~This cursed light deceives again; the phantom is no more;~sl:0.31~leaving only the void and the chill night air.
+1083	~sl:0:5.63~The record spins... loop after loop after loop after loop... but listen!~sl:0.72:3.83~Carefully... it's not the same, is it?
+1084	It's seems I'm cursed to remain here... forever it seems...
+1085	On second thoughts, maybe something else...
+1086	It seems I am cursed to remain... perhaps forever.
+1087	~sl:0:3.38~We're drawing close, just one more correct answer~sl:0~and the agony will finally be over.
+1088	October 11th, 1927... Again.
+1089	~sl:0:4.69~I see you... I see you! I'll bury you again!~sl:0.21~I'll bury you. You'll see... you'll see!
+1090	~sl:0:1.81~Another one of those contraptions;~sl:0.48~I should investigate and see if I can muster a solution.
+1091	~sl:0:3.15~Strange... the bulb appears to be on the brink.~sl:0.46~Yet it's flickers appear to be with a hidden intent...
+1092	~sl:0:1.91~Yet another notebook page,~sl:0.6~no doubt as cryptic as the last.
+1093	~sl:0:5.34~Johannes Zuch... the author behind these schemes, it's all there...~sl:0.39~the island, the wreckage, even those peculiar puzzles on the shore...
+1094	Woo-hoo! Slow clap for the puzzle master...
+1095	~sl:0:3.35~The days... they appear to jump around erratically...~sl:0.42~is time fragmented in this place, or is this some kind of trick?
+1096	~sl:0:3.02~The shattered vessel before me, irreparable,~sl:0.33~like the catastrophe of the past I left behind.
+1097	Door number six looks correct to me.
+1098	~sl:0:3.57~Another contraption solved; I wonder if there are more.~sl:0.21~I should explore further.
+1099	The 30th of October... again...
+1100	Shattered remnants of my voyage, much like my fragmented memories.
+1101	Back here, once again... I must escape this hell at all costs.
+1102	~sl:0:3.74~Time here eats itself; it chews itself up,~sl:0.27:2.32~then spits me back where I began!~sl:0.4~Munch... munch... munch!
+1103	~sl:0:3.45~With every secret unveiled, the path now stands open;~sl:0.51:3.32~with this perfect light, no shadows remain.~sl:0.51~Whatever this place was... it can no longer hold me.
+1104	~sl:0:4.58~Another radio room... identical in every cruel detail.~sl:0.63:2.45~As though the world has folded in on itself.
+1105	~sl:0:2.04~What peculiar device is this,~sl:0.12:2.72~it has the appearance of a parlor room pastime,~sl:0.2~yet I sense this is no game.
+1106	~sl:0:4.4~The tenth page. A strange completeness lingers around that number...~sl:0.61~yet the sense of an ending feels withheld.
+1107	Ah... I give up, for now at least.
+1108	The ocean ahead is vast and perilous, I should remain ashore.
+1109	~sl:0:4.29~Progress, at last, but it still feels as though there is more to do.~sl:0.53~Perhaps there are more nearby.
+1110	~sl:0:1.16~Here we go again...~sl:0:3.07~the puzzle resets, and it feels as though we,~sl:0:3.58~we being both me; the protagonist of this misadventure,~sl:0~and you, the player, have learned nothing.
+1111	Alas, it will not budge.
+1112	Let's start again...
+1113	The 11th of October...
+1114	Door number seven.
+1115	~sl:0:3.11~The men in the photograph... this must have been their home.~sl:0.4:3.36~Sparse comforts, but, perhaps they had each other.~sl:0.57~Did they, too, face the same fate I narrowly evaded?
+1116	This doesn't seem right; I should start again.
+1117	~sl:0:1.09~It was me...~sl:1.15:3.46~I created this prison, and trapped myself within...~sl:0.77:2.59~casting myself both as prisoner and guard,~sl:0.76~author and protagonist...
+1118	Another set of lanterns snuffed out.
+1119	~sl:0:4.15~The fountain babbles and bubbles with a calming stochastic resonance.~sl:0.2:1.18~Quite pleasant really...
+1120	~sl:0:3.59~Ah, as I suspected, another device.~sl:0.24~I should see if I can apply my knowledge.
+1121	~sl:0:2.86~Like Sisyphus who was also spared from drowning,~sl:0.37:2.71~I too must push my burden endlessly;~sl:0.43~only for it to roll back with each step.
+1122	It feels as though someone is attempting to challenge my patience.
+1123	~sl:0:2.12~the near endless torment of the bunker...~sl:0.19:2.31~the maddening machinations of the arches,~sl:0.48~and the final void within the lighthouse itself.
+1124	~sl:0:3.41~The cursed radio room again... yet this time,~sl:0.17~I sense the cycle is finally broken, and everything has changed...
+1125	~sl:0:1.13~Hardly original,~sl:0.24~no doubt the author considered himself to be of a colossal intellect.
+1126	Success!
+1127	~sl:0:2.61~The manual whispers truths, though never plainly.~sl:0.6:3.18~I must recall what has changed and when,~sl:0.11~in order to escape this place.
+1128	~sl:0:3.58~A notebook page... yet it won't budge an inch...~sl:0.49:3.16~Perhaps these sigils hold a clue to allow its release...~sl:0.44:3.02~Now, where have I seen these before?
+1129	~sl:0:3.67~The body... no one would find it... the shovel's under lock and key...~sl:0.3:3.88~and now he's there... lurking... lurking...
+1130	Blueprints for a game. An island. A lone protagonist with amnesia.
+1131	The wreckage sprawls before me, a cruel mirror to the ruin of my own past.
+1132	~sl:0:2.58~Ah, I see you remembered your training.~sl:0.38:3.85~All Protocols followed, and everything is in its right place.~sl:0.62:2.08~You are clear to leave your post, watcher.~sl:0.41~Shore leave awaits you. Rest well, until the tides call you back.
+1133	or perhaps you simply don't want this experience to be over?
+1134	October 30th, the days are crossed out like a mad man at his wits end.
+1135	The enigma resets. Only a madman could conjure up such a device.
+1136	Oh great, a locked door... how mysterious.
+1137	~sl:0:3.04~Success. It feels as though these devices relate~sl:0~to the lighthouse in some strange way... I should explore further.
+1138	I surprise myself with my own brilliance... or do I?
+1139	Attempting to swim to safety doesn't seem wise... my success lies on land.
+1140	That noise is back, which can only mean there are puzzles nearby to solve.
+1141	~sl:0:2.92~The remnants of a civilisation long since passed;~sl:0.49:3.22~echoes of a place and time I can't quite grasp.~sl:0.63:1.48~Greco-Roman perhaps?
+1142	~sl:0:4.18~The door won't budge. I sense it's bound not by lock or key,~sl:0.04~but by something else entirely.
+1143	The path ahead is blocked; I'll need to find another way.
+1144	~sl:0:4.79~One... two... three... no, no, no, no, listen carefully,~sl:0:3.07~pay close attention... you have to count the rings...
+1145	No, not this one.
+1146	~sl:0:1.94~I now hold the tenth page;~sl:0.52:4.21~together, they seem to hint at a design pointing towards a greater whole,~sl:0.43~and knowledge previously unseen.
+1147	A new beginning; I should rethink my approach.
+1148	With the path ahead blocked, it seems I can go no further.
+1149	~sl:0:2.98~Curious... it looks as though I wasn't the only one~sl:0:2.04~trapped within this eternal torment.~sl:0.63~Perhaps it can offer a clue to my escape...
+1150	~sl:0:2.53~This architecture is unravelling my wits,~sl:0.4~this tomb of stone appears to be my fate.
+1151	~sl:0:4.8~How could it be... did he somehow base this on my own experiences,~sl:0.46~or did he also find himself trapped on that cursed island?
+1152	Hardly groundbreaking, I'm sure the author felt this was terribly profound.
+1153	~sl:0:2.29~The numbers are right, I swear it!~sl:0.15:3.05~I dialled 'em right, but then that voice again...~sl:0.54:4.5~"Just one attempt remaining..." Just one! One!
+1154	~sl:0:3.33~These faded orders may be my only beacon in this darkness.~sl:0.33~I should examine them with unwavering focus.
+1155	I must be getting closer; I should press on.
+1156	It seems the door was incorrect... what twisted logic is this?
+1157	~sl:0:2.23~The lanterns on the left are now extinguished,~sl:0.38~a cruel reminder of my error, but the promise of another chance.
+1158	~sl:0:4.05~The photograph is lying. He was never there... how could he be?~sl:0.19:2.63~He couldn't be there... the bastard...
+1159	~sl:0:3.73~Another radio room, just the same as the last...~sl:0.88~It looks almost identical.
+1160	~sl:0:3.23~Locked... I'm sure it can be opened somehow...~sl:0.36~I should search the surroundings for a clue.
+1161	Progress, at last.
+1162	Incredible, you got it right again! Remarkable!
+1163	~sl:0:1.88~Now what does that remind me of...~sl:0.2~and what rules should be adhered to in such a place?
+1164	The sound... it returns. I should track down its source.
+1165	~sl:0:4.03~Considering the great ordeal undertaken to finally pass this threshold,~sl:0.36~I do pray that this door to nowhere actually leads me somewhere...
+1166	~sl:0:2.6~Well, this is getting ridiculous, isn't it?~sl:0.27~It's like you're perhaps trying to exhaust the dialogue options,
+1167	An ornament of depicting the moon... waxing or waning, I wonder...
+1168	Somehow that felt almost right...
+1169	October 11th, 1924... Again.

@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan story_p0436 | 350 dong | id 139678-140027
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0436_ban_dich.tsv
+# --- nhom 0x438eecda14e13300 ---
+139678	Nah, I'm the new owner.
+139679	Yep. Get this to Randy. Then that Thrax, baby.
+139680	Okay, look, I'mma let you pop off, 'cause you're my pops. But you ain't finna change my mind...
+139681	Right. I need the key...
+139682	Fuckin' idiot! You good, Lu?
+139683	This ain't it, fam!
+139684	~sl:0:1.66~Yes! Yes, I do!~sl:0.03:2.59~I have a digital mansion and it's fire!~sl:0.04:2.09~Better than anything you got IRL.~sl:0.02~It's stacked with digital cars, digital bitches, digital food...
+139685	~sl:0:3.7~The owner is some dipshit tech bro I met at NINE1NINE.~sl:0.06:3.5~The key cloner won't work on this one, it's a classic car.~sl:0~You'll have to find the key.
+139686	Yep, let's get outta here.
+139687	I'm not playin', fam!
+139688	What? You're not the detail guy.
+139689	Duh. I need the key...
+139690	C'mon, fam!
+139691	Time to catch these hands!
+139692	Yeah, they don't make 'em like this anymore.
+139693	Security! The castle's been breached!
+139694	What do I do? What do I do?
+139695	Lu! Wait!
+139696	It's out front! Just fuck off.
+139697	Damn, I lowkey kinda like this car.
+139698	That must be the guy. I bet the keys are in there.
+139699	If you're here to rob me, all my assets are digital!
+139700	That's the car...
+139701	The fuck you are!
+139702	Give me the Mamba or I beat your ass.
+139703	Stop! Stop! The keys are right there and the car's out front! Just fuck off.
+139704	Yo, this ain't it, chief!
+139705	Oh God! Oh God! It's out front! By the garages!
+139706	Alright, we find the owner, we find the keys...
+139707	Damn. We gotta lose these cops.
+139708	I'm finna piss myself! Stop!
+139709	I got like twelve doors in this bitch, can you just go through one of them?
+139710	I don't care, I don't care. AudaCity is one hundred! You only think it's a scam, 'cause you old, bruh.
+139711	Hey, whoa! Who the hell are you?
+139712	Stop! Stop! It's out front! Just fuck off.
+139713	There's the car...
+139714	Damn, they saw us.
+139715	Bitch shut the fuck up! Don't fuckin' move.
+139716	Get him, Lu!
+139717	Yo, yo, yo! Okay! It's out front! Chill!
+139718	Don't let 'em take my baby!
+139719	I want the Mamba. You think it's worth dying for?
+139720	Pfft, I ain't giving you shit!
+139721	Fuck him up!
+139722	Code red! Security! Code red!
+139723	I bet that's the guy. Keys are probably in there.
+139724	Hey, hitting this mansion in Leaf Links.
+139725	Yo, hitting that mansion in Leaf Links.
+139726	The top dog's under attack!
+139727	Not in my castle!
+139728	Whoop his ass!
+139729	Oh hell no, fam!
+139730	I'm sure Randy will still take it.
+139731	Yo, yo, yo! Okay! It's out front! Chill! The keys are right there!
+139732	Give me the Mamba before I beat your ass.
+139733	You done fucked up, bruh!
+139734	Gimme the keys to the Mamba!
+139735	Keys probably aren't out here.
+139736	Okay, find the owner, find the keys...
+139737	Oh shit! Oh shit! Security! Help!
+139738	Security! The fuck am I paying you for?
+139739	Randy can get that out.
+139740	Hey. Shut up.
+139741	Whoa, whoa! What the hell is this?
+# --- nhom 0x78667781efe890f7 ---
+139742	Hm? What d'you need?
+139743	God... argh, damn it...
+139744	Hm. I know what you've been up to...
+139745	That makes two of us!
+139746	Get that out of my face.
+139747	Oh... damn...
+139748	Cops? Oh fuck that...
+139749	Hello again...
+139750	Urgh, my head...
+139751	Urgh, you motherfucker...
+139752	Hey, hey, back up a little.
+139753	This ain't a community center, fuck off!
+139754	Well I'm not cleaning all that crap...
+139755	Ah, fuck it. I know I can't outrun you.
+139756	Been a while, huh?
+139757	Whoa, hey, easy now....
+139758	Well you're in a mood...
+139759	I'm warning you, this is not the kinda town you fuck around in... So leave.
+139760	What d'you want, hm?
+139761	Oh what the fuck are you doing in here?
+139762	Hm, what?
+139763	Mm... You just stuck someone good, huh?
+139764	I don't take kindly to trespassers off-hours. Get out.
+139765	Shit, I knew something dumb was gonna happen today...
+139766	Whoa, hey, you got a fuckin' appointment?
+139767	Oh fuck! Nope, nope I'm out...
+139768	Huh? Somebody in here?
+139769	Yeah well fuck you. I only do private readings.
+139770	I knew it... Here I come, bub...
+139771	Uh, this is my house!
+139772	Hey, stop messing with my shit!
+139773	Whoa hey, take a breath alright?
+139774	Bravo...
+139775	What the? Oh this is gonna go bad, I know it...
+139776	You want me to call the cops? 'Cause lemme tell ya, they don't mess around out here.
+139777	I want none of your crap, okay?
+139778	Just like I thought...
+139779	What are you doing? Look, I'm not open to readings right now.
+139780	Agh, I knew it... I fuckin' knew it...
+139781	I do that sometimes too...
+139782	Gary? It's me. Yeah, got another client who won't leave my fuckin' house...
+139783	Hi, hi...
+139784	You want this? Then, get the fuck out.
+139785	Nuh-uh, no... you ain't hiding from the cops in here.
+139786	Don't start any shit, alright?
+139787	Oh, it's you...
+139788	Move your ass.
+139789	Oh, I'm getting a message from the beyond it's... it's fuck you.
+139790	The fuck is all this?
+139791	Are you trying to scramble my signals?
+139792	Okay, okay, fuck, that's enough...
+139793	Damn it, stop!
+139794	Agh, shit...
+139795	No hey, c'mon now, don't do this!
+139796	Huh. Looking good, kid...
+139797	Feelin' good, are ya?
+139798	Oh shit... Someone get me a fuckin' drink!
+139799	Whatever. Just leave us the hell alone...
+139800	Out, go on. I want y'all out.
+139801	Oh there's no saving you, is there?
+139802	Yeah I get in that mood sometimes too.
+139803	God fuckin' dammit, get out!
+139804	Whoa... okay, what?
+139805	Uh-huh. Bye.
+139806	I know how much you wanna do it, I feel it.
+139807	Hm, hello.
+# --- nhom 0x634128600e240520 ---
+139808	Yo! You hear what I just said? Put your phone down!
+139809	Pssh. Losers...
+139810	Oh, you leaving? Bwaah! Bwaah! Bwaah!
+139811	That sure didn't sound like an apology.
+139812	Hey! You wanna listen when I'm talkin'?
+139813	Why? What is even happening?
+139814	Whatever... Sorry, okay?
+139815	Ugh, whatever... c'mon.
+139816	Yo, watch this one!
+139817	You're so weird! Stop following me!
+139818	Shut up, dickface.
+139819	Are you filming this? What the hell?
+139820	Okay, you hit me, so now I get to hit you. Fair's fair.
+139821	Whatever! I-it was a shitty car anyway...
+139822	Hey, c'mon, please! I don't want my mom to see this!
+139823	Oh fuck, what the fuck did you do?
+139824	This is boring. You're so boring.
+139825	Oh my God, this is so cringe...
+139826	Hey! Dumbfucks! Guess whose car you just trashed?
+139827	C'mon. Let's go say hello.
+139828	Okay, asshole, your turn! Let's see if you bounce!
+139829	What the fuck do you want?
+139830	Erm, okay... why are you so weird, though...
+139831	Hey, are we throwing stupid shit off here? 'Cause I have a suggestion...
+139832	Uh oh!
+139833	I suggest you find something else to do.
+139834	Careful. Long way down...
+139835	Whoa, shit! What the fuck?
+139836	I can't even tell if we got it or not!
+139837	Just let us go already.
+139838	What do you even want?
+139839	Hey, the fuck are you guys doing?
+139840	How's that? You like that?
+139841	Ooh, nice car! Did we get it?
+139842	Uh, guys? The truck!
+139843	Bye, assholes!
+139844	How about I throw you under a truck?
+139845	C'mon! Get out here! What you wanna say?
+139846	I won't do it again!
+139847	Hey! You forgot to jump off!
+139848	Uh, guys? Someone's coming!
+139849	Look out, motherfuckers!
+139850	So... who am I talking to about a new ride?
+139851	Cool... what the fuck happened to you?
+139852	Oh my God, what happened to you?
+139853	Guys. I'm gonna give you a second to think about this.
+139854	Yeah, get lost, mom!
+139855	Leave her alone you creep!
+139856	'Ey, what up Snapmatic!
+139857	Hey! Dumbfucks! Guess whose ride you just trashed?
+139858	Get lost, you fuckin narc!
+139859	Really? We gotta take the high road?
+139860	Get the hell out of here.
+139861	Hey! Don't touch him you perv!
+139862	Aww, fuck it! I'm outta here!
+139863	C'mon, let's just go...
+139864	Who's this freak?
+139865	Oh shit, run!
+139866	Uh, are you following us?
+139867	Who the fuck is this freak?
+139868	Look at this piece of shit!
+139869	Whose mom is this?
+139870	Hey! Talkin' to you, asshole!
+139871	You just made a big mistake, you little shit.
+139872	Guys, guys, fucking cops are here...
+139873	Okay! Thank you!
+139874	Who's this asshole? Did we get you, buddy?
+139875	Yo, whatup!
+139876	Oh my God, stop creeping!
+139877	I'm sorry, I'm sorry!
+139878	Honk, honk! Fuck you!
+139879	I ain't apologizing for shit.
+139880	How about I throw you off next?
+139881	Ooh yeah! C'mon...
+139882	C-can I throw one?
+139883	Try it, bitch!
+139884	Fuck! You see those little dicks?
+139885	Just stay the fuck away from me!
+139886	Hey, you little pricks! You just trashed the wrong fucking car, you little pricks!
+139887	Look, we're sorry, okay?
+139888	What do you even want? An apology?
+139889	Fuck, can't you take a joke? We were just messing around...
+139890	C'mon. Let's introduce ourselves...
+139891	So, which one of you little shits is buying me a new car?
+139892	Ugh, would you shut up and watch?
+139893	Oh, hit anything yet?
+139894	Whoa... It wasn't even my idea!
+139895	Hey, don't, he'll shit himself!
+139896	Wooo!
+139897	Hey, those assholes are following us!
+139898	Hey, whoa, whoa, whoa! Stop, stop!
+139899	Bwah! Bwah! Bwah! Bye, loser!
+139900	Do it! Do it! Do it!
+139901	So... who am I talking to about a new car?
+139902	Ugh, you're the worst!
+139903	You guys... what if my mom sees this...
+139904	Ah, shit, shit, shit...
+139905	So which one of you little shits is buying me a new ride?
+139906	Whoa, fuck... The truck!
+139907	You guys wanna piss someone off? Come piss me off.
+139908	Last one...
+139909	So... Are you even gonna do anything?
+139910	Oh! Oh, shit!
+139911	Um... you wanna... check the dumpsters behind Basix?
+139912	D'you have any idea how annoying you are?
+139913	Leave me alone, fuck!
+139914	Don't get hit by a truck!
+139915	Look, I'm gonna go, okay?
+139916	You like that, narc?
+139917	Hey, you little pricks! You just trashed the wrong fucking ride, you little pricks!
+139918	Yeah, I didn't hear an apology...
+139919	What the... Those little assholes!
+139920	Relax. That's not a cop.
+139921	Whoa.... you look like shit!
+139922	It was all them!
+139923	Okay. Letting it go I guess...
+139924	The fuck do they want?
+139925	Shit! What the hell?
+139926	I didn't do nothing!
+139927	Get lost, freaks!
+139928	How bout this one?
+139929	Go get a life!
+139930	Hey, he threw it! It was him!
+139931	Woo, yeah! Did you see that?
+139932	Ew! Are you taking my picture? That's so creepy!
+139933	Bro, would you chill?
+139934	Hey, that asshole's following us!
+139935	Hey, asshole, what the fuck?
+139936	D'you get double points if you hit a bike?
+139937	That's because it wasn't an apology. Freak.
+139938	Even your apology is annoying, bro.
+139939	Oh shit, oh shit... okay, oh shit, oh shit, oh shit.
+139940	Uh oh, who are these freaks?
+# --- nhom 0x5488713369b94969 ---
+139941	This your last fuckin' chance. Then I'mma help you out.
+139942	Nah, bruh, I'm not tryin' to carry all that! Shit would look janky as hell.
+139943	Last time, leave my fuckin' engine alone.
+139944	Really don't want me looking in that car, huh?
+139945	'Ey, 'ey, 'ey, 'ey... don't be filming me.
+139946	Damn, okay. I'm leaving.
+139947	A'ight tell you what, I'mma wrap this up.
+139948	Ugh! You think I know how to fix this shit?
+139949	Hi, need any help?
+139950	You gonna learn!
+139951	Then I'mma go 'head and fuck off. Sound good?
+139952	Yeah. Might not wanna touch me though.
+139953	This shit is on you!
+139954	Yeah, you're definitely making it worse.
+139955	Bet it's some bullshit...
+139956	Okay, okay, I hear ya.
+139957	A'ight, now I gotta fuckin' kill you.
+139958	~tone~ [groans] ~tone~Why don't you come fix it, motherfucker?
+139959	Oh, hell no, get yo' ass down!
+139960	Fuck you, motherfucker, I told your ass my car is fucked up!
+139961	Whoa, got it. See ya.
+139962	The fuck happened to you, don't come near me.
+139963	Nah, nah, you better put your lil' phone away right now before I lose my shit.
+139964	I will beat your fuckin' ass and drop you. In that order.
+139965	Oh yeah? Or what?
+139966	The fuck am I supposed to do now?
+139967	A'ight, you really 'bout to piss me off...
+139968	And you keep that ass over there.
+139969	I know you fuckin' lying with this shit, bruh.
+139970	Can't even see shit.
+139971	~sl:3.74~It's all in the trunk, the fuck you think?
+139972	I swear I'm not playin' with you, jit. At all.
+139973	Yo, I'm good, a'ight?
+139974	Let me guess... not a mechanic...
+139975	Still a piece of shit, though.
+139976	The fuck is wrong with you? Stop comin' near my shit!
+139977	Kinda embarrassing honestly...
+139978	Yo, stop with that shit.
+139979	Stop what you doin' right now. Get away from the trunk.
+139980	You tryin' to die today, or what?
+139981	Now I'm on the side of the road with the whole fuckin'... fuck, like this is bad, bro!
+139982	C'mon... Oh, yeah! That's it baby, woo! Way to pull through for mama!
+139983	Oh, bitch, you really wanna die today!
+139984	Whoa, hello...
+139985	A'ight, baby, let's see it.
+139986	Yeah no shit. Now get the hell on.
+139987	Quit scrolling, bitch, and fuckin' listen.
+139988	The fuck you gonna do, huh?
+139989	That's it. Fuck all the way off.
+139990	Last time I'm tellin' you, bitch. For real, like, I'm big crazy.
+139991	Well, would you look at that...
+139992	A'ight, look at me, I ain't playin' with you no more.
+139993	Hold on I gotta go, somebody pullin' up.
+139994	Nah, that's right here, boo.
+139995	Last chance before I pop you in the fuckin' ankles.
+139996	Did that... it stopped smoking! Yo, I think I got it!
+139997	I don't need any help, okay? I got this shit.
+139998	Get away from the trunk.
+139999	Alright, relax, I hear ya.
+140000	What is it, your boyfriend in the trunk? Or just the murder weapon?
+140001	I tried to tell yo' ass.
+140002	Yeah, well, next time I see you, it's on sight, bitch.
+140003	Yeah. See, that wasn't smart.
+140004	Fuck you looking at the engine for? Just get the fuck on.
+140005	Man... twitchy about whatever's in the car, huh?
+140006	Yo! Get the fuck off my car!
+140007	Nah, shut the fuck up!
+140008	We done or nah?
+140009	I'm gettin' my ass outta here.
+140010	Just come pick me up, motherfucker!
+140011	Just trying to help... maybe I can take a look?
+140012	Yo, if a cop pulls up, I'm fucked!
+140013	Just let me handle this, a'ight?
+140014	And this weather ain't fucking helpin'...
+140015	The fuck did you do?
+140016	I ain't pull that shit out for show.
+140017	What is it? You got a body in there? Or just the murder weapon?
+140018	You really tellin' me to just leave it all in the trunk?
+140019	I'll kill yo' ass. I don't give not one fuck.
+140020	Oh, you wanna be somebody? Get the fuck away from there.
+140021	Fuckin' nosey ass...
+140022	Now, bitch.
+140023	I'm just tryin' to fix my fuckin' car, damn...
+140024	Hey, need some help?
+140025	Don't be doin' that dumb shit again.
+140026	It looks fucked. You sure I can't check it out?
+140027	Yo, stop! Bring that shit back! Fuck!

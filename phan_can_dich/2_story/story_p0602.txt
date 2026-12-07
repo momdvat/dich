@@ -1,0 +1,305 @@
+# GTA6 VIET HOA | phan story_p0602 | 298 dong | id 190594-190891
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 298 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0602_ban_dich.tsv
+# --- nhom 0x11e2494a504802f7 ---
+190594	You know what? You're alright.
+190595	You know, you're okay.
+190596	Oh. Here.
+# --- nhom 0x099ee76e3c24d1d3 ---
+190597	If we run, we gotta have funds to be able to buy ourselves outta trouble.
+190598	So what did D need you at the club for?
+190599	Yeah, right. You just want company.
+190600	~sl:1.42~You promise?
+190601	Damn, Jay, you make friends fast.
+190602	Thanks. How's it looking out there?
+190603	Easy, tough guy.
+190604	Yeah, been a while, huh?
+190605	~sl:0:1.6~Guy flies close to the sun a little.~sl:0.15:3.03~But hey, been doing this for like twenty years and not dead, so,~sl:0.25~must be doing something right.
+190606	Oh. So drugs?
+190607	Oh you miss it?
+190608	~sl:1.03~C'mon, some fresh air will do you some good.
+190609	~sl:0:1.31~Yeah, I'm on it.~sl:0.4~You reached out to Mia yet?
+190610	Man, if these walls could talk.
+190611	~sl:0.05~You're killing it.
+190612	~sl:1.21:1.4~Woo!~sl:3.12:1.11~Okay...
+190613	~sl:1.32:1.64~Ah, maybe a little like...~sl:0.32:1.46~Ah, wait, wait, wait, here we go!~sl:0.29~Oh, fuck.
+190614	~sl:0:2.09~C'mon, you're killing it up there.~sl:0.32~What else you got?
+190615	Yeah, things got kinda messy, but we got out alright.
+190616	Found the coffee.
+190617	Uh, dunno. Haven't seen him yet.
+190618	~sl:0:2.28~Hey, and I'm not gonna get shot in the stomach again, so...~sl:0~you'll have backup.
+190619	How 'bout a spin? Can you do a spin?
+190620	Yeah. Guess we're paying Boobie back, one way or another.
+190621	~sl:1~He say we can trust him?
+190622	I'm beat. I robbed three banks yesterday.
+190623	Yeah, okay, maybe.
+190624	Hey, I'm not mad about it.
+190625	Guess Dre's doing pretty good, huh?
+190626	Yeah, still don't know how I feel about that.
+190627	Hold up. You've been cooped up in here all day... cleaning?
+190628	Hola, senorita. Abrir los piernas?
+190629	~sl:0:1.02~Okay.~sl:0.39:1.77~You know, that could be important.~sl:0.2~That Boobie guy is lending us a roof, so...
+190630	Oh, you tried it, huh?
+190631	Hey, you managed to get all that hardware back to Raul's?
+190632	They need to chill the fuck out.
+190633	Okay. That's good enough for me.
+190634	If I knew I was going to have to strip for half these jobs...
+190635	I'm uh... I'm getting to it.
+190636	Yeah, jump on it. I bet you got some moves.
+190637	You make any money?
+190638	~sl:0:1.41~And he can make things happen.~sl:0.53~Feeling better and better about Raul.
+190639	A little. Made some contacts in La Perle, too.
+190640	~sl:0:3.55~Mm. Not yet. Soon, maybe.
+190641	I'm beat. I robbed a bank yesterday.
+190642	Oh, wait. Hold up.
+190643	~sl:4.16:3.35~Fine, fine. I'll keep you company.
+190644	Is it bad I was in that video?
+190645	I really hope Raul is right about this, 'cause if he's not...
+190646	You think we're okay here?
+190647	I'll tell 'em you said so.
+190648	~sl:0:1.57~You know, it could be worse.~sl:0.13~Vice City apartment, no lease, rent free.
+190649	Yeah. Is that something we didn't already know?
+190650	~sl:0~Oh, show you something?
+190651	~sl:0:2.2~You know... my place is nearby.
+190652	~sl:1.2~Damn straight.
+190653	~sl:3.78~If you want a lap dance, that'll be extra, sir.
+190654	~sl:0:1.81~Dunk's pretty useless.~sl:0.38~But there's got to be others from PG.
+190655	~sl:0:3.59~The senator Fuentes chick, you know “Camila” from the songs?~sl:0.14:2.43~She's been all over the news talking about this stuff.~sl:0.23:2.72~Getting NOOSE out for like a fucking traffic ticket.
+190656	~sl:1.12~Mm-hmm.
+190657	Yeah, it could have gone better.
+190658	Just don't get sucked into too much crazy. She need money?
+190659	So he was just testing us, the whole time?
+190660	~sl:1.09~C'mon, some fresh air will do you some good.
+190661	You want some?
+190662	~sl:1.51:2.76~Yeah, we gotta buy ourselves some city clothes.~sl:0.09~Don't wanna be sticking out.
+190663	Yes, I know. I gotcha.
+190664	Yeah, to say the least.
+190665	We sell that drive, we'll have all the money we need.
+190666	Yeah, well, that's how it goes sometimes.
+190667	I don't know about this, Jay.
+190668	~sl:0:2.08~And we can't be sitting on our asses.~sl:0.06:2.91~That drive's alright, but it's one thing.~sl:0.25:2.33~And if those motherfuckers show up again,~sl:0~I want our pockets fully loaded.
+190669	~sl:0:2.29~What do we say? Hide in plain sight.~sl:1.09~I've been out there all day. No one gives a shit.
+190670	You talking to yourself over there?
+190671	~sl:0:3.21~Yeah, I hung off the pole a little.~sl:0.19:4.08~It's a good workout, but those girls are on some other shit~sl:0:3.64~with the spins and the locking-off poses, it's crazy.
+190672	Huh, well, look at me, I'm dating a music video star.
+190673	~sl:0:1.62~No, no, that's too sad.~sl:0.13~You gotta get out there, have some fun or something.
+190674	Wanna get outta here?
+190675	Oof, damn.
+190676	I'm beat. I robbed two banks yesterday.
+190677	~sl:0.7~I'm 'bout to fuckin' leave, bro.
+190678	What you gonna do today?
+190679	Now that is sexy.
+190680	~sl:0:2.76~No, so we got something to fuckin' hit.~sl:1.23~It's just in the middle of the room doing nothing but being in my damn way.
+190681	~sl:0.43:3.26~I was just thinking, stuff we know on him these days,~sl:0.37~we could bury him as far as he could bury us.
+190682	Yeah, yeah, you're right.
+190683	You're so sexy, you know that?
+190684	I don't know. We'll see.
+190685	So how do you feel after those escapades earlier?
+190686	~sl:0:2.59~Oh, you like this?~sl:0.29~Is it doing it for you?
+190687	You gonna get us a big payday, got that?
+190688	It was worth a shot.
+190689	Yeah, it was fine.
+190690	~sl:0:2.11~It's like we gotta get on our shit, you know?~sl:0.16~VC's not somewhere we wanna be broke.
+190691	~sl:0.98~Getting nosey over there, huh?
+190692	It's one day at a time.
+190693	~sl:0:1.33~Okay...~sl:0.6:4.28~Actually, there was one thing I could do that was pretty sick.~sl:0.02:1.57~Lemme see.
+190694	~sl:0:2.49~Yeah. Let's go.
+190695	~sl:0:2.37~Ew! That fuckin' dude.~sl:0.2~I'm good on that. No thank you. Next.
+190696	Why? You keep walking into it or something?
+190697	Laptop here. Password protected.
+190698	~sl:1.51~Hey, no pads on that pole.
+190699	Yeah. Long story.
+190700	~sl:0.63~Yeah, just checkin' in.
+190701	Oh, my escapades? Mine? Okay.
+190702	~sl:0:1.64~Oh, you like that?
+190703	~sl:0:1.95~Nothing, it's just...~sl:0.42:2.18~The way you think, it's gotten, uh...~sl:0.95~I wouldn't fuck with you.
+190704	~sl:0:2.7~I'm gonna text Mo, see if he knows anyone in the city.~sl:0.31:2.58~I feel like there's a whole network for stolen cars,~sl:0.03~he should have a contact over here.
+190705	C'mon, show me what a good workout it is.
+190706	I know. I know. I got it.
+190707	The Dimez are pretty good, you think they might get somewhere?
+190708	~sl:0:1.34~Well, we can't just sit on this, Lu.~sl:1.31~So, what did you get into today?
+190709	Yeah, don't listen to Boobie., ever. Seriously.
+190710	~sl:1.97~C'mon.
+190711	Yeah, okay. You sure you don't wanna come?
+190712	They got a console at least.
+190713	~sl:1.07:1.75~Yeah, next time.~sl:0.7~At least I made some contacts in La Perle.
+190714	I don't think you're meditating out here.
+190715	~sl:1.74:1.7~Oh, I don't know.~sl:0.6~Won't be sexy...
+190716	Okay. Okay, well, fuck yeah, then.
+190717	Nah, he just said he's intense.
+190718	~sl:1.21~Show me something.
+190719	You mean the fucking alligator? Yeah, right.
+190720	~sl:0:1.2~Let's see...
+190721	~sl:0:3.38~Uh, hello? Use your eyes.~sl:0.21~Look around, Jay.
+190722	Ah, you saying I should date a rapper, Jay?
+190723	~sl:0:2.86~Besides, I don't think he can do without us.~sl:0.36~We're in there.
+190724	Yeah, I'll grab us some stuff.
+190725	I can handle a little gator, bro.
+190726	Wow, left a lot of stuff behind, huh?
+190727	Good, I think they are going to adopt me.
+190728	This guy better know what he's doing.
+190729	We'll be fine, I think.
+190730	What do you think of our new landlord?
+190731	Remember, we're saving for Tommy. Help out but...
+190732	~sl:0:2.91~You know we can't rely on that hard drive for everything.~sl:0.29~Who knows how long it's gonna take to get paid on that.
+190733	So wild being back in Vice.
+190734	Damn, you make friends fast.
+190735	~sl:0:2.78~Nah, someone's gotta get this apartment looking right.~sl:0.58:2.33~This sunlight's revealing a whole new level of grime~sl:0.04~and it's making my skin itch.
+190736	~sl:0:3.34~Alright. I'm gonna head out, get some things for the apartment.~sl:0.39~Don't forget about D.
+190737	Hey, I'm thinking about putting some padding on this dance pole here.
+190738	So yeah, I think I'm in with the locals now, kinda.
+190739	Mmm, chicken.
+190740	You never really liked this city before, did you?
+190741	Look at that, you got it.
+190742	So Boobie says I should talk dirty to you in Spanish to get you in the mood.
+190743	~sl:0:2.46~On the run from a different bunch of fuck-ups and degenerates?~sl:0.73~I don't know.
+190744	~sl:1.9~Yeah. Yeah.
+190745	~sl:0:2.86~I dunno, just lay low, right?~sl:0.2:3.3~Maybe I'll pop out and get a few things to clean with.~sl:0.23:2.83~This sunlight's revealing a whole new level of grime.~sl:0~It's making my skin itch.
+190746	You know, I never really saw Raul as a pet guy.
+190747	Remember, we need all the cash we can get right now. Help out, but...
+190748	~sl:0:3.27~Yeah, deep clean, this shit took me all day.~sl:0.01~The bathroom was disgusting. Ugh.
+190749	~sl:0:2.22~It's a big city. We'll be good.~sl:0.16~Got us a little money. Made some contacts in La Perle, too.
+190750	Eh, if you're making it.
+190751	~sl:0.64:0.9~Okay.~sl:1.51:1.06~Uh, lemme see.
+190752	Oh, yeah? What changed?
+190753	~sl:0:1.41~Yeah, maybe.~sl:0.44~See who you think of.
+190754	How's the view out there?
+190755	There she is, I was wondering where you got to.
+190756	Nah I'm just bored.
+190757	Man, I fucked those guys up on the train.
+190758	~sl:1.07~Yeah, I dunno about all that.
+190759	~sl:1.94:1.41~'Ey.~sl:0.31~Very sexy.
+190760	~sl:0:0.9~Oh...~sl:0.67:1.75~Oh, damn.~sl:0.2~Yeah, this place looks great. Thanks.
+190761	Make any money?
+190762	Yo, that shit's hard, though.
+190763	Ooh, you setting the mood, huh?
+190764	Ta-da!
+190765	~sl:0:3.05~So did Brian tell you anything more about this Raul guy?~sl:0.12~He didn't seem too hot on us working for him, did he?
+190766	It's a big city. We'll be good.
+190767	~sl:0:2.16~Uh... right, here, let me try...
+190768	What's the opposite of peaceful?
+190769	I mean, he's letting us stay here, right? That's pretty cool.
+190770	Yo, what was up with D?
+190771	Not too much in the kitchen.
+190772	You think we are safe here?
+190773	~sl:0:1.83~These clothes D gave me look pretty good.~sl:0.1:1.82~Might be a few things in here for you,~sl:0.28~not sure if they're your style.
+190774	I think it's time we tell Raul about the drive and everything, you know?
+190775	~sl:0:1.62~Yeah, I took D with me.~sl:0.41~We played it safe. Didn't take any stupid risks.
+190776	Nah, c'mon, you look great. Ski mask suits you.
+190777	Kitchen.
+190778	~sl:0:1.93~Yeah, I know.~sl:0.01~I asked for a meeting but his guy just said if they need something he'll be in touch.
+190779	See? That's why you gotta be taking me with you.
+190780	Well, you see, Boobie is a legitimate businessman.
+190781	~sl:0:1.79~Yeah, it's not a bad idea.~sl:0.1~I don't see either one of us taking up pole dancing anytime soon.
+190782	Well, I appreciate it. Yeah, now we can decorate.
+190783	~sl:0:1.65~Yeah, we gotta clear up.~sl:0.46:1.58~Don't worry, I got it.~sl:0.23~You see what's up with D.
+190784	~sl:0:1.75~You ever wonder what we'd be doing now~sl:0~if we never picked up that fucking package?
+190785	~sl:0:1.37~Hey, don't hurt yourself.
+190786	~sl:0:4.03~I liked it just fine, it's just... I guess it didn't like me.~sl:0.14:4.08~This place, if you don't come for it, it comes for you.~sl:0.04~Especially if you're broke.
+190787	You think Boobie knew that shit was going to go south?
+190788	Eh, not really, no.
+190789	~sl:0:2.37~What, you think we should come clean to Raul?~sl:0.06~Ask for his help?
+190790	Made some coffee.
+190791	As much as I could. Ah, whatever, we'll be fine.
+190792	Hey, look who showed up.
+190793	~sl:1.06~Maybe.
+190794	~sl:0:3.68~Fuck off. I bet that thing's expensive, though.~sl:1.23:4.05~You know what, we should find out what it's worth, take it to Capri.~sl:0.45~I heard it's wall to wall antique stores over there.
+190795	Really? What'd he want?
+190796	~sl:0:1.23~Just said he's intense.~sl:0.2~It's been a while since he's seen him, what other options we got?
+190797	Yeah, scared to get my hopes up, though.
+190798	~sl:0:5.39~Hmm. You know, I bet Karim could hack into our drive in like a second.~sl:0.42~What you think?
+190799	~sl:0:0.99~Yeah.~sl:0.11~Don't worry, there's plenty of ways to make money in Vice City.
+190800	He didn't need me. Boobie wanted a favor.
+190801	~sl:1.64~So corny.
+190802	~sl:1.12~Hey, let me finish first.
+190803	~sl:0:2.17~Put that statue from the bag up somewhere.~sl:1.43~I mean, we almost got killed for it, so...
+190804	~sl:0:2.72~Nah, it's that law and order Cuban bitch.~sl:0.16~She been ramping things up for sure.
+190805	Nice. Alright, go for it.
+190806	I can't promise, but... I'll do my best.
+190807	Man, the cops are going batshit lately.
+190808	There's no cops. Looks clear to me.
+190809	What's with the lights, you lose something?
+190810	~sl:0.35~Just don't know what it's gonna be this time.
+190811	Yeah, we've been pushing them though, haven't we?
+190812	I know. Can't even fucking relax now.
+190813	~sl:1.15~Oh, God.
+190814	I don't know about you, after today, gonna try to stay on Raul's good side.
+# --- nhom 0xedee96d1ba9b1019 ---
+190815	'Preciate it. Take care, man.
+190816	Oh, okay. Right.
+190817	Mmm. You better not try no stupid shit again.
+190818	Excuse you, that's for somebody else.
+190819	Another? How'd you lose a whole bottle of rum?
+190820	Thank you. Now stay out of there.
+190821	Hey, you forgot the bottle.
+190822	Don't come over here. Ain't nothing back here for you.
+190823	Here. Get your shit together.
+190824	Would you just stay away from back there?
+190825	Hey, you put that back!
+190826	The Salty Squid, right? Kept it back here for her, tell her to pay her fucking tab.
+190827	You lost it or something?
+190828	Oh, it's you. Back for the Salty squid, right?
+190829	Hey, remember I got that bottle of Salty Squid for Shirley? Can I get another one?
+190830	Hey, I need another bottle of Salty Squid.
+190831	Rum again? Already there.
+190832	Don't go in there again.
+190833	'Preciate it, man.
+190834	Hey. You gonna remember your shit this time?
+190835	Shirley Baker paid for it already. I'm just picking up.
+190836	There. Quit fuckin' around.
+190837	Get your delivery skills up.
+190838	The hell you doing, man? Put my shit back!
+190839	I don't care! Get outta there!
+190840	Yeah, I'm picking it up for Shirley Baker?
+190841	Hey, I'm picking something up for Shirley?
+190842	Don't just leave that there!
+# --- nhom 0xfecaab049a6e926f ---
+190843	Roseate Spoonbill (Ruined)
+190844	Monk Parakeet (Good)
+190845	Crested Caracara (Good)
+190846	Carolina Chickadee (Ruined)
+190847	Boxer (Good)
+190848	Cubalaya Hen (Pristine)
+190849	Leonida Panther (Good)
+190850	Border Collie (Good)
+190851	Northern Albino Raccoon (Pristine)
+190852	American Crocodile (Good)
+190853	Unique Bear (Good)
+190854	Blue and Yellow Macaw (Good)
+190855	Unique Alligator (Ruined)
+190856	Blue and Yellow Macaw (Ruined)
+190857	Indian Peacock (Pristine)
+190858	Labrador Retriever (Pristine)
+190859	Leonida Black Panther (Ruined)
+190860	Beaded Collar Black Panther (Pristine)
+190861	Super Red Iguana (Pristine)
+190862	Leonida Bobcat (Good)
+190863	Northern Cardinal (Ruined)
+190864	Scarlett Macaw (Ruined)
+190865	Roseate Spoonbill (Good)
+190866	House Mouse (Pristine)
+190867	Doberman Pinscher (Good)
+190868	Eastern Spotted Skunk (Pristine)
+190869	American Alligator (Good)
+190870	Trumpeter Swan (Pristine)
+190871	Blue Axanthic Iguana (Good)
+190872	Border Collie (Ruined)
+190873	Red-Bellied Woodpecker (Good)
+190874	Diamond Collar Bengal Tiger (Ruined)
+190875	Southern Toad (Ruined)
+190876	Albino Spectacled Caiman (Ruined)
+190877	Yorkshire Terrier (Ruined)
+190878	Gloriana Dog (Ruined)
+190879	Holstein Heifer (Good)
+190880	Glossy Ibis (Ruined)
+190881	Black Fox (Good)
+190882	Northern Black Coyote (Ruined)
+190883	Gulf Coast Box Turtle (Good)
+190884	Whitetail Buck (Pristine)
+190885	Gary the Alligator (Good)
+190886	Wild Boar (Ruined)
+190887	Nutria (Pristine)
+190888	Alpine Goat (Ruined)
+190889	Canada Goose (Good)
+190890	Unique Fox (Ruined)
+190891	American Alligator (Ruined)

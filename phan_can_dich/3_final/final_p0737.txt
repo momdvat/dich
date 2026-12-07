@@ -1,0 +1,244 @@
+# GTA6 VIET HOA | phan final_p0737 | 240 dong | id 426702-426941
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 240 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0737_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+426702	@GellhornOutfitters
+426703	my primo??? César???
+426704	@FeedMeDrugs
+426705	Press ~INPUT_TOGGLE_HOLSTER~ to quickly equip or holster your gun.
+426706	In Profile: Donny Profanaldi, Vice City Mayor
+426707	@TealTalia234
+426708	Jump off ramps, bridges, construction sites, and more. Test your skills using specific vehicles, and attempt aerial tricks.~n~~n~Check the map to see details of each challenge.
+426709	Wowww, you were holding out on us?
+426710	Last one!
+426711	Speak with Evelyn
+426712	There are basketball hoops all around Leonida. Find a ball nearby, then hold and release ~INPUT_ATTACK~ to shoot. Increase your accuracy by releasing ~INPUT_ATTACK~ at the right point of your shot.~n~~n~To aim your shot, press ~INPUT_AIM~ then hold and release ~INPUT_ATTACK~ when the two reticle rings overlap.~n~~n~Shoot while running towards the hoop to do a ~b~layup~b~.~n~~n~~b~Tip:~b~ If you lose sight of the ball, focus ~INPUT_SPECIAL_ABILITY~ to highlight it.
+426713	Hair salon and hidden gem, known for its edgy styles and creative buzzcuts. Part of the Ultimate Edition.
+426714	Yes! Just chill out.
+426715	@sharonhobowl
+426716	Thanks again for the help. We visited a farm with the kids. Tommy loved the piggies.
+426717	Dynamix Fitness Membership
+426718	Just survive your time, integrate, and observe. Don't overexpose yourself. Not too many questions. Don't over explain anything.
+426719	Fast food joints are everywhere in Leonida. Thanks to their popularity, there's always cash in the register.
+426720	VCIA Parking South
+426721	Hole 2 - Gallows Hill
+426722	NE 1st Ave - E
+426723	Yeah aight
+426724	You should tell Cal, he'll be stoked.
+426725	Mahi-Mahi
+426726	[nearby gunshots]
+426727	From the motel?? Wtf??
+426728	@Jarvis.Jenson
+426729	So that Vitello isn't happening.
+426730	@GulpDickJohnny
+426731	Visit Courtyard Bar
+426732	~b~Euroform Automotive~b~ offers exclusive builds to style and tune high-end vehicles ~BLIP_STYLE_STORE_CAR_HIGHEND~
+426733	Cone 29 - Downtown
+426734	Status Auto just called. Wow, I knew you needed money but I didn't think you would part with a gift. Then again, Raul did tell me you were entrepreneurial...
+426735	Anne Florence
+426736	Yeah I'll be by
+426737	He insisted. Man was in love.
+426738	Go sleep! I'm gonna be out here a while. Night!
+426739	Lost Package
+426740	Jack Driver
+426741	Corpse
+426742	You want this polar bear, Vogel?
+426743	Kill all 8 unique animals.
+426744	@OliviaSaga
+426745	Spent on Ammo
+426746	Off-Road Vehicles
+426747	Rick Leoni
+426748	This mod shop only services motorcycles ~BLIP_STYLE_STORE_MOD_BIKE~ Take this vehicle to a car mod shop ~BLIP_STYLE_STORE_MOD_CAR~
+426749	An exclusive golf club in Vice Beach. Play all holes in any order.
+426750	Applies a blurred, distorted filter.~n~~n~~b~To unlock:~b~ Survive 6 minutes with a 6-star wanted level.
+426751	@TheDawgInMe
+426752	247 Gas - Emerald Springs
+426753	If you commit a crime with your partner the cops will be looking for a couple.~n~~n~Hold ~INPUT_SHOW_SWITCH_CHARACTER~ to split up and lose your partner heat.~n~~n~~b~Tip:~b~ If the cops are in pursuit, hold ~INPUT_SHOW_SWITCH_CHARACTER~ and ask your partner to distract them. This can help split their attention.
+426754	Extra-rugged Bravado Bison 1800, modified for extreme cross-country pursuits. Found at a highway patrol station in Moreau.
+426755	Lu, where'd you go? You find her?
+426756	Eighth one. You guys figured it out yet?
+426757	TRESPASSING
+426758	You look cute!
+426759	Rob the warehouse
+426760	Golf Rookie
+426761	Security?
+426762	Event Areas
+426763	No not yet.
+426764	Meet Dre'Quan to find out what Boobie wants to discuss with you.
+426765	PROTECTED AREA
+426766	Bruised Bones
+426767	First Aid
+426768	Hotbox~n~~n~Get ready for a Pounding! Whacker's has your order #7509. "The Full Pounder' combo should be with you shortly.~n~Want to make a last-minute change to your order? Reply 180 to this message to have the driver turn right around, pick up any additional items and make the journey all over again!~n~Feeling frugal? We get it — not everyone has the change to tip their driver. However if it's because you felt you were provided poor service, reply PENALIZE to this message.~n~Hungry for a discount? We've noticed that you haven't Hotbox'd in a while! Get $9.99 off your next order over $232 at Whacker's by using the code ZJ732MRK8Q-F4TC2NT
+426769	Luxury beauty salon for timeless cuts and sophisticated styling.
+426770	An illustrated card featuring Lloyd Robinson, a basketball player for the Los Santos Panic.
+426771	Total Caught
+426772	Osprey
+426773	@KarlaHansington
+426774	Find Kit Cars
+426775	Not saved as console storage is full
+426776	You gonna base jump it?
+426777	Zirconium
+426778	[glass shatters, tires squeal]
+426779	Leave the ~o~shop~s~
+426780	Autosave Slot In Use
+426781	@sweetieboyhenry11
+426782	Watch this space bro!!! You and me?? UNSTOPPABLE.
+426783	A special purple card featuring Kelly, one of the dancers at the Jack of Hearts.
+426784	Papi Master Plan ~BLIP_EMOJI_EGGPLANT~~BLIP_EMOJI_DEVIL_RED~
+426785	Yeah, I took it.
+426786	@karl_bad
+426787	East Big Pine
+426788	@olivia.dunmire.cole43
+426789	Cool. I'll check it out. Would be nice to clear my head for a second.
+426790	ARE THOSE BIRDS?
+426791	A special pink card featuring retired football legend Tusi Taufua, a former player for the Vice City Manatees.
+426792	@ShootingTanks
+426793	Bandanas
+426794	Health - Level: Max
+426795	@mooskaboo
+426796	Vela Rota Dr
+426797	Rugger Fortune
+426798	Dye Packs Disabled
+426799	Spawns an MTL Pumper at your current location.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_UP~
+426800	Moses ~1b~ and Pay 'n' Sprays ~BLIP_STYLE_STORE_PAYNSPRAY~ now buy and register vehicles without trackers ~BLIP_STYLE_VEHICLE_STAT_TRK_INT~~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~
+426801	A red base card featuring The Educated Woman, a villain from Right Wing: America's Hero.
+426802	Sassafrass Rd
+426803	Guess you're gonna have to quit drinking. Check out this cobia
+426804	Neon Jungle
+426805	Firebug Dominator
+426806	Shooting Bay
+426807	Get Your Wheels
+426808	Cool! Only need one more!
+426809	Sprunk and Mutandis make unlikely business bedfellows
+426810	THE SKUNK APE~n~~n~HEIGHT | 7+ feet~n~LOCATION | The Grassrivers~n~ALT NAMES | Sasquatch/Bigfoot/Yeti~n~HOSTILITY | Depends~n~LIBIDO | Damn high!~n~FEATURES | Glowing eyes + stench~n~REALNESS | 10
+426811	Hauners
+426812	~1$~ → Family ~BLIP_STYLE_CASH_TYPE_PAY_APP~
+426813	@HeAintMe
+426814	Fishing spot for green moray eels, where unusually large specimens can be found.
+426815	NW 15th St
+426816	Navio de Lixo
+426817	Slot ~1~
+426818	Officer Beaverson
+426819	You lost the cops, but they're still looking for you ~BLIP_STYLE_WANTED_STAR_HEAT~ and have your description ~BLIP_STYLE_HEAT_APPEARANCE~~BLIP_STYLE_HEAT_OUTFIT~
+426820	Grain
+426821	@Tits_Fred
+426822	South Cunningham Dr
+426823	@FrozenINtime
+426824	Kelly River Railroad West
+426825	You just WAiNKed a fourth billboard. That means YOU WON...ALMOST! Solve the puzzle, present this voucher, and collect THE GRAND PRIZE*.~n~*By entering this competition, you agreed to the inherent risks associated with the Peewees menu and waive your legal right to sue.
+426826	@BigDLicks
+426827	Small inner-city apartment, one of Boobie Ike's many properties.
+426828	The overall brightness.
+426829	A high-speed, mid-length race with challenging corners.
+426830	One of the region's smaller shark species, the blacktip shark can be seen in the ocean west of Leonida, and gets its name from the distinctive coloration of its fin tips.
+426831	Waning Sands Railroad
+426832	Tequesta Tides
+426833	Visible in trunk
+426834	Help Mia in setting up an open house.
+426835	Rally Cross Drifter Races
+426836	I don't. Gotta meet with this guy Dunk. Make sure it's legit. Vicki knows Dunk. Dunk knows the doctor. Doctor has the pills.
+426837	Mount Kalaga Visitor Center
+426838	You need Rockstar Games Online Services to access the Store. Try again later.
+426839	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~This appears to be a grand piano on a desert island, possibly Gambit Bay in the Leonida Keys. Although it is unlikely that this has been placed here mistakenly, deliberately putting a piano on an actual desert island is a scenario that spans extreme logistical, artistic and intellectual challenges. A piano sonata was recently composed in 0.006 microseconds by Slop.AI as an accompanying musical score to diaper fetish hentai.
+426840	Ferruccio Tucci - Capri
+426841	SW 5th Ave - G
+426842	Grassrivers Hunting Spot
+426843	NE 6th Ave - C
+426844	@ViceCityMetro
+426845	Race-ready Ocelot Jugular found at a wealthy residence in Belville.
+426846	Presidential Bunker
+426847	Bonanza Harbor
+426848	~b~Warning:~b~ Jason ~BLIP_EMOJI_TEMPERAMENT_CRACK_01~ is nearing irredeemable ~BLIP_EMOJI_TEMPERAMENT_IRREDEEMABLE~ Avoid extreme violence to prevent a lasting impact.
+426849	Bills.
+426850	Update
+426851	We'll figure it out, don't worry.
+426852	Snapmatic posts link Liberty City underboss to Leonida disappearances
+426853	@MistaMelissa
+426854	Tasty Temaki - Waning Sands
+426855	Exclusive Vehicle
+426856	Go take the stuff. See if any cops follow
+426857	Pearl House Hair Salon
+426858	perioddd! i'll get in touch w u later for our cut
+426859	Hold ~INPUT_OPEN_WHEEL_MENU~ to open your loadout, then press ~INPUT_SELECT_NEXT_WHEEL~ to view your items.~n~~n~The loadout will show anything you're carrying, including smokes, accessories, and gear.~n~~n~You can press ~INPUT_HUD_QUICK_SELECT_QUICK_USE_RDOWN~ to put on or take off accessories and ~INPUTGROUP_GAME_MENU_UD~ to swap the wear style of certain items of clothing.~n~~n~~b~Tip:~b~ Change your accessories to prevent the cops from recognizing your appearance ~BLIP_STYLE_HEAT_APPEARANCE~
+426860	Spawns a Brimstone Golfer.~n~~n~~b~To unlock:~b~ Complete all sports challenges.
+426861	Leonida Bay Carcass
+426862	A white base card featuring President Quinn, a villain from Right Wing: America's Hero.
+426863	SR-120
+426864	Ski Surgeon
+426865	Vice City Sign
+426866	~b~Final warning:~b~ Lucia ~BLIP_EMOJI_TEMPERAMENT_CRACK_02~ is very close to irredeemable ~BLIP_EMOJI_TEMPERAMENT_IRREDEEMABLE~ Avoid extreme violence to prevent a lasting impact.
+426867	That's not why I do it son. Make sure you be in touch.
+426868	~BLIP_AMBIENT_ACTIVITY_POOL~ Pool
+426869	Safe code: 6815
+426870	Welcome to BuckMe, the payment app from Fleeca! Here's $100 for your new STANDARD CHECKING ACCOUNT to start things off. We've also opened your FAMILY SAVINGS account which you can add to and gain interest on.
+426871	Hey! This is the Brand Partnerships team over at BERSERKER energy drinks. We've been talking to some people in the extreme sports space and you came up a few times as someone who's pulling some CRAZY base jumps right now. Are you sponsored at the moment? We've sent you some merch and a cash advance, no strings attached. Just call us if you're interested!
+426872	Übermacht Dealers
+426873	[♪ suspenseful music ♪]
+426874	A blue base card featuring General Surgeon, a hero from the ED Comics Universe.
+426875	Shattered red heart
+426876	21st Floor
+426877	We're even
+426878	Beat you. Where you at?
+426879	km
+426880	AY!! all of you need to unfollow my mom right now!! FOR REAL!
+426881	By Zeb Lavery~n~~n~With concerns about rising crime across Leonida, law enforcement agencies are being criticized for low arrest rates. Controversial DJ Richard Bastion has weighed in with a simple solution on his radio show: that female police officers should go topless.~n~~n~"Statistically, crimes are largely committed by men," said Bastion, explaining the rationale for his approach. "So, imagine there's a guy who's just held up a liquor store. He walks out onto the sidewalk and there, running towards him, is a beautiful, bare-breasted police officer. The guy's not going to run. He's mesmerized."
+426882	OK, Kirk's a freak, but I think something might actually be up with Mr. Mangrove. And he's paying.
+426883	Wheels
+426884	You abandoned the helicopter.
+426885	The Missing Link
+426886	Approach a counter and press ~ACTION_INTERACT~ to smash the glass and grab the jewelry.
+426887	A rookie card featuring Carl Camp, a basketball player for the Los Santos Panic.
+426888	Facial Hair Styles Purchased
+426889	Star of medical drama on career life-support after endorsing quack remedies
+426890	@Pindayho
+426891	@AsshleyCakes
+426892	Cellerica Campus
+426893	What do you mean, "regular me"...?
+426894	Are you coming?? Tell Jay Dog I need you both!!
+426895	Moonlight guides our march through silver night~n~Two days of rest ease our weary bones~n~Wandering forests dark and deep~n~Through golden fields and earthly plains~n~Following the sun until under the moon we sleep~n~Striding forth with fire beneath our feet~n~Struggling onward until at last we drink~n~~n~- Jun Youbi
+426896	Status Auto Imports Parking
+426897	WEB FAV
+426898	Animals Sold To Bret
+426899	Snow day
+426900	You on your way, right?
+426901	@MyThai
+426902	Green Tree Frog
+426903	@CirqueDeCuisine
+426904	WAKE
+426905	Survey: Player brain injuries a price worth paying say entertained sports fans
+426906	Custom '70 Vapid Riata. Put together by Wyman at his scrapyard, using parts recovered from other vehicles. Ultimate Edition reward.
+426907	A range resembling a farmers' market full of fresh produce. Finish with the lowest time possible.
+426908	We weren't getting that before?
+426909	Emory Ave
+426910	Julie Grays~n~FUCK YOU FUCK YOU FUCK YOU HOWIE I WOULD RECOGNIZE THE DIRT UNDER MY NAILS ANYWHERE YOU STOLE THOSE PICS FROM MY PEEKHOLE I DON'T CARE HOW MUCH YOU ZOOMED IN AND CHANGED THE SKIN TONE AND THE SHAPE OF THE CUTICLES I KNOW THAT IS PORT GELLHORN MUD I CAN TELL FROM THE COLOR AND TEXTURE I WILL SUE YOU I OWN MY FEET AND THE COPYRIGHT TO MY FEET FUCK YOU FUCK YOU FUCK YOU HOWIE
+426911	Lure Predator L20S
+426912	~BLIP_EMOJI_MONEY~~BLIP_EMOJI_MONEY~~BLIP_EMOJI_MONEY~ Bring me what u got n we get rich!!
+426913	Bitch I'm Me
+426914	Landing Gear
+426915	Crust Fund - Downtown
+426916	Okayyy... you're missing out!
+426917	@JenVaris2004
+426918	Lucia, what are you doing? I didn't think I needed to tell you not to act like a psycho in front of the influencers. Really doesn't look good for the AudaCity brand. They're gonna be making content about this for weeks
+426919	Civilians Incapacitated
+426920	Train is departing. Please stand clear of the platform edge.
+426921	Bent banana seizure killing European breakfasts
+426922	[metal creaking, splitting]
+426923	VCIA N. Terminal D3
+426924	Yasmani has given you a tip about a security van.
+426925	[engine stops]
+426926	Factory
+426927	Construction Site
+426928	At Randy's. Hurry that ass up!
+426929	@CathyRites37
+426930	Destroy Footage
+426931	Hey how you guys been? Delights is finally back open under new management. Frankie is nowhere to be seen of course. Hope he's dead in a ditch somewhere... fuck him
+426932	These vehicles belong to ~b~Capri Classic ~BLIP_STYLE_STORE_MOD_CAR_MUSCLE~~b~ and can't be stolen.
+426933	~b~Collectible cards~b~ you find can be viewed here, but will be removed if sold. You can always view them in the Progress menu.
+426934	LOB DUNKS~n~~n~NARCOS~n~VICE CITY~n~~n~ANDRE STEVENSON~n~VICE CITY NARCOS~n~PPG | 25.9~n~3P% | 33~n~BLK | 0.3~n~REB | 5.2~n~POSITION: SG~n~NUMBER: 11~n~~n~OFFICIAL PARTNERS OF LOB | PRIMO
+426935	Visit The Boutique to collect for Brian.
+426936	Im here. You coming?
+426937	Lol fuck them
+426938	ALERT~n~EXTERIOR CONTAINMENT DOOR UNLOCKED
+426939	Sure, I'll give them a shot. What could be more spiritual than the state of Leonida?
+426940	MANATEES~n~VICE CITY~n~GOUWAN MARCUS~n~~n~VICE CITY MANATEES~n~TCK | 89~n~FF | 4~n~SCK | 5.5~n~INT | 3~n~POSITION: LB~n~NUMBER: 69~n~OFFICIAL PARTNERS OF AFF | PRIMO
+426941	Mariner's Hwy - B

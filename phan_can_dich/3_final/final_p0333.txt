@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0333 | 350 dong | id 313962-314311
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0333_ban_dich.tsv
+# --- nhom 0xccc813eb20bd0e4f ---
+313962	Chencha LaGamba
+313963	Donk McGoo
+313964	Disqualified in ~1~ Seconds!
+313965	Fab 4 Dillon
+313966	Colby Carter
+313967	Justhetip Perkins
+313968	20th
+313969	"Lucky Gator" Thompson
+313970	Kyle "Big Horn" Janko
+313971	Seamus
+313972	Best Lap
+313973	Scratchy Carbonara
+313974	"Dash" Finkle
+313975	Corny Swill
+313976	Spin
+313977	Pelona
+313978	FIB Lickmyballs
+313979	Wally Delrod
+313980	Girlfingers
+313981	30th
+313982	El Basurita
+313983	28th
+313984	Restart Race
+313985	25th
+313986	Jim "The Bucket" Cash
+313987	Don Cilindro
+313988	Out of Race
+313989	LAP
+313990	26th
+313991	Dirty Sandra
+313992	27th
+313993	Dirty Jackson
+313994	Elimination Imminent!
+313995	Get back in your ~o~vehicle~s~
+313996	Lil Junior Sr
+313997	Satchel Crank
+313998	Peewee Sands
+313999	Progress
+314000	Joaquin "Super-Spreader" Saperstein
+314001	Hunter Steel
+314002	Magic Cuco
+314003	Race Ending in ~1~ Seconds!
+314004	Diana "BabyGirl" Calhoun
+314005	IAA Mole
+314006	Pookie
+314007	Dirty Abel
+314008	Go
+314009	Sec
+314010	"Chokehold" O'Riley
+314011	Lou-May Bearson
+314012	"Pacecar" Duggan
+314013	That Winch Bitch
+314014	On Foot
+314015	Player Vehicle
+314016	Fast Judy
+314017	Big Quise
+314018	Next Race
+314019	Forfeited
+314020	~e~~1~~s~ Eliminated!
+314021	Hold ~INPUT_RACE_QUIT~ to forfeit the race.
+314022	Gingko Balboa
+314023	"Runthagauntlet"
+314024	MSEC:Drifting
+314025	Diabla
+314026	Bocachula
+314027	Whisper Jackson
+314028	Chip Cortado
+314029	Bubba Gunn
+314030	Titi Titties
+314031	Herman "The Nose" Noseman
+314032	Jump Start!
+314033	MSEC:Air Time
+314034	Doug Sunday
+# --- nhom 0x9f4ddd97ef202ee6 ---
+314035	Hug
+# --- nhom 0x1eb40713a2231e28 ---
+314036	Meet Billy at the ~o~getaway spot~s~
+314037	Regroup with Billy and Sam ~o~outside~s~
+314038	Wait with ~o~Billy~s~
+314039	Empty the ~o~safe~s~
+314040	The dirt bike was destroyed.
+314041	Billy will not work with you again if you abandon the job.
+314042	Escape from the mall
+314043	Rob the ~o~jewelry store~s~
+314044	Get in the back of the ~o~van~s~
+314045	Wait for ~o~Billy~s~ to get the safe code
+314046	The cops found the escape van.
+314047	Blow open the ~o~safe~s~
+314048	Enter the ~o~jewelry store~s~
+# --- nhom 0xfdccf32dc23324e5 ---
+314049	Well fuck you! Now I gotta clean this up!
+314050	You tryin' to knock me over? What kinda shit? You plumb ugly too that's the worse part!
+314051	Damn you got money!
+314052	Don't you dare touch me!
+314053	Oh? You don't want it nah? It take nothin'' to put yo' type in they place.
+314054	Burn in hell, bitch!
+314055	~sl:0:1.59~That store down the road got hit.~sl:0.25:1.41~The gas station too.~sl:0.35:4.21~Only a matter of time before they come in here and I ain't paid enough to stop them.
+314056	Bless yo' heart you keep messin' 'round with me. I used to fight in school too.
+314057	I'm 'bout to call the police. I ain't got no problem with 'em.
+314058	Get away from me, goddamit!
+314059	Not yo' plumb crazy ass back already...
+314060	Found ya, motherfucker!
+314061	~sl:0:3.32~Bitch, you the type of hussy my granny say to leave alone.~sl:0.57~I'll pray for you instead of rockin' yo' shit...
+314062	Yeah. You know' how that go...
+314063	Police will handle ya ghetto ass.
+314064	We done. Uppity ghetto gutter bitch!
+314065	Nah this ain't a game, get out!
+314066	Wha-? What is yo' problem?
+314067	I'm done! Alright? Ya happy? Motherfucker!
+314068	Y'all plump crazy for real!
+314069	Step ya money up for ya come in here next time.
+314070	You need a medical professional chile...
+314071	Nobody taught ya home trainin'?
+314072	The fuck? Oh I can't wait to call the police!
+314073	Move! Goddamn!
+314074	~sl:0:1.71~I ain't never gonna forget this shit!~sl:0.44:1.96~Gonna be sitting on my porch rockin' chair one day~sl:0~thinkin' 'bout how you got me fucked up!
+314075	I'm callin' the police! Let them handle yo' crazy ass!
+314076	Oh? Nah you ain't got shit to say? Shut yo' uppity ass up, I know' that's right!
+314077	Oh my God! A'ight! Whatever ya want!
+314078	You look like a fucking fool messin' with that man. He ain't do nothin'' to ya. Ya just want attention and nah you got it 'n it's embarassin' to see.
+314079	don't you see us talkin? Mind yo' manners!
+314080	Guess ya get the message cause ya stuck on stupid.
+314081	Still lookin' I see.
+314082	I said get outta there! You got a problem or somethin'?
+314083	Are you serious? Rude!
+314084	~sl:0:2.1~You keep followin' me, and I'mma let 'em rip.~sl:0.35:1.79~One right after another.~sl:0.18~Have it smellin' like granny week ol' hambone.
+314085	Some people, I swear!
+314086	We could take 'em.
+314087	The fuck you say? Yeah? Yo mama! Yo granny too, but I know' she dead after havin' to see yo' face.
+314088	Don't you dare ignore me!
+314089	You look so poor you can't even pay attention!
+314090	You don't see them? Damn!
+314091	Yeah. You right...
+314092	~sl:0:1.72~Yes, it's an emergency, bitch!~sl:0.36~Get someone down here, everybody done lost their minds!
+314093	Fuck you! We had enough with ya!
+314094	You don't want it with me, best believe, I'm crazy too.
+314095	There they go! Get they ass!
+314096	You got it. I don't get paid enough for this shit.
+314097	Chile, I know' you ain't come 'round here actin' like you better than me when you city trash yo' self.
+314098	Jesu- Hey! Hey! Hey!
+314099	What the fuck is yo' problem?
+314100	We're leavin'.
+314101	Burn in hell, you devil motherfucker!
+314102	I've got one too! And I know' how to use it!
+314103	Ow! Oh my God, you tryin' to kill me!
+314104	Fine, here, damn.
+314105	Wish I could dress like ya.
+314106	Niggas ain't got manners no more.
+314107	Get! You plumb crazy goddamn!
+314108	Yo' plumb crazy ass came back?
+314109	Ow! Jesus help me, fuck!
+314110	Oh honey, don't make it worse!
+314111	Hey! Watch where ya goin!
+314112	That's everything, a'ight?
+314113	Just like a ghetto, gutta bitch to throw hands for nothin'.
+314114	Can't you leave now?
+314115	Hey! Time to get!
+314116	Chile, I don't wanna talk any how...
+314117	Well, I'll be on my way cause I can tell you crazy...
+314118	You smell like you from Gellhorn.
+314119	Nah. You ain't getting' outta this. Finish what you started.
+314120	You gonna have to deal with me now! I don't play!
+314121	Wastin' my time dealin' with yo' plumb ugly ass.
+314122	I'm tryin'!
+314123	We don't allow that in that store.
+314124	Nah. Excuse you. Pick that shit up now!
+314125	Well then. Enough of that. Waste of my time!
+314126	A'ight! You made ya point, motherfucker. I'm gone!
+314127	This it! Can't take this bullshit anymore. Go to hell.
+314128	Ain't gonna waste my time with trash no more.
+314129	Come here, this ghetto gutta bitch don't know' how we do it 'round here.
+314130	Yeah, we don't take kindly to yo' shit ya hear.
+314131	Sorry on my way to meet my granny!
+314132	I saw what ya did! Don't bring that shit over here!
+314133	Okay okay, okay! I'll do whatever you want!
+314134	You know not to say some shit like that to me...
+314135	Just get. Goddamn.
+314136	Y'all like Martha and Lyle if they had smart phones
+314137	Sure you right!
+314138	Glad we could work that out like adults. Bless yo' heart.
+314139	Just bein' nice, ain't no reason to be rude.
+314140	Give me a minute...
+314141	Not again! Fuck!
+314142	Can't. Sorry. Bye!
+314143	Get out! Freaky frog!
+314144	A'ight, enough of ya.
+314145	Nobody taught ya to use yo' words?
+314146	Cops goin' come! Ain't got shit else to do 'round here!
+314147	Alright thanks.
+314148	Hello! They tryin' to rob us over here!
+314149	~sl:0:1.84~Please! Please, don't!~sl:0:3.72~I-I got so much life to live, so many, so many things I ain't done!~sl:0.17~There's a whole flavor of Driip I ain't never tried! Please!
+314150	We had enough! Damn!
+314151	Can't you see I'm talkin'? What?
+314152	Yessum.
+314153	We got each other's back in here, know' that!
+314154	Thank you kindly!
+314155	Mr. Handsome...
+314156	Wait what ya doin'?
+314157	Now that's a gun. I know' that wasn't cheap!
+314158	Girl, you suppose to do better. Ya mama must've been a ghetto city bitch too to raise her daughter like one.
+314159	I'm callin' the police on yo' ghetto ass!
+314160	Fuck you! I'm leavin'.
+314161	Sorry honey, but you botherin' us.
+314162	Oh nah! Yo' uppity ass think you can talk over me?
+314163	Yeah? And ya one of them inbred motherfuckers from Gellhorn.
+314164	Why hello!
+314165	Maybe you can handle this better than me cause I ain't got much more patience in me.
+314166	Back off or I'll start actin' the fool!
+314167	So, you found ya manners.
+314168	Stop that! You goin' get hurt!
+314169	Can't remember where I sent you before.....
+314170	Bless yo' heart. Ain't gonna see me pitch a fit.
+314171	Come on nah!
+314172	What ya lookin' at? Ya eyes broke?
+314173	You like messin' with people cause it make you feel big. Well, you ain't!
+314174	No, I won't! You crazy!
+314175	You need to put that away here. We don't play that.
+314176	Get off of me! Ghetto ass bitch!
+314177	You ain't even worth the time it took to get here.
+314178	Leave me alone! Don't!
+314179	We're gonna go! We got the message...
+314180	Ugh! Somethin' wrong with you city folk!
+314181	Like my granny always say...”what happened to class?”
+314182	Just take it! I don't wanna be involved!
+314183	Sure yo' right.
+314184	Not now, chile. Gotta go.
+314185	Ain't no thing. Let me know' if you change yo' mind...
+314186	The fuck? Gonna make ya pay for that!
+314187	Yeah fuck all this shit anyway...
+314188	Followin' me again? Well, I'm 'bout to fart.
+314189	Some people never grow up.
+314190	Yeah yeah, I'll be sure to tell my manager.
+314191	Sorry. Manager just came by to collect the cash.
+314192	Least you could do...
+314193	Jobless behavior...
+314194	Nah, I got shit to handle. Move along now...
+314195	Just here watchin'. All that ain't necessary.
+314196	What the hell you doin' here?
+314197	Treatin' people like you ain't got no home trainin'! Typical ghetto city rat behavior!
+314198	Can't be in there! A'ight?
+314199	Police on they way. Can't wait until they deal with yo' plumb crazy ass!
+314200	Hey, hon!
+314201	Police on the way. And I went to school with halfa them in this town...
+314202	Whatever. Ain't worth getting worked up over yo' ugly ass. My cousin got the hook up anyway...
+314203	Get away from us. Goddamn.
+314204	Can't look at yo' face no' more...
+314205	Yeah I ain't paid enough for this. Time for me to go...
+314206	Uh, they a'ight?
+314207	You makin' a mess! Goddamn!
+314208	You look outta place and like ya know' it.
+314209	Yeah. Best leave us alone.
+314210	I'm out! Can't take this no more!
+314211	I'm getting' it! Goddamn!
+314212	Leave us be! We beggin' nah!
+314213	Wha-? Now what you say to me?
+314214	Plumb crazy and funny lookin'...
+314215	Leave people alone! Nobody ever teach you that?
+314216	Well damn! Excuse you!
+314217	Thanks honey!
+314218	Please just go! You got everything we got!
+314219	I'll get that for ya...
+314220	This the police? Need ya to come around here. Some freaky frog trespassin'.
+314221	You got an evil soul, ya know' that?
+314222	You wasted, Chile. I ain't mad at it.
+314223	Pickin' on women? Nobody taught you no home trainin' with ya ghetto ass.
+314224	Fuck you nigga, enough already. Head back to where you came from.
+314225	Get back motherfucker!
+314226	All these people watchin' cause people 'round here like seein' a ghetto city fucker get they shit rocked.
+314227	Okay so you know what? You got an ugly soul and I'mma go pray for it...
+314228	You can't be here! Can't you read?
+314229	Alright, there ya go.
+314230	~sl:0:3.01~Oh my God... I thought it was over.~sl:0.26~Gotta call granny and tell her I'm sorry for everything...
+314231	That's a real man's car.
+314232	What you talkin' like that to me for?
+314233	You startin' shit you ain't even tryin' to finish...
+314234	We outta here. Granny called.
+314235	Somethin' wrong with yo' ears?
+314236	Sorry. What you say?
+314237	I know' you hear me now.
+314238	What ya doin'? Back up!
+314239	What you say? I ain't deserve all that.
+314240	Yeah! Get on! Go harass some other store!
+314241	Swear to God, if ya keep followin' me...
+314242	Come on, I don't wanna do this!
+314243	My granny say manners are at a all-time low.
+314244	Hello! Nice day, huh?
+314245	Dear Lord! You good?
+314246	Please move on. Goddamn.
+314247	Fuck you! And ya mama! And ya granny!
+314248	Leave 'em! You got an ugly, bullyin' soul, bitch.
+314249	Please! Just' let me live! Please!
+314250	You coulda fucking killed me!
+314251	And I know' how to use it!
+314252	This my granny car!
+314253	~sl:0:2.75~I don't like your tone and I choose to take offense to that~sl:0:2.2~'cause you look like you fell off a ugly tree~sl:0:2.31~and hit every branch on the way down.~sl:0.18~Bop-bop-bop-bop-bop-bop!
+314254	You smell like chitlins and my country ass don't eat that shit!
+314255	Please... just give 'em what they want, who cares?
+314256	Leave me be, goddamn.
+314257	~sl:0:3.05~I don't even curse like that but who the fuck d'you think you are?~sl:0.16:1.21~I got a good head on my shoulders,~sl:0~and I can see when I'm dealin' with a ghetto-ass loser.
+314258	A'ight, gonna be on my way...
+314259	How's it goin, y'all?
+314260	That's my granny's car you plumb crazy.
+314261	I'm just gonna leave, alright?
+314262	You one of them worthless ghetto rat city niggas. Men don't know' how to act anywhere, that's for sure.
+314263	Bet' not start some shit.
+314264	Please... just leave me!
+314265	You gotta go! Get!
+314266	Somethin' is seriously wrong with you, ma'am.
+314267	Please. 'Did what ya wanted, just let us go!
+314268	This on me. Imma handle this shit.
+314269	~sl:0:0.77~Now what?~sl:0.87~Fuck you!
+314270	Sure, I don't fight.
+314271	Nah get on now!
+314272	Ya granny ain't teach ya no manners?
+314273	Anything we got in the back all yours, I don't even care no more.
+314274	Yo' problem now!
+314275	Just take our shit. It ain't ours anyway.
+314276	Ooh-hoo! I'm finna kiss my manager for installin' that!
+314277	Least you can do...
+314278	~sl:0:2.16~Oh you think you big and bad with a gun?~sl:0.21~Wouldn't last a day in my hometown, I'll tell ya that!
+314279	~sl:0:2.6~My pride set up to fuck up niggas like you.~sl:0.2:1.47~I ain't too good to fight nobody.~sl:0.11~I'll stoop to any level.
+314280	Another? Y'all all know' each other or somethin'.
+314281	Go for it, I guess... freaky frog...
+314282	Bye now!
+314283	~sl:0:1.39~You look like one of the bums~sl:0:2.3~that hang out at the parking lot at One Stop Liquor.~sl:0.33~Dirty bum ghetto trash thinkin' you better than me.
+314284	Ay! Ay! I think you lost, chile...
+314285	Just tryin' to provide a service!
+314286	I know you hear me. What is yo' problem? Goddamn!
+314287	You so pretty.
+314288	They got you on the news...
+314289	Cash only. ATM over there though...
+314290	You ugly and yo' mama too.
+314291	Oh yes, honey.
+314292	What brings ya 'round here?
+314293	Leave her alone! What is wrong with you?
+314294	~sl:0:1.44~Why you even out here anyway?~sl:0.09:1.69~Why you even out here?~sl:0.07:3.64~I don't know where you from, but it's bitches all the way down, comin' round here!~sl:0.22:1.31~We got pride, what you got?~sl:0.23~Hepatitis and that bitch-ass smile on yo' face?
+314295	Yeah! Get!
+314296	Look it over there... big bobbled headed fool.
+314297	Goddammit if you don't move!
+314298	Ain't worth it for my lil' ass paycheck...
+314299	Nah you can't be in here, chile.
+314300	Relax! I ain't do shit, chile!
+314301	You got it. You the boss.
+314302	Well fine then, I take it back! Shit.
+314303	Goddamn! Can't do this shit no more. I'm finna go shake ass at the Jack of Hearts...
+314304	Don't know, honey.
+314305	Just get! Goddamn!
+314306	You know you gonna leave here with no front teeth, you keep this shit up.
+314307	Nah who is you?
+314308	Wha-? The hell?
+314309	A'ight, a'ight, it's all fine, I'm leavin'...
+314310	You know' how it go...
+314311	So ya plumb crazy...

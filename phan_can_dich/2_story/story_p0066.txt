@@ -1,0 +1,296 @@
+# GTA6 VIET HOA | phan story_p0066 | 290 dong | id 22806-23096
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 290 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0066_ban_dich.tsv
+# --- nhom 0x67b02560e6f81448 ---
+22806	Yeah, turns out, it wasn't as simple as we thought.
+22807	~sl:0:4.08~Yeah, Jason's been sleeping like a high little baby.~sl:1.06~~tone~ [laughs] ~tone~
+22808	Yeah, I sussed you out by now. We're cool.
+22809	'Sup Vicki.
+22810	Why don't you just ask him when he's better?
+22811	Well, well, look who's feeling better.
+22812	~sl:0:0.84~~tone~ [laughs] ~tone~~sl:0~Girl.
+22813	Oh, I see.
+22814	Shh, it's okay. You're welcome.
+22815	Hell yeah, we're cool, we're fuckin' crushin' it.
+22816	Just think about it.
+22817	Then you're welcome.
+22818	Just don't talk in it and you're good.
+22819	That sound like something I wanna deal with?
+22820	Cool, sorry for caring.
+22821	~sl:0:2.94~Yeah, well, Dunk always comes with a few hiccups, but hey,~sl:0.34~did you get what you needed?
+22822	Just give it to me straight, doc.
+22823	Just can't stay mad at me, can ya?
+22824	Wait... Who said we were cool?
+22825	Hey, thank you for saying that. Not like they're permanent, right?
+22826	You're seriously not gonna tell me how he got hurt? I'm your favorite neighbor!
+22827	Wish I could help, but as you know, I have no idea what's wrong so... not much I can do.
+22828	~sl:0:1.34~Oh real quick,~sl:0.11:3.29~Delights is hiring more bouncers for a bachelorette comin' up.~sl:0.1:2.56~Those parties can get horny,~sl:0.17~so the guys need some extra hands...
+22829	We almost died but sure, that's one way to look at it.
+22830	Hey wait, I never asked you how everything went with Dunk. He told me it got a little...
+22831	Nah, I can't. He'd be embarrassed.
+22832	~sl:0:4.21~I've been thinking about him, you know. Laying there just raw-dogging the pain.~sl:0.53~Must be rough.
+22833	Hey. Vicki, right?
+22834	~tone~ [scoffs] ~tone~Well our bar started low.
+22835	I hear ya, big guy. Just think about it.
+22836	Okay, cool. Sorry for caring.
+22837	Jeez Louise, what'd I say?
+22838	~sl:0:0.92~~tone~ [sigh] ~tone~~sl:0:1.18~I don't know.~sl:0.76~Anyway, I gotta go.
+22839	Yeah, but what the fuck, Vicki? Really?
+22840	Anyway, just thought I'd pass it on, now that you're back in motion.
+22841	Hell yeah, we're cool. We're fuckin' crushin' it.
+22842	Got it, I'll go fuck myself.
+22843	~sl:0:1.42~I've been thinking about him, you know.~sl:0:3.57~Just laying there just raw-dogging the pain, must be rough.~sl:0.09~Wish I knew what was wrong, so I could help.
+22844	~tone~ [laughs] ~tone~Girl, you're lucky I didn't put him down.
+22845	Well Dunk thinks you're cooler than me now, so... not sure how I feel about that.
+22846	Well hey, it's an honor to be back on your good side, sister. You really know how to handle yourself. Maybe I should go to prison...
+22847	Get back to the OR, stat!
+22848	I'm not gonna think about it.
+22849	Dunno, you think a zombix would cut it if I hit you with my car?
+22850	I was high as a fuckin kite when I got these.
+22851	That reminds me, how's baby daddy hangin' in there waiting on those meds?
+22852	I don't need to think about it.
+22853	Ah, can't. I don't like crowds.
+22854	Hey, hemmies can take anybody down!
+22855	'Sup? Need more Zombix to hold him over?
+22856	No yeah, I fucked up...
+22857	~sl:0:1.22~~tone~ [laughs] ~tone~~sl:0.09~Yeah. I figured.
+22858	~sl:0.6~He's getting through it.
+22859	Yep. I'd rather float under the radar...
+22860	Ah, you'll be alright.
+22861	No worries. Thanks anyway.
+22862	'Kay. When's that gonna be, doctor?
+22863	~sl:0.53~He's getting through it.
+22864	Wait... He's not secretly dead in there, is he? Wouldn't be the first time.
+22865	Hey, how's baby daddy hangin' in there waiting on those meds?
+22866	Alright, that's a bit a much.
+22867	'Sup, Vicki?
+22868	~sl:0:2.83~'Sup, neighbor! Sorry Dunk didn't come through yet...~sl:0~Baby daddy hangin' in there waiting on those meds?
+22869	He's getting through it.
+22870	Hey! Heard it went great with Dunk the other night.
+22871	Just ask him yourself when he's better.
+22872	Oh hey, look who it is! I'm still gettin' used to seein' you up and at 'em around here.
+22873	Well, other than Dr. Bill getting shot, but hey, Dunk always comes with a few hiccups. Long as you got what you needed, right?
+22874	Later, neighbor.
+22875	Not much, working on an excuse to get out of my shift next weekend. It's my birthday.
+22876	Hey, your dumbass friend Dunk, almost got me killed the other night.
+22877	Yeah. Last time I checked you were a stripper, not a nurse.
+22878	Cool, cool, cool...
+22879	Oh yeah, I meant to ask you how that went.
+22880	Well, well, well, somebody's feeling better.
+22881	I don't know. He'll probably kill you for faking those pills anyway, so...
+22882	Ah, come on, Frankie would give you off on your birthday.
+22883	~tone~ [laughs] ~tone~Yeah that's my bad. Later, neighbor.
+22884	~sl:0:3.38~By the way, you probably don't remember this anyway,~sl:0:2.52~since you were down so bad and all, but...~sl:0.14~no hard feelings about the Zombix, right?
+22885	Cool. Can't wait.
+22886	Just don't tell them everything about you, you know?
+22887	~sl:0:1.44~~tone~ [laughs] ~tone~~sl:0~Okay. See ya, Vicky.
+22888	~sl:0:2.12~~tone~ [sucks through teeth] ~tone~~sl:0.18:2.06~Yeah, Dunk always comes with a few hiccups,~sl:0~but hey, did you get what you needed?
+# --- nhom 0xd750b1c36ad52bf1 ---
+22889	where's the fucking instructions? You know, they could've-
+22890	or wage subsidies!
+22891	Big Masculine 5K Gun Fun Run, for men only.
+22892	for their power-hungry agenda, but failed!
+22893	they could just print it out on the side of a loaf of bread.
+22894	What has wings and is gonna kick your ass?
+22895	We've created a serum to make woman completely submissive and stupid!
+22896	Damnit!
+22897	You know, you'd be kinda pretty if you'd just smile a little?
+22898	What do we want?~n~~m~Yoga pants!
+22899	Murder Erections! You know like, when you murder?
+22900	firing the starting howitzer at this time-honored
+22901	Gentlemen, on your marks... get set...
+22902	But you know-you know what? Who gives a shit. Let's go invade a country.
+22903	Damn you! I got... take that, you...
+22904	With even bigger boobs!~n~~m~Yes!
+22905	The First Lady has been compromised.~n~~m~Quiet!
+22906	Stand down immediately, amigo.
+22907	Chug! Chug! Chug! Chug! Chug! Chug! Chug!
+22908	What the heck? Right Wing!
+22909	I empower you!
+22910	Disgraced superhero Right Wing was humiliatingly cucked by the Educated Woman,
+22911	Gentlemen, we've finally done it!
+22912	The men are talking.
+22913	Grow you titties, grow!~n~~m~Grow! Grow!
+22914	Ooh, fourth meal! Thank you, my love.
+22915	changing the course of women's rights forever.
+22916	I've got a riddle for you now.
+22917	Ugh, Goddess. That was easy.
+22918	Maybe you pigs should work towards economic gender equality,
+22919	to their husbands and they're not in their kitchens!
+22920	Alright, I guess we put the peanut butter on one bread, and the-
+22921	Oh wait... unless... are you on your cycle?
+22922	How about instead I make you eat shit?
+22923	You gotta find her!
+22924	Next time you try me, we all withhold sex...
+22925	That'd make things super easy.
+22926	Mr. President, we're getting reports that wives are talking back
+22927	That's the best part!
+22928	Hold up, I thought her titties were supposed to get bigger?
+22929	You misogyny end here!
+22930	Take her down with extreme prejudice.
+22931	Some of them are even... driving!
+22932	and they accidentally created a highly-intelligent woman.
+22933	Give up, patriarchal turd!
+22934	in my pants.
+22935	indefinitely!~n~~m~Fine, I don't care.
+22936	Good Lord, her intelligence and intuition levels are off the charts!
+22937	My God!~n~~m~My God!
+22938	Oh sweetheart, I think you're ready to take your career to the next level...
+22939	But do the lesbian thing so we can watch.
+22940	Ugh, fuck you. Here's a riddle,
+22941	Oh I'm sorry, dear, how about instead-~n~~m~I empower you!
+22942	Smash the patriarchy...
+22943	Where do we wear them?~n~~m~Everywhere!
+22944	I'm honored to be standing here amongst all this heavy artillery,
+22945	You're just being an emotional woman.
+22946	A woman's place is in power and yours is in a body bag!
+22947	Okay, I give up! I totally give up!
+22948	Yes Sir, I'm full of extreme prejudice.
+22949	Hear me, women of Smallwood, and beyond.
+22950	Sir?~n~~m~Yeah I heard her, she's definitely on her period.
+22951	Grow you titties, grow!~n~~m~Oh gosh!
+22952	Now, I'll empower every woman on this planet until gender equality reigns.
+22953	That's right, penis oppressor.
+22954	The Educated Woman!
+22955	I know - car insurance.
+22956	It might be pockets because woman want pockets, they say it all the time.
+22957	Okay, sweetie. Empower this!
+22958	Uh, Right Wing! This has to end now.
+22959	Let's teach the patriarchy a lesson, courtesy of...
+22960	That dinner was hot garbage. Try again, you stupid cow.
+22961	Look, it's a woman with a big-ass brain!
+22962	In the dick!~n~~m~My penis!
+22963	Female trickery. What do men have that women don't?
+22964	But I'm gonna get some water first...
+22965	Argh, my head!
+22966	Your toxic masculinity ends here, bird brain!
+22967	I'm on it, Sir. Enjoy your chicken.
+22968	and men do have but sometime they try to get rid of it?
+22969	Wait, what?~n~~m~See, you haven't thought through this at all.
+22970	Ah, my bird eggs!
+22971	Right Wing! An experiment at Men-telligence Labs went awry,
+22972	Take! That! You! Oh!
+22973	I didn't even get to eat!
+22974	It-its a good riddle. Oh, I got it!
+22975	what is something woman don't have and don't want,
+22976	Is that right? But then, who will make us sandwiches?
+22977	What in the name of gender norms is happening?
+22978	Yes, Mr. President?
+22979	Idiot men tried to use me as a guinea pig
+22980	Don't beat yourself up about it, RW.
+22981	There's more where that came from.
+# --- nhom 0xced7e5d15d79030a ---
+22982	Yes! Do it! Shoot the lock! Free our sister!
+22983	No, no, no, don't use those. It could harm our bear sister!
+22984	Okay... okay! Forget the first-degree murder everyone, now's our chance to liberate our sister!
+22985	Oppression!
+22986	Stop, enemy of the earth!
+22987	Huh? You want me to open it? Fine, fine, okay I'll open it! I'll open it...
+22988	Shit! Cops! Do you think the zoo sent them?
+22989	Open the truck! Open the truck!
+22990	Beargeoisie!
+22991	~sl:0.8:4.2~Please, I don't got time for this shit.~sl:6.8~Yeah, yeah, okay.
+22992	Zoo-o-fascist!
+22993	Wait, no, that was a good idea! Shoot the lock!
+22994	Come on, I'll get you out of here. You'll probably have a cool scar once everything heals.
+22995	Oh shit! Did the zoo send you? You don't have to be their tool for evil!
+22996	Get out of the road before I drag you out!
+22997	Dodos Rise!
+22998	Oh hey! Another dodo! Amazing! Do you also happen to be a lock expert?
+22999	Free! Free!
+23000	Okay....
+23001	Go ahead! The bear longs for freedom!
+23002	What you do to get these guys so mad?
+23003	Who knows what they'll do to her there. Make her debase herself taking embarrassing pictures? Make her get a job?
+23004	You are the one who says what she can and cannot do!
+23005	Hey! Do you want to help the dodos save a life? Or will you let this bear trafficker go free?
+23006	Yeah, I get it, but, ya know, it's... had every meal handed to it! Its whole life! Ya know? She'll never make it out here!
+23007	Hey, don't mess around, okay? This is a serious operation.
+23008	Dodo's rise!
+23009	Shit! This is fucked! I don't really wanna die for this plan!
+23010	You tell 'em, you tell 'em!
+23011	Yeah, fuck it, I can't get fired over this, I'm goin'!
+23012	Stop! She's still in there! You could hurt her!
+23013	What're you guys up to?
+23014	Driver of monocracy! Down with the petit beargeoisie!
+23015	Sorry, no clue.
+23016	Fuck! They're killing dodos! Run!
+23017	It's okay, sweet sister of the north. We understand you were driven to act in violence.
+23018	Damn! That's a big fuckin' bear...
+23019	We're shutting down a bear trafficking operation!
+23020	Come on, get the fuck out!
+23021	You guys know drivers out here love running over people, right?
+23022	It can't even go out in this heat!
+23023	You're a tyrant! Tyrant!
+23024	None of us is free until she is free!
+23025	No! Wait! Our sister is still in there!
+23026	Yeah, I think I know a trick for those.
+23027	Please move! Move!
+23028	You got traffic backed up, bro!
+23029	Zoos suck! Open the truck! Zoos suck! Open the truck! Zoos suck! Open the truck!
+23030	Woo! Yes!
+23031	No! We will not let you continue this tyranny!
+23032	Yeah, nah, I got no idea...
+23033	Sweet sister of the north, you're free now.
+23034	Let's fucking go! Get out!
+23035	Shit! Dodos down! Abort the plan!
+23036	So... Free bear...
+23037	Hey! What the hell are you doing to my truck? You know there's a bear in there right?
+23038	We could take it to your buddy Vogel. Might have to kill it first though.
+23039	What? Where's our sister? Where did you take her?
+23040	Holy shit! The sister of the north is huge...
+23041	Okay...I kinda wanna see the sister of the north though...
+23042	Hey! Wait, what the fuck? Where are you taking my truck?
+23043	Let her out! Let her out! Let her out!
+23044	Let her out!
+23045	You can't trap mother earth forever!
+23046	No! What the fuck are you doing, you psycho?
+23047	Okay, we're good. We won't be scared off that easy! Please don't do that again...
+23048	Please! Just try something!
+23049	The people demand you free the bear!
+23050	I didn't do shit! I'm just doing my job. It's a fuckin' bear! What am I gonna do here? Let it out?
+23052	Yeah! That's what you get! We should throw you in a cage!
+23053	We really need your help. I tried my one idea and talked really loudly about it and it didn't work, so now I'm kinda screwed.
+23054	We know what we're doing! It's just that what we're doing isn't really working!
+23055	You move!
+23056	Come on, help us free her!
+23057	What do yo think, we ask the driver nicely to open the back?
+23058	Ooh damn... could've seen that coming.
+23059	Alright, buddy, open the fuckin' doors before I make you.
+23060	Free the bear-letariat!
+23061	What did you do to her?
+23062	The wardens of the zoo prison clearly don't want to lose her so they used this liberation-proof lock. Do you know how to open one of those?
+23063	Vogel might want it. Probably would have to kill it first though.
+23064	I'm just a fucking driver!
+23065	Why? No! You sick motherfucker!
+23066	I harbor nothing but love for you...
+23067	Oh my God! Damn, you don't fuck around, huh?
+23068	You can't just let her out, you'll fuck up the... ecology of the area and shit. You guys care about that right?
+23069	Yes! Honk for freedom! Honk for bear liberation!
+23070	Damn, Lu. Did a polar bear hurt you before this?
+23071	Oppressor! Oppressor! Oppressor!
+23072	Whoa, hey, what are you doing? Don't aim that at living things!
+23073	No! Polar sister! Why?
+23074	Maybe just... run them over?
+23075	At least you cleared up traffic.
+23076	Do it! Use the tools of violence for good!
+23077	There. It's all yours. leave me alone!
+23078	Man... Didn't have you down as an accomplice to bear trafficking...
+23079	Abort! This operation is done!
+23080	Stop! Stop! Your anxiety is her anxiety!
+23081	Shit, okay, I'll keep trying.
+23082	Then drag us! We're not leaving until our polar sister is free!
+23083	There's an imprisoned bear in the back of this truck, and we have to liberate her!
+23084	Oh shit! They're shooting at us! This is fucking crazy!
+23085	She was so close to being liberated! What is wrong with you?
+23086	Move the vehicle! You're in the way of our sister's moment of liberation!
+23087	Do you guys even have a plan or are you just kinda feeling it out?
+23088	Okay, let's see about getting the driver out of here before they tear him to shreds.
+23089	Free, free the bear-letariat!
+23090	Shit! What about the driver? Maybe we can convert him to our cause? Or just like... make him open it?
+23091	Bite him! It's what our bear sister would want!
+23092	What do you think? I kinda wanna see what the sister of the north does?
+23093	Okay, fuck! I'll open the back, you freaks!
+23094	Wow!
+23095	Ahh! It's okay! Ahh! It's okay! Ahh! Physical pain is nothing compared to pain of oppression, ahh! Ahh!
+23096	Shit, Jay, we're just killing polar bears out here.

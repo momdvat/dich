@@ -1,0 +1,259 @@
+# GTA6 VIET HOA | phan final_p0651 | 255 dong | id 409454-409708
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 255 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0651_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+409454	Promenade Bistro
+409455	Champagne bottle popping
+409456	@WowMan1000
+409457	LPL Tortoise Head Power Station
+409458	Beat the Checkpoint Collection Par Time
+409459	TOP SECRET/SENSITIVE/NODIS~n~~n~MEMORANDUM FOR: President Russo~n~~n~FROM: Roger McLaren, Director —~n~International Affairs~n~~n~SUBJECT: The Cuba Situation
+409460	Camp Moonflower
+409461	 Pour ~1~
+409462	How do you think?
+409463	Discard
+409464	Vespucci Mansion
+409465	~BLIP_OBJECTIVE|COLOR_PERSONAL~ Personal
+409466	Come hang if you feel like it
+409467	Press ~INPUT_OPEN_WHEEL_MENU~ to equip your binoculars
+409468	~b~La Polilla Negra~b~ use this secluded house in Watson Bay to plan operations and store valuable items.
+409469	Vicki's '65 Dominator
+409470	So stop texting and call 911.
+409471	@premium_SM_models
+409472	Destroyed Vehicle
+409473	West Royale St - F
+409474	BOY WHERE TF ARE YOU AT?
+409475	Ok, lots of cops. Could be problem
+409476	You can also rob some locations now, either solo or together.
+409477	CantCloneThis89, Jason, Lucia
+409478	@susanshat
+409479	Search the ~COLOR_MISSION_SIDE~area~s~ for the synthetics lab
+409480	The safe is holding a high amount of marked bills
+409481	A gold legacy card featuring Serena, one of the dancers at NINE1NINE.
+409482	Stuntman
+409483	You can't visit Kenton while the cops are nearby or in pursuit.
+409484	Aralia Court
+409485	Get back in the ~o~van~s~
+409486	Mill Station Radar Base
+409487	~BLIP_AMBIENT_ATM~ ATMs
+409488	nah man I already subbed for the month imma get my nuts worth
+409489	@photography_by_Pez
+409490	F15
+409491	Lucas Goodman
+409492	Workin on the Mamba GT now. I'll let you know when me and the Sparky plug are done haha.
+409493	Manifest Reservoir
+409494	Undock
+409495	@ChipChet
+409496	LOB DUNKS~n~~n~LOB DUNKS EXCLUSIVE~n~~n~LEROY ROOK~n~LOB ALL-STAR | VC NARCOS
+409497	Dream
+409498	Refreshments Stand
+409499	Invest in the Future
+409500	A ~b~Kolt & Associates~b~ van pulled into this guarded garage.
+409501	[dodo chirping]
+409502	Brian: Pipework
+409503	Open the map using the Pause menu ~INPUT_FRONTEND_PAUSE~ then press ~INPUT_MAP_MENU_ACCEPT~ to set a destination ~BLIP_STYLE_WAYPOINT~~n~~n~You can also set a destination while using ~b~quick navigation~b~ by holding and releasing ~INPUT_REVEAL_HUD~ and pressing ~INPUT_PING_SP~ on an in-world marker.~n~~n~~b~Tip:~b~ You can only set one destination at a time, but can add multiple markers to the map to help remember useful locations.
+409504	@drippyking__x
+409505	Sell the Gold Blammer
+409506	@Oracle1
+409507	You can't enter Delights Cabaret while the cops are nearby or in pursuit.
+409508	Meet Brian
+409509	THE ONLY MAGAZINE REPRESENTING THE 1% OF THE 1%~n~ENDOWED
+409510	The cops are on the lookout for your vehicle. Visiting a Pay 'n' Spray ~1b~ could help.
+409511	@elcapojefe
+409512	You can sell your current vehicle to Randy.
+409513	Loading Bay
+409514	Thanks for the update.
+409515	[soft clank]
+409516	Whooping Crane
+409517	Browser Tabs
+409518	idk y u went off like that like wtf!?!? just send us our money!!
+409519	The clerk in this liquor store seemed distracted by something in the back room.
+409520	Let's meet up first
+409521	Maibatsu Boomazoom modified for jungle warfare. Discovered by a hiking trail in Manifest Canyon.
+409522	Yeah, got time to kill.
+409523	Silver Age Betrayal
+409524	Press ~INPUT_INTERACT_MIDDLE_FINGER~ while in a vehicle to give the middle finger.~n~~n~Press ~INPUT_INTERACT_LOCKON_NEG_ALTERNATE~ to yell at nearby pedestrians or drivers.
+409525	NE 16th St
+409526	'74 Bravado Youga depicting a long-running Scottish heavy metal band. Found in a hangar at VCIA.
+409527	Keyline Painters
+409528	WHAT ARE WE DOING...?
+409529	Press ~INPUT_SHOP_BUY~ to begin browsing clothing items.
+409530	Corner bodega selling snacks, drinks, and warm tacos to go.
+409531	Smokes
+409532	Z
+409533	Sign in to save your progress and unlock achievements.
+409534	Taco Jonudo
+409535	Drop-Offs
+409536	A swamp-themed mini golf course in Kelly County. Play either 9 or 18 holes.
+409537	Luxury Mod Shop
+409538	I realized that I did put myself in the path of that slug. Perhaps not in a conscious way, but a primal instinct told me that I was standing in the wrong place at the wrong time, and like so many pieces of great advice I've gotten in my life, I was too hungover to listen to it.~n~~n~So, I was assigned to a bodyguard outfit for Gracie Ancelotti, alongside her cousins Anthony, Sal, Tony, Mark and Benny. The family had increased protection for her ever since a kidnapping incident involving the Irish mob earlier in the year. I was eager to not disappoint, which made it all the more unfortunate when the devastating fallout from a particularly bad taco the night before prevented me from showing up. My frustration was short lived, however. I found out soon after that, while I was welded to the can, a shooter gunned down all five of those Ancelotti boys. If I'd been with them in Acter that day, I'd have ended up cold on the ground. Just like them. It seems that fortune favors those with a debilitating case of the shits.
+409539	I told u about my brothers n shit man that's cold.
+409540	No items to sell
+409541	Flying a Helicopter
+409542	Raul has planned out the next big job. Head to the planning room to find out the details.
+409543	Surplus
+409544	AMERICA'S NEXT TOP HOOKER~n~~n~WINNER '14~n~~n~BODY COUNT: 1,776~n~STD'S CONTRACTED: 704~n~ARRESTS: 5~n~CONVICTIONS: 1~n~~n~SEASONS 22 | DECK HEDZ
+409545	Dips
+409546	Shoe store specializing in sneakers and accessories.
+409547	Allocated outfit
+409548	Cigarettes Smoked
+409549	For the trip
+409550	Outfit heat cleared ~BLIP_STYLE_HEAT_OUTFIT~
+409551	@REALEONIDA
+409552	Bravado Banshee. Sunrise Premium Autos. El Joven Boulevard in Southside. This one should have been mine a long time ago ~BLIP_EMOJI_SWEARING~
+409553	No, that was you ma.
+409554	Basic Loop
+409555	@cliifbrown
+409556	Mission Only
+409557	Land the jump on ~b~Interstate 35~b~
+409558	Fracking site explosion leads to loss of life and oil
+409559	Driscoll Tower
+409560	Brian's contact, Raul, said he'd be in touch after you completed the last job for him.
+409561	Manifest Canyon
+409562	9.1 kg permit boyyyyy! Suck it! Had to use my large saltwater lure for this big ol bitch.
+409563	Karin Contender
+409564	We found your rental vehicle. Looks like it needs some TLC! We'll take care of it.
+409565	Hey, I'm a friend of Cal's. He said you could help with my car? I kinda totaled it.
+409566	They specialize in superbikes, but offer basic services for any motorcycle.
+409567	Meet with CantCloneThis89
+409568	@TrevorNever709
+409569	Thursday
+409570	This the one we been waiting for.
+409571	Cone 492 - Downtown
+409572	Shared a live location
+409573	Tattoo parlor offering classic and signature designs from resident artists.
+409574	@NolanCrockett
+409575	Billie's Key Lento Gift Shop
+409576	Gain access to the facility
+409577	[♪ warm music ♪]
+409578	Get on your ~o~ATV~s~
+409579	Hole 5 - Blasting Zone
+409580	I acknowledge that I have read and understand the Privacy Policy
+409581	Duke King
+409582	Backroom?
+409583	Mission Blip: Felipe
+409584	JUAN CARLOS GARCIA~n~LIBERTY CITY SWINGERS~n~AVG | .277~n~HR | 22~n~RBI | 61~n~SB | 1~n~~n~C 43~n~OFFICIAL PARTNERS OF PBL | STAKS
+409585	Bad Cop
+409586	Lol. Bet them crackas happy as a bitch rn.
+409587	A silver card featuring Thien Trinh, a football player for the Liberty City Wrath.
+409588	@Wheres.Yenni
+409589	Yep that's us.
+409590	Freshlite
+409591	BITCH CHILL.
+409592	Sweet Taylor Farms
+409593	Clout Chaser
+409594	M7
+409595	Press ~INPUT_MAP_MENU_LEFT~ to go back to the index
+409596	Belville Strip Mall
+409597	Chronos Collected
+409598	Remove from Trunk
+409599	Who tf is this guy?
+409600	Converted '68 Classique Stallion, found in a garage in Waning Sands. Modified with an exposed engine and supercharger.
+409601	that's what ur mom said
+409602	[♪ carnival music ♪]
+409603	Xero Gas - Belville
+409604	A man being confronted by the ~b~Kingfishers~b~ mentioned they move drugs on this remote island.
+409605	Meet Moses
+409606	Dahlia Way
+409607	Where'd you go? We gotta get the package outta here!
+409608	Hit Kingpin Bowling
+409609	(Location/Site) Stone Hills Tower~n~(Personnel) D. Cortez   M.HERRON~n~~n~Date | Time | Notes~n~~n~JUNE 07 | 0500-1300 | MODERATE DRIZZLE, 15 MI VISIBILITY. WIND E 4.5MPH. HUMIDITY 63% -MH~n~~n~1400-1930 | Damn bro you got up early and to report what? Drizzle? LOL -DC~n~~n~JUNE 08 | 0600-1300 | MINOR STORM. 6 MI VISIBILITY. WIND S 27MPH. RAIN. HUMIDITY 75% -MH~n~~n~1330-1900 | Clouds, rain, wet, guy at Moreau tried to say sumthin, can't see shit, whatever -DC~n~~n~JUNE 09 | 0700-1300 | CLEAR, 15 MI VISIBILITY. WIND W 5MPH. HUMIDITY 48% -MH~n~~n~1300-1900 | Boring af bro who gives a fuckkkkkkkkk -DC~n~~n~JUNE 10 | 0900-1300 | CLEAR, 15 MI VISIBILITY. WIND W 5MPH. HUMIDITY 48% -MH~n~~n~1300-1900 | Went to Kalaga Tower. Got laidddd Kalaga bitches be hornnnnnyyyyy lol -DC~n~~n~MY LIFE
+409610	@GiDaG
+409611	Pie with steam escaping
+409612	Giorgio's Zorrusso
+409613	Vehicles used by the emergency services and law enforcement.
+409614	@PedalDevil
+409615	Nearby Scan Detected
+409616	Color 2
+409617	~BLIP_EMOJI_THUMBS_UP~ Crystal.
+409618	@SeXualMarco44
+409619	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~This statue is at the entrance to the iconic Thrillbilly Mud Club. Mud bogging—not to be confused with hogmaxxing or cuckmogging—is one of the most popular off-road sports in Leonida, enjoyed by all ages for its exhilarating high-adrenaline thrills and exhibition of heavily modified vehicles and motoring skills. Soil must have a hydration level of 30% in order to be categorized as mud, meaning it has significantly lower water content than the human body and is thus less valuable.
+409620	Search the loading bay for the shipping container.
+409621	Throwaway Outfit
+409622	- American eel - Cottonmouth Lake~n~- Green moray eel - Millport Basin~n~- Spotted moray eel - Little Hardin Island
+409623	hey diva I sent you a BuckMe request for the initiation fee. don't forget ok??
+409624	@MistaFiyah
+409625	Come on. We gotta get Vicki her half.
+409626	Del Rio Blvd - G
+409627	@wheres_Carlos
+409628	A silver legacy card featuring Jesenia, one of the dancers at NINE1NINE.
+409629	North Kelly County
+409630	@ClarityUnno33
+409631	@StephenMurry
+409632	@RideoutCustoms
+409633	Yep. My bad.
+409634	Just got to the Doigt d'Or. Meeting D. Coming?
+409635	VCIA Allied Air Hangar
+409636	Ruined
+409637	Home Sweet Home
+409638	Adds a Hauners H-AT to your loadout.~n~~n~~b~To unlock:~b~ Blow up 100 vehicles.
+409639	Messages~n~PrincessRBFan~n~~n~add spices 1 tbsp garam masala 1tsp of cumin + sweet paprika + kashmir chili, 1/2 tsp ground coriander + fresh ginger, fry in ghee this called blooming the spices~n~~n~Wow amazing, then what?~n~~n~nion chili garlic ginger into same pan gently cook for several mins, add crushed toms cook for another 10 mins. blend sauce so smooth add heavy cream, mix together, add marinated chicken simmer 20 mins serve with rice fresh cilantro on top + paratha. what would you make me ??~n~~n~... hmmm, id probably just let u eat my pussy lol~n~~n~i said NO naughty stuff
+409640	Doigt d'Or Champagne Bar
+409641	Donnie's Lost Drugs
+409642	Hold on, I'm coming to you.
+409643	Find Felipe and confront him about bailing on the heist.
+409644	Thanks, Sweat Juicy.
+409645	@PrincellasWorld___xx
+409646	Request
+409647	Mia wants to do something about the house she's selling. Meet up at her office.
+409648	Billy started a group chat
+409649	Hey look, I got a kid, the Department of Children and Families need you to have a job. I have a friend who works at the bar, I don't know who else gonna hire me right now.
+409650	Chain ~b~both jumps~b~ from Sixth & Harper to Ocean Beach Plus
+409651	@the_iron_lord
+409652	Shop in the Art Market
+409653	Hamlet Police Impound
+409654	Jason is suffering from his gunshot wound and needs painkillers. After asking around the motel, Lucia meets Vicki, a dancer at Delights Caberet, who can help. Vicki shows Lucia round Port Gellhorn and introduces her to Dunk, a local dealer and user, who says he can get them what they need.
+409655	Promotional Sand Vehicles
+409656	@ViceCityGunPawn
+409657	Impress Billy and his crew in a race at the mud club.
+409658	NARCOS~n~VICE CITY~n~~n~LOB DUNKS~n~~n~ANDRE STEVENSON
+409659	A special bronze card featuring Kalisha, winner of America's Next Top Hooker 2013.
+409660	'97 Maibatsu Penumbra FF
+409661	Suppressed tactical rifle with an Ambrosia Copperheads wrap. Found in a shipping container full of sporting goods in Millport.
+409662	LOB DUNKS~n~~n~LIBERTY CITY PENETRATORS~n~~n~D'ANGELOU MILES~n~LIBERTY CITY PENETRATORS~n~PPG | 25.7~n~3P% | 30.1~n~BLK | 0.4~n~REB | 5.4~n~POSITION: SF~n~NUMBER: 12~n~~n~OFFICIAL PARTNERS OF LOB | PRIMO
+409663	The next bus is estimated to arrive at ~1T~.
+409664	@RickHick
+409665	@NevaDreamed
+409666	Mom~n~~n~Mom, you know I'm covering the night shift~n~~n~Ok, love. Will you actually visit me next month? And what was the name of that place you work at?~n~~n~Brooks Healthcare Medical Center in Southside, why so many questions, mom?~n~~n~Your uncle Elisio is going to VC next week and his ankles are swollen again, we told him you could get the doctor to see him quickly~n~~n~Who the fuck is uncle Elisio?~n~~n~Come on, you know, he's the boyfriend of your father's boss' cousin. He upgraded our phone system, remember?
+409667	~BLIP_EMOJI_EYES~ yooo how bout that race?? it's been a minute bro I need u out there!
+409668	Money Management
+409669	Shop's at the market behind Wonder Whale
+409670	Volcano Coffee Co. - Capri
+409671	Maddy, 26
+409672	Arcadian Bar
+409673	One-off Maibatsu Boomazoom draped in the American flag. Parked at a bar on the edge of Lake Leonida.
+409674	Mount Kalaga Park
+409675	A special silver card featuring Rion Yapa, a basketball player for the Liberty City Penetrators.
+409676	@VYB
+409677	@onceyouknowmay
+409678	Endowed with the mustache of legends, the beauty of a classical adonis and the mind of a young man raised on Chacey's and Sprunk, Rocky Hardup, 23, sure has the gifts for pleasing a modern lady. Sophomore at San Andreas University, this smart, smoldering stallion has been funding his library collection through private dancing in summer season at strip clubs around the US. "There is so much honesty in nudity," Mr Hardup says. "I dig being nude at all times."~n~~n~— Portrait by Rod D. Johnson
+409679	Good, ask around, see what you can find out.
+409680	Rob the ~o~cash drawer~s~
+409681	I'm coming back. Tired too and missing your ass.
+409682	Before we start, answer this one question: are you clones?
+409683	Press ~INPUT_VEH_TOGGLE_HOLSTER|UrgentPulse~ to equip a weapon
+409684	@HypnoticZebra_
+409685	Marbles - West Vice-Dale County
+409686	Pegassi Infernus in Vice City. On the corner of 8th and 2nd street. But be careful, it's the cops car lol. They use it for undercover work with the Guardias. Station parking lot code is 5270. Good luck.
+409687	[Kingfishers laugh]
+409688	Good shit fam.
+409689	Iron & Oak
+409690	@MagnetNate37
+409691	Deaths By
+409692	I dunno, we were all there at the Albany that night. I'm over thinking it aren't I. Not much else to do rn!
+409693	~BLIP_EMOJI_THUMBS_UP~ talk soon
+409694	Pay 'n' Spray - Balsero
+409695	ED COMICS UNIVERSE
+409696	After weeks of silence, Jason and Lucia are directed to Raul's houseboat by a mysterious letter, only to find Raul horribly tortured and on the brink of death. Valentina betrayed him to the dirty cop, Méndez, but Raul refused to tell him where the hard drive is. Jason and Lucia put Raul out of his misery and then have to escape the cops.
+409697	Kit Car Shell Found
+409698	Pegassi Vitello
+409699	Jason only
+409700	A common sight in Leonida's forests and increasingly in urban centers, the northern cardinal is a small, sparrow-like songbird with famously bright plumage and a distinctive crest.
+409701	Deli
+409702	Cargo
+409703	With preparations in place for the airport heist, Nate will be in touch when it's go time.
+409704	Paused
+409705	Got the headsets and detonators.
+409706	Not enough money
+409707	Sent!
+409708	@ashmo_witda_draco

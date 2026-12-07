@@ -1,0 +1,229 @@
+# GTA6 VIET HOA | phan final_p0728 | 225 dong | id 424880-425104
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 225 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0728_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+424880	Oleander Bridge
+424881	Vehicles at the Bayside apartment can't be stolen.
+424882	Quickly rotate ~INPUT_MINIGAME_FISHING_RIGHT_AXIS_X,INPUT_MINIGAME_FISHING_RIGHT_AXIS_Y|PromptId=CTX_REEL,Gutter,PromptStyle=3~ to reel in the fish while it's tired
+424883	Jk I'll be there.
+424884	Mud Club Hill Climb Trial
+424885	Food truck by Kalaga Reservoir serving coffee, snacks, and soft drinks.
+424886	Crow's Nest Ln
+424887	Settlin up.
+424888	Boardwalk Hotel
+424889	Take Ammo Pack (~1~/~2~)
+424890	Take out the targets at four stations, curving around to the right as you progress. Finish with the lowest time possible.
+424891	@HaileyHales77
+424892	Chido! - Stockyard
+424893	ASSAULT
+424894	Get off your bike
+424895	Sports Kit
+424896	@NeamhInVC
+424897	Yeah, the money was with him.
+424898	Still no collars after police dog kidnapped
+424899	Dodos Rising is protesting outside the Vice City Oceanarium. Go check it out.
+424900	Hold ~INPUT_OPEN_WHEEL_MENU|UrgentPulse~ and press ~INPUT_GAME_MENU_OPTION~ to heal
+424901	Northern Gannet
+424902	Little Tipsea Bar
+424903	Well Dressed
+424904	Autograph Aviation
+424905	~1b~ Sell (Full)
+424906	AXIS LX
+424907	A special green card featuring retired football legend Tusi Taufua, a former player for the Vice City Manatees.
+424908	~BLIP_EMOJI_FACE_HEARTS~ ~BLIP_EMOJI_FACE_HEARTS~  you look nice
+424909	Unsaved
+424910	@thevcpianist
+424911	The Berserker team are EXTREME fans of EXTREME people, but we assure you it is almost entirely NONSEXUAL for us! Thank you for STAYING BERSERK!
+424912	Been away for a minute, where'd you go?
+424913	@Irish_Jessi_
+424914	Brett
+424915	Landmarks found across Leonida and scanned with the WAiNK app ~BLIP_APP_AI_ASSISTANT~
+424916	@gangstashit
+424917	You've unlocked a Black Dragon Mallard at the ~b~Sundown Private Airfield~b~ in Waning Sands.
+424918	[beeps]
+424919	[♪ Blood In Your Eyes – Tove Lo ♪]
+424920	@LizBeHorny44
+424921	Turns the world white with sparkling highlights.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~
+424922	Your wardrobe, weapons, and equipment have been returned to you.
+424923	One of Leonida's smaller monkeys, the white-headed capuchin was imported from Central America and a few specimens can be found living in captivity. Noted for its intelligence, it is identifiable by the white fur surrounding its face.
+424924	@rudeboi_huevos
+424925	@CarliaBlock25
+424926	Touristy souvenir store selling accessories and summer wear.
+424927	Neighborhood convenience store selling snacks, drinks, and smokes.
+424928	That job is gone. Gotta have the timing, u took too long. If you still want it I can hook u up with more gigs like that, for a fee as usual. Come by or call me if you're down.
+424929	Dropping off Nicole for Raul
+424930	Cash Retrieved ~BLIP_EMOJI_TEMPERAMENT_POSITIVE~
+424931	@EpsilonProgram
+424932	HOUSE RULES
+424933	Tangelo Fruit Packing
+424934	@wanabemybro
+424935	Welcome to HELLHORN!~n~~n~Take on Leonida's most famous and longest racing circuit. Set a new PB or duke it out with your buddies to see who'll be crowned king of the 'horn!~n~Learn from our racing professionals and get the chance to drive race-spec, derestricted cars that you won't find anywhere else.~n~~n~BOOK YOUR TRACK DAY NOW!~n~SCAN ME
+424936	Buy a membership for the Majestic Hotel gym in the Tequesta neighborhood.
+424937	With Giorgio dealt with, get to safety and figure out your next move.
+424938	Giorgio's double dealings has landed him in more hot water.
+424939	Kettlebell Swings (40lbs)
+424940	Bayside Fashion
+424941	I got it ~BLIP_EMOJI_FLEX~
+424942	Cargo Rd
+424943	Help Kirk Find Mr. Mangrove
+424944	NE 14th St
+424945	Forest, Urban, Wetland
+424946	Help deliver the ~o~vehicle~s~
+424947	I gotta keep telling you? Whatever you need me for.
+424948	Custom Maibatsu Boomazoom, lifted and modified with large tires and an eye-catching paint job.
+424949	You've done what you can to prepare for Lucia's release. You can sleep in your bed to pass the time until she calls.
+424950	Stockyard's take on the beauty salon, with Snapmaticable styles and cocktails.
+424951	Spare parts
+424952	Meet Under the Bridge
+424953	Yasmani now offers security van tips for a fee. Call him or visit his shop ~1b~ to get one.
+424954	Roll Down
+424955	Train 360 Gym
+424956	@OpenLegsNThreads
+424957	[music stops]
+424958	Magic time. Left you bills.
+424959	Karin Futo
+424960	~BLIP_PICKER_JASON~ All Ammo (Full)
+424961	@johnnyray
+424962	Pick Up the Mamba GT
+424963	~BLIP_EMOJI_RELATIONSHIP_LOCKED_03_ANIMATED~ Crazy in Love (3/4)
+424964	[water running]
+424965	While in a vehicle, press ~INPUT_MELEE_ATTACK~ to hit someone with your door.~n~~n~~b~Tip:~b~ If you're riding a bike or a scooter, press ~INPUT_MELEE_ATTACK~ to kick anything next to you.
+424966	That can work. Thanks Dunk.
+424967	~1~ Notifications
+424968	WHAT?!! I still remember our first $5k How??? Hahaha
+424969	'72 Dinka Enduro with a unique retro design. Found in a shipping container near Mount Kalaga.
+424970	Buckskin Swamp Totem
+424971	Explore the warehouse.
+424972	Which?
+424973	MS But 8
+424974	Abuelita Tomasa
+424975	Terrapin Road
+424976	Browse ~1~ / ~2~
+424977	Have fun lmk if you need help
+424978	[grunting]
+424979	Stunting planes are stunting local flamingos' sex drive
+424980	Control Upper Arm
+424981	@alcinoo00oo00
+424982	Speak to the clerk at the convenience store downstairs from Charles' apartment
+424983	The coast guard was bragging on Snapmatic about a stash of pills at their Property Recovery Center.
+424984	@Louremm1
+424985	@WAX
+424986	PTT Compound
+424987	Well make sure you're eating good. That will help!
+424988	Down for maintenance. Please try again later.
+424989	Kinda tired. Just gonna head home.
+424990	Account Link Error
+424991	SNAP UP OUR ADVENTURE DEALS!
+424992	Getting in a quick a work out.
+424993	OSKAR WOLFF~n~~n~VICE CITY CLUB DE FÚTBOL~n~GP | 93~n~G | 22~n~A | 20~n~SHT | 50~n~~n~F 9~n~OFFICIAL PARTNERS OF ASS | STAKS
+424994	Waste Transfer Services Fence
+424995	Escape the motel as quickly as possible and head to Vice City.
+424996	@Richarddd990
+424997	Ferry Terminals
+424998	Purchased ~BLIP_ITEM_PURCHASED~
+424999	2 Day Forecast
+425000	'72 Western Cliffhanger, modded for speed with a brushed metal finish. Found in a shipping container in Breakwater Quarry.
+425001	Tail the armored car crew and gain access to one of their phones.
+425002	A special silver card featuring Beck R. Heffer, a basketball player for the Vice City Narcos.
+425003	Aurora
+425004	Police Rancher
+425005	New Contact Added
+425006	@FMM
+425007	Stash bags
+425008	Entrance
+425009	@VintageVick
+425010	Super Friki Inc.
+425011	Your driver has arrived
+425012	This blue, gray, and white heron can be found in wetlands. Smaller than many of its relatives in the heron family.
+425013	Got you this time
+425014	TAYSON BRIGGS~n~LIBERTY CITY WRATH~n~TCK | 229~n~TFL | 75~n~FF | 20~n~SCK | 195~n~POSITION: DE~n~NUMBER: 49~n~~n~OFFICIAL PARTNERS OF AFF | PRIMO
+425015	@GrassriverQueen
+425016	Check the Capri spot.
+425017	Gonna have to check my step counter bro coz I got no idea!
+425018	Acai Dreams
+425019	CRYPTID CROSSHAIRS~n~Get a closer look at Leonida's second-most-frequently-sighted elusive mystical ancient primateoid.
+425020	Zombie - Advanced
+425021	Never mind. I'll just see you at home.
+425022	Cops will identify you faster when you're visibly carrying a weapon ~BLIP_STYLE_HEAT_WEAPON~ Drop or conceal them to lower suspicion.
+425023	Head with mind blown
+425024	You guys were right. Guy was loaded.
+425025	Someone kick them out! KICK THEM OUT
+425026	@#1_MammothsFAN
+425027	Rodgers Ranch - Hunting Range - Advanced Challenge
+425028	'71 Declasse Parkland with a DIY paint job inspired by a paranormal documentary. Found at a residence in Capri.
+425029	Rob the convenience store
+425030	Sculptures
+425031	Discovery St
+425032	Mer-Can Blast
+425033	Pool - Jacob's Tavern
+425034	- D.MARCH — SEAFRONT PROPERTY~n~Liked: Price and beachfront location~n~Didn't like: Prevalence of pentagrams and/or Satanic runes all over the walls. (Assured her they weren't there last time I checked and informed her that general store sells paint stripper)~n~~n~- G. HALES — MAIN ST. 2 BED~n~Liked: the rear coastal view~n~Didn't like: the wailing that could be heard from attic (maybe it was that goddamn black cat that keeps following me around) Not a fan of the ammonia fumes coming from Hillcroft food facility (NOTE: any way to reframe this as a selling point? "the smell of --industry-- opportunity?)~n~~n~- J. STRONG — RANCH STYLE HOME~n~Appearance of what seemed like blood flowing from the faucets and raining out of the sprinkler MASSIVELY hindered sales pitch!!! (What's wrong with this town? I thought flipping Grayson would be a piece of cake. It's almost as if they don't want to be gentrified)~n~~n~- M. DALY — CONVERSION/SHED~n~I was just about to blame ritualistic animal corpses littering the property on bored local teenagers, but flickering lights and objects moving by themselves were harder to explain~n~(If another person asks me if "that sweet custom Gauntlet" at the shack opposite the refinery is for sale I'm gonna seriously reconsider my career)~n~(Seriously, what the hell is with that cat everywhere???)~n~~n~- A. GARCIA — MAIN ST. 3 BED~n~LOVED the Leonida vernacular style~n~HATED the ghostly apparitions/pentagrams/tires being snatched from her car/death threats scrawled on mirror/hung-up animals/house catching fire in the middle of the viewing~n~~n~SCREW THIS, I'M GOING BACK TO VICE CITY
+425035	Police confirm third Lake Bonner victim good at swimming
+425036	ONLY JDLD
+425037	The more you type, the more I think bailing was the right call.
+425038	Kiosk at the Tisha-Wocka Flea Market serving cheap Mexican meals and drinks.
+425039	~b~Calorie Deficit~b~~n~You will lose weight
+425040	I'll expect to hear from you.
+425041	Strip Clubs
+425042	Was working out.
+425043	Pinhole
+425044	Spoke to Cal. People asking questions. CALL. ME.
+425045	SW 5th Ave - B
+425046	Intriguing Substance
+425047	Thanks, Beefslap.
+425048	Next Radio Station
+425049	All that bending over. You proud of yourself?
+425050	bro ~BLIP_EMOJI_SNOWFLAKE~~BLIP_EMOJI_SNOWFLAKE~ stupid ass
+425051	Pretty sure the skunk apes like me more than they like you, man.
+425052	Follow Billy's lead and rob the armored van with the rest of the crew.
+425053	~BLIP_EMOJI_RELATIONSHIP_02_ANIMATED~ Not So Hot (2/4)
+425054	Lotto's contact Billy is planning a job and needs an extra body.
+425055	Yeah cool. On the way.
+425056	Exploding Balls
+425057	@BeatrixBelly
+425058	Wreck of the Meerwunder
+425059	Aight Jay, I'm just gonna go home myself. See you there
+425060	Rico Huxley Hotels Poolside Bar
+425061	Jason and Karim use a drone to spy on Nate and Cisco in Ocean Beach. They track them to Omar's apartment, the head of baggage handling at VCIA, where they are intimidating him into giving them access to the airport. Karim then reveals he's decrypted some footage from Jason and Lucia's hard drive - it shows Leonida senator and former pop star Camila Fuentes.
+425062	Snapmatic Swamp Alligator
+425063	Pay 'n' Spray - Downtown
+425064	Hit a speed of 175mph in a car, truck, or on a motorcycle.
+425065	@nursemonica.99
+425066	Where are you guys? There's a super off vibe about this place... Hurry up!
+425067	Highway Patrol
+425068	LOL what are you talking about
+425069	About the Author:~n~Tiffany Pussoir is an internationally bestselling author and recipient of the 2025 'Lit-Oris Prize for Erotic Literary Fiction'. She began her creative writing career self-publishing America's Next Top Hooker fanfiction. She recently divorced her Midwestern, suburban husband but kept their two pitbulls, and is now actively dating in a more appropriate salary range.
+425070	Iconic '81 JoBuilt Phantom Custom with a custom stars and stripes finish. Discovered at Allied Crystal in Ambrosia.
+425071	Press ~INPUT_JUMP~ immediately after climbing an obstacle to jump again. Chain your jumps together to keep momentum.~n~~n~~b~Tip:~b~ Chaining jumps allows faster traversal, especially when you're being pursued.
+425072	@flamdingo
+425073	@BelleBail
+425074	Look for a ~b~Top Fun~b~ van in spots around Leonida to enter drone time trials and win cash prizes.~n~~n~Pilot a drone around a variety of courses as fast as possible without missing any checkpoints. While racing, hold ~INPUT_VEH_FLY_THROTTLE_UP~ to fly up and ~INPUT_VEH_FLY_THROTTLE_DOWN~ to fly down.~n~~n~~b~Tip:~b~ Hold ~INPUT_VEH_FLY_PITCH_DOWN_ONLY~ and steer with ~INPUTGROUP_LOOK~ to keep your momentum when flying the drone.
+425075	Don't let doubt and fear cloud the vision of the decentralized permissionless zero knowledge trustless agentic interoperable investment universe you've just entered! The YIELD is coming! Prepare yourself for infinite YIELD!
+425076	You are no longer hungry.
+425077	Gambit Bay
+425078	yea but u helped n stuff.
+425079	North Vice Ave - B
+425080	Where did you go?? We should be hitting the house together
+425081	GRINDFULNESS CORNER~n~SPIRITUAL REPS TO DOMINATE YOUR SUBCONSCIOUS~n~You can crush 200lb dumbbell curls until you pass out, but how many sets of staring-into-the-void can you do before you scream like a sissy? True athletes can lock eyes with the sheer futility of it all and keep staring until futility blinks.~n~~n~OUR THREE FAVORITE OUTDOOR MEDITATION SPOTS IN LEONIDA~n~1. BELPOINT~n~Check out this beautiful beach, stare at the perfect rhythm of the waves and ask yourself: the ocean never stops doing reps, so why should I?~n~~n~2. THE LAWTON CO. PAPER MILL~n~The picturesque ruins of this 19th century mill are the perfect spot to ruminate on your macros, and whether they're elite enough to overcome the passage of time and physical decay.~n~~n~3. CAMP MOONFLOWER~n~Camp Moonflower is the perfect spot to watch the constant flow of existence and see if you're crushing enough spiritual protein during your soul's anabolic window.
+425082	They're there.
+425083	By Greg Ansari~n~~n~A truck transporting funds to ShoreFront's Ambrosia branch was robbed yesterday in Kelly County. Police say the criminals harassed the truck on dirt bikes before forcing it off the road and blowing the rear doors with explosives.~n~~n~ShoreFront branch manager Clark Cherry said that thankfully the bank was able to remain open until another delivery of funds arrived, due to a generous loan from local do-gooders the Final Chapter Motorcycle Club.~n~~n~Final Chapter member Brendan O'Leary reassured Ambrosia and Kelly County residents that the motorcycle club will not rest until it brings the perpetrators of the robbery to justice. When asked where the funds for the loan had come from, O'Leary promised the money was "just as clean as ShoreFront's".
+425084	Vice City Megamart
+425085	[unintelligible announcement]
+425086	Right. This time it HAS to work...
+425087	Whiffler Airport Bus
+425088	Paperclips
+425089	~b~~1b~~b~ is a specialty garage for high-performance vehicles.
+425090	Restrain
+425091	Flashy custom pistol taken from DWNPLY, with an expensive white and gold design.
+425092	Motorcycles Stolen
+425093	@SkidmarkKevin55
+425094	This replaces an unsaved message that was requested using the old API.
+425095	Hollow Earth Stall
+425096	You have received a Pester message. Open the Pester app on your cell phone to respond.
+425097	it was crazy. I was killin it for like 5 seconds. ~BLIP_EMOJI_FIRE~~BLIP_EMOJI_FIRE~~BLIP_EMOJI_FIRE~
+425098	Spent on Activities
+425099	Basix
+425100	A former ~b~Final Chapter~b~ enforcer you saved said the gang has a clubhouse here.
+425101	Yeah, we're working on it.
+425102	NW 1st Ave - A
+425103	I know
+425104	SW 10th Ave - B

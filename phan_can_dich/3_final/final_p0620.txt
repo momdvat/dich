@@ -1,0 +1,360 @@
+# GTA6 VIET HOA | phan final_p0620 | 350 dong | id 401350-401699
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0620_ban_dich.tsv
+# --- nhom 0xfc9766283f49b998 ---
+401350	'Ey, 'ey, I got this.
+401351	That's right. Now go.
+401352	Okay, you're had your fun, now fuck off and leave us alone
+401353	You think I won't do it?
+401354	Yeah, nice shirt, or whatever.
+401355	Uh... you're rude. The fuck you want?
+401356	In Spanish: Stop! Just... leave me alone!
+401357	Give us some space or I'll make you
+401358	Hey, hey, what is this?
+401359	In Spanish: You piece of shit!
+401360	I really thought I was gonna die there!
+401361	You're lucky you're walking out of here. I should've put your ass in a fucking wheelchair.
+401362	If I don't kill you, the cops will. Got it?
+401363	Stop trailing us. We're not going anywhere you wanna be.
+401364	Okay so maybe you are kinda smart!
+401365	You're gonna wanna think very carefully about what you say next...
+401366	In Spanish: Okay, girl...
+401367	Uh-huh. S'what I thought.
+401368	I'm not doing this shit. I don't got health insurance.
+401369	In Spanish: Mm-mm. We're going. I don't care if you were having a good time.
+401370	Do you hear me?
+401371	Okay, you wanna talk? Fucking talk to me.
+401372	In Spanish: God, I'm sorry. I'm sorry.
+401373	No. No! I'm fucking done with this.
+401374	You idiot! You going to pay for that?
+401375	Bitch, just die!
+401376	Hey! Watch your shit!
+401377	You don't know when to quit. I almost feel bad for you.
+401378	Go. Go! You waiting for me to say please?
+401379	You suck at this!
+401380	Pff, you? You got no chance against us.
+401381	My car! Get back here with my fucking car!
+401382	You know you just look stupid, right?
+401383	We're going. No questions. Shut up!
+401384	No. No. That's not good enough.
+401385	In Spanish: See ya!
+401386	Quit stalling. In Spanish: Go, go.
+401387	Whatever. You can't do shit for me anyway.
+401388	What? Oh. Yeah...
+401389	Pfft. What was that?
+401390	You're really pushing it, huh?
+401391	Hey! Hey! Calm down!
+401392	You serious? Okay, try me.
+401393	In Spanish: Oh, fuck off.
+401394	In Spanish: No. Go away.
+401395	Every day, there's just problem after fucking problem.
+401396	'Ey! You don't want to do that.
+401397	You better hope you don't run into me again.
+401398	'Ey, vámonos.
+401399	Yeah, that thing's beautiful. Don't let it get to your head, though.
+401400	You joking? Fuck you...
+401401	Just fuck off. We're done here.
+401402	In Spanish: Move that piece of shit!
+401403	I'm takin' you somewhere safe, okay? C'mon.
+401404	Okay, now it's a fight!
+401405	Okay, fine. You ain't that great.
+401406	Nah, not today. Not that shit!
+401407	Oh, you trying to be a thug? What else you got?
+401408	Whoa, shit! You okay?
+401409	Hey, shut your fucking mouth!
+401410	Okay, I got no problem walking away.
+401411	Ugh. Every fucking day.
+401412	'Ey, keep following me you're gonna have a fucking problem
+401413	In Spanish: Your time's over, asshole. We're going, no objections.
+401414	You got about two fucking seconds, I swear to God...
+401415	If I hit you, they'll throw a fucking party!
+401416	I'll poke your fucking eyes out. Or would you rather keep staring?
+401417	How the fuck d'you think this is gonna go?
+401418	Yeah good. You keep shutting the fuck up.
+401419	In Spanish: You fucking bitch, you're dead. You're dead!
+401420	'Ey, come on! You don't wanna do this!
+401421	That's right. That's right!
+401422	Scared silent. I like it.
+401423	I'm talking to you! Answer me!
+401424	Jesus fuck, get off me!
+401425	No no, you don't fucking touch them, you hear me?
+401426	I'm about to lose my shit, I swear to God...
+401427	Get back. I don't wanna smell your shitty breath.
+401428	Fine! Fuck you! I'll do it.
+401429	You really want to play like that? In Spanish: Try...
+401430	Does this look like a joke to you! Do it!
+401431	Come out here, let's talk! C'MON!
+401432	Nice gun, mami. You got good taste.
+401433	Yo! Gimme a hand with this one?
+# --- nhom 0x2fce923dbe38705e ---
+401434	Score ~1~
+401435	Right Arm
+401436	+1 rep ~BLIP_AMBIENT_GYM_DEADLIFT~
+401437	Exercise failed
+401438	Return
+401439	Left Arm
+401440	Program
+401441	Reps
+401442	Set failed
+# --- nhom 0x40ab351c2f5fd964 ---
+401443	Follow ~o~Dr. Merle~s~
+401444	Keep a lookout for ~o~Dr. Merle~s~
+401445	Go to ~o~Catalan Key~s~
+401446	Sewage Treatment Plant
+401447	Toxic Stuff?
+401448	Wait for ~o~Dr. Merle~s~
+401449	Get in the ~o~van~s~ with Dr. Merle
+401450	Let's Do This
+401451	Wait for Dr. Merle to enter the ~o~van~s~
+401452	Catalan Key
+401453	Go to ~o~Gloriana Key~s~
+401454	No Clue About Security?
+401455	Park along the ~o~coast~s~ near the facility
+401456	Code
+401457	Is There Security?
+401458	Search for a way down with ~o~Dr. Merle~s~
+401459	This is Weird...
+401460	Enter the ~o~facility~s~ with Dr. Merle
+401461	Regroup with ~o~Dr. Merle~s~
+401462	Go to the ~o~sewage treatment plant~s~
+401463	Enter the facility with ~o~Dr. Merle~s~
+401464	Find the ~o~tracker~s~
+401465	Follow Dr. Merle's directions
+401466	Tracker
+401467	Gloriana Key
+401468	Leave the ~o~sewage treatment plant~s~
+401469	Let's Find Some Shit
+# --- nhom 0x0ca283ece45dbb40 ---
+401470	Hands up, right now!
+401471	Suspect's switching vehicles.
+401472	Man, if they saw half the shit we see...
+401473	Oh, goddamn it, fuck you!
+401474	What are we doing here, dispatch? This is pointless, I'm calling it.
+401475	You gotta listen to us, okay? Let's go.
+401476	476, scrap that, it's not a match.
+401477	Don't make us bring you in.
+401478	Taking fire! I can't tell where they are!
+401479	Ah! My fucking leg!
+401480	Hey, how 'bout you and I chat for a bit.
+401481	We got her now, c'mon.
+401482	476, I might have eyes on a suspect over here.
+401483	Aw shit, fire! Fire!
+401484	Hey! Turn this shit around, that's an order.
+401485	Whatever, I just can't have you making things difficult, you got it?
+401486	Come on, did you not just hear me?
+401487	Keep those hands up.
+401488	Shit, we've got another one!
+401489	Just a typical day for you guys, I guess.
+401490	Okay, I've had enough of your shit, I'm taking you in. Let's go.
+401491	No sudden movements, alright?
+401492	Down, right now.
+401493	Look, just listen to us and there won't be a problem, okay?
+401494	Hey, let's just keep it cool, okay?
+401495	Hey, I need you to go, you can't be here.
+401496	Careful, they've got a stun gun.
+401497	Just keep it moving, we gotta keep this area clear.
+401498	I'm serious, stop.
+401499	Police, stay where you are.
+401500	Come on, let's go. Move it.
+401501	Hey, c'mon, no need to film this, just move along.
+401502	You need to leave the area, right now.
+401503	Shit, come on, really?
+401504	Shit, I'm hit! Shots fired!
+401505	Hey, hey, stop the vehicle! You can't come this way.
+401506	Whoa! Suspect has a stun gun!
+401507	Suspect entered a vehicle.
+401508	Wait, wait, wait, wait, hold up! I give up, okay?
+401509	476, requesting backup!
+401510	I should probably tell my mom not to wait up for me, seems like it's gonna be a late one.
+401511	You've got nowhere to go, c'mon, give it up!
+401512	Be on alert, she's armed.
+401513	Do it now, drop it!
+401514	Let's set a box!
+401515	Okay, okay, just be cool.
+401516	Yeah, I'll be good, I'll be good.
+401517	Alright, I need everyone to clear outta here.
+401518	Come on, back up.
+401519	476, got some suspicious activity over here, gonna check it out.
+401520	Damn it, I'm hit! It's bad!
+401521	Outta the vehicle, right now!
+401522	Last chance, stop!
+401523	He's here, let's find him.
+401524	They went in there.
+401525	If anyone wants a hit of my vape let me know. It's just CBD, I'm not trying to get anyone in trouble.
+401526	Suspect's got a car.
+401527	Shit, hey, stay where you are! Don't move!
+401528	This is the police. I need you to come out here with your hands up.
+401529	Alright, let's just all stay real calm.
+401530	Shit, I need help!
+401531	Watch his hands.
+401532	Police, stay right there!
+401533	Whoa, whoa, whoa, whoa, whoa, whoa, get back. Right now.
+401534	476, en route.
+401535	Don't resist.
+401536	Dispatch, we got an additional wounded here.
+401537	It'd be nice to have just one chill day on the job, I swear.
+401538	That's right, get those hands up!
+401539	Damn it, how did we lose 'em?
+401540	Watch the exits.
+401541	I'm not gonna say it again, drop the weapon!
+401542	476, suspect's fleeing on foot.
+401543	Heads up dispatch, I might have eyes on our suspect.
+401544	Look, either move it, or I'm gonna have to bring you in.
+401545	~sl:0:0.84~Whoa, whoa, whoa, whoa, whoa, whoa.~sl:0:2.26~Hey, look, I already forgot any of this even happened.~sl:0~Just be cool, okay?
+401546	Cut it out, right now.
+401547	Yup, that's our vehicle. I'm moving in.
+401548	I'll use my stun gun if I have to, you understand?
+401549	Can you please put the gun away?
+401550	Nope, not again. Stop!
+401551	Dispatch, I may have spotted our suspect.
+401552	Come on man, just move along.
+401553	I won't say it again, go!
+401554	476 on scene.
+401555	Hey! I'm gonna need you to leave the area.
+401556	Come out with your hands in the air.
+401557	Shit, dispatch, send medical, we got wounded here.
+401558	What the fuck am I supposed to do? Fuck!
+401559	Just give me your hands, nice and easy, we're all good.
+401560	Damn it, I lost him.
+401561	I see him.
+401562	Can we just find this piece of shit already and end this?
+401563	God damn it, it hurts! Jesus.
+401564	Stop right now, or you're getting shocked!
+401565	Show me those hands! Now!
+401566	God-fucking-damn it.
+401567	Nope, no way. Screw that.
+401568	476, heading that way.
+401569	Fuck, dispatch, we got an officer down here!
+401570	You're good, I got you.
+401571	Confirmed, that's our suspect. I'm moving in.
+401572	Oh fuck, fuck, fuck, this can't be happening!
+401573	Be sure they don't reach for anything.
+401574	Where is she, anyone see her?
+401575	Hey! Watch the civilians!
+401576	Looking for our perp, nothing yet.
+401577	Oh shit, suspect's going crazy!
+401578	Dispatch, we lost visual. Will continue to search...
+401579	Hey, I need you to clear the area.
+401580	Drop him! Drop him!
+401581	Hey, I might have something here.
+401582	Get back. Clear the area.
+401583	Alright, I feel like we can wrap this up.
+401584	God, fuck, dispatch, we've got an officer down.
+401585	She's gotta be close.
+401586	Shit, shit, this is bullshit.
+401587	We've got 'em pinned down!
+401588	I'm pinned down, I can't fuckin' move!
+401589	Find cover, find cover!
+401590	Goddamn it, fuck! I need some help!
+401591	Ma'am, you gotta clear the area, let's go.
+401592	Heads up, suspect's armed.
+401593	Fuck! Ah, my arm!
+401594	I need you to move the vehicle.
+401595	476, I got a vehicle here that might match our description.
+401596	Give me those hands, come on.
+401597	Don't let up, we've got him pinned!
+401598	Careful, he's armed.
+401599	We are prepared to come in there if you don't comply.
+401600	476, on scene.
+401601	Alright, game time, be ready.
+401602	Oh wait, I got eyes!
+401603	No visual on the subject!
+401604	476, we need SWAT officers down here!
+401605	Watch it, stay down!
+401606	That's enough, okay? Just put your hands up.
+401607	Dispatch, can I get the description of our vehicle again?
+401608	Stay on him, stay on him.
+401609	Okay, I'm on scene, trying to find this guy.
+401610	476, I'm pinned down over here!
+401611	Keep on her, okay?
+401612	Hell no, I'm not doin' this.
+401613	You serious? C'mon.
+401614	You're one fucked up piece of shit, you know that?
+401615	Shit, stop! Stop right now!
+401616	Got eyes on our suspect, gonna need some back up.
+401617	This is your last chance to do this peacefully!
+401618	Shit, suspect's running!
+401619	Be alert, I think we're getting close.
+401620	476, arrival.
+401621	Ah shit! Goddamn it!
+401622	Mm, okay, I'm off the clock soon, I'm not getting wrapped up in this.
+401623	Come on, move in!
+401624	I've got visual.
+401625	No sign of our girl just yet.
+401626	I'm not gonna say it again, drop the gun.
+401627	Guhh....
+401628	Surround the building.
+401629	Be on alert.
+401630	Watch it, stay in cover!
+401631	You better stop, I'm not gonna say it again!
+401632	Vehicle's been ditched, suspect's on foot.
+401633	You're just making this worse!
+401634	Lock this area down, come on.
+401635	I'm going for the tires.
+401636	Where's the goddamn backup?
+401637	Okay, now do not move, understand?
+401638	Last chance, stop the vehicle, now!
+401639	Shit, this hurts. How bad is it? No wait, don't tell me. I don't wanna know. Fuck.
+401640	Hey, how about you and I go down to the station and we can talk this through...
+401641	Hey, I thought I told you to– you know what? That's it, I'm taking you in.
+401642	Oh shit, multiple bodies! I repeat, we got multiple bodies here, dispatch.
+401643	Suspect confirmed. Requesting additional units.
+401644	Put the weapon down.
+401645	I think I hit her!
+401646	Stop, right now.
+401647	Look, you do you, but I'm not interested in dealing with it.
+401648	Oh shit, we got a body here.
+401649	Hey, just move along, alright?
+401650	476, we need some air support down here ASAP!
+401651	I can't! I fucking can't!
+401652	Hey, what's up, you down to chat for a sec?
+401653	You again? Okay, we need to have a conversation...
+401654	Alright, just stay where you are, no sudden movements.
+401655	Shit's about to get crazy, I can feel it.
+401656	Just relax already, save it for your lawyer.
+# --- nhom 0x8dcb68b505a75cf4 ---
+401657	Destroy the ~o~ambulance~s~
+# --- nhom 0x1dff97d6c4efc85f ---
+401658	Hole 14 - Shell Shocked
+401659	Hole 11 - Prehistoric Pass
+401660	Hole 9 - Lizard Loop
+401661	The ball has gone out of play and been re-spotted.
+401662	Leaf Links
+401663	The challenge has ended due to leaving the challenge area.
+401664	Hole 15 - Marine Monster
+401665	Ball is Out of Bounds
+401666	Hole 3 - Triceratops Turn
+401667	Hole 6 - Stego-Slide
+401668	Hole ~1~
+401669	Strokes
+401670	Hole-In-One
+401671	Hole 16 - Cretaceous Crag
+401672	~1~m
+401673	Hole 10 - Volcano Valley
+401674	Hole 5 - Bronto Buster
+401675	All holes have been completed.
+401676	Tee
+401677	Dino Golf
+401678	Hole 4 - Scaly Slalom
+401679	Hole 17 - Diplodocus Drive
+401680	The ball has entered an inaccessible area and has been re-spotted.
+401681	Hole 18 - Great Glacier
+401682	~1~ - Hole ~2~
+401683	Hole 7 - Magma Madness
+401684	Hole 8 - Savage Slope
+401685	Challenge Aborted
+401686	~1~ yds
+401687	Hole 2 - Carnivore Corner
+401688	Ball is in Water
+401689	Mount Hailes
+401690	Hole 13 - Primal Peaks
+401691	Hole 1 - Big Boned
+401692	Hole 12 - Raptor Ridge
+# --- nhom 0x0b5df07b9a1412ad ---
+401693	Don't Have to Pay Me...
+401694	You're a 10?
+401695	Dumb Question...
+401696	Don't Be Like You...
+401697	Different Scale...
+401698	Running Someone Over Counts?
+401699	Aim Lower

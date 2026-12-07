@@ -1,0 +1,255 @@
+# GTA6 VIET HOA | phan story_p0570 | 251 dong | id 180748-180998
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 251 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0570_ban_dich.tsv
+# --- nhom 0x9b2c1e599404f44c ---
+180748	~sl:0:2.97~Yeah, I've done everything I can but get in that building.~sl:0.62~You know who's running this thing...
+180749	That's okay. I appreciate you letting me know.
+180750	The delivery guy? What delivery guy?
+180751	Jason, you at the reception desk? I'm not getting anything.
+180752	You done a headcount?
+180753	Over there, away from the building.
+180754	~sl:0:2.1~Sure, of course. But honestly?~sl:0.2~I think the delivery guy here hit the alarm.
+180755	Great, thank you so much. Thank you. Bye.
+180756	Oh, hey, do what you gotta do.
+180757	Oh, I'm just the IT guy, sorry.
+180758	~sl:0:1.19~They're heading out of the building.~sl:0.2~I think they called the fire department.
+180759	~sl:0:2.45~Try and go up to the main office on the second floor.~sl:0.25:2.36~That computer's probably on a different network to the others.~sl:0~It might not have access to the database.
+180760	Upstairs, second floor. Check the main office, use one up there.
+180761	You called it. Saw me and kicked me out.
+180762	Computer's broke. It was working.
+180763	~sl:0:2.34~Right, sure, okay. Uh...~sl:0.49:2.51~There'll be computers on the second floor, main office.~sl:0.08~Get access to one of those, you should be good.
+180764	~sl:0:2.6~Shit, it might be on a whole separate network.~sl:0.19:2.01~Buy yourself some time and get everyone out of the building.~sl:0~Use a computer in the main office, second floor.
+180765	If I were you, I'd just try the manager's office.
+180766	I'm not gonna be able to use this thing. All the computers are down.
+180767	Yeah, sure, I got you.
+180768	Count me down. Do you want me to just find a computer?
+180769	Rescue Unit, exit the building and evacuate the area immediately!
+180770	~sl:0:1.74~Andrea, you tell me if it's a problem or not.~sl:0.06:2.36~You've been working on this wine authenticator plan.~sl:0.02~You know better than I do.
+180771	You gonna let me in?
+180772	Hmm. Do you mind me checking?
+180773	What delivery guy?
+180774	You guys busy?
+180775	So what do we do?
+180776	~sl:0:3.5~Uh-huh, okay... you wanna change out the files?~sl:0.44~The office is not so close.
+180777	Sure. Come with me, sir.
+180778	~sl:0:1.49~Lady behind the reception's gone.~sl:0.35~You said I just gotta plug this thing in?
+180779	~sl:0:1.43~The building's not safe to enter.~sl:0.02~Nobody's getting in until we say so.
+180780	Oh, okay. Yeah, thanks.
+180781	I just got this order.
+180782	Amen...
+180783	~sl:0:2.05~Hey, Andrea? This thing's not working.~sl:0.32~Tried it out on the front desk computer.
+180784	Is this for real? Shit...
+180785	I see someone!
+180786	Saw what? Go on, I'm right behind you.
+180787	~sl:0:3.65~ Or, shit... bust in there and create a hostage situation.~sl:0.49~ Should come naturally to you.
+180788	~sl:0:2.28~Listen up, everybody! Dispatch is letting us know~sl:0.04:2.41~that a potentially armed suspect is in the area!~sl:0.29~We'll wait for the police to arrive. Out!
+180789	Fine, you made your choice.
+180790	I saw you!
+180791	Lucia can handle herself.
+180792	Hey, I gotta let you in over here.
+180793	You, move it, let's go.
+180794	Hello? Sir? Hm.
+180795	~sl:0:2.5~What? Okay, just...~sl:0.49~Find a way to set off the fire alarm and get them all out of there.
+180796	Manager's office. There's a computer in there.
+180797	I think someone's been left behind!
+180798	I'm sorry, sir, I can't help you. Now's just not a good time.
+180799	~sl:0:2.52~Okay. Security shouldn't give you any trouble.~sl:0:1.8~You got an order, you need the code.~sl:0.05~Find a computer and slot the rubber johnny in. It'll do all the work.
+180800	Buddy, I'm not your friend. Go make your delivery and be gone.
+180801	~sl:0:3.1~They'll probably call in fire and rescue as part of protocol.~sl:0.34~You won't have much time before they show.
+180802	I'm a manager here. There a problem?
+180803	You stalling me? Fucking move!
+180804	Two in, two out?
+180805	Sorry, I'm gonna have to ask you to wait in the lobby.
+180806	There's a cute little rubber Johnnie thing in there,
+180807	Hey, they probably have a separate office, not in the shared work area.
+180808	Lu, I should go check in with Andrea for a minute. Catch up after?
+180809	~sl:0:2.18~Okay, great. My team are inside.~sl:0.24~They're gonna double check, just to make sure.
+180810	~sl:0:2.1~Just take a right here. You'll see it.~sl:0.22~Got a bunch of cars parked out front.
+180811	~sl:0:2.82~Move it, now! Into the break room. Go!~sl:0.56~You're all very smart people. Don't get any dumb ideas.
+180812	I'm in the building. I think I got an idea.
+180813	Have you done a headcount?
+180814	You hear what I said? Be fucking calm.
+180815	There someone I can speak to?
+180816	Think someone tripped the alarm.
+180817	Hear that? We're evacuating...
+180818	I got an order for airport data security?
+180819	You wanna head up to the second floor, ASAP.
+180820	It's not the way I would do it, but...
+180821	Shh! The more you talk, the more you can inhale noxious fumes.
+180822	~sl:0:3.21~You could start a fire outside... that should do the trick.~sl:0.41:3.1~Obviously, don't go in the same entrance they all come out of.~sl:0.17~These places go by the book on employee health and safety.
+180823	we could rewrite the files. But...
+180824	Hold on a sec. I'll let you know.
+180825	~sl:0:2.59~We're dealing with a health and safety matter right now, sir,~sl:0.04~so I'm gonna have to ask you to leave.
+180826	~sl:0:1.75~Yeah, just one quick thing.~sl:0.31~Y'know that email we were going to send to the team tomorrow?
+180827	Yeah... Stay on the line.
+180828	There's a bike somewhere downstairs...
+180829	Shit, we got a problem! Emergency evacuation!
+180830	~sl:0:2.34~Andrea, I got them out the building.~sl:0.2~I'm at the front desk computer. I don't think this thing's working.
+180831	just plug it into one of their computers.
+180832	~sl:0:2.51~The hack shouldn't take this long. It'll be done by now.~sl:0.1~You're safe to get out there.
+180833	Okay. Hopefully one of their computers gives you access.
+180834	Hey, get a move on or get lost. Don't make this an issue!
+180835	~sl:0.56~Did somebody order some lunch and forget to tell me?
+180836	We gotta get comfortable with a certain level of sloppy.
+180837	~sl:0:1.47~Yeah, we'll go two in, two out.~sl:0.23:2.3~Think we got scene safety covered. Should be easy enough.~sl:0.34~Use forcible entry where necessary. I'll notify dispatch.
+180838	What? What does that even mean? Just find a computer.
+180839	~sl:0:2.17~Gosh. No one's picking up.~sl:0.42:2.55~Sure, I won't be long.
+180840	Okay, there's no problem. Do your thing.
+180841	~sl:0:3.66~Yeah, okay, uh... it might just be an access thing.~sl:0.09:2.46~Try a computer in the main office, second floor.~sl:0.1~You need time, so get everyone out of the building.
+180842	Sure, of course.
+180843	We're clear in here, can't see anyone!
+180844	If that's what I gotta do, let's do it.
+180845	~sl:0:2.65~I'm sorry, sir, but I think you might have the wrong address.~sl:0.26~Nobody made an order here.
+180846	I repeat, all occupants are safe and accounted for.
+180847	Just wanna get the job done right.
+180848	Now get in the corner.
+180849	Back again. I thought I mixed up the order.
+180850	~sl:0:4.8~but story goes, KG did the dirty on Raul while they were on a job~sl:0:1.95~and ended up ripping him off afterwards.~sl:0.2~Fucked with his money, got him put on a watchlist.
+180851	~sl:0:1.63~Hey. I'm at the computer at the front desk.~sl:0.07~Doesn't look like this thing works.
+180852	~sl:3.73~Yeah, go on through.
+180853	Okay, I see... Gregg, Anna...
+180854	Yo. None of these computers work. It's not happening.
+180855	Oh no. Uh, sir? We have to evacuate the building now.
+180856	Oh, um... did somebody tell you to come up? You shouldn't be up here.
+180857	Yeah, no chance.
+180858	That's all you gotta do.
+180859	If you're really fuckin' worried about it,
+180860	Second floor looks clear!
+180861	Over here! Wrong gate.
+180862	I'm going back up. You're coming with me.
+180863	Front desk computer's busted. We got options?
+180864	Yeah... that doesn't sound good.
+180865	~sl:0:1.95~Uh-huh. So, instead...~sl:0.22:2.59~can you make that an hour long, in-person meeting?~sl:0.23~I think it'd really boost morale...
+180866	I can also call the authorities and have you removed.
+180867	Great, yeah. Thanks for the options.
+180868	There's also an office where an IT admin computer should be.
+180869	~sl:0:1.57~Y'know, I don't think there is one.~sl:0.3~Legally, they just gotta bring us all out here.
+180870	Oh no, if you find the receptionist perhaps? Speak to her.
+180871	I hear someone!
+180872	No exceptions. That means you too.
+180873	You wanna try avoiding the firefighters. There's an exit on the roof.
+180874	~sl:0:2.05~No, and you can't be up here.~sl:0.13~If you need to talk to somebody, they'll be at reception.
+180875	~sl:0:2.99~Rescue Unit, we need to evacuate the area now!~sl:0.16~We need police response.
+180876	Are you an idiot? Remember, you're on private property here!
+180877	 Either you come with me, or I'm calling 911.
+180878	~sl:0:1.23~Cover the exits for now.~sl:0.18~Let 'em know we're not letting anybody in yet.
+180879	Hey. I want to break into the TSS.
+180880	You know who's running this thing...
+180881	Andrea, I don't think it worked. What do you want me do?
+180882	You need directions?
+180883	Oh... oh my. Okay.
+180884	~sl:0:1.74~Really just until the firefighters get here~sl:0.07~and they give us the all clear.
+180885	And I need you to step away from the building.
+180886	Kitchen's clear!
+180887	You don't look too light on your feet.
+180888	Hurry the fuck up, let's go! All in one room.
+180889	You guys get out first.
+180890	Oh! What's going on here?
+180891	Andrea, I made my way up. I'm in one of their main offices.
+180892	That's all done.
+180893	Staying on the line?
+180894	Confirming, all occupants are safe and accounted for, except one.
+180895	If there's any computer with database access, it'll be IT admin.
+180896	It worked, but the computer's shot. I need to find another one.
+180897	Shit. C'mon.
+180898	Firefighters on their way?
+180899	~sl:0:3.18~I've tried to explain to you and now you're refusing to cooperate.~sl:0.71~Sorry, but I'm out of options.
+180900	I got nothing in here!
+180901	I think someone's in the building!
+180902	Lucia doesn't look anything like the wine expert.
+180903	I still got someone's order here.
+180904	Erm, did you guys get Deborah's message?
+180905	What's happening? You said you were almost there.
+180906	We might have someone up here!
+180907	~sl:0:1.94~I need everyone to remain calm, okay?~sl:0.06~My colleagues are inside, assessing the situation.
+180908	Yeah, easiest way in.
+180909	Exactly why I never order delivery.
+180910	Rescue Unit, evacuate the area now!
+180911	It's not working.
+180912	~sl:0:2.89~It works. It's probably just an access issue.~sl:0.05~Head up to the second floor and use a computer there.
+180913	you'd have to break into the TSS.
+180914	~sl:0:3.44~I need everybody to step away from the computers.~sl:0.13:2.88~Leave your desks, leave your belongings.~sl:0.15~Let's head directly to the meeting point.
+180915	Oh. Um. What's the name?
+180916	Wow. Really helpful, thank you.
+180917	You can't still be outside. What are you even doing?
+180918	Probably not. Pretty sure it's a false alarm.
+180919	You need to get out of there.
+180920	~sl:0:2.19~Okay, great. My team are inside.~sl:0.22~They're gonna double check, just to make sure.
+180921	Yeah... thanks.
+180922	Did you find either the IT admin or manager's computer?
+180923	~sl:0:2.78~Well, you swapped the data and that's all we needed.~sl:0.3~You don't need to stick around.
+180924	I wanna see everybody together, all in one room.
+180925	Thank you, and Lisa's right here. Four, five, six.
+180926	Find the IT admin office. Use the one in there.
+180927	I think someone called. Hopefully they'll get here soon.
+180928	What you workin' on?~n~~m~This dumb plan to get them into the vault.
+180929	Okay, we're all clear here!
+180930	There is sloppy, and there is sloppy.~n~~m~It's not a problem.
+180931	~sl:0:2.12~Hey, I'm in the main office.~sl:0.46~This thing's still not working. What am I doing wrong?
+180932	Okay, alright...
+180933	~sl:0:2.88~FYI, having a look at some floor plans now.~sl:0.04:1.73~You'll be able to access their database~sl:0.04~on one of the computers on the second floor.
+180934	Just got out, gotta get moving. Too many cops around.
+180935	Okay, hang back, we gotta wait for the cops.
+180936	Please leave, sir.
+180937	You order something for lunch?
+180938	A Hotbox delivery driver may be inside the building.
+180939	~sl:0:2.55~It's not the way I would do it, but...~sl:0.26~I don't think it'll screw the whole job. Lucia can handle herself.
+180940	~sl:0:1.52~Now I know what to do next time.~sl:0.17~No name, not my problem. As if my time isn't valuable...
+180941	Sir, I need you to come with me and leave the building!
+180942	~sl:0:3.55~Listen, you don't have much time to get to the IT admin computer.~sl:0.09~If you still wanna do this?
+180943	Hey, I got a delivery.
+180944	that'll swap out the fingerprints for Lucia's.~n~~m~Oh.
+180945	Andrea, I'm in their main office.
+180946	Don't fucking move till I say so.
+180947	Food?
+180948	~sl:0:2.52~All of them? Jason, all of them?~sl:0.52~Right, whatever. Then there's nothing we can do. Get out of there.
+180949	Hey, hey, I just panicked and froze.
+180950	You called it. They spotted me. Had to get out.
+180951	Sorry, I panicked.
+180952	Okay, nobody's here!
+180953	Don't get in my way, don't fuck around.
+180954	You order some lunch over and forget to tell me?
+180955	Leave the building, sir. You cannot be in here. Get to the exit now.
+180956	Confirming, all occupants are safe and accounted for.
+180957	If anyone's here, please make your way to me!
+180958	You got an update for me?
+180959	~sl:0:1.56~Head to the second floor.~sl:0.12~There'll be a computer there you can gain access with.
+180960	No, I think I got it.
+180961	Sure, I got some time.
+180962	~sl:0:2.83~Uh... okay, yeah. One of the computers up there should work too.~sl:0.11~Try using one. Should all be on the same network.
+180963	There's someone in here!
+180964	You all they got for security around here?
+180965	This way, she clears through airport security
+180966	I've found the alarm!
+180967	~sl:0:4.17~Jason, y'know what? It's probably not even worth the trouble.~sl:0.27~I'll let Raul know. I gotta go.
+180968	~sl:0:1.33~Listen, next time you're here,~sl:0.03~you pass the gate like everybody else. You understand?
+180969	~sl:0.38~What?
+180970	Okay, let's go, let's go.
+180971	Is there anybody in the building?
+180972	Still running.
+180973	You do or say anything I don't like, we're gonna have a problem.
+180974	Sure, I guess.
+180975	I'll reroute any food deliveries they got comin' to you.
+180976	Alright, take this,
+180977	Jason, what's going on with you?
+180978	It's looking clear!
+180979	~sl:0:2.04~Shit, you better deal with that.~sl:0.2:2.09~I say we don't bother with the TSS building.~sl:0.24~I'll let Raul know. I gotta go.
+180980	You out of the building yet?
+180981	~sl:0:2.9~Are you just waiting for someone to collect, or...~sl:0.1~can I help you at all?
+180982	There's someone here!
+180983	What's the matter with you?
+180984	Confirmed, we've arrived at the scene.
+180985	Is there anyone else here?
+180986	~sl:0:3.18~Sir, again, I will have to get the police involved~sl:0.03~and have you escorted out. Final warning.
+180987	Need a hand?
+180988	Good work. I'll leave you to it.
+180989	Hello, can I help you?
+180990	Sir, please kindly leave the premises.
+180991	Passed the gate. About to enter the building.
+180992	Jason, are you inside the building or still at the security gate?
+180993	I got an order here.
+180994	~sl:0:1.51~Oh my God! What's that?
+180995	The Hotbox guy. I saw him pull it.
+180996	~sl:0:2.69~Sir, there's nobody here who ordered anything.~sl:0.08~Are you sure you have the right address?
+180997	You gotta use this gate.
+180998	I'm a manager here, is there an issue?

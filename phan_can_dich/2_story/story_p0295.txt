@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan story_p0295 | 350 dong | id 95843-96193
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0295_ban_dich.tsv
+# --- nhom 0x19187b70fd644259 ---
+95843	~sl:1.22:1.56~Spooked 'em so bad...~sl:0.12:3.58~Now they're consolidating in the biggest vault in Vice City,~sl:0.08~right beneath our feet.
+95844	One hundred and five? Shit.
+95845	Coño... leave him alone.
+95846	There they are. In those chairs, over there.
+95847	Wait your turn.
+95848	You have a good day.
+95849	What more you see?
+95850	What you doing? Play it cool, man.
+95851	Uh... yeah. Thanks.
+95852	You want the vault?
+95853	More like "extraction."
+95854	~sl:0:2.28~We're working on a full override.~sl:0.48:1~Trust me,~sl:0.18~you don't want these guys having a home movie of you.~tone~ [laughs] ~tone~
+95855	Where you going? Second floor, c'mon.
+95856	~t~In Spanish: Hey. Don't touch the doors.
+95857	Don't wander off.
+95858	~t~~sl:0:1.61~In Spanish: I'm tellin' you.~sl:0~Best decision I ever made.
+95859	Hello? You're all up in my personal space.
+95860	~sl:0:3.4~But you know, cracking the vault downstairs gonna take some time,~sl:0.03~so you gotta keep a handle on things.
+95861	No, no, I'm good. Thanks.
+95862	~sl:0:4.62~Thanks, girl. Okay, so... I'd like to take out a personal loan?~sl:0.11~Tryin' to get my ass all did up.
+95863	Big place like this, those drawers gotta be stacked.
+95864	And we're gonna take it all.
+95865	You don't see nothing special about the elevators?
+95866	Great, now they got their eye on you.
+95867	Sure, yes, sir. Thank you, sir, no problem.
+95868	Wake up. What you see?
+95869	Uh, thank you.
+95870	Nice tats, bro.
+95871	Looks closed.
+95872	Hey, chill out, dude.
+95873	They okay?
+95874	Don't fuck with the doors.
+95875	~t~In Spanish: No, bro, no English.
+95876	Just making a deposit into my checking. 9k.
+95877	~sl:0:1.83~Ma'am, this is a bank, okay?~sl:0.23~I don't know what you're doing, but do it quick and go.
+95878	Okay, what else?
+95879	Excuse me, ma'am. Can I help you?
+95880	Yo, Lu? Let's stick together.
+95881	Hey, stop climbing. We're down here.
+95882	Line of tellers.
+95883	~sl:0:2.59~Take a seat... act natural.~sl:0.79~Pick up a magazine.
+95884	~sl:0:1.37~Oh good, you're back.~sl:0.19~May we continue? Go on, what you see?
+95885	A loan for a BBL ain't nothin'.
+95886	Hey? Let's go.
+95887	There they are, in those chairs.
+95888	Amount?
+95889	Whoa... you're very bad at this.
+95890	Eh, I'm gonna do some people watching.
+95891	Over there. That guy looks heavy.
+95892	Nah, I'm all good.
+95893	Nah, I'm just thinking about something.
+95894	It's a big place.
+95895	~sl:0:2.59~When we come out, we'll go one way, she'll go another.~sl:0.06~You just do what you gotta do, and get her back to the lock up.
+95896	You know, I'm okay for now.
+95897	Great bank.
+95898	~sl:0:2.95~Aren't we all? If you take a seat over there,~sl:0.17~one of our lenders will be right over to assist you.
+95899	Hey, how you doing? You alright?
+95900	~sl:0:2.45~She's not at one of their downtown properties.~sl:0~They've got her locked up in her house, under "observation."
+95901	That's intense.
+95902	Alright, you're done here.
+95903	You good, now?
+95904	Those guards were fuckin' uptight.
+95905	Good. Can I help?
+95906	Jay, this spot. Over here.
+95907	We're down here, second floor. Where you going?
+95908	C'mon, one of these is not like the others.
+95909	No, I'm okay.
+95910	How's time out, Jay? Feel like being grounded?
+95911	Big bank.
+95912	~t~In Spanish: You're back. Fantastic. Okay, what you see?
+95913	~t~In Spanish: Exactly. There are more of them fuckers in the wings, too.
+95914	Ricky. I'm going down. Keep an eye on things, huh?
+95915	Hi there, can I help?
+95916	Check it. That goon over there.
+95917	How'd you come in here? Look around.
+95918	Uh, could I help you, ma'am?
+95919	~sl:0:3.12~What? Mmm...~sl:1.52:1.7~Okay, jeez.
+95920	I need five money orders. Four for five hundred, and one for seven hundred.
+95921	Right here, c'mon.
+95922	How's timeout, Lu?
+95923	No, all good. Thanks.
+95924	Hey, if you need anything, feel free to ask at the front desk.
+95925	Sir. This is a bank, okay? Complete your business here and go.
+95926	What, you need me to point it out for you? C'mon.
+95927	Thank you. I mean- can I help you?
+95928	~sl:0:4.8~Okay, fun's over. Look up. Second floor balcony.~sl:0.59~Come here, we got a meeting.
+95929	Definitely kidnappers.
+95930	No, ma'am. Usual business hours.
+95931	Why? I look like I need help?
+# --- nhom 0x0d7c2d79ac62f8d4 ---
+95932	I got you, malparío, I got you.
+95933	C'mon... hurry up.
+95934	Shots comin' from the target vessel!
+95935	Zero-in, they're up!
+95936	~tone~ [laughs] ~tone~That's how it's done, baby! Expect resistance, prepare for the worst.
+95937	Was that one shot?
+95938	Fuck is taking so long? Just get it on!
+95939	~sl:0.74~~tone~ [sniffs] ~tone~Gonna be carryin' all night...
+95940	We gotta take her down!
+95941	On the support boat!
+95942	We made a great team down there. You and the Marauder have chemistry like that?
+95943	Very fuckin' sat, dude.
+95944	Side of the column.
+95945	I owe you one, bud.
+95946	No! You fucker...
+95947	We're taking fire!
+95948	Nah, man, you're in the big boy leagues tonight.
+95949	Gun up, they see us!
+95950	Fuck! Heelo's taking fire!
+95951	On your rightside.
+95952	Sight in and send it!
+95953	Got shots from the smaller boat!
+95954	Vinny, round complete. On our way to you, time now. Over.
+95955	Need that charge on the north face, come on.
+95956	Kevin! Come here, and focus.
+95957	This is us.
+95958	Copy. Boys are acin' it.
+95959	On the stairs!
+95960	Move your ass. Wanna get out of here before more show up....
+95961	You savin' bullets, Marauder?
+95962	You're wide!
+95963	Let's go! This should be a cakewalk now.
+95964	Below the bridge! In the hull!
+95965	There's one... leftside.
+95966	Then we go down in a fuckin' savage blaze of glory, man!
+95967	Can't outsmart you, Roc.
+95968	Yeah, great... listen, I'm getting worried about time here. Just slap the demo on the side and keep humpin', you copy?
+95969	Wow... And you thought we were gonna crumble?
+95970	Yeah, bro's dead.
+95971	No... So close...
+95972	Okay... We're clear. Go finish up, L.
+95973	No goin' back now, L. Let's go.
+95974	On the main vessel!
+95975	Contact!
+95976	Get up there and plant the second one.
+95977	Look down.
+95978	~t~In Spanish: Stay still, you piece of shit!
+95979	Brought plenty of C-4, man. Get after it.
+95980	You want in on this?~n~~m~Maybe after.
+95981	Go, go, open fire!
+95982	Get down, boy! Down!
+95983	I dunno, Roc. I think you might've earned a steak after this.
+95984	Just shoot it, man! Take it down!
+95985	L! Hit the deck!
+95986	Nah, man. You're in the big boy leagues tonight.
+95987	Get eyes on and engage!
+95988	C'mon, rapido! You still have one more!
+95989	One right!
+95990	You done, boy? Last one?
+95991	Stay together. Only takes one fucker to get a bead on you guys.
+95992	Nah, y'all need to chill with that.
+95993	~sl:1.45~You okay, boy?
+95994	~sl:0:1~One second.
+95995	You on the right side of the pier?
+95996	That means Jason locates the product with Rocco, rigs it to bip.
+95997	Go go, follow Rocco! Stay tight on him, bro, a lot of 'em are still up.
+95998	Wow, photo finish.
+95999	At the top of the stairs!
+96000	Upstairs.
+96001	All clear. We got 'em.
+96002	There's one comin' around the corner.
+96003	Bravo, you up? West bridge is live. Alpha now heading east. Over.
+96004	We gotta set these charges!
+96005	Compromised! They're scrambling!
+96006	On top of the bridge!
+96007	Love it. Keep it pushin', you two.
+96008	~t~In Spanish: Ay, ay, the dog is over here!
+96009	Hey. We're not settin' 'em underwater.
+96010	He's upstairs.
+96011	There's nothin left, bro, let's bounce!
+96012	Fuck yeah, that was hot!
+96013	Can't get in there anyway.
+96014	We get clear, and we head to the drop.
+96015	Copy that. Regroup on the bridge.
+96016	Felt something around here...
+96017	Hold....
+96018	Good hit.
+96019	You think they're fuckin' deaf?
+96020	~sl:0.92:2.16~~tone~ [sniffs] ~tone~I hope you gals whipped out the sports bras.~sl:0.47~You're in the big boy leagues tonight.
+96021	On the pier. These're goin' above the waterline.
+96022	She buggin' out?
+96023	Same thing. Here if you need me.
+96024	I'll get us to a safe range. It's time to watch fireworks.
+96025	Then team Bravo infiltrates the cargo ship, sabotages the enemy shipment.
+96026	Tell me when you're up there.
+96027	~sl:0.81~ In Spanish: Motherfucker!
+96028	How 'bout you?
+96029	I just feel like no one is thinking about this shit, man!
+96030	Kev. That one's set.
+96031	Rocco, go! Hide!
+96032	You kiddin' me right now...
+96033	Got ya. Arming it now.
+96034	Come on! Alpha's waitin' for us!
+96035	They're Coast Guard. Stay low.
+96036	~t~In Italian: Enough! Fuck!
+96037	That's it! Get in the fuckin van!
+96038	Hey, don't lose visual!
+96039	Up the stairs!
+96040	Heard, heard, heard. Vinny, you gotta hit Bravo.
+96041	Slow down there, big tits.
+96042	Dude, don't let them kill him!
+96043	C'mon. We got it.
+96044	Clear those guys on the bridge!
+96045	We wake up, we go to work, we proceed to continuously, fuckin', send it!
+96046	You really are all business, huh?
+96047	And Alpha team exfils in the trucks. Product ships out.
+96048	They saw us. Way to fuckin' go, L.
+96049	Where should I put the bomb?
+96050	~t~In Spanish: They're here for the cocaine.
+96051	One on the big ship.
+96052	~t~In Spanish: You are dead, dickface!
+96053	Rocco's on his own back there!
+96054	But if anything goes wrong, you all die.
+96055	Rocco! They found him!
+96056	Let's go, Roc. Find it.
+96057	Go get the next one, Roc!
+96058	Alright, get him working again.
+96059	See the crew... they all got carbines. These ain't no husky drivers, they're cartel.
+96060	Last one's armed!
+96061	Coast Guard's gonna see us. You tryin' to sabotage this op, L?
+96062	Think he's got something!
+96063	~t~In Spanish: Fuckers, shoot, come on!
+96064	Whale the fuck up, bro, what the fuck?
+96065	Bravo, you up? Bridge demo is almost live.
+96066	You're a lucky girl, L. I'd carry you all night long.
+96067	Hey, pst. Shut up, shut-
+96068	Above your position.
+96069	Split 'em open, let's go!
+96070	First one's capped in. Moving off.
+96071	Get down, you're ass-naked!
+96072	C'mon. He's waiting on us.
+96073	Who sent you here, man? They must want you dead!
+96074	Vinny. Slow down, take a breath.
+96075	Pull it up next to the bridge.
+96076	Copy that. Comin' in.
+96077	All you, man! Hit that button!
+96078	Go get 'em, he needs help!
+96079	You got something?
+96080	That a boy, Rocco.
+96081	Keep going round that pier until you find it.
+96082	Okay, boy, it's time to get to work.
+96083	Adjust for windage!
+96084	This shit even on?
+96085	No! Rocco!
+96087	Think this is it, Kev.
+96088	Clear it out or we're all fuckin' toast!
+96089	Shut up, Kevin, we don't have time for this shit, right now.
+96090	Re-board right fuckin' now!
+96091	Woo! Locked and loaded, baby!
+96092	No, seriously. If we got caught, then-
+96093	Just runnin' the clock over there? Get those charges on.
+96094	There! He's boarding!
+96095	On the bridge, L. Now.
+96096	Hey, I found it. Priming the first set of charges now.
+96097	~t~In Spanish: Let's go, let's go, let's go. Don't let him breathe!
+96098	Man, this is not how I wanted to start this shit!
+96099	Well... There he is.
+96100	We're good... Just stay down...
+96101	You're gonna blow right past it.
+96102	Get out and tap in.
+96103	~sl:0:3.73~Listen up, Alpha. Our first objective is to take out the bridges~sl:0.09:2.84~and cut off police interference. West bridge gets the demo,~sl:0.02~so we'll cross that one first.
+96104	You hear me? Start climbing.
+96105	You guys ready? How's your mental?~n~~m~Mental's good.
+96106	I gotta arm it!
+96107	Alpha, van is secure. RP on the bridge.
+96108	They're on Rocco!
+96109	Fuck is happening over there?
+96110	Good boy. Find it, Roc.
+96111	Oh, we're up, Alpha. Way up. Approaching target vessel now.
+96112	~sl:0:2.45~Well, this is different. We're robbing the Coast Guard.~sl:0.14~They're basically your fuckin' cousins, dumbass.
+96113	The hell are you waiting for?
+96114	Rocco! Shit, they're gonna put him down!
+96115	~sl:0:3.28~Ah. Run the charge over the beam.~sl:0.02:2.1~Magnet'll buzz when it picks up the rebar.~sl:0:1.35~That's the G spot, baby.~sl:0.45~Then, you just lock and load.
+96116	Stay tight on him, bro. It's hot down there.
+96117	Cool it off down there!
+96118	There, there! Go!
+96119	Top right! On the containers!
+96120	We're getting hit!
+96121	'Search', Rocco. Find it.
+96122	Make it quick!
+96123	We're clear. Blow it.
+96124	You on the site?
+96125	Too late, hackles up.
+96126	~t~In Spanish: Blow them up!
+96127	Hmm... It's buzzing...
+96128	Hit it now!
+96129	Sit tight, Marauder, I'm comin' in.
+96130	What are you doing, man? Not them! Check your fire!
+96131	I'm doing it.
+96132	Lemme know when it's planted.
+96133	They're comin' from the right!
+96134	Gigi was right... it's a ship-to-ship transfer. They're off-loading product to that other vessel.
+96135	Oh, is that what it was?
+96136	You got it, boss...
+96137	Ugh... I don't feel it.
+96138	Hoo-yah, you fuckin' legends!
+96139	Disembark.
+96140	Oh boy... You seeing this?
+96141	Boom! They draw out the Coast Guard, then they fly to the base,
+96142	He went the other way!
+96143	We don't go in 'til we have the advantage.
+96144	Where we goin', boss?
+96145	Shit doesn't work...
+96146	One below you.
+96147	We just dog-walked those magpies at Mile Zero!
+96148	Save it for the raid, alright?
+96149	Uh... Copy that.
+96150	Piece of shit fuckin' mutt.
+96151	We're up, mamacita. Let's go plant the demos.
+96152	Stairs! on your left!
+96153	Chill, I'm coming!
+96154	~t~In Italian: Now, if you like,
+96155	Kev. Got another hit.
+96156	Sorry, man, I'm working on it!
+96157	One above.
+96158	Stand down! Noncombatants!
+96159	Check the small boat!
+96160	What's the latest? That one good to go?
+96161	Yup, they're all set...
+96162	Atta boy, Roc.
+96163	With non-lethal ammo. Trust me. That's not how it's goin' down tonight.
+96164	Boom. All my gifts are wrapped, baby.
+96165	I don't know! I don't know what's wrong.
+96166	Ey! Fuck you, gringo!
+96167	Compromised. Told you we were too close!
+96168	One low.
+96169	~sl:0:3.33~Hoo, I'm so locked in right now, bro, we got this shit.~sl:0.05:1.96~Sight in and get their numbers down, okay?~sl:0~We gotta even the fuck out of this slant.
+96170	Ah, L. You're cut. I'll do it myself. You and Ms. DEI can go scissor in the van.
+96171	Yeah, well. I'm sure they'll get a refund.
+96172	Hold the demo, we gotta fix this!
+96173	Okay, my dream team! Today is the big day, eh?
+96174	Go ahead, bud.
+96175	~tone~ [whistles] ~tone~C'mon, Roc.
+96176	So, you ready for this?
+96177	I'm on it, I'm on it!
+96178	Just slap it on there, man.
+96179	Oh, look. He's prepping.
+96180	Near those containers!
+96181	Has anyone thought about what this is gonna do to the brand?
+96182	Out. I got it from here.
+96183	Copy. Now, climb up. Next site's right above the first one.
+96184	provide support for Alpha, rig the coke, and then-
+96185	Took his head off!
+96186	You need to be on that pier, like, yesterday.
+96187	~t~In Spanish: There's someone on the ship!
+96188	Eyes up.
+96189	You just left him by himself?
+96190	Bring it down!
+96191	L! We're movin' out!
+96192	Left! On the stairs!
+96193	~tone~ [laughs] ~tone~Yes! Fuck you, Olaf!

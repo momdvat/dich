@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan final_p0403 | 350 dong | id 336155-336504
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0403_ban_dich.tsv
+# --- nhom 0x78e15e94a3da6455 ---
+336155	Vintage Stripe
+336156	Solid Matte
+336157	Tuner Exhaust
+336158	Custom Gold
+336159	Peaked Skirts
+336160	Gutsprung
+336161	Te-Ast Decal Frenzy 3
+336162	Metal Framed Seats
+336163	Down in the Fairway
+336164	Maibatsu Wrap
+336165	TORQ Wheels
+336166	Edgeline Split Fives
+336167	Race Black and Chrome
+336168	Red LEDs
+336169	Contender Mono 1
+336170	Sizing: 21
+336171	Racer Lines 2
+336172	Time Machine Green Inverted
+336173	Modernist
+336174	Psychedelia
+336175	Camo Graffiti
+336176	Cross-Dyed Snow Leopard
+336177	Sirius
+336178	Kusari Rally Racer
+336179	Western Flagship 2
+336180	Güffy Pro Racer 2
+336181	Mamba Stripes
+336182	Street Splitter
+336183	Tall Triple Butterfly Blower
+336184	Battle Scared
+336185	Inset Turbofan
+336186	Segmented 2
+336187	Speed Flames 1
+336188	Racing Line
+336189	Serpentine
+336190	Verus Flagship 1
+336191	Tribal Bronze
+336192	Citrus Ganado
+336193	Curves 1
+336194	Concave Classic Donk Rims
+336195	Void Deluxe 2
+336196	Zig Zag Outline
+336197	Pointed Rear Mudguard
+336198	Karin Rally Racer 1
+336199	Titani Italiani Long
+336200	Small Swivel Spotlights X6
+336201	Davis Straight Wire Rims
+336202	Slanted Pipes
+336203	Street 3 Spoke With Accents
+336204	Asterope Sports Racer
+336205	Top Fill 1
+336206	Star-Spangled
+336207	Retro Wing
+336208	Jagged
+336209	Atomic Lowrider Tires
+336210	Laced Up Straight Wire Tri-Wing
+336211	Sports Side Stripe
+336212	Abstract Shift
+336213	Classic Two Tone Lower 1
+336214	Mud
+336215	Meat Grinder
+336216	Long Silencer
+336217	Mud Hole Filler
+336218	Small Spoiler
+336219	Sizing: 8
+336220	Declasse High Voltage 3
+336221	Forgbilt
+336222	Sunset Fade
+336223	Small Skirts
+336224	Includes mounts for up to four spotlights and a medium lightbar.
+336225	Red Chepalle
+336226	Purple Flames
+336227	Getaway Grouse
+336228	Classic Flames
+336229	Flashback
+336230	Spikes Red Inverted
+336231	Gellhorn Raceway Edition 1
+336232	Forgbilt Master Rims
+336233	Retro Uni Spoke With Fabric Horn Pad
+336234	Cutout Muscle Rims
+336235	Race Forks
+336236	Torq Wheels Pro Racer 1
+336237	Classic Muscle 4 Spoke
+336238	Standard Off-Road Bumper
+336239	Metropolis
+336240	Spangled
+336241	Helles Sponsored 1
+336242	1985 Edition 1
+336243	Klutz Off-Road Sand Tires
+336244	Whitewolf
+336245	Eight Cut Muscle Rims
+336246	Party Girl Penumbra
+336247	Bolted Cutout Uni Spoke Wheel
+336248	Basic Plate Mount
+336249	Albany 80~case_lower~s~case_end~ Rims
+336250	CPR Anime Super-Racer 2
+336251	Retro Street Seats
+336252	Chequered
+336253	Stubby Front Mudguard
+336254	Ziggy Lines Orange 1
+336255	Stormfinder 1
+336256	Sakiyama Megamasters
+336257	Retro Pale Yellow
+336258	Darkling Dominator
+336259	Snow Leopard Print
+336260	24K Gold
+336261	Lowered Suspension Kit
+336262	Roof
+336263	Speed Spikes White Inverted
+336264	Foglights X4
+336265	Sizing: 13
+336266	60~case_lower~s~case_end~ Hot Rod Headlights
+336267	Serpent Crawler 3
+336268	AR
+336269	Carnival 1
+336270	Myas Auto Styling
+336271	Pinned Catches
+336272	Interstate
+336273	Split Straight Classic Fives
+336274	Dash Lines 2
+336275	Tormentor Street Blazer
+336276	BJ (Bobbie Johansen) Wheels & Tires
+336277	Center Headlight
+336278	Restore Exhaust
+336279	Donk Fill 2
+336280	Raptorade Rage 1
+336281	1985 Edition 3
+336282	Grand Heifer 2
+336283	Tall Snorkel
+336284	Off-Road Handlebars
+336285	Jackal Racer
+336286	Side Stripe 1
+336287	Racing Build - Standard
+336288	Chavos XS Race Track
+336289	Pro-Racer 4
+336290	Large Plain Dry Carbon
+336291	Padded Chopper Sissy Bar
+336292	Six Gun Muscle Rims
+336293	NVSpeed Off-Road Paddle Tires
+336294	Retro Rims
+336295	10% Black Tint
+336296	Infidus
+336297	Dazzle Print Cloth
+336298	Razor Finish 2
+336299	Teal Moire FX
+336300	AmRims Wheels
+336301	Sprung Aerial
+336302	Street 3 Spoke With Alternate Cutouts
+336303	Dirty Champagne
+336304	Street Exhaust
+336305	Sport Stadium Exhaust
+336306	V Stripe 3
+336307	Atomic Drag Tires
+336308	Tagged Bike
+336309	Artist D*Face 'Race Face'
+336310	Angled Long Skid Plate
+336311	Flame Lick White
+336312	Z3Ro Dark Special 2
+336313	Street Racer Stripes 2
+336314	Thicker Overriders
+336315	Flower Child Woodland
+336316	Paradisal Keys
+336317	Retro Stripes Steel Gray
+336318	Blue Flames
+336319	Flamin' Purple Inverted
+336320	Coquette Striker 1
+336321	Chicano Deluxe
+336322	Retro Top Fill Orange
+336323	Diffuser w/ Bolted Winglets
+336324	Spikes Black Outline Inverted
+336325	Modern Tall Wing
+336326	Rippa Race Track 2
+336327	Flashback 1
+336328	Medium Lightbar
+336329	Restore Engine
+336330	Race Hood
+336331	Coin Flip
+336332	Donk Fill
+336333	Cutout Muscle 3 Spoke
+336334	Classic Fives
+336335	Striped Tiger Print
+336336	Curved Multispoke Rims
+336337	Spliced Half Tone 1
+336338	Lightweight Steelie
+336339	Vipertube 2
+336340	Verus Sports 4
+336341	Grape Soda
+336342	Large Trunk Lip Spoiler
+336343	Redline VII
+336344	Alternate Camo Splinter
+336345	Vapid Eagle 3
+336346	Rugged Hot Rod Headlights
+336347	Forgbilt Long
+336348	Camo Forest Terrain
+336349	Cyberlines 3
+336350	Off-Road Flames
+336351	Fathom
+336352	Meshed Trumpet
+336353	Small Cutout Steelies
+336354	DriveShaft Gauntlet
+336355	Duck Souped Customs
+336356	Rally Scoops
+336357	Valiant Ammunition
+336358	Machina 1
+336359	Sport Muscle Rims
+336360	Custom Wing
+336361	Takio Sponsor Racer 2
+336362	Mesa Mountaineer 3
+336363	Dazzle Razzle
+336364	Zeitgeist Racer
+336365	Window Spoiler
+336366	Tap-Tap Walton
+336367	Plain Dry Carbon
+336368	Raptorade Rage
+336369	Chopper Strut Rear Mudguard
+336370	Davis Multi Crossed Wires Eight-sided Nut
+336371	Ultimate Rogue
+336372	Grease Nation Racer Inverted
+336373	Davis Full Coverage Wires Eight-sided Nut
+336374	Curved Skirt
+336375	Street Handguards
+336376	UVC Laetum Municipium
+336377	Tapered Silencer
+336378	Brush Strokes
+336379	Vapid Dominator Buggy
+336380	Sportsman 4
+336381	Vipertube Dirt Racer
+336382	Pipe Bed Cage w/ Extra Long Supports
+336383	Emerald
+336384	Chopped Rear Mudguard
+336385	Mercenary Muscle Rims
+336386	Star-Spangled 2
+336387	Whiteline III
+336388	Yellow flame
+336389	Dynamic Twist
+336390	Einstück 19
+336391	Alternate NVSpeed Off-Road Tires
+336392	Dirty Rugged Bush 2
+336393	Caribbean
+336394	Hawx Racer 2
+336395	Biker's Stripe 2
+336396	Maibatsu X Sanchez
+336397	Stockyard Edit 1
+336398	Twin Ball-Tipped Aerials
+336399	Sleekit
+336400	Emerald Zombie Bobber
+336401	Glitterbomb APOC
+336402	Half Fill Minimalist
+336403	Reynolds
+336404	Shitzu
+336405	Large Flake Glitter Flip
+336406	Lowballers Customs Plaque
+336407	Vented Front Mudguard
+336408	CPR Edition
+336409	Ink
+336410	Venturas BLVD Elegy
+336411	Shufflers Racer 1
+336412	Designer Stripes
+336413	Checkered Suede
+336414	Scythe Flames 2
+336415	Rider Flames
+336416	Edgeline
+336417	Drilled Off-Road 3 Spoke
+336418	Classic Donk Rims
+336419	Off-Road Uni Spoke Wheel
+336420	Claw-Marked 1
+336421	Retro Rays Purple Inverted
+336422	Nagasaki Moto-Racer 1
+336423	Jagged 1
+336424	X2 Foglights & Medium Lightbar Combo
+336425	Triple Split Spoke Rims
+336426	Custom Skirts
+336427	Phoenix Flames Inverted
+336428	Inset 10~case_lower~s~case_end~ Sport Rims
+336429	Aphid Panel 2
+336430	Custom Handguards
+336431	Street Deco 3
+336432	Tornadik Rally Racer
+336433	DriveShaft Banshee
+336434	Nocturnal
+336435	Fudge
+336436	Two Tone Overline Black
+336437	Frag 1
+336438	Stolen Valor 300-H
+336439	Twin Chopper Exhausts
+336440	Güffy Graff Racer 1
+336441	BINJA Race Track Pro
+336442	Double Rear Bash Bars
+336443	Sessanta Nove Classic
+336444	Custom Exhaust
+336445	Classic Flames 2
+336446	Double Roof Scoop
+336447	Two Stage Flat Spoiler
+336448	Mud Crasher Rancher
+# --- nhom 0x867d497c6273ee8b ---
+336449	In Spanish: Shoot 'em, teach 'em a lesson.
+336450	I will eat your fucking corpse.
+336451	Get me that bitch.
+336452	In Spanish: This motherfucker is never where he's supposed to be.
+336453	In Spanish: You can't handle a Seven by yourself!
+336454	In Spanish: You again, motherfucker?
+336455	In Spanish: The Beast will take her.
+336456	In Spanish: 'Ey! No one in or out!
+336457	Don't fuck with me, caraepija.
+336458	Check yourself, bitch.
+336459	In Spanish: Hurry, dickface.
+336460	You stick around here what you think is gonna happen?
+336461	Let 'em believe we don't care.
+336462	In Spanish: Shut up, dickface.
+336463	In Spanish: You all just decided to explore the hood today, huh?
+336464	You know how it goes. Hand over what you got.
+336465	Oh, good idea. So many holes to stick it in.
+336466	We're running out of patience.
+336467	In Spanish: Shit! They killed the dog, dude.
+336468	Agh... Fuck me.
+336469	In Spanish: Ay, let me breathe.
+336470	In Spanish: She's dead, just hasn't realized yet.
+336471	In Spanish: Fucking move! Motherfucker.
+336472	Is she mute? I wanna hear her.
+336473	I like what you done with him. Not letting him speak and shit.
+336474	In Spanish: For the hood.
+336475	You okay, baby?
+336476	It's okay, girl. You gotta do what you gotta do for that green card. You'll find your true love later.
+336477	La Siete will find you anywhere!
+336478	Are you undercover or some shit?
+336479	In Spanish: What, another iguana?
+336480	Yeah, 'cause a gun's gonna help you when my whole fucking clica is gangbanging you. Okay!
+336481	In Spanish: This is for the fallen homies.
+336482	So it's die then?
+336483	Sit this one out, bitch!
+336484	In Spanish: You're not hood, dickface!
+336485	Who? Me?
+336486	Uh-uh. Not now, not ever.
+336487	They for real? Nah, nah, nah...
+336488	In Spanish: Don't mess with the Seven.
+336489	In Spanish: Shit, leave me alone.
+336490	In Spanish: From the heart.
+336491	I can't waste more time with this.
+336492	Blood for the Seven.
+336493	In Spanish: Don't sell anything.
+336494	I said you can look at me?
+336495	Ugh, c'mon... don't be so needy.
+336496	Now I'm pissed.
+336497	What you wanna know? I can tell you. Just ask.
+336498	In Spanish: Fuck it! Make them go!
+336499	Just say you're a bitch and I let you go.
+336500	You're next.
+336501	In Spanish: Merch can't leave this place.
+336502	In Spanish: Ay, get down, motherfucker!
+336503	In Spanish: Move, dumbass. My turn.
+336504	Mingle motherfucker, mingle.

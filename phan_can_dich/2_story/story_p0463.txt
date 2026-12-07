@@ -1,0 +1,359 @@
+# GTA6 VIET HOA | phan story_p0463 | 350 dong | id 147986-148335
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0463_ban_dich.tsv
+# --- nhom 0x1306ed4d5a87cf10 ---
+147986	Who even are you? Why are you after me? I-I think I know but I just need to confirm.
+147987	Oh! Who are you?
+147988	Just... whatever!
+147989	She is losing it...
+147990	Yoohoo! Did you hear me?
+147991	Ooh, you're certainly out late! I've got my eye on you...
+147992	Oh, I can't help you right now...
+147993	I really think we're at the end of whatever this thing is... don't you agree?
+147994	What in the world?
+147995	What's new with you, hon?
+147996	I really don't need this kind of stress in my life! It ages you! Fifty years per... annoyance!
+147997	Umm... what?
+147998	How's everything with you?
+147999	You better not push me! I'm about to lose it!
+148000	Sorry, what was that?
+148001	No, no, you leave me alone! I didn't do anything!
+148002	I am getting the hell outta here! That's what I'm gonna do!
+148003	Has Brian been treating you well? You let me know if not, and I will have a talk with him!
+148004	Monster!
+148005	My favorite couple! You're not dead! Oh, I've missed seeing your little faces around here!
+148006	Oh my goodness, hey, it-it's me! Shirley! Your dear friend, remember?
+148007	My favorite little bean, how are you?
+148008	Please just leave me alone. This is so unnecessary!
+148009	What is it, dear? You like my tan?
+148010	If you don't go, I'm gonna have to call the cops, okay? So just... let's just do this the easy way...
+148011	Lucia! Lucia, hey! You wanna say hi to my little Ruggie?
+148012	I love you so much, my baby. I don't want to accidentally kill you...
+148013	You are so strange!
+148014	Ms. Arugula Ann Baker! I'm not gonna take anymore misbehavior from you today!
+148015	Oh my goodness, do you need a hand? I can find someone...
+148016	Good to see ya!
+148017	Oh, no, no, no, no, no, no, no...
+148018	Why're you calling me, hon'? I'm right here...
+148019	Okay, don't! I'm a dog mom!
+148020	Why are you over here?
+148021	What kind of business are you getting up to, Jason? So many deliveries, my goodness!
+148022	Wait, let me come with you! I-I don't know where to go!
+148023	Some people just don't know when to quit...
+148024	It's so nice out tonight, isn't it?
+148025	Oh my goodness... I can't...
+148026	Geeze Louise! Did you drive that poor thing off a cliff or something?
+148027	Whatever you say...
+148028	Go get it, girlie!
+148029	Think it's time we get this road on the show, huh?
+148030	Oh, they look like they're getting a little heated!
+148031	I'll see you around!
+148032	Officer, please! This is insane ! Help us!
+148033	Umm, who are you? You're not supposed to be here!
+148034	What's that, hon'?
+148035	Eat my socks!
+148036	Oh, my goodness!
+148037	Be careful going that way... it's something straight out of a horror movie!
+148038	I am outta here!
+148039	How annoying.
+148040	Ugh... I s'pose...
+148041	Are you trying to kill me?
+148042	Yeah, you really need to leave us alone!
+148043	Come on, stop that! I'm hideous...
+148044	I'm not gonna take that from you today! No siree, I won't!
+148045	Please, do I have to pay for you to leave? Oh, I don't know where I left my coin purse...
+148046	Just... fine! Fine. This is just too stressful...
+148047	Take a siesta or something, dear, you look tired!
+148048	Ahh... yes indeed...
+148049	Did anyone call the cops? Come on, somebody!
+148050	Umm... can I do it later? I have a headache...
+148051	How've you been, Jason?
+148052	I can see you back there, okay?
+# --- nhom 0xcd2a9b1af6f0952b ---
+148053	You hear him, boy?
+148054	Alright, boy! Get on him! Where is he?
+148055	Mmm, the water... someone's clever...
+148056	Go get her!
+148057	Go get him!
+148058	Knock knock...
+148059	Yes! Do it! Survive!
+148060	The fuck is this thing?
+148061	Caesar! Use that fuckin' nose!
+148062	Well, lookie here!
+148063	There, boy! Get her!
+148064	You better know how to use that!
+148065	Hey! What the fuck is this?
+148066	~sl:0:3.75~Rich, poor, left, right,~sl:0.22:4.69~podcasters, pickleballers, furries, crypto traders, baristas,~sl:0.16~realtors, tote bags, tech founders, yacht DJs, marriage counselors...
+148067	There! Get her!
+148068	Ughh... What the... fuck?
+148069	Go, boy, go! After her!
+148070	Good! Someone has evolved!
+148071	~sl:0:1.62~Our audience is watching...~sl:0.45:5.66~If you survive, then we who are about to die... salute you.
+148072	Yes! Kill! Survive!
+148073	The fuck's on my neck?
+148074	Sic her!
+148075	This hunt will commence in twenty seconds.
+148076	~sl:0:2.74~Y-y-you try to leave the island...~sl:0.4:2.46~and your head will try to leave your body.~sl:0.6:2.61~And it will succeed.~tone~ [laughs] ~tone~
+148077	Get that scent. Come on.
+148078	You hear her, boy?
+148079	Sneaky snake...
+148080	Congratulations to the winner, contestant twenty-two. Lucia Caminos.
+148081	Gonna find you...
+148082	~sl:0:2.75~There is a boathouse on the western shore of the island.~sl:0.21~There you can reclaim any personal items along with your cash prize.
+148083	Come on... Do it... Do it, you coward...
+148084	Sneaky sneaky...
+148085	~sl:0:2.09~Here. Now.~sl:0.66~We are going to resume natural selection.
+148086	~sl:0:3.4~But I digress. On this island there are outposts.~sl:0.4:5.02~At these outposts there are supplies. Guns. Ammunition.~sl:0.43~I suggest you- I suggest you use them wisely.
+148087	Enough! Fuck! This is insane!
+148088	Well done! Resourceful!
+148089	Go, boy, go! After him!
+148090	Three.
+148091	Nine.
+148092	Hey! The fuck is all this?
+148093	Get her, boy!
+148094	Yes! You sniff him out!
+148095	Noisy fucker...
+148096	On the contrary! I think you're just right!
+148097	Welcome to the hunt.
+148098	Congratulations to the winner, contestant twenty-two. Jason Duval.
+148099	Ceasar! Where you at?
+148100	C'mon, boy! You get her!
+148101	You know how many times I've heard that?
+148102	Keep it! I got another!
+148103	Get him, boy!
+148104	Whatever this is, man, you made your point!
+148105	Looks like we have a survivor!
+148106	Nice shot, fucker!
+148107	Kill your weakness... Kill me...
+148108	Detonation primed.
+148109	Five.
+148110	Oh you're close...
+148111	Mm-mm. Wasted all those precious bullets.
+148112	Mmm... Good... You're fighting...
+148113	Uh-oh! Someone's runnin' low!
+148114	You better be a good swimmer!
+148115	Bingo!
+148116	That tickled.
+148117	There you go, boy! Get that scent!
+148118	Fight... Survive... Survive...
+148119	Eight.
+148120	You picked the wrong fuckin' bitch!
+148121	Pick up that scent, boy, c'mon.
+148122	I do not allow cowardice! Stay up there long enough and I'll pop that collar.
+148123	You ain't far...
+148124	Track her down, Ceasar!
+148125	You fuckin' psycho! Fuck you!
+148126	Ceasar! C'mere, boy!
+148127	~sl:0:4.24~Now, see that pretty little necklace you're wearing is my insurance policy.~sl:0.09~It is designed to make sure you do not deviate.
+148128	Ugh... What the... hell?
+148129	C'mon, boy! You get him!
+148130	Mmm... there you go.
+148131	You picked the wrong fuckin' guy!
+148132	Fuck... okay.
+148133	Mm! Goddamn it!
+148134	Six.
+148135	I heard that...
+148136	~sl:0:3.11~Your belongings are gone. You don't need them.~sl:0.53:4.18~All you need... is to survive.~tone~ [laughs] ~tone~
+148137	There! Get him!
+148138	Yes! You sniff her out!
+148139	C'mon, Ceasar, where is she?
+148140	Fucking asshole! Fuck you!
+148141	Argh, you little shit!
+148142	~sl:0:4.47~A cesspool of low-level organisms. In your bedrooms.~sl:0.38~Using keyboards. Working out in gyms. Drinking shakes.
+148143	Don't worry. I'll find ya...
+148144	Good! You're gonna need it!
+148145	Sic him!
+148146	I can hear you...
+148147	Alright, boy! Get on her! Where is she?
+148148	Now, now, that's cheatin'. You shouldn't take things that aren't meant for you.
+148149	You're scared. Confused. Shake it off. I need you to focus.
+148150	Mm! Yes!
+148151	Hunter eliminated.
+148152	Hunt begins in ten...
+148153	There, boy! Get him!
+148154	C'mon, Ceasar, where is he?
+148155	~sl:0.62:4.59~Listen to me. I'm giving you an opportunity. To evolve.~sl:0.39~You see, somewhere along the way, the human race has stopped evolving.
+148156	Mngh... Not bad...
+148157	Track him down, Ceasar!
+148158	Warning. Out of bounds.
+148159	Ah-ah-ahh...
+148160	Now where'd you go?
+148161	Face it... Face me...
+148162	You think you can stay up there forever?
+148163	Everyone! You have stopped learning to survive!
+# --- nhom 0x10fa16c95d10b77c ---
+148164	I Gotta Go
+148165	Cat in Your Room?
+148166	Leave Her Alone
+148167	This is on You
+148168	You Would Know...
+148169	Is She?
+148170	Turn Yourself In
+148171	Good To Know
+# --- nhom 0x05400984bb07684c ---
+148172	Psh, I'll be home when I'm home, shit...
+148173	Hey, quit actin' like a dumbass!
+148174	Someone get some help over here! I'm fuckin' hurt!
+148175	Off the damn bike, dumbass!
+148176	Later J...
+148177	Why you gotta do all that crazy shit, huh? Can't you just chill?
+148178	Oh hey, good seein' ya again!
+148179	Whatever. Weren't you sayin' some shit?
+148180	You drunk or somethin'? Calm your shit!
+148181	Choke on my nuts, shithead!
+148182	Aw goddamn it!
+148183	See ya, Jason...
+148184	Ain't a problem...
+148185	Jeez, c'mon now!
+148186	This pussy...
+148187	That bike don't belong to you. Get off!
+148188	Gah... this fuckin' sucks...
+148189	Wait... huh?
+148190	I'll see ya...
+148191	Damn, you ready to go to war or some shit?
+148192	I got four different types of tires on my ride, man... still drives plenty good!
+148193	I'll see y'all later...
+148194	Ugh. Why's she gotta be like this?
+148195	What kinda stupid shit you up to?
+148196	Hold on a sec...
+148197	You'll be eatin' my shit next time, buddy!
+148198	Hey there, Lucia...
+148199	See ya round...
+148200	Ah, what the hell was that for?
+148201	Hey! What the hell was that about?
+148202	Can't you wait to do that shit?
+148203	Maybe next time I'll actually try!
+148204	Shit... shit... I ain't dyin' like this...
+148205	Shit, uh... you good?
+148206	Phew... damn, man, shit's wild...
+148207	Shit, look at those tires! Wonder how much those are...
+148208	That ain't your ride, pal!
+148209	You see Charlie filmed our last race, put it on Snapmatic? Dumbass is tryin' to get us all arrested, I swear...
+148210	Gah! You shot me?
+148211	What the hell was that for?
+148212	Fuck... I don't like that one bit...
+148213	~sl:0.74~That's fuckin' good...
+148214	You serious right now? Fuck...
+148215	Oh shit! What the fuck?
+148216	Shit, what you on now, huh?
+148217	Get the hell outta that car!
+148218	C'mon what the hell you doin'?
+148219	Good, good, ya know...
+148220	Why're you so close, gimme some space!
+148221	Gah, shit...
+148222	You gotta learn to handle your damn booze...
+148223	Yo, Lucia, 'sup...
+148224	Just fuckin' stop!
+148225	Wait, wait, I didn't do nothin'! Just let me live...
+148226	I don't give a shit.
+148227	Check out this dumbass motherfucker...
+148228	How ya doin', Jason?
+148229	You know what, you can fuck yourself, I don't care...
+148230	Hey-hey, look who it is!
+148231	What's new with y'all?
+148232	Wait, fuck, wait!
+148233	Eh, some bullshit here, some bullshit there, what can ya do, you know?
+148234	Ay, 'sup?
+148235	Eat shit, dumbass!
+148236	Yeah, totally...
+148237	Whatever... you ain't worth the fuckin' effort...
+148238	You can't take that car! Hey!
+148239	The hell's that?
+148240	Hey, hey, what the shit?
+148241	Well alright then...
+148242	'Sup, J...
+148243	Finally got my ride fixed up... can't wait to take it out!
+148244	What you hangin' around us for, huh?
+148245	Shit. Shit, shit, shit...
+148246	I'm through runnin'... what do you even want?
+148247	You tryin' to run me down or somethin', what the hell?
+148248	Get the fuck off me, asshole!
+148249	No clue...
+148250	Jesus, you're outta fuckin' control...
+148251	What, you tryin' to be nice, now?
+148252	'Kay, well anyway...
+148253	You ever fuckin' drive before, asshole? Goddamn...
+148254	You're really doin' that shit right now?
+148255	Oh shit, been a minute!
+148256	Whoa, hey, hey, hey!
+148257	So, uh, what were you goin' on about?
+148258	What's up, you got that stick outta your ass from last time?
+148259	Damn, you're nuts, huh? Just don't pull that shit with me...
+148260	See ya round, Lucia...
+148261	C'mon, outta the way...
+148262	What's good, Lucia?
+148263	Got a tip for you for next time... drive better!
+148264	Oh, you, yeah, uh, what's up...
+148265	Uh, what now?
+148266	You have a good night, now...
+148267	Anyway, what were you sayin'...
+148268	My back's all fucked up. Hit a jump wrong a few months back. Kinda hurts to sit. And stand. Sure it'll be fine, though...
+148269	Fuckin' dumbass...
+148270	'Sup, you two...
+148271	Just get away from me!
+148272	Next time you feel like gettin' your ass handed to ya, you let me know!
+148273	Oh man, shit's wild...
+148274	Why you bein' all weird?
+# --- nhom 0x1fbcd920a9d55ff5 ---
+148275	You gonna toss a coin in? Make a wish?
+148276	Well, fingers crossed.
+148277	What you wish for?
+148278	Pshh, I'm not telling.
+148279	You gonna throw a coin in? Make a wish?
+148280	Oh okay. Otherwise it won't come true...
+148281	Hm. Maybe...
+148282	Alright, I'm gonna get in here...
+148283	You make a wish?
+148284	I hope so...
+148285	What do you think? We wished for the same thing?
+148286	I wonder if we wished for the same thing...
+# --- nhom 0x06ff92bd9331d18d ---
+148287	I was gonna handle that.
+148288	They were out there twenty minutes fucking blowing shit up.
+148289	You want to get in deep!
+148290	Lightweight, you got this! Easy, easy, yep!
+148291	Oh, shit, sorry. My bad.
+148292	It's a real community, here.
+148293	Nah, no. Hmm.
+148294	~sl:0:2.63~Your body's telling you to stop. Just ignore it.~sl:0.12:1.73~Your body is a stupid idiot.~sl:0.11~It's just nerves and tissues. It doesn't know what it wants.
+148295	~sl:0:2.3~Oh, wait a second. Have we met before?~sl:0.5:2.16~Yeah! In the tanning bed.~sl:0.05~When I got my fucking asshole fried, you got me out of there.
+148296	Yeah, I remember! Umm, are you training with anybody?
+148297	But next time you're here, you gotta come work out with us. Right down here.
+148298	Now, do what I do.
+148299	I'm not his girl.
+148300	C'mon, don't back off on me, now.
+148301	Welcome to the Trauma Floor!
+148302	So, mamita, any new friends?
+148303	There's no stopping you now!
+148304	Goddamn! That's what I'm talking about!
+148305	~sl:0:2.65~Oh hey. Yeah, you should really join that spin class~sl:0.08~that we were literally just talking about. By the pool, remember?
+148306	Shit, I wish.
+148307	Alright! Let's work, let's go!
+148308	~sl:0:0.79~What?~sl:0.05:2.52~Do I look like I have “annoy the shit out of me”~sl:0~written on my forehead, or something?
+148309	Go, you gotta go.
+148310	Hey, stick with me and I'll teach you a little something.
+148311	~sl:0:2.55~Hey listen, if I gotta bail, don't take it personally.~sl:0~I got a pal coming over.
+148312	~sl:0:2.45~I promise, you start banging these out heavy,~sl:0.07:4.43~you are sending a clear message that says, "I am not to be fucked".
+148313	Damn right.~n~~m~Alright muscle mommy, show me what you got.
+148314	~sl:0:1.26~Stay in it!~sl:1.09~Beautiful, I love this!
+148315	It's free to join with any membership!
+148316	~sl:0:2.42~Woah, hey. I got cake.
+148317	Yo, KG!
+148318	~sl:0:3.68~Careful, you mix that with a little Berserker or Black Dragon?~sl:0.5~They're so addictive.
+148319	Come on! That's my Juice!
+148320	Yeah, you got it right there!
+148321	You coming in or not?
+148322	We need you to get on the inside.
+148323	Alright, later, Juice.~n~~m~Later.
+148324	Yeah, I'll keep that in mind.
+148325	~sl:0:2.59~And when I was standing in my own vomit, I'd be thinking:~sl:0.52~"You're doing something right".
+148326	~sl:0:1.31~Come on, Juice!~sl:1.69~Hell yeah! Dig in!
+148327	If you think you can handle it.~tone~ [laughs] ~tone~
+148328	You're so not funny!
+148329	Come on, drive it! Let's go!
+148330	Oh, yeah!
+148331	Oh, shit! Oh, shit! Oh, I gotcha, I gotcha!
+148332	If you're not early, you're late.
+148333	Oh, shit, sorry, my bad.
+148334	Buildin' fuckin' glutes! Yeah!
+148335	Haven't seen him.

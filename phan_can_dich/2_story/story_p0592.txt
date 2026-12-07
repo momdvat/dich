@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan story_p0592 | 350 dong | id 187341-187690
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0592_ban_dich.tsv
+# --- nhom 0x687632e2210bc500 ---
+187341	~sl:0:0.91~Shit!~sl:0.17~We're not getting past that helicopter! Fuck it, take this boat.
+187342	~tone~[winces] ~tone~
+187343	~sl:0:1.77~No, 'cause he's either gonna pull a gun on us~sl:0.02~or get out his fucking blender and make us daiquiris, I don't know.
+187344	It's time to move!
+187345	Hey, it's okay. Call him if you're worried.
+187346	I don't know him, but I met him.
+187347	Keep looking. See if we find anything.
+187348	This boat won't last, Lu.
+187349	And not, like, cop cops,
+187350	This isn't good!
+187351	They're in front of us!
+187352	and bring it to him...
+187353	I don't know if we'll make it round 'em.
+187354	Marina's down on the Bay.
+187355	Get outta the water!
+187356	I don't think so, man.~tone~ [groans]~tone~
+187357	Yo! Check the big ass gun.
+187358	Take out that gunner!
+187359	~t~In Spanish: Do it for me.
+187360	Gonna take the canal!
+187361	Bring that chopper down!
+187362	they're tryin'a get to him, too.
+187363	They can't fly without a rotor, Lu! Hit the tail!
+187364	Just shoot the hulls!
+187365	~t~In Spanish:~tone~ [weakly]~tone~ Help me.
+187366	Fuck it! Let's jump to the barge!
+187367	Come drive! I'll shoot!
+187368	They got fuel tanks on either side. Hit those, they'll go up.
+187369	You two be careful.
+187370	Move upstairs!
+187371	Yo. We got cops after us.
+187372	A fucking billionaire who wants
+187373	We got some barges up ahead.
+187374	Let's just take this boat!
+187375	Got more ahead!
+187376	There's snipers on the bridge!
+187377	We're not gettin' past that helicopter! Let's take the boat.
+187378	I'll tell you what, he's gonna wonder what you're so heated about.
+187379	Watch the gunner!
+187380	Well, you guys want some snacks?
+187381	~sl:0:3.19~Look, I'll tell you when we got our buyer, okay? But right now,~sl:0.05~I got bigger fish to fry. There's someone here to see me, gotta go.
+187382	late, but as promised...
+187383	Shit! Let's take the boat.
+187384	You fucking know him?
+187385	~sl:0:2.12~Que lo qué, this is Raul.~sl:0.33~What, you think I'm gonna pick this shit u-
+187386	They kept asking about him,
+187387	~COLOR_PURPLE~Anatoli Novikov.
+187388	Shoot the hulls, try and hit the fuel tanks.
+187389	God, thank you, D.
+187390	fuckin' heads.
+187391	Oh, yeah, that'll be really easy.
+187392	Alright. This way works too, I guess.
+187393	C'mon! Move this thing!
+187394	Help me take out this bird!
+187395	Shit. We gotta go.~n~~m~All units, South Ocean Beach Marina.
+187396	~sl:0:2.18~Yeah, but this is our deal.~sl:0.91~I really hope we haven't been stupid letting him run with it.
+187397	The cops are gonna tear this city
+187398	Let's go, we gotta move!
+187399	Ahead of us!
+187400	Snipers on the bridge!
+187401	It won't fly without a tail! Come on!
+187402	~sl:0:1~Take the wheel!
+187403	We'll get the slip on 'em.
+187404	Or stop.~n~~m~Alright.
+187405	All units, this is Captain Méndez. I'm overtaking the operation.
+187406	I'm done with these boat cops!
+187407	Aim for the back rotor!
+187408	Comin' from my left!
+187409	with a fucking blowtorch.
+187410	I'm taking the canal!
+187411	~sl:0:1~Raul?~sl:0.5~I don't even know who that is. Valentina's my contact.
+187412	If you can't blow 'em up, hit the drivers.
+187413	Dead ahead!
+187414	Alright. Down!
+187415	Say that name again.
+187416	We squeeze between 'em, we jump.
+187417	C'mon! Let's take this boat!
+187418	Damn it! That helicopter's got us trapped! Just take this boat.
+187419	Fuck. You're right.
+187420	to kill us.
+187421	We can't stay on this boat!
+187422	Come drive! I still got ammo!
+187423	~sl:0:3.56~I repeat. Me and my men have the situation under control.~sl:0.18~We are coordinating with NOOSE to apprehend these individuals.
+187424	~sl:0:1.56~Yes, Ms. Walker. It's good to see you.~sl:0.15~Would you give me once second, please?
+187425	Andrea... still got the drive.
+187426	Try and hit the rotor, spin 'em out!
+187427	we explain what happened, all of it,
+187428	~sl:0:2.22~I mean, we've been asking people when Raul's getting back.~sl:0.75~It's not that weird for someone to tell us.
+187429	cops who will melt your face off
+187430	We're not goin' that way.
+187431	~sl:0:0.99~Raul?~sl:0.5~I don't even know who that is. Valentina's my contact.
+187432	We're taking the canal!
+187433	C'mon, do it, mamita.
+187434	What if it's like...
+187435	Let's handle these boats!
+187436	Keep looking. We gotta find something.
+187437	Engines are in the back. Aim there.
+187438	Back rotor! You know what to do!
+187439	can you find a way to get us
+187440	y'all gotta get out of town like, now.
+187441	I got some Thaw, too.
+187442	The stairs!
+187443	Shoot the bird!
+187444	As long as you don't need to steer.
+187445	Hi, uh, I heard you have a message for me?
+187446	How you wanna get there?
+187447	Fuck up that chopper!
+187448	You're gonna get killed down there!
+187449	They're comin' after us!
+187450	Let's take this boat!
+187451	She gave me up.
+187452	They got snipers, on the bridge!
+187453	I got some Casafortunas?
+187454	he knows how to unlock it,
+187455	Shoot the tail! Bring that bitch down!
+187456	We heard he chops off people's
+187457	We gotta pick something up...
+187458	Well, can't go that way.
+187459	Not gonna make it, mamita. No way.~n~~m~Oh, fuck.
+187460	Hey... hey, hey, hey, y'all gotta slide,
+187461	Chill. It's sketchy enough.
+187462	Take down that bird!
+187463	~sl:0:1.86~Hey man, not why we're calling.~sl:0.26:2.68~Er, we got a note saying Raul's back in Vice City.~sl:0.36:1.67~You haven't heard from him, have you?~sl:1.25~Mm-hmm.
+187464	More cops on my left!
+187465	Watch it! Up ahead!
+187466	Think the Marina's just past the causeway.
+187467	Take out the pilot if you can!
+187468	But don't leave me like this, man.
+187469	Fuck it! We're takin' the boat!
+187470	we just need to talk to him.
+187471	Now would be a good time to start shooting!
+187472	I'll take the cops, you take the boat!
+187473	Fuck, I'm out of ammo.
+187474	Hop on! Let's go!
+187475	There's an autopilot?~n~~m~Yeah.
+187476	Shit! We're surrounded!
+187477	All units,
+187478	Sure... I can do that.
+187479	Who did this to you?
+187480	Here you go.~n~~m~Thanks.
+187481	Shit! Helicopter!
+187482	Stop fuckin' around! Shoot the drivers!
+187483	Only one way out, Lu! C'mon!
+187484	Right in front of us, Lu!
+187485	I organize tables for him and his crew.
+187486	I could use some help!
+187487	~sl:0:2.64~He's never been one to bring us in at the planning stage, y'know?~sl:0.53~Just gives us the... minimum information we need to operate.
+187488	Okay, this boat's really fucked now!
+187489	I don't think this boat can take much more.
+187490	Comin' from the left!
+187491	They're right on our asses!
+187492	Shit, the stairs!
+187493	for that... we are so fucked.
+187494	We're on track, it's all set.
+187495	Tell me this thing goes faster.
+187496	billionaire, as far as I can tell.
+187497	Voicemail.
+187498	Stairs! On the stairs!
+187499	This way! We gotta move up!
+187500	This boat can't take much more of this!
+187501	We gotta make a play.
+187502	Behind us, Lu!
+187503	Just... when he got to town, you'd think he'd have said something. Right?
+187504	C'mon. The boat's right here.
+187505	Another helicopter? These guys are pissed!
+187506	Let's see if he's here.
+187507	~sl:0:2.21~Yeah, but this is our deal.~sl:0.83~I really hope we haven't been stupid letting him run with it.
+187508	Watch out for the snipers on the bridge!
+187509	Assholes just keep coming!
+187510	Yeah, but what the...~n~~m~Hey, hey, hey, hey, hey.
+187511	Switch! I'll shoot!
+187512	That barge! Let's jump on it!
+187513	I guess we're takin' this boat! C'mon!
+187514	Comin' up from behind!
+187515	Yes, Ms. Walker, it's good to see you.
+187516	Yeah, well, it might be a little late
+187517	This thing go any faster?
+187518	My left side!
+187519	We'll get you out, Raul.
+187520	Where are the engines? They in back?
+187521	Cops ahead!
+187522	I think his boat's down the end of the pier.
+187523	More behind us!
+187524	The staircase!
+187525	We gotta fight our way out of here!
+187526	Hm. I don't like how this looks...
+187527	But he seems just like a regular
+187528	Hey, you got, like, a message for me?
+187529	Comin' up the stairs!
+187530	~sl:0:2.35~Que lo qué, this is Raul.~sl:0.12~What, you think I'm gonna pick this shit u-
+187531	On the bridge, up ahead!
+187532	This is Méndez. All units, stand down. I'm overtaking the operation.
+187533	Comin' up behind us!
+187534	Give me one second.
+187535	C'mon, Lu! Punch it!
+187536	What we taking?
+187537	Set the course and get over here.
+187538	Great. Another helicopter!
+187539	Shit! They're on the bridge!
+187540	I can't do this alone, Lu!
+187541	They're not lettin' up!
+187542	Push it!
+187543	~sl:0:2.25~I mean, we've been asking people when Raul's getting back.~sl:0.68~It's not that weird for someone to tell us.
+187544	Yo.~n~~m~Hey.
+187545	~COLOR_PURPLE~N-O-V-I-K-O-V?
+187546	Go check the bedrooms. It'll be faster.
+187547	Here comes more! Take cover!
+187548	Hit the fuel tanks! Where they at?
+187549	We're fucked!
+187550	since this thing fuckin' started.
+187551	Can't let 'em keep us here!
+187552	Would you give me one second, please?
+187553	Let's jump to the barge!
+187554	It was Valentina.
+187555	We're taking this boat! Let's go!
+187556	They're on our ass!
+187557	Taking the canal, Lu!
+187558	Don't freeze up now!
+187559	Let's just park up here.
+187560	~sl:0:1.01~Take the controls!
+187561	They'll be watching.
+187562	Right behind us, Jay!
+187563	nobody's perfect.
+187564	I guess this way works too.
+187565	Does this thing go any faster?
+187566	Yeah, we saw what the cops did to Raul...
+187567	Hey, hey, hey, well, I got you, alright?
+187568	Yes, Mr. Walker. It's good to see you.
+187569	You'll be safe here
+187570	Up ahead! The bridge!
+187571	Are you out? I'm still loaded!
+187572	It's gonna be us or them!
+187573	and then we get on the same team.
+187574	Got more in front of us!
+187575	Boat can't take much more.
+187576	Time it right, cops will think we're still on this boat.
+187577	They're pushing up!
+187578	Hey, he's getting the message.
+187579	~sl:0:2.2~Yeah, but this is our deal.~sl:0.87~I really hope we haven't been stupid letting him run with it.
+187580	Well, this is Vice City,
+187581	There's his boat.
+187582	~COLOR_PURPLE~Anatoli Novikov's been trying to kill us
+187583	~sl:0:1.95~Just... when he got to town,~sl:0.02~you'd think he'd have said something. Right?
+187584	be cool, and they weren't fucking cool,
+# --- nhom 0x9f6aaa1148b6e7fd ---
+187585	~t~In French: Between us, please, between us.
+187586	Oh.~n~~m~Yeah, I figured.
+187587	It means this is just between us.
+187588	~tone~ [muttering] ~tone~
+187589	Didn't want to meet inside?
+187590	What a prick.
+187591	~tone~ [soft laughter] ~tone~
+187592	passes my rigorous analysis and checks out.
+187593	This could be very big. Very big, indeed, provided it...
+187594	don't fuck with us.
+187595	Could be life changing, for people such as yourselves.
+187596	Stay in touch, we want regular updates. Oh, and listen...
+# --- nhom 0x8deefecc2aef716a ---
+187597	Fuck don't shoot! Don't shoot, I'm sorry!
+187598	Whoa, fuckin'– the hell did you come from? I was just– I was lookin'– hey, I don't have to explain myself to you!
+187599	Back up, bitch.
+187600	Oh shit, gotta go!
+187601	Yeah, you fuckin' suck at this.
+187602	Stupid thing...
+187603	Agh, fuck! Why? I was just lookin'! That ain't against the law!
+187604	Hey! Get the fuck away from my car!
+187605	Try another car, you idiot...
+187606	Oh, fuck yeah. I'm gonna party tonight.
+187607	Hey, asshole. What ya lookin' for?
+187608	What? Fuck, okay... fuck, here!
+187609	Hey! Get the hell away from my car!
+187610	~sl:0:2.34~Alright... Hmm...~sl:0.54~The hell is this?
+187611	Hey! Picked the wrong fucking car!
+187612	Okay... here we go... let's see what we got here...
+187613	Ah, what the fuck? Fuck this!
+187614	Nope. My bag now!
+187615	Alright, thank you!
+187616	Oh! Oh, uh... Huh... This isn't my car? Woops! My mistake, mmm. Yup, mine looks just like it!
+187617	Try another car, asshole...
+187618	Oh... I just- uh. Just left my bag in the car here. Hittin' the gym you know?
+187619	You wanna die for that bag?
+187620	Don't worry about me! I'll spend it wisely!
+187621	Oh, I fuckin' will!
+187622	Ah, what's your problem, fucker?
+187623	Fuckin' thing.
+187624	You lose something, asshole?
+187625	The hell- oh shit.
+187626	Hey! Wrong car, asshole!
+187627	That bag worth dying over?
+187628	Oh shit... Oh shit! Jackpot!
+187629	Argh! Fuckin'- take it!
+187630	Just give me the bag back!
+187631	Finders keepers, motherfucker!
+187632	Oh, shit! Yoink!
+187633	Pfft, what do you know?
+187634	You're a shitty thief, bro.
+187635	Fuckin' jewelry? Hell yeah...
+187636	Plenty of room in my trunk for one more.
+187637	Oh, see ya!
+187638	Goddamn thing...
+187639	Let's see... got a little cash...
+187640	Goddammit, just give me my bag, asshole!
+187641	You trying to end up in my trunk too?
+# --- nhom 0xafe113f1945a0740 ---
+187642	Focus on them first, then we'll get to it. We got time.
+187643	Sorry, Lu.
+187644	~sl:1.51~Hey!
+187645	I know, I just... I miss him.
+187646	Starting strong.
+187647	Okay. I'll be there in a sec.
+187648	That Buckme app is pretty easy to use.
+187649	Ah, shit. I wake ya?
+187650	We are so broke.
+187651	What time is it? Come to bed.
+187652	If you wanna put some in right now, we can do that?
+187653	That's... a start.
+187654	~sl:0:2.08~You're right of course. We'll get there.~sl:0.29~But we got a few things to take care of right now, don't we?
+187655	Just a few clicks, and we'd have cash in there.
+187656	~sl:0:3.12~Yeah, I know. We gotta be pumping up that Family fund.~sl:0.22~We'll get to it, we got some time.
+187657	Okay, so, I'm looking at our BuckMe right now, and it's sad.
+187658	Yeah, gotta start somewhere.
+187659	Hey, I wake ya?
+187660	~sl:1.27~One sec.
+187661	~sl:1.84~Why you out so late? Come to bed.
+187662	We'll get there.
+187663	We're building it up.
+187664	You need sleep.
+187665	For sure. We're on it, for real now.
+187666	Yeah. We gotta do the work.
+187667	You're right. We done enough stupid shit, time to stop putting it off.
+187668	~sl:1.36~I'm cold! C'mon, you gotta warm me up.
+187669	~sl:0:0.86~Will we though?~sl:0.22:2.18~I mean, how do we expect to raise a kid~sl:0~if we're not even gonna put a few bucks aside?
+187670	Sorry, I wake ya?
+187671	Just me, sorry.
+187672	Alright, I'll be right there.
+187673	Yeah, true.
+187674	Or we can just put it off for longer. Whatever, man...
+# --- nhom 0xa3b1f8cf8f6ebaaf ---
+187675	Damn, man.
+187676	Let's go get this walkthrough money, I know the promoter.
+187677	This ain't smart!
+187678	What a fucking day...
+187679	Get active then.
+187680	Fuck this, man, shit!
+187681	Yeah, ho ass.
+187682	Oh yeah, fuck them up!
+187683	Damn, watch what you doin'!
+187684	Don't do this, I can make shit happen for you. What you need, let me know!
+187685	I need help. Please somebody help me...
+187686	Fuck are you doing, you almost hit me!
+187687	Hey! Watch out! Stop!
+187688	You dying here!
+187689	Fuck you want from me?
+187690	You know who the fuck you talking to? Fuck you, I ain't playin' with you.

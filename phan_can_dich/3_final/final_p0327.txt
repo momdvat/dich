@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan final_p0327 | 350 dong | id 311954-312303
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0327_ban_dich.tsv
+# --- nhom 0xf343a4649f51b11e ---
+311954	Get to cover, now!
+311955	What is this, amateur hour? Find them!
+311956	Blow into the mouthpiece. Nice and hard.
+311957	Guys, be smart! Surrender now and we can do this easy!
+311958	Get the hell off of there!
+311959	Hey, when a cop talks to you, you're expected to answer!
+311960	743, got the start of a real mess here.
+311961	Alright, appreciate your help. Get moving
+311962	Fuck this...why am I even running after this asshole...
+311963	743... Think I might a visual on a suspect here...
+311964	Police! Nobody move! I know y'all are guilty!
+311965	Wow... you're actually good to go.
+311966	Hold up... I might have something...
+311967	743, eyes on suspect! Moving in!
+311968	You're going to show some compliance, you hear? You're coming with me...
+311969	Hey numbnuts, I said stop!
+311970	Pfft. Okay.
+311971	Suspect is here somewhere!
+311972	Negative
+311973	Drop it! Last chance!
+311974	743, confirming multiple bodies.
+311975	Put in for a transfer then.
+311976	Just taking a look, it's standard for people that look suspicious like you. Anything in here I should know about?
+311977	Absolutely not, driver! Turn it around!
+311978	743, inbound. Better be worth my time.
+311979	Shit... shit, I gotta call my union rep.
+311980	The bastard's gotta be close...
+311981	So uh, I heard lots of lady officers make a little on the side doing Peekhole content from their cruisers. You ever get into that? And if you do, could I get a discount code?
+311982	That's an order! Move!
+311983	So uh, what were we saying?
+311984	743, FD just headed out.
+311985	Okay, okay, what's going on here?
+311986	Bingo, that's the one. Going in.
+311987	Good enough. Now put your leg down and try to look sober.
+311988	Good. Getting lots of badge discounts. Haven't paid for anything all week.
+311989	Wait a sec, ignore them, that might be our target.
+311990	Get down! Down!
+311991	Shit... I can't die, shit... all those unused vacation days....
+311992	Target's on a bike!
+311993	Eyes open! Eyes up!
+311994	Wanna play games with a cop?
+311995	Hell yeah... PTO here I come!
+311996	Whoa, stop right there! Freeze!
+311997	Yeah... what?
+311998	Be cool, be cool. You can't fight city hall, right? Let's take a trip.
+311999	You hear me, citizen? Cut the shit.
+312000	Y'all are in better shape than me! Take him down!
+312001	That's mine! That's basically assault on an officer!
+312002	Hands up! Get 'em up!
+312003	You hear they're saying our facial recognition software is racist? It's not the computer's fault that some races look the same...
+312004	Excuse me, miss, what's happening here?
+312005	Make sure he doesn't pull a fast one!
+312006	Help! Help! I don't know what to do!
+312007	Police! Don't move! I got you for this!
+312008	I need you to get off the scooter
+312009	Where's my backup? Fucking do something, dispatch!
+312010	Aww, hell, we got a jackrabbit!
+312011	On the double, dirtbag!
+312012	Just shoot first. It's us or them, make sure it's them.
+312013	Calm down! Let the pros handle this, okay?
+312014	You're good to go. I'll get you next time though.
+312015	You're asking to get arrested, you know that, right?
+312016	Freakin' animals.
+312017	Target's looking hurt!
+312018	Hold up a sec.
+312019	Hey, dispatch, suspect just got violent!
+312020	Let's find 'em already...
+312021	Looking for target, nothing yet.
+312022	Light her up!
+312023	Dispatch, requesting SWAT team ASAP!
+312024	Just skip to the part where we use force...
+312025	Yeah, yeah... I'll do it. Bye.
+312026	C'mon, we got ground to cover.
+312027	What are you doing? Good luck getting that fixed.
+312028	Easy tiger, let the professionals handle this.
+312029	Kill that engine.
+312030	Every day with this bullshit!
+312031	Fuck, officer down!
+312032	Comply, asshole! Hands up!
+312033	No, no, no, you're in it now!
+312034	Come on out here with your hands up!
+312035	Huh? What the-?
+312036	Where's my backup?! Help!
+312037	Shock 'em! Do it!
+312038	Dude, you got to use AI to write up your reports. Yeah, the software isn't like rock solid, I sent like four people to jail accidentally, but it's super convenient.
+312039	Dispatch, could have eyes on known suspect.
+312040	Huh... thanks?
+312041	Get off my back.
+312042	You guys know what's going on here?
+312043	You're outnumbered! It's over!
+312044	I won't repeat myself. Leave now.
+312045	Ohh! Next time, you're getting thrown in jail and strip searched. Bet on it!
+312046	Ugh, they went in there and slipped me.
+312047	I saw you total that car! Unacceptable!
+312048	Racking up the overtime! Yessiree!
+312049	Don't... just don't.
+312050	Watch out for that gun!
+312051	Drop your weapon!!
+312052	Set the box! Move it!
+312053	Back that butt right up!
+312054	I need a desk job...
+312055	Dispatch, got some suspicious behavior. Could be our target.
+312056	They didn't just disappear!
+312057	Ugh, can't get 'em!
+312058	The bastard is here somewhere!
+312059	Dispatch, I have wounded here, you know what to do.
+312060	Move along. Don't make me do the fuckin' paperwork.
+312061	I need to beat up some punk on camera, I could use a suspension with pay about now.
+312062	Show me those hands! Now! Hands now!
+312063	Why take a picture of that?
+312064	Shit! My arm!
+312065	Hey, lost them in there!
+312066	C'mere, c'mere, c'mere! Calm the fuck down.
+312067	Hey, cease and desist!
+312068	Eyes on furry!
+312069	That was funny. Be funnier if you were in a chokehold though.
+312070	They've got us pinned!
+312071	Get off me! I mean it!
+312072	Stay sharp! No rookie shit.
+312073	What? Nothing? I hate it when you punks use your right to remain silent.
+312074	Oh, shit, fuck, no!
+312075	Hey, desist! Desist! Stop!
+312076	I'll shock you in a heartbeat!
+312077	Where'd they go! Lost visual!
+312078	C'mon... please.
+312079	Lost visual on targets, moving to search.
+312080	You and me are done, okay?
+312081	Easy, friend. Okay, take it easy.
+312082	That's it! Get out of here!
+312083	743, I'm boxed in!
+312084	Drop your weapon! Last chance!
+312085	Oh, give it a rest.
+312086	Open fire! Let 'er rip!
+312087	Obstructing justice funny to you? Move it.
+312088	Easy, easy, fucking take it easy, buddy.
+312089	Kiss the ground!
+312090	Man, I got to piss. You got a coffee cup I could use? I don't use public restrooms. They're disgusting.
+312091	No! You're gonna make my heart explode!
+312092	Whoa, hold up, what happened to your friend here?
+312093	You're making a big mess for yourself, you know that?
+312094	FD just pulled up.
+312095	Officer down... they aren't moving! Dispatch, advise!
+312096	Try not to get yourself shot; I don't want to deal with the fucking paperwork.
+312097	Goddamn rubberneckers.
+312098	Last chance, pipsqueak. Exit now!
+312099	Shit, I'm out! Reloading!
+312100	Freeze! Freeze! Freeze!
+312101	Subject making a break for it on foot!
+312102	Whoa, hold up now.
+312103	Jesus you're heavy.
+312104	Huh... might have something...
+312105	Keep walking! Go!
+312106	Let's run her ass down!
+312107	We can shoot if we feel threatened, and I already feel threatened.
+312108	This shift needs to end.
+312109	Next time we get a solicitation bust, I call dibs on the pat down.
+312110	Soft steps now. We're close.
+312111	Whoa! Leave him alone!
+312112	Push, push, push.
+312113	Alright so, I'm gonna need you to walk in a straight line, one foot in front of the other. There and back. Don't get fancy with it.
+312114	Back this car up! Back up!
+312115	Target confirmed! I need backup!
+312116	Push up, let's fucking go!
+312117	Keep walking, chief.
+312118	We're pinned down here!
+312119	Pfft. Good luck with that...
+312120	Let's go! Andale, amigos!
+312121	Thataway!
+312122	Cooperate!
+312123	Drop your fucking weapon!
+312124	This has “double overtime” written all over it.
+312125	He's hurt! Let's take him down!
+312126	Fuck! Who knew getting shot would hurt so fucking bad...
+312127	Fine... knucklehead...
+312128	Furry vehicle confirmed! Send all available units!
+312129	Don't see him!
+312130	Come out with your hands up or in a body bag, your choice.
+312131	She's bleeding! We got her now!
+312132	Take it easy, buddy. Take it easy.
+312133	I'm hit! Dispatch, I've been shot!
+312134	Ahh! Got ya!
+312135	I'm hit! Medic!
+312136	Attempting to shoot target's tires.
+312137	Hey, you were told to stay away. You and me are gonna talk.
+312138	Drop your weapon. Do it!
+312139	Anyone have eyes on the sonofabitch?
+312140	Ah hell! Goddamn it!
+312141	Don't you dare resist!
+312142	Yeah, fuck you back.
+312143	Officer down! Help!
+312144	Out of the goddamn vehicle!
+312145	They got me! They finally got me!
+312146	Ugh, lame.
+312147	Hands up, jackrabbit!
+312148	That's not in my job description...
+312149	Officer down! They got one of ours!
+312150	743, we're pinned down!
+312151	What screwed up little game are you trying to play?
+312152	Hell yeah, I think I got him!
+312153	Cover me! Now!
+312154	Yeah, this is a waste of time.
+312155	Uh okay, there better be a good reason you're interrupting official police business.
+312156	Hey! Are you messing with me?
+312157	Closing in fast!
+312158	743 on scene!
+312159	Hey, authorized personnel only.
+312160	You're good. Guess you hid it well.
+312161	Hey look, someone with a bright future ahead of 'em as a prison wife.
+312162	You need something for me?
+312163	C'mon! Don't be a nuisance!
+312164	Oh shit, oh god, don't move, you freakin' psycho!
+312165	Hey, you injured?
+312166	Hey you, what's going on?
+312167	Want to catch an obstruction charge?
+312168	Hey, hey, hey, why're you causing problems?
+312169	Show me those paws! Do it!
+312170	Time out! Time out!
+312171	We'll take it from here.
+312172	We're busy. Call 911 if you need something.
+312173	Are you tailing me? You're gonna make me feel threatened, then who knows what I'll do.
+312174	I'm writing you a ticket, and I don't want an argument.
+312175	You want to talk? Okay fine, let's talk.
+312176	I'd love to get shot in the foot. Fuckin' disability. Desk job. Come on, come to Papa.
+312177	Hey, jackass, authorized personnel only!
+312178	Man, I'm sick of your brown nosing. Would it kill you to slack off? You're making me look bad.
+312179	I give up! Okay? I'll turn in my badge, this isn't worth it!
+312180	It's not worth the headache.
+312181	Hey, what's the delay? Which one of you is screwing this up?
+312182	Hey, it happens to the best of us... Well, not me, but that's one of the perks of the uniform...
+312183	Finally! Hands up!
+312184	Knucklehead.
+312185	Abandon ship! Retreat!
+312186	Targets confirmed! Approaching!
+312187	OW!
+312188	What? You don't like cops? I could make you like 'em even less.
+312189	C'mon out ya disgusting animal...
+312190	You're pressing charges, right?
+312191	Alright. Do what I say when I say it. Hands at your sides, raise one leg.
+312192	You're obstructing traffic! Move!
+312193	All clear, dispatch. Moving on.
+312194	You can stop.
+312195	Ah shit... stop! Don't you dare run!
+312196	Hey, hey, I got you... you're good, keep it together...
+312197	C'mon, can you knuckleheads use your words for once?
+312198	Leave before we have a problem here!
+312199	Pfft. Take it up with a social worker.
+312200	Huh, you lost or what?
+312201	I don't care! Shut up!
+312202	We're closing in... no fuck-ups.
+312203	Hey! Police! Step away from the body
+312204	You're outnumbered, outgunned. End of the road, asshole!
+312205	What's it gonna be, huh? You gonna take a swing and screw up your whole life?
+312206	Kiss the fucking ground! Do it!
+312207	Don't kill me! I'm important to people!
+312208	Hell no! Pick that up!
+312209	Okay 'fess up, how many service weapons have y'all lost on the job? These guns are like socks missing in the laundry, where do they go?
+312210	No! No! This is a big mistake!
+312211	You hear me? Cut it out.
+312212	Someone find her already! C'mon!
+312213	743, need a Ghetto bird stat.
+312214	Ohh boy, you're gonna pay for that.
+312215	Confirmed Furry! Send units! Moving to arrest!
+312216	You trying to bust me for misconduct? Get the fuck outta here.
+312217	Fuck it. Do whatever you want...
+312218	Hey, can I get little backup?
+312219	Hey, man, you know what's going on here?
+312220	God almighty!
+312221	I see 'em too, dispatch.
+312222	So, is that mask a style thing? I'm not up on the trends, but it looks stupid.
+312223	Fucking punk!
+312224	Uh huh, yup.
+312225	Hold up! You had better leave your insurance and contact info
+312226	Whoa, ahh! Stop! Stop! Let me go!
+312227	On the ground! Kiss the ground!
+312228	Stop! You can't touch us!
+312229	Whoa! Cool it!
+312230	Enough chit chat, charge 'em already...
+312231	Hey, if we come across any contraband, there's no need to report all of it, right?
+312232	Aww, horse shit!
+312233	Last chance! Surrender now!
+312234	Oh boy, you're in a whole lot of trouble!
+312235	Don't resist! Don't!
+312236	Suspect swapped vehicles, be advised!
+312237	Point that gun and I will end you, you hear me?
+312238	Dispatch, yeah I'm looking at a body.
+312239	Beat it; official police business here.
+312240	Think I hit her!
+312241	Hey, I've had it with “citizen journalists.” Stop filming!
+312242	Jesus you're annoying! Okay c'mon, let's go, we're taking a ride...
+312243	Don't kill me, I'm one of the good ones!
+312244	Hey, hey... lose the camera. And beat it.
+312245	Hands up! Hands in the air!
+312246	You guys in for my bar crawl? We're hitting all the spots that've had an “officer involved shooting” this month. That's like fifteen spots. We're getting F'd up!
+312247	Shit, shit. Fucking karma, fucking sucks...
+312248	Uhh, dispatch, might have visual on target...
+312249	Let's see how screwed you are...
+312250	Nuh-uh! Get out!
+312251	Okay, what's next?
+312252	Oh look who I found! You're coming with me!
+312253	Stop! Don't kill me!
+312254	Paws up! Paws in the sky!
+312255	Suspect is armed! Be advised.
+312256	Eyes on the hands!
+312257	743.... be advised, dispatch... suspect escaped... Did all I could...
+312258	Numbskull!
+312259	Drop the weapon, pal.
+312260	743, requesting backup!
+312261	My compliments to the cleaning staff.
+312262	This ain't some kumbaya, community policing task force. Surrender, or we will take you the fuck out.
+312263	Hey relax, I'm just doing my job. I could do way worse to you.
+312264	If I miss the Manatees game for this I'm gonna be pissed.
+312265	Wait wait! Undo that cancel! I still think it's them!
+312266	Subject has shocker!
+312267	You guys handle this. Let us know if we need to shoot anything.
+312268	Get in the idiot seat.
+312269	Hey, hey, hey... stop right there!
+312270	Whoa, okay! Settle down.
+312271	Some people ought to be used for target practice.
+312272	Turn around. Let me see your face.
+312273	Yup, those are our targets. Moving in.
+312274	Keep it moving, lady.
+312275	You trying to bust me for misconduct? Psh. Go on, get out of here
+312276	Police! You're outnumbered, shit-bird! Give it up!
+312277	743, boo boo bus headed out.
+312278	743, on scene!
+312279	Yeah uh, dispatch, they slipped us.
+312280	Not our target, cancel, dispatch
+312281	Hey! Back this thing up!
+312282	Here you go. Enjoy that.
+312283	I see you! You wanna spend the next few hours in cuffs?
+312284	Can it, asshole.
+312285	Dispatch, some punk just stole my vehicle!
+312286	Alright. Put those on nice and tight for you. Get those fingers numb.
+312287	Target has a knife!
+312288	Enough; get moving.
+312289	Duck and cover! Duck and cover!
+312290	This fucking hurts!
+312291	Hands up! Touch the fucking sky!
+312292	No, we're not done here. You pissed me off, and now I gotta return the favor.
+312293	Dispatch, got a little party I'm bringing in, be advised.
+312294	Kinda suspicious. Could search 'em, see what we get. That's a lot of work though...
+312295	Drop it! Drop it now! Do it!
+312296	Rounds fired! Rounds fired!
+312297	Big mistake, fucker!
+312298	Hey, drop the fucking knife!
+312299	No! No, shit!
+312300	Come on out, quit wasting my time.
+312301	No funny business, okay?
+312302	Hey, don't be an idiot. I gotta cuff idiots.
+312303	Whoa! That was a red!

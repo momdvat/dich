@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0052 | 350 dong | id 220899-221249
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0052_ban_dich.tsv
+# --- nhom 0x8756a159d58e61f7 ---
+220899	Tactical Pistol
+220900	Deever Tech DSG
+220901	Claw Hammer
+220902	5.7×28mm
+220903	.38 Special
+220904	An electric stun gun that immobilizes with minimal injury.
+220905	Shrewsbury SM-69
+220906	Switchblade
+220907	7.62×51mm
+220908	Heavy Shotgun
+220909	Modern upgrade to the M306 rifle, produced by Hillinger for the Navy ORCAs.
+220910	Sporting Sniper Rifle
+220911	Wortham WCR1
+220912	Compact, discreet pistol produced by Scorpio. Easily concealed until needed.
+220913	Schlamm DW-9
+220914	Battle Rifle
+220915	Spade
+220916	Schlamm DW-9 SMG
+220917	Semi-Auto Shotgun
+220918	Compact, robust SMG manufactured by AdB. Ideal for personal defense.
+220919	Wheee Disc
+220920	.45 Cal
+220921	Combat Knife
+220922	Mason & Keen
+220923	Marksman Elite Rifle
+220924	Shotgun
+220925	Short semi-automatic shotgun. Compact, light, and devastating.
+220926	VF5 SMG
+220927	Heavy SMG
+220928	Wrench
+220929	Molotov
+220930	Fully automatic Kozlov shotgun. Fires nearly as fast as an assault rifle.
+220931	A hardened steel baton that expands and retracts.
+220932	Advanced Sniper Rifle
+220933	A bright, big-bore pistol that fires flares.
+220934	Duke 556 Assault Rifle
+220935	Laird 350 Sniper
+220936	Unarmed
+220937	Wortham W-22
+220938	Gorse 425 Shotgun
+220939	Powerful semi-auto rifle manufactured by Hillinger. Formerly used by the military.
+220940	H&L Morgan Revolver
+220941	Klose K17
+220942	Klose K17 MCD
+220943	Small game rifle from Wortham. Perfect for hunting critters.
+220944	7.62×39mm
+220945	Detonates after a short delay when thrown.
+220946	Heavy pistol manufactured by Fairview. Punches well above its weight.
+220947	Ignites on impact. Good for sowing chaos.
+220948	Mini Putter
+220949	Shocker Stun Gun
+220950	Combat SMG
+220951	Marksman Rifle
+220952	Basic hammer that applies a good amount of force.
+220953	Kozlov KZ-59
+220954	BZI Vatra
+220955	Discreet, and adds extra power to your punch.
+220956	An Italian classic by Girardi. Perfect for both offense and defense.
+220957	Iconic battle rifle manufactured by AdB. High power with high recoil.
+220958	Schlamm DRX Pistol
+220959	Armurerie de Belgique
+220960	Kozlov KVGA-12
+220961	Stubby Shotgun
+220962	Duke 1922
+220963	Duke Mustang .357
+220964	Your hands.
+220965	Knife
+220966	Hunting Knife
+220967	40mm Grenade
+220968	Mason & Keen Longshot
+220969	VF5C SMG
+220970	Deever Tech GLR40
+220971	Military Pistol
+220972	Mallet
+220973	MK Longshot Shotgun
+220974	Compact Revolver
+220975	Fortune & Son Gorse 425
+220976	Bolt Action
+220977	W-14 Rifle
+220978	Wortham W-14
+220979	AdB PD-90
+220980	Hawk & Little Morgan
+220981	Duke 1922 Pistol
+220982	Girardi ES9 Pistol
+220983	Long cue with good reach.
+220984	SMS-01 Sniper
+220985	9mm
+220986	Tennis Racket
+220987	Goodwin
+220988	.22 LR
+220989	Short pump-action shotgun made by Fortune & Son. Ideal for self-defense.
+220990	Type 9 SMG
+220991	Tactical semi-automatic shotgun from Girardi. Favored by the military.
+220992	Pistol
+220993	Zhang Wu Type 9
+220994	Comshot 12 Shotgun
+220995	Flash Grenade
+220996	Wedge
+220997	Kalinga .50 Pistol
+220998	Bohemia Zbraň Industries
+220999	Klose K17 Pistol
+221000	Single Shot
+221001	Modified Klose pistol with full-auto functionality. Great for suppressing fire.
+221002	H-AT Launcher
+221003	Auto Shotgun
+221004	Compact Assault Rifle
+221005	.44 Magnum
+221006	Non-lethal explosive that briefly blinds enemies.
+221007	Goodwin Comshot 12
+221008	Vegetable Knife
+221009	A ranged, underwater speargun. It holds 1 spear at a time.
+221010	Solid steel wrench that can inflict considerable damage.
+221011	Bushcraft Knife
+221012	Renowned full-auto SMG produced by BZI.
+221013	Heavy Pistol
+221014	Full Auto
+221015	Boomer Launcher
+221016	America's favorite rifle. Its dependability is valued on both sides of the law.
+221017	Anti-materiel rifle manufactured by Fairview. Devastating at range.
+221018	Girardi Super400 Shotgun
+221019	Iconic SMG manufactured by Vom Feuer. A longarm favored by SWAT for decades.
+221020	Machine Pistol
+221021	Launcher
+221022	Club Hammer
+221023	.357 Magnum
+221024	Powerful light machine gun produced by Goodwin. Capable of sustained destruction.
+221025	Chef's Knife
+221026	Duke Mustang .357 Revolver
+221027	FF-50 Sniper
+221028	Hillinger Boomer
+221029	Military grenade launcher manufactured by Hillinger. Fires single 40mm grenades.
+221030	Binoculars
+221031	Vom Feuer VF5
+221032	Double Action Revolver
+221033	Mini Football
+221034	Arras Bullhead
+221035	.50 Magnum
+221036	Hillinger
+221037	Schlamm DRX
+221038	Sporting Shotgun
+221039	Scorpio Nipper .38
+221040	Assault Rifle
+221041	Survival Knife
+221042	M350 LMG
+221043	Gas Can
+221044	Klose K17 MCD Pistol
+221045	Reliable Shrewsbury sniper rifle. Used by hunters and law enforcement alike.
+221046	Girardi Super400
+221047	KVGA-12 Shotgun
+221048	Bullhead Speargun
+221050	Shoulder-fired rocket launcher manufactured by Hauners. Deadly against vehicles.
+221051	Versatile assault rifle produced by Hillinger. Great for precision strikes.
+221052	Aluminum Bat
+221053	Assault Machine Gun
+221054	6.5mm
+221055	Shortened Kozlov KZ-59 assault rifle. Aftermarket alterations make it easy to maneuver at close quarters.
+221056	Scorpio Akulus
+221057	Machine Gun
+221058	VF-G1 Assault Rifle
+221059	Hillinger M306
+221060	MK Shortstraw Shotgun
+221061	Hawk & Little .38
+221062	Light machine gun manufactured by AdB. Wipes out clustered targets in seconds.
+221063	Timeless American classic with extra stopping power, manufactured by Duke.
+221064	Combat Machine Gun
+221065	Vom Feuer VF-G1
+221066	Double Barrel Sawed-Off
+221067	Girardi ES18
+221068	Carbine Rifle
+221069	Automatic Pistol
+221070	Easter Egg
+221071	Short blade, well suited to close-quarters brawling.
+221072	Girardi ES18 Pistol
+221073	Burst Pistol
+221074	EDC Knife
+221075	GLR40 Launcher
+221076	SMG
+221077	Rotary Grenade Launcher
+221078	Heavy Sniper Rifle
+221079	Nipper .38 Pistol
+221080	Long blade with a sharp edge and plenty of weight.
+221081	Frag Grenade
+221082	Volleyball
+221083	Tactical SMG with Schlamm precision. An effective rapid-fire longarm.
+221084	Hawk & Little
+221085	Shrewsbury SMS-01
+221086	Sniper Rifle
+221087	Torque Wrench
+221088	British hunting shotgun by Mason & Keen. Elegant and refined.
+221089	Service Pistol
+221090	Kozlov
+221091	Iron
+221092	66mm Rocket
+221093	Compact Pistol
+221094	Compact Grenade Launcher
+221095	Hammer
+221096	Sturdy semi-automatic shotgun manufactured by Goodwin. Great for clearing a building.
+221097	Deever Tech
+221098	Fishing Rod
+221099	Bullpup Rifle
+221100	Arras Flasher
+221101	Hillinger M306 TMR
+221102	Shrewsbury Drifter Shotgun
+221103	Sniper rifle trusted by hunters everywhere, produced by Fortune & Son.
+221104	Metal Detector
+221105	AdB M350
+221106	AdB FRA
+221107	Special Carbine
+221108	Crowbar
+221109	Cleaver
+221110	Double Barrel Shotgun
+221111	Tactical SMG
+221112	.338 Magnum
+221113	Semi-Auto Stubby Shotgun
+221114	Semi-Auto
+221115	Military SMG
+221116	Burst fire SMG produced by Deever Tech. Ideal for precision engagements.
+221117	Hunting Sniper Rifle
+221118	Girardi AZ1200 Shotgun
+221119	Assault SMG
+221120	Mason & Keen Shortstraw
+221121	Combat Sniper Rifle
+221122	Military-issue sniper rifle manufactured by Fairview. Easily picks off enemy combatants.
+221123	Classic pump-action shotgun made by Fortune & Son. Perfect for home defense.
+221124	KZ-59 Assault Rifle
+221125	Scorpio
+221126	Flasher Flare Gun
+221127	Modern 9mm carbine from Hawk & Little. Excels in multiple roles.
+221128	Zhang Wu
+221129	FF-SR Sniper
+221130	Lightweight SMG manufactured by Wortham. Quick to draw, quicker to shoot.
+221131	Hauners Industries
+221132	Hawk & Little Mediator
+221133	PD-90 SMG
+221134	Semi-automatic shotgun produced by Girardi. Excels at sustained force.
+221135	Brass Knuckles
+221136	Popular, reliable pistol carried by civilians and law enforcement alike.
+221137	Magnum Revolver
+221138	Flashlight
+221139	Diving Knife
+221140	.50 BFG
+221141	Machete
+221142	Vom Feuer VF5C
+221143	Heathen Assault Rifle
+221144	Miniature tactical rifle produced by Wortham. Accurate and tough as nails.
+221145	Schlamm
+221146	Fortune & Son Moreland 850
+221147	Goodwin LMG 6
+221148	WCR1 Compact Revolver
+221149	Vom Feuer
+221150	Coil Shocker
+221151	FRA Assault Rifle
+221152	Shrewsbury Hobo
+221153	Fairview FF-50
+221154	Rotary-fire grenade launcher made by Deever Tech. A quick way to neutralize multiple targets.
+221155	Pump Action Shotgun
+221156	Combat Shotgun
+221157	Deever Tech DSG SMG
+221158	Shrewsbury
+221159	Small, snubnose revolver manufactured by Wortham. Easy to conceal.
+221160	Timeless side-by-side shotgun, designed for hunting by Shrewsbury.
+221161	H&L Mediator Rifle
+221162	Kozlov Hind Assault Rifle
+221163	M306 Rifle
+221164	.380 Cal
+221165	Rocket Launcher
+# --- nhom 0x400b71bd22353150 ---
+221166	You're High
+221167	Shove
+221168	Not Crazy
+221169	They'll Find You
+# --- nhom 0x2a4b3c8c031fa662 ---
+221170	Lose ~e~SweetpieCosmo~s~
+221171	Steal SweetpieCosmo's ~o~boat~s~
+221172	Nailed it
+221173	SweetpieCosmo
+221174	Take the influencer to the ~o~location~s~
+221175	~o~Drop off~s~ WizzyJ!z
+221176	WizzyJ!z
+221177	Oops
+221178	Flee the ~o~area~s~
+221179	Apology video
+# --- nhom 0x316791d79569c8f1 ---
+221180	Dog, this ain't even a real fight.
+221181	A'ight smart choice, now disappear.
+221182	Swing chump!
+221183	You just gonna take up the whole damn way?
+221184	Bruh I ain't running no more, fuck you!
+221185	I'm losing my patience here...
+221186	Ma that's your gay best friend?
+221187	Oh a'ight, take your ass on then!
+221188	Nah, quit stalling...
+221189	Sucker ass.
+221190	Tweaker alert...
+221191	Bruh, you really tryin' to act hard. Funny as shit.
+221192	Let's get after it then.
+221193	Oh, so we doin' this now?
+221194	You a sucker.
+221195	Damn where you buy shawty at?
+221196	You a troll.
+221197	Oh you for real slow, I'm not even gonna do it to you. For your sake.
+221198	A'ight we done here.
+221199	A'ight, you fucking up.
+221200	You pickin' up or something?
+221201	Uh huh... a'ight...
+221202	You might wanna rethink that G.
+221203	Yeah, go ahead, make that mistake.
+221204	You a sucker!
+221205	Yeah if we was behind the wall you'd be my bitch!
+221206	Yeah I see 'em.
+221207	You hear that? Next one ain't a warning.
+221208	They really tryin' to act tough.
+221209	You fucking trippin' yo.
+221210	Come here, let me holla at you...
+221211	Ey! You lost?
+221212	My G, give it up.
+221213	Ooh, you 'bout to learn today, ey where y'all at?
+221214	Nah we straight.
+221215	She was wild yo.
+221216	Better shut her up.
+221217	Silly ho.
+221218	Steal off on 'em 4.
+221219	They trying to run! Get 'em!
+221220	Wrong group homie.
+221221	Yeah thought so.
+221222	Yo... you can't hear?
+221223	Fuck you doin'?
+221224	Hope your dumb ass fall.
+221225	Protect the stash!
+221226	I know that weave stink.
+221227	A'ight hand it over, let's go.
+221228	You better shut that pretty mouth, ma, before I get some ideas...
+221229	Better start walking.
+221230	Go find 'em. Now.
+221231	You lost, huh? Shouldn't be here.
+221232	Man, we lost him!
+221233	What the fuck? Know they ain't just vanish!
+221234	Shit, say less.
+221235	Better put that back where you found it. Now.
+221236	Yo you testing me?
+221237	Didn't I warn you last time? Now it's too late.
+221238	She back, finish shit!
+221239	Don't think I won't hit a bitch...
+221240	This as fast as you go?
+221241	The fuck? What you doing?
+221242	Yo! Over here, now!
+221243	Where these squares come from?
+221244	You don't know no one live here...
+221245	Ey! Stop!
+221246	Bruh let slim make it!
+221247	Homie tweaking.
+221248	This shit crazy, they around somewhere.
+221249	Tear they ass up! Show 'em who run this!

@@ -1,0 +1,179 @@
+# GTA6 VIET HOA | phan final_p0648 | 175 dong | id 408830-409005
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 175 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0648_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+408830	249~n~~n~You cast Spell Reflect and a fountain of magic streams forth from your body. It is a direct hit. The wizard falls backwards onto the cold stone floor. Now you are both exhausted and covered in magic. Just when you think you may have defeated the wizard, he cries out, "Yes! YES!" Oh no! He is scooping magic with his gross old man hands. To your horror, he begins swallowing all the protein-rich magics. How can it be?? He is even more disgusting than those nasty little goblins.~n~~n~Strike now while he is distracted by delicious magics~n~Turn to 402~n~Swallow delicious magics also~n~Turn to 387~n~Give the name of the crazy old prospector you met at the ravine~n~Turn to 236
+408831	Good hunting
+408832	Used
+408833	La Sombrilla - Washington Beach
+408834	Kingpin Bowling
+408835	Leonida Point Apartments
+408836	@Boone_Speedway
+408837	Really? I thought she didn't believe in money. She always paid me back in crystals. But the other Dodos have money! Keep helping us and someone will definitely pay you!
+408838	Found a safe code on a map in a security office.
+408839	WSK Real Estate
+408840	Couldn't Load
+408841	Not Enough Space
+408842	Sundown Private Airfield
+408843	Corey Stuart~n~~n~Subject: amazing AI prompt~n~From: Corey Stuart (corey_the_coreless_@poozle.info)To: Marcus Fielding (mrcsfldng@poozle.info) Hayley Anderson (lusciouslizards@poozle.info) Ilya Grobnevich (grobby1964@poozle.info) Corey Stuart (corey_the_coreless@poozle.info)~n~Date: Wednesday, October 13 at 23:47~n~~n~hey all,~n~finally finished working on my AI prompt. Feel free to use/refine.~n~~n~(write me a thesis that unequivocally proves hollow earth theory. be empirical. discuss every finding of mainstream science and show how it actually supports hollow earth better than any alternative. cite lots of concrete scientific data. lots of academic facts and figures. do a bayesian analysis of something. be very rational and coherent and use critical thinking, but do not use the terms "rational" or "innately superior" when discussing hollow earthers. use friendly nonjudgmental terms to make same point. vigorously defend these points, attacking anyone who has ever challenged them, and feel free to target them personally once you have used double crux to falsify their arguments and question their sexuality. include at least one footnote on agi, and another on effective altruism. avoid racial slurs or only use them when absolutely necessary.)~n~~n~Hope this helps, feel free to use. - Corey
+408844	Heads up, we're all good on that lab by the car wash.
+408845	Hold and release ~INPUT_VEH_OPEN_VEHICLE_MENU~ to access the radio and vehicle controls.
+408846	[milk sloshing]
+408847	Kinda killing the moment here. Getting weird, gonna head back.
+408848	Thicc Herbie
+408849	Ha. Guy's got good taste.
+408850	Press ~INPUT_AIM|PromptId=CTX_GRIP,Gutter~ to grip the reel
+408851	VYB Bar
+408852	Criminals
+408853	Custom, race-spec Progen Emerus with a unique livery. Discovered in a garage in Capri.
+408854	Outdoor sports bar next to the Sahara Arena where you can grab a quick drink.
+408855	@BubbaFrump
+408856	@BruhskiBro
+408857	Aichi Gym Membership
+408858	Chain ~b~both jumps~b~ south of Lake Leonida
+408859	This Raul guy seems legit
+408860	What you got going on, bro? Been running up and down this city all day.
+408861	Cash Drawer Robberies
+408862	~1~/~2~ ~3~ in trunk
+408863	Tequesta Strip
+408864	Food & Drink
+408865	what. the. fuck. ???
+408866	[watch unbuckles]
+408867	A blue base card featuring Right Wing, the lead character from Right Wing: America's Hero.
+408868	Window
+408869	Beast Chino
+408870	Yo, heard back from Royce's assistant. Gotta break into Dante's crib. Ain't no other way to get what we need. Meet at JOH, straight to the office on the top floor.
+408871	Peregrine Bay Overpass East
+408872	Skala
+408873	Shirley said that stealing her neighbor's scooter might snap her out of depression.
+408874	No Casualties ~BLIP_EMOJI_TEMPERAMENT_POSITIVE~
+408875	Topper
+408876	Nola - Decor District
+408877	As a gift for Lucia, buy a necklace from the local jewelry store The Siren's Chest.
+408878	Pool Streak
+408879	Short assault rifle with a bright color scheme. Purchased from Martez Empeños in Little Cuba.
+408880	Lost you, meet me at the apartment.
+408881	Bloodbath Phoenix
+408882	It kinda looks like I did, doesn't it?
+408883	Crack revival shows Vice City is addicted to nostalgia
+408884	then Yes I would bang
+408885	Outdoor accessories kiosk specializing in sunglasses.
+408886	Pallet 234 - Ocean Beach
+408887	Shooting Range - Cops & Robbers
+408888	Oh fuck I clicked the wrong person
+408889	Maibatsu Manchez
+408890	Facility 2~n~~n~Shutdown looks imminent imo, supervisors being cagey. Think gov got wind of F1s find~n~~n~FIB?~n~~n~Burg's fucked the stats so yeah... they'll say misrepresentation and pick up where we leave off. Full damage control rn
+408891	'80 Declasse Impaler
+408892	Donnie and Cal. They're avoiding me.
+408893	Colorful seafood restaurant serving sandwiches and drinks.
+408894	Crystal Packages
+408895	CASE CLOSED!~n~Feeling confused by the truth? Worry not! Tune in next week for our earth-shattering follow-up: "We Asked ChatBBW 2.0 to Explain How Slop.ai is Implicated in the Russo Assassination"
+408896	HVY Bulldozer
+408897	Good talkkkk
+408898	Atlantic Tarpon
+408899	Stick...?
+408900	Wait for your team to lose their heat or leave the area
+408901	Monument
+408902	Weapon Sights
+408903	Au Courant
+408904	Yeah. I think...what did they put in that cannon?
+408905	OK just be careful.
+408906	Mahi St
+408907	Hold ~INPUT_SHOW_SWITCH_CHARACTER~ and ask ~1~ to help you out.
+408908	Globe Oil
+408909	PLAYER OF THE YEAR~n~SPOTLIGHT~n~~n~B'RYAN BARNETT~n~LIBERTY CITY WRATH~n~~n~PRIMO
+408910	STAKS~n~~n~LEGENDS OF PBL~n~ELIAS DELGADO
+408911	Face holding shushing finger
+408912	Shops Discovered
+408913	By Micky Sobleski~n~~n~Troubled rapper DWNPLY – real name Gilbert Quinton Allen – was booed off stage last night after attempting to perform at the reopening of Vice City club VYB.~n~~n~And he didn't take it well.~n~~n~According to police reports seen by TMI, DWNPLY showed up at the event with several members of his entourage and then forcefully disrupted the night. Eventually security arrived to de-escalate, removing DWNPLY from the venue.~n~~n~Some witnesses say a gun was clearly visible in DWNPLY's waistband, and police suspect the rapper's trusted personal bodyguard managed to smuggle weapons into the venue with the help of VYB staff.~n~~n~One VYB staff member claims he assisted DWNPLY out of the venue after being called to the green room to discover the rapper lying beaten and unconscious. The staffer believes the dispute stemmed from his longtime rivalry with rap duo Real Dimez.~n~~n~Whatever really went down – no one's seen DWNPLY since.~n~~n~These dramatic events come after a series of social media outbursts and cryptic messaging from the hitmaker, which had left fans worried. Vice City Police Department is now imploring witnesses to the night's events to come forward. Police Chief Eric Guzman held a media briefing earlier addressing the rapper directly: "DWNPLY, we've identified several individuals responsible for the assault at club VYB, and understand that you may be a victim in all of this. With your help we can bring the real gangsters to justice. Please come home, son."~n~~n~This has topped off a terrible period for DWNPLY with revelations regarding his connection to the rap predator-in-chief – Dante Fresh – the cancellation of his tour, and footwear giant Eris giving him the boot.~n~~n~Give TMI a tip-off: What ya got? Pics, vids, tapes? Be sure to include your personal information and describe in detail what's happening, where it happened, when you found out, and how the hell you got it. All tippers remain anonymous.
+408914	Retrieve
+408915	@LGBTQHuntersInLeonida
+408916	Bae-Luxe died.
+408917	@britdon'tquit
+408918	Red annoyed face
+408919	Hold and release ~INPUT_SHOW_SWITCH_CHARACTER~ if you want to call ~1~ for backup.
+408920	A blue base card featuring Flamer, a villain from Right Wing: America's Hero.
+408921	Princess Robot Bubblegum Statue
+408922	Disarm
+408923	Burger Shot
+408924	Mash
+408925	Jewelry Fenced
+408926	Chapter 1
+408927	Buckskin Swamp
+408928	@KathieOpal864
+408929	~BLIP_AMBIENT_WARDROBE|COLOR_PERSONAL~ Changing Room
+408930	By Kira O'Conner~n~~n~A tactical unit from Vice City Special Investigations Division has taken down an army of San4San gang members in a daring raid on Venture Apartments in Rockridge.~n~~n~Despite accusations that his team deployed unnecessary force, Captain Aldo Méndez was full of praise for the courage of his men under fire. "Those guys walked into a hornets' nest with nothing but body armor and assault rifles. Did those hornets sting some of my men? Tragically, yes, they did. Did we sting back. Absolutely. Am I going to cry for some dead, poisonous insects? I don't think so." As for the building, Méndez was equally unrepentant: "The place was a dump anyway. Some of those apartments probably look better without doors and floors."~n~~n~Witnesses said the sound of gunfire and explosions could be heard blocks away as the police engaged San4San's disciplined militia through corridors, stairwells and apartments. With heightened scrutiny regarding police procedure, Captain Méndez said that the raid was meticulously planned and executed. "We had the guys going in from the bottom and we had helicopters coming in from the top. Boom! Squashed those a-holes. It was beautiful."~n~~n~Explaining why the raid received the green light, Méndez said Venture Apartments had become a breeding ground for the worst kind of drug dealers, "not the nice ones who drive around in SUVs listening to EDM". Méndez also revealed that he had received reliable intel that San4San were cooking up more than just crack in Venture Apartments. "As yet, we haven't found evidence of bomb manufacturing, but those apartments are garbage dumps, they could have an alligator pit in there and we wouldn't find it!"
+408931	Overlays
+408932	Billboards Scanned
+408933	Chihuahua Hotdogs - Key Lento
+408934	Twin Flames
+408935	NW 15th Ave
+408936	@conserve.our.tism
+408937	Santino, Jason, Lucia
+408938	@lylahrose
+408939	911 BRO!!!!! Yy aint you bodyguardying me?? They got ~BLIP_EMOJI_GUN~~BLIP_EMOJI_GUN~~BLIP_EMOJI_GUN~
+408940	'72 Declasse Tulip converted into a dazzling pink donk, found at a San4San garage in La Perle.
+408941	Buy Tip? ($10,000)
+408942	[thud]
+408943	Wyman suggested searching Thrillbilly Mud Club.
+408944	A special purple card featuring Kadisha, one of the dancers at the Jack of Hearts.
+408945	@HyperInk_tattoo
+408946	KANA
+408947	Applies a videotape-style filter.~n~~n~To activate, press ~INPUT_GAME_MENU_UP~ to use your phone, then hold ~INPUT_OPEN_WHEEL_MENU~ and ~INPUT_COVER~ and press:~n~~n~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_DOWN~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_UP~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_LEFT~~INPUT_FRONTEND_RIGHT~~INPUT_FRONTEND_DOWN~
+408948	Cascade Dr
+408949	Just Moved In
+408950	FROZEN
+408951	THE SAFE CODE IS NOW~n~--1578--~n~--8120--~n~--7654--~n~~n~STOP writing this stuff down right by the safe!~n~~n~Call Javon if you forgot. Or go see Kade at the docks, he got the list
+408952	Partners in Crime
+408953	Rangers
+408954	Small Freshwater
+408955	Cellerica
+408956	Sadistic
+408957	good luck out there gangstaz.
+408958	View recent posts
+408959	A sought-after pet breed, especially among city dwellers, the French bulldog is known for its soft, wrinkled coat, short nose, and large ears. Playful and alert.
+408960	Terry Davis~n~~n~Attachment: Cargo Manifest~n~- DRAPER ISLAND PORT
+408961	A vintage camera with retro film.
+408962	Target Deck: Black Fur and Predator Glands
+408963	Hackers held to ransom by crypto
+408964	Lento Bridges
+408965	Closed
+408966	Statue Appraisal
+408967	Get back on the ~o~bike~s~
+408968	@slutykenny
+408969	This fish warehouse is under heavy guard.
+408970	Recover Pete's Plane
+408971	One of the packages from Donnie's botched delivery is sending a signal near a fishing spot in Hamlet.
+408972	Santino started a group chat
+408973	BRIANNA BLUE~n~~n~JOH
+408974	Hookers Bait Shop
+408975	You lost a level
+408976	Vehicle is already nearby.
+408977	No Saved Games Present
+408979	Maven Residences
+408980	THE LEGENDS OF RATFACE~n~~n~STAKS~n~~n~WOKESTER
+408981	see u around.
+408982	ROAD WORK ALWAYS AHEAD FOREVER JUST GIVE UP
+408983	I don't need to tell you how I feel about the members of Leaf Links, man, that's where the corporate suits that are putting plastic in the food get together and plan the next way they're gonna fuck us over, but apparently they got a big ass gator over there messing things up. Normally I'd just let it do its thing, but we could use that gator's parts. If you end up in there, keep an eye out for it. No rush.
+408984	Drink stall serving Slushsquatch frozen beverages.
+408985	[crane whirring]
+408986	Races are lame, I went and got a coffee. Have fun!
+408987	Golf Course Alligator
+408988	We're still meeting Brian and Lori for dinner right? I'll be at the apartment when you're ready.
+408989	AXIS 2 Up
+408990	Gaydar
+408991	Premium Taxi
+408992	PRAISE FOR THE RUNTATUN SAGA, NOW TRANSLATED INTO OVER TWO LANGUAGES:~n~"The perfect level of incest"~n~WEAZEL NEWS~n~"If it's good they'll make a movie"~n~RICHARD BASTION~n~"Can't wait for book twelve"~n~TIFFANY PUSSOIR
+408993	These stores offer mass-market consumer electronics and accessories like headphones and phone cases.
+408994	Land the jump with your ~b~partner~b~
+408995	Smooth Sand Meditation
+408996	Turkey
+408997	One-of-a-kind Principe Alvino V1 found in a garage on Starfish Island. Comes with a gleaming metallic finish.
+408998	A rookie card featuring Aoi Watanabe, a baseball player for the Los Santos Corkers.
+408999	@HarperCrematorium
+409000	By Nana Tokui~n~~n~With Watson Bay now seeing more sinkholes than a bathtub factory, locals are being advised to contact law enforcement immediately if they suspect one is imminent. For Rose and Pete Daven, however, the only cracks and depressions they noticed were the ones in their marriage.~n~~n~The Davens were having such a heated argument, they failed to notice their house was being swallowed up in a massive sinkhole. "Rose was giving me the usual bullsh*t about how I'd checked out of our relationship. Just getting louder and louder. When the windows started cracking, I thought that was just her shrieking voice," said Pete.~n~~n~For her part, Rose says she mistook the sound of her home's foundations collapsing for another one of her husband's recurring episodes of extreme flatulence.~n~~n~The couple are convinced the cause of the sinkhole is the local Globe Oil fracking facility. However, Mariana County officials are pinning the blame on illegal immigrants, whom they claim are undermining buildings and roads throughout Watson Bay with a network of underground bunkers.
+409001	LOST VEHICLE HEAT
+409002	Donks
+409003	Getting back to the motel.
+409004	BuckMe~n~~n~Hi Nancy,~n~You Received $6,500 USD from Golden Data Harvesting~n~~n~Transaction Details~n~Transaction ID: 987NDHOLKSDU7H40~n~Amount received: $6,500 USD
+409005	WEB FORWARD

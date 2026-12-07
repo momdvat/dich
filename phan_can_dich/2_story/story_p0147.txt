@@ -1,0 +1,320 @@
+# GTA6 VIET HOA | phan story_p0147 | 313 dong | id 49894-50206
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 313 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0147_ban_dich.tsv
+# --- nhom 0xe1706a8c848e2292 ---
+49894	Package secured, heading to the exfil.
+49895	~sl:0:1.05~You wanna go...~sl:1.11~back to mine?
+49896	Only for a minute though. We're gonna sort it out.
+49897	It's... it's sucking me in.
+49898	If he's got bands I'm getting one.
+49899	Yeah, you know what? This is such fucking bullshit!
+49900	Nah. Go somewhere else.
+49901	Stop your fucking car!
+49902	I'm security, I should stay with you.
+49903	Tag him and bag him!
+49904	~sl:0:2.07~Hey, you got a breath mint? Huh?
+49905	Nah. Ain't yo' night.
+49906	~sl:0.74:1.4~Oh my God...
+49907	~sl:0:0.9~Yeah.~sl:0.85~I know, I think this sucks...
+49908	All super buff up there. Super strong.
+49909	Can you go, please?
+49910	~sl:0:0.9~Yeah!
+49911	We gotta figure out a plan, the whole family.
+49912	~tone~ [sigh] ~tone~Okay, fine.
+49913	This is super lit.
+49914	Don't. Those guys who hit the Megamundo party took Andrés' kid.
+49915	The old man is gonna be retiring soon,
+49916	This is the best night ever.
+49917	You got any- you got any blow?
+49918	Oh, I'm sorry about that. I will talk to them.
+49919	Gotta get to the elevator.
+49920	Just stuff online.~n~~m~Oh.
+49921	I wish they woulda just taken me.
+49922	Ugh... alright, yeah...
+49923	What happened to the drinks, bro?
+49924	You got 'em.
+49925	~sl:0.64~Fuck.
+49926	~sl:0.94:1~Agh! Ahh!
+49927	Yo, I'm security for Andrés de León.
+49928	~sl:0.27~Donatello!
+49929	J-Dog! What the fuck is happening?
+49930	Yeah, I think I'm okay for right now.
+49931	~sl:0:0.9~Yo, when you-
+# --- nhom 0x01b4dfa9b3ac2bbc ---
+49932	How? How is this happening?
+49933	What? What do you want from me?
+49934	Don't let them escape!
+49935	They must be suicidal.
+49936	Jesus! Okay, okay, okay!
+49937	Hey! Okay! I get it!
+49938	Anyone tries to leave, you stop them and come find me.
+49939	Hey, hey, what?
+49940	I-I can't reach them!
+49941	Fuck, fuck, fuck... It's okay, I had a good life... Goddamn it, no I didn't!
+49942	I am thinking of best punishment for you. Until then, sit in corner and think about what you've done.
+49943	You are never allowed even close to the garage again.
+49944	Oh fuck me, why?
+49945	You all must die now!
+49946	You eat like a pig.
+49947	Look at this motherfucker. I bet they actually do sex with their mother.
+49948	Why are you wearing nice clothes? It does not suit you.
+49949	Nice to see you both.
+49950	Suck bullets!
+49951	Ah fuck! I lost mine!
+49952	Egh, sick.
+49953	This one is all mine, you have fun with the other.
+49954	They are behind cover!
+49955	Chase him!
+49956	They probably have the top shelf vodka in here somewhere...
+49957	Get them!
+49958	I have her! Go after him!
+49959	Whoa, the hell?
+49960	Don't! Don't do this!
+49961	Pussy has protection on their chest!
+49962	See you both soon.
+49963	No leaving.
+49964	Agh! Fuck! They got me!
+49965	I want to get a picture of Giorgio's face tattooed on my butt cheek kissing my ass crack.
+49966	Oh okay, now we're talking.
+49967	Get away from us, or do you want to make enemies?
+49968	Hey, hey, take it easy!
+49969	No garage access for you.
+49970	Fuck! I can't die, I'm at my prime!
+49971	Gigi, man.
+49972	You like it rough, huh?
+49973	Is better than that shit hole that burnt down, huh?
+49974	He must have low intelligence!
+49975	Maybe I give you tattoo. I think “pig” would look good on your forehead.
+49976	Did you go insane?
+49977	Give it a rest.
+49978	Nope. Can't go there.
+49979	What? I don't see them anymore?
+49980	Die, scum!
+49981	Trying to stay positive.
+49982	Does Giorgio pay you enough? If you want, I will go squeeze his balls until he gives you a raise?
+49983	Stop hiding, let's have some fun!
+49984	No! I'm going to leave, and you are going to kill yourself, okay?
+49985	This woman is psychotic!
+49986	Until next time, shooter.
+49987	No entry without key, dumb-dumb.
+49988	You're surrounded.
+49989	If you kill me my ghost will terrorize your bloodline for millennia!
+49990	See you later, big guy.
+49991	This will be a better world without her in it!
+49992	He's a dead man walking!
+49993	What even the fuck?
+49994	Now where are you going?
+49995	How much for one night?
+49996	Whatever, you can't access anyway.
+49997	Fuck. They got away!
+49998	Hello, you piece of shit.
+49999	Goodbye, girl.
+50000	I got him! Get the woman!
+50001	Get out my way.
+50002	Go after her!
+50003	That's idiotic.
+50004	Orcas said you did good. I barely believe it.
+50005	Drowning your sorrows? I would be doing the same.
+50006	Still don't like you.
+50007	Hey, army man.
+50008	Hello, Kat.
+50009	Just doing my job.
+50010	Walk it off, pussy.
+50011	Fuck off, you bastard!
+50012	Oh shit, here we go...
+50013	You like it here, huh?
+50014	You did workout? I already did three today.
+50015	The cops are here!
+50016	Almost dying is what I live for!
+50017	I knew it was you, Mattia. I smell cheese from a mile away.
+50018	Jesus... This is fucked up!
+50019	Are you trying to disrespect me?
+50020	I want to try benching the pregnant one. I know I could bench her little Italian husband with one hand.
+50021	Come on you fucking pussies! Full power!
+50022	Help! I'm very injured!
+50023	The fuck are these people?
+50024	Let's show them how Albanians fight!
+50025	Hello, bitch.
+50026	Where did she go?
+50027	You still alive. You good?
+50028	Fuck! Not fair!
+50029	You like this country? Why don't you come back with me to Albania, I show you nice time.
+50030	Ugh! Come on! I'm losing my erection!
+50031	Yeah, yeah, okay.
+50032	You are going to hell, you weak, weak man!
+50033	Anyone see them? Did they get away?
+50034	Get back, you're in the danger zone.
+50035	We're untouchable.
+50036	Have a pleasant night.
+50037	Good evening.
+50038	I hear you are better fighter than you look.
+50039	Say your prayers!
+50040	You are good at your job, don't stop that now.
+50041	I look too good to die!
+50042	People like this piss me off...
+50043	Move in close!
+50044	Urgh ow.
+50045	Stand up for yourself. Try take me down. I could use the exercise.
+50046	If you are going to do drugs, be an adult about it.
+# --- nhom 0x6f237815b415ca0e ---
+50047	~sl:0:3.53~I'm injured, okay? This uneven sand screwed up my running technique.~sl:0.25~I might sue the city about it.
+50048	Don't... don't you dare. Don't you dare!
+50049	You looking for more people to rob?
+50050	Sorry, don't think that wallet's coming back.
+50051	Hey, what are you doing? Is that my wallet?
+50052	What's that for, bro? You gonna get some revenge on the dogs?
+50053	Hey, get out of there... Get outta there!
+50054	Shit, bro, let's go then! I'm not too fucked up to fuck you up!
+50055	~sl:0:2.94~What's your deal? You wanna go? I'll fuck you up!~sl:0.22~I'll fuck you up like I woulda fucked up that dog if it wasn't so fast!
+50056	~sl:0:1.74~Oh fuck you, bro! Fine!~sl:0.1~You're as bad as the dog! I hope you get hit by a car!
+50057	Hey, found this for you.
+50058	~sl:0:2.84~What the fuck you doing, bro? I got that money out for the strippers!~sl:0.09~That's my stripper money! Fuck you, bro!
+50059	Bro, I'm not really looking my best right now...
+50060	That dog had the right idea. Gimme whatever you got.
+50061	Ugh... shit. Ah...
+50062	~sl:0:1.13~Stop!~sl:0.63~Stop! Fucking dog! I hope you get run over!
+50063	Try not to get mugged by any more dogs...
+50064	~sl:0:3.36~Ugh, whatever... last night a delivery guy robbed me.~sl:0.22~Everyone's against me.
+50065	Hey! Get outta there!
+50066	Hey, man. Found your wallet for you.
+50067	Watch out for dogs I guess...
+50068	Yeah, sure. You're welcome.
+50069	Obviously not! Or I would be kicking the shit out of that dog right now. It's not animal abuse if it robbed you.
+50070	Sorry, man. Think your wallet's gone.
+50071	~sl:0:3.82~See, I should be like you, drunk on the beach, having a good time.~sl:0.29~Instead I'm getting my stripper money stolen by random animals.
+50072	~sl:0:1.75~Oh shit, how'd you catch it?~sl:0.57~It probably wasn't running as fast because you're not as threatening as me.
+50073	You okay now?
+50074	~sl:0:0.93~Whatever, bruh.~sl:0.06:3.26~The dog caught me off guard, but I'm ready for anything now.~sl:0.19~Dogs, cats, lizards. Humans. I'm gonna fuck 'em all up!
+50075	Where you taking that?
+50076	I don't want it to get stolen again, so maybe I'll hold on to it.
+50077	Yeah, got my shit back. Nothing you can do about it now, asshole!
+50078	Pick up those legs! He's got four!
+50079	Pump those arms!
+50080	You just gonna let that dog take your money?
+50081	In the dog's defense, you're a pretty easy target.
+50082	Hey! Sit! Stay!
+50083	~sl:0~Bad dog. That's my job.
+50084	What are you doing? Are you laughing? Are you laughing at me?
+50085	What? Are you stupid? Of course I want it!
+50086	~sl:0:3.69~I was gonna hit up the strip club later, got a bunch of cash out.~sl:0.31~How am I supposed to make the strippers remember me now?
+50087	Good girl. You really know what you're doing, don't you?
+50088	Maybe I'll just hang on to this for you...
+50089	~sl:0:2.62~Bruh, thank you, I hope that dog got what was coming.~sl:0.23:1.97~If this stupid sand wasn't so uneven,~sl:0.11~I would've caught it and fed it to a shark.
+50090	~sl:0:3.34~This sucks ass, bro. I'm definitely suing the city.~sl:0.48~All the ads have hot chicks on the beach, not dogs stealing your shit.
+50091	Bad dog. Stealing wallets is a people thing.
+50092	~sl:0:3.9~Excuse me? That's my wallet, right? Can I have it back?~sl:0.36~What happened to the dog, did it get run over by a truck? I hope so.
+50093	Bro, watch it. I'm injured here.
+50094	Stop, you stupid fuckin' dog! Someone shoot it!
+50095	Too bad about your wallet. I'll take whatever else you got, though.
+50096	Whoa, hey, come back! Give me my wallet, bro! Don't be a dick!
+50097	What's up, bro? You looking up how to kill a dog or something?
+50098	Hey, stop that dog! Got my fuckin' wallet!
+50099	Aw, alright, well... The dogs'll get what's coming... Eventually...
+50100	What? You find it funny? You find me getting mugged by a dog funny?
+50101	Hey, I think this is yours.
+50102	~sl:0:0.7~Okay.~sl:0.83~You're welcome, I guess.
+50103	~sl:0:2.77~Sorry, bro, you're not invited to what I'm getting into later.~sl:0.31~You're not at my level.
+50104	Hey. You still want this, or should I hold on to it?
+50105	Gotta run faster than that, bro!
+50106	Alright. Bye, girl! Keep hustling.
+50107	What the fuck is going on here? The beach is fucking weird.
+50108	Oh shit, bro, the beach is a fucked-up place. I'm out.
+50109	Yeah, who's a good little thief?
+50110	~sl:0:2.6~Oh shit, that's my wallet, right? Hand it over!~sl:0.31~Did you find the dog? Did you beat its ass?
+50111	I said no. No!
+50112	Whoa, fuck yeah! You killed that stupid fuckin' dog! Thank you.
+50113	Alright. Bye, girl! Don't get caught!
+50114	Hey, figured you'd want this back.
+50115	Bad! No!
+50116	Oh, you wanna hang out?
+50117	~sl:0:2.62~Whoa, nice, thanks! How'd you catch it?~sl:0.19:1.52~Are you one of those fitness chicks?~sl:0.25~Normally I'm really fast and strong, just so you know.
+50118	~sl:0:3.35~Bro, that is a weird ass outfit. Is that what chicks are into?~sl:0.55~'Cause the only attention I've gotten out here is from the dog.
+50119	Stay away from there! Goddammit!
+50120	Hey. Hey! Look at me. No! No!
+50121	If you wanna get mugged by a human, let me know.
+50122	Just give me my wallet! I'm not gonna let you do me like the dog did!
+50123	Sucks to be you, bro.
+50124	~sl:0:2.95~Man, this beach was supposed to be hot chicks and parties.~sl:0.2~Instead it's chicks wearing weird shit and dogs stealing stuff.
+50125	Hey! Stop! Heel!
+50126	Look at you, little professional.
+50127	~sl:0:0.9~What do you want?~sl:0.3~If it's money, you'll have to ask that dog, it's got all mine.
+50128	You looking for another score?
+50129	Hey there. You get something good?
+50130	~sl:0:3.76~Holy shit, yes! That's what you get, asshole dog!~sl:0.37~Good job, buddy, keep killing dogs out here!
+50131	~sl:0:2.79~Most people say I'm fucked up for saying we should kill more dogs,~sl:0.15~but you fucking get it! I have a whole list of dogs I want dead.
+50132	I mean, do I look good though? Is the light hitting my abs right?
+50133	Actually, I think I want that wallet. Give it back.
+50134	Bad dog! No. No! Bad dog! No!
+50135	Who's getting that money? That's you. That's you, girl!
+50136	Are you fucking with me? Give me my wallet back!
+50137	Aw, you wanna come with me?
+50138	~sl:0:2.85~Why are you being a freak? Man, I was supposed to relax~sl:0.11~and look at big asses on the beach. Not this bullshit.
+50139	~sl:0:2.21~Damn, did you trip in the sand too?~sl:0.32~But, like, also get run over or something?
+50140	What you got there? Some guy's wallet?
+50141	The fuck is wrong with you? The dog took everything! Go rob the dog!
+50142	Credit where it's due, the dog picked a good target.
+50143	On second thought... I'll keep the wallet. Hand it over.
+50144	What you get? Look how proud you look, taking that guy's money....
+50145	Wow, you been busy, haven't you?
+50146	~sl:0:4.61~Fuck! Fucking asshole dog. Do you think someone trained it to do that?~sl:0.28:1.87~Some kind of criminal dog thief ring?~sl:0.2~In this city I honestly wouldn't be surprised...
+50147	~sl:0:2.41~Alright, Jack of Hearts is back on!~sl:0.37~Having some chick grind on my leg is gonna fully heal it. Later, bro.
+50148	~sl:0~Oh, that wasn't the first guy you've robbed, huh? Hm, good taste.
+50149	~sl:0:3.32~No, I'm not, actually. A dog just stole my wallet.~sl:0.2:1.83~Last night I got robbed by a delivery guy!~sl:0.12~Soon the birds are gonna start robbing me too.
+50150	~sl:0:0.9~Oh fuck you!~sl:0.15~If I didn't trip in this uneven low-quality sand, that dog would be fucked!
+50151	C'mon girl, you know you'll never make it doing petty theft. Aim bigger.
+50152	So... Robbed by a dog...
+50153	~sl:0:2.65~That shit's not happening again, bro. I'm on alert now.~sl:0.2~Any dog that comes near me is getting kicked just to be sure.
+50154	Uh, okay, couldn't just hand it to me? I'm injured here. Whatever.
+50155	These are low-level scores. You need to aim higher.
+50156	We're not, like, hanging out now, okay? I have cool plans and stuff.
+50157	~sl:0:1.78~I was gonna go to Jack of Hearts later,~sl:0.03~had a bunch of fucking cash. Fuck!
+50158	You know what? Fuck this, fuck dogs, fuck the beach and fuck you.
+50159	Yeah... It's a bad day for you, dude.
+50160	Holy shit! What the fuck?
+50161	Hey, if you ever wanna get mugged by a person, I could make that happen.
+50162	~sl:0:2.9~Hey, screw you! It caught me off guard, alright?~sl:0.25~If I could've warmed up, I would've got that wallet back!
+50163	Hey. Look at you.
+50164	~sl:0:3.38~Fuck... ow... shit...~sl:0.51~I think I pulled something... Can you sue a beach?
+50165	~sl:0:1.39~I got your wallet back, but...~sl:0.72~Y'know, it doesn't seem like you want it that bad.
+# --- nhom 0xc87906cd4b274997 ---
+50166	Killing it, bro...
+50167	Whoa, I'm not about that...
+50168	Hey, how's it going?
+50169	Ugh, come on, yeah...
+50170	Aw man... shit. Fine! Fuck!
+50171	Turn it up, baby!
+50172	Go... you should go...
+50173	Hey! Shit wait... we good, right? You chill?
+50174	Nah wait! No pics! No evidence!
+50175	Oh shit! Scatter, yo!
+50176	You must be Ocean Rescue's number one lifeguard, huh?
+50177	'Kay, fun's over. Gimme your money, man.
+50178	Raptorade and pocket powder... bad combo...
+50179	Uh-huh! Uh-huh!
+50180	Man, I fucking love you!
+50181	Oh! Oh fuck... nah, that's wigging me out.
+50182	Urgh. I knew it... I just knew this would happen... There!
+50183	Their loss, bro.
+50184	Hey, it's their loss.
+50185	Party's over, man.
+50186	Pssh. Lightweight.
+50187	Aw no, no. You making my head like whoa...
+50188	Welcome, welcome! Help yourself to whatever you want, what's mine is yours...
+50189	Hey! My deputy!
+50190	You snacky, huh? 'Cause I'm not about that. I'm strictly powders and liquids, y'know? That's the secret.
+50191	Maybe? I got no idea 'cause, bro, this brain's not making memories...
+50192	The gals back in Ludendorff would love this!
+50193	Aw yeah...
+50194	Wow, cool party...
+50195	Yo, there's no way your ass is saving lives tomorrow...
+50196	Lightweight.
+50197	Pssh. The party don't stop till Manny Muscles drops, That's the rule. And yo, I never drop.
+50198	Ay, see ya!
+50199	Ahh, fuck yes!
+50200	Cool crowd...
+50201	Oh yeah. Yeah, bro! Let's go, woo!
+50202	Nah, party's done, yo. Timeout.
+50203	Ugh fuck...
+50204	Yeah, chug it, broski!
+50205	So, how do you know Manny?
+50206	C'mon! Dance, yo! Dance with me!

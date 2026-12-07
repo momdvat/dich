@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan story_p0151 | 350 dong | id 51182-51535
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0151_ban_dich.tsv
+# --- nhom 0x8057ec31e1d53c13 ---
+51182	~sl:0.21~You fuckin' scared all of a sudden? Get out!
+51183	~sl:0:2.57~Yo, Lu? I handled him.~sl:0.94~Just had some shoes and underwear. Fuckin' creep.
+51184	see about that door.
+51185	~sl:0.35:1.23~Bye, asshole!
+51186	Don't worry, I'm comin'!
+51187	C'mere, you piece of shit!
+51188	'Ey! 'Ey! Take that shit outside!
+51189	Yeah, I know the one you mean.
+51190	Ah! You fuckin' asshole!
+51191	~sl:0:2.97~Yeah, I don't think they were after my panties.~sl:0.6:1~Or yours.~sl:0.51~Think it was about the previous tenant, what was her name? Vanessa?
+51192	~sl:1.83~Get back here!
+51193	~sl:0.58:1.36~Are you kidding me?
+51194	~t~In Spanish: Who the fuck?
+51195	Get out the fucking car!
+51196	Ah, shit. I still got my guy.
+51197	Fuck. Never mind. Hang on.
+51198	Fuckin' bitch.
+51199	And if a couple of dumbasses can break in, then-
+51200	'Ey, I just wanna talk!
+51201	Lu? Hey! I left the bag.
+51202	Aww, fuck, c'mon.
+51203	You think I'm fucking with you?
+51204	You're not gettin' away!
+51205	Okay. Be right over.
+51206	I'm holding the door.
+51207	Well? You know what to do.
+51208	Fucking bitch!
+51209	Y'all are gonna have to pay for whatever the fuck you break!
+51210	Hey! Get back here!
+51211	What the fuck, man?
+51212	Leave it alone!
+51213	Alright, hang on.
+51214	Gonna take more than that!
+51215	What about that storage place? The, uh,
+51216	Yeah, yeah, hold on.
+51217	~sl:0:1.18~You left the bag?~sl:0.72~Whatever. Alright, hang on.
+51218	Argh! What the hell?
+51219	You think I won't catch you?
+51220	Wanna die? Just tell me who sent you!
+51221	Entry's in the back corner.
+51222	~sl:0:1.1~Ah, fuck!
+51223	You left it? Fuck, okay. Hopefully it didn't have our shit.
+51224	One for me, one for you.~n~~m~Okay.
+51225	Yeah. I got this.
+51226	Er, Lu? We go in down here.
+51227	Jay? Jay! The bag is toast.
+51228	They found us before, Lu.
+51229	Jay? Yeah, shit, sorry.
+51230	~sl:0:1.02~Safe enough.~sl:0.67:1.43~As long as no one knows about it.~sl:0.64~We could keep other stuff here, too.
+51231	~sl:4.32:1.45~Get the fuck out of there!
+51232	Hey, Lu. Sorry about that.
+51233	I didn't know she had a boyfriend!
+51234	~sl:0.69~~tone~ [laughs] ~tone~Eat a dick!
+51235	Yeah, wait till I catch you!
+51236	Fuckin' fuck you!
+51237	I can't let this guy get away.
+51238	C'mon, asshole. Where you at?
+51239	Lu! Ah, fu- the bag's cooked.
+51240	~sl:0:1.97~I don't like being out with this hard drive.~sl:0.25~Can we just get there, please?
+51241	~t~In Spanish: Fuck, no!
+51242	Hey. Lost you there. I'm at the locker, A726.
+51243	I'm not coming out while you're there!
+51244	Tell me who the fuck you are, and give me my shit!
+51245	big yellow building, you can see it from the highway.
+51246	Alright, never mind about the bag, what about the drive?
+51247	Goin' somewhere, fucker?
+51248	Hey, motherfucker!
+51249	Come on. Let's just get this done.
+51250	Get the fuck out here!
+51251	That's weird.
+51252	Mm-hmm, I know the one you mean.
+51253	You wanna wait for your friend, is that it?
+51254	Yeah, it's better this way. For now, at least.
+51255	Fuckin' moron!
+51256	There it is. Think it's safe?
+51257	You're mine, asshole!
+51258	The bag is still here.
+51259	It's better this way, for now.
+51260	Leave it!
+51261	Fuck, you psycho!
+51262	Fuck, okay. I hope they didn't get the bag.
+51263	~sl:0:2.16~Damn, shit's gotta be tough if you got people~sl:0~breaking into your place to steal your underwear.
+51264	Hey, over here...
+51265	Can we just get to our locker, please?
+51266	Let's just get to the storage place, okay?
+51267	Shit! Hang on!
+51268	Yeah, here.
+51269	Gimme the bag and tell me who tipped you off!
+51270	You back off!
+51271	The hard drive and statue are still here.
+51272	Yo, come on. It's Big House Storage. I've booked us a unit.
+51273	Here, keys.
+51274	Let's just find it, Lu.
+51276	Why'd they send the pussy-bitch, huh?
+51277	Fuck you, fuck you!
+51278	Yo, watch it, man- Fuck!
+51279	I'm gonna fuckin' kill you!
+51280	Leave me alone! I don't know you!
+51281	S-stay the fuck away from me!
+51282	Oh, you're fucking done!
+51283	Jay? Jay! I left the bag.
+51284	Fuck off, lady! It's not even your place!
+51285	Ah, fuckin' great.
+51286	You ready to die for that shit?
+51287	You think I'm fuckin' playing?
+51288	~sl:0:2.4~Lu! Hey, I knocked this guy out.~sl:0.41~Just had shoes and underwear. Fuckin' creep.
+51289	The hard drive's still here.
+51290	You're not catchin' me, bro!
+51291	~sl:0:2.14~Jay! This guy's out cold.~sl:0.48~He just had a bunch of underwear. Fucking pervert.
+51292	~sl:0:1.16~Hi, you guys just book?~sl:0.21:3.46~ Okay, I got you in A726 up on Seven.~sl:0.84~ Elevator's right there.
+51293	You can't hide in there all day.
+51294	Hey! Fucking move!
+51295	What the fuck, Jay? I'll meet you at the storage place.
+51296	Gotcha now, you son of a bitch.
+51297	~sl:0:1.79~Hey, I got him.~sl:0.55~He just had a bunch of underwear. Fucking pervert.
+51298	Ah, fuck, hang on.
+51299	Leave me alone, asshole!
+51300	Who put you up to this?
+51301	Let's just get this done.
+51302	What about that storage place?
+51303	Won't start, huh? Come out of there!
+51304	You're fucking crazy!
+51305	I'm going back to the apartment. Call me when you check the bag.
+51306	One for you, and one for me.
+51307	Fuckin' dick.
+51308	Fuck off, you crazy bitch!
+51309	Right behind you, asshole!
+51310	Give me my shit back!
+51311	How'd you find us?
+51312	what about the drive?
+51313	Last call. Come on.
+51314	This way, Jay...
+51315	~sl:0:3.72~"Yo?" That's all you got for me? Okay.~sl:0.73~I found the locker, A726. So, get back over here.
+51316	You better stop fucking running!
+51317	~sl:0:0.91~Move!
+51318	I will fucking shoot you!
+51319	Fuck! Oh, fuck!
+51320	Park anywhere. Looks like the entrance is at the back, there.
+51321	Big yellow building, you can see it from the highway.
+51322	You expecting anyone?
+51323	Fuck me, fuck me!
+51324	Yeah, never mind about the bag,
+51325	Are you crazy, bro?
+51326	A726. Where is that?
+51327	Quick little fuck.
+51328	Tell me what the fuck you were doing in there!
+51329	You wanna get shot?
+51330	It's not safe rolling around with this hard drive.
+51331	See what happens?
+51332	Doing a little stair workout?
+51333	~sl:0:1.57~Hey, Lu! I got him.~sl:0.55~He just had shoes and underwear. Fuckin' creep.
+51334	You're gonna get shot!
+51335	I don't wanna be out with this thing longer than we have to be.
+51336	Thank fuck for that.
+51338	See what the fuck happens?
+51339	Oh, you're done, asshole!
+51340	Yeah, no one's gonna come looking for this in here.
+51341	~sl:0:1.76~Jay, I took care of him.~sl:0.7~He just had a bunch of underwear. This fucking pervert.
+51342	You fucking idiot!
+51343	Just... meet me at Big House storage, okay?
+51344	You're fucking dead, you hear me?
+51345	What else do you think we keep in here?
+51346	Stop that guy!
+51347	You fucked with the wrong people!
+51348	~sl:0:1.16~Hi, you guys just book?~sl:0.22:3.49~Okay, I got you in A726 up on Seven.~sl:0.81~Elevator's right there.
+51349	Yeah. It's the secret.
+51350	Hey! Hard hats only!
+51351	This train's leaving, Lu.
+51352	Come on, I got us a unit at Big House Storage.
+51353	Y'know, let's just get to the storage place?
+51354	Right fucking behind you!
+51355	~tone~ [exhales] ~tone~Don't worry, the hard drive's still here.~tone~ [laughs] ~tone~
+51356	Ahh, God!
+51357	I'm gonna fucking kill you!
+51358	~sl:1.04~You fucking shot me!
+51359	You're dead, motherfucker!
+51360	~sl:0:2.37~Yeah... they kinda weird, though.~sl:0.57~Make sure they don't stay too long.
+51361	Fuckin' leave me alone!
+51362	Please! Fuck off!
+51363	~sl:0:1.49~Thanks, asshole!~sl:0.27~Man, they don't pay me enough for this shit.
+51364	Don't make me shoot you!
+51365	~sl:0:2.13~Yeah, twenty bucks a month. I'm telling you, man.~sl:0.1~These days, baldness is a choice.
+51366	Oh... uh, yeah. Thanks, Marv.
+51367	Yo, chill!
+51368	Oh, you wanna play with me? Then let's fuckin' play.
+51369	Fuck me. Fuck me. Fuck me.
+51370	Fuckin' great.
+51371	Oh, thank fuck for that.
+51372	Let's get back to the apartment, see about that door.
+51373	~sl:0:1.45~I dunno. Like, a go bag?~sl:0.1~Cash, clothes, things we need in case of emergency.
+51374	Goddamn idiots!
+51375	We got "friends?"
+51376	What, you serious? Ah, what the fuck? Alright, hang on.
+51377	Ah! Aw, fuck!
+51378	C'mon! I need this shit!
+51379	Open it up.
+51380	Fuck! Hold up!
+51381	Oh- fuckin' thanks, I guess.
+51382	Hey! What the hell are you doing?
+51383	Drop the fucking bag!
+51384	Okay, I'll come pick you up.
+51385	Call me when you check the bag. I'm going back to the apartment.
+51386	Just what we needed.
+51387	Are we sure this is safe?
+51388	~sl:0:1.59~Your friends was up here lookin' for you.~sl:0.29~I think they waitin' on you upstairs.
+51389	Hey! The fuck is your problem?
+51390	~sl:0:2.14~Safe enough, as long as no one knows about it.~sl:0.09~We could keep other stuff there, too.
+51391	Yo, fuck you, bro!
+51392	Mm. Makes sense.
+51393	See what you made me do?
+51394	~sl:0:1.81~Jay, I took care of him.~sl:0.65:2.94~He just had a bunch of underwear. This fucking pervert.~sl:0.66~Where you at?
+51395	~sl:0:3.13~Wait, you mean we've been sitting on a treasure trove~sl:0:2.83~of valuable panties this whole time and we didn't even know it?~sl:0.49~We coulda cashed out, bro!
+51396	Another fucking locker.
+51397	Don't move, asshole!
+51398	You little fuck...
+51399	~sl:0:1.4~Excuse me.
+51400	Lu?~n~~m~Hold on!
+51401	Oh, man. Shit.
+51402	Hang on, almost got this bitch.
+51403	~sl:1.21~Outta the way!
+51404	Stay on 'em, Lu!
+51405	Gimme a sec, almost got this bitch.
+51406	You fuckin' nutjob!
+51407	Coming down. Fuckin' asshole...
+51408	Guess you wanted some exercise?
+51409	~sl:1.1~You too slow!
+51410	Oh, um... thanks.
+51411	Try running now!
+51412	What you do with Van-nay-nay, huh?
+51413	She's a cam girl... they're a commodity.
+51414	Yeah, I don't think we should keep that in the apartment anymore.
+51415	Yeah, you better fucking run!
+51416	Found it.
+51417	I'm not fuckin' around!
+51418	It's not even your apartment!
+51419	You're fuckin' cooked, you hear me?
+51420	Come this way...
+51421	Ow! You fucking bitch!
+51422	Think you can outrun a bullet?
+51423	The hell are you doin'?~n~~m~Whoa.
+51424	Get away from me, lady!
+51425	Stop! Just stop!
+51426	Yeah, we gotta be more careful.
+51427	~tone~ [exhales] ~tone~The hard drive and the statue are still here.
+# --- nhom 0x16d8b9fb361f2988 ---
+51428	What're you, drunk? Hell yeah!
+51429	Pedal to the metal, baby!
+51430	Fuckin' A, you got mud in your ears, or what? Wrong way!
+51431	Just don't turn!
+51432	Crashed on course with no corners! That takes some natural talent!
+51433	Drag strip is a standing start. Need to be fully stationary if you want a time.
+51434	You worked it out, hell yeah!
+51435	Stomp on the loud pedal, baby!
+51436	Standing start on the drag strip, y'all.
+51437	Flat out!
+51438	Mm-mm! There ya go! Drive it like ya stole it, baby!
+51439	That's what I like to see! Like a cheetah! In fuckin' mud!
+51440	Oof! Another crash on the drag strip!
+51441	Okay, next person to get concussion on the drag strip gets to see my sister's big natties! Them puppies cure CTE!
+51442	Boom! You're off!
+51443	Straight line! Go on, now!
+51444	Alright, if you wanna do the drag strip, we need you stationary. Standing start!
+51445	Huh. Was it too much of a straight line for ya?
+51446	Hey, no matter how dumb or drunk you are, the drag strip's a piece of piss. Get over here!
+51447	Keep her straight!
+51448	Welp. You did it. Guess that's all you can say about that.
+51449	There ya go! Get on it!
+51450	No rolling starts on the drag strip. Need to be stationary if you want it to count.
+51451	Job done!
+51452	Yeah, the drag strip don't do participation prizes, so... Good job.
+51453	You do know what the point of this is, right? It's to like... go fast. I dunno, I just never seen someone fuck this up before.
+51454	Is it really that hard to drive in a straight line?
+51455	Woo! Not bad!
+51456	C'mon, y'all, peel through this drag strip, the hell you waitin' for?
+51457	Boom! Good shit!
+51458	Hey everybody, some idiot crashed out on the drag strip!
+51459	Bye! Loser!
+51460	Fuckin' nice! Now go shotgun a beer.
+51461	Woo! Get fuucked!
+51462	I knew you had it!
+51463	Ooh! Close! That was fuckin' close to being good...
+51464	Okay, well, that's a choice. This should be good...
+51465	Ah, you fuckin' quitter! Boo! Boo! 'Scuse me.
+51466	Ay, let's just say you're... really fuckin' drunk.
+51467	See what you got on the drag strip! It's a straight fuckin' line. Can't screw it up!
+51468	You know you can go whenever you're ready, right?
+51469	I mean... yeah, use that. You ain't gonna set any records, though.
+51470	What you waitin' on? Fuckin' go!
+51471	I mean, you finished.
+51472	Okay! That's how you do it.
+51473	Welp. Come back when you're ready. Drag strip ain't goin' anywhere.
+51474	Looks like someone's goin' against traffic.
+51475	Whatever don't listen to me I'm just the... fuckin' announcer.
+51476	Drag strip is open! Let's go!
+51477	You're goin' the wrong direction. You need signs or something?
+51478	Hell, yeah! Hot knife through some muddy-ass butter!
+51479	Straight line, pedal on the floor, plenty of mud. What's not to like? Let's see someone get on the drag strip.
+51480	Keep it on the floor!
+51481	Better luck next time!
+51482	Okay, the drag strip is standing start only.
+51483	Come on down to the drag strip, where men can be men and women can be women! Wait, did I say that right?
+51484	I gotta speak panish? El wrong way-o, compadre!
+51485	C'mon, cross the start line and get it goin'!
+51486	Who wants to drive fast in a straight line? C'mon, get over here!
+51487	Wrong way, smart ass!
+51488	Goddamn, I'd be pissed if I got as close as you did and fumbled it.
+51489	Drag strip, let's go!
+51490	Get there!
+51491	The fuck're you doin' over there? Are you confused? Car–go–fast–straight. That make sense?
+# --- nhom 0x70b1d2634e160292 ---
+51492	What you-you got a complaint?
+51493	What d'you need a scooter for?
+51494	Apparently someone was fired but, well, that's none of my business...
+51495	Okay, I need some room to breathe here...
+51497	Err... I think we should go...
+51498	~sl:0:4.29~Wyman, I've told you before, you stop leaving your crap in the parking lot.~sl:0.21~You want someone getting tetanus?
+51499	Oh you really are a piece of shit!
+51500	Huh... That your truck?
+51501	Let's just leave it there, shall we?
+51502	I mean, what else could you expect of him?
+51503	~sl:0:2.22~You know I'm from here originally?~sl:0:2.97~Yeah, used to be you couldn't move for Sykes people~sl:0~all round Gellhorn n' Frogswater. Ran the place.
+51504	Sleep well?
+51505	As far as I'm concerned, this is over, okay? We're done.
+51506	I am this close to packing up outa here...
+51507	Wait wait, gimme a sec...
+51508	I'd pray for her, but y'know, a miracle is a lot to ask for...
+51509	Yeah, thanks...
+51510	I'm not paying for that...
+51511	Oh my... what in the world have you been doing?
+51512	Why do I bother stocking all those flyers? You think the people round here are looking for culture?
+51513	You better go think about what you did!
+51514	~sl:0:1.79~Danny, I am on the edge here.~sl:0:3.25~Would you please, please deal with that trash?~sl:0~I might as well employ the racoons at this point...
+51515	Go bother some other folks.
+51516	Whoa, what? What are you doing?
+51517	Oh...what're you wearing? Christ...
+51518	Goddamn trash...
+51519	Where was I?
+51520	You keeping outta trouble?
+51521	I think it's time we go...
+51522	Oh, hello!
+51523	Okay, bye-bye.
+51524	You know, cigarette burns can be very nasty...
+51525	Is there a problem?
+51526	Not with your girlfriend?
+51527	Wait, lemme just- Hey, what do you want?
+51528	Oh God, what now?
+51529	God, I hate it here...
+51530	Oh Lord , more cops is the last thing I need...
+51532	Pathetic...
+51533	Can't you behave yourself for five minutes?
+51534	Urgh, I swear, every time someone checks in, my headache gets worse.
+51535	Why can't you just smoke cigarettes like a normal person?

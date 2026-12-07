@@ -1,0 +1,350 @@
+# GTA6 VIET HOA | phan story_p0052 | 346 dong | id 18079-18428
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 346 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0052_ban_dich.tsv
+# --- nhom 0x2032de26006e750b ---
+18079	Now it's my turn to get us some drinks.
+18080	see if there's any plugs looking to handle some weight.
+18081	~sl:0:1.52~Hey Cal. What's happening?
+18082	Oh, she's freshening up. You here alone?
+18083	Damn, already?
+18084	I think you had something to do with it.
+18085	Big JD! How's it swingin', baby?
+18086	Ah, you'll be okay.
+18087	Hey, batboy. Let's get this shit done with.
+18088	Ah, can I take a look?
+18089	~sl:0:2.5~There's nothing we can do except keep our heads down~sl:0.04~and get through this shit for like... the next nine months.
+18090	Yeah, keep your voice down, man.
+18091	What? Are you leaving?
+18092	You got a little somethin'-somethin' put aside for us?
+18093	You go, I'll catch up.~n~~m~Oh!
+18094	Later, then.
+18095	Uh-oh, unlucky... unlucky.
+18096	~sl:0:1.58~Alright, don't hold back.~sl:0.1~I got next and I want to see what I'm workin' with.
+18097	Oh. It's not that new.
+18098	~sl:0:2.72~Hey, hey, hey! What's this, a staff meeting?~sl:0.44:3.1~You expensing those drinks, fellas? Oh!
+18099	Jay! What's the hold up?
+18100	For sure. We're gonna get you and your boy a nice little bundle, baby.
+18101	Okay. Dance up on me!
+18102	And what's the D stand for? Dickless?
+18103	We did not break up. We got in a fight and you ghosted me.
+18104	I'm sorry, probably best I don't.
+18105	This is so dumb! Lose these fuckers.
+18106	I'm sorry my debts made you feel
+18107	Woo, ding ding! It's fuckin' over, bro.
+18108	~sl:0:1.13~That's not your fault.
+18109	C'mon, I want that drink!
+18110	~sl:0:1.26~What are you doin' here, man?~sl:0.02~Why you hanging out with me and not that hot-ass little number?
+18111	Yes... grazie.
+18112	Just a beer.
+18113	~sl:1.61~The fuck is this?
+18114	You forget something?
+18115	Everything is corrupt and rotten,
+18116	~sl:0:1.78~I guess he likes the music!
+18117	~sl:0.27:1.49~Jay, do you want to feel?
+18118	~sl:0:1~It's like...~sl:0.93~romantic. And white.
+18119	~t~In Italian: Bye, baby.
+18120	Just gimme a sec, okay?
+18121	Oh? Okay. We're in the middle of a tournament here.
+18122	Hey, be careful!
+18123	~sl:0:2.02~Damn. Strong kid!
+18124	~sl:0:2.75~Whoa. Shrewd choices, my friend.
+18125	Already?
+18126	Where you going, dog?
+18127	You can touch. Just put your hand here, it's okay.
+18128	~sl:0:1~Uh-huh...~sl:1.07:1~Yeah...~sl:0.62:1.21~Alright, man...~sl:0.9:1.48~Whatever, man...~sl:2.81~Whatever.
+18129	Make it snow, baby!
+18130	Don't be starting no shit in here, Donnie!
+18131	You look so good! Can't believe you got so big!
+18132	Oh, okay? Well, see ya Jay...
+18133	I'm over here, Jay!
+18134	Oh? You guys having another secret meeting I'm not privy to?
+18135	Stay sharp, stay sharp!
+18136	~sl:0:3.13~She's a little shooken up but she'll be alright.~sl:0.7~Don't know what gets in her head sometimes.
+18137	Yo! He's taken, back off!
+18138	~sl:0:1.59~Oh, shit!
+18139	You know,
+18140	Woo! Think I'm gonna go rest my feet a while.
+18141	And one line for dickhead number two. Just kidding, fellas.~n~~m~Ah, come on. Come on, bro.
+18142	This was never gonna work.
+18143	Only if you deserve it.
+18144	~sl:0:1.83~That's how you make your money? Okay...
+18145	~sl:0:3.26~You think you got it all figured out, don't you? You don't know nothing!~sl:0.6~And you won't find shit in that screen in your hand.
+18146	Are Cal and Donnie not winnin' you over?~n~~m~Oof...
+18147	~sl:0:2.44~You know, the alcohol's starting to work its magic.~sl:0.37~Hey, you finally got the pool table.
+18148	Yeah! That's it... finish the job, bro!
+18149	~sl:0:2.89~I swear, ten years ago, every bar round here~sl:0.05~would have live music and dancing every night of the week.
+18150	I'm down.
+18151	Lucia, Lu...
+18152	~sl:2.73~It's pretty high stakes, so how 'bout you give us some room, huh?
+18153	Eh, what's it to ya?
+18154	Now he mad!
+18155	Hey, Don...
+18156	~sl:0:1.41~Night's going good so far, huh?~sl:0.67~Let me know if you need a little pick-me-up.
+18157	Hey, can I come see you?
+18158	We're serious, too, no drunk bullshit,
+18159	~sl:0:3.31~Yo, that was wild.~sl:0.65~Alright, c'mon. Let's get to the bar.
+18160	You got this, babe.
+18161	Trash, bro. That was straight trash.
+18162	Yeah, yeah. I'm building up to it.
+18163	Oh yeah, how's that?
+18164	Fine then, go do your thing.
+18165	C'mon, get up!
+18166	The Keys, Jay. Drive to the Keys.
+18167	Where is she now, anyways? Still on the phone?
+18168	Yeah, sit down, save your energy. You're gonna need it.
+18169	Yeah, thanks Rhonda.
+18170	Stay on that, or else Donnie gonna take a swing.
+18171	Shut the fuck up, bro. Your boy's about to get worked.
+18172	Fuckin' terrifying.
+18173	What's happening? We going to this bar or what?
+18174	~sl:0:2.74~What do we got to lose, huh? It's worth a shot.
+18175	Speak to him.
+18176	~sl:1.0:2.0~Yep.
+18177	Let him get his toes together.~n~~m~C'mon.
+18178	~sl:0:1.13~Ooh!
+18179	You know, it's just nice to listen to the music, huh?
+18180	Take it easy, don't push it, okay?
+18181	You just leaving me here?
+18182	Jay, Jay! Over here, the bush!
+18183	Nobody wants you here killing the vibe.
+18184	Well, well, well.~n~~m~That's impressive.
+18185	C'mon, dude.~n~~m~C'mon, keep it down.
+18186	Watch your step.
+18187	Let's go, D-man. Show him what you do, baby!
+18188	The fuck they doing on our table?
+18189	Oh, hey, stranger!
+18190	Oh, be quiet.
+18191	Yeah, a nine month government job.
+18192	Wanna try that again?
+18193	I hear that.
+18194	Lay this fuckin' loser out quick and let's get another round!
+18195	Yo, the band is good, right?
+18196	You wouldn't dare.
+18197	~sl:0:2.87~Grab a... how you say? A... "cue".~sl:0.2~Grab a cue, bro, let's play.
+18198	Where the fuck you driving me?
+18199	What? The... the place?
+18200	Lucia, is it really fuckin' you?
+18201	~sl:0:4.93~Yeah, well, maybe I do.~lr:0.54:2.76~Look, I don't want Tommy growing up like we did, Jay.~sl:0.11~~tone~ [sighs] ~tone~
+18202	~sl:0:0.75~Ooh.
+18203	There's those fuckin' hands!
+18204	~sl:0:3.82~Well, Lu, if you're looking for a good time,~sl:0.04:1.72~we're shooting some pool down there.~sl:0.24~We could buy you a drink... or two.
+18205	Do you play?
+18206	Hello... it's done. All good. No problems.
+18207	Coming to join us for a drink?
+18208	Cal, what the fuck?
+18209	Oh shit! Easy!
+18210	I'll dance if you dance.
+18211	You manage to talk Tina into coming out here with her sister?
+18212	Ooh, look at you.
+18213	Thanks, I'm alright.
+18214	So, you're a bartender?
+18215	He's wobblin', he's wobblin'!
+18216	~sl:0:0.99~Lori...
+18217	It's just a game, bro. Fuckin' relax.
+18218	Nice outfit, by the way.
+18219	Ooh, Jason, you get it.
+18220	So, you and Lu go back some, huh?
+18221	Why's this game taking so long? I got next, man, let's go.
+18222	'Ey, there he is!
+18223	It's just up here.
+18224	A'ight. Let's go.
+18225	Super, like, sick-ass, successful dude,
+18226	New best friends.
+18227	~sl:0:1.86~What's this got to do with you, pal?
+18228	I don't got none of that. No files on me. I'm in control.
+18229	Oh my fucking God... this has got to be a record.
+18230	~sl:0:0.68~Your cousin?
+18231	~sl:0:2.26~Hey, let's go sit down, hon.
+18232	You crazy? They're gonna throw me back inside.
+18233	Harder!
+18234	We're a band, not a jukebox.
+18235	By the bush, Jay, by the trailer! Let's go!
+18236	Coming to my rescue, huh?
+18237	Oh! Holy fuck!~n~~m~Shit, brother, wow! Okay!
+18238	Hell yeah, I got y'all greedy fuckers.
+18239	Why you stopping?
+18240	That so?
+18241	You feel that?
+18242	Something wrong?
+18244	You know,~rp~ I can help.
+18245	Hey, you think these are real titties?
+18246	~sl:0:1.24~I'm giving her a little breathing room.~sl:0.33~Cute?
+18247	Alright, okay.
+18248	Phew! Alright, I think we're good.
+18249	~sl:0.95:5.82~Si, yes, yes. Women are, um... what is the word? "Old fashioned", yes.~sl:0.23~We like a man who can look us eye to eye, and make his move, you know?
+18250	Get your drink, dude!
+18251	Okay, I'll find you!
+18252	Okay, enough! It's time we dance!
+18253	~tone~ [sigh] ~tone~Look, it was good catching up.
+18254	~sl:0.66~Yeah, yeah, okay, Jason.
+18255	Yeah. Same here.
+18256	No, come on...
+18257	Yeah, alright. Watch out, let me get in there.~n~~m~Woo!
+18258	and, and w-we both gotta see
+18259	Yeah. That would be nice.
+18260	Oh fuck, over there! Look.
+18261	And that's me on the decks.
+18262	~sl:0:1~Sure you do.
+18263	Hey there. You okay?
+18264	~sl:0:4.92~Oh man, listen to this... "Sheena. She/her, forty-five, widow."~sl:0.36:2.91~Loves playing video games, drinking cocktails at sunset~sl:0.03~maybe while fishing or grilling on her patio... Skip!
+18265	You give up or what?
+18266	Wait. I thought the bar was like, over there?
+18267	and what you got.
+18268	You know, VYB kicks off tonight!
+18269	~sl:0:2.42~Your girlfriend is out, you think I'd come alone?~sl:0:2.6~No way, my man, we're gonna turn this into a party.
+18270	~sl:0:4.08~Okay. So... I was thinkin' maybe we sit down with what's-her-name,~sl:0.04~find out who she knows back in that jail,
+18271	~sl:0:0.9~Thank you!~sl:0.99~Wow, you know, I think I might not be good enough for you.
+18272	Me again. Lopez... Rabbi. Me.
+18273	Ease back off the table, alright?
+18274	~sl:0.52:2.09~Well... I just got out a couple hours ago.
+18275	~sl:0:3.34~Yeah, too perfect, dude. You swipe right on something that good,~sl:0.18~you wake up in a bathtub full of ice with your kidneys missing. Trust me.
+18276	~sl:0:3.65~I gotta stay in, like, a half-mile radius of your place.~lr:0.1:2.23~Except when I'm on work detail.~lr:0.21~It's like house arrest.
+18277	Jay, come back!
+18278	You gonna take that?
+18279	Why we stopping? Let's go.
+18280	Oh! Okay...
+18281	~sl:0:3.76~Like, like, I lived here, like, like, a little... a little while,~sl:0.09:2.73~and I'm thinking of moving back.~sl:1.57~Wh- what do you think?
+18282	Sorry, one sec.
+18283	Uh, I could probably do that.
+18284	I'm feeling pretty dumb right now.
+18285	~sl:0:3.71~Me too, we should ditch them.~sl:0.2:5.51~I'm just kidding. Unless... you don't want me to be kidding?~sl:0.26~Wanna go dance? I'm a great dancer.
+18286	~sl:0:6.52~Plastic crap. People are just lining up like... like pawns on a chess board.~sl:0.25~Begging to be bumped off. Not me. Not never.
+18287	Alright, alright, enough of that. You are coming with me.
+18288	Bro! You already need some fresh air, huh?
+18289	~sl:0:1.65~That's just... how I make my money.
+18290	Brian.
+18291	I knew she'd turn up. How is she?
+18292	Yeah! You came back!
+18293	House rules.
+18294	~sl:0.29:3.29~Okay, I have not had a night out in forever.~sl:0:2.04~Where are your rich friends, get them to buy me drinks.
+18295	That's how ya do it.
+18296	Ah, he comes back to face me!
+18297	Going pretty good, right?
+18298	Hoo-ee, it's hot in here.
+18299	Where you going now?
+18301	~sl:1.01~Go ahead, bro. Nice and soft.
+18302	Damn, Jay. This yours?
+18303	Go on, hit 'em or something!
+18304	We clear? Good, let's go get drunk.
+18305	~t~In Italian: Go, go, go.
+18306	Oh yeah, sure.
+18307	put a little hot sauce on them white buns, you'll be fine.
+18308	These are people with money and influence,
+18309	~sl:1.01~Oh! Take a seat, Mister Money Bags!
+18310	Hey, you hanging in there?
+18311	Hey, I got a hanger-on-er.
+18312	~sl:0:1.51~The fuck was that?
+18314	~sl:0.48:5.9~Then step into my office, compadre!~tone~ [laughs] ~tone~
+18315	~sl:0:2.57~She's cute, but cute can be trouble.~sl:0.18~More trouble than you're used to, trust me.
+18316	Meet me in the bathroom later!
+18317	To budget cuts!~n~~m~'Ey!
+18318	Hope she's okay.
+18319	Nope... nope... ahh, this is more like it! Listen...
+18320	~sl:1.01:3.13~Lucia, Lucia. I'm gonna tell you something, okay?~sl:0.08~I'm gonna let you in on a little secret, okay?
+18321	The Hamlet Correctional Facility.
+18322	Okay, okay. Just... working up to it.
+18323	act like you know somethin'.
+18324	Okay... your shot. Let's go!
+18325	You're being so brave right now!
+18326	Donnie. Bro, why are you like this?
+18327	~sl:0:0.82~Sure you do.
+18328	What was I saying?
+18329	Uh, she's getting' some air.
+18330	Yo, watch the driving!
+18331	Dance closer, amore!
+18332	Hey, got some left?
+18333	They like you.
+18334	~sl:0:0.63~Oh yeah?
+18335	Damn! Go, go, go! They catch us, I'm gonna fucking kill you.
+18336	And besides...
+18337	Motherfuckers... It's fine. I am forming a plan here.
+18338	~sl:0.04:4.3~So, if I bring you of one our boats, can you dock it for me?
+18339	Good hit, good hit!
+18340	Kinda tucked away, huh? Cute mural.
+18341	~sl:0:1.05~The fuck you going?
+18342	We can handle our shit.
+18343	You all got a pool table on base?
+18344	~sl:1.16:0.51~Boop!~sl:2.02:0.95~Lucky man.~sl:0.63~Lucky man...
+18345	Jay, everything good? Where'd you go?
+18346	Oh, guessing that's D-man.
+18347	~tone~ [dismissive tut] ~tone~
+18348	I think you might've had something to do with it.
+18349	You gotta stand so close, man?
+18350	Yes, sir! That's the ticket.
+18351	I'll be okay.
+18352	So, you still driving that piece of shit car?
+18353	~sl:0:1.98~Every time I hear your mouth moving,~sl:0.04~it's fuckin' complaining about something.
+18354	Jason, over here.
+18355	Huh... where you going?
+18356	Oh, unlucky, bro, unlucky.
+18357	~sl:0:1.17~Left.
+18358	~tone~ [scoffs] ~tone~I wasn't... you know, never mind.
+18359	Hey, Mattia's at the bar. You talk to him yet?
+18360	Pick up the pace, c'mon!
+18361	You taking a pit stop? What is this?
+18362	Vai! Vai!
+18363	Hey, bro, cheer up, huh?
+18364	~sl:0:1.51~Oh shit. Where you going?~sl:0.03~We gotta go to Key Lento or else my ankle tag's gonna go off.
+18365	~sl:0:1.88~Someone told me she just got out of the joint.~sl:0.56~You got her P.O.'s number? Maybe I give him a call.
+18366	Hey, you talk to Mattia yet? Try and get him alone.
+18367	Mad?
+18368	~sl:0:1.98~Yo, bro. Be cool, huh?~sl:1.56~How 'bout you boys go get another round on me?
+18369	~sl:0:1.24~That's an actual offer?
+18370	Stop it.
+18371	Come on! Give 'em a poke, don't be dancing with 'em.
+18372	Hey, Rhonda.
+18373	Back off.
+18374	Stop, you're gonna get us heat.
+18375	you gotta be good at something.
+18376	Finally, what a fuckin' detour... Can we go to the bar?
+18377	What do I say?
+18378	Oh... it's very... sensible.
+18379	Seriously.
+18380	~sl:2.34:1~Uh huh.~sl:1.25:1.01~Yep.
+18381	Where they come from?
+18382	Why don't you go get yourself a drink and put it on Brian's tab, he won't mind.
+18383	Uh-huh. You calling about something?
+18384	~sl:0.16:1.94~Shut the fuck up, bitch!
+18385	Damn, Jay, that was easy. Come on, now.
+18386	My God.
+18387	Easy, easy.
+18388	~sl:0:2.99~Is this the wrong time to ask for a pay raise?~sl:0.41~'Cause I feel like there's never a right time.
+18389	~sl:0:0.54~Mom?~sl:0.54:2.56~No, yeah, yeah, yeah, yeah, it's fine. Love you too, 'kay, bye.~sl:0.55:0.53~Bye!~sl:0.67~Oh my God...
+18390	Alright, let's go.~n~~m~Now, shut- you gotta shut the fuck up.
+18391	Looks better on me, huh?
+18392	Don't you just love Kat?
+18393	Hey. You take requests?
+18394	Don't let it get to your head, okay?
+18395	We should go do the rounds and see if any real talent showed.
+18396	Uh... where you going?
+18397	~sl:0.36~Vice City.
+18398	~sl:0:2.76~Don't be too long!
+18399	That's good, then hit yourself, bitch!
+18400	So how'd it go, you get it done?
+18401	~sl:0:2.78~It sucks, but at least we can make a nice home for him,~sl:0.14~and get some money in the bank, you know?
+18402	Light 'em if you got 'em.
+18403	Come on, go again.
+18404	I'mma get some air.
+18405	~sl:0.5~Looks like they dropped the minimum height requirements for the Semen Academy.
+18406	Fuck yeah. Now go use that charm on Mattia. Go!
+18407	~sl:0.64:1.53~Keep it down.~sl:0.17~Some of us are trying to have an honest piss.
+18408	Who you textin'?
+18409	Can I buy you a drink?
+18410	You gonna have another one, Lu?
+18411	Yeah, yeah, true that. Maybe I'll call her later.
+18412	Nice to see you.
+18413	Hey! This a private moment, Jason.
+18414	I'm sorry, I'm sorry! Just... chill, okay?
+18416	You showing off right now?
+18417	and pick you up, I swear.
+18418	we'd both be dead, kinda thing. You know?~tone~ [laughs] ~tone~
+18419	Oh, Princess just loves sitting out here and feeling the sea breeze.
+18420	Oh, pleasure, boys. Hey, you're short!
+18421	Ooh, nasty work, just nasty!
+18422	Two of 'em, honey.
+18423	Gimme a sec.
+18424	~sl:0:2.24~Gonna buy the whole place out, baby....~sl:1.21~Yeah, yeah, yeah... I'm gonna go back to civilization soon...
+18425	You actually have to land one of those. Just saying.
+18426	~sl:0:1~Oh.
+18427	Forgive me.
+18428	Get lost! Go dance!

@@ -1,0 +1,252 @@
+# GTA6 VIET HOA | phan final_p0381 | 246 dong | id 328721-328966
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 246 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0381_ban_dich.tsv
+# --- nhom 0x8855afe3e3c91256 ---
+328721	Please, let us go.
+328722	Yo, what the fuck is wrong with you?
+328723	Why the fuck you following me?
+328724	Please, don't-don't do this!
+328725	Put your eyes back in your fucking head before I pull 'em out.
+328726	Man, what I look like fucking you up? That ain't even P.
+328727	Uh huh, keep quiet like the little bitch you is.
+328728	Watch out, yo.
+328729	Leave her the fuck alone.
+328730	Yeah okay... Fuck outta here then!
+328731	Get yourself cleaned up, we ain't tryin' to smell you.
+328732	Why you wet, yo?
+328733	That's what I thought, sucker.
+328734	Pop out now!
+328735	Yo c'mon yo, chill.
+328736	Funny looking as shit.
+328737	Fuck, let's roll.
+328738	You know what, you stay here, I'll step off.
+328739	Don't do this, it's not smart, come on, please!
+328740	Fuck off, what you doing?
+328741	We're fucking gone.
+328742	Yeah, you ain't 'bout shit.
+328743	Keep your fucking mouth closed!
+328744	Yo, what you coming over here for?
+328745	Y'all see this pussy?
+328746	Ay, ay, you won't want this. I ain't like these other bitches.
+328747	Lucky I ain't pull out on you.
+328748	The fuck you doing here again?
+328749	You just slap me?
+328750	You gonna make us wait to see your ass stomped the fuck out?
+328751	You ain't gonna do shit! Sucker!
+328752	Think I won't?
+328753	Get off our dick, damn.
+328754	If you gonna do something get to it, fuck you doing standing there?
+328755	Come on, just let me go.
+328756	Think you big and bad inside that car don't you?
+328757	Jump out there then!
+328758	I know you lookin' at some fucked up porn on that!
+328759	Damn, you got fucked up good.
+328760	Fucking simple-ass bitch!
+328761	'Ey yo, you-you better send someone down here...
+328762	Get your bitch ass from round me!
+328763	Fuck you tryin' to do?
+328764	You broke my damn nose! Shit gonna be all crooked now!
+328765	I'd beat the dog shit out you, keep playing with me.
+328766	Need me to fuck you up right quick?
+328767	You a sucker for real, I ain't getting no stripes off you...
+328768	Chill, bro, I got it.
+328769	Throw hands, bitch.
+328770	Hope you break your damn back, get down from there!
+328771	Y'all just a match made in hell huh?
+328772	Who you think you fucking with? That's twin.
+328773	Yeah thanks...
+328774	Come get poked up!
+328775	Fuck outta my face, sucker.
+328776	Fuck, I can't run no more!
+328777	You really tryin' to go again?
+328778	You fucking brain-dead or something?
+328779	Yeah what up?
+328780	Same shit, yo...
+328781	You tryin' to suck my dick or something? What you doing so close to me?
+328782	What up, yo?
+328783	Yo, this a prank?
+328784	Yo, what's your problem, don't do that.
+328785	You try that shit again and you dead!
+328786	You ain't looking too good, champ.
+328787	Fuck it, shit ain't even mine anyway.
+328788	Okay later...
+328789	Damn, man, watch out.
+328790	No thanks, yo.
+328791	Fucking crackhead!
+328792	Fucking snuck me!
+328793	Yes, okay.
+328794	Nah I got it.
+328795	Motherfucker, I was borrowing that!
+328796	Keep on coming, I got something for your ass.
+328797	Man, I ain't playing this game, I'm out.
+328798	Lady, what's wrong with you?
+328799	What? Now you playing right?
+328800	Get the fuck away from our van!
+328801	I hope you ain't following me, 'cause then I gotta beat your ass and I got plans.
+328802	Come on, swing!
+328803	You need to sober up before your ass gets robbed.
+328804	Fuck you doing back in my face, huh?
+328805	Ay, look out, watch it!
+328806	Yo, you gotta chill.
+328807	Shit I'm with it.
+328808	Ignoring me just pissing me off more!
+328809	You ain't got nothing to say?
+328810	Uh... I know you?
+328811	What's up then, pussy?
+328812	Fuck off before I bury you.
+328813	We coolin' yo, I don't want no smoke.
+328814	A'ight we stepping off.
+# --- nhom 0xfe6851c5d36bcd5f ---
+328815	EJ's bike was destroyed.
+328816	Plant a bomb on the ~o~rear doors~s~
+328817	The cops disrupted the robbery.
+328818	Wait for ~o~Billy~s~
+328819	Billy's truck was destroyed.
+328820	Regroup with ~o~Billy~s~
+328821	Pick up the ~o~bomb~s~
+328822	~1~ Text Billy
+328823	Brittney's bike was destroyed.
+328824	Handle the ~o~security guard~s~
+328825	EJ died.
+328826	Detonate the ~o~bomb~s~
+328827	Go to the ~o~crash site~s~
+328828	Stop the ~o~armored van~s~
+328829	You lost the bag.
+328830	Step back from the ~o~bomb~s~
+328831	Call Billy
+328832	Cops found the meeting spot.
+# --- nhom 0xb7005fc115589ccb ---
+328833	I'm a psychic, you know that? So I predicted you were gonna bump me, but know what? It still hurt. Still hurt on a physical and spiritual level. So, fuck you!
+328834	Ugh! Figures. Full moon tonight. Fucking figures.
+328835	Bah-bah-bah-bah-bah... I'm talking.
+328836	Pretty young thing like you shouldn't be walkin' round here so lonesome.
+328837	~sl:0:2.56~I know I said a lotta stuff, but that's just what I do.~sl:0:2.21~I say stuff. And... and I'm sorry.~sl:0:3.23~How about I give you a psychic reading? For free!~sl:0:4.26~Um... I'm seeing you... leaving me alone...~sl:0~A-and you're rich! And you don't kill me...
+328838	You don't wanna... The ghosts round here are gonna be real mad if I join 'em!
+328839	Well, fuck you too! Cars are just a prison anyhow.
+328840	I'm gonna try talkin' some sense into you.
+328841	Nothing you do can scare me. I had the spirit of a gay frog inhabit my body for a week. I know horrors. You are nothing.
+328842	Y'all, ain't it time we... leave?
+328843	Don't. See her ears? She don't like your energy...
+328844	You piece of human shit!
+328845	Why don't you just go back home?
+328846	You're welcome, kid.
+328847	You're one nasty sonofabitch. You bothering these poor people on purpose, or you just possessed by some kinda attention-seeking-crack-ho'-demon?
+328848	Explain this. What's going on?
+328849	I bet you like 'em older, don't you, handsome?
+328850	Well, well. If it ain't ol' Martha and Lyle... haven't aged a day!
+328851	Hmm? Oh, yes.
+328852	Are you a plumb moron? Why would I do anything for you?
+328853	Watch your path, moron! Might not be so lucky next time. Might bump yourself into a demon, or a lizard man... and then you'd just be breakfast...
+328854	Nu-uh. Nope.
+328855	Heard it before.
+328856	~sl:0:4.46~You know the moon protects the women of this town, right? Right?~sl:0.12:3.02~So, don't be surprised if you wake up tonight dead,~sl:0:4.17~'cause the moon came down to earth, and sat on your face,~sl:0~for beating on this poor, innocent lady person!
+328857	Let's just forget this ever happened, okay? Dementia runs in my family anyway... just give me a few years. I'll forget it.
+328858	I have nothing of value to you! My possessions ain't earthly like that! Get out!
+328859	Oh, and before I go, I'm a bit of a psychic, and I gotta say, I see nothing but pain in your future. Pain and suffering. You might even lose a leg. I'm getting visions of your ass legless.
+328860	Keep your nose outta other people's asses! Alright?
+328861	Are you possessed? That's my car!
+328862	This ain't meant for your prying ears. Turn around.
+328863	Fingers off my woman!
+328864	I'll protect us, hon. I know some good spells, I know the ghost of a karate sensei who owes me a favor.
+328865	Assholes like you don't last long round here... You sure you wanna stick around?
+328866	Well, ain't you a peach.
+328867	You don't know the half of me.
+328868	I shoulda known. You people come up here from your cities, looking to “commune with the dead,” without any respect for what we actually do. It's spiritual tourism! It's sickening.
+328869	The spirits ain't gonna take to y'all disturbing the peace! Remember that when you wake up inside out...
+328870	What goes around comes around, shit dick! You might not believe in karma, but you bet your rude keester karma believes in bitch slapping your ugly ass.
+328871	What on this earthly plane do you think you're doing? I thought we were done.
+328872	I live in the woods. What, you think I only use magic to protect me?
+328873	Okay, succubus, your tricks ain't gonna work on him. He's slathered in my womanly essence, he's protected.
+328874	Get off my ass! It ain't free!
+328875	This disrespect! I mean... ugh. I hope you go to bed tonight, and wake up tomorrow a fucking ghost. I hope you spend your life sucking dick in purgatory.
+328876	~sl:0:1.25~That's right! Walk!~sl:0:3.12~You don't even want to know the breadth of my powers, so walk.~sl:0:4.41~I could turn you inside out. I could hex your hands into feet!~sl:0:3.91~I could hex it so you're always finding pubes in your mouth!~sl:0~I'm sparing you! Now remember that!
+328877	No. No. I'm not playing into this. I know you're trying to trick me. Trying to bring my negative emotions right to the surface so you can take my soul. Nice try, demon. I ain't as stupid as people say I look.
+328878	I know you heard me...
+328879	I gotta go! I'm going! I'm getting outta here!
+328880	I knew you were going to do this, and I'm still fucking mad.
+328881	You need to move or you're gonna die! Alright?
+328882	Your life.
+328883	No. No, you're not gonna make me stoop this low. If I wanted you dead, I'd just curse your sorry ass.
+328884	Shh. Shh. Keep talkin' like that, and I'll have a ghost bite off your tongue.
+328885	We're just going to move on from this.
+328886	Hon, don't. She could be a succubus... or worse... herpes.
+328887	Who you think you're foolin', huh? You know what I see? I see a pile of rabbit shit with a nice haircut and an expensive outfit. I see right through you
+328888	I'm through here. Through.
+328889	Enough, I ain't letting us get pushed around. We're leaving. Now.
+328890	Ain't no thing, sugar.
+328891	I knew you'd be back, but, goddammit, I didn't think it'd be this soon. Really makes me question my gift.
+328892	Oh, you meant to do that!
+328893	You know, I thought I saw a real spark in you, but no, It was just a deeply negative aura and probably gas, and I don't wanna be around either.
+328894	Well, heya!
+328895	You don't want to know what happens when we combine our spiritual energy. I'm talking stomachs out the mouths, eyeballs hanging from their little strings, diarrhea for days kinds of consequences. So, shove it.
+328896	Alright, alright, fine! I don't wanna know what dark magic you're slinging...
+328897	Oh, so you think you're too good for me?
+328898	No more from you.
+328899	C'mon now. We're going.
+328900	Go haunt someone else! We don't fuck with mean ghosts! Go away! Go away!
+328901	Y'know, my mama always said, eventually, your outsides match up to your insides. So, yeah. No surprise you look like a toilet at Taco Bomb!
+328902	Cry me a river of salty piss, lady, I ain't gonna give a bitch's fuck.
+328903	You know what your problem is? Your soul's plum rotten. Eggshells at the bottom of the disposal rotten. You're bleeding negative energy, and then sucking it right back up. Like a disgusting kinda vacum cleaner.
+328904	Got my backup plan right here... okay? So leave or... Yeah, I'll shoot.
+328905	~sl:0:1.88~You don't know who you're messing with, okay?~sl:0:2.38~You don't know what you're messing with.~sl:0:1.61~My meemaw taught me the craft,~sl:0:3.35~and I've been giving everyone I know lessons for cheap.~sl:0.04~So, unless you want a curse on your ass, leave us alone!
+328906	She's got a sixth sense you know... and she senses something great in you.
+328907	Go piss off someone else!
+328908	I see a bright future without you. Bright as the fucking sun!
+328909	Don't even fuss about it girl, let's just walk.
+328910	You can touch her, it's okay. She won't bite if you got good intentions.
+328911	Enough! I've had it! You wanna be an asshole, fine. Whatever. But go do it in someone else's back yard!
+328912	Cut that out! What goes around comes-a-fucking round!
+328913	Quit clawin' him!
+328914	Daryl? Daryl? I know you're in there, evil spirit! I know you're using this poor man's body as a vessel! Get out of him! Stop acting out! We broke up before you died! Quit takin' it out on other people!
+328915	Get away! Get away, vile spirit! I mean it! I got pepper spray somewhere!
+328916	This place ain't for you. Go on. Get out!
+328917	You sonovabitch!
+328918	Yello? Yeah, it's about time the authorities stepped in and really did something.
+328919	Get your demon hands off my dog!
+328920	What, I don't deserve a response from you? That's sick. That's elder abuse is what that is.
+328921	Hey! Help a neighbor out!
+328922	~sl:0:1.6~Oh, quit acting up.~sl:0.22:4.18~I know when a person's faking possession and you're just an attention whore.~sl:0.12:3.53~Come back to me when you're upchucking your bile and urine,~sl:0.02~and you're speaking in the tongue of the ancient Egyptian dead.
+328923	You feelin' the regret yet?
+328924	Ma'am, ma'am, ma'am. With all due respect, fuck off to wherever shithole fuck-sty you came from.
+328925	You had your chance!
+328926	Who sent you? Was it the devil? My son-in-law? The tax people? I know evil when I smell it!
+328927	Start walking! It's not your time!
+328928	I see you! What?
+328929	Honey, you know I'm talking to you!
+328930	I'll haunt you! Uh-huh! My unfinished business will be making sure you live a shitty, shitty life!
+328931	I'll call the police! Hell, I'll call upon the cruelest spirits I know! Cosmic justice!
+328932	What am I doing? You were never worth my time.
+328933	I got nothin' for you here...
+328934	~sl:0:5.35~You just want to judge me. It's you, it's society, it's everyone.~sl:0:3.49~I have a gift, and you're scared, so you come to my town~sl:0:2.05~and you fuck with things you don't understand.~sl:0~It's only gonna bite you in the ass, you know.
+328935	We will take turns haunting your dreams. That's a threat.
+328936	Just wait till the police get here! Just wait!
+328937	Not everything's about you, pal. 'Specially not this.
+328938	I'm not wasting my earthy time with this.
+328939	'Bout time. I called to the Spirits for help fuckin' hours ago.
+328940	You're cursed! Cursed. The second you walked in here, I cursed you. So, get out!
+328941	Alright, so you know, when I get home, I'm cursing your ass. I'm turning your balls into raisins. Shriveling them up until they're the size of rabbit turds. Good luck with that!
+328942	Hey! Devil! Demon! What are you?
+328943	Yeah, nice try!
+328944	Get out! Out! Get outta here!
+328945	I curse you! I curse you for generations. And I curse your mama and daddy, or their ghosts if they're already dead.
+328946	You're nothing but a fucking worm.
+328947	Cut that shit out. I am in no mood to perform another exorcism today. Ugh.
+328948	You ain't gonna outrun the demons! I can see 'em all, and they got thick calves.
+328949	Get out! I'm telling you! Out!
+328950	That ain't as funny as you think it is.
+328951	I've had just about enough. You know, my ex-husband tried the same thing, and you know where he is? Dead. Yeah!
+328952	Just let me pass on through, alright?
+328953	I knew that'd happen. The spirits told me. They told me you were a coward and a cheat!
+328954	Now, run along...
+328955	You a fellow witch? Sorry, sorry, I don't mean to be forward but the mutt can smell The Gift.
+328956	Do you even know this man? You don't know what he's capable of. He could be a cop. Or a warlock. Or both. He could put you in handcuffs using nothing but the powers of his mind.
+328957	You demon! May you never know peace!
+328958	Look at us. Our spirits. See how they don't give a shit?
+328959	~sl:0:3.63~You think that's gonna hurt my feelings? Come on, kid.~sl:0:4.42~Last night, the ghost of my ex mother-in-law came to me in a vision,~sl:0:2.04~shat on my chest,~sl:0:2.4~and stole twenty dollars outta my wallet.~sl:0~Ain't nothing you can do to hurt me.
+328960	Are you looking for us or?
+328961	I hope you wither and die!
+328962	The Spirits treating you well?
+328963	Enough. Enough! You're dead to me. More than dead to me. I commune with the dead, and they're a helluva lot more interesting and respectful than you.
+328964	Is this how you wanna do this? I'm more powerful than you could even know.
+328965	Whoa! Why you gotta be like that, baby?
+328966	Karma's about to rain down on your ungrateful ass. Hurricane. Monsoon! Typhoon!

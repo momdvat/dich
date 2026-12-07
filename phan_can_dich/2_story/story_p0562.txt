@@ -1,0 +1,324 @@
+# GTA6 VIET HOA | phan story_p0562 | 314 dong | id 178589-178902
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 314 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0562_ban_dich.tsv
+# --- nhom 0xf9d2298f5f5eb112 ---
+178589	No! No, you stay away from me!
+178590	Hey, gimme some fuckin' room!
+178591	What's the matter with you, huh?
+178592	You want the cops on your ass? Because this is how it happens!
+178593	Oh excuse me.
+178594	It's Key Lento, hon! You should be totin' a fishing rod!
+178595	Whoa, I-I-I-I didn't see this...
+178596	Fuck... no... my legs, please...
+178597	Oh, fantastic.
+178598	Save it...
+178599	Oh, are they okay?
+178600	~sl:0.62~Damn it...
+178601	Leave him alone, you fuckin' coward!
+178602	Oh I am already checking out. This is some bullcrap right here.
+178603	That is really something, isn't it?
+178604	What do we do? What do we do?
+178605	How dare you speak to me in that tone, motherfucker!
+178606	Oh... this isn't any of my business...
+178607	Ah shit....
+178608	Oh... oh my God... fuck...
+178609	~sl:0.8~Never used to be like this...
+178610	That-that-that's right, motherfucker!
+178611	Oh for fu- Are you serious?
+178612	~sl:0.57~Don't get me started...
+178613	You're fine, you're fine.
+178614	Yeah that's right, hon, they didn't call me Perky Peggy for nothing...
+178615	Get off me Goddamn it!
+178616	I don't need this!
+178617	I see you, asshole! Quit staring!
+178618	Well thank you.
+# --- nhom 0x3987c22b75cd33b0 ---
+178619	We were connected...
+178620	Shh, shh, shh... I know, I know...
+178621	You and I...
+178622	You need me...
+178623	Yes.... Yes... I'm here... Waiting... Come... Join me...
+178624	I knew it... I knew it...
+178625	You can't stay away...
+178626	Join me!
+178627	Only you understood...
+# --- nhom 0xcc999d99bd649942 ---
+178628	Article 3 Section 9 violation!
+178629	Trespasser! Trespasser! Trespasser!
+178630	Violation! Rule 27.66: Residents have a right to detain offenders and enforce the rules!
+178631	~sl:0:1.97~Agh, fuck...
+178632	Argh! Violation! You're assaulting me! You're assaulting me!
+178633	~sl:0:2.09~Oh, I've been waiting for this,~sl:0~and now I'm gonna tell you the same thing I told them!
+178634	~sl:4.38:1.77~Agh, fuck!~sl:0.77:1.16~What the fuck?
+178635	Violation! Violation! Rule 73.40: mobile phone use! You may not record me!
+178636	Violation! Rule 5.4: property theft!
+178637	Violation! Rule 32.9: Distressing behavior!
+178638	~sl:0:3.65~Ohh, I bet you wanna pay attention now, huh?~sl:0.08:2.35~Now you wanna behave? Well, it's too late!~sl:0.09~You're in my bad book and my bad books are binding!
+178639	~sl:0:2.4~Agh, fuck...
+178640	Argh, I hate you! Drifter! Vagrant! Lowlife! Lout! Noise polluter! Trash!
+178641	I am within my rights! My rights are to peel the meat from your bones! My rights are to watch you burn!
+178642	I am the HOA! Do you hear me? I am the HOA!
+178643	The penalty for rule violations is death!
+178644	~sl:0:5.04~I am tired of people like you disobeying the rules of this town!~sl:0.16~Unsightly gardens, loud engines, lewd behavior- it is forbidden!
+178645	No! Ohh, you're not getting away that easy!
+178646	Argh! I am the HOA!
+178647	Violation! Rule 22.29: unlicensed firearm!
+178648	Stop! Trespassing is a violation! You are obliged to listen to every word I have to say!
+178649	Fucking submit to me!
+178650	~sl:0:2.96~I stand here an elected HOA board member, okay?~sl:0.09~So you will stand there and listen to what I have to say.
+178651	~sl:0:3.6~These rules are in my blood! Ink, Methane Blue, zero-point-nine,~sl:0.02~fine-point for clear communication. Do you understand?
+178652	~sl:0:1.88~Oh, I've been waiting for this,~sl:0~and now I'm gonna tell you the same thing I told them...
+178653	Die! Die! I insist that you die! If you do not die, i will call the authorities, and they will make sure that you die!
+178654	Article 14 section 1, the heads of violators may be displayed on a fucking spike.
+# --- nhom 0xed9d1ba58e1e4188 ---
+178655	My friend. I've been there...
+178656	Hey! Yeah sure...
+178657	You have to go? Well thank you for what you did.
+178658	Yeah... That's me but... who are you?
+178659	Yeah... I... I know you, right? From Vice City?
+178660	They cutting you off?
+178661	Hey... Still okay for me to join you?
+178662	You know... I was supposed to be keeping an eye on... I mean, would you think they would do it? Huh? Do that? I thought it was bullshit! And then...
+178663	~sl:0:4.04~"But look, José. You go, you have some mojitos,"~sl:0.06~"you check it out. Easy mission for you."
+178664	Hey, after all this... Maybe I'll go home. They probably forgot me by now...
+178665	So, you gonna go public with it?
+178666	Yeah... Well, you know, you look... better now.
+178667	Hey, salud. Take care, José.
+178668	Yeah, yeah, I know. Now listen. It was you, right? Who left the file at my house? When I was asleep?
+178669	Yeah... Yeah that was me. Figured you deserved to know.
+178670	You look... better.
+178671	No, that was... a friend of mine. But she told me about it. Figured you'd wanna know.
+178672	No! No! Please! I-I started again! Just leave me alone!
+178673	Yeah. It was me.
+178674	So, you were trying to save Russo?
+178675	Yeah, yeah... Wait, do I know you?
+178676	You know, I've been a crazy guy for long enough, you know?
+178677	No, no, no, your voice, I know you. C'mon, sit down, talk to me a minute.
+178678	You have to go? Well thank you for what you did. You and your friend.
+178679	I... I don't think so. Who would I tell? Huh? I make a Snapmatic account? I say “The IAA killed Russo”? I'd just be another crazy guy.
+178680	~sl:0:2.34~Hey, I still like a drink.~sl:1.25:4.48~You can't change that. Just... not like before, you know?~sl:0.54:3.47~After it happened, right in front of me...~sl:0.12~I-I was there, I-I was at the hotel...
+178681	And thank you to your friend. From me.
+178682	Man... I thought so...
+178683	Shit... Hey, c'mon, sit down, talk to me a minute.
+178684	Yeah, yeah, I know. Now listen. It was you, right? Who left the file at my house? When I was sleeping?
+178685	Hey... Still good for me to join you?
+178686	No, that was... a friend of mine. But he told me about it. Figured you deserved to know.
+178687	Hey... Wait, do I know you?
+178688	Oh good, I thought you'd come back...
+178689	So... You look good.
+178690	This guy again. José?
+178691	So... I was right about the trail? Sharktooth Island? The bunker?
+178692	You had enough to drink there?
+178693	Wow, are you okay? It's a harsh country.
+178694	Yeah... Hey, you look better now.
+178695	Oh hey, I was hoping you didn't leave...
+178696	Yeah... That's me, but... who are you?
+178697	Yes, well, it's a strange story...
+178698	Ah, good, you're back.
+178699	~sl:0:4.43~Yeah. Well, I mean... kinda.~sl:0.37:3.91~The government back in Cuba, they were getting these intelligence reports~sl:0.07~about the IAA having this plan, they were like...
+178700	Alright, well. I'm not going anywhere. You wanna talk about it, come find me...
+178701	Out of the city. I just... Thank you. For what you did. Salud, my friend.
+178702	My bad, what were gonna say?
+178703	~sl:0:5.79~When they killed him. I was just... observing. Reconnaissance.~sl:0.2~I never thought... And then...
+178704	Yeah yeah... Wait, your voice, do I know you?
+178705	Jason... The guy at the memorial? I knew it! C'mon, sit down, talk to me a minute.
+178706	And... the facility? Underground? It's real?
+178707	Yeah, what was I saying?
+178708	Man... I got a lot to think about... I'm just gonna... sit with my thoughts for a minute, you know? I like the quiet up here... I like the quiet...
+178709	And what happened?
+178710	Me? I'm fuckin' Santa Claus.
+178711	Hey, it was a long time ago.
+178712	~sl:0:1.56~Ugh...~sl:0.26~oh yeah, who's buying this one, José?
+178713	Hey, new start, right?
+178714	Yeah. It's real.
+178715	~sl:0:5.25~What happened? America, my friend. America happened.~sl:0.12~The drinks. The drugs. The women.
+178716	Oh, you're going? We didn't get to talk.
+178717	Hey, Christine! I need another drink, please.
+178718	~sl:0:4.13~And it turns out, yeah, the yumas are fucking crazy enough~sl:0.04~to kill the president. I was there. At the hotel.
+178719	Ah, you heard enough...
+178720	You are strange, my friend. But I am still grateful.
+178721	Yeah... It's over now. It's past. I know what happened. I'm okay now. Up here, it's good for me here.
+178722	~sl:0:3.81~"Okay, there's no way the yumas are this fucking crazy."~sl:0.05~"To kill their own president? No way. It has to be bad information."
+178723	Yeah... Yeah, that was me. Figured you deserved to know.
+178724	Hey... Wait, your voice, do I know you?
+178725	~sl:1.07~Great. As soon as you pay, I'll get you a drink.
+178726	Yeah... Yeah, that was me. Figured you'd wanna know.
+178727	Don't worry about it. Take care, man.
+178728	Me, me, I'll pay, You know that I'll pay.
+178729	Please, no pictures, I'd like to live a quiet life now.
+178730	There's a guy who drinks alone a lot...
+178731	Hold on... José?
+178732	I got a lot to tell you. Sit.
+178733	~sl:0:3.16~Mm-mm. You know how it is, José.
+178734	Hey, sorry, where were we?
+178735	Yeah where did I get to?
+178736	Yeah. Yeah that was me.
+178737	Hey, sorry, I did wanna hear the rest.
+178738	Wait... José?
+178739	You gotta be shitting me. José.
+178740	Looks like it's time to go home.
+178741	My bad, what were saying?
+178742	~sl:0:2.51~Oh c'mon, Christine!
+178743	Drinking alone, never a good sign...
+178744	Yeah. Figured you were too drunk to remember.
+178745	Yeah. Honestly surprised you can remember.
+178746	Sorry, go back to what you were saying.
+178747	Oh, sorry, there's just... I have a lot to talk with you about...
+178748	Lucia. I'm Jason's friend.
+178749	Lucia... The girl at the memorial? I knew it! C'mon, sit down, talk to me a minute.
+178750	Oh, did I talk too much? There's just so much...
+178751	And that's where they had the file on me?
+178752	Come on. A lot's changed for me, eh? Sit.
+178753	Jason. I'm Lucia's friend.
+178754	Me? I'm your sponsor, shit-face. We need to talk.
+178755	So, you- you were trying to save Russo?
+178756	Come. Sit. Let's talk.
+178757	Whoa, what's that for? I hope you are not planning anything.
+178758	Man... I'm glad you came... You gotta look someone in the eye, you know? You gotta look them in the eye...
+178759	Oh no, no, no! What are you doing?
+# --- nhom 0x828aa4bd2ee8ed2a ---
+178760	Hey! Out!
+178761	Generator! Generator!
+178762	Five thousand!
+178763	Yes! Secret Stash!
+178764	Hey, handsome! Hey, handsome!
+178765	Gotta hide it! Hide the cash!
+178766	Wait... are those birds back there?
+178767	Little asshole!
+178768	This is Kombat On Demand! Live! Kombat On Demand!
+178769	Cash! I know! I know!
+178770	Lot of cash! Lot of cash!
+178771	Fuck you! No cash! No cash for you!
+178772	What the fuck's with the birds?
+178773	Raawk! Got 'em!
+178774	Hey, shut the hell up!
+178775	Hey, get the fuck outta here! Employees only!
+178776	~sl:0:2.23~Or maybe switch over to somethin' quieter?~sl:0.1:1.47~Like geckos, I dunno.~sl:0.18:1.54~Rich pricks like geckos, right?~sl:0.35:1.63~I'm just done with these things.~sl:0.2~I swear to God, this one has it out for me.
+178777	Ay, keep it back down there!
+178778	Ugh, shut the fuck up.
+178779	I know something you don't! I know something you don't!
+178780	Bitch fight! Bitch fight!
+178781	Now, get the fuck outta here before you end up in a cage too.
+178782	What are you a fuckin' bird watcher? We sell 'em, dipshit! To rich assholes in the city, for more money than you'd fuckin believe.
+178783	Yeah... Where's the cash, buddy?
+178784	Listen to me! Listen to me!
+178785	I'm gonna strangle this fuckin' thing!
+178786	Round one! Round one!
+178787	We're lettin' this one go for 4k... Some property guy from Liberty City. He's not even here half the year.
+178788	Harder, daddy! Harder, daddy!
+178789	Heavyweight champ! Heavyweight champ!
+178790	Hello! Hello!
+178791	Hey, keep it down, I got customers!
+178792	You wanna see birds, then go the fuck outside.
+178793	Bang! Bang!
+178794	Who taught him this shit?
+178795	What's this, what's this, what's this?
+178796	Listen to that crowd!
+178797	Out! Out!
+178798	Shoot him! Shoot him!
+178799	Yeah... Where'd they hide the cash, handsome?
+178800	Shut up, pussy! Pussy boy! Pussy boy!
+178801	No neck, you have no neck!
+178802	The fuck's up with the birds?
+178803	Did you count the money? Did you count the money?
+178804	Take it easy, I can't see the birds?
+178805	Fuckin' bird! Yeah, I do!
+178806	Nah. Just left the Animal Channel on. You need help or what?
+178807	You got shot! You got shot!
+178808	Me.
+178809	Hey! Stop! You can't go back there!
+178810	Take cover you moron! Take cover, you moron!
+178811	A fight like we've never seen!
+178812	Thank you, thank you, thank you!
+178813	Hey, handsome. What did you just say? Money? Cash?
+178814	Hey, buddy. What did you say just now? Money? Cash?
+178815	No shit... Probably got PTSD from watchin' you smack his owner round the head. Little asshole.
+178816	Can you shut those fucking things up? I got customers!
+178817	Are those birds back there?
+178818	We got five thousand for that Black Palm last week. We should get more of those.
+178819	Relax, just wanted to see the birds.
+178820	Eat me!
+178821	God, you're annoying.
+# --- nhom 0x1daa2d4b789215bd ---
+178822	Kill them, you fucking idiot!
+178823	Weak! Dumb asshole!
+178824	Please! No! I am not bad man!
+178825	You tired, Yankee bitch?
+178826	Ugh! No! No, no more!
+178827	Kill! Kill now!
+178828	Worst... vacation... ever...
+178829	Is stupid asshole!
+178830	I will share oil with you! Make big and strong!
+178831	You let me go and I no crush you. Agree?
+178832	Die, dogs!
+178833	No... Fuck...
+178834	Stupid Yankee fuck!
+178835	You not even hot!
+178836	Bang-bang but you miss me!
+178837	Should've stayed home, lady!
+178838	Hey! Do not fuck with us.
+178839	You fucking dog!
+178840	You don't want to do it. Fine! I leave! I go!
+178841	You want die today?
+178842	Stop! Stop! Stop!
+178843	Fucking fucker!
+178844	I gonna get you!
+178845	You like guns here?
+178846	This oil is not worth it...
+178847	I die... with biggest muscles... my family is proud.
+178848	Shoot them, brother!
+178849	Fuck your mother!
+178850	Eat bullets, Yankee!
+178851	I will kill you!
+178852	You are small!
+178853	I am too big for hiding... Oh, stupid big muscles...
+178854	I'm done with USA.
+178855	Watch it, bro!
+178856	Weak! Yankee!
+178857	Fucking Yankee fuck.
+178858	We leave! Go!
+178859	Do it. Do it! Pussy!
+178860	Bitch tit.
+178861	Why bad thing... for good man...
+178862	Ah fuck! Fuck!
+178863	I crush you!
+178864	I will come back as a mighty bear and rip your arms off!
+178865	I should have gone to LC...
+178866	We dance!
+178867	Fucking pussy! Yes, you run!
+178868	Fuck! You! Stupid fuck!
+178869	What? Why you hurt me? I-I am nice.
+178870	I crush you, mister!
+178871	Hey! No! No! Stop!
+178872	Little man!
+178873	Little girl dies today!
+# --- nhom 0x2c4ff654729b5574 ---
+178874	You guys really turning the place up tonight...
+178875	~sl:0.68:1.4~You working for it, ma...~sl:8.63:2.98~Woo! Woo!
+178876	Yeah, we out here like dat! Get ya lil' recording going. Ay, make sure you follow my boy here. He got all the live footage!
+178877	Well, he's got the cash so... you just here for clout?
+178878	We gonna have to pop another bottle in a minute...
+178879	Hey, don't beat yourself up, MonaLi$a's a tough act to follow.
+178880	Ay, you been having a good time, huh? Don't get too active, now...
+178881	That's a lot of money you got for not doing a whole lot...
+178882	Yo, is you tryin' to get yo' ass beat? I think you tryin' to get yo' ass beat out here!
+178883	You ran outta ones already?
+178884	Ay, chill. I'm tryin' to get my money's worth...
+178885	All eyes on me now...
+178886	Hell yeah... Lexy 'bout to do her big one and get her cut, too...
+178887	Who the hell let you in here wearing that shit? I'ma have to talk to the bouncer...
+178888	Yeah, had to show 'em a little somethin'-somethin', you know?
+178889	Guess this where you need to be... Look like you been having a rough night...
+178890	Secured the bag and barely moved. Amazing.
+178891	I see the potential...
+178892	Hell yeah! All of us... right? We kings, bro!
+178893	Come on, man... contribute something to the group.
+178894	I see you throwing that cash, boo. Why don't you show some love to my other girls on stage?
+178895	Guess you did a good job...
+178896	Man, I'm the king up in this bitch tonight! Fuck all that!
+178897	What the hell you been doing tonight? Comin' in here dressed like... that. What the helly?
+178898	Think you might be overcompensating for something, man...
+178899	They just paid her rent...
+178900	You bad as hell, girl... shit, the baddest bitches in the city be right here on this stage! Say I'm wrong!
+178901	Yeah, get yo' umbrellas, bitches! Put yo' motherfuckin' rainboots on, goddamn! Goddamn!
+178902	Ay! Mmm... appreciate it. Give my girls a sprinkle too... you see 'em over there...

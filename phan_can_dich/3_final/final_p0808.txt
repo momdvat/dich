@@ -1,0 +1,311 @@
+# GTA6 VIET HOA | phan final_p0808 | 306 dong | id 444372-444677
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 306 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0808_ban_dich.tsv
+# --- nhom 0xef371b4ae80dffc4 ---
+444372	Take out the ~e~security guard~s~
+444373	Leave the ~o~vault~s~
+444374	Take the loot to the ~o~armored truck~s~
+444375	Intimidate the ~o~security guard~s~
+444376	Search the ~o~SWAT truck~s~
+444377	Stay inside the bank
+444378	The city bus was destroyed.
+444379	Get in the ~o~Brigade~s~
+444380	Insert Flash Drive
+444381	Vans, trucks, and service vehicles are not suitable for the heist.
+444382	The vehicle must have at least three seats.
+444383	Detonate the C4
+444384	Hold ~INPUT_SCRIPT_RT~ to keep the failsafe in place.
+444385	Clear the ~e~SWAT forces~s~
+444386	Get into cover
+444387	Wait for Karim's signal
+444388	Pick up the ~o~smoke grenade launcher~s~
+444389	Take cover
+444390	Stay inside the bus
+444391	The heist vehicle was immobilized.
+444392	Destroy the ~o~servers~s~
+444393	Confront ~e~La Polilla Negra security~s~
+444394	Defend the bus
+444395	Hold off the ~e~law~s~
+444396	SWAT Agent
+444397	Disable the ~e~SWAT vehicles~s~
+444398	Return to the bank's ~o~roof~s~
+444399	Knock Out
+444400	Use the ~o~phone~s~ to detonate the explosives
+444401	Go to the ~o~delivery bay~s~
+444402	Secure the rooftop
+444403	Pick up the ~o~explosives~s~
+444404	Get to the ~o~bus~s~
+444405	Find the failsafe trigger
+444406	Restrain the ~o~security guard~s~
+444407	~o~Upload~s~ Karim's hack
+444408	The loot was destroyed.
+444409	Police Vehicle
+444410	Help ~o~Nicole~s~
+444411	Retrieve ~1~
+444412	Equip ~1~
+444413	Hold and secure the vault's failsafe
+444414	Clear the ~e~road block~s~
+444415	Hook the vault's ~o~failsafe~s~
+# --- nhom 0xd9cdd00f58d5f1a6 ---
+444416	Hey! Uh-uh! I know what you're doin'. Out here, surveillin' for the globalist reptilians...  Well, I know your kind and you better knock it off! Ya freak! We're onto you!
+444417	Do I need to talk into your fucking ear?
+444418	Are you spyin' on us?
+444419	What are you, fuckin' broken? Move!
+444420	Oh, I would love to call the cops on you!
+444421	That's it! You're clearly a globalist pedophile! I'm done here!
+444422	Socialist-pedophile-satanist!
+444423	I'll make sure you're locked up for all eternity!
+444424	Uh... this is a covert conversation. What'cha need?
+444425	Not again! You FIB? IAA? Why are you still following me?
+444426	Ugh... I'm outta here you... you freak!
+444427	Fine. I'm ignoring you. I'm ignoring you like our country just... ignores all the illegals!
+444428	Bullshit! You were probably some FIB agent sent to throw me off. I'm not falling for it!
+444429	No... I won't!
+444430	Pretty girls...that's how they get ya...
+444431	Shit, just stayin' off the radar, y'know...
+444432	Will you get down?
+444433	We're outta here! We're not sayin' shit to anyone!
+444434	You need mental help!
+444435	'Ey... what'chu doin'?
+444436	Go to a veterinarian. Get that bandaged up!
+444437	Funny. I feel the same way about you.
+444438	Yooo!
+444439	Whoa... C'mon, it's not that serious...
+444440	Hang on, hang on... What do you want, now?
+444441	Shit, uh... I- I gotta get to that MyWays meeting...
+444442	I got nine-one-one on my fuckin' speed dial!
+444443	Hmm... fuckin' weird...
+444444	Ah! Fuck, okay, you're not a pedophile... or a satanist!
+444445	Oh... what'd you say?
+444446	Nope! Fuck that and fuck you!
+444447	Welp, I'mma get on outta here.
+444448	What? You mad that I'm not conforming to your socialist pussy mind control?
+444449	Goddamn. You... you okay?
+444450	~sl:0:2.46~You think you can just go off on people?~sl:0.01:1.8~What gives you the right?~sl:0:3.98~The only people who act like that are either pedophile satanists~sl:0:4.1~or skinsuit wearin' reptilians takin' over our government!~sl:0~So, which one are you?
+444451	I didn't give you permission to look at me!
+444452	Fine. You know what? I needed a new burner phone anyway.
+444453	You do not have my permission to look at me.
+444454	If you're a government spy, you're doin' a shit job!
+444455	I'm an American, and I don't know where you're from, but here in America we talk to people!
+444456	Don't you fuckin' push me!
+444457	You just made the biggest mistake of your life! You just activated my goddamn beast mode!
+444458	Hey, relax! You can leave me be... I'll go off the grid...
+444459	Shit, look at you. Are you homeless?! You one of them acronym people?
+444460	Whatever! Demonic communo-globalist robot!
+444461	Don't tread on me!
+444462	Oh shit, man! Not again! C'mon, now!
+444463	Nine-one-one, someone just put their hands on me!
+444464	Yeah...  uh... thanks...
+444465	Goddamn... okay, let's get outta here.
+444466	Nice skin suit, reptilian. I've got my eye on you...
+444467	You know what? I bet your preferred pronouns are “satanist/reptilian”!
+444468	~sl:0:3.01~Ohh, I'm ready for people like you!~sl:0:3.24~With your socialist globalist dictatorship!~sl:0.1:2.45~I got my own little spot off the grid~sl:0:2.87~for when the time comes for the likes of you!~sl:0.07~I'm prepared!
+444469	Hey... please, leave us alone...
+444470	Whoa! Hey! This is all I got, asshole!
+444471	Don't you interrupt me... you see my mouth movin'? That means I'm still talkin', jackass!
+444472	Good luck with the cops, snowflake!
+444473	Hello, beautiful...
+444474	Tryin' to get by here.
+444475	Stay down, damn it!
+444476	Leave me the fuck alone, already!
+444477	Hey! If you think there ain't no patriots who will stand up for these people, you're dead wrong!
+444478	Whatever, have fun with the cops.
+444479	Hello again... what's goin' on?
+444480	Hey! This ain't the way, move it!
+444481	Think you can spy on us, huh? Good luck, agent.
+444482	You and me... we can kill those government Satanists together...
+444483	Agh! Get away from me!
+444484	Oh, no, no, no, no, no. You think you're better than me now? Well, I don't know where the fuck you're really from, but this is America, and in America... We... finish... what... we... start!
+444485	Must be a disinformation agent...
+444486	I'm not fuckin' around! Back off!
+444487	We shouldn't stay in one place too long, y'all... Let's go.
+444488	S'cuse me. We're talkin' about the truth here... Something you wouldn't understand...
+444489	Uh... I'm gonna go now...
+444490	Hey there, darlin'.
+444491	You'll be behind bars in no time, just wait.
+444492	This doesn't have to be that day for us, okay?
+444493	Like that shit?
+444494	Told 'em I got hands of steel.
+444495	Are you in MyWays? Me too!
+444496	Uh, are you monitoring me?
+444497	Hey, lady! Knock it off!
+444498	I'm gonna ask you to stop, per civil rights and laws.
+444499	Fuck you! I'm leaving.
+444500	How 'bout some space, huh?
+444501	Hey. We don't take kindly to spies listening in to our private conversations...
+444502	Here... want some now?
+444503	No! It's too late now!
+444504	Nice try, government agent!
+444505	Oh please, God no!
+444506	Go back to hell, Satanist!
+444507	I'm gonna show everyone in the country who the real enemy is! People like you!
+444508	You know what... you're lucky, 'cause I'm done.
+444509	Still talking, commie!
+444510	Ugh... whatever!
+444511	Ah... fucker!
+444512	Not today, pedophile!
+444513	Yeah well as long as you shut the hell up, my work here is done... jerkoff...
+444514	Join MyWays, sister! Give you some structure! We need more women anyway!
+444515	Let's see how this goes...
+444516	You can't talk to me like that! People like me built this country! And no socialist, dictatorship lover is gonna silence me! You can't cancel facts! And I am a fact.
+444517	Hey... Me too! I got one too!
+444518	~sl:0:3.92~That's it! You wanna try that cultural revolution bullshit here,~sl:0.03:1.85~you're gonna have to get through me!~sl:0:2.25~I'm on the fuckin' front lines!~sl:0:4.46~You're a snowflake, and I'm a gust of wind ready to blow you away!~sl:0~So don't even fuckin' try me!
+444519	Oh! Okay, I guess we're fuckin' done here, huh?
+444520	You want to go there? I'll take it there!
+444521	Wait, was that to me?
+444522	Stop talkin' motherfucker!
+444523	Hey... Hey, now! Whoa!
+444524	Gotta keep your eyes on people like that...
+444525	What the? Gimme your driver's license!
+444526	You're gonna wish your momma never squirted you out!
+444527	Ah... my burner!
+444528	I hope you're ready to be famous cause you're getting cancelled after this!
+444529	Hey! Your momma did a piss-poor job of raising you, you know that?
+444530	How 'bout you come right out and say what you wanna say?
+444531	Yeah! Silence! Just like a Satanic, America-hating pedophile! Bah, you can go to hell...
+444532	Yeah, look at everyone staring at what an asshole you are! Hey, look, guys! It's an asshole!
+444533	Stop! I know American Jiu Jitsu!
+444534	What the... not in my America!
+444535	Pfft. Don't smart off with me...
+444536	Burn in hell, Satanist!
+444537	Screw it! I can't believe I spent all that time tryin' to help you be a human being! There's some things you can't teach! I'm outta here!
+444538	Just go bother someone else!
+444539	They must not be an American...
+444540	You a reptilian stalker? Stop followin' me.
+444541	Hey... chill out... we might be on the same side here...
+444542	Okay! No! You take that fucked up demonic kinda behavior away from here!
+444543	Listen here... I know... Karate... so...
+444544	Outta the fuckin' way!
+444545	Hey! You don't do that to people!
+444546	Good. I didn't want to have to take it further.
+444547	Alright, I'm... please...
+444548	Woo... anyway...
+444549	Aww... C'mon! Not again!
+444550	Ah... get off me... I'm a sovereign citizen!
+444551	What the hell? You're lucky I'm not one of those pussy snowflakes!
+444552	Whoa! I don't know what planet you're from but here in America we don't treat people like that!
+444553	I know a government experiment when I see one!
+444554	You are exactly what's wrong with this goddamn city and this goddam country and this goddam species and I'm fuckin' done!
+444555	Would you please stop fuckin' with us?
+444556	Uh... okay then...
+444557	You just gonna stand there? Did your programming not cover this? Don't know what to do with a free man, do ya?
+444558	No! I'm not doin' this with your dumbass again! I don't have the time, okay?
+444559	Yeah, well, I hope they put you in jail with the rest of the pedophile traitors in this god forsaken country!
+444560	Please... stop, you fucking psycho!
+444561	Agh! I'm upset!
+444562	Hey... I... I know how to use this!
+444563	You got a death wish or somethin'?
+444564	Not gonna say anything? I bet you're talkin' to Satan in your fuckin' head aren't you?
+444565	Snowflake. Get some balls...
+444566	Police, I know I call you often, but I really need you this time!
+444567	Shit... gimme a hand over here!
+444568	Agh... the fuck... stop!
+444569	Finally! Was that so hard? Ugh!
+444570	Beat it. Try infiltrating another group.
+444571	Goddamn it! Stop! Stop followin' me!
+444572	Gah... the fuck?
+444573	I'm not dealin' with this shit!
+444574	I hope you go to hell and spend an eternity looking in the fucking mirror!
+444575	'Ey... The hell's wrong with you?
+444576	You might go around thinking you can just do and say whatever you want to people! But not with me! Not today!
+444577	That's my best friend, you asshole!
+444578	Fuck off, shill!
+444579	I ain't gay or nothin' but you're lookin' good, brother.
+444580	Beat it... I don't know you.
+444581	What are you just hangin' around for?
+444582	Just another degenerate fifth-column leftist reptile, I don't know why I bother!
+444583	Oh, you have no idea who you're fuckin' with!
+444584	Not now! I'm lookin' for pedos!
+444585	Holy shit, what happened?
+444586	I mean look at me. I ain't dressed half as nice and I still look better than you! 'Cause I'm an actual human being with a goddam pulse!
+444587	Fella's got “deep state” written all over him...
+444588	The hell are you after?
+444589	Okay! People like you are exactly what's wrong with this place!
+444590	Let me tell you somethin', pussy, you can't just walk away from all the problems you start! And I am a big fuckin' problem!
+444591	Oh, I get it. You see a group of real people not conforming to your pussy socialism, and you can't stand it!
+444592	Ha, yup.
+444593	You are not worth it!
+444594	Hey! Say that one more time!
+444595	Yep. I'm done.
+444596	Don't go to a doctor! You can't trust 'em!
+444597	We all know how to spot a tail so you can stop followin' us.
+444598	Why hey there, brother.
+444599	Can't. Not now, not ever.
+444600	That is a lady, and you will leave her alone!
+444601	Look at you! Lookin' like a goddamn devil worshipper.
+444602	Will you leave us alone, already?
+444603	Whatever. Socialist...
+444604	The cops are comin', and no one will ever see you again. Fuck yeah.
+444605	Hey! Did you just try to cop a feel, you creep?
+444606	You're givin' me strong reptilian vibes...
+444607	Did you not understand me?
+444608	Join MyWays, brother! Find a purpose!
+444609	Alright. You need... to back away...
+444610	Tough shit, reptile! I got your worst nightmare right here! I got you on video! You goddam shapeshifters can't stand being exposed to the light! Well I'm gonna expose you to the whole world!
+444611	Shapeshiftin' reptilian, I know it...
+444612	That's it, I'm done. I'm done, I'm done, I'm done, I'm done!
+444613	Yeah, go find someone else to get intel on!
+444614	Please... leave me alone, please...
+444615	Oh my God, you're a clone! You gotta be a fuckin' clone!
+444616	Please... I'm done... I'll shut up...
+444617	Ah... why!
+444618	Here we go! Leonida... America, take a look at this asshole. You see this? This is what happens when one of these goddamn terrorist socialists finds out we do things My Way around here. My Way.
+444619	Alright. Back to it.
+444620	We don't associate with strangers!
+444621	We're getting' the fuck outta here... Right now!
+444622	Get these hands!
+444623	Go away, ya government shill.
+444624	Stop followin' the road signs, idiot!
+444625	Don't fuck with me... I... I know espionage!
+444626	Yeah! Keep followin' those sex trafficking street signs, you pedophile! You're gonna follow'em all the way to hell and when you get there... I'll be there laughin' my ass off!
+444627	It's okay... they're in hell, now...
+444628	Leave us alone. If you heard something and it offended you, hey... don't hear things!
+444629	Well, I gotta get goin'.
+444630	I hope someone's recording this right now so the world can see what a fuckin' loser you are!
+444631	Oh, you're walking? Fine! We'll walk and talk! I can multitask. I hope you lose I.Q. points every time I talk so you can see how fuckin' smart I am!
+444632	You better run, you government, shapeshifting, pedophile, reptilian, satanist!
+444633	Okay... whoa... I didn't see anything...
+444634	Heh. Guess so...
+444635	Okay, 'sup?
+444636	Wait, wait... What'd you say?
+444637	I don't trust this whack job, let's go...
+444638	Let me tell you somethin' all the 'class' in the world ain't gonna make you any less fucked when the real people in this country take back control!
+444639	The fuck... What'd I do?!
+444640	Asshole! God's watching!
+444641	Fuck this! You better repent mother fucker!
+444642	Hey! That's my baby!
+444643	MyWays, comin' through.
+444644	Don't touch her, sicko!
+444645	It's fine. It's Leonida.
+444646	No, I wanna know. What's the issue?
+444647	Yeah... Whatever! I'll do it!
+444648	Ugh! I've had enough bullshit for one day!
+444649	You speaky English?
+444650	I'm not happy!
+444651	I'm fucking begging you!
+444652	I won't be controlled!
+444653	Not interested... thank you!
+444654	Oh... I am intellectually superior. I'm outta here.
+444655	You should not be movin' after that!
+444656	Know what? You're lucky one thing didn't lead to another!
+444657	Maybe you can deal with this, I just do not have the energy.
+444658	We don't want you here! Go away.
+444659	Whoa... what the...
+444660	People like you are why this country's fallin' apart...
+444661	How's it feel to be a coward, huh? Did your deep state training not cover this? You goin' back to your handler?
+444662	Do not ignore me!
+444663	Go to hell, shapeshifter.
+444664	I don't think so, pussy!
+444665	You know what? No. No more. I'm not talking anymore. I'm done.
+444666	Leave me alone, reptilian!
+444667	What the... Who the fuck are you?
+444668	Let's just get the fuck outta here.
+444669	Get off the goddamn car!
+444670	Okay... look... fuck... okay!
+444671	Again? Is there a glitch in the goddamn simulation or something?
+444672	Swear to God, you're a fuckin' devil worshipper!
+444673	I knew it... I knew I wasn't gonna die...
+444674	The hell's going on over there?
+444675	That's right! Find someone else to bother!
+444676	You better leave him alone, or... you'll find out!
+444677	Don't shoot me! Don't shoot me!

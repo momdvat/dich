@@ -1,0 +1,293 @@
+# GTA6 VIET HOA | phan story_p0385 | 289 dong | id 124607-124895
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 289 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0385_ban_dich.tsv
+# --- nhom 0x009450cb18f4569d ---
+124607	~sl:0:2.63~To be honest, the girl sounds like a fuckin' mess.~sl:0.08~But Shirley wants her to have some good influences.
+124608	~sl:0:2.08~You know, I'm starting to wonder.~sl:0.31~The hell am I doing with Donnie?
+124609	Yeah. He's a P.O.
+124610	~sl:0:1.88~Yeah. Keep an eye on your form.
+124611	Oh, you're like drug trafficker of the month.
+124612	Oh, yeah, yeah. Definitely.
+124613	~sl:0.41:0.7~This?
+124614	Oh, I see you.
+124615	~sl:0:0.7~Do we?
+124616	Another one, Jay? No, I'm done.
+124617	~sl:0:0.76~Whoa...
+124618	~sl:3~I gotta go. I don't want to be late.
+124619	Why don't you ask him yourself? You have his number.
+124620	I want the money, then I'll decide what to do with it. Let's see how that works.
+124621	~sl:3.86:1.24~Yeah, this is nice.
+124622	~sl:0.85:0.7~Damn.
+124623	~sl:0:1.35~Oh, it'd be real easy.~sl:0.41:3.6~Man would meet me in any quiet, out of the way, secluded spot I asked him to,~sl:0~it's no problem.
+124624	Mm-hmm, yes.
+124625	Uh-huh. Right.
+124626	~sl:0:1.02~Mm-hmm.~sl:0.61~Mm, mm-hmm.
+124627	Alright, well, I gotta go to work.
+124628	I don't just close my eyes and hope my imagination puts one in my fuckin' hand.
+124629	Yeah, yeah, do it.
+124630	~sl:0:1~Uh-huh.
+124631	~sl:0:1.01~Ugh.
+124632	Yeah, I heard that. They like, hump swimmers, right?
+124633	There's worse ways to start the day, man, I'll tell ya that.
+124634	The guard's married. Still wearing his band and everything.
+124635	No. What's first?
+124636	~sl:0:0.7~How was it?
+124637	Mm. Hou have a good chat.
+124638	I gotta get to work.
+124639	Beer. You got beer, right? Do you mind?
+124640	I bet you did.
+124641	Y'know, one step at a time.
+124642	He has a job, Ma. I told you, he, uh, works at the Marina.
+124643	It was just a sigh. Doesn't always have to do with you.
+124644	~sl:0:1.06~I don't know, I...~sl:0.21:2.59~think the guy just likes to hear the sound of his own voice, you know?
+124645	~sl:1.69:2.05~Jay, look.~sl:0.96:1.18~Tommy's happy.~sl:0.93:2.82~He's got his cousins, look, my Tia Lorena,~sl:0~she is great with kids, and my uncle Diego is the best.
+124646	~sl:2.73:1.89~Oh man, I need a shower.
+124647	~sl:0:2.94~Hell yeah. See, I told you!~sl:3.76:1.33~And you wanna know what?~sl:0.91:2.9~Once I get this snitch box off my ankle,~sl:0.46~I'm gonna go down there and back you up. Know why?
+124648	~sl:1.16:2.11~Look, I mean, I know it-it's Brian's house, but...~sl:1:1.52~He's not kicking us out anytime soon.~sl:1.08~Trust me, he needs me.
+124649	~sl:0:0.9~Probably.~sl:0.54~Dolphins are some pervy fucks.
+124650	Okay, why?
+124651	So, how's work? Any more drama?
+124652	Square up, okay.
+124653	Hey, Jay? Come here.
+124654	~sl:0.15~That's what I'm saying.
+124655	Sure. If you don't get caught up in something.
+124656	~sl:0:0.7~Hit me.
+124657	Yeah, I put that together. So what'd Lily say?
+124658	~sl:1.19~Yeah, I bet he would.
+124659	~sl:0:2.04~Hold up, this is what happened:~sl:0.03:1.69~Her boyfriend comes to pick her up,~sl:0.27~then the guard pulls in right after!
+124660	Oh, hey. You got home late.
+124661	~sl:0.75~That feels good.
+124662	~sl:0:4~Yeah. No, yeah. Yeah, yeah, I hear you. Okay, thank you.
+124663	~sl:0:2.09~Yeah, but we still gotta do it.~sl:0.06:1.72~You know, spend a little time with her.~sl:0.19~Listen, she'll get over her whole white boy bullshit, you know?
+124664	~sl:0:1.2~You better watch it.
+124665	Mm-hmm. Big fuckin' softie.
+124666	~sl:0:1.67~Nope. We're just hanging out.~sl:0.02:2.79~Nope, no “funny business.” No.
+124667	~sl:0:2.8~Nope. She broke it off with the guard.~sl:0.26:2.21~The guard got his cop buddy with him,~sl:0.04~and he's talking about getting that rent money off Lily and her man.
+124668	So, Jay?
+124669	~sl:0:1~Yeah, well...~sl:0.84~Good for them, I guess.
+124670	~sl:0.56~What the fuck are you talking about?
+124671	~sl:0:1.49~Just thinking about our future.~sl:0.42~Day care's expensive, jobs don't pay shit.
+124672	~sl:0:0.7~Never know.~sl:0.27~She probably just doesn't want you doing any more stickups.
+124673	Well, we really gotta do that bank thing, my P.O. is up my ass about it.
+124674	~sl:0:0.7~Yeah.~sl:1.47:0.7~Mm-hmm.
+124675	~sl:0:1.21~Damn right I look good.~sl:1.71:2.56~My dad had me doing these drills before I could walk.
+124676	~sl:0.48:0.7~Pretty cool.
+124677	~sl:1.31~Hey.
+124678	Don't wanna be late.
+124679	Tell him "fuck you" from me.
+124680	Ah fuck, nevermind.
+124681	Oh. I knew it.
+124682	Ugh, long day. I need to stare at the fuckin' wall or something.
+124683	~sl:1.85:1.47~Oh, fuck...
+124684	~sl:0.27~'Sup?
+124685	~sl:0:0.7~Hang on.
+124686	~sl:0:1.78~Well, I can see why you need that.~sl:0.05~Y'know, for your anger issues.
+124687	Where does he keep his money?
+124688	Got like these fancy oysters, all the foodie dicks are pissing themselves over it.
+124689	~sl:0:4.16~Yeah. He'd count every time he picked me up from my job.~sl:0.25~Like, he kept a record of it.
+124690	Please. Like you don't get up to worse out there.
+124691	~sl:0:2.42~No. And he's a pilot.~sl:0.66~Yes, real planes, Ma. I mean, sure, it's just the little ones, but
+124692	~sl:0:2.38~Not a damn thing.~sl:0.05~But I talked to the lady, just told her Lily wasn't working today.
+124693	~sl:1.13~Donnie?
+124694	Pretty snappy, I gotta say.
+124695	Yeah, I got caught up with something.
+124696	Get comfortable, take a load off.
+124697	You know what I'm gonna do?
+124698	That's cute. You should do a duck face.
+124699	I mean, I'm not gonna rat him out to Brian, but I don't have to be a part of it.
+124700	Ah, they got their carpools mixed up, huh?
+124701	Uh-huh. I'll see you tonight.
+124702	~sl:0:1.4~Look, I don't know what to tell you, Ma.~sl:0~I don't even think I have her number anymore.
+124703	You know, I was meant for finer things than forced labor. I'm just saying.
+124704	Straighten your back, or you're gonna fuck your shit up.
+124705	~sl:0~Just around.
+124706	Yeah, see. Better fuckin' up in here than out there.
+124707	~sl:0:2.04~Quite the crew you got out here.~sl:0.21~That fuckin' Donnie guy, what's his deal?
+124708	Oh, yeah? What would you do with the body?
+124709	~sl:0.23:2.69~You know, I thought I didn't do it anymore.~sl:0~My dad always used to call me out for it.
+124710	~sl:0:2.05~But me? I-I'm solid.
+124711	Here's Brian now.
+124712	Ooh, ooh, ooh, ooh.
+124713	~sl:0:0.9~Mm-hm.~sl:0.37:0.78~Yeah.~sl:0.35:0.81~Uh-huh.
+124714	~sl:0:1.35~Because.~sl:0.11:3.19~Okay. Right, check this out, okay? Don't blink.
+124715	~sl:0:1.24~Hi, Mr. Walsh.~sl:0.16:1.37~Yes. Yeah.
+124716	Dario?
+124717	What you doing getting involved?
+124718	One for Cal.
+124719	You think I'm making excuses?
+124720	Alright, bro. It's nice to see you again.
+124721	~sl:0:1.76~Yeah. Silver pickup truck,~sl:0.13:2.19~with the "Wishin' I was Fishin'" bumper sticker.~sl:0.77~Fuckin' asshole.
+124722	~sl:0:2.79~they're still planes though. Oy...~sl:0.52~Did you have a reason you called?
+124723	~sl:0:1.26~Yeah. A little.
+124724	So, BuckMe, right?
+124725	~sl:0:1~Does it pay?~sl:1.63:3.85~Know what? Fuck it. I'mma call Kat, see about that job.
+124726	~sl:0:3.74~Okay, they got this new seafood place, just opened in VC.~sl:0~It's all over Snapmatic.
+124727	~sl:1.25~Selfie!
+124728	Ugh, what a day. I need to chill.
+124729	~sl:0:1.92~It's a nice gym set up, too.~sl:0.44:3.03~Saw some cobwebs on the machines, though, but...
+124730	~sl:0.26~What? You got something to say?
+124731	~sl:0:0.77~It's very cute.
+124732	Oh. Tell him "fuck you" from me.
+124733	Better watch it.
+124734	Yeah, of course you do.
+124735	Yeah, but still.
+124736	~sl:0.59~Just let me know before he comes back, okay?
+124737	Okay, you know what? I'm done with this conversation.
+124738	~sl:0:0.7~Hurry!
+124739	~sl:1.01~~tone~ [sighs] ~tone~You know, I had this old boyfriend, Dario...
+124740	Alright, wait for it. They're doing flips.
+124741	You get some use out of those?
+124742	~sl:1.08:1.74~I'm not finished yet.
+124743	I'm nosy, not stupid. I'm just there for the tea.
+124744	~sl:0:0.93~Yeah.~sl:1.24~C'mon! Now that's impressive.
+124745	Hey, hey, woah, woah. I was de-escalating, okay?
+124746	~sl:0:1.37~So...~sl:0.08:3.81~Do these Keys guys know what a big softie you are~sl:0~when you're not out shooting shit up for them?
+124747	Been busy, huh?
+124748	He brought you in, right?
+124749	Man, I love being right on the water like this.
+124750	I can think of something. Hold on.
+124751	What? You had enough?
+124752	You know your kettle bell swings? You bend your lower back.
+124753	~sl:0.2~Cal said he found one once with an eel wrapped around his junk.
+124754	I just got back from work.
+124755	~sl:3.57~Better now. This is a nice view, Jay.
+124756	~sl:1.77~You like that I get the job done, huh?
+124757	~sl:0.1:3~So, what's new at work? They giving you a good, uh...~sl:0.73~pokey-thing to... stick your trash with?
+124758	Oh, don't worry, babe, you're safe.
+124759	Look, when I'm thirsty, I see a beer, I go to the beer, I drink the beer.
+124760	~sl:0.43~Your laugh is funnier than the fuckin' show.
+124761	BuckMe?
+124762	Hey, Tommy should be up, let's FruitFace him.
+124763	~sl:0:4.09~Yeah, I saw it. Tommy looks so cute, right?~sl:0.73~Ah, yeah, she's been sending you pictures too? I swear he's growing so fast.
+124764	Please, I'm gonna take a shower.
+124765	Don't say that, Lu.
+124766	~sl:0:0.84~Yeah, yeah.
+124767	~sl:0:1~I dunno.~sl:1.28~Just some bullshit.
+124768	It's my P.O.
+124769	Should call your aunt, check in.
+124770	~sl:0:1.99~Just a little reminder till we get him back.~sl:0.54:1.21~Head up to Liberty State,~sl:0.24~pop little man in a booster seat and... and just drive.
+124771	No, no. You look good. You're looking good.
+124772	~sl:0:0.7~Thank you.
+124773	~sl:0:2.48~Yo, your neighbor's real chatty.
+124774	Oh no, no, no. Finish first.
+124775	~sl:0:2.07~Did you boys cuddle?
+124776	Yeah, I mean I could go to a Manatees game. Y'know, box seats.
+124777	Yeah, Cal's definitely Cal.
+124778	Ooh, tell me.
+124779	Oh, hey, Jay.
+124780	~sl:0:0.7~Damn!
+124781	~sl:0:1~Oh.~sl:0.89:0.99~I'm gonna.
+124782	Ugh. I'm aching all over.
+124783	Relax, kick back, rest your feet a little.
+124784	I dunno, yeah I guess I'm not big into hypotheticals, you know what I mean?
+124785	I'm just about to head to work.
+124786	No, you got this.
+124787	~sl:0.08:0.83~Fuck you!
+124788	Well, if they're asking for it, yeah.
+124789	~sl:0:2.13~Yeah, but I'm in now, and...~sl:2.74~I don't know. It's all real fuckin' messy.
+124790	Huh. That's pretty good.
+124791	Er, I don't know what you're talking about.
+124792	Oh, c'mon, now. That's impressive!
+124793	Oh, yeah. You got it.
+124794	Oh, I got a list.
+124795	~sl:0.07~Yeah, I'll do that.
+124796	~sl:0:0.7~Meditate?
+124797	I told you, I got it. I'll look after things.
+124798	Got some work.
+124799	~sl:0:1.82~Nah, you're the one with the resume.~sl:0.33~I'm just some chick who got busted for robbing a check cashing place.
+124800	~sl:0:2.1~Yeah, I know, it's just...~sl:1.37:3.11~I feel like you have to be a fuckin' Von Krastenburg~sl:0~in order to raise a kid these days, you know what I'm saying?
+124801	Boss man, I like that.
+124802	I need to keep an eye on you, you know that?
+124803	~sl:2.61:0.7~Okay.
+124804	~sl:0.83~I'mma kick his ass. Cal's cool though, right?
+124805	~sl:1.24~In jail I had regular meals and the showers worked, but... you know.
+124806	Nah, it's too late.
+124807	Uh... nine?
+124808	Right? It's a serious perk of the job.
+124809	~sl:0:2.78~You don't know, Jay. Nobody can tell the future.
+124810	~sl:0:2.24~Yeah I'm on top of it, Ma.~sl:0.92:1.47~What? I'm doing everything they're saying.~sl:0~I don't know what else I could be doing!
+124811	Mm-hmm. I'm real thorough.
+124812	Nothing? What? Nothing.
+124813	Ugh. Shoot me.
+124814	~sl:0.55~Relax.
+124815	~sl:1.95:1.46~This is nice.
+124816	Ugh, I'm so beat.
+124817	Oh, yeah. Aww.
+124818	Ah fuck, sorry about him.
+124819	~sl:0:1.77~Urgh, that's nasty.~sl:0.81:2.02~But hey, we all have our kinks, right?
+124820	Yeah, yeah. One day at a time. I know.
+124821	~sl:0.47~You two getting tight, huh?
+124822	Uh, yeah, mm-hmm, I'm at the house.
+124823	Think those flips are like a mating ritual?
+124824	~sl:0:1.72~Yeah, they're uh...~sl:0.86:1.1~real jumpy today.
+124825	Lu. we've talked about this.
+124826	My fridge is your fridge.
+124827	Bought the house, Tommy's straight, got all his needs.
+124828	Yeah, you should do it.
+124829	~sl:0:1~Yeah.~sl:0.49~Cool. Cool.
+124830	~sl:0.03:1.69~Yeah, yeah.
+124831	Oh, shit. Yeah.
+124832	You know, I can't tell if you're joking.
+124833	~sl:0:2.14~First time I meet him, it'll be in person.~sl:0.79~Then we'll never be apart.
+124834	Yeah, just, y'know, stay out of it.
+124835	Sorry, can't help you there.
+124836	Gotta stay prepared.
+124837	~sl:0.45~~tone~ [laughs] ~tone~And she asked you?
+124838	~sl:0.06:1.23~Just... slow down.~sl:1.12~Don't pull, squeeze.
+124839	~sl:0.95~Yeah, that's true.
+124840	~sl:0.65~Shit, really?
+124841	~sl:0:0.7~This?
+124842	~sl:0:1.22~And he's also got that...~sl:0.8~Italiano energy, you know?
+124843	Okay, what did I just miss?
+124844	~sl:0.87~Funny.
+124845	Why, what you thinking?
+124846	~sl:3.13:2.07~Hey. You tired?
+124847	~sl:0:0.75~Where you been?
+124848	Wait. I've been picking up trash all day.
+124849	Yeah, hey don't go spreading that around.
+124850	What tone? There's no tone. Okay, okay. What?
+124851	~sl:0.66~The guard, huh?
+124852	Yeah, he's something.
+124853	Oh, yeah, yeah, you got it.
+124854	~sl:0.75:1.09~See?
+124855	~sl:0:4.2~Oh, fresh news. It turns out, that girl, Lily,~sl:0.13~she doesn't even like the guard.
+124856	~sl:0:2.67~Yeah, yeah. They're real jumpy today.
+124857	~sl:0:2.1~Yep, filling in those time sheets.~sl:0.32~Yes, oh, good. Good. Mm-hmm.
+124858	God, I passed out hard. What time is it?
+124859	You know, you and me, we're gonna be doing real good soon.
+124860	~sl:0:2.49~Good, it's 'cause of him, you got a crazy right hook.
+124861	~sl:0:1~Slow down!~sl:1.62~Shit.
+124862	~sl:0:2.24~The guards, like, in love-love with her now.~sl:0.41~Talking about leaving his wife and shit.
+124863	~sl:0.91:2.06~Well, when I first got here there was no roof.~sl:0.05~And the floorboards were missing.
+124864	~sl:0:0.7~It's funny.
+124865	Why you laughing like that?
+124866	~sl:0:0.82~What?~sl:1.91~~tone~ [deep exhale] ~tone~
+124867	~sl:0:0.7~'Sup, champ?
+124868	~sl:0:2.59~She had a boyfriend on the outside the whole time.~sl:0.43~But, like, the guard's paying her rent and everything, so...
+124869	~sl:0:1.89~Okay. Not till it's real.
+124870	~sl:0.09:0.71~Just around.
+124871	~sl:0:1.69~What? You didn't get the time sheets?~sl:0.16:3.1~Oh, you did. Great. So what did you want to ta- oh~sl:0.01~Oh, okay. I'm sorry.
+124872	Oh, you like that?
+124873	~sl:0.26:3.27~But, if that guy had stepped up to me, though?~sl:0.26:2.34~I woulda broke his ankles, you know?~sl:0.29~Those are just the rules.
+124874	Oh. It was casual. He, uh, yeah he slept on the couch.
+124875	Finish the house, then I can get clipped.
+124876	~sl:0:3.81~There's an update on the whole guard-fucker situation,~sl:0.17~if you wanna know?
+124877	~sl:0:1.4~You know, maybe we could start something.~sl:0.15~Put something away for little man.
+124878	You got a great cross, though. Can never see it coming.
+124879	Oh. Welcome home.
+124880	~sl:0:4.82~Okay. So, we're on break, right, and this SUV pulls up real crazy,~sl:0.1:3.02~this white lady jumps out all red faced screaming~sl:0.05~"Lily... which one of you skanks is Lily?"
+124881	Bag don't stand a chance.
+124882	Still early. Don't worry, you're not late.
+124883	~sl:0.91~What happened?
+124884	Eh, nothing.
+124885	Yeah, okay. Just wait, you're gonna love it, we're gonna have fun.
+124886	Excuse me? I'm a great influence, thank you very much.
+124887	If I don't find him first.
+124888	This is a nice view, Jay.
+124889	~sl:0:0.98~Then...~sl:0:3.7~she dumped a bunch of trash we collected on the ground and just fuckin' drove off.~sl:0.26~Bitch.
+124890	~sl:0:2.06~Uh, same place I was before.~sl:0.18~Yeah. I'm still with Jason.
+124891	~sl:0:1.53~Well, she was on my cleanup crew,~sl:0.46~and guess who was dropping her off.
+124892	Alligators.
+124893	Oh, nice. You're wearing the necklace I got ya.
+124894	~sl:0:1.01~You sound like my dad.~sl:0.33~“Keep it rollin', keep it rollin”.
+124895	~sl:0:2.23~Turns out you can have like a joint savings account on that thing.~sl:0.49~The only thing is once you put the money in, you can't touch it.

@@ -1,0 +1,307 @@
+# GTA6 VIET HOA | phan story_p0435 | 297 dong | id 139381-139677
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 297 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0435_ban_dich.tsv
+# --- nhom 0xed772d39aea1e202 ---
+139381	Well, alright. I'm gettin' back to work.
+139382	Mm. Damn.
+139383	Coat barely holdin' on.
+139384	Man, look. Every day I ain't in no damn jumpsuit is a vacation.
+139385	How in the hell?
+139386	Buckets.
+139387	Gotta buff these scratches out.
+139388	Lookin' pretty slick now, right?
+139389	What's up? What you want?
+139390	Hope you got somethin' for me next time.
+139391	~sl:0:1~Do I race?~sl:0.03:1.16~~tone~ [laughs] ~tone~~sl:0:3.99~Lemme tell you what, I used to be a problem on them streets.~sl:0.13~Got so bad once, I had bounties on me in three different states.
+139392	This thing's a bit of a beast.
+139393	Sup. I'll get ya in a minute.
+139394	Well alright. You want somethin' else, you know where to find me.
+139395	Eh, not quite...
+139396	Nah, you can keep it. Way too hot.
+139397	So what, you lettin' me run with this one?
+139398	What you doin', window shoppin'?
+139399	~sl:0:2.84~Well, it'd been sittin' in a barn for a few years when I found it.~sl:0.34~Think some druggies hid it there, judging by the shape it was in.
+139400	Okay. You need something, you let me know.
+139401	This one ain't gonna move right away, but I'll get her ready.
+139402	You out here runnin' the show, huh, lil' man?
+# --- nhom 0x0417c7e30d464f9f ---
+139403	Pfff. I don't see what the big deal is. Your body looks exactly like mine if I was in shape.
+139404	Look just... get away from me, bro.
+139405	~sl:0:2.71~I am totally AI-ing my face on that body.~sl:0~Gonna get me matched like a motherfucker, my guy! Peace!
+139406	~sl:2.35:2.1~Uh, do I got a choice?~sl:2.05~Ugh... fuckin' weirdo.
+139407	Ah, don't worry about it, thanks, dude!
+139408	Relax. It's not like it's broken. Probably.
+139409	Okay, I can't take your picture, but you can follow me without my consent? Make it make sense, bro.
+139410	Technically, not catfishing. I'm still using my face.
+139411	Bro! I was updating my profile!
+139412	Gonna need more than that with your fuckin' face.
+139413	Take a picture now.
+139414	Tsk, fuck off! Slop.AI told me my face is a six out of ten. That's literally science.
+139415	Okay. We're done.
+139416	Tsk, fucking dick!
+139417	Good luck with the catfishing, bro.
+139418	Hey, lookin' good bro. Hey, yo, you mind?
+139419	Fuckin' creep.
+139420	Dude. Way to overreact. You're helping a brother out, c'mon!
+139421	So? You're lucky it's not. Ugh, just leave me alone.
+139422	Stop following me around, you fucking weirdo!
+139423	Yes! You can totally use my face for your profile! It's a great combo!
+# --- nhom 0xe7b116d36fca7ea1 ---
+139424	~t~In Spanish: And there we have it.
+139425	~t~In Spanish: But why come all the way to Vice City?
+139426	~t~In Spanish: to chase away these construction workers bent on destruction,
+139427	~t~In Spanish:  If the Megamundo siege was indeed the work of these
+139428	~t~In Spanish: in a dazzling display of strength and bravery,
+139429	~t~In Spanish: at Megamundo's new American headquarters.
+139430	~t~In Spanish: than Fuerzas Armadas Populares, or FAP,
+139431	~t~In Spanish: Armed assailants, who clearly hadn't read the dress code,
+139432	~t~In Spanish: the American dogs stop interfering in the running of our country.
+139433	~t~In Spanish: a government without air conditioning or hot running water!
+139434	~t~In Spanish: It's a long way from the steaming hot jungles
+139435	~t~In Spanish: Colombia is not your back yard!
+139436	~t~In Spanish: gatecrashed the building's opening reception
+139437	~t~In Spanish: Or maybe FAP is just angry because they realize it's time
+139438	~t~In Spanish: hosted by our beloved CEO, César Navarro.
+139439	~t~In Spanish: FAP likes to call home. This propaganda video,
+139440	~t~In Spanish: to stop fighting old battles against old American foes.
+139441	~t~In Spanish: corrupt regime that is being manipulated by the American government.
+139442	~t~In Spanish: I'm Liliana Saavedra.
+139443	~t~In Spanish: which Megamundo News has just discovered, may hold a clue.
+139444	~t~In Spanish: misguided fanatics, then it is because they fear progress.
+139445	~t~In Spanish: And we will not tolerate anyone who chooses to sleep
+139446	~t~In Spanish: So be warned, all you traitors to Colombia.
+139447	~t~In Spanish: and we will teach you not to play fetch with the capitalist wolf.
+139448	~t~In Spanish: They are scared that a brave TV network,
+139449	~t~In Spanish: the Colombian communist militia.
+139450	~t~In Spanish: with the American dog in its kennel.
+139451	~t~In Spanish: Fuerzas Armadas Populares has eyes that can see further
+139452	~t~In Spanish: And I'm Alejandro Modero. Have a great day.
+139453	~t~In Spanish: Look at the dirty American pooch.
+139454	~t~In Spanish: No one plots a revolution from a jungle anymore.
+139455	~t~In Spanish: All of us here are still in shock regarding the cowardly attack
+139456	~t~In Spanish: We will not allow you to cock your leg,
+139457	~t~In Spanish: Death to anyone on the payroll of that greedy animal.
+139458	~t~In Spanish: FAP claims it is fighting for the rights of workers exploited by a
+139459	~t~In Spanish: There is speculation that the attack was the work of none other
+139460	~t~In Spanish: I know I'd be in a terrible mood if I was trying to overthrow
+139461	~t~In Spanish: urinate on our people and then return to your imperialist kennel.
+139462	~t~In Spanish: Bad dog!
+139463	~t~In Spanish: all while dangling from a helicopter.
+139464	~t~In Spanish: But questions remain. Who are these men?
+139465	~t~In Spanish: And why have they targeted this much-loved Latin network?
+139466	~t~In Spanish: than the farms, forests and factories of our magnificent country.
+139467	~t~In Spanish: It can't stop licking its hairy balls.
+139468	~t~In Spanish: committed to high quality programming for the Latin community,
+139469	~t~In Spanish: For you are even worse, you are a traitor
+139470	~t~In Spanish: Luckily, superstar actor Andrés de León was on hand
+139471	~t~In Spanish: Time to put it down!
+139472	~t~In Spanish: now has a foothold in a new country.
+139473	~t~In Spanish: who has turned their back on Colombia and its proud people.
+139474	~t~In Spanish: Wherever you are in the world, we will find you
+139475	~t~In Spanish: We, Fuerzas Armadas Populares, will not cease until
+# --- nhom 0x5f6391f6990035ea ---
+139476	Get off. Get off!
+139477	In Spanish: 'Ey, shit!
+139478	In Spanish: Let's see...
+139479	Shit, oh fuck... fuck all of you!
+139480	In Spanish: Little mama.
+139481	In Spanish: Motherfucker, no way.
+139482	Fuck those bitches... fuck the alligator.
+139483	You're this easy?
+139484	Eh, come on!
+139485	'Ey, move.
+139486	In Spanish: That's terrible.
+139487	Agh, fucking bitch!
+139488	In Spanish: Put me down, fucker, down!
+139489	'Ey, 'ey. Come on.
+139490	Whoa, open your eyes, bitch!
+139491	In Spanish: Agh, fucker.
+139492	Bitch, you don't want me dead.
+139493	Nah, bitch...
+139494	Eh, fucking idiot...
+139495	In Spanish: Fucking loser.
+139496	In Spanish: Fucker.
+139497	In Spanish: Gross.
+139498	In Spanish: Get off me, fuck!
+139499	You fucking psycho!
+139500	What the fuck? What the fuck you want, bitch?
+139501	Holy shit
+139502	Gotta mute this shit.
+139503	In Spanish: No! Not the alligator!
+139504	You fucking idiots...
+139505	Fuck you, man. Fuck those bitches... Fuck the alligator!
+139506	You gonna pay for this!
+139507	In Spanish: Stop. now!
+139508	You're gonna get what's yours.
+139509	In Spanish: Get this fucker outta here.
+139510	Agh! Fuck you!
+139511	Huh. Okay.
+139512	Wrong place, bitch.
+139513	'Ey, stop! 'Ey, 'ey!
+139514	In Spanish: Fuck you, cocksucker.
+139515	In Spanish: No! No! Let me go!
+139516	Let's talk this out.
+139517	~sl:0:1.98~In Spanish: Son of a bitch...~sl:0~No, no, no, no, no, fuck, fuck.
+139518	Let me go and you get to live. Deal?
+139519	In Spanish: Fuck... get me outta here!
+139520	In Spanish: I'm gonna kill you, fucker!
+# --- nhom 0x94b44c0216d56fb4 ---
+139521	Hey! Shut the fuck up!
+139522	You sure about that? Don't threaten me with a good time.
+139523	~sl:0:6.89~Nice. Nice, yeah! And there you have it. Now you know!~sl:0~Don't forget to check back in for more action, baby!
+139524	~sl:0:2.1~Think I'm starting to see some progress.~sl:0.42:1.76~Appreciate your help with that.~sl:0.22~Obviously, you got the body, but hey, you got the mind for it too.
+139525	Yeah! Juice!
+139526	Hey, Cisco.
+139527	Respect you? Please, don't make me laugh.
+139528	~sl:1.3~No. I don't want.
+139529	This is my gym. Not your playground.
+139530	You always this much of a kiss ass around her?
+139531	What the fuck? You recording me, bro?
+139532	I'm telling you, it's an untapped opportunity, we could be partners!
+139533	Best delete it. You wouldn't like what they do to perverts in prison.
+139534	Maybe, might, wanna plant a little seed money.
+139535	~sl:0:2.53~Yo, Ray, ugh, you got a second?~sl:0.12:3.63~I got a business idea that I wanna pitch. I'm thinking a lot of your guys,~sl:0~you know, your "clients", are totally in the market for it.
+139536	Uh... um... Ah, she's fine.
+139537	Oh, you know, my men's thong range.
+139538	~sl:1.23~For what?
+139539	Thanks. I guess...
+139540	No it's just... She's been super weird all of a sudden and I can't figure it out.
+139541	Sorry about the noise.
+139542	Oh, you know, I actually kinda believed it just now when you said that, I felt that!
+139543	Play stupid games, win stupid prizes. I'm a vengeful-ass bitch.
+139544	Don't even worry about it. It's for my subscribers only.
+139545	~sl:0:1.85~Well, thank you.~sl:0.39~You know, it really does feel good to be appreciated for my mind for once.
+139546	~sl:0:3.66~You know, I'm putting in the work around here just like everyone else.~sl:0.23~Maybe you should respect that.
+# --- nhom 0x40b5909c2365bd68 ---
+139547	I'm unstaking, bro! I'm out! Your interoperability is fucked! Total addressable market is zero!
+139548	Yeah, roast me all you want, you should see my crypto wallet.
+139549	Fuck it, I'm gonna devalue your face token!
+139550	Come on! Your pain is gonna go 5x!
+139551	Bro, stop! I'm done! I'm unstaking!
+139552	Get off me, bro! These clothes are expensive!
+139553	Doubters, bro. They can die poor...
+139554	Fuck off, bro!
+139555	Bro, what's wrong with you!? You're devaluing my physical assets!
+139556	Not this again, you've got a low market cap, bro. Your protocols are fucked.
+139557	Oww.
+139558	Ow! Bro, why? I just want you to have yield!
+139559	What's up, bro? You got a problem with DeFi? Just say it!
+139560	Look, if you don't want to 10x your investments, that's cool! Just go!
+139561	Ow, what the fuck? This is market manipulation!
+139562	Whoa, uh, what?
+139563	Whatever, bro, I'm censorship resistant! And you're gonna die poor!
+139564	Let go! I'll turn your assets into vaporware!
+139565	Yeah, that's where your market cap is, bro! On the ground!
+139566	Have fun being poor, doubter! We don't want you in the ecosystem!
+139567	Whoa, bro, calm down! I'm just trying to get people into the ecosystem!
+139568	Bro, this isn't the kind of permissionless behavior I like, stop!
+139569	That's governance-minimized behavior. Kinda cool...
+139570	No, bro! What the fuck?
+139571	Suck my fat yield, fuckhead!
+139572	Bro, why? Why do you hate decentralization so much?
+139573	Fuck you! I'm decentralized!
+139574	Think you could move? You're limiting my throughput.
+139575	The only scalability you have is for sucking ass. Can suck infinite ass.
+139576	Yes, bro, fuck up their market cap!
+139577	I've been through worse, bro.
+139578	Shit, come on, don't let doubt win...
+139579	Get away from me, doubter!
+139580	Bro, I'm fully unstaked from you! Fuck off!
+139581	Whoa, shit, what is your problem?
+139582	Oh fuck, I'm gonna die before I see any yield!
+139583	You're being a dick!
+139584	Come on, bros, we need to be cool and upgrade our interoperability here.
+139585	Aw, bullshit, bro. Trending down...
+139586	My assets will live on... The blockchain will remember me... The blockchain will tell my story...
+139587	Fuck you! Your digital assets are shit, bro! You're trending down!
+139588	No! I can't do that, bro!
+139589	Okay, bro, yeah, that's the attitude! Immaturity! Real cool.
+139590	Leave me alone, bro. Go count your sad fiat currency.
+139591	I don't wanna die poor!
+139592	Whoa, shit, looked bearish for a second...
+139593	Oh shit! Fuck, that hurts, bro!
+139594	Yo, huh?
+139595	Bro, yeah, I'll do it, okay?
+139596	Whoa, emotional rug pull, bro, I thought we were cool?
+139597	Hey, get off! I'm censorship resistant!
+139598	I just want to unstake, bro! Let me go!
+139599	Whoa, shit! Permissionless but bad, bro!
+139600	That doubter is trending down hard. 5x increase in being a dick.
+139601	Whoa whoa, too governance minimized!
+139602	Stop, you're decreasing my physical valuation!
+139603	Don't... don't do this, bro! This won't increase your yield!
+139604	So what's up, bro? I'm fully trustless, I'm permissionless, I'll devalue your physical assets if I have to!
+139605	Okay, bro, you're not scalable, you have no long-tail maturity, you're vaporware. I'm unstaking.
+139606	Oh fuck no! Oh fuck!
+139607	Hey, hey! Look up, bro!
+139608	Fucked, bro.
+139609	Hey, come on, bro.
+139610	Ugh... my digital assets... are they okay?
+139611	Yeah! Taste my yield, doubter!
+139612	What is your problem? You threatened by my scalability?
+139613	Bro, stop... hey, you're fucking up my outfit!
+139614	Bro, I barely even saw any yield... What was the point if I never saw any yield?
+139615	Fuck, bro...I didn't invest in my cardio assets enough...
+139616	Fucking stop, bro! What the fuck?
+139617	You're the biggest doubter I ever me, bro! I'm done!
+139618	Oh fuck, this is fucked, 5x fucked...
+139619	You almost killed me! Think of all the yield I would've lost!
+139620	Whatever, nothing can hurt me, all my assets are decentralized.
+139621	Okay, shit, stop! You're more censorship resistant than I am!
+139622	Fuck off, doubter! Go die poor!
+139623	Whatever, bro, I'm still scalable!
+139624	Bro, please! I can share my digital wallet with you! The numbers look bad now, but they're, but they're trending up!
+139625	Back up, bro, treat me like the future billionaire I am.
+139626	Someone help me! I'm really wealthy in terms of digital assets! I have high theoretical value!
+139627	It's cool, it's last year's token, already forgotten.
+139628	Uh, yo! Yo! Yo, bro, watch out!
+139629	Fucking doubters, bro...
+139630	Whoa, shit, bro!
+139631	Fuck, I wish I could live on the blockchain...
+# --- nhom 0x438eecda14e13300 ---
+139632	Just tell me where the god damn car is!
+139633	Oh, I like this.
+139634	Nope. I'm the new owner.
+139635	TBH, I don't like that you're trying to hold me hosto right now.
+139636	Car's still running.
+139637	It's-it's out front, by the garages.
+139638	Okay, okay, okay. The car is a Mamba GT. I'll send a pic.
+139639	Oh, and watch out for his private security detail.
+139640	Say something! You're freaking me out!
+139641	Somebody better do their god damn job!
+139642	Ooh! You better drop my keys!
+139643	I want the Mamba.
+139644	The castle has been stormed!
+139645	I'm here for the Mamba.
+139646	Gimme the Mamba!
+139647	Watch his girl, Lu.
+139648	What do you want? My girl? 'Cause you can have her!
+139649	Uhh, who the fuck're you?
+139650	Fuckin' cops. We gotta lose 'em.
+139651	What? You cappin' right now, bruh?
+139652	I want the Mamba!
+139653	Nah, nah, nah fam, Papa Audacity is not a scam. You just can't see it. You gotta let 'em cook, feel me?
+139654	Shoot on sight! Shoot. On. Sight!
+139655	Fuck no! The keys are right there and the car's out front! Just fuck off.
+139656	Dumbass! You good, Jay?
+139657	No. You sound stupid. My digital real estate portfolio is cookin', bruh. Straight stewin'! Get at me!
+139658	Will you just leave?
+139659	Keys probably aren't outside.
+139660	Got 'em?
+139661	Jay, watch the girl!
+139662	Thanks, bitch.
+139663	Stay here and shut the fuck up.
+139664	Tsk... man! This is so freakin' garbage! Ugh, it's out front! Fuck!
+139665	Oh God! Not my super-hot bitch! She was the one!
+139666	Hey! No help in the house unless permitted! Get back outside!
+139667	What? You're not the import model!
+139668	Fuck him up, Jay!
+139669	Tsk... man! This is so freakin' garbage! Ugh, it's out front! Fuck! The keys are right there!
+139670	Where are the keys to the Mamba?
+139671	Yeah. Wonder what the hell we're gonna have to do for that.
+139672	Eh, it's just cosmetic.
+139673	Oh God! Oh God! It's out front! By the garages! The keys are right there!
+139674	Okay, okay! I'll take the L!
+139675	You think that Mamba's worth dying for?
+139676	Just tell me where the car is!
+139677	No, no way... you're salty, bro. You can't tell me nothin'! I bought a guap of DacityCoin. I'm obsidian, bro!

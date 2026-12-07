@@ -1,0 +1,334 @@
+# GTA6 VIET HOA | phan story_p0253 | 328 dong | id 82810-83140
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 328 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0253_ban_dich.tsv
+# --- nhom 0x1681c73bd7de1980 ---
+82810	Get the hell outta there! Stop messin' around!
+82811	Didn't know it was gonna go that way, but oh well.
+82812	Hey! Get out! Don't you fuckin' dare!
+82813	Hey! The hell are you doing?
+82814	Hey, all yours, okay? Just take it!
+82815	We're close to where that guy lives, right? The one Moses told us about?
+82816	Sure isn't going back to the dealership.
+82817	Wait. Let's see what's going on.
+82818	Can you stay outta this?
+82819	I'm callin' the police, you hear me?
+82820	Wait. Let's see what's happening.
+82821	I'm not wasting my time here, alright?
+82822	Take it easy, man. Just giving you shit.
+# --- nhom 0xc62bef469b2cdae5 ---
+82823	Ow, ow, ow, ow, ow...
+82824	Are you waiting for someone?
+82825	I'll call the police! They'll be here like that.
+82826	Excuse me? I'm reporting your behavior.
+82827	Ugh, my hair really doesn't cope with moisture...
+82828	Er... Can I help you?
+82829	I have work to do so... y'know...
+82830	Just hold for one second, please.
+82831	Quiet today... Well, it's quiet every day...
+82832	Can't we shelter inside a different building?
+82833	Agh! Shit, why would you do that?
+82834	Can we help you at all?
+82836	Ugh okay it's feeling kind of numb. That's a good thing, right? That's a good thing...
+82838	Oh, I wouldn't know...
+82839	Um, you just, you do what you need to do...
+82840	Really, just disgusting...
+82841	Hello? Yes, we have an unauthorized person in our building. The TSS office, yes.
+82842	Please, you have to leave, right away.
+82843	I do not have time to waste on you...
+82844	Where were we?
+82845	I think your boss would have something to say about that!
+82846	Ugh, I'm reporting that.
+82847	Can I help you today?
+82848	Um... I'm sorry what?
+82849	One moment, please.
+82850	Stop it... oh my God!
+82851	Just... one second.
+82852	You could've run me over!
+82853	The police are on their way, and I hope you're sorry!
+82854	Sorry, distractions... what were you saying?
+82855	Hey, you can't be in there! That is strictly for staff!
+82856	Do I put myself in the recovery position?
+82857	You shouldn't be here. Staff only.
+82858	Wow, that's... that's something...
+82859	Oh get lost!
+82860	J-just walk away!
+82861	Oh! Oh no...
+82862	Please, don't do this! I-I have a performance review tomorrow...
+82863	Do you need directions?
+82864	Just fucking stop!
+82865	Oh... phew... my God...
+82866	I hardly think that's appropriate.
+82867	Oh my God... how could you?
+82868	Yeah okay, you go have a nice day.
+82869	Oh, no. Sorry.
+82870	Wh- What the heck did you do?
+82871	Wait, what's happening?
+82872	You absolutely should not be here!
+82873	Okay, the police are coming and they are going to deal with you.
+82874	Wait, wait, stop!
+82875	Y-you need to put that away at once!
+82876	Tut...
+82877	I'm sorry, is there a reason you're so close?
+82878	You're a disgrace!
+82879	Urm, hello...
+82880	I-I'm not trained to handle this...
+82881	No, I-I'm not going to be bossed around!
+82882	Are you... okay?
+82883	Shoot...
+82884	Oh my God... oh my God...
+82885	Stop it or I-I'm calling the police!
+82886	That workplace wellness survey was anonymous right? Shit...
+82887	Ah! Why would you hit me?
+82888	Hey, stop harassing the staff!
+82889	Typical that it's nasty out today of all days...
+82890	Please, please leave.
+82891	Urm... okay...
+82892	No... Hey, stop that!
+82893	~sl:0:1.91~I've asked admin for a replacement chair.~sl:0.24~Just tired of the accusations every time it makes that little fart noise.
+82894	No please... I don't remember what protocol is for this...
+82895	Bad... bad, bad, bad...
+82896	Okay fine! Fine!
+82897	Hmph, really?
+82898	Just ridiculous...
+82899	We're just trying to do our jobs!
+82900	Um, excuse me!
+82901	Whoa, stop... that's not compliant with workplace safety!
+82902	Tut... anyway...
+82904	Can you believe this? Uh, rude!
+82905	I will call security!
+82906	Oh for goodness sake...
+82907	Wasting my time...
+82908	Oh... uh...
+# --- nhom 0xebc544fdc92a2b2a ---
+82909	Of course it's gonna work, honey. We're just working out the kinks.
+82910	If you gotta ask, then no. It's not.
+82911	To straighten this shit out!
+82912	Sorry about my friend, everybody.
+82913	I told you. Cops scared 'em off.
+82914	Ooh, well. That is a shame, huh?
+82915	Yeah, so, um... you can go now.
+82916	Ugh, it's Lucia. She's my neighbor, remember?
+82917	The fuck am I gonna do for now?
+82918	Dunk?
+82919	He still gonna be there?
+82920	Kolt & Associates. They're a big pill gang around here.
+82921	~sl:0:4.58~And then I think it's a left? Uh, no, uh... a right, yeah.~sl:0.49~Then you just keep goin' until-
+82922	S'up, Fred.
+82923	Fakes? What do you mean?
+82924	You been to Hank's yet?
+82925	C'mon. Use those legs.
+82926	~sl:0:1.74~That drive-in movie theater right there?~sl:0.39~It's been there since the 1400s, or something.
+82927	Sounds wholesome. Thanks.
+82928	Oh cool, yeah. We'll just call a cab the rest of the way.
+82929	Hey, how we doing, folks?
+82930	Yeah, their gun selection's pretty good.
+82931	Sorry. Two minutes.
+82932	I'm sure they're gonna be super nice next time they see us.
+82933	Here it is! Paradise on wheels!
+82934	You gonna order a drink, or something?
+82935	~sl:0.0:1.3~Ta-da!
+82936	Relax, it's right off the main strip! ~rp~Whole thing'll take me five minutes tops, okay? ~rp~No big deal.
+82937	You better not be fuckin' with me again.
+82938	See? I'm pretty sure that's one of their stash houses.
+82939	Come on in!
+82940	Alright, see you around?
+82941	If you get bored of that, I know a guy who could help you find a car.
+82942	~sl:0:1.74~Lucia? Beautiful.~sl:0.82:1.85~The name, too.~sl:1.74~I'm Frankie Delight.
+82943	He has a shop in town.
+82944	Where are you going? What about Dunk?
+82945	Oh, Tómas isn't... He's not with us.
+82946	Sorry, did you miss my speech about how scary these guys are?
+82947	~sl:3.97:3.25~Look, Larry, we got enough furniture in the club.~sl:0.04~If you're gonna enjoy the view, you gotta show a little love.
+82948	Don't worry, we'll be back.
+82949	C'mon, let's go get that idiot!
+82950	These are your painkillers? Zombix?
+82951	Jus- just make sure you tip Martin on your way out, alright?
+82952	There she is, the ol' breadwinner.
+82953	Ugh, sorry. Frankie hasn't changed the playlist since 1985.
+82954	Hop in.
+82955	~sl:0:1.86~Ahh, right on schedule.~sl:0.47~Do me a favor and stay away from that pickup truck.
+82956	You should've said forty dollars!
+82957	Sorry, no drug deals in the doorway.
+82958	~sl:0:1.36~He is!~sl:0.52:3.02~He... was. I-I guess you just missed him...
+82959	~sl:0:3.95~and I'm not gonna lie, some of it's awesome!~sl:0.48~But mostly it's killing everybody.
+82960	~tone~[laughs] ~tone~
+82961	Those are 80s, so start with half and then, uh... see how it goes.
+82962	To the old boatyard! Let's rideee girlfriend.
+82963	Hey so, my boss will freak out if we show up to Delight's with the cops.
+82964	~sl:0:3.54~Tough cookie, huh? Lucia? Beautiful.~sl:0.84~The name, too. I'm Frankie Delight.
+82965	Don't fuckin' play with me.
+82966	C'mon. Before he takes off again.
+82967	Too far, back it up.
+82968	Hey. Get your butt back in here.
+82969	Huh. Well, those are his friends, but...
+82970	Okay. Let's take it back, from the intro.
+82971	Leave him the fuck alone!
+82972	Hey, you can drive all the way in.
+82973	You hear an apology yet, Mick?
+82974	~sl:0:0.7~Where you goin'?
+82975	We just gotta call Dr. Bill!
+82976	Huh? You forget something?
+82977	Aren't you too old for that? You're gonna shit your pants.
+82978	Don't fucking play with me.
+82979	Of course it's gonna work, honey- we're just working out the kinks!
+82980	If I was you, I'd just quit.
+82981	Oh, you're one of those, huh?
+82982	The name, too.
+82983	Back, back! Ahh! C'mon, man, call 'em off! Call 'em off!
+82984	Ew... really?
+82985	Hurry up. My arm's getting tired.
+82986	He means buy 'em! Charge him double!
+82987	Look, he crashed out over there!
+82988	~sl:0:4.18~Kolts will sell you anything. Oxies, Percs, Xans...~sl:0.34~But they're fuckin' fakes, man! For real.
+82989	Yes, hold those poses ladies, and... wave to the crowd.
+82990	~sl:0:0.9~What?~sl:0.46~She really big or something?
+82991	Okay! Jeez.
+82992	Get in here, dummy, before you piss 'em off!
+82993	Uh, how do I know that?
+82994	~sl:0:1.72~That drive-in movie theater right there?~sl:0.43~It's been there since the 1400s, or something.
+82995	All set, tiger?
+82996	Oh, well, look at you.
+82997	How do you think they're gonna take that, huh?
+82998	What, Vicki? What's up?
+82999	We should go back to that shooting range and see if Dunk's still there. I got a feeling he didn't get far.
+83000	~sl:0:0.9~Yeah.~sl:0.32~Cannot say I was blown away.
+83001	~sl:0:3.56~Lucia? That's beautiful.~sl:0.31~The name, too. I'm Frankie Delight.
+83002	In here. You pull it out. Uh!
+83003	So if you happen to, you know, find a ride that speaks to you, or whatever,
+83004	Some work, too, maybe.
+83005	Gotta say, I can't wait to meet this trooper.
+83006	~sl:0:2.65~Look, whatever he did, he won't do it again.~sl:0.21~I'll make sure of it. Promise.
+83007	I love this song.
+83008	He went to the, um...
+83009	~sl:0:1.99~Oh c'mon, you're so close, babe.~sl:0.29~Don't give up on me now.
+83010	Okay... Well, my name's Lucia.
+83011	Let's see it then, tough guy!
+83012	Urgh, did you get a cat?
+83013	~sl:0:1.35~See? Told you.~sl:0.37~It's like meeting a dinosaur, but really shitty.
+83014	Alright. Well, thanks, Dunk.
+83015	~sl:0:3.09~Yeah, that's cause Vicki knows what's up!~sl:0.67~If you're lookin' for pills, then Gellhorn's fuckin' candy land.
+83016	Right, right. I'm Dunk.
+83017	Hey. Remember what I just said?
+83018	Oh fuck, I'm alive! Whoa...
+83019	That stage fee's standard, hon.
+83020	It's gonna be a rough few days.
+83021	Nobody panic.
+83022	Who... is... this?
+83023	A-anyone said anything, it's not true! I-it wasn't me! It wasn't me!
+83024	I thought it was the cops...
+83025	He got hurt.
+83026	Let me call this idiot.
+83027	~sl:0.65~Hasta luego, policía!
+83028	Ah! Gotcha!
+83029	Waitin' on you, sister.
+83030	Oh, yeah?~n~~m~Mm-hmm.
+83031	Just bring it there. Tell him I sent you.
+83032	Actually, you never came in on Friday, so I couldn't get it.
+83033	Well, he won't get far in here...
+83034	No, just pull right there, everyone does it.
+83035	~sl:0:1.46~That's not how it goes for everybody.~sl:0.01:1.08~~tone~ [sniffs] ~tone~
+83036	'Kay. You lost 'em.
+83037	~sl:0:2.64~Yeah, Hank's only hits in two scenarios.~sl:0.19~Blacked out at three AM, or hungover at three PM.
+83038	That's one of them, there.
+83039	I know he's a little slow... but he has a big heart.
+83040	~sl:0:1.55~Good question, girl!~sl:0.23~'Cause the boxes are still sealed and everything.
+83041	~sl:0:2.09~Martin said that you didn't tip him out last night.~sl:0.04~What is up with that, huh?
+83042	You think they're gonna sit there all day?
+83043	Oh, beautiful! Beautiful, but sexy... but sexy, move sexy.
+83044	Enough! I'm not getting into it with these psychos!
+83045	Oh, Dunk. C'mon.~n~~m~Okay.
+83046	Bang, baby!
+83047	C'mon, we gotta catch up with Dunk.
+83048	No, no, be cool. Don't drive in yet.
+83049	~sl:0:2.19~Hey. You, uh... mind waiting outside?~sl:0.06~He's not really up for visitors right now.
+83050	He still alive in there?
+83051	~sl:0:1.99~And then...~sl:0.55:5.08~You take the hand. Ooh, we go in... you pull it out.~sl:0.33~Uh! Bang, baby. That's how it's done.
+83052	Wait, we're still here? Why?
+83053	Vicki told me you're holding some pain meds.
+83054	Well, enchanté, madame.
+83055	What, you want an advance?
+83056	Alright, let's make this quick.
+83057	But sexy.
+83058	Look! I surrender!
+83059	So, Lucia... ~rp~What happened to your boyfriend?
+83060	~sl:0:1.58~I promise you, it works the same way~sl:0.02~in all those swanky spots on the OB strip.
+83061	Holy shit... Kolts might've met their match.
+83062	Wait, we can park inside!
+83063	The fuck are you on, man? You could've killed somebody!
+83064	Cool, yeah, we'll just, uh... leave my car, just like that.
+83065	We just need to go scoot by Delights and grab my paycheck.
+83066	Whoa, what's that for?
+83067	You know I have no problem bailing on you, right?
+83068	This is Lucia, Frankie. My neighbor.
+83069	Hmm. You think they have Dunk in that garage?
+83070	Fuckin' seriously? Wha- Ow!
+83071	You gonna tell me where the fuck we're going?
+83072	Mo Watkins.
+83073	Huh. Well, those are Dunk's friends, but...
+83074	Slowest deal of all time.
+83075	~sl:0:1.08~That's all- look...~sl:0.52:3.19~We'll slip the rabbit a little something right before the act.~sl:0.21~He won't move a muscle, I promise, okay?
+83076	~sl:0:1.46~Alright. See you around?~sl:2.2~Okay...
+83077	Knock knock!
+83078	Oh no, are you here to give me shit too?
+83079	~sl:0:1.73~Nope... Hey, where's Dunk?~sl:0.02~I thought he'd be here with you guys.
+83080	~sl:0:1.72~What are you so uptight about, huh?~sl:0.35:2.25~I mean, you are so damn beautiful,~sl:0.11:4.79~you always cover all the fees and still go home with full pockets.
+83081	He's goin into the gun range.
+83082	Hey, that was some smooth-talkin' there, neighbor!
+83083	Never mind. Did you get your pills?
+83084	Ohh, I get it. You're just crazy. That's cool.
+83085	C'mon, please? Just help me up.
+83086	Well... and here I was, thinking this was urgent.
+83087	I'll be out in a sec.
+83088	Great question. Why don't you ask her on the way back?
+83089	And don't steal anything!
+83090	Thanks for that. Once you meet Frankie, you'll get it. My life sucks.
+83091	Stop, stop! Enough!
+83092	~sl:0:3.17~Ah... I see. And there's your issue, my guy.~sl:0.33~You think you're running a five-star facility,
+83093	No. Back in the car. We're not hangin' out.
+83094	~sl:0:1.3~Girl, you better get movin'.~sl:0.02~I think Dunk's still inside with those guys.
+83095	~sl:0:2.36~Look, I'm not some fuckin' junkie looking for a fix.~sl:0.04:1.42~My boyfriend's actually hurt.~sl:0.08~And he needs more than that over-the-counter bullshit you fucking gave me!
+83096	~sl:0:0.94~Yeah, well...~sl:0.41~I'd stay away, unless you like getting shot in the face.
+83097	No!~tone~ [laughs] ~tone~
+83098	~tone~[laughs] ~tone~Lot of beards.
+83099	Whew, back at it.
+83100	Place is the best. I mean, literally no questions.
+83101	I'm cool, I swear!
+83102	What's up? Are we doing this?
+83103	Give 'em to me, I'll take 'em! I'll take 'em all!
+83104	~sl:0:1~Thanks.~sl:0.17:2.94~Listen, I don't have the money right now, but...~sl:0.04~I'll get you back for this.
+83105	Dude. Dunk's gonna take off if we show up with all this.
+83106	Hurry up, officer. The AC sucks in here.
+83107	It's fine, I guess.
+83108	What's up? We goin'?
+83109	Yeah, I know. We've been looking for you all over town.
+83110	Won't be needing that, officer.
+83111	Can I have my paycheck?
+83112	Vicki, I can't talk right now, I got the Kolts on my ass-
+83113	Ah, Dunk? Come on...
+83114	Ah. Good to know.
+83115	~sl:0:2.33~Those are 80s, so start with half and then, uh...~sl:1.47~See how it goes.
+83116	~sl:0:3.06~That lazy fucko was supposed to walk me to my car,~sl:0.03~but he went home early. What's up with that, hmm?
+83117	Oh, you like it?~tone~ [laughs] ~tone~Thanks. What are you driving?
+83118	How 'bout I give you the money for the pills, hmm? ~rp~As a peace offering?
+83119	~sl:0:1.79~Just go ahead. Take him and tell him what you need.~sl:0.03~I'll catch up with you.
+83120	'Least I can do after this colorful waste of time.
+83121	~sl:0:3.19~Alright, well, he does most of his deals out of the car wash, anyway.~sl:0.3~Let's go see if he's there.
+83122	Dunk, listen-
+83123	Hit the bong or something!
+83124	You take the fricking rabbit, you put it in the gosh-darn hat. But sexy...
+83125	you put it in the gosh darn hat, but sexy.
+83126	Pills! Huh. Lemme see.
+83127	I'm supposed to just know that? Help me up.
+83128	And she's back.
+83129	Dunk only carries a hundred percent pharmaceuticals.
+83130	Well, they must be sloppy. Think I saw some of them getting busted.
+83131	You dumb fucks better leave him alone!
+83132	~sl:0:1.29~I'll be back, okay?~sl:0.2~Gonna head to town with Vicki to find you some pills.
+83133	~sl:0:1.67~C'mon, you can trust me.~sl:0.33~Lightning doesn't strike the same spot twice, right?
+83134	Can't believe I'm here on my day off...
+83135	Think we lost some focus, here.
+83136	Ugh, I think that thing bit me, Frankie.
+83137	Man, you got all the regulars spooked. You fuckin' rat!
+83138	Eh, overrated.
+83139	Ew, ew, ew, ew, ew...
+83140	I know, right? It's pretty good.

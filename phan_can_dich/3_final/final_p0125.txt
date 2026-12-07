@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0125 | 350 dong | id 245663-246012
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0125_ban_dich.tsv
+# --- nhom 0x47925b205bc218d7 ---
+245663	Couldn't stay away, brother?
+245664	In Spanish: Shut Up!
+245665	You going to relax?
+245666	¡Silencio!
+245667	In Spanish: Oye, she's back!
+245668	In Spanish: I get it! Now shut up!
+245669	In Spanish: Grab them!
+245670	In Spanish: Ey! 'Ey! Stop!
+245671	In Spanish: Got this one! Get the other!
+245672	In Spanish: Pay attention, look...
+245673	Okay, we try something you understand, yeah?
+245674	Get out, vamos.
+245675	In Spanish: Check this entire area!
+245676	In Spanish: How many do you see?
+245677	In Spanish: Okay, give me a minute...
+245678	In Spanish: You come in, you think they know how this shit works. You try too hard. Like a fucking... teacher's pet...
+245679	In Spanish: Go for the neck!
+245680	Muévete.
+245681	'Ey, 'ey, 'ey! No entering!
+245682	In Spanish: You motherfucker!
+245683	Don't. Speak... Go.
+245684	No way out...
+245685	In Spanish: Let's call it!
+245686	In Spanish: Tsk, we need to move on...
+245687	¡Idiota! Listen!
+245688	Hey! You hear me!
+245689	In Spanish: Here! They're here!
+245690	Make a run for it! Better go fast!
+245691	You got the wrong address...
+245692	In Spanish: 'Ey, you! The hell are you doing in here?
+245693	In Spanish: I want them back here!
+245694	Not for you... Go.
+245695	In Spanish: Winner gets to take Javier's girl to the Y Hotel.
+245696	Not the time to fuck around. Go home.
+245697	Go. Don't be stupid.
+245698	In Spanish: Alright, then.
+245699	In Spanish: I kind of like him.
+245700	In Spanish: Yeah, fucking run!
+245701	You think I'm a joke?
+245702	In Spanish: Anyone have visual?
+245703	In Spanish: Got them here!
+245704	Yeah... I think we keep this simple...
+245705	In Spanish: Checking...
+245706	In Spanish: Ah fuck, I don't see them!
+245707	In Spanish: Found their scent?
+245708	In Spanish: We got gunfire!
+245709	In Spanish: What the-?
+245710	In Spanish: What are you, mute? Hello?
+245711	In Spanish: What're you doing? C'mon!
+245712	In Spanish: Ohh, that was a mistake!
+245713	Look, my friend, you walk back the way you came, you live a long life, uh?
+245714	Okay, you go, now!
+245715	Tsk. Get out of here.
+245716	In Spanish: He always takes too long...
+245717	In Spanish: Run! Now!
+245718	Do I need to end this?
+245719	What you hiding for?
+245720	In Spanish: What? Someone coming?
+245721	Okay, you guys don't know where you are, uh?
+245722	En fin.
+245723	In Spanish: Yeah! We came for you!
+245724	In Spanish: Got a break in!
+245725	Go! Run!
+245726	Uh? Well?
+245727	I'll send someone for you later...
+245728	In Spanish: Let me.
+245729	In Spanish: Do as you're told.
+245730	The fuck you gonna do with that?
+245731	In Spanish: Hey! None of you should be here!
+245732	In Spanish: What do you need?
+245733	Hey, crackhead! Fuck off!
+245734	In Spanish: Okay. Move in.
+245735	Okay. You first.
+245736	In Spanish: Every time I come here, I stay at the Doigt d'Or, you know how much I had to bribe them after last time? They must have facial recognition or something...
+245737	In Spanish: Did you think they would fight back?
+245738	Say something!
+245739	In Spanish: Now you know what it's like, huh?
+245740	You got lucky this time!
+245741	In Spanish: Trespasser here!
+245742	In Spanish: You going to shut them up?
+245743	It's a big swamp my friend... Go find another part...
+245744	My turn now...
+245745	Next time I take your hands!
+245746	In Spanish: Hold on- Who are you?
+245747	In Spanish: They're panicking!
+245748	In Spanish: Man, there's something wrong with you! You came back to die?
+245749	In Spanish: Fuck me! They're gone...
+245750	That was your chance, my friend...
+245751	You had the chance.
+245752	In Spanish: Fuck no!
+245753	Your choice, my friend...
+245754	You lonely in there?
+245755	In Spanish: Kill that fucker already!
+245756	You not serious, right?
+245757	In Spanish: There's a situation here...
+# --- nhom 0x053f79ea3b1b5f07 ---
+245758	No visual! No visual!
+245759	Kill your engine! Do it!
+245760	You wanna walk out or get carried out?
+245761	Stop the vehicle or we stop it!
+245762	Watch my six, they're here.
+245763	Run his ass down!
+245764	Get that perimeter up, come on!
+245765	Leave the building and show us those hands!
+245766	I'm sweeping this room!
+245767	Fuck... here! Here!
+245768	Someone on every exit, let's go!
+245769	You're fuckin' with the wrong ones!
+245770	You're done running, Caminos!
+245771	Police! Drop that gun now!
+245772	Freeze, asshole!
+245773	They're running! Get 'em!
+245774	I'm here, guys.
+245775	I just wanna talk to you guys. It'll be a quick conversation.
+245776	You see them? Who sees them?
+245777	Whoa, whoa, you can't kill a cop!
+245778	Here they come! Targets coming out!
+245779	Whoa, see that?
+245780	One target down! Get the other!
+245781	Flash coming!
+245782	Did I say we were done?
+245783	Might have 'em... one sec.
+245784	Looks like you need some backup.
+245785	Shit, we got an officer down here!
+245786	How long we gonna do this, guys?
+245787	Come out here! I'm getting tired of waiting!
+245788	Last chance to come out on your feet!
+245789	Headed right.
+245790	You're done, you stupid little girl!
+245791	Quit playing!
+245792	That's our guy! Going after him!
+245793	I'm taking those chains, they better not be fake!
+245794	Moving in! That means move!
+245795	Don't have eyes!
+245796	You're done! We got the whole place! Give it up!
+245797	Come out here! Get those hands up!
+245798	They're on a boat!
+245799	Might have him...
+245800	Got a visual!
+245801	It's over! You're surrounded!
+245802	Sweeping upstairs.
+245803	This is it, bro!
+245804	Get out here! Hurry the fuck up!
+245805	What's your plan here, shithead?
+245806	Moving down.
+245807	Lock this area down! You know what to do.
+245808	You know what to do! Hands up!
+245809	What? You don't wanna talk to me? I'm offended.
+245810	Best chance of living is giving up now!
+245811	That's her! Moving on her!
+245812	Ay! New target!
+245813	Shit, is that her?
+245814	Lemme step in!
+245815	Shit, where'd the other one go?
+245816	Come on, hurt 'em!
+245817	You gonna tap out?
+245818	Going left.
+245819	You're dead! We'll catch up to you!
+245820	Shit, where'd this fuck go?
+245821	Get her! Get her!
+245822	Put them all down!
+245823	That's them! Those are our targets!
+245824	That's our target! I'm going in!
+245825	You're not getting lucky again, Duval!
+245826	Shit, I lost 'em in there.
+# --- nhom 0xdba945bf8c9c132c ---
+245827	Race to ~o~exit 7~s~
+245828	Exit 19
+245829	Exit 17
+245830	Race to ~o~exit 21~s~
+245831	Exit 13
+245832	Exit 15
+245833	Race to ~o~exit 15~s~
+245834	Race to ~o~exit 8~s~
+245835	Race to ~o~exit 10~s~
+245836	Exit 8
+245837	Race to ~o~exit 13~s~
+245838	Exit 2
+245839	Exit 7
+245840	Race to ~o~exit 2~s~
+245841	Exit 10
+245842	Race to ~o~exit 17~s~
+245843	Race to ~o~exit 4~s~
+245844	Exit 11
+245845	Race to ~o~exit 9~s~
+245846	Exit 21
+245847	Race to ~o~exit 6~s~
+245848	Exit 9
+245849	Good Race
+245850	Race to ~o~exit 11~s~
+245851	Race to ~o~exit 19~s~
+245852	Exit 4
+245853	Exit 6
+# --- nhom 0x89add5e0a5708d77 ---
+245854	Hey dude, my boyfriend is a pillow princess! He's fragile!
+245855	I'll call the authorities! I will!
+245856	Um, excuse you, thanks.
+245857	We're late for... late for that wedding, right?
+245858	Hey, hey, leave us alone! Please?
+245859	I'm trying to have a fucking adult conversation right now!
+245860	Just... back off!
+245861	Ah! Get away from me!
+245862	You can't hurt a dog! That's evil!
+245863	Now you're going nonverbal...
+245864	Dumpster scum!
+245865	Um, so hey... how did you get in here? What do you want?
+245866	Drench her! More!
+245867	So we're not hot enough to make content? Well that's news to me!
+245868	And you're back... okay.
+245869	So how are you?
+245870	Sic 'em girl! Go on!
+245871	Whoa, hold on... you're not my Pester date.
+245872	Listen, babe, if I ever behave like that just give me a lobotomy.
+245873	Sorry, I'm terrible with names... do I know you?
+245874	Cute. Very cute.
+245875	Sure, I'm over it.
+245876	I'm new here. Got this dog to make friends...
+245877	Hey there! What's going on?
+245878	Yes, daddy, whatever you want!
+245879	Oh my God, go! Go!
+245880	Yes, diva, you better work.
+245881	Guys, I'm going to... uh... politely ask you to go.
+245882	Use your critical thinking and stay the F away!
+245883	Oh my God! Let's go! Move it!
+245884	Yolo! Who's with me?
+245885	Choke on a dick!
+245886	Reminds me of your father at cocktail hour.
+245887	Well, whoever you are, you need to go!
+245888	That's private! Please get out!
+245889	Just so you know, violence is not a personality!
+245890	Oh, honey, I don't know what you're talking about.
+245891	Okay, so should I call the cops on you?
+245892	Sweetie, can we not with the douchebag?
+245893	No... no! I can't take this, I cannot take this!
+245894	Honestly? I feel safer knowing you're out here with that.
+245895	Oh my God, don't touch my girlfriend.
+245896	She needs to be wetter!
+245897	Okay, random!
+245898	I just got this car! How could you?
+245899	Thanks. She's a diva and I love that for her.
+245900	Quit driving like a maniac!
+245901	See ya, I guess.
+245902	Fuck off, you... you degenerate!
+245903	Smug bitch.
+245904	I can't... I literally can't.
+245905	Hey! There are more efficient ways to kill yourself!
+245906	Pump up the volume!
+245907	Ah! Deal with this!
+245908	Oh my God, fuck!
+245909	Sure. Fine.
+245910	Fine! Just piss all over me and call it rain!
+245911	This subtlety is not the way to flirt with me, I need a love bomb.
+245912	Can you help me here? Is chivalry dead?
+245913	Can you just look at someone else? My God!
+245914	No hard feelings, right?
+245915	Ow! Ouch! That really hurts!
+245916	Hey, let's give each other some space.
+245917	Pisswasser Nein wouldn't have done ya so dirty.
+245918	Please don't touch me!
+245919	Okay thanks, bro, I acknowledge your boundaries.
+245920	Jesus! You can't just do that to someone else's property!
+245921	Oh my God! Get out!
+245922	You should have rented the fire hose.
+245923	Who even am I? I can't with this.
+245924	Just letting you know... my dog only approaches women with fabulous street style.
+245925	Hey! Just... leave him alone! He's clearly sensitive!
+245926	I'm really all good, okay?
+245927	My insurance rates better not go up! Not one cent!
+245928	Did you really just?
+245929	Can you please just drive sane?
+245930	Hey! Hey! Leave her alone! Just look at her face!
+245931	Alright, time to grow a spine and be a good boyfriend, I got this, hon.
+245932	Your car sucks!
+245933	Can I live my fantasy for one goddamn second?
+245934	Guess you weren't drinking Pisswasser Nein.
+245935	Mm sorry, babe, that's going to be a “no” from Mariah.
+245936	Yes, queen!
+245937	Yup, where's the lie?
+245938	Just please, go out the way you came in. Or go out any way, I don't care, just please leave.
+245939	Ah! Is this safe? I don't care!
+245940	Yes, yes, for sure.
+245941	Am I repellant? Is that it?
+245942	Let us live!
+245943	Wow okay... rejected again.
+245944	Why won't you fuck off? Please?
+245945	Screw this, let's please get the hell out of here.
+245946	Sorry, but we're having one-on-one time.
+245947	Now that's a beautiful car.
+245948	Ah! Get off me! Stop! Stop it!
+245949	Yes, Mariah! Get their ass!
+245950	Ah! What? What was that?
+245951	Are you mental? I could've died! I'm fragile!
+245952	Wait... what is even happening?
+245953	Let's go, Mariah. We have better things to do.
+245954	You idiot! I'm calling the cops!
+245955	The hell are you on?
+245956	Where's this delay coming from?
+245957	Hide your daughters! There goes the fuckmobile.
+245958	Don't worry, you won't even miss me...
+245959	Oh man, that gun is giving me a panic attack.
+245960	Please don't make me use this!
+245961	Message received. I'm out of here. Exit stage left!
+245962	I saw what you did to that car!
+245963	Just please, please leave me alone.
+245964	You... you maniac! Let me go!
+245965	Please... I'm nobody... I swear...
+245966	Hey, get a hold of yourself!
+245967	Oh, you've got to be kidding! Not again!
+245968	Oh, grow up, sassy pants.
+245969	Let me go! Get off me! Ah!
+245970	Girl, what is your life?
+245971	Yeah, I'm so not cut out for this interaction.
+245972	Look, the only person I want this kind of obsession from is my future husband, and you don't look like him.
+245973	Girl, that machine is sickening.
+245974	Thanks for the kiki. Needed that.
+245975	Just leave us alone! For the love of God!
+245976	Oh my God, your head is so far up my ass can you even see straight? While you're up there, mind checking my prostate?
+245977	Ugh! Why won't you just fuck off already?
+245978	Well, if the shoe fits...
+245979	What goes around comes around!
+245980	I... I don't deserve this treatment! Admit it!
+245981	Wait, wait, what?
+245982	Diva, you are a literal work of art.
+245983	Hey, whatever this is, let's leave the dog out of it.
+245984	Ah! Cruising in VC is impossible!
+245985	Enjoy the brain damage!
+245986	911? Yeah, this hetero maniac won't leave me alone!
+245987	Ah! Ouch! Major ouch!
+245988	The cops are en route. You played yourself.
+245989	You know, overworked and under-fucked...
+245990	What does this city have against me?
+245991	Yeah! Get their ass!
+245992	With all due respect... why are you like this?
+245993	Yeah! Go for it
+245994	Yeah, we really don't care what you think!
+245995	Sis... what? I can't with your mess.
+245996	Well, it's that time.
+245997	You're a life saver.
+245998	Don't... please... What do you want? I can get you an invite to an executive dating app? You could rob people from it! They're almost all assholes with bad fillers!
+245999	My phone! All my terrible matches on Pester!
+246000	Excuse you, my dog is emotionally fragile and hanging by a very thin thread!
+246001	Whoa wait, is this for kink or murder?
+246002	Hey whoa, I'm literally nobody.
+246003	Can I uh, help you?
+246004	Please fuck right the fucking fuck off.
+246005	Yeah, I don't think so, honey!
+246006	I get it, you're tough. Message received.
+246007	No, not again. Please?
+246008	Excuse you, excuse you... Whoa!
+246009	Ah! Don't! Leave me alone!
+246010	Um, do I know you? Oh God, did we match on Pester? It was an accident, I've been drunk swiping a lot...
+246011	Oh my God... Oh my God what?
+246012	Wow... wow, excuse you!

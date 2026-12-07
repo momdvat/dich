@@ -1,0 +1,331 @@
+# GTA6 VIET HOA | phan minigame_p0001 | 326 dong | id 1-328
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 326 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: minigame_p0001_ban_dich.tsv
+# --- nhom 0x2df7dc7c4ceabb06 ---
+1	Well, I guess that's where the buck stops!
+2	Saved from ruin... this time!
+3	That's right, cull them critters!
+4	Keep that body count climbin', partner!
+5	Ever tried aiming?
+6	It's rainin' blood!
+7	Well, butter my biscuits, looks like this ain't your first Rodeo!
+8	Machine gun!
+9	Hiker down!
+10	Take a breather, count your blessings; and your bullets.
+11	You just vapourised dinner.
+12	Now who put those suspicious red barrels over yonder?
+13	Better shoot something soon, or y'all is gunna have start selling organs, again.
+14	Garbage bandit neutralized!
+15	Nice shooting, keep them heads a poppin'.
+16	Jackpot, baby!
+17	Locked and loaded!
+18	Rifle time, baby.
+19	That's some bulk slaughter!
+20	I fuckin' hate the eagles!
+21	You got you a chopper!
+22	Y'all mowing down the whole dang food chain!
+23	Hot damn, he needs to buck up his ideas.
+24	Damn! That's gunna leave a mark on the ecosystem.
+25	Shoulda stuck to the trail, friend.
+26	Two bucks, one shot!
+27	Y'all couldn't hit a barn house door with a cannon ball.
+28	The bunny hop's cancelled, y'all.
+29	Woo-hoo! We're back in the black, baby!
+30	Hell yeah, it's raining blood!
+31	Shotgun!
+32	Let's hit rewind on this financial fiasco!
+33	You got that sucker right between the eyes!
+34	Hell yeah, no chance they can ID that sucker!
+35	Be seeing ya, partner!
+36	Put some lead in that shooter partner.
+37	Gonna stuff that sucker full of cotton and sell it to tourists!
+38	Time to run nature into a net profit.
+39	Time to dust off the old rifle.
+40	He bucked around and he found out!
+41	What's goin' on out there?
+42	Good one!
+43	You makin' venison soup with brain chunks, son!
+44	Remind me to hose you off later!
+45	Another one down, freedoms on clearance, boys!
+46	You downed a doe. That's gunna cost ya!
+47	If only the bucks ate hiker!
+48	Double kill!
+49	~sl:0:3.19~Question is: do you have the grit, guts, and the greenbacks~sl:0~to leave richer than a tycoon striking a black-gold boom?
+50	You walkin' away from some sweet profits.
+51	Now that's what I call efficient harvestin'
+52	Fluffy nugget just got tagged.
+53	You do know you're supposed to shoot the bucks.
+54	Shot him from next county!
+55	Woohoo! When trail mix meets trail massacre!
+56	My grandma can shoot better, and she's legally blind!
+57	Certified kill!
+58	Shootin' blanks and losin' banks!
+59	Hot damn, right in the brain bucket!
+60	We need a fresh supply of young Bucks ready for next season's slaughter!
+61	Where ya' fixin' to?
+62	Look who just joined the high rollers!
+63	Yee-haw! Smells like dinner!
+64	That sucker gunna look great on my wall!
+65	Yee-haw!
+66	I guess he's in buck heaven now.
+67	Keep on killin' and y'all won't stop winning!
+68	Damn, you're a certified killer!
+69	Say friend, is that gasoline I smell?
+70	You blind, son? Lay off the does!
+71	Nature sure is dangerous, guess you just proved it!
+72	Solid effort friend, you can hold your head high.
+73	Dust yourself off and let's go!
+74	Saddle up partner!
+75	Damn, you sure did make every bullet count!
+76	~sl:0:4.52~The pressure's as high as a Lone Star State oil rig, but the rewards?~sl:0~Well, they'll make you sweat like a sinner in church just thinkin' about 'em.
+77	Trophy kill confirmed!
+78	Pick ya pasture.
+79	One more place for killin'.
+80	Feathered and finished!
+81	Ah, nature. Don't you just love it?
+82	Don't pitch a hissy fit, y'all, we all have bad days.
+83	You could see the light go out in that suckers' eyes.
+84	Looks like your mouth wrote a cheque your ass can't cash.
+85	So cute, so dead!
+86	~sl:0:1.8~Race against the clock and your budget,~sl:0:2.6~earning precious dollars with every certified kill,~sl:0.21~but watch out for those Does.
+87	This clearly ain't your first rodeo!
+88	Ka-ching! Take one to the bank!
+89	Looks like his flying days are over.
+90	And... away we go!
+91	More kills, more bills!
+92	No more hoppin' just floppin'.
+93	Gosh damn, you just nuked the whole herd!
+94	Time to memorialise your efforts!
+95	Ka-ching, great job, take that one to bank!
+96	Back in the saddle, let's try that again!
+97	Top of the pack! You earned it!
+98	Phew, back in the green once again!
+99	Now let's put your name down in history!
+100	Quit y'all dillydallying!
+101	Airborne meat! Watch it fly!
+102	That there account is lookin' real slim.
+103	Don't you just love the great outdoors!
+104	Time to pick a patch for slaughter.
+105	We're looking at a bad case of Stagflation.
+106	That old jalopy's a Molotov cocktail with a steering wheel.
+107	Saddle up for Dough View Valley!
+108	Well, look who took the top spot! Congratulations, partner.
+109	Let's have a good bucking time!
+110	Damn, I think that one was pregnant.
+111	He looked shady, alright.
+112	Yup, that sucker is definitely dead!
+113	Stack 'em high, baby!
+114	Let's get some buckeroos!
+115	Gosh damn, you just wasted Obie!
+116	Guess his hike's over!
+117	Great job!
+118	Where we headin', partner?
+119	Woo hoo! Look at them bucks fly!
+120	Yee-ha! Look at them suckers fly!
+121	Boomstick locked and loaded!
+122	Looks like y'all is all cashed out on skid row.
+123	Damn! How's it feel to be number one? 'Cause that's where you're at, friend.
+124	Time to shape up, real fast!
+125	You earned it, hit her up with your initials.
+126	Hot damn, your credit score is through the roof!
+127	Not gunna lie, you had me sweatin' there.
+128	You got em'.
+129	Money drainin' faster than oil from a busted pipeline!
+130	~sl:0:1.37~Dough View Trail:~sl:0.07~because the only way from here is up, partner!
+131	Damn, colour me impressed! That's one hell of a score.
+132	Great job, write it up for the record!
+133	Bird of prey sent to the afterlife!
+134	You got jack shit, and jack just left.
+135	~sl:0:1.66~Broke Peak Trail.~sl:0.04:2.18~Where the air is thin and the stakes are fat,~sl:0.19~and one wrong shot will cost you more than a defaultin' on your mortgage.
+136	~sl:0:1.89~Hot damn, would you look at that?~sl:0.1~Your name's sitting pretty at the very top of the leaderboard!
+137	The hunt's over, and so is your credit rating!
+138	Let's buck and roll!
+139	Headshot, headshot, headshot, y'all on fire!
+140	~sl:0:1.78~Headin' to Dough View Valley;~sl:0.04~where the bullets fly and the dollars don't lie.
+141	One for the soup pot!
+142	Stacking that cash real high!
+143	Does dead, now y'all in the red.
+144	A score like that ain't gunna make any headlines, but, hell, at least you tryin'.
+145	Let's see how you stack up among the hotshots.
+146	That'll make a good hat.
+147	Your wallet's gettin' real thin, partner!
+148	Easter's over and the tooth fairy's nervous.
+149	Well, shoot. There goes another fortune!
+150	Hope you stretched that trigger finger!
+151	No misses, holy shit!
+152	Keep going like this and we'll be entering a bear market.
+153	That's the lot of them eagle sons of bitches!
+154	Damn, don't scare me like that friend.
+155	Legendary buck, more like legendary smuck!
+156	What y'all waiting for? Them trickledown economics to kick in?
+157	That American eagle just got purged from the gene pool!
+158	That critter had it comin'.
+159	~sl:0:2.78~Out here, every shot's an investment waiting happen,~sl:0.23~so grab your iron and let's reach the peaks!
+160	That's an investment in lead-based solutions!
+161	Up close and personal, just how I like it.
+162	Close-range justice, just like my grandpappy taught me!
+163	And... we're back.
+164	Top spot secured! Just don't let it become your whole personality, ya hear?
+165	Crate smashed, green cashed!
+166	They shoulda stayed at home!
+167	Time to pick a killin' field!
+168	I'm seeing red and not in a good way.
+169	Pack up for Greenbacks Park!
+170	The eagle has landed. Permanently!
+171	Y'all turnin this place redder than the trail of tears!
+172	Stacked 'em like profits!
+173	Certified bullion!
+174	What's wrong, partner? Morality creepin' in?
+175	Rocket Launcher!
+176	~sl:0:1.76~Out here, survival ain't enough.~sl:0.15:1.87~You gotta thrive, dominate, and~sl:0~hold tight to that precious dollar!
+177	Nice, that should help fund this misadventure.
+178	It's pay time!
+179	Who knew deer could explode so elegantly?
+180	Yee-haw, that scores bigger than my auntie' undies.
+181	Start as you mean to go, that's what my old papi used to say.
+182	This place ain't a resort, it's a straight up killin' field.
+183	Hold your fire, it's just the males that are disposable!
+184	Gosh damn, that score's bigger than Dallas.
+185	Better luck next time, partner.
+186	~sl:0:3.38~Elite hotshots and high rollers gather to blast away their bucks~sl:0~in pursuit of the ultimate prize, the coveted Golden Buck!
+187	Keep scoring like that and you ain't gunna have a pot to piss in.
+188	Looks like you just stuck gold, friend!
+189	Come back when your bank account don't need CPR.
+190	Ooh-wee! That shit was personal!
+191	Back to killin'!
+192	Time to spray 'n pray!
+193	Dollars well spent!
+194	Fill her up!
+195	Catching feels and catching prey; that's what hunting is all about!
+196	No funds, no fun!
+197	Take that in your racoon tail.
+198	Y'all straight up out of green, my friend.
+199	Lay off the ladies' hotshot, we need fresh bucks for next season's slaughter!
+200	Something wrong with your rifle partner?
+201	~sl:0:2.7~Only them with wallets fatter than a prize hog~sl:0:2.96~can lay claim to a spot at Cash Creek Reserve;~sl:0.23~the world's most prestigious huntin' grounds.
+202	You just cracked open some liquid assets!
+203	Money's bleedin' real bad!
+204	Respectable effort partner, your momma would be proud.
+205	Shiny! Take that one to the bank!
+206	~sl:0:1.1~Greenback Park:~sl:0.25~'cause ain't no greener investment than fresh killin'!
+207	Hot dang, you got him! Big buck is down!
+208	Go ahead, immortalise your massacre!
+209	Reload!
+210	Headshot!
+211	~sl:0:3.07~Say partner, what y'all call a blind buck?~sl:0.44:2.27~No eye deer! Did you ge-~sl:0.07~Come on, that was a good one!
+212	Well... that's one way to tenderise it.
+213	~sl:0:1.53~Cash Creek Reserve.~sl:0.12~It's the world's most prestigious huntin' for a reason!
+214	Double kill confirmed!
+215	Hot damn, what a mess!
+216	Grounded. Permanently!
+217	~sl:0:2.33~Gather 'round, folks, and lend me your ears,~sl:0.13:2.08~'cause I'm about to spin you a yarn hotter~sl:0~than a Gloriana barbecue on a July afternoon!
+218	~sl:0:2~Or will you fumble your fortune~sl:0~and skedaddle home with your tail tucked between your legs?
+219	I'm seeing red friend and not the good variety.
+220	Smelling like a good old Texas BBQ!
+221	Tick tock, hot shot, get to killin'.
+222	Time to check out the world's finest hunters!
+223	Holy shit! That score's so high, it's got altitude sickness!
+224	Woo hoo, let's see those bucks go boom!
+225	Well, you cashed his cheque!
+226	You really quacked that one open!
+227	Pausin'? Don't tell me you grew a conscience!
+228	Y'all lookin' as happy as a pig in mud!
+229	Let's mosey on down to Broke Peak Trail!
+230	Them barrels are beggin' for a shootin'!
+231	Rodent got wrecked!
+232	All eagles successfully culled!
+233	Red barrels? Out here they call 'em Texas pinatas!
+234	You're aimin' high, alright!
+235	Tappin' out already, huh?
+236	Ka-boom!
+237	Off to a great start partner!
+238	That's what we call a Twofer special!
+239	Damn, we got a certified economic tragedy.
+240	Y'all gunna need more in the bank, friend.
+241	Damn, that buck was in a different zip code!
+242	Now that's what I call a blood bath!
+243	Out here, time ain't just money; it's the whole dang bank.
+244	What in tarnation is going on out there?
+245	One shot! Zero survivors, I love it!
+246	I'd fire you, but you ain't even on payroll!
+247	~sl:0:2.25~Ah... Greenback Park.~sl:0.22~Lush, serene, and packed full of critters to cull!
+248	Is that trigger fingers on vacation?
+249	You straight up deer-leted that sucker!
+250	~sl:0:2.02~Try your luck at Broke Peak Trail;~sl:0.23~the world's most prestigious huntin' ground.
+251	His flyin' days are over.
+252	Chargrilled bucks, finger lickin' good!
+253	Buck just lost his thinkin' meat.
+254	Well... I've seen worse, but least you got plenty of room for improvement.
+255	A brain for every bullet, hot damn!
+256	Yeehaw! Paint the town red!
+257	Looks like y'all a little short on them greenbacks.
+258	That clock's chewin' through your inheritance!
+259	Hot damn, that's what I call a remote liquidation!
+260	That bird ain't migratin' nowhere.
+261	Putting the bang, in bang for your buck!
+262	Holla back when you got the green, partner.
+263	The bucks are laughin' at you, friend.
+264	Nothin' says a Texas barbecue like explosive barrels!
+265	Hot damn, that was one hell of a buck!
+266	Wasn't fast enough, was he?
+267	Time is money my friend, so what you waitin' for?
+269	~sl:0:1.16~Don't let them chirpin' birds~sl:0~and the tranquil dappled sunlight fool ya,
+270	Well... I guess at least you finished.
+271	Cash Creek Reserve.
+272	Can I get you a wet cloth real quick?
+273	A certified re-duck-tion!
+274	Get to killin, if ya'll want winnin'.
+275	Ka-ching... looks like legal tender to me.
+276	Y'all 'aint got no lead in your pencil?
+277	~sl:0:2.21~So, saddle up, load your rifle,~sl:0.1:2~and put your money where your mouth is~sl:0.1~to see if you can truly get the most Bang for your Buck!
+278	Yeah! You 'sploded his sorry ass!
+279	That furball's headin' straight to taxidermy.
+281	That sucker never saw it comin'!
+282	Well, there's not much left to season...
+283	~sl:0:1.86~this is a high-stakes huntin' ground~sl:0:1.68~where every second costs~sl:0.19:2.02~and every fresh young buck is a paycheck~sl:0~waitin' to happen.
+284	Let's see how you compare to the greatest of all time!
+285	Now that's what I call a liquidation event!
+286	Closed casket kill, confirmed!
+287	Well, bless your heart, at least you tried.
+288	You just shot next year's baby mama!
+289	Now we're cookin' with unregulated mayhem!
+290	So close you could almost pet 'em... with lead!
+291	Pausin' for pussies.
+292	This hunt's gettin' expensive!
+293	Guess no little ducks are comin' back today.
+294	He did not see that one comin'
+295	Hell yeah! Nature don't stand a chance!
+296	Payday in a box!
+297	Now, don't get it twisted, y'all, this ain't no backwoods turkey shoot.
+298	No more selfies for that guy!
+299	Whoa there! She was good breeding stock!
+300	Guess he's migrating early this year!
+301	No nuts for you, buddy.
+302	From branch to barbecue, quick as can be!
+303	Kaboom! That's what I'm talking about.
+304	No cash, no killin'!
+305	Hot damn, y'all cleanin' up them critters!
+306	Ol' trusty.
+307	Looks like you is all hat, no cattle.
+308	Damn, y'all carrying out some certified pest control!
+309	Right in the old grey matter!
+310	Boom! Gold Rush time!
+311	That clock's sure chompin' them dollars!
+312	Nice! Keep that green a flowing!
+313	Not bad, I suppose... but also not exactly good.
+314	Let the carnage begin!
+315	Y'all burnin' through dollars like my third wife!
+316	You buckin' kidding me?
+317	Hot damn! That's a certified extinction event!
+# --- nhom 0xdb4b40362092af63 ---
+318	And now on this treacherous isle, cloaked in near perpetual darkness,
+319	yet folly and heroism can often appear the same to the undiscerning eye.
+320	Voyaging uncharted waters may appear foolish to some...
+321	We are but Promethean wanderers on the fringes of oblivion,
+322	clinging to a semblance of light amidst the vast abyss of our own ignorance.
+323	a solitary beacon pierces the shadows...
+324	Yet, what cruel twist of fate is this, a mighty storm,
+325	struck down by light and near consumed by the torrents of the deep.
+326	the lighthouse, ever elusive and distant, yet it beckons me...
+327	Twists and turns, driven time and again off course,
+328	heartsick on the open sea in deepest solitude.

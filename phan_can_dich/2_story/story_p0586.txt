@@ -1,0 +1,307 @@
+# GTA6 VIET HOA | phan story_p0586 | 299 dong | id 185425-185723
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 299 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0586_ban_dich.tsv
+# --- nhom 0x425ebdd934279afa ---
+185425	~sl:0:1.61~Dude, what do you want from me?~sl:0~It's a bar, not an ice cream shop.
+185426	Totally! That'd be so fun.
+185427	~sl:0:3.7~This is a big deal, so, you know, don't be a total boy about it.~sl:0~Roll out the welcome wagon.
+185428	Wait, you're just gonna leave these? What about Lucia?
+185429	Look, she's gonna be okay, Andy. I'll take care of her.
+# --- nhom 0xc779d5d2e9974f0c ---
+185430	Y-you can hear me, right?
+185431	No hard feelings though, right?
+185432	Man, what the fuck...
+185433	Welp, farmer's gon' be pissed now...
+185434	Stop I-ugh, this hurts like a fucker...
+185435	Aw, hey.
+185436	Oh, Jesus no!
+185437	Yeah well you can just...
+185438	C'mon, gimme a break!
+185439	You're even shittier at drivin' than me!
+185440	Yeah, I'm too drunk for this shit...
+185441	I just-I need some Rocket Fuel real bad, y'know for the shakes.
+185442	Oh bad, bad, bad...
+185443	I'm okay, I'm okay! Don't worry bout nothin'...
+185444	Alrighty...
+185445	Well fuck!
+185446	Get your ass outta there!
+185447	Whoa, hey, calm your shit!
+185448	I ain't got time for no... shenananigans...
+185449	Beep beep, motherfucker!
+185450	You, er... you good there?
+185451	Stop! Jesus...
+185452	Alright, alright, gimme a second...
+185453	Ow, ow, hey you're hurtin' me!
+185454	Ugh, stop... stop, I'm gonna puke...
+185455	Aw you're shittin' me...
+185456	Ugh... fuck, man, what the fuck!
+185457	I hope you gets hit by a truck!
+185458	Quit pretending you can't hear nothing!
+185459	You must be a real unhappy son of a bitch...
+185460	Don't sweat it...
+185461	Oh, Jesus fuck!
+185462	I think they're...
+185463	Oww, ow, ow, ow shit...
+185464	Wh-what are you doin', huh?
+185465	Whoa, wildcard huh?
+185466	Oh man, oh no...
+185467	I-I'll run you the hell over, I don't give a fuck today!
+185468	Eh, 'scuse me!
+185469	I-I'll fuck up your fuckin' face!
+185470	Man, that's some... some funny bullshit.
+185471	And Stacy says I'm an asshole? Fuck...
+185472	Woohoo! Get it!
+185473	Thanks, or whatever...
+185474	First Stacy, now this?? Y'all are too fuckin' much...
+185475	That enough for ya?
+185476	Oh shit, shit, shit...
+185477	Why... are... we... runnin'?
+185478	You stay away!
+185479	I can't... I'mma pass out...
+185480	You dumb? Get out!
+185481	Urghh Stacy! Stacy, I love you, dammit!
+185482	You're ruinin' my special plans!
+185483	Forget it! I got shit to spray...
+185484	You're lucky I'm drunk... and can't see shit!
+185485	Today was 'spose to be fun!
+185486	I ain't doin' jack shit!
+185487	Aw, hey... c'mon, I-it ain't even mine!
+185488	Why're you making this weird?
+185489	What? Uh, what was that?
+185490	Hey, what I do?
+185491	Erm... hello?
+185492	What you do that for?
+185493	Man, you're real messed up...
+185494	You better get the fuck straight outta here!
+185495	You're a bad fuckin' person!
+185496	Nah fuck this! This ain't for me!
+185497	Fine! Be like that...
+185498	Hey, ain't nobody grabs me, unless I want it!
+185499	Look, I'm gonna go. You're hurtin' my head...
+185500	Folks is crazier than Stacy...
+185501	You leave me the hell alone!
+185502	Go on! Lick my asshole!
+185503	Whoa shit, man!
+185504	God-fuckin'-dammit...
+185505	Whoa, I mean like, whoa. Really?
+185506	Whoa, yo! Yo!
+185507	Aw, Jesus...
+185508	Argh, did-did you just fuckin' shoot me?
+185509	I'm a lover, not a fighter, dammit!
+185510	You gots a, y'know, a problem?
+185511	Err... sure...
+# --- nhom 0xd15a3812ba1e66c3 ---
+185512	Shit, w-w-what the hell?
+185513	What... what's with you today, huh? Word of advice, lose the attitude...
+185514	Disrespect is just unbelievable...
+185515	Ha! That's a parole violation. Do these people not think I stalk their socials?
+185516	Why the hell isn't anyone helping me? Come on, I'm hurt here!
+185517	Yeah, well, I'm a pretty helpful guy...
+185518	Uh, don't like where this is going...
+185519	~sl:0:1.3~Th-this would be a big mistake.~sl:0.36:2.25~I'm a government employee, you know?~sl:0.29:1.39~You-you kill me, you're fucked.~sl:0.65~Don't be stupid now...
+185520	Hey, what the hell was that for, what are you doing?
+185521	Oh shit... oh... who... ugh...
+185522	Ho-ho-ho-ho! That is too good!
+185523	What the f- what did I tell you about filming?
+185524	No! Fuck! You shot me?
+185525	You keep filming I'm gonna have that thing seized! Then I can go through whatever I want on there...
+185526	What did I do to deserve this? Nothing!
+185527	Ow! Wha-? Why would you do that?
+185528	Okay, wait, wait... That's enough, okay?
+185529	Look, look, maybe we can make a deal, okay? I scratch your back, you don't kill me? C'mon, please...
+185530	What a prick...
+185531	Whoa, whoa, too close!
+185532	Oh shit! You're, you're, you're crazy! You're fucking crazy!
+185533	Stop, stop! I'm-I'm done! Do you understand? I'm done!
+185534	Oh damn it. Please, please!
+185535	Ope, duty calls...
+185536	Fine then! I could make some calls, ruin your fuckin' life!
+185537	Hey! That's enough, Mister! Stop!
+185538	This girl's never gonna learn...
+185539	Whoa, whoa, whoa, c'mon now, take it easy!
+185540	Hey, how 'bout some space, huh?
+185541	Hey, Lucia, what do you think you're doing?
+185542	You worthless piece of shit!
+185543	Phew, the shit I deal with, I swear...
+185544	Whoa, hey, c'mon now!
+185545	Look, look, this doesn't need to be a whole thing, okay? Y-you can just leave!
+185546	You... What-what the hell you think you're doing? Get off...
+185547	Hey! You better watch yourself!
+185548	You asshole! I got your plates! You're fucked, now! Your life's over!
+185549	Jesus, what the hell?
+185550	I'll be honest with you, this is not a good look for you, Lucita...
+185551	Move...
+185552	Disrespectful little shit...
+185553	You, uh, you need something else?
+185554	~sl:0:4.6~You really think you're helping your little girlfriend's case talking to me like that?
+185555	Uh, I uh, I-I-I can't keep doing this... Wha-what do you even want, huh?
+185556	Whoa, watch it would ya?
+185557	~sl:0:3.81~Oh... sh-shit... shit...~sl:0:4.45~Being a-a parole officer's supposed to be easy...~sl:1.05:1.68~What the fuck?~sl:0.76~Ah, ah...
+185558	Fuck. Oh, oh shit, oh, oh shit...
+185559	Fuck... fuck... I-I can't die... I-I won't allow it...
+185560	I swear, there's no good Peekhole girls with ankle monitors. Don't they know some of us have special interests?
+185561	Hey, quit filming. You know... you're not allowed to do that.
+185562	~sl:0:2.57~Ugh, wait no, I-I-I'm a good person.~sl:0.22:4~Y-you know how many women I didn't write up for a parole violation~sl:0:4.3~if they showed me a boob? So many! 'Cause I-I'm just that good of a guy.~sl:0.08~Y-you gotta let me live...
+185563	Oh fuck. Oh fuck...
+185564	Ugh, God, I hate that...
+185565	'Kay, anyway...
+185566	Well shit. That's not good...
+185567	Whoa, whoa, hey, hey!
+185568	Whoa, whoa, where'd that come from?
+185569	Another violation... when will these people learn?
+185570	Get-get off me, you fuck!
+185571	Y-you know what? I am a government officer. I don't have to take this... I'm leaving!
+# --- nhom 0x545bb02e46256055 ---
+185572	~sl:0:3.88~Ay. I gotta start a little viral dance to go with the song,~sl:0:1.12~you know what I'm sayin'?
+185573	Yeah, man, it's gonna get people movin'.
+185574	~sl:0:2.94~Hey, I wanted to ask, you heard anything from your man Ty lately?
+185575	'Ey, thanks for the drink.
+185576	Man, I'm talking about somethin' that matches the lyrics.
+185577	Alright, l'm gonna let you cook.
+185578	~sl:0:1.44~Uh-huh.
+185579	Man... get yo' dirty-ass shoes out the booth, bruh.
+185580	Why, you interested? ~tone~ [scoff] ~tone~It's a song, man! That's it, just a song.
+185581	~sl:0:2.33~Bruh! You need some warm milk and a nap or somethin'?~sl:0.5~Damn.
+185582	Right. Is that 'cause you eat ass, or...
+185583	What? Nah, nah, nah, nah, nah, go get some air, dog.
+185584	Booty Buffet!
+185585	Yeah go ahead. Let me see it.
+185586	Ay... I bet you'd be real good at battle rapping, dog.
+185587	~sl:0:2.33~I don't work with no junky ass rappers, dog.~sl:0.2:2.93~He can miss me with that bullshit. He say he looking for me?
+185588	So what's this song "All You Can Eat Ass"?
+185589	Right, catch you later.
+185590	No, all good. No reason.
+185591	~sl:0:2.44~Shit, I don't know. It's like, something about you, man.~sl:0.01~It's like you got that in you. It's like you remind me of somebody.
+185592	~sl:0:1.07~"Finger in my bootyhole"?~sl:0.78~Well, there's a dance for that.
+185593	~sl:0:3.76~Oh, yo, tell Lu I said what's up. If she still on her boxing,~sl:0.08~I got a homegirl that makes unitards, man. I'll give her a lil' hook up.
+185594	"Wet lips, juicy kitty"? Is there a dance for that?
+185595	~sl:0:2.83~Shit, a whole tour and a documentary for that too.~sl:0.13~Shit, we just gotta innovate, make some shit up!
+185596	~sl:0:1~You said what?~sl:0.78~~tone~ [scoffs] ~tone~You must be out your goddamn mind.
+185597	Woo, you hear that?
+185598	Just think about it!
+185599	~sl:0:2.55~I promise when I get a chance, I'mma stop by the crib and we gonna kick it.~sl:0.12~I'll bring a little bottle.
+185600	Wait, wait, what do I got in me? Who do I remind you of?
+185601	You still here? You was acting like you had somethin' to do.
+# --- nhom 0x10fa0a4601faa31b ---
+185602	Next thing, all our money's gonna be blown on meditation vapes.
+185603	Yes! Lucia, this is Bailey. She's my Pillar, so she mentors me and stuff.
+185604	which is a shame, because Cellerica has so many great products.
+185605	What do you think? Is the gardener kink shaming?
+185606	Yeah! I'm so happy you're here. Come in.
+185607	~sl:0.83~Yeah, no. Bye.
+185608	Hold on, what about his monologue where he says he's just concerned about the health risks?
+185609	~sl:0:2.27~Is that the woo-woo health stuff she was posting?~sl:0.59~I thought she got hacked.
+185610	~sl:0:1.78~Hey, she's your friend, right?~sl:0.55~If things got away from her a little, you should help her out.
+185611	My kinda girl!
+185612	~sl:0:1.74~You don't have to decide right now,~sl:0~but I could make some sales for you so you could start collecting your perks...
+185613	Lucia's thinking about joining us.
+185614	Oh, yes! You have my Manifesticks!
+185615	Do you guys only read erotic fiction?
+185616	Hello? Why are you in my yard?
+185617	Good luck, honey! And congratulations!
+185618	~sl:0:1~Yeah.~sl:1.55:2.25~Just don't wanna deal with some huge commitment you know?~sl:0.72~We got enough goin' on...
+185619	The fuck? She got a house?
+185620	Whoa, you cut your hair!
+185621	You see that drop?
+185622	Take it up with the author, not us!
+185623	~sl:0:1.25~Hey, ahh!
+185624	My husband's got nothin' on the gardener.
+185625	What gardener?
+185626	You really like this book, huh?
+185627	~sl:0:3.09~All this talk about becoming millionaires and free houses and shit.~sl:0.43~Sounds like we could make some real money?
+185628	~sl:0:2.01~You have the potential to become a millionaire.~sl:0.15~Cellerica could be our big break, me and you.
+185629	Alright, Lucia? Real talk.
+185630	Uh, hi, I have a Cellerica delivery here.
+185631	You like the book?
+185632	Of course, but that's part of the fun! Really get into it. Twelve percent is good,
+185633	Do you mind? We're really getting into this.
+185634	Okay, sue me, Grace. I skimmed it.
+185635	Whoa. That is nice.
+185636	Seriously there are a lot of horny mangas.
+185637	Oh my God, I know. I wish my husband would fall down a well, like, every single day,
+185638	What, it's heavy? I thought everybody works out in prison.
+185639	Free country, babe.
+185640	Uh-huh, there's a lot to unpack here if you look at it from a literary perspective.
+185641	~sl:0:1.78~Okay, so back to this.~sl:0:3.05~We need to talk about Shiela's tendency to go full trad wife.~sl:0~I mean, like, what?
+185642	~sl:0:3.53~but if you wanna make Whisper, we're gonna need to see some real scalability.~sl:0.12~And your numbers...
+185643	~sl:0:2.86~Lucia, hi!
+185644	~sl:0:1.74~N-no...
+185645	~sl:0:1.8~And don't forget this...
+185646	~sl:0:2.32~Ahh, I dunno... maybe.~sl:0.37~She was really pushin' it back there.
+185647	It might seem like that, but this novel has a lot of narrative intricacies.
+185648	~sl:0:1.67~N-no...
+185649	You're coasting. How are you so okay with being okay?
+185650	I knew you didn't read the chapter.
+185651	Just don't pitch me, okay? I'm a sucker for this stuff.
+185652	But I'm seeing a lot of missed potential with your regulars. Selling them our other products is an easy win.
+185653	You can put that down.
+185654	Hey. So, Andy's got a brand new house.
+185655	Hey, professor. You're reading trash.
+185656	~sl:0:4.45~so I don't really understand her motivation to bake him an olive oil cake~sl:0~whenever he comes home from “work.”
+185657	Well, I have an issue with the gardener's entire arc.
+185658	So are you in Cellerica?
+185659	Put it down, please
+185660	You guys need to get laid.
+185661	I love your hat.
+185662	~sl:0:2.39~Alright, well, I'm gonna drop this off.~sl:0.19~I'll let you know what happens.
+185663	The good news is your customer retention is super high – look.
+185664	~sl:0:1.11~It's not funny.~sl:0.52:1.85~I kinda think she's in over her head.~sl:1.07~I gotta help her out.
+185665	And that makes sense, right? Who wouldn't want to order more Manifesticks?
+185666	What do you think? Would you skim a dirty work of art like this?
+185667	Okay, go run that delivery for me.
+185668	So you're gonna join?
+185669	Yeah, I don't know, Andy...
+185670	The table, honey. Just leave it there.
+185671	We could be our own bosses! I really, really think you should join.
+185672	Oh man. I wonder what happens when Sheila's husband finds out.
+185673	Cellerica has the best merch.
+185674	Yeah wow, my re-orders are great.
+185675	~sl:0.29~No...
+185676	This book is ass.
+185677	You mind just leaving them on the table?
+185678	Just a little pro-tip. Try it. We'll check in again in a week.
+185679	She has me running a delivery for her right now.
+185680	Oh don't feel pressured, babe. It is totally chill.
+185681	Hey. So I got the scoop on that house.
+185682	Ah, got the white one, huh? You need an upgrade!
+185683	What are you guys talking about? That's literally why she pegs him!
+185684	Wait, Lu, you're supposed to drop that off!
+185685	You're absolutely right, that's huge. Essentials can make all the difference.
+185686	It is Andy's. Andy's brand-new house.
+185687	Wait, I get it. He's just scared of getting 'dirty.'
+185688	There's a rush on that box, so hurry up and get it over there, okay?
+185689	See? It's up twelve percent.
+185690	~sl:0:1.03~~tone~ [exhales] ~tone~~sl:0~I am so excited for you, Lucia!
+185691	~sl:0:1.79~Oh, right, yeah, she was telling me about that.~sl:0.44:2.13~She had a ton of their boxes in her car.~sl:0.13:2.46~Is that that woo-woo health stuff she's always posting?~sl:0.06~I thought she got hacked.
+185692	Well, wait, look at this. Sales are green, and my recruitment is finally green thanks to...
+185693	~sl:0:2.11~Who can say no to that...
+185694	No need to thank me, Andy. As your Pillar, it's a joy to help you grow.
+185695	Yeah. Right. So... you want me to deliver all these boxes?
+185696	Babe, there's no way she bought that place working at Manatee's down in Key Lento.
+185697	What is the point of skimming erotic fiction?
+185698	Wait, those are my Sticks!
+185699	Thanks again, honey!
+185700	Oh, you think it's a metaphor. That's interesting.
+185701	~sl:0:2.21~Yeah, well you should see her house.~sl:0.31~Towers of these Manifesty-vape things.
+185702	Oh, uh, No. Those are Manifesticks that I still have to sell.
+185703	I know. I've been trying to get them into manga.
+185704	Well, apparently, it's all thanks to Cellerica.
+185705	She's a book burner!
+185706	What did we do?
+185707	Ahem. You must have other houses to get to.
+185708	Oh my God, you guys, we may get our answer sooner than we thought.
+185709	~sl:0.7~We have something really exciting for you. Take this Essentials Kit.
+185710	It's that or cheat on our husbands.
+185711	You got this, Lucia. Just drop that off and that's it, you're done!
+185712	~sl:0.53~A what?
+185713	~sl:0:2.04~~tone~ [exhales sharply] ~tone~Little Miss know-it-all.~sl:0~Somebody pinch her, please.
+185714	Aren't you going to open that? It's free.
+185715	Are those my Manifesticks?
+185716	No, no! Stop!
+185717	I agree, the word choice has been really deliberate there.
+185718	~sl:0:1.67~They make you better. They're, like,~sl:0.11~aromatherapy. Manifesticks unlock your potential.
+185719	He's in gynecology school, for God's sake.
+185720	Come on, Lucia. Try something that scares you a little bit.
+185721	What? Andy, this is a lot.
+185722	It's just hard to keep it fresh, you know?
+185723	She just announced a sequel!

@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0134 | 350 dong | id 45587-45938
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0134_ban_dich.tsv
+# --- nhom 0x99bdfc7339dbed5e ---
+45587	Don't have too much fun.
+45588	People call the cops for shit like that!
+45589	Ugh, body's feelin' it today.
+45590	Ahh, just fuck off, okay?
+45591	Yeah I'll see myself out...
+45592	You got a gun I could use?
+45593	How 'bout you settle down.
+45594	Well, you sure showed me.
+45595	You're in the fuckin' way!
+45596	Not much...
+45597	Nobody wants to hear that shit.
+45598	'Kay. I could do some shopping.
+45599	Bird's outta fuel!
+45600	All of you on the ground, now!
+45601	Uh, deodorant?
+45602	So what're you doing later?
+45603	Come on, throw me a bone here.
+45604	Sorry, bro. Try the grim reaper?
+45605	~sl:0:1.78~Come on, I was just winding you up.~sl:0.4~Clearly it worked.
+45606	Can we hurry this up, I got an appointment later.
+45607	This way...
+45608	Don't worry, just passing through.
+45609	You're right. I'd be scared of me too.
+45610	Okay, well! Put some ice on it.
+45611	Grab the good shit!
+45612	Gonna need that code.
+45613	It's in good hands!
+45614	Yup. Let's do it.
+45615	Hey, missed you.
+45616	Didn't forget about you. Let's go.
+45617	Backup's here!
+45618	Don't fucking tempt me.
+45619	We should go in under the radar.
+45620	Happens all the time round here.
+45621	Fuck, here they come!
+45622	Get out of the fucking way.
+45623	Hey, look at this.
+45625	A good answer.
+45626	I heard anything above SPF 50 is bullshit.
+45627	Alright, now let's get to the fuckin' lockup.
+45628	Yeah alright, I'm going to bed.
+45629	Uh... is everything alright?
+45630	Those cops sound mad, huh?
+45631	Bro, nobody wants to see that.
+45632	Nah, maybe in a little.
+45633	Hey, those earrings look great.
+45634	Uh, ma'am? You suck.
+45635	Hey, shut up.
+45636	All good...
+45637	Yeah get her, Lu.
+45638	Finally... She shut up.
+45639	That guy says you're a dick.
+45640	'Kay, I-I'm just gonna... reset, 'kay?
+45641	Damn. For a second I thought you were actually on fire.
+45642	Hey, now you feel alive.
+45643	Pretty good!
+45644	Well... sleep tight.
+45645	I'm hit bad, Lu!
+45646	Yeah, they're gettin' serious.
+45647	Sorry, not sorry.
+45648	Ugh!!
+45649	I'll get another.
+45650	Yeah it's the little things...
+45651	Yeah! Take it off!
+45652	Good weather today.
+45653	Okay, not your best.
+45654	Get a life.
+45655	Hey, I'm scared of her, bro.
+45656	I got the bike!
+45657	Hey, out back!
+45658	The hell's going on here?
+45659	Ah you guys are lame.
+45660	Come to papa...
+45661	Ugh. Uh-huh, believe or not I got standards.
+45662	Can we get a dance?
+45663	I want cash, bro. Now.
+45664	Throw me a gun!
+45665	What are you, in charge of these fucking idiots?
+45666	Anything I can help with, officer?
+45667	Well, this is different.
+45668	That's how you do it!
+45669	How are you not in jail? That was obvious as shit...
+45670	What? I wanna see where you're going.
+45671	Bet you can handle yourself, huh, lady?
+45672	~sl:1.77~Mm.
+45673	How about I kill you and leave the money?
+45674	You're not involved in this.
+45675	You really think I give a shit about you people?
+45676	Yeah, we grabbed what we could.
+45677	Go for the safe, I got your back!
+45678	Okay, that's some weak-ass shit talk, lady.
+45679	Out of my way, bro.
+45680	Place is always a solid choice...
+45681	Yeah, that's on me.
+45682	Sorry, I-I think your voice is giving me brain damage.
+45683	Always got some time to fuck with some biker douchebags.
+45684	Show her what's up, Lu.
+45685	I don't think you know what you're doing.
+45686	Well, that got their attention.
+45687	~sl:0:1.17~Hey, you from here?~sl:0.5~You know anything about that uh, Kitty Litter shit going round? I heard it's getting made here.
+45688	Helicopter's needs to refuel!
+45689	Shit, that looks good.
+45690	Some new outfits might throw the cops off...
+45691	Oh, should I not be here? My bad!
+45692	Was craving an empanada.
+45693	Get on!
+45694	Let's see some fuckin cash! Gonna drop as many of you as it takes, folks!
+45695	I think I already saw this.
+45696	New paint job might help keep the cops off us round here.
+45697	Know what, I'm starting to see the appeal.
+45698	Shit, alright. Let's get to the Mud Club.
+45699	Long time no see.
+45700	Not even with the lights off!
+45701	Uh-oh, here comes the cavalry...
+45702	Okay... Nobody look at you. Got it.
+45703	Wow, they lucked out you were on call today, huh?
+45704	Who's it gonna be...
+45705	Hello, ma'am.
+45706	More on your six!
+45707	Don't be that guy, bro...
+45708	Er, hello?
+45709	I'll let you handle these two.
+45710	I dunno. Something's not right.
+45711	That's what we're here for.
+45712	Shit, I didn't even see you there.
+45713	You hungry?
+45714	They got snipers sighted in!
+45715	Keep it quiet.
+45716	Knocked out the cruiser!
+45717	I think we could handle a farm.
+45718	~sl:0:0.81~Oh that guy?~sl:0.32~Nah.
+45719	Yeah, let's get outta here.
+45720	Get the fuck out of the way then!
+45721	Yeah laugh it off.
+45722	Okay, folks! I wanna see some money!
+45723	You know I invented this shit, right?
+45724	Hey, don't blame me, blame your dad.
+45725	I respectfully suggested you guys eat shit.
+45726	Just weighing my options for tonight.
+45727	Hey, miss.
+45728	You really wanna wait this out?
+45729	Ohh! What?
+45730	Rock and roll.
+45731	Well this is creepy.
+45732	Don't mind if I cut in, do ya?
+45733	Ooh. Not a good look from up here!
+45734	Park on the right!
+45735	Fuck it, let's go!
+45736	Yeah, this'll do.
+45737	Hey! Luce! Wait a sec!
+45738	Yeah why don't we be productive...
+45739	Uh... Yeah... What are we gonna do after the first mile?
+45740	Gonna lose it, three... two...
+45741	Was gonna leave a tip, but how bout I rob you instead?
+45742	We barely grabbed anything back there.
+45743	Get that fucking money out! Let's go!
+45744	Ah, dammit...
+45745	Maybe if you ask the teller real nice, they'll know the code.
+45746	Hey fuck you!
+45747	Hey, it's all good.
+45748	That's nice, your friend can give you a ride to the hospital.
+45749	Oh, she can definitely take you, lady.
+45750	And there it goes...
+45751	You good? Hey I gotta get out of this room for a bit.
+45752	Take it easy, I was seein' if you were open, play a couple frames...
+45753	Oh, real bitch move!
+45754	Hell yeah, I wish I had popcorn.
+45755	You ever punch a skater in the mouth?
+45756	Whoa... What, d'you get in a mud fight?
+45757	Oh they're down there.
+45758	Not happening, okay?
+45759	Alright, I can take a hint!
+45760	Fuck off! Go around!
+45761	Okay... Got it...
+45762	Alright time to go!
+45763	What's up with him?
+45764	Is that a fucking fanny pack?
+45765	Just eCola for me.
+45766	Just wait a sec.
+45767	Ah you know me. Work, work, work.
+45768	On behalf of everyone: please stop.
+45769	Fuck. Shit.
+45770	Wow. It's uh, really something out there, right?
+45771	Shit. We got cops. We gotta go.
+45772	We got this...
+45773	Stop freaking out, I'm not following you.
+45774	I'm all good...
+45775	What you up to...
+45776	Looks ugly...
+45777	What do you say? Get some us time?
+45778	I think you made his week.
+45779	Yo loser!
+45780	Now's not the time, Lu!
+45781	Hey. It's me.
+45782	Cool vibe around here...
+45783	You think they got caddies?
+45784	Hey. That's a nice watch.
+45785	Oh unlocked? Nice.
+45786	Damn, you seeing this?
+45787	Yeah, you're gonna get rinsed.
+45788	We should drop off some of this cash.
+45789	These are cool.
+45790	You on your phone or something!?
+45791	Ah you're tough.
+45792	Cool sneakers.
+45793	Work friends, right? Explains why you're awkward as shit.
+45794	You're really drinking up, huh?
+45795	Oh! You better not trip.
+45796	We gotta get out of sight. Now.
+45797	The cops around here know what we look like...
+45798	Keep your fucking mouth shut, okay?
+45799	Bird incoming!
+45800	No way, we gotta go.
+45801	She'll be fine. You though...
+45802	Why do you care how I carry it, huh?
+45803	All the pressure these days to look good, you do the opposite.
+45804	Hot one. I'm already burnin'.
+45805	They got a kick out of you, huh?
+45806	Nice. Here we go.
+45807	That the spot?
+45808	Yeah, I'm going.
+45809	Don't be a headline, folks!
+45810	Wanna watch something with me?
+45811	Oh wow... What do we have here?
+45812	Okay. Your choice.
+45813	What can I say? You just piss me off...
+45814	Okay yeah, let's buy some shit.
+45815	Thanks, I guess.
+45816	Huh, I dunno yet...
+45817	Shit, it's on fire!
+45818	Here, I'll take the bag!
+45819	Yeah well, you talk too fuckin' much.
+45820	Eh, just out here, hating small talk.
+45821	Get a drink or something!
+45822	We gotta do something about our ride.
+45823	Oh, you're from Los Santos. Okay. My bad.
+45824	Hey, asshole! Stop the car!
+45825	You good, dude?
+45826	She's not playin' around here.
+45827	Try that again!
+45828	Do you seriously have nothing better to do than hassle me?
+45829	Next one hits a hostage! Hand it over!
+45830	I see you laughing...
+45831	What's up? You got the champagne open again?
+45832	Hey, they got anymore the DWNPLY sneakers?
+45833	Meet me in VIP?
+45834	Hey, officer! Get fucked!
+45835	It's okay. Lots of people are lame.
+45837	Wait I take it back.
+45838	Jesus, what's the rush?
+45839	How many of those you got on your phone, huh? Too fucking many?
+45840	Why'd you have to fuck with me, huh?
+45841	Ah perfect.
+45842	Hey, you know what? Don't even worry about it.
+45843	You got this, bro!
+45844	Great, sure...
+45845	Ahh, you get it.
+45846	Trust me, you can't handle her!
+45847	Yeah, could really use a cup of coffee.
+45848	Lady... Think she really likes you?
+45849	What's up, nerd?
+45850	Lu, I need a hand!
+45851	Sure, why not? I got plenty for you too.
+45852	I think you'll live.
+45853	You liked that, huh?
+45854	Fucking idiot.
+45855	Whoa... don't worry. I'm good.
+45856	Grab all the good shit.
+45857	That's it, stand up for yourself.
+45858	People'll definitely be into that.
+45859	You fucked up, buddy!
+45860	Huh, still warm out.
+45861	Well there goes our cover...
+45862	Taking our sweet time...
+45863	Could really use some ammo!
+45864	Oh saw that coming.
+45865	Hey! I'd hate to see what you look like up close!
+45866	Okay. I'm into this.
+45867	You almost done in there?
+45868	That the best you got?
+45869	What, you need me to explain?
+45870	Wow, lady, you're handling this pretty well.
+45871	I dunno, lady.
+45872	Yeah, actually, I think I'm good where I am.
+45873	Where we goin' in this thing?
+45874	Ah, you're a boat girl now.
+45875	Bro, it's a fucking dog.
+45876	Alright, we're good!
+45877	Let's fill her up...
+45878	Everyone else is havin' fun, dude.
+45879	What if I don't wanna stop, huh?
+45880	Hey really, not your problem.
+45881	You're glad to see me. I can tell.
+45882	Look at you being nice.
+45883	Well that was pathetic.
+45884	Pushing up!
+45885	Oop. Too late.
+45886	Good stuff, you take care.
+45887	Looks good. Let's do it.
+45888	He's gonna blow...
+45889	Hey, that's cool.
+45890	You almost done?
+45891	Hey, what about that hatch?
+45892	Dunno, could spend all day here with you though...
+45893	Ah you don't mean it!
+45894	I'm with her.
+45895	Alright let's go!
+45896	Alright, I'll give you that one.
+45897	Settle down, I'm leaving.
+45898	Oh yeah... Those really catch the eye.
+45899	Hey. 'Sup?
+45900	Oh man, look...
+45901	Welcome to the food chain.
+45902	~sl:0.78~Gotta get quenched.
+45903	And what are you, a fucking mute?
+45904	I'm not breaking any laws, am I?
+45905	Bro, what are you so nervous about?
+45906	Go on. What are you gonna fuckin' say?
+45907	I'm around the corner.
+45908	Hey, dock up here.
+45909	Huh. Not bad.
+45910	Hey, eat a dick!
+45911	Hey. Take off that hat.
+45912	Take it easy, we're leaving.
+45913	Well, that was weird.
+45914	Babe, we gotta split up. Just be safe.
+45915	Thanks, babe. Always a good time.
+45916	You sure rubbed him the wrong way, huh?
+45917	Can't move over here!
+45918	Get that money out! Hurry it up!
+45919	Couple more!
+45920	Get a cabana, you two.
+45921	Uh oh, still here!
+45922	That's you.
+45923	Oh, you wanna talk shit?
+45924	She doesn't fucking need you, bro.
+45925	They're trying to flank us!
+45926	I'm just taking in the sights here. Don't worry about me.
+45927	Well, look who it is. C'mon
+45928	On your knees!
+45929	Hey, she's complying, dickhead!
+45930	Stop the fuckin car!
+45931	Just say the word.
+45932	I got all the time in the world, baby.
+45933	This is pathetic. You know that, right?
+45934	Why, you give a fuck?
+45935	Gimme some room, babe...
+45936	Hey. Can you move over?
+45937	Goddamn, lady. It's like you're part fuckin' seagull.
+45938	They're fuckin' nuts...

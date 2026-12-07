@@ -1,0 +1,184 @@
+# GTA6 VIET HOA | phan final_p0693 | 180 dong | id 417982-418161
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 180 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0693_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+417982	Delights~n~HARLEY~n~~n~LIMIT | SHARK | FLEECA~n~~n~Premium Service
+417983	Helipad
+417984	Andrea started a group chat
+417985	@thottttiana
+417986	VCN
+417987	DON'T SWEAT THE TECHNIQUE~n~Reel talk with angler influencer, Tashan Grove
+417988	Sure, if we can.
+417989	You can't visit Kenton while you're in combat.
+417990	A bronze legacy card featuring Lexi Campbell, one of the dancers at the Jack of Hearts.
+417991	Wassup, send your guy to the airport.
+417992	STAKS LEGACY~n~COLLECTORS EDITION~n~VICE CITY FLAMINGOS~n~~n~JULIAN CRUZ
+417993	A handsome woman of the night?~n~Sounds like a case for the man~n~GOODNIGHT, DOLLFACE, GOODNIGHT~n~~n~Written by H. C. Griggs
+417994	Übermacht Rebla GTS
+417995	DECK HEDZ~n~~n~AMERICA'S NEXT TOP HOOKER~n~DIEGO~n~~n~20 STAMINA~n~50 SKILL~n~30 FLEX~n~40 CHARISMA
+417996	Bullworth Longhair
+417997	Downtown
+417998	Police can't see the wood for the trees in Grassrivers pursuit
+417999	International Affairs Agency~n~Office of Covert Intelligence~n~1 November 1965
+418000	Good follow through.
+418001	Pegassi Infernus
+418002	Thanks for these
+418003	Callus - Waning Sands
+418004	@TwistMilly
+418005	Mission Blip: Kirk
+418006	Met up with Billy in VC. Did some shopping. Got paid. Billy's still Billy.
+418007	Unique Nagasaki Street Blazer with a one-off finish, found parked outside a house in Watson Bay.
+418008	Bopomofo
+418009	Cool. I'll be there.
+418010	Meet the farmer who's fighting climate change with a shotgun
+418011	Chief
+418012	Sound4Sound Studio
+418013	Vehicle towing is unavailable while wanted.
+418014	@DangEmily034
+418015	This towing company lot is heavily guarded.
+418016	My Accuracy
+418017	John
+418018	Found predominantly in wetlands, the cane toad is the largest species of toad in the world, and will eat almost anything. Overpowered weapons will ruin the carcass.
+418019	@Lil_purps_EV
+418020	Alpha Sports
+418021	@whatUsay
+418022	By Demi Anderson~n~~n~A Fleeca financial advisor, who was mugged at gunpoint on Amethyst Street in Liberty City yesterday, reportedly pleaded with his attacker to put the gun down and buy shares of Western Company, as it was about to secure a massive government contract for long range missiles.~n~~n~After having his belongings stolen, Cade Portnoy suffered three gunshots wounds to the chest and one to the head. He was rushed to Westdyke Memorial Hospital once paramedics realized he worked in finance and declared him a VIP - very important patient.~n~~n~Portnoy described the moment he awoke from the operation: "It was surreal. My wife hugged me and started crying out of pure happiness: 'Honey, the market closed up half a percentage point.' The whole thing feels like a miracle of some kind."~n~~n~Though the bullet destroyed a large chunk of Portnoy's prefrontal cortex, responsible for logical reasoning and high-level thinking, Westdyke's medical staff is confident that Portnoy can continue to lead a full life as a financial advisor.
+418023	+ ~1~ Doubloons ~BLIP_STYLE_COLLECT_KENTON_TRSR~
+418024	Fuck that kid.
+418025	Giorgio died.
+418026	Thanks, son.
+418027	Hey hey! Figured Id finally shoot over the adress 4 my Yard. Head on over when u got time.
+418028	La Polilla Negra Compound
+418029	ULTRA Status~n~SERIES~n~~n~For exclusive photos behind the scenes videos and news follow us on socials:~n~@STATUSAUTOS
+418030	Randy wants the final car on his list. Use the ferry to get it off the island.
+418031	@GabrielaColombiana
+418032	Hey, how're things where you're at? I'm having a shitty day don't even ask.
+418033	Base Jump
+418034	Repl. No: 3482991~n~X/Y: X~n~Repl. Status: Failed~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3482992~n~X/Y: Y~n~Repl. Status: Failed~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3482993~n~X/Y: Y~n~Repl. Status: Failed~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3482994~n~X/Y: Y~n~Repl. Status: Incomplete~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3482995~n~X/Y: X~n~Repl. Status: Complete~n~Reintroduction: Failed~n~Source Status: D~n~~n~Repl. No: 3482996~n~X/Y: X~n~Repl. Status: Failed~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3482997~n~X/Y: Y~n~Repl. Status: Failed~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3482998~n~X/Y: X~n~Repl. Status: Failed~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3482999~n~X/Y: Y~n~Repl. Status: Incomplete~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3483000~n~X/Y: Y~n~Repl. Status: Failed~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3483001~n~X/Y: X~n~Repl. Status: Incomplete~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3483002~n~X/Y: X~n~Repl. Status: Failed~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3483003~n~X/Y: X~n~Repl. Status: Incomplete~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3483004~n~X/Y: Y~n~Repl. Status: Complete~n~Reintroduction: Success~n~Source Status: D~n~~n~Repl. No: 3483005~n~X/Y: X~n~Repl. Status: Failed~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3483006~n~X/Y: Y~n~Repl. Status: Incomplete~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3483007~n~X/Y: X~n~Repl. Status: Failed~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3483008~n~X/Y: Y~n~Repl. Status: Failed~n~Reintroduction: N/A~n~Source Status: A~n~~n~Repl. No: 3483009~n~X/Y: Y~n~Repl. Status: Complete~n~Reintroduction: Failed~n~Source Status: D~n~~n~Repl. No: 3483010~n~X/Y: X~n~Repl. Status: Complete~n~Reintroduction: Success~n~Source Status: D
+418035	Let me talk to Lu. We should grab a drink.
+418036	Bogwood Rd - B
+418037	yo its Ricky, added you to the chat.
+418038	@mrs.ramirez
+418039	THE HOLLOW EARTH SOCIETY MANIFESTO
+418040	SUCKS TO BE YOU
+418041	@chadsbad
+418042	Lummox County Billboard
+418043	Get Out Of Car
+418044	POLE POSITION~n~Discreet Escort Service provided in your area~n~CALL NOW~n~1-999-SEX-STUD
+418045	Valdemar on the River Parking North
+418046	Acacia St
+418047	@ChurchMama316
+418048	Rain check babe! Sorry! See you later!
+418049	[distant gunfire]
+418050	Buy Required Attachment?
+418051	This small collection of buildings in the marshlands is being used by the ~b~Kingfishers~b~.
+418052	Dre'Quan, Jason, Lucia
+418053	Visit the bar and choose from a range of popular drinks to take away.
+418054	Stored
+418055	The ~b~Final Chapter~b~ uses this warehouse by day as a clubhouse and meeting point to plan jobs, and by night as a distribution center for cocaine delivered by the Kingfishers.
+418056	Get into a rhythm of pressing ~INPUT_SCRIPT_RT~ or ~INPUT_SCRIPT_LT~ to swing the kettlebell.
+418057	Hunting & Fishing
+418058	No Flushers roll out the "brown carpet" at gala event
+418059	Mud Club: Time Trial Challenge
+418060	Choose Name
+418061	Lucia speaks to the manager of the Starlet Motel about the rent.
+418062	State Loop
+418063	~BLIP_AMBIENT_WEAPON~ Unowned Weapons
+418064	THICC LATINAS AHEAD
+418065	Games Won
+418066	It's not just an NFT, Jason! It's the future of financialized existence! It's your entry point to decentralized living! It's proof to everyone in the world that you have the fearlessness to embrace trustlessness! EMBRACE THE YIELD.
+418067	Hide Info
+418068	Will do!
+418069	Hold ~INPUT_PHONE~ to quickly open WAiNK ~BLIP_APP_AI_ASSISTANT~ then hold ~INPUT_INTERACT_LOCKON_STUDY_BINOCULARS~ to scan a vehicle.~n~~n~Scanning will show a vehicle's stats, condition, and what kind of security it has installed, including alarms ~BLIP_STYLE_VEHICLE_STAT_ALM_ON~ and trackers ~BLIP_STYLE_VEHICLE_STAT_TRK_INT~~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~~n~~n~You can also approach the hood of a vehicle you've been in and press ~INPUT_OPEN_VEHICLE_TRUNK_MENU~ to check the engine and view its details.~n~~n~~b~Tip:~b~ View a vehicle's info while driving it by holding ~INPUT_PLAYER_MENU~
+418070	Can't find the Comshot, have you already packed her?~n~~n~She is a prize-winning 12-gauge and a part of this family~n~~n~I AM NOT LEAVING WITHOUT HER!
+418071	@AnyaNosir
+418072	Killing this savings shit. Who knew?
+418073	CLARISSA~n~~n~NINE1NINE~n~PREMIUM EDITION
+418074	Cardio Regime
+418075	You've unlocked a new racing tattoo design available at any parlor ~BLIP_STYLE_STORE_TATTOO~
+418076	No. Lucia, just focus on whatever they want you to do. We'll handle it when you leave.
+418077	Bonanza
+418078	Scan the QR code on the Top Fun van ~BLIP_STYLE_ACT_RACING_DRONE~ to unlock the activity at this location.
+418079	So get looking.
+418080	SUPERIORS~n~~n~POUNDERS~n~~n~LAKI MAIVIA // LOS SANTOS POUNDERS
+418081	Shell Bayou
+418082	Donk built out of a '98 Vapid Stanier, with XL wheels and a pearlescent finish. Found outside a store in La Perle.
+418083	Arrow Gas - Decor District
+418084	Tyrone mentioned ~b~San4San~b~ keep drugs at this garage.
+418085	Golden Fox
+418086	DWNPLY's Schutzen
+418087	The Hedge
+418088	Poolside bar at La Villette serving beer, cocktails, and other drinks.
+418089	Discovery
+418090	Build Jason and Lucia's relationship ~BLIP_EMOJI_RELATIONSHIP_INC_POSITIVE_STATIC~ by spending ~b~time together~b~, paying ~b~attention~b~ to each other, and showing ~b~affection~b~.~n~~n~Small things can make a difference, like greeting your partner when you meet up, buying them a drink, or holding hands.~n~~n~You can also improve your relationship by completing certain tasks, doing robberies, and enjoying sports and leisure activities as a couple.~n~~n~~b~Tip:~b~ To have the strongest relationship, both Jason and Lucia need to contribute. Hold ~INPUT_SHOW_SWITCH_CHARACTER~ and press ~INPUT_SWITCH_CHARACTER~ to switch characters.
+418091	~b~Heat~b~ will eventually die down. Use the map ~INPUT_MAP~ to see areas where you still have heat.
+418092	Yellow Counterclockwise Route
+418093	Shoe Store
+418094	Found a tree effigy thing here.
+418095	oh really?? That sucks bro ~BLIP_EMOJI_SAD~
+418096	@BillyBobClyde
+418097	Old Format Messages
+418098	A silver legacy card featuring Lev Volkov, a basketball player for the Liberty City Penetrators.
+418099	Too close to ~o~~1~~s~, increase your distance
+418100	Andrea arranged a job for you as a cover for investigating the airport. Meet her by the north gate.
+418101	Time & Money
+418102	This junkyard on the edge of Hamlet is a front for the ~b~M7~b~ who are using the back to receive meth for distribution around town.
+418103	Buckets 304 - Salton
+418104	Here's another one.
+418105	Small Mexican restaurant, good for a cheap bite to eat.
+418106	'70 Vapid Reclaimer promoting Finns Diner, parked by the side of the road in Millport.
+418107	1970~case_lower~s~case_end~ Vintage
+418108	Deposit Narcotics
+418109	Ok, looking at your Savings Account, we see you have a nice amount of money put aside. However, if you are hoping for security for your family, with little to no income, you will need a lot more. We suggest you hit every maximum you can before you come in to sign. Keep on going.
+418110	Lucia, come meet me at the planning room. I've got an idea on how we can take them down.
+418111	She is?? Yo my b. I only send the d to straight chicks, I don't wanna get canceled.
+418112	Found this. Valentina's political connection. Taken 2 months ago.
+418113	I dunno bro nothin lol
+418114	+~1~ Empty Parking Spots
+418115	@FullPinRicky
+418116	Revolver Headshots
+418117	Wyman is finishing building the Kit Car. He'll be in touch when it's ready.
+418118	A gradient taking tones from a famous palette.
+418119	BEYOND THE PALE~n~A fuller, deeper, yellowy grape, less green, will indicate richer whites. The more yellow they are, the more likely they are to be oaky. Woody notes were the height of popularity in the nineties and have made a recent return.~n~~n~BLUSH PINK~n~Typically aromatic with fruity florals and citrus notes, rosé wine is still a red. Generally, the paler ones are drier and crisper to the palate, whereas the darker rosés are sweeter and a bit more sickly.~n~~n~MEDIUM RED~n~This color red will have balanced tannins and moderate acidity and pepperiness. Tannins are found in the skin of grapes, creating the curious texture in your mouth and helping give the wine its overall structure.~n~~n~BOLD RED~n~Bold reds will coat the mouth with a concoction of currants, leather, dried leaves and nutmeg to name a few. Best served alongside the reddest of the meats owing to its complexity and heavier tannin content.
+418120	@KingLemonzz
+418121	Getting out of here. Karim you got what you needed?
+418122	Found in wetlands and occasionally in coastal regions, the great egret is a large wading bird with white plumage and a long, pointed beak. It is highly territorial.
+418123	Back Rub
+418124	'90 Annis Elegy with an anime-inspired design. Uniquely modded for street racing by Jason and Yago.
+418125	@PainMaxxer
+418126	@ReckItOutLex
+418127	Total Pocket Cash Lost
+418128	Check here.
+418129	Jason and Lucia's relationship will change based on your choices, actions, and time spent together. Track it in the ~b~Jason & Lucia~b~ menu in the map via the Pause menu ~INPUT_FRONTEND_PAUSE~ or by holding ~INPUT_SHOW_SWITCH_CHARACTER~~n~~n~~BLIP_EMOJI_RELATIONSHIP_04~ Hot Together (4/4)~n~~BLIP_EMOJI_RELATIONSHIP_03~ Crazy in Love (3/4)~n~~BLIP_EMOJI_RELATIONSHIP_02~ Partners in Crime (2/4)~n~~BLIP_EMOJI_RELATIONSHIP_01~ Running on Empty (1/4)
+418130	Clipboard
+418131	Still working on it. community service sucks. PO a fkn dick.
+418132	Preziosa Cheetah
+418133	@fresh_socks901
+418134	Some banks have vaults ~BLIP_AMBIENT_VAULT~ which can't be accessed yet.
+418135	Check around here.
+418136	@regular_fred
+418137	@JosephVisco
+418138	AMERICA'S NEXT TOP HOOKER~n~~n~WINNER '12~n~~n~BODY COUNT: 2,557~n~STD'S CONTRACTED: 2,556~n~ARRESTS: 169~n~CONVICTIONS: 0~n~~n~SEASON 20 | DECK HEDZ
+418139	Vice-Dale Water Dept.
+418140	Land the jump going over ~b~80kph~b~
+418141	@GibbleRocks
+418142	Stash bag
+418143	Stolen goods can now be left at your garage ~BLIP_STYLE_GARAGE~ for pick-up, but Tyrone will take a larger cut.
+418144	~BLIP_STYLE_VEHICLE_STAT_ALM_ON~ Smash
+418145	Investigate Office
+418146	Must've been the good stuff. You were saying some deep shit. I should've taken a video. Glad you can walk again.
+418147	Firefighter turns firestarter in Grayson
+418148	Zombie - Beginner
+418149	Hope you got good insurance
+418150	Luxury
+418151	Messages~n~Jiminey69~n~~n~my dick needs 2 hands cos it sooo big~n~~n~That's really hot... Want to send me a pic and I'll rate it for you?~n~~n~will that cost me~n~~n~$15 for a number out of ten, $20 for a line and $25 for a para~n~~n~Sure, sent you $20~n~Photo~n~~n~You weren't lying honey, that IS a huge cock! great girth, balls begging to be sucked. Id gladly fuck n suck that any day. 9/10~n~~n~wtf are we lookin at the same dick ?? its a 6/10 at best, I bet u say the same to everyone I want my $$$ back
+418152	Hook - Intermediate
+418153	Yo, check your box
+418154	Used my medium freshwater lure.
+418155	Donatello Lambrini launches charity to treat trauma with drama
+418156	Get there when I get there
+418157	Just shoot me some cash for this last one and we'll get it ready to go.
+418158	Suppressed Gun
+418159	Rob the ~o~cash drawers (~1~/~2~)~s~
+418160	/snuffsearcher~n~darknet_knight~n~~n~HUMAN HUNTING BLOODSPORT VIDEO?~n~the other day I was on the darkweb and for a couple seconds caught what looked like a livestream of people being fucking chased and TAKEN OUT in the woods like big game by this crazy looking hunter guy and it looked FUCKING REAL!!~n~~n~It was the most stomach-churning shit I ever seen.~n~~n~Anyone got a link? Or do I need to stop taking antihistamines?
+418161	Catalan Blvd - B

@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan final_p0607 | 350 dong | id 396997-397346
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0607_ban_dich.tsv
+# --- nhom 0x8b0e4571f1dd9583 ---
+396997	Uhh sorry, I-I don't think we know each other?
+396998	What, are you “loco” or something?
+396999	Are you guys alright? Sorry I'm a little squeamish.
+397000	Okay fine, have fun with the police!
+397001	Whoa, do you need some help?
+397002	Ow! What was that?
+397003	You know what, we're done.
+397004	Hey, hey, don't stand on my car!
+397005	You're back? Ugh, not- not again...
+397006	Okay, well I'm also “packing,” so let's not!
+397007	I'm serious, what's the problem?
+397008	Oh yeah... uh thanks.
+397009	Come on mister, that's enough.
+397010	Oh, God... How could you!
+397011	Can't complain!
+397012	Uhh, well now that that's settled... you can go now.
+397013	Wow, I'm flattered, thank you.
+397014	Oh sure, real mature.
+397015	Would you just eff the hell off already?
+397016	Oh wow, uhh... that doesn't look good!
+397017	Don't worry about me, I'm leaving, I'm leaving!
+397018	Hey, all my vacay photos are on that!
+397019	You're gunna regret this! I mean it!
+397020	No, you know what, I am not going to die on vacation, I'm done...
+397021	I really don't want to do this, but- but I will!
+397022	Oh, uh yeah... no need for that!
+397023	Uh yeah okay.
+397024	Police? Mmhm Please send someone right away, I'm being harassed!
+397025	Oh god, again? Can we not, please?
+397026	I'm serious, back off now! Or else!
+397027	What the– seriously? Seriously?
+397028	Well, I got some sights to see, so better head out
+397029	Oh god I, uh... wow...
+397030	You effing psycho!
+397031	You know what, that's fine! I have better things to do!
+397032	Alrighty, well, 'adios'!
+397033	What is your problem, lady?
+397034	Are you one of those pickpockets? I don't have any cash!
+397035	You know what, no, not effing cool!
+397036	Did I say something wrong?
+397037	Welp, you take care now.
+397038	Quit staring, okay? It's rude!
+397039	You okay? I'm telling ya, these locals are insane.
+397040	Whoa, come on now.
+397041	I don't know what's wrong with you, but I am out of here.
+397042	Yeah, uh-huh, walk away!
+397043	Oh, crap, crap, hey! Hey, hey, hey!
+397044	Oh, eff you!
+397045	Oh jeez, we're doing this again?
+397046	What the– who are you?
+397047	What, no!! Just leave me alone!
+397048	Ugh, you have ruined my trip, I hope you're happy, loser!
+397049	Oh, Jesus, what?
+397050	Woah, woah. Whoa, let's just, your problem is not with me!
+397051	You know what? I don't need this right now
+397052	I think I need to uh, I-I-I gotta get a move on...
+397053	Screw you, you lunatic!
+397054	Uh, I-I-I- I didn't see anything.
+397055	Okay, alright, my bad, my bad, I'm done!
+397056	Screw you!!
+397057	Trying new things, let's go!
+397058	Please, please, don't do this! Don't
+397059	You're about to see me lose my shit!
+397060	I don't know what this is but I not want any part of it okay?
+397061	I won't... I- I won't!
+397062	Oh God, you're a psycho!!
+397063	Hey, uh, can I- can I get some help here?
+397064	So, you like spending your time harassing tourists? I'm supporting your economy!
+397065	Fine. Just fine. I am not going to let you ruin my vacation, I'm leaving.
+397066	Take it from me, not worth it.
+397067	Wait what? Ugh, never mind...
+397068	Well he looks delightful...
+397069	Well... take care, ma'am.
+397070	My car! Why would you do that?
+397071	We're having a nice trip and you are ruining it! Leave!
+397072	I need you to leave me the eff alone!
+397073	Just let me be, please!!
+397074	We have better things to do, let's go.
+397075	You get your hands off her!
+397076	Just-just... just leave me alone!
+397077	Oh yeah, I went there!
+397078	I told you guys, some of these locals are nuts...
+397079	I- I'm sorry, what was that?
+397080	Please, I'm on vacation, just... please don't.
+397081	You are making a big mistake here.
+397082	Ok, I'm, - I'm gonna be... I'm gonna be leaving, okay?
+397083	I love calling the cops, and don't think I won't do it!
+397084	Oh gosh, do you need help?
+397085	Jesus, what happened, are they okay?
+397086	No, you know what? Eff-you! Yeah, yeah, yeah, I said it!
+397087	Hm, yeah!
+397088	What a b-word.
+397089	I.. I have an excursion I'm late for, I-I-I gotta go
+397090	I'm just trying to enjoy my vacation, if you don't mind...
+397091	Is everybody here on drugs or something, what are you doing?
+397092	Oh wow, I mean, hello!
+397093	Yes, yes! Anything-  anything you want!
+397094	Um, hello? Did you hear me?
+397095	Uhh... must've been a mistake. Right?
+397096	Yeah, go on, get out of here!
+397097	Hey- hey, no need for that! Let- Let's just be chill, huh?
+397098	Uhh sorry, can I help with you something?
+397099	You know what? Fine, no it's fine, I have to go
+397100	Look, I-I-I don't want any part of this, okay?
+397101	No, I am not gonna let you treat people like this!
+397102	Ok, fine. I'll be the bigger person here, I'm done
+397103	Quit messing with him! Come on, let's go.
+397104	How you doing sir!
+397105	That was self-defense!
+397106	What? “No comprende”? Whatever, fine, I'm done.
+397107	Please, I have asthma, I can't, please stop!
+397108	Can you move? Uhh, please?
+397109	Now you've crossed a line!
+397110	Well, the sights aren't gonna see themselves, should we head out?
+397111	Seriously, don't mess with us.
+397112	Okay, that's it, screw you, I'm leaving!
+397113	I'm serious, get down!
+397114	Go on, just leave us alone!
+397115	Please just leave me alone, I didn't do anything wrong!
+397116	Hey, hey, hey! Stop that!
+397117	Oh not you again! Just- Just Leave me alone!
+397118	Jesus Christ! Don't do this, please!
+397119	Was that directed at me?
+397120	You know what? I'm gunna be  the bigger person and walking away!
+397121	If you think you can deal with that, then go for it!
+397122	Hey! They're stealing my car! Uhh, stop!
+397123	Ooh, yeah, okay, you got me.
+397124	No, no, God, no!
+397125	Oh wow! I got you! Alright, can we call this thing, now? Huh?
+397126	Oh God, please don't! Please!
+397127	Okay lady, time to calm down.
+397128	I don't know the laws here, but I will hit you if I have to!
+397129	I don't think you're supposed to be up there!
+397130	Okay, this vacay just got interestin
+397131	Are you high? Get off of me!
+397132	So sorry, what was that?
+397133	Oh Come on, man.
+397134	Excuse me, this is a private conversation.
+397135	Hey, man, let- let - let's just not, okay?
+397136	Um,  I- I- I must have misheard you, what-what did you just say?
+397137	Yeah? Is there a problem here?
+397138	I don't want to shoot you, but I will!
+397139	Okay, eff that, I'm calling the police!
+397140	What are you doing, stop it!
+397141	Umm, sorry but you're not part of this conversation.
+397142	Can you just eff off?
+397143	Whatever, I don't need this...
+397144	I was provoked!
+397145	Did you hear that? What was that?
+397146	You are ruining our vacation and I am not going to stand for it!
+397147	Woo! Eff yeah!
+397148	Ugh, everyone in this state is just the worst!
+397149	Hey, you can't touch me!
+397150	Well... eff-you!
+397151	I got  places to be, come on!
+397152	Are you serious? Ah come on. This is a rental!
+# --- nhom 0x84640a5543a56a03 ---
+397153	Warehouse
+397154	Deliver the van to the ~o~warehouse~s~
+397155	You abandoned the job.
+397156	The Cellerica guard was spooked.
+# --- nhom 0x54b4f8b755fbcebb ---
+397157	Crazy out here.
+397158	Do something, please! Do something. So I can knock your head off.
+397159	Bruh is you stupid?
+397160	Dummy.
+397161	Ah! Oh, you fucked up!
+397162	You a ho gang, on God!
+397163	Shit, it ain't 'bout nothing, Iet's do this.
+397164	Where is that dude? Always gettin' into somethin'...
+397165	Oh she wasn't done!
+397166	What that pole gonna do for you?
+397167	Fuck is wrong with people these days?
+397168	Get off my dick, homie.
+397169	Ay you might have to just do it to 'em.
+397170	Need to hurry up.
+397171	Lockdown time!
+397172	You believe this shit?
+397173	Was that? Nah, I'm trippin'.
+397174	I'm telling you, keep him quiet.
+397175	Damn, that was intense.
+397176	Yeah! Now what you gonna do?
+397177	I will end you homie, real talk.
+397178	You got it now?
+397179	Ay, I need some guns over here!
+397180	Tear 'em up!
+397181	This ain't laser tag, motherfucker, come out!
+397182	Yo, you got it!
+397183	Tell 'em, twin.
+397184	Somebody get this fool, for real.
+397185	Walk away, for real.
+397186	I got it, gang.
+397187	I ain't finna say it again.
+397188	Best move along before shit get real ugly.
+397189	Try them jokes somewhere else.
+397190	You wanna listen now?
+397191	~sl:1.02~Oh, you funny then? A'ight, you get to leave, homie.
+397192	Yo, you always look like that or did somethin' go wrong?
+397193	Let's go get them!
+397194	Why don't you look around, you see where you at right?
+397195	We got somebody breaking in!
+397196	Fuck these people.
+397197	I'm done, bruh.
+397198	Dumb motherfuckers just walkin' up...
+397199	Yo we got a problem here.
+397200	Damn she fast as hell.
+397201	Ay chill, homie.
+397202	Yo, we don't know you, bruh...
+397203	He stealing something!
+397204	You 'bout to get deaded, gang, ain't gonna lie.
+397205	Ay. You hear me? You gotta go.
+397206	You a ho! That's why you quiet now.
+397207	Come on, bruh, run!
+397208	Get the fuck on now!
+397209	Yo need some guns, someone got in!
+397210	Oh shit we got a body.
+397211	Watch out! Watch the fuck out!
+397212	Yeah okay, lame ass.
+397213	Carry on now, before it get bad for you.
+397214	Say the word, what up?
+397215	What's up with you!
+397216	You 'bout to have a terrible fucking day, dog.
+397217	I'mma fuck you up this time.
+397218	I'm taking all fades, what's up, all y'all, I'm knocking shit out.
+397219	You tryin' to get smoked?
+397220	I ain't trippin off you, fuck off.
+397221	Yo! Hey! Stop! Stop, bruh!
+397222	Yeah okay... All that woofing, like I thought.
+397223	Hey, think I can drop some bars if we hit the studio later? I been practicing.
+397224	Hoe-ass bitch...
+397225	Oh let's get it in!
+397226	Fuck is they problem?
+397227	I'mma let you leave, slim.
+397228	Yeah okay. Take your goofy ass on somewhere.
+397229	Don't say nothing.
+397230	Yeah... don't fuck with the dog!
+397231	Fuck this, I'm done with your ho ass.
+397232	Oh fuck, the dog's down!
+397233	Uh huh, let 'em know.
+397234	Oh you want a problem don't you?
+397235	Come on, pop out.
+397236	Bruh! What happening?
+397237	Fuck that, finish what you started, bruh.
+397238	Go, motherfucker, move!
+397239	Fuck off outta here.
+397240	Ay, go on now, move.
+397241	Fuck I lost one.
+397242	Y'all wild yo, fuck outta here.
+397243	Fuck you doing? Don't touch my shit!
+397244	Damn, man, they gone.
+397245	Here we go, shit's getting real!
+397246	We need that trophy this year.
+397247	This ho 'bout to get slid, dead homies.
+397248	Hurry the hell up.
+397249	I can't find 'em. They gone.
+397250	Ay hold up right there!
+397251	You crazy or something? What you doin' here again?
+397252	Stay far the fuck away.
+397253	My guy, you thinking straight coming over here? Fuck wrong with you?
+397254	What up? You smellin' shit?
+397255	Nah bring that shit over here.
+397256	You need to settle down, homie.
+397257	Ay bruh.
+397258	Okay! Damn.
+397259	You ain't got the hands to fuck with us. Damn sure ain't got the gun play neither.
+397260	Yo what you think you doin'? I see you, bruh.
+397261	This cool, but we gotta make some money...
+397262	I need some of y'all over here!
+397263	Yeah hand that shit over.
+397264	Ay, you best be somewhere else, get your little ass outta here.
+397265	They out here, find 'em!
+397266	Yeah gang, I'm talkin' to yo' ho ass!
+397267	Ain't 'bout to be no more talking, just shit breaking.
+397268	Oh nah! I'm done with this!
+397269	You got it, big dog, you win.
+397270	Get on they ass! Don't let 'em get the ride!
+397271	Yo we got somebody comin', they holdin'.
+397272	What? Get the fuck out!
+397273	Aw shit, somebody in here!
+397274	Get out my face yo.
+397275	Oh it's you! I was 'bout to back out on ya bitch ass, what's good, homie?
+397276	I got you this time!
+397277	You really think you him, huh, homie?
+397278	Fuck this, man.
+397279	Slim, you might wanna get far away while you still can.
+397280	Nah, fuck you, fuck this.
+397281	We ain't lettin' they ass run.
+397282	Nah, you ain't done, keep going.
+397283	A'ight, I gotta do this?
+397284	Let's peace out.
+397285	Ay, don't try nothin' here, bruh.
+397286	Next time it's gonna go a different way.
+397287	Yeah, I'm talkin' to you.
+397288	Why you here, gang?
+397289	Finish this shit!
+397290	Fuckin' chump!
+397291	Don't let that motherfucker run!
+397292	Hoe, shut up!
+397293	Help me get 'em.
+397294	Shit, who let y'all in?
+397295	There them hoes go now.
+397296	Thought you was letting that shit slide?
+397297	Yo that's them, that's them, that's them.
+397298	Homie is dumb as hell.
+397299	Jump on out then.
+397300	Man, hop off!
+397301	Nah, I'm done with all this.
+397302	Whatever, bruh, shut your ass up and go.
+397303	Hoe ass done lost they damn mind.
+397304	Ay, you listenin' to us? Fuck's wrong with you?
+397305	Yo, what you tryin' to do?
+397306	Let's find 'em.
+397307	Fuck 'em up.
+397308	Yo, look at this!
+397309	They takin the whip!
+397310	Ay! Come here!
+397311	You best get from round here, real shit.
+397312	Fuck out my face, homie.
+397313	That shit supposed to scare me?
+397314	Damn, bruh, she lost it.
+397315	Last chance, homie, ain't no more talkin'.
+397316	We ain't talkin' to you, bruh.
+397317	I hit one, get the other.
+397318	Come on, bruh, you pump faking now.
+397319	Bruh, you really fucking with me right now?
+397320	C'mon watch out yo.
+397321	Man, shit ain't 'bout nothin'.
+397322	Fuck them peoples man.
+397323	Shi... you wanna take it there?
+397324	You really wanna play with me?
+397325	Ay, get over here, look at this shit!
+397326	Nah, you in the wrong spot!
+397327	Ay, see this one?
+397328	I ain't tell you talk, ho!
+397329	Trippin'...
+397330	You a lame, step off.
+397331	A'ight go on now!
+397332	Girl, if you don't shut yo' stanky ass up.
+397333	He soft, look at him.
+397334	You ain't gonna do a damn thing, lil ho!
+397335	You know where the fuck you at? You finna get dogged the fuck out now.
+397336	Ay someone broke in here!
+397337	Come on, gang, cool out!
+397338	The fuck she up to?
+397339	I'm tryin' to give you an out, better smarten up.
+397340	Best keep her quiet if you know what's good for you.
+397341	Carry on up outta here, we ain't playin'.
+397342	Why we gotta do this shit?
+397343	You crazy motherfucker, get off!
+397344	Y'all lookin' lost as fuck. Turn your stupid asses around.
+397345	Oh fuck! Where the shooter at?
+397346	Your ho ass is dead next time!

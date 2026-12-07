@@ -1,0 +1,257 @@
+# GTA6 VIET HOA | phan final_p0660 | 253 dong | id 411503-411755
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 253 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0660_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+411503	A reminder – if you wish to sell, discretion is key. Without the proper documentation, your goddess must remain under the artistique radar. That means IF the piece is authentic and IF the correct strings are pulled, you may find yourselves looking at a six-figure deal. A considerable windfall for yourselves, I'm sure. I'll call as soon as I can.
+411504	~BLIP_PHONE_OS_LOCK|COLOR_TEXT_LIGHT_EMPHASIS_HIGH~Unavailable
+411505	Shared a photo
+411506	Press ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~ to attract fish then press ~INPUT_ATTACK|PromptId=CTX_HOOK~ when you feel a bite
+411507	I think we're gonna pass.
+411508	Atlantic Ave - L
+411509	Funny, I'll catch you in a bit.
+411510	@Wilburluvsboobs
+411511	Cigar Import
+411512	American Goldfinch
+411513	Can't sell bonus vehicles
+411514	@KitCenner299
+411515	LOS SANTOS PANIC~n~~n~LOB DUNKS~n~~n~MARQUISE BERNARD
+411516	Partner Progress
+411517	@PhilsAmmunation
+411518	Orson Keele
+411519	Hold ~INPUT_AIM|PromptId=CTX_AIM,Gutter,PromptStyle=2~ to grip the rod
+411520	@Roooooooth_69
+411521	think shes driving over to ur dads bro
+411522	Baddest girl in VC
+411523	All Tony Maloney wanted was a quiet life of solitude on his farm... but all of that changed when an alien spaceship abducted him from bed for a randomized, routine inspection.~n~~n~But was this examination actually random? Or did the beautiful alien in charge of probing Tony have more sensual motives? While Tony tries to go back to daily normalcy, he can't help but wonder if the spark of passion between the two species was written in the stars.~n~~n~Do you believe in love at first probe?
+411524	The Best Burgers
+411525	@RealRyn38
+411526	Finish Jason and Lucia's story to unlock 100% Completion.
+411527	Sold the stuff. Can head to you or I can meet you at the Y later.
+411528	Getting used to this?
+411529	Resort
+411530	~d~Get down from there, or else!~d~
+411531	Balsero Overpass West
+411532	By Kira O'Conner~n~~n~Kelly County police has said it's closing the book on a missing person mystery that began in the 1980s. With multiple disappearances in the Port Gellhorn area, the first of the so-called 'vanishing visitors' was Susanne Keeble in 1982; then came Donald Miller in 1982; and Patrick Murray in 1984. And these are just the ones we know about.~n~~n~While local police spent years investigating, with some officers putting in serious overtime asking around local bars and strip joints, it was to no avail.~n~~n~Officer Gil Peyton said that as Kelly County police would no longer be dedicating resources to the investigation, anyone with information should contact the Kelly County Missing Persons Tipline.
+411533	Custom '74 Bravado Youga belonging to a psychic in Grayson. Found parked outside her home.
+411534	Graffiti Bridge
+411535	@buffdaddy56
+411536	Think you might want this gator.
+411537	Rock Sea Bass
+411538	Parking Lot
+411539	Smart move. Gonna try match
+411540	NUMPAD 9
+411541	A bronze legacy card featuring Serena, one of the dancers at NINE1NINE.
+411542	You have time while you wait for Raul to call. Check the ~b~map~b~ in the Pause menu ~INPUT_FRONTEND_PAUSE~ for any tasks to do.
+411543	[shutter closes]
+411544	[synchronized humming]
+411545	Deserted Home
+411546	Lookout Ln
+411547	Maibatsu Caddy resembling a lowrider, with a custom finish and swangaz. Found outside a home in Dwindle Wood.
+411548	Target Deck: Boar Meat and Bear Meat
+411549	Complete ~b~Gone Fishing~b~ to unlock.
+411550	NINE1NINE~n~~n~LAVINIA
+411551	yeah. came back to get the last of my stuff and all hell broke loose. they asked me a bunch of questions but I played dumb. was just like being at work lol
+411552	Adolescent American Crocodile
+411553	I need your help!
+411554	@BigRocco2026
+411555	Grassrivers Center
+411556	Back. Burning that midnight oil? Don't forget to sleep. Goodnight.
+411557	Maybe it's the weed, but I'm starting to get paranoid. You two not cutting me out are you??
+411558	Sit tight, I got you
+411559	@DiveDenny
+411560	If you purchased any older version of the following items, please dispose of/destroy immediately! We unfortunately can't offer refunds, but we can wholeheartedly apologize on behalf of the whole FOILED community for an honest mistake: it's since been established that earlier versions of these items BOOSTED government psionic brain scanning, rather than blocking it. This has been corrected as of the current batch.
+411561	Scanned
+411562	Clear & Save Collectible
+411563	mi
+411564	Dont forget I can send somebody out to yall for a pickup if yall want. Just hml
+411565	12.2.7. Behaviour & conduct - Noise~n~~n~50 DECIBEL LIMIT~n~between 0900-1800 on weekdays - INCLUDING off-site MOTORBIKES DWAYNE!!!
+411566	A short, intense race that will test your cornering skills.
+411567	Drop ~1~
+411568	@BladeFace00
+411569	A few men were handling an exotic bird at the back of this liquor store.
+411570	A bronze legacy card featuring Chibuike Bello, a basketball player for the Los Santos Panic.
+411571	Get All Gold Medals at Rodgers Ranch
+411572	[drinks pouring]
+411573	Westbrook Dr
+411574	THE LEGENDS OF RATFACE~n~~n~STAKS~n~~n~TODD LANG
+411575	Poolside bar at the Hotel Sapphire serving beer, cocktails, and other drinks.
+411576	5th Floor
+411577	Celebrating face with party hat
+411578	Smart Wheel
+411579	You've discovered a 1010 artist mark. Take a photo of the nearby mural and send it to him.
+411580	Buy a Fishing Lure
+411581	JOH~n~~n~VANESSA
+411582	Lucia, you gotta know that violence is not good for the AudaCity brand. You know how many people are getting kidnapped and tortured for crypto scams? We're not doing crypto torture videos here, alright? On the bright side the video is getting a ton of views. So, I guess, good job, but do better next time!
+411583	Pull down ~INPUTGROUP_MOVE~ to glide and push it up to dive.
+411584	Utility Vehicles
+411585	Donnie pissed on the bar last night again. Talk to him or I'm gonna bar his ass.
+411586	Good catch. Wish Donnie was here to see it too bro
+411587	MANATEES~n~VICE CITY~n~TUSI TAUFUA~n~~n~VICE CITY MANATEES~n~TCK | 790~n~INT | 37~n~SCK | 20~n~TD | 6~n~POSITION: S~n~NUMBER: 34~n~OFFICIAL PARTNERS OF AFF | PRIMO
+411588	Watering Hole Coffee
+411589	Bicep Curl
+411590	Sunken Yacht
+411591	@PervGuy899
+411592	Practice on the Safe
+411593	Yikes bro. Of course those swampassed fucks found it first. Be careful. I'm still trying to get the signal for the others. I'll let you know.
+411594	Tidal Ave
+411595	~b~Unowned weapons~b~ you pick up will be lost if dropped. They will also be lost if you're arrested or die.
+411596	Park within the space ~BLIP_STYLE_PARKING_SPOT~ and exit the vehicle to temporarily store it.
+411597	Blueprints and outfits ~BLIP_EMOJI_THUMBS_UP~
+411598	LOS SANTOS CORKERS~n~~n~VICTOR MARAVILLA
+411599	@LanceABunch437
+411600	PATRICK MURRAY~n~25 YEARS OLD~n~Description: Sex: Male, Height: 6'0", Hair Color: Brown~n~Eye Color: Brown, Weight: 178 lbs, Missing Since: March,~n~DOB: 06/13/1959
+411601	The snapping turtle is an ambush predator that lurks in the wetlands. Famous for its fast, bone-crushing bite, hunters should use restraint or risk destroying the carcass.
+411602	SHOOT ON SIGHT
+411603	One-off hunting shotgun with a bespoke design, discovered in a car buried by a mudslide in Bonanza.
+411604	Airport blueprints on my desk.
+411605	Rulo Bakery
+411606	Gonna hit this store.
+411607	Fishing Equipment
+411608	Downloading
+411609	Hey, where you go?
+411610	Discovered
+411611	Beauty salon known for its trendy braids and curls.
+411612	Buckingham Jubilee
+411613	Relax. I got you.
+411614	@Alvin_or_what
+411615	Nothing, you?
+411616	Boxing match to reveal how many times an old person can be punched
+411617	Manifest Canyon Trail West
+411618	Moe
+411619	Impounded
+411620	The anhinga is a large, slim water bird with a long, dagger-like beak. A talented swimmer, it is most commonly seen in wetlands.
+411621	ONE FREE PAIR~n~CLEAN UNDERWEAR
+411622	Pretty much everything.
+411623	Reynolds Kit Car
+411624	Taqueria serving classic Mexican meals and drinks.
+411625	@AintieeHarley
+411626	@ClarkBraden900
+411627	Dropped you off something.
+411628	Wear Style (~1~/~2~)
+411629	Don't fuck with Manty bro!
+411630	Industrial Vehicle
+411631	You can't recover your vehicle while swimming.
+411632	Lab Destroyed
+411633	Vice Regal Hotel
+411634	Get back on the ~o~motorcycle~s~
+411635	Bam1 Condominiums
+411636	El Joven Blvd
+411637	Empowered Electronics
+411638	Modified assault rifle taken from Raul's personal armory aboard his yacht, La Mano De La Suerte.
+411639	Meet at my spot in Stockyard. Behind Vice Vinyl. Ring the buzzer at the gate in the parking lot.
+411640	By Rowena Blackmore~n~~n~Megamundo's new studios in Vice City are just the first move in an ambitious expansion plan, which includes heavy investment in artificial intelligence.~n~~n~Petra Navarro, COO of the network and daughter of its founder, César Navarro, confirmed that Megamundo plans to use cutting-edge technology to release 100 new telenovelas every year.~n~~n~"AI is always being criticized for creating movies where the acting is unnatural – you know, everyone's smiling or crying way too much – and the scenes feel like they've been chopped together so the plots don't really make sense. But we realized that this was perfect for making telenovelas," said Navarro.~n~~n~Rumors of Megamundo's plan first emerged after a spat on social media between telenovela stars Florencio Pacheco and Andrés de León. Amid thousands of posts insulting each other, they bragged about who was going to be paid the most to use their likenesses.~n~~n~De León claimed he could sell the rights to his body for millions of dollars so his face, chest hair, and abs "could live on our screens forever". Pacheco responded that De León clearly believed in reincarnation as his six-pack died many years ago, along with his sex appeal.
+411641	Yard Wrestling Ring
+411642	Donnie's Trailer
+411643	THE LEGENDS OF RATFACE~n~~n~STAKS~n~~n~SWALLOW
+411644	Hole 17 - Main Street
+411645	Seeing an opportunity to gain Nate's trust, Lucia backs him up on a scheme to sell Synthol on Ocean Beach. Nate says he'll put in a good word with Kordell.
+411646	Waning Sands Hangar
+411647	Follow me
+411648	Bluegill
+411649	@PaulHeave674
+411650	Spotted Moray Eel
+411651	Hey, it's Larry Fry, inventor of the Finbuster!! Thanks for saving my ass that time. Now listen, this is crazy, but I got a buddy who works for this defense contractor. They specialize in amphibious operations and guess what? THEY BOUGHT THE FINBUSTER. BIG MONEY CONTRACT. We're locked onto Uncle Sam's teat now, and you deserve a cut!!
+411652	Vapid Caracara 4x4
+411653	Covgari
+411654	A recording studio run by San4San. Cash, cars, drugs, and jewelry can be found on site.
+411655	Southpoint Airfield
+411656	Custom Del Perro Erode with a sparkling blue paint job. Found in the back of a store in Port Gellhorn.
+411657	Visit Barnacle Beauties to change your hairstyle or tidy up your beard.
+411658	You gained a wanted level.
+411659	Work Security for Andrés
+411660	Find adventure books at the book swaps.
+411661	Mission Blip: Zach
+411662	Alright good luck. Keep me posted.
+411663	Visible
+411664	Buy a medium freshwater fishing lure that Cal said you'd need to catch a channel catfish.
+411665	Waxman Island Lockup
+411666	This is an automatic text from the Kelly County Missing Persons tip line. Attached is a photograph. Please call us if you have any information as to any missing person's whereabouts.
+411667	Recognizable by its iridescent tail, the Indian peacock can occasionally be spotted running feral in urban areas. Beautiful but loud.
+411668	Your vehicle won't be stored if it's left outside the parking space ~BLIP_STYLE_PARKING_SPOT~
+411669	[brakes squeal]
+411670	A silver legacy card featuring Terrance Ericks, a basketball player for the Los Santos Panic.
+411671	Fleeca - Ocean Beach
+411672	Immediately recognizable by its signature bill, the North Atlantic swordfish is a large, predatory fish found in waters all around Leonida, favoring the deep ocean.
+411673	@Tommaso___Rossie
+411674	Saved ~BLIP_EMOJI_TEMPERAMENT_VERY_POSITIVE~
+411675	EJ's Sanchez
+411676	CORRECTIONAL GIFT
+411677	An uncommon, golden-furred variant of the American red fox, found in northern forested areas. A gentle kill will preserve the quality of the carcass.
+411678	CROWEX
+411679	Stiars up to main dnaceloor. Come find me bro me thirstY!
+411680	Destination
+411681	NOLAN CROCKETT~n~Retired Navy ORCA / Podcast legend / Five-time Coyote Cross Country Triathlon Record Breaker / Sprunk Fuel 'Adrenaline Sprunkie' Ambassador / Two-time divorcee / Part-time dad / Professional fitness influencer / Public speaker / Gains philosopher~n~~n~PASSIONS~n~Getting DENSE / Growing DENSER / Achieving SUPERDENSITY / Inspiring DENSITY in others.
+411682	The orientation of the wheels.
+411683	[beeping]
+411684	US-628
+411685	Pstars bar... l0kko 4 the ubrllas! ~BLIP_EMOJI_SNOWFLAKE~~BLIP_EMOJI_BLACK_HEART~
+411686	XTRX
+411687	Recover Drop
+411688	Safe Word
+411689	Owning a weapon allows both Jason and Lucia to modify their own version, but they don't share mods or ammo.
+411690	I'm just saying you don't want to miss this. Everything on the table. Gonna be vulnerable af bro. Full exposure. Like emotionally.
+411691	Yo I'm in Grassrivers tracking a package for Donnie.
+411692	Accuracy
+411693	Go back to the ~o~warehouse~s~
+411694	No wayyyyyyyy
+411695	Cipher Mall
+411696	Got left out there too long. Shit
+411697	~1~ You busy?
+411698	SO
+411699	Amphibian
+411700	U done good so far man. Need to pause them wrecks til I find summore. Gonna look out for buyers on the haul we got so far.
+411701	@rainbowking99
+411702	Call ~1~
+411703	Karim, Jason, Lucia
+411704	[moo]
+411705	Hope it's worth your time.
+411706	~1~lbs
+411707	Kervens' Home Supply
+411708	Let me know next time I'll scoop you up.
+411709	[elevator dings, door opens]
+411710	~BLIP_STYLE_PICKER_MISSION_STORY_OPTIONAL~ Lobby
+411711	Chicken burrito.
+411712	Outdoor bar at The Fitz-Gerald serving beer, cocktails, and other drinks.
+411713	How Do I Look?
+411714	Ayyyy I lost 'em. You wanna meet up?
+411715	Sammy's Groceries
+411716	Collect some of Jason's belongings before the two of you skip town.
+411717	Exit VIP
+411718	Coat Rack
+411719	@sillybilly
+411720	~1~ Stow ~2~
+411721	A bronze legacy card featuring Laki Maivia, a football player for the Los Santos Pounders.
+411722	STAKS~n~~n~BILL NORTON (1B)~n~VICE CITY FLAMINGOS
+411723	A55 - Downtown to Balsero
+411724	ShoreFront - Rockridge
+411725	Hanging out at the Zoo on Waxman Island.
+411726	La Perle
+411727	Lucia's clothes may be lost if not held onto or kept in your trunk ~BLIP_STYLE_PERSONAL_VEHICLE~
+411728	Lexy
+411729	Eager Beaver
+411730	Hey I thought we were doing this thing together?
+411731	DUNKS EXCLUSIVE~n~ISSUE 100~n~LOS SANTOS PANIC~n~QUINTON ALLEN~n~THE CANADIAN SUPERSTAR~n~~n~LOB DUNKS~n~~n~LOS SANTOS WIN TITLE AGAIN~n~DID SOMEONE SAY RIOT?~n~~n~QUINTON
+411732	Giorgio has given you use of his penthouse ~BLIP_STYLE_SAFEHOUSE~ including his stocked garage and helipad.
+411733	Maintenance Building
+411734	[♪ Million Dollar Baby – Tommy Richman ♪]
+411735	Turkey Vulture
+411736	Jet
+411737	Delights~n~DAISY~n~~n~LIMIT | BUCKME | FLEECA
+411738	Uh, so your Crop Duster is kinda destroyed.
+411739	247 - West Kalaga
+411740	He can't hide forever.
+411741	Michael
+411742	@Janetsnowbunny
+411743	A liquor store in Key Lento with an illegal exotic animal operation hidden in the back. Cash can be found on site.
+411744	My bad. Guess I'll watch my back for angry skunk apes. Good luck with Mr. Mangrove.
+411745	Anti-Social ~BLIP_EMOJI_TEMPERAMENT_SMALL_NEGATIVE~
+411746	A special red card featuring Georgia, one of the dancers at NINE1NINE.
+411747	A rookie card featuring Jacob Schneeman, a football player for the Vice City Manatees.
+411748	Shooting Range Gold Medals
+411749	~BLIP_STYLE_PSI_STAMINA~ Recovering Stamina
+411750	Sure, I'll head over.
+411751	Loan
+411752	Kitty Litter is taking out Tyrone's customers, and he wants all the synthetics labs producing it destroyed.
+411753	Dingus
+411754	Time Spent with a 6-Star Wanted Level
+411755	@KikiHaha

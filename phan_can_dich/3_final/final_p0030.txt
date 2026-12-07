@@ -1,0 +1,302 @@
+# GTA6 VIET HOA | phan final_p0030 | 293 dong | id 213614-213907
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 293 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0030_ban_dich.tsv
+# --- nhom 0x22fa80d10cb1a6ff ---
+213614	Dude, please go. I gave you everything and I'm about to puke. And I had a fish sandwich for lunch. Like, for your own safety, please...
+213615	Yeah, I really don't think you need that...
+213616	Dude, you wanna fall and break all your shit? Get down!
+213617	I'm honestly just tryin' to chill. You probably should, too.
+213618	You need to discover CBD, dude!
+213619	You take it, dude!
+213620	We're actually gonna slide, 'cause, like... no...
+213621	Fuckin' forget it, man...
+213622	Same shit, new beat, you know how it is...
+213623	Bro, we're so wrapped, like, please go...
+213624	We both can just go home or something, dude, like you decide...
+213625	Dude, all I got on me is a ten and I need it for gas, so can you just go away?
+213626	Argh, fuck! I don't need this shit, man!
+213627	Oh, uh... you good?
+213628	Yo, security! Can you come help me?
+213629	You fuckin' suck!
+213630	Dude, leave her alone!
+213631	Dude, wait! Just tell me what you want! In English or Espanol, like, either is fine! Please!
+213632	Would you just fuck off, please?
+213633	Here, here, man...
+213634	Nah, you can't be in here...
+213635	What's going down over here?
+213636	~sl:0:1.54~'Ey yo, you know you can come out, like...~sl:0.46:1.15~I'm not mad or anything.~sl:0.67:0.76~Where are you?
+213637	Whoa, whoa, whoa... I was just stretching. I wasn't gonna do nothing...
+213638	Cool, that it?
+213639	Shit, okay, chill... just please don't kill me...
+213640	Not again, dude...
+213641	Mm, I'll be with y'all in spirit...
+213642	~sl:0:1.48~This all could've been different, dude.~sl:0.24~Now the cops are gonna come fuck all your shit up.
+213643	Holy fuckin' shit, man...
+213644	Jesus... where's my fucking raise, dude?
+213645	Whew... you okay?
+213646	Oh my god, we got a fuckin' dipshit over here...
+213647	Oh, I am getting the fuck outta here...
+213648	Maybe also just don't come back...
+213649	That's cool. I'll still suck on them toes real good. Call me.
+213650	You could, like, invest in yourself and not get into bullshit like this next time...
+213651	Dude, please! You're not tired? I'm exhausted! And so fuckin' dizzy, so please stop!
+213652	Yo, can you come help us get this freak to go away? It's getting weird...
+213653	Dude, like, one hundred percent, I'm the No-Cap Captain, like... you gotta get outta there or else...
+213654	This bitch got problems...
+213655	Baby, did it hurt when you fell from Heaven? 'Cause I got the ointment you need...
+213656	Yeah, there's so many better places to rob around here, man! Give this area a chance!
+213657	Can we, like, get by?
+213658	Leave us alone, dude!
+213659	Fuckin' dick...
+213660	Yo, there's a fucking robbery happening here right now, right fucking now dude, please come!
+213661	A'ight, well stay cool out here... 'cause it's hot, you know...
+213662	Man, never mind. I gotta keep my soul pure. Ain't worth it...
+213663	I mean it! For real! I'll pull this trigger so fuckin' hard!
+213664	We're just gonna go... yeah...
+213665	No time for that today...
+213666	Please... fuck... just chill, man!
+213667	Please, just leave me alone! I'm literally just minding my business, dude!
+213668	So... you single?
+213669	Dude, we have a safe in the back. I mean, you have a safe in the back! Go take it!
+213670	Dude, you're clearly having a bad day so just have it...
+213671	Yo, you can't be in there!
+213672	Um... you need something with us?
+213673	You gotta go dude, like, pronto!
+213674	~sl:0:1.62~Yo, holy shit! Um...~sl:0:3.6~I-I'm fucking sorry, dude, you just made my dick really hard and um...~sl:0.28:3.15~Agh! Ugh, this is making it worse.~sl:0:1.15~I'm not in control!~sl:0.33~I'm sorry! Please!
+213675	So, the cops are coming. I guess you can just hang out and chill... and I'mma go chill somewhere else...
+213676	Shit, I think I gotta bounce...
+213677	Yo, yo, yo, he strapped!
+213678	Yo, you really need to go, like... you're not the vibe...
+213679	No fuckin' way, man... are you tryin' to get with me? 'Cause I'm already taken and shit, no offense...
+213680	Yeah, let me clock the fuck out...
+213681	Nah, we need to fuckin' bounce.
+213682	Oh fuck, okay! Okay, okay, shit!
+213683	Shit... the fuck you got into, my G?
+213684	Yo, don't do that.
+213685	Mm, I gotta get to work though...
+213686	Uh... you know there's a camera in here, right?
+213687	Whatever, man. This is so fucking dumb...
+213688	Uh... is this like a not funny game or something?
+213689	You can hire your own hitman if you wanna die! I know a guy actually. Just get the fuck out of the way!
+213690	Seriously? Shit, I can't believe this is my day today...
+213691	What the actual fuck, bro...
+213692	Shit, baby, model that shit for me then. Do a slow turn, let me see it all...
+213693	That was fuckin' weird...
+213694	Will you drive?
+213695	I'll call the cops, dude, I don't care. I'm innocent!
+213696	A'ight. Well I'll be here if you change your mind.
+213697	Yeah, dude, enough. We're super busy today...
+213698	Fuck this, dude, I'm out!
+213699	Dude, maybe chill...
+213700	Oh, can you move?
+# --- nhom 0xfc761d9d22525ad1 ---
+213701	Press ~INPUT_SCRIPT_RT~ or ~INPUT_SCRIPT_LT~ again to breathe out
+213702	Hold ~INPUT_SCRIPT_LT~ and ~INPUT_SCRIPT_RT~ to breathe in deeply
+213703	Use ~INPUTGROUP_LOOK~ to center your attention
+213704	Breathe
+213705	Release ~INPUT_SCRIPT_LT~ and ~INPUT_SCRIPT_RT~ to breathe out
+213706	Press ~INPUT_SCRIPT_RT~ or ~INPUT_SCRIPT_LT~ to let go of the thought
+213707	Center
+213708	Use ~INPUTGROUP_MOVE~ and ~INPUTGROUP_LOOK~ to center your attention
+213709	Press ~INPUT_SCRIPT_RT~ or ~INPUT_SCRIPT_LT~ to breathe in deeply
+213710	Use ~INPUT_SCRIPT_LT~ and ~INPUT_SCRIPT_RT~ to let go of the thought
+# --- nhom 0x760ee13d2bacdd48 ---
+213711	Motherfucker, you hit the wrong one!
+213712	Seen worse...
+213713	Fuckin' alarm, need to get this dang thing fixed...
+213714	That's everything, look for yourself!
+213715	Damn it, watch out!
+213716	Welp, I'm here if you change your mind...
+213717	Hello? Come on out, I won't hurt ya...
+213718	What kinda burglar are you? Get going...
+213719	Jeez, would you watch it?
+213720	Whoa, you're going the wrong way, pal...
+213721	Listen here, you better mind your fucking manners!
+213722	Hey get off me!
+213723	You take 'em!
+213724	Cops are on the way to deal with your ass!
+213725	Cut it out, last chance!
+213726	Fuck this, what do you want?
+213727	Umm, hi.
+213728	Don't push it!
+213729	No rush...
+213730	Got your mug right on camera!
+213731	Why in the hell would you do that?
+213732	Ahh to hell with this...
+213733	Enough, fucker!
+213734	Hey, this area is for staff only...
+213735	Apologies...
+213736	You can't hear? Would you take that shit outta my store?
+213737	Yeah so... you're gonna need money. That's how this works.
+213738	Ahh, not this shit again...
+213739	Please, come on, why the hell you doin' this?
+213740	Been a slow day, sorry no money...
+213741	Please, let me be!
+213742	Please, I can't run no more...
+213743	Hey, can you get out from over there, please?
+213744	Okay, so you got an issue huh?
+213745	Hold that thought for me...
+213746	Grow up, would ya!
+213747	I may look like shit but I ain't putting up with this!
+213748	Okay, if you don't put the weapon away I'm calling the police...
+213749	Aw Jesus...
+213750	Okay that's it! You don't wanna leave, I'm picking up the phone and dialing the cops!
+213751	Alright, stop it!
+213752	One sec, be right there...
+213753	You tryin' to start start something here?
+213754	Come on now, what you doing here?
+213755	What th-? What's your problem?
+213756	Fine, I'm opening it!
+213757	Pff, this job ain't worth it...
+213758	I'm moving as fast as I can!
+213759	Need something else?
+213760	C'mon, what you doing?
+213761	Please, let me live, please!
+213762	Oh Lord Jesus...
+213763	I'm serious, you can't be there.
+213764	Put that motherfucker away!
+213765	Police? Yes please come quick, I got a trespasser here...
+213766	Don't hide now!
+213767	Fucking asshole...
+# --- nhom 0x28d7caefe5a5159c ---
+213768	Listen to the interrogation
+213769	Search the ~o~alley~s~ for the bodybuilders' car
+213770	Enter the ~o~apartment~s~
+213771	The drone was destroyed.
+213772	Search the roof for the bodybuilders
+213773	~o~Place~s~ cameras around the apartment
+213774	Drop Lucia in the ~o~alley~s~
+213775	Escape the ~o~apartment~s~
+213776	Return to the ~o~apartment~s~
+213777	Fly the drone to ~o~The Calique~s~
+213778	Next Camera
+213779	The drone signal was lost.
+213780	You lost the bodybuilders.
+213781	Return to ~o~The Calique~s~
+213782	Reset Zoom
+213783	Zoom Out
+213784	The drone was spotted.
+213785	Zoom In
+213786	Fly to the ~o~van~s~
+213787	Follow ~o~Nate~s~ and ~o~Francisco~s~
+213788	Park the vehicle in the ~o~alley~s~
+213789	You blew Lucia's cover.
+213790	Wait for the bodybuilders
+213791	Previous Camera
+# --- nhom 0x7fbb880ccdaac307 ---
+213793	Look out for Felipe
+213794	Look for Felipe
+213795	Chase after ~o~Felipe~s~
+213796	Spare
+213797	Kill or spare ~o~Felipe~s~
+213798	Jacob's Tavern
+213799	Deal with ~o~Felipe~s~
+213800	Return to ~o~Jacob's Tavern~s~
+213801	Search ~o~Felipe~s~
+# --- nhom 0xb3dd72f28f47f304 ---
+213802	Whatever it is, I can't help...
+213803	Good, I'm glad I was able to educate you...
+213804	I'll do it! I ain't afraid!
+213805	Whoa, uh, I ain't into this...
+213806	~sl:0:3.05~You ain't better than me, just 'cause you dress nicer,~sl:0:3.55~and you look nicer and you smell nicer and you're in better shape~sl:0:1.67~and you got more money.~sl:0~It's what's on the inside that counts, and inside, I'm American!
+213807	Goddamn it, you serious? You think things'll go different this time? Jesus fuckin' Christ...
+213808	You can't handle the heat, huh? Just admit it, just say I'm too goddam hot for ya! I'm too hot!
+213809	How 'bout we all just walk outta here, okay?
+213810	Get the hell outta my face!
+213811	What kinda cracked-out liberal fucking terrorist are you? Is this how you shut people down? Well, I'm still talkin'!
+213812	Last chance, I'm serious!
+213813	Uh, well, anyway...
+213814	You're cruisin' for a bruisin', tell you that now! You wanna fuck around, you're gonna find out!
+213815	Damn, what the hell was that for?
+213816	I ain't interested in anything else you got to say!
+213817	I got zero interest in talkin' to you, 'kay?
+213818	~sl:0:3.55~Fuck! That better not be broken, I swear to God!~sl:0:2.83~That phone is my fuckin' paycheck, asshole!~sl:0:2.4~I'm out here droppin' hot takes left and right~sl:0~and this is gonna mess up all my momentum, fuck!
+213819	You hurt? Don't look too bad, nothin' some duct tape and superglue won't fix!
+213820	Leave him the hell alone!
+213821	Some fancy-ass clothes there brother.
+213822	Oh, uh, hi again...
+213823	That's it, I'm done! I'm fuckin' done!
+213824	~sl:0:1.64~You think that's all it takes?~sl:0:2.41~You think you can sweet talk me and I'll be like,~sl:0:2.83~“oh ain't no problem, have a good one.”~sl:0~Well, you can sweet talk my redneck balls!
+213825	Damn lady, you're fuckin' nuts!
+213826	You know what, I'm callin' it, I'm done with you! Suck my balls!
+213827	You gotta be kiddin' me... hey! We ain't talkin' to you!
+213828	You piece of shit, I legit hope you die!
+213829	Oh Jesus, whoa, okay okay...
+213830	Hold up, you wanna say that one more time?
+213831	You fucked in the head or somethin'?
+213832	What, you want me to take a pic photo of you instead? You can gargle my redneck balls, that'll do numbers!
+213833	Dude, that thing is wrecked! Probably some foreign piece of shit, American made all the way, baby!
+213834	Seriously, again? Come on, stop followin' me!
+213835	Jesus, come on! You tryin' to get hit or somethin'?
+213836	Okay, good, you learned your goddamn lesson
+213837	Oh shit, I ain't ever met a fan in real life before, this is pretty cool!
+213838	Alright, have a good one...
+213839	Alright, I gotta get goin'.
+213840	Oh hell yeah, it's on now! You got this!
+213841	That's it, you know what? This ain't worth it! You're a fuckin' idiot and I just have to accept that and move along with my life.
+213842	Man I'm so sick of dealin' with losers like this...
+213843	You know what, I'm fuckin' over you...
+213844	Oh shit, you're all fucked up.
+213845	Learn to handle your fuckin' liquor.
+213846	Everyone here sees what a Goddamn piece of shit you're bein'. If anyone's filming this shit, tag me, @Redneck_CEO_22!
+213847	Wait, wait, what'd you just say to me?
+213848	Fuck this, it ain't worth it...
+213849	Holy shit... fuck.
+213850	Y'all see this? What a piece of shit...
+213851	Hey, a little help with this piece of shit?
+213852	~sl:0:2.58~Hey! Who the hell do you think you are, huh?~sl:0.41:2.35~I should put you in one of my videos, call it:~sl:0~“entitled asshole thinks they can do whatever he want.”
+213853	Jesus, pay attention, asshole!
+213854	~sl:0:3.54~The only autographs I'll sign are on a pair of double D titties,~sl:0~so unless you can sprout a pair of those, you can just move along.
+213855	~sl:0:3.78~What, you think you can treat me this way? Why? 'Cause I'm a redneck?~sl:0:4.56~'Cause you don't agree with my opinions? 'Cause I tell the goddamn truth?~sl:0.02:2.54~You know what that is? Racism.~sl:0~You're racist against people who tell the truth.
+213856	~sl:0:1.63~Hey, to all my followers,~sl:0:3.59~share this video of this fuckin' shithead all over the place.~sl:0:5.06~Be sure to tag me though, @Redneck_CEO_22.~sl:0~Don't forget that shit.
+213857	Alright that's it, we're outta here...
+213858	We've gotta, uh, go...
+213859	Hey, we're fuckin' filmin' somethin' here, asshole!
+213860	The hell's goin' on over there?
+213861	Are you fuckin' kidding me? That's my ride!
+213862	Now that's a fuckin' gun.
+213863	No, no, no, are you even hearin' me? We got a fuckin' problem, okay?
+213864	Seriously? Come on, no, I can't do this again...
+213865	What the hell, what was that shit?
+213866	You can leave now, okay? I'm not causin' any problems!
+213867	Y'all wanna get the hell outta here?
+213868	Hey shithead, quit followin' me, now!
+213869	No! No! You came to the wrong town today! You came to the wrong town! You came to FuckUpVille! Population: you!
+213870	Babe, that's a car.
+213871	Why are you doin' this, just leave me alone!
+213872	Am I hearin' somethin'?
+213873	What the hell, you followin' me?
+213874	You know, just tryin' to make shit happen.
+213875	Okay, well how 'bout this... I'm done! Yep, walkin' the hell away!
+213876	Yeah, and they're a lost fuckin' cause, so good luck...
+213877	Get outta the car!
+213878	Wait you're not a fan of mine are you? Damn...
+213879	You need to fuckin' go, right now!
+213880	Leave us the hell alone!
+213881	Goddamn it, just leave us alone!
+213882	Hey! You think walkin' away's gonna get me to shut up? Uh-uh, nope, nothing gets me to shut up!
+213883	What you up to?
+213884	Just leave us alone, please!
+213885	Uh, nope, I still got shit on you!
+213886	~sl:0:2.14~My followers are gonna blow this shit up!~sl:0.14:1.92~I only got like thirty right now,~sl:0:2.74~but if those thirty all share it to thirty more people,~sl:0~that's shit loads of people who gonna see you actin' like a dumbass!
+213887	Shit, okay, what the hell you want?
+213888	Ugh, this shit's so dumb...
+213889	Okay, so we done, or...?
+213890	Hell yeah, open-carry-challenge baby! That's what I like to see!
+213891	You see where you are, asshole? Look around! This ain't your town! Everyone here's got your number! They got my back!
+213892	I ain't wastin' one more breath on you...
+213893	That's right, the whole internet's about to know what a piece of shit you are!
+213894	Don't fuckin' push me, you don't know what I'll do!
+213895	Okay, okay... that's enough...
+213896	Yeah, well, the more haters I got, the more I know I'm doin' somethin' right!
+213897	Let's cut the shit, okay?
+213898	You can keep talkin' if you want, but I'm done with you.
+213899	~sl:0:1.95~What, you think I don't know shit?~sl:0.56:4.15~You think just 'cause I'm young and redneck and I ain't got no money,~sl:0:2.63~and I ain't never had my dick sucked by a real girl,~sl:0:1.95~I don't know what the fuck I'm talkin' about?~sl:0.33:2.28~I'm out here tellin' it like it is!~sl:0.03~And if that makes you uncomfortable, fuck you!
+213900	What, are you fuckin triggered or somethin'?
+213901	C'mon, why you doin' this?
+213902	Well, I had my fun, so I'm gonna get goin'...
+213903	Can't you see I'm a little busy?
+213904	C'mon, don't do it, I won't tell anyone 'bout this, I swear, you'll be good!
+213905	Uh, hold on, what?
+213906	Uh, shit, do I know you or somethin'?
+213907	Argh, what the fuck was that?

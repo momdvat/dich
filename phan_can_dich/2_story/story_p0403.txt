@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan story_p0403 | 350 dong | id 130085-130434
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0403_ban_dich.tsv
+# --- nhom 0xbb6176a75ae42ba5 ---
+130085	Are you gonna take it, or what?
+130086	Ew, that was one has that freak in it...
+130087	Wait, wait, wait, it's gonna break!
+130088	Fuck! Off! Fuck off, fuck off, fuck off, fuck off, fuck off, fuck off, fuck off, fuck off!
+130089	Bitch, please. Save it. That shit doesn't work on me...
+130090	Are you insane? Fuck off!
+130091	You know what? I actually have something for you...
+130092	Well, you clearly know what you're doing...
+130093	Ugh, I hate meeting fans IRL...
+# --- nhom 0x08b3921ffbe5708f ---
+130094	You crazier than me, bitch! Fuck it...
+130095	Just gimme the fucking ride!
+130096	Just... give me the fucking vehicle! You are legally obliged!
+130097	Hey! Hey, lady! Miss! Ma'am! Stop! I'm a realtor and this is an emergency!
+130098	I need your car! I need it! I'm late for an open house!
+130099	Out of the fucking truck, let's go!
+130100	Fine, how bout I just take it?
+130101	Right. Who just steals someone's ride?
+130102	Of the bike! Off the bike! I'm late for an open house! Gimme the bike!
+130103	Wait! Sir, stop! Did you not hear me say about the real estate emergency?
+130104	Off the bike, let's go! Now! This is time-fucking-sensitive!
+130105	Sorry, I ain't got time for this!
+130106	Hey, get off him, bro!
+130107	Exactly, no class.
+130108	Hey, girl! Don't fucking do that!
+130109	Stop! I have an open house! This is a very important client!
+130110	Fuck you doing? Stop driving!
+130111	Yeah, let's go pay it forward.
+130112	Ahh! Really, girl? I need this ride!
+130113	Fuck! Sir, please! I'm the listing agent! Don't hurt me!
+130114	~sl:0:3.93~Listen to me! Uh, I am undercover parking enforcement officer.~sl:0~Off the bike, right now.
+130115	What was her problem?
+130116	Get out of the fucking van, let's go!
+130117	Hey! Hey, hey, hey, sir! You gotta stop! I'm a realtor and this is an emergency!
+130118	~sl:0:3.97~Listen to me! Uh, I am undercover parking enforcement officer.~sl:0~Hand over the truck, right now.
+130119	Fuck, this shit a bust now!
+130120	No! I need it! Don't make me give you a ticket!
+130121	Ahh, what the fuck?
+130122	Goddammit! Now I gotta stop someone else!
+130123	Ah, who cares. It's only a car.
+130124	~sl:0:4.65~Listen to me! Uh, I am undercover parking enforcement officer.~sl:0.08~Give me your car, right now.
+130125	I just need to get to the open house!
+130126	Shit! Now none of us will get to the open house! Fuck!
+130127	Dammit! I need this! There's a lot of interest! I'm expecting an offer to come in today!
+130128	Yo, be cool, bruh, don't look at my face! And don't fuckin' move!
+130129	Aww! You fucked it up!
+130130	Yeah, I know where we can get another...
+130131	Wait! I need that!
+130132	No, no, lady! Stop! Did you not hear me say about the real estate emergency?
+130133	'Scuse me! Sir! Mm- I need to, uh, commandeer. Your vehicle.
+130134	Fucking idiot, move!
+130135	Miss, wait stop! I'm parking enforcement!
+130136	No, miss, don't shoot me! I have so many great listings!
+130137	I'll go! I'll go! I have clients to meet!
+130138	Well I was checking out your ass, I dunno what you were doing.
+130139	Fuck you doing? I said stop driving, right?
+130140	You fucking deaf? Hurry up!
+130141	Always love watching you work.
+130142	~sl:0:4.1~Listen to me! Uh, I am undercover parking enforcement officer.~sl:0.02~I need your van, right now.
+130143	Hey! Stop right fucking there!
+130144	Out the fucking truck, let's go! Now! This is time-fucking-sensitive!
+130145	I am authorized to use force!
+130146	I know right? Steal someone else's ride.
+130147	Stay nice and still, lady!
+130148	Get out of the fucking car, let's go!
+130149	The open house will be ruined!
+130150	No, no, no, no, my clients! They're motivated buyers!
+130151	You just like me doing that for you, don't you?
+130152	Miss. Miss, mm- I need to, uh, commandeer. Your vehicle.
+130153	Time walk away, bro.
+130154	Yo, don't fucking move, lady! Be chill.
+130155	Ah well... Love ya, babe.
+130156	Just... let me go see my clients!
+130157	I need to take your van! Need the van! I'm late for an open house!
+130158	Relax. Walk away.
+130159	Aw fuck, bro...
+130160	Ahh! Really, bro? I need this ride!
+130161	It's fine, it's just a car.
+130162	I need your truck! I have to get to an open house! Gimme the truck!
+130163	I'll find you! I'm parking enforcement!
+130164	No, miss, don't! I am the listing agent! Don't hurt me!
+130165	Outta the car, let's go! Now! This is time-fucking-sensitive!
+130166	You doing too much, bitch! Stop moving!
+130167	I ain't playing! I will shoot your ass!
+130168	How did I always pick the wrong fucking men! Fuck it...
+130169	Did you not hear me? Do I look like I'm fucking around?
+130170	Okay, here we go! Million-dollar listing! I gotta get there!
+130171	Let's fuckin' do this.
+130172	Thank you! Let me know if you'd like to book a walk-through! I have lots of great listings in the area!
+130173	Mm- 'kay, I'm takin' it.
+130174	No, no, no, don't shoot me, sir! I have so many great listings!
+130175	I said don't fucking move, man!
+130176	Mmm, thank you! I'll bring it back! It's for official... business!
+130177	Hurry up and get off the fucking bike for me!
+130178	Motherfucker! Get back here!
+130179	Dammit this is a real estate emergency! I have important clients coming!
+130180	Yeah, not happening, lady.
+130181	No! The open house! At least take my card!
+130182	Say hi to the cops for me!
+130183	I'mma kill you if you don't stop the fucking ride!
+130184	Go find another ride, lady.
+130185	Sir, wait stop! I'm parking enforcement!
+130186	Need ya out the van, let's go! Now! This is time-fucking-sensitive!
+# --- nhom 0x771adb4a204bb016 ---
+130187	You know you could fuck this whole thing...
+130188	That's just sad...
+130189	In Spanish: Urgh, shit...
+130190	Oo, my palm's itching. My abuela would say that's a good sign. But eh, the old hag's dead so...
+130191	Urgh, I'm not cleaning up after you...
+130192	Oh hey, Baby Blues...
+130193	~sl:0:2.02~Where you going? They're waiting~sl:0.06~and I don't know how much air there is in that trunk, you know.
+130194	C'mon, we should keep going.
+130195	We don't wanna go this way.
+130196	Let's hope we haven't used up all our luck...
+130197	Wait, wait... urgh, thanks...
+130198	What the hell does Raul pay you for? Get back here!
+130199	Uh... where are we exactly?
+130200	If you're in trouble, don't tell me, I don't wanna know.
+130201	No... don't you dare...
+130202	Thought we were getting out of here?
+130203	Urgh stop...
+130204	~sl:0:3.5~Hey, can you let me know before you shoot up another interstate?~sl:0.05~Don't wanna get caught in traffic.
+130205	That's rich.
+130206	Hey! Hey, where are you going?
+130207	Take care, huh?
+130208	Nah, you don't mess with us!
+130209	Hey, leave them alone!
+130210	Uh, do you maybe wanna stop crashing?
+130211	Eh, watch it!
+130212	I need some music or something... mind if we don't talk.
+130213	I'm not driving!
+130214	Wow, neither of us have plans tonight, huh? Sad...
+130215	Shit... Raul's right. You're eager, huh?
+130216	Urgh, don't act like you weren't a total dick...
+130217	Ay, move. I can't get in.
+130218	Cover, get cover!
+130219	Hey, slow it down.
+130220	What are you doing? Return fire!
+130221	Shit, where you going?
+130222	Argh! Shit!
+130223	Hey... think about this, fucking think!
+130224	In Spanish: Careful!
+130225	You good, you okay?
+130226	Ay, stop... chill the fuck out!
+130227	Let's move. We're not even supposed to be here, remember?
+130228	~sl:0:2.94~Jason, why the fuck would you go and draw attention to us like that?~sl:0.34~Come on.
+130229	Can we put some music on? I need to chill out...
+130230	That one's out.
+130231	No you fucking didn't!
+130232	Ay! Let's do it!
+130233	Urgh, why are you so embarrassing...
+130234	Uh, can we change the station please?
+130235	Shit! Don't make eye contact...
+130236	Oh, for fuck's sake...
+130237	Hey... can you please stick to the road?
+130238	Okay. We're here...
+130239	Get in cover!
+130240	Oh... oh fuck... this is bad...
+130241	Fuck. Low profile, Lu.
+130242	Alright, bitch, let's go!
+130243	You guys got that whole Martha and Lyle vibe going on huh? Cute...
+130244	Do you need to check the route?
+130245	Screw it. I'll walk from here.
+130246	Stop and I'll get in.
+130247	You got the catering truck? It's all coming together.
+130248	Don't stop. Go!
+130249	Hm. Morning.
+130250	You know we're tryin' to keep a low profile here, right?
+130251	Yeah bye.
+130252	Nice, keep it moving.
+130253	Would you get a fucking grip?
+130254	Umm... okay enjoy that...
+130255	Oh I'd love a drink.
+130256	You fucking dick... Leave us alone!
+130257	Urgh, I'm so over you...
+130258	We doing this, huh?
+130259	Urgh, shut up...
+130260	Shit, lose them quick.
+130261	Drive girl, drive!
+130262	Hey! Stop fucking around and concentrate!
+130263	Got more! More coming in!
+130264	We're stuck? Urgh! Fuck...
+130265	~sl:0:1.27~Yo, watch it.~sl:0.37~Remember the asshole in the trunk.
+130266	Way to keep your head down...
+130267	Driving with the top down in the rain... Honestly, I'm not into it.
+130268	Oh fuck, get out, get out!
+130269	It's like Nine1Nine in here...
+130270	Wow! Rude...
+130271	What? What the hell do you want, huh?
+130272	Nice shooting!
+130273	You're messing with our only way out of here.
+130274	Are you high? Wish I was...
+130275	Hey, ay!
+130276	Wow, you're trying to cause problems...
+130277	Ooh, are you, like, okay?
+130278	Seriously, what's your deal?
+130279	Low profile! Coño.
+130280	Ow... what the hell?
+130281	In Spanish: Ha, oh my God...
+130282	Can you please stop hitting people?
+130283	Okay, stay sharp, stay in it.
+130284	Yeah, I just can't with you.
+130285	Oh wow. You really heard the crunch, huh?
+130286	Pick it up! C'mon!
+130287	Oh, you're prepped, huh?
+130288	Psh whatever, man...
+130289	What the hell are you thinking, bringing cops here? Fucking get out!
+130290	Oh! Shit...
+130291	Lucky I'm not a dog person...
+130292	Ah that's better...
+130293	Yeah, you fit in here...
+130294	Fuck, just keep going. Just keep going.
+130295	Fuck it! Vamos!
+130296	Fuck. You.
+130297	Uh, someone's gonna have that on camera, I know it...
+130298	~sl:0:2.62~We got some good intel on the bank, huh?~sl:0.04~Makes the blisters I got from “Miss Ignacio's” heels worth it...
+130299	They're all over us! Get it together!
+130300	Seriously? Fuck this...
+130301	Oh okay cool, you're a bitch...
+130302	You seriously gonna fuck this up?
+130303	Ay hey, hey, hey, stop!
+130304	In Spanish: Ah! Fuck you.
+130305	Aw hey...
+130306	Huh. Look who it is...
+130307	Uh... You do you I guess...
+130308	Hey, concentrate... now's not the time.
+130309	You're like the little brother I never had... annoying as fuck...
+130310	You tryin' to look tough with that thing?
+130311	Shit, I'm almost out!
+130312	Whoo, mami!
+130313	In Spanish: Fuck, why would you do that here?
+130314	Ew don't.
+130315	Man, I'm gonna fuck you up!
+130316	Get your shit together now!
+130317	Don't go there. Do not go there.
+130318	Hit the gas, c'mon!
+130319	Whoa, whoa, hey!
+130320	Yeah, take them out!
+130321	Fuck... How about some music, huh? My battery's kinda spent.
+130322	You ready, huh?
+130323	Get a life, fuckhead!
+130324	Should be going a lot faster than this. Don't you think?
+130325	Are you fucking serious right now?
+130326	Careful, we need this truck.
+130327	Jason, move the truck, c'mon.
+130328	Jason... I swear to God...
+130329	Uh huh, uh huh!
+130330	Psh, y'know, the usual crap...
+130331	Haircut? Nice.
+130332	In Spanish: Ugh, goddamn it, fuck!
+130333	Need cover over here!
+130334	Whoever left that banana peel on the counter, you're an animal and I hate you.
+130335	Y'know what? Just forget it.
+130336	Fuck off... Fuck off!
+130337	Oh! Ay...
+130338	Hey stop, stop!
+130339	In Spanish: Girl, you fucked up!
+130340	I'm just saying, I could use a bigger budget. You don't want a Binco crew...
+130341	Why the fuck did we let you join our team? Urgh!
+130342	Yo. You kill him, you're explaining it to Raul.
+130343	Bitch, please...
+130344	Yeah, if I told you I'd have to kill you.
+130345	Let's go. They're waiting.
+130346	Shit... Help! Fuck...
+130347	Okay just fucking... Stop this. I'm over it. I'm out.
+130348	Look, I get enough weird vibes hanging with Karim all day...
+130349	Put that thing away and focus.
+130350	In Spanish: Fuck, I'm so dead...
+130351	You're part of this crew, right? Act like it.
+130352	In Spanish: For being an asshole.
+130353	In Spanish: Fuck this.
+130354	C'mon, they're waiting for us.
+130355	'Kay, see ya.
+130356	Shit... just hang the fuck in there, okay?
+130357	Can't sleep? Yeah, me neither...
+130358	Showin' off, huh?
+130359	In Spanish: Assholes!
+130360	Ay... I need ammo!
+130361	Hey, help me out!
+130362	You want me to fucking beg? Is that it?
+130363	Watch it, they're armored up
+130364	No! What the fuck are you doing?
+130365	I hope the TSS gave you five stars and a good tip...
+130366	Shit c'mon... damn...
+130367	Fuck, I'm hurt bad! Got anything?
+130368	God damn, it's getting tight!
+130369	Shit... here!
+130370	Ugh, why can't anything be simple...
+130371	Run, bitch!
+130372	Just... get over yourself, okay?
+130373	You good? Why'd we stop?
+130374	What you been doing?
+130375	Fuck... fuck this...
+130376	In Spanish: Goddamn. Get them off our fuckin' ass.
+130377	We should get this thing moving before anyone starts to notice.
+130378	No, no, no, fuck this!
+130379	They're pushing me! Need help!
+130380	No! No... fuck!
+130381	Raul said you did good? The Guardia Brothers are no joke...
+130382	Okay, I'm gonna need you to stop driving like a crazy person.
+130383	Oh okay... maybe don't do that while we're on a job?
+130384	Eww-uh.
+130385	In Spanish: Y'know what? Fuck you! You asshole!
+130386	In Spanish: Stop fucking with me!
+130387	Alright, now let's get to Raul.
+130388	In Spanish: You been working out, Felipe? Those shoulders, my God, they get bigger every time I see you.
+130389	Yo, help me out! Shoot them!
+130390	You can go. Let's go.
+130391	Hey, get it together.
+130392	~sl:0:2.68~That whole Monty thing, huh?~sl:0~Can't believe I wasted a bottle of Cazafortunas on that bitch's head...
+130393	What are you even doing?
+130394	Nah, my head's killing me. Turn it off...
+130395	Hey, c'mon, we're good. Don't start freaking out.
+130396	Nah, fuck this. Fuck it.
+130397	Fuck, they got me cornered!
+130398	Okay. Stop. I'm getting out.
+130399	I'm not messing around. Stop the car.
+130400	Urgh, yeah right...
+130401	Phew. Thanks.
+130402	Who's been in my stuff? Urgh, Karim...
+130403	Yeah, save it.
+130404	Hey, you wanna stop with the attitude? No one forced you to work for drug traffickers...
+130405	Yeah, not gonna lie, your driving doesn't fill me with confidence...
+130406	You keep fucking around, this whole thing's done.
+130407	You think we could get there, like y'know, fast?
+130408	You wanna get off your phone?
+130409	Seriously. Don't be a creep.
+130410	Are you happy drunk or breakdown drunk? Actually, I don't wanna know.
+130411	Ah shit, here they come!
+130412	Hey, what the hell? Hurry up and let's get out of here. Fuck!
+130413	Can you fucking use your eyes?
+130414	The fuck? Psh...
+130415	Stop it! You're gonna blow this whole thing!
+130416	Wow, Lucia, you're looking um... the part, I guess.
+130417	C'mon, pull over.
+130418	We need to finish this shit!
+130419	Great, sure, nobody's gonna notice that.
+130420	You know you look like shit, right?
+130421	Urgh, why is everyone here a freak...
+130422	Has anyone touched my wigs? Stop touching my wigs!
+130423	You wanna pick it up? We don't have all day.
+130424	Not to be dramatic but what the fuck?
+130425	Hey, no, shit!
+130426	You run me over I'll haunt you forever!
+130427	Whoa! What the hell?
+130428	Oh shit, here we go.
+130429	~sl:0:2.9~I hear you got a change of accommodation.~sl:0.04~I dunno when they're planning on putting me up in the Y.
+130430	There's no way this is the right direction...
+130431	See you guys around...
+130432	Argh, I'm fine...
+130433	You had enough, huh? Huh?
+130434	We've got 'em! Put 'em down!

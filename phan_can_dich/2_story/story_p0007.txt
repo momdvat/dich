@@ -1,0 +1,296 @@
+# GTA6 VIET HOA | phan story_p0007 | 289 dong | id 3703-4005
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 289 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0007_ban_dich.tsv
+# --- nhom 0xf950259a96ae24d6 ---
+3703	Perp is fleeing, perp is fleeing!
+3704	Move, you lowlife!
+3705	Alright, what seems to be goin' on here?
+3706	Oh crap...
+3707	You're blocking an officer, move!
+3708	I think I hit him!
+3709	You doin' good? Keepin' them in line?
+3710	I- Wait, I-I-I must've misheard. What did you just say to me?
+3711	Hey! When I tell you to shut up, you shut up!
+3712	Do what I say!
+3714	No visual.
+3715	I need to administer some justice to calm down...
+3716	Screw this crap! I hate running...
+3717	Go ahead, keep at it. See where you end up...
+3718	If you don't do what I say you get the stun-gun!
+3719	This scene is under our control now, you can leave...
+3720	Hey... back off, let us do our jobs!
+3721	We should've had backup by now, where are they?
+3722	Somebody help me over here, I'm pinned down!
+3723	Got eyes on 'em!
+3724	Just stay on him, he can't go forever!
+3725	Quit following me or you're gonna find out what we do to leeches here.
+3726	Psh, oh God...
+3728	On the ground, right now!
+3729	~sl:0:1.17~Ugh, fuck!~sl:0.62~Get your stupid hands off!
+3731	Suspect's in a vehicle!
+3732	Ugh! Dispatch, I lost visual!
+3733	Hey! That's my service vehicle, you leech!
+3735	Confirmed, that's the suspect!
+3736	Wait, wait, wait, wait, I give up, okay?
+3737	You! Hey!
+3738	We got a fire!
+3739	We've got an officer down!
+3740	Dang...
+3741	Keep it moving, let's go!
+3742	I copy!
+3743	Hey, hey, hey, it's you! You stop right there!
+3744	Comply, or else!
+3745	Whoa. Whoa, whoa, whoa. You look like you need assistance. You okay?
+3746	Shut your mouth!
+3747	She's got a weapon!
+3748	Do the job.
+3749	Pretty suspicious to ignore me. Seems like something a guilty person would do.
+3750	Dispatch, p-perps gave me the slip. Searching the area now.
+3751	It was nothing, dispatch. Disappointing.
+3752	You don't seem like you're from around here... I can always tell.
+3753	They ditched their vehicle!
+3754	Hey, would you calm down? You need to stay here 'til this is wrapped up.
+3755	Drop the weapon or we shoot!
+3756	Oh damn... perp's getting violent! Perp's getting violent!
+3758	Screw this! Not doing this!
+3759	For the last time... leave the area!
+3760	I'm gonna find you! I'm gonna ruin your freaking life!
+3761	~sl:1.39:3.13~Remember to keep your patrol bike in peak condition out here.~sl:0:2.37~I-I never want to see a leech on society get away~sl:0~because an officer got a flat.
+3763	Oh sh- Hey! Hey!
+3764	I lost eyes on 'em!
+3766	Oh shit... what did you do, you freak?
+# --- nhom 0x9b896549cb6ca090 ---
+3767	Hey, if you like getting turned on by shit you don't understand, come check out the swamp run! It's redneck foreplay, baby!
+3768	Hope y'all've had your shots!
+3769	See ya! Ain't no one gonna recognize you, now!
+3770	Fuck yeah! Victory taste good don't it?
+3771	Knees high!
+3772	Aww, close one! Let's get a replay on that- nah, I'm just fuckin' around, you know we ain't got that out here.
+3773	Well, looky here! Another person ready to slurp on some swamp water!
+3774	Oop! Someone thinks they can do better this time! I suggest going naked.
+3775	In case you're wondering, swimming is not faster. It is funnier, though!
+3776	Yup! Down ya go!
+3777	Mud fight! Mud fight! Mud fight! Mud fight!
+3778	Oh, looks like someone got turned around!
+3779	Now this is how you get swamp ass, woo!
+3780	Oh my God, look at this asshole! Don't let 'em take it!
+3781	Oh- we gotta new challenger! Welcome to the swamp run!
+3782	Look who's back! Didn't get dirty enough last time? You're hooked now...
+3783	Y'all look majestic as fuck!
+3784	Watch out for the gators! Just kidding! I think...
+3785	This freak couldn't wait! Go, go, go, go!
+3786	Real talk, that's some of the worse swamp runnin' I ever saw...
+3787	Well, shit. You gonna make a career outta this.
+3788	If you're gonna swamp run, you better be locked, cocked and ready rock. Woo!
+3789	Shit, I didn't even think you were gonna make it so, good job.
+3790	Wrong way, genius!
+3791	It ain't a swamp run if people ain't throwin' fists.
+3793	Come on, now! Get it up in that crack!
+3794	Hey, if you're lookin' for your dignity, I think I saw it halfway along the swamp run!
+3795	When I swamp run, you say fuck yeah! Swamp run! Swamp run!
+3796	Yeah, you ran that swamp just like a liberal would.
+3797	Oh, shit! False start! Fuck it, fuckin' go!
+3798	Welp. I guess everyone ain't built for the swamp run.
+3799	Look at that. You wanted to complete the swamp run and ya did.
+3800	Ooh! Face first in the soup!
+3801	Ain't nothin' like a little blood in the mud, baby, woo!
+3802	How the fuck you fuck up running through a swamp?
+3803	That's what I'm talkin' 'bout! Swamp king, baby!
+3804	You know bougie-ass bitches pay good money for mud therapy! And we do it for free!
+3805	If you thought running was tricky when you're drunk, try doing it drunk and titties deep in the swamp run!
+3806	Sumbitch, they jumped the gun! Go get 'em!
+3807	Winner, winner, gator dinner!
+3808	If you feel something under your feet, it's probably just another contestant...
+3809	You're goin' to the start line, dumbass!
+3810	Woo! Lemme tell ya somethin' my daddy never said to me, good job!
+3811	Just in time! We love a repeat offender!
+3812	The muddiest! Wettest! Nastiest mud run in all of Leonida, baby! Woo!
+3813	Ooh, that was close! If you weren't flailin' 'round like a Goddamn lizard tail, you woulda had it!
+3814	Shit, between cool as hell and fun as balls, I'd say that was sweet as tits!
+3815	And look who came crawling back, thirsty for more of that swamp water.
+3816	Boo! Quitter, quitter, chicken shitter....
+3817	Shit, I couldn't've done it better myself! I probably could've, but... you did alright.
+3818	Yeah! Get down in there, baby!
+3819	Oof- by the skin of your fuckin' teeth. Hustle it up next time.
+3821	Get shitty, baby! Let's go!
+3822	Oh, shit! This just turned into mud wrestlin', hell yeah!
+3823	Well, look at you. That was mediocre.
+3824	Welp. Go clean yourself up! Pussy!
+3825	I know y'all freaks out there wanna be in the swamp run! You ain't foolin' no one! Get in here!
+3826	Come on down to the swamp run. If you shit yourself, no one'll know.
+3827	Well, look who came down to the swamp run to get their panties wet!
+3828	You're gonna lose it if you don't turn back!
+3829	And you're off! Mud, mud, mud, mud, mud!
+3830	Hey, good for you. You got through it. Kinda.
+3831	Get down and dirty at the swamp run! Water's only a month old! Kinda. I mean, that was the last big storm, so...
+3832	Whoa, you got mud in your eyes? Turn around!
+3833	Must be a little too much mud for that one.
+3834	Have you even been to Leonida if you ain't done a swamp run? Come on!
+3835	On your marks, get set, mud!
+3836	Look at that! It ain't first, but... you know... you'll get there.
+3837	You like running? You like swamps? Come put those thangs together!
+3838	No tetanus! Or norovirus! Probably! It's the swamp run!
+3839	Mmm! Now you look beautiful!
+3840	Ready, set...
+3841	And we have a winner!
+3842	Swamp run, baby! Get over here!
+3843	Get those legs up! Put those knees to work! It's the mud run! Come on!
+3844	You ain't gonna win goin' that way!
+3845	Woo! That is how you win a swamp run people!
+3846	Looks like we got a quitter on our hands! I get it. You're too pussy.
+3847	Anyone who gets through without fallin', ain't fuckin' human!
+3848	Get yo' asses down here and do the swamp run! This shit's tits! You might see some too!
+3849	TMC mud run, 'ey, 'ey, 'ey!
+3850	Shoot, you were close!
+3851	Come run in a swamp! Get runs in the swamp! Come run shit in the swamp! Get shitty in the swamp! Run in shit in the swamp!
+3852	Get that mud!
+3853	Hey, second place is alright! Just ask my momma!
+3854	Ooh! Bet that taste like mosquito eggs!
+3855	Back for more, that's we like to see! There's gotta be some crevices you didn't get last time.
+3856	Believe it or not – there is a technique!
+3857	Well look who's back. Hell, yeah.
+# --- nhom 0xd760b38ae934fe4b ---
+3858	Probably wanted to give you a tip.
+3859	~sl:0:2.24~That's why the people of Capri need me!~sl:0.08:3.54~I'm the manifestation of the statue they feel like they need to be~sl:0~when these cops are around.
+3861	Girl, this has to be like your fourth side hustle.
+3862	Do you go to galleries and piss on the paintings? Huh? 'Cause... 'cause... that's what you're doing!
+3863	Okay, now she's sweating.
+3864	Now take your hood rat and move along.
+3865	~sl:0:3.54~Ohh... we know all about crime.~sl:0.09:2.52~Crimes against civic order, like her.~sl:0.14~And crimes of defending people who are committing crimes, like you.
+3866	White male, twenties, approximately six foot one inches. Medium build.
+3867	Respect the badge! Smartass.
+3868	Hey, we saw you funding that criminal behavior.
+3869	How long can you do this for?
+3870	Okay... well... nice talk...
+3871	Hispanic female, twenties, approximately five foot three inches.
+3872	Did they just try to arrest a statue?
+3873	Alright, alright, here ya go.
+3874	We've got another one.
+3875	Hey, you passed. Good job.
+3877	Yeah, right.
+3878	Relax. She must be on your guys' most wanted list?
+3879	Yeah, what's up their ass?
+3880	Wow. High school flashbacks.
+3881	Relax. She must be one of Capri's most wanted, huh?
+3882	Oh, look! It's the statue lady!
+3883	Well, uh... good talk...
+3884	Hey, don't worry, it's been pretty peaceful lately.
+3885	Capri PD has you on notice, as of now...
+3886	~sl:0:1.12~Okay! Enough!~sl:0.15:2.39~I'm charging you with taking a disrespectful tone~sl:0:2.44~towards a bicycle officer of the law!~sl:0.19~You're coming with me!
+3887	Hey, look. It's one of those human statue people.
+3888	Okay, okay. Break's over! I am now... a statue again.
+3889	~sl:0:4.87~This isn't Vice City. This isn't Port Gellhorn. This is Capri.~sl:0~We have standards here. We have values. We have bicycles.
+3890	We've been having issues with her for weeks, she's a nuisance and an eye sore.
+3891	Conning citizens out of their hard-earned money. And people like you enable her.
+3892	The cops here are still assholes, but they're just... regular assholes now.
+3893	Watch it or you'll be arrested for aiding and abetting.
+3894	Welcome to the list. Go on disturbing the peace, see what happens...
+3895	Still going strong. Good for you.
+3896	Oop. Hard mode.
+3897	Oh yeah. You've been warned...
+3898	Tsk, can you not?
+3899	You're pretty good.
+3900	Here ya go.
+3901	Okay, okay, I was just messing.
+3902	Okay, now that was fun to watch...
+3903	Now take your “lady friend” and move along.
+3904	Hey! Don't touch that statue! This is our arrest!
+3905	Still... doing this, huh?
+3906	So... this is what you do...
+3908	Have you considered a career?
+3909	What's going on with the statue?
+3910	Man, I wanna fuck with the cops here so bad...
+3911	How do you even get into this?
+3912	Couldn't leave well enough alone, could you? C'mon. You're coming with us.
+3913	They'll see! The resistance is immovable! But right now, I gotta go. Can't stay in one place too long. Ironic, right?
+3914	Wait, the cops are after her?
+3915	~sl:0:1.14~Hey...~sl:0.04~What if you need to scratch your ass?
+3916	I guess that's... noble...
+3917	I am changing the world! I did a dissertation on it!
+3918	Wait a sec ohh yeah. We've been notified about you...
+3919	But with enough human statues... We can change the world.
+3920	Human statues are the poets and prophets of our time! I am the living, breathing intersection of radical politics, avant-garde choreography and busking!
+3921	Okay, well you know what rhymes with dork? Shark. As in “Great White Shark”. As in “Oops you're dead.” Think about it...
+3922	Damn. Still got it.
+3923	Careful who you call a lady...
+3924	You know what? All you're doing is making me a martyr! Which, you know, I expect! The world isn't ready for me!
+3925	You know what? Take it. You saved my life.
+3926	~sl:0:1~Seriously?~sl:0~This is what counts as crime in Capri?~tone~ [laughs] ~tone~
+3927	Ugh, I'm out of here. Why are people in this town such assholes!
+3928	See ya 'round.
+3929	Thank you. You saved my ass.
+3930	Hey! My tips!
+3931	Really? You're still doing this?
+3932	Last seen with a Hispanic female, also twenties, approximately five foot three inches.
+3933	Alright, unfreeze.
+3935	You should've yelled freeze.
+3936	That's my job. I can be the one to freeze for them.
+3937	You better watch yourself before we bring you in for disorderly conduct.
+3938	Now she's out there! Standing still! In front of someone's home! That's on you. You better watch yourself from now...
+3939	Please be cool, okay? I have enough to worry about with those cops.
+3940	Yeah... Don't worry.... We'll get her.
+3941	Still at it? Hell yeah, girl.
+3942	Yeah. It's been so much better here, since everything.
+3943	Godammit, we've been working on catching her for weeks!
+3944	Do the cops here have a psych test?
+3945	Still didn't break. Respect.
+3946	That's... noble I guess...
+3947	Hey, we saw you interfering with our suspect.
+3948	No. Not. Yet.
+3949	But is it too much to ask for you to make me a martyr without being so fucking annoying?
+3950	Okay. Wouldn't want to be on “The List”.
+3951	And... unfreeze!
+3952	Ohh shit.
+3953	Check it out! It's that statue lady!
+3954	Shit! She's fast...
+3955	Or some of us do. I'm still taking my “Arresting from the Saddle” course, but I'm nearly done.
+3956	Were they in a pursuit of a... statue?
+3957	We have two more.
+3958	Man... Out here living her best life...
+3959	Alright, you obviously aren't from around here. Here in Capri we do things... a little differently.
+3960	Commitment check.
+3961	Have you guys ever heard of “crime”? You should look it up...
+3962	~tone~ [sighs] ~tone~Can we take 'em in?
+3963	You should have people pay you to lose your shit, it's hilarious.
+3964	Just don't get bent out of shape, okay?
+3965	~sl:0:2.64~~tone~ [clears throat] ~tone~Anyway, I can assure you...~sl:0.1:1.85~we take out the trash here.~sl:0.19~The Capri PD is on a whole 'nother level.
+3966	~sl:0:3.38~I externalize the implicit pathology of the system,~sl:0:1.88~and put it into visible form!~sl:0~That's why they can't allow my work to continue.
+3967	Okay, well, yeah congratulations! You did it! You threw me off!
+3968	Hey, not bad.
+3969	“The List” huh? Sounds serious...
+3970	Yeah, what's their deal?
+3971	Dude did you just get outpaced by a statue?
+3972	Did you just say “The List”? 'Cause that is the dorkiest shit I ever heard...
+3973	~sl:0:2.99~I actually wrote an essay about this for my performance studies major.~sl:0.16:2.31~They're not just... in the system, you know?~sl:0~They are the system. It's crazy.
+3974	Wait, she's got the cops on her?
+3975	Maybe they wanted to give you a tip.
+3976	We've been having issues with her for weeks; she's a nuisance and an eye sore.
+3977	Thanks! It's been a rough few days out here!
+3978	What's up with the statue?
+3979	What the hell? Ugh, can I catch a fucking break, please?
+3980	Cool?
+3981	Oh look. It's one of those human statues.
+3982	Stay focused!
+3983	Alright, you still got it.
+3984	Thanks. If you see the cops, let me know.
+3985	I guess it's a permanent position, huh?
+3986	First one's a white male, twenties, approximately six foot one inches. Medium build.
+3987	“The list”? You guys are fucking dorks, man...
+# --- nhom 0x7664e57ef413f850 ---
+3988	Ay, man, chill out...
+3989	Back up, damn!
+3990	Motherf... oh fuck... oh shit...
+3991	Pussy ass!
+3992	Ay! You got a fuckin' problem or somethin'? Chill out!
+3994	Goddamn shit...
+3995	Motherfucker, do you know what bulletproof means?
+3996	Did you just glitch?
+3997	Yeah, so anyway...
+3998	Ay! You crazy, motherfucker? Wait!
+3999	I know you didn't think that was gonna do shit...
+4000	You ain't shit, man...
+4001	You witnessing this? I know a bitch-made, pussy-ass motherfucker ain't got shit to say to me!
+4002	Fuck you think I am?
+4003	I don't like how you moving out there... what's goin' on?
+4004	Ay! Move that shit out the way!
+4005	The hell you tryin' to do? Yo!

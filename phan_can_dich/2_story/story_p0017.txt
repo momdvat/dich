@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0017 | 350 dong | id 7167-7528
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0017_ban_dich.tsv
+# --- nhom 0x8cad417feb9c883c ---
+7167	Car Service, plan B: you gotta pull up front.
+7168	Good, stay close.
+7169	You've reached your destination! Pull over and cut your engines!
+7170	Argh! Fuck this thing.
+7171	Sounds real nice, maybe we'll come visit you.
+7172	The guard, c'mon.
+7173	You bet.
+7174	Ain't no ditching these cops with that bird on us!
+7175	Felipe, we're almost done here. You in position?
+7176	~t~In Spanish: Come on! Come on!
+7177	~t~In Spanish: Go! Fucking hit it!
+7178	~sl:0:1.34~No problem, bro, no problem.~sl:1.38:1.14~The fuck!~sl:3.73~I am too high to die, man...
+7179	Oh, there it is.
+7180	I got the front, make sure they don't come up from the left!
+7181	Clock is ticking, let's move.
+7182	You ever seen cops like this?
+7183	Phew. Big boy.
+7184	That works too.
+7185	Got our man, we're headed to you. L, you good?
+7186	Hey, stop 'em, front entrance!
+7187	Most of them just staying put, couple of them look like engineers. Nicole? Any help?
+7188	Look who I found.
+7189	You know when I said we couldn't take any more? Well ,now we really can't!
+7190	Hinges, put them on the hinges!
+7191	Alright, that's our ride right there.
+7192	Hands!
+7193	You just gonna stand there? Thought you were doing the crowd.
+7194	I'm on cash. You get the-
+7195	We shouldn't stay here, should we?
+7196	~t~In Spanish: What are you waiting for? Blow it! Go!
+7197	We gotta go explosives.
+7198	Good hit!
+7199	You're gonna set off the alarm.
+7200	¡Rápido, rápido!
+7201	Go plug it in, I'll see what I can do.
+7202	Where you going? We need you on the roof.
+7204	We're burning time here, man.
+7205	You're okay, it's going good.
+7206	C'mon, mami. It's payday. Start packing up!
+7207	We're on the clock here.
+7208	~t~In Spanish: C'mon! They're gonna run us off the fuckin' road.
+7209	~t~In Spanish: Fuck, you heard the shots man, how long this thing gonna take?
+7210	Well, for the record, I'd prefer to be chilling poolside
+7211	Shit. What we say? Don't fuckin' kill the hostages.
+7212	Can't hold out much longer!
+7213	Damn, most patrol cars are getting rerouted, but not all.
+7214	What are you doing? Keep looking!
+7215	I got a little advance for y'all, for your work the other day.
+7216	Pull off to the shoulder, now!
+7217	Nice.~n~~m~Let's get to work!
+7218	That clock runs down, it's gonna get serious. Come on!
+7219	We were hoping to get intel on which deposit boxes are used by the cartel, but someone fed our source to a gator.
+7220	Yeah, yeah, I got it. Nicole?
+7221	I wanna see a white out, c'mon.
+7222	Job was okay. Nothing to complain about.
+7223	More cops coming in!
+7224	Don't let up on them!
+7225	They're on the move!
+7226	This is your ride, guys.
+7227	Okay, this is it.
+7228	On the left.
+7229	Cartel gotta lotta cops in their pockets, huh.
+7230	~sl:0.47:0.8~'Kay.
+7232	Okay, let's go. Break time. All of you.
+7233	And what's that?
+7234	Damn... think I shot the computer up pretty good...
+7235	Not the time to drag your feet?
+7236	Jay, wanna focus here?
+7237	Hang on!~n~~m~Ahh!
+7238	Would really help with deal we're trying to work.
+7239	They're done.
+7240	Get these assholes!
+7241	I need some back up over here!
+7242	Control?~n~~m~What's going on?
+7243	You're gonna run out of road!
+7244	That did the trick. Cell towers down. North downtown precincts are on the case. Coast is clear.
+7245	~t~In Spanish: Yeah! More of that!
+7246	Alright, keep it going, we need them all shut down!
+7247	Take 'em out Jay!
+7248	~t~~sl:0:5.71~In Spanish: They fuck us over in our own land and we're hiding up on a roof, like a bunch of fucking monkeys? Give me a break.~sl:1.06~In Spanish: This is bullshit.
+7249	Damn.~n~~m~Let's move.
+7251	Pick up your feet, let's go.
+7252	Help me up, man! Fuck!
+7253	Good. Let's move, let's move!
+7254	We're wasting time, back to the vault. Now.
+7255	to get him to open access to the lower floor.
+7256	I've seen some crazy shit in my time, but you got a real death wish.
+7257	~sl:0:1.08~That's all of them.~sl:3.28~Lighting them up.
+7258	Mano. We're on, baby. Let's go, we're on, let's move!
+7259	Did you hear me? Let's go.
+7260	There they are. Right up there, see 'em?
+7261	Jay, we need you up front, we got a roadblock.
+7262	On the fucking floor! Get down, now!
+7263	Hey. In the vault. Pack us up.
+7264	~t~In Spanish: What time you get off?
+7265	What the hell? We wanted him alive.
+7266	Keep going! Gotta destroy the rest.
+7267	Gotta catch that bus!
+7268	Let's go, we're on, let's move!
+7269	~sl:2~Shit.
+7270	Right this way.
+7271	The plan is to get these bags into the elevator, now.
+7272	Spin those fuckers out!
+7273	We're real low on ammo, Jay.
+7274	You solid?~n~~m~I'm ready.
+7275	~sl:0:1.67~Hey, Nicole Park, yeah?~sl:0.05:2.73~I saw you, you sure you wanna be doing what you're doing right now?~sl:0.33~I don't know...
+7276	Fucking car fucking service!
+7277	Alright. Just like we practiced.
+7278	How you doing over there?
+7279	~sl:3.61~I got it, I got it.
+7280	He's clearing the road.
+7281	~sl:0:2.02~Oh, shit, oh fuck...~sl:1.19~Okay...
+7282	Hey, check your gear, then move out.
+7283	That motherfucker's going for the fire alarm, by the desk!
+7284	~t~In Spanish: Fuck, you're being messy! Goddamn.
+7285	Then you head straight to the bank.
+7286	Kill that visibility, c'mon.
+7287	Mamita, what's up? Check the truck!
+7288	Only guy in the bank with access to the vault floor.
+7289	Jason, your move. Let's go.
+7290	'Kay, we're in business. One cell tower down, cops responding.
+7291	~tone~ [yelps] ~tone~Motherfucker!
+7292	C'mon, let's move!
+7293	On the fucking floor! Get down!
+7294	You heard what the lady said!
+7295	You wanna die? That's up to you!
+7296	Detonator's on your phone! Get this done!
+7297	¡Vamos!
+7298	There were cops everywhere, man.
+7299	You, move! Go, now!
+7300	~t~In Spanish: That piece of shit. Of all the weeks to hit that armored car, goat fucking asshole.
+7301	~t~In Spanish: Hey, hurry up!
+7302	Felipe?
+7303	Heads up, that glass office! More of 'em over there!
+7304	So what? Is that a maybe?
+7305	~sl:0:0.9~Yep.
+7306	That'll do it.
+7307	I take the point, you cover our left flank.
+7308	Go in hard, then ease off.
+7309	enjoy all this.
+7310	Keep it up!
+7311	What you waiting for?
+7312	Huh, alright... shit, well, you got that USB I gave you?
+7313	Where the fuck he's at?
+7315	Try something, see what happens!
+7316	Chill, babe.
+7318	This is crazy! This is fuckin' crazy!
+7319	Wake up! We got runners front doors.
+7320	Eyes in the sky!
+7321	It's easy, you kidding?
+7322	Okay, climb over and hang tight. You're gonna have to jump.
+7323	Yep, I see 'em.
+7324	Damn, we're gonna have to blow this thing.
+7325	I'm taking fire! Shit.
+7326	~sl:0:1.02~Coño.~sl:1.75~Where the fuck's he at?
+7327	What you doing? You need to secure that access panel.
+7328	Pull over or we will use force.
+7329	They're gonna stay on us till we get rid of that bird.
+7330	Son of a bitch. Drop her!
+7331	Karim, keep it steady. Andrea get up there, catch Nicole.
+7332	I don't wanna get into anything for a minute.
+7333	Okay, good.
+7334	~t~In Spanish: What you mean we lost contact?
+7335	Why you stopping? You think I won't use this?
+7336	They got our left.
+7337	Hold it taught!
+7338	~sl:0:1~Ugh!~sl:0.83:1.11~Yeah, okay...
+7340	Crosstown precinct is emptying out, and yes, the call went out to Tequesta as well.
+7341	Turn around, try behind you.
+7342	Where are you going? We need the high ground.
+7343	You trying to fuck this up? We got to move.
+7344	We can't take another hit, get 'em off us fast.
+7346	Watch yourself, they're coming up to you!
+7347	What you waitin' on? Do it!
+7348	LC, what you doing? Fire on these motherfuckers.
+7349	Yo? Where are you?
+7350	~sl:0:2.64~If the timer runs out, or someone hits the alarm,~sl:0.26:2.08~the vault goes into hard lock,~sl:0.32~and your jobs become a whole lot harder.
+7351	C'mon, time's almost up? We gotta hustle!
+7352	~t~In Spanish: That's it!  Quick hands, quick hands!
+7353	Eh, Karim, you think you can keep this bus steady?
+7354	Shut these cops down!
+7355	Hello? There a plan?
+7356	We're in.
+7357	I got you covered!
+7358	I'll catch you!
+7359	We're out a driver.~n~~m~What?
+7360	Death wish, huh?
+7361	Okay. Hear that? We got our ride. Everyone – on me!
+7362	Come on, fuckin' move!
+7363	The alarm! You fucking kidding me? Already?
+7364	No time to waste, okay. Come on.
+7365	Who these fucks? Highway Patrol?
+7366	~t~In Spanish: God give me strength.
+7367	Hey, you missed one, in the office.
+7368	Hop in.~n~~m~Good boy!
+7369	He's out!
+7370	Yo, that bird's gotta go! Do something!
+7371	We're in position.
+7372	Might have run into more security.
+7373	Stop with that shit. Come on.
+7374	Something holding you up? Come on.
+7375	We're getting fucked! Can't take much more!
+7376	Where you going? Where the fuck you going?
+7377	Covering you. Go!
+7378	Gotta stop the bleeding.
+7379	We got any ammo left?
+7380	You run, you die!
+7381	Shit. They triggered the alarm.
+7382	Smoke grenades...
+7383	I got you Nicole, right here!
+7384	My fuckin' eyes. Ach.
+7385	I don't even know why I'm checking this.
+7386	Oh, just the surveillance footage.
+7387	It's on the phone, right?
+7388	Let's do this and do it quick.
+7389	I'd be nice to her, if I was you.
+7390	And we'll bring our man down from his office,
+7391	What's going on? Where'd you go?
+7392	I'll cover you!
+7393	I'm gonna hang back. Let you do you.
+7394	What's the hold up? Take out that guard.
+7395	Jason, where are you?
+7396	Watch out! On the ramp!
+7397	I'll end you! Get the fuck over there now!
+7398	~t~In Spanish: Fucking do it.
+7399	Whoa, whoa, slow down! Pull up here.
+7400	What are you waiting for? Do it!
+7401	Karim, we're here.
+7402	Wanna focus here?
+7403	Okay, we gotta find a place to turn around!
+7404	Señorita.
+7405	Oh, what the fuck?~tone~ [screams] ~tone~
+7406	Get out of the way or we going through you!
+7407	I'll fuckin' do it!
+7408	Take him out! Take him out!
+7409	But...
+7410	Okay, hold on tight now, I gotta crack it.
+7411	Good. Don't let 'em back on us.
+7412	Ow! Okay, fucking hating this!
+7413	~t~In Spanish: Garcia. Report.
+7414	Back to the vault, go!
+7415	~t~In Spanish: Shit, I'm not done yet! Shoot!
+7416	~t~In Spanish: Bro – you gotta move it!
+7417	I think we got it.
+7418	Money ain't gonna be a problem for any of us if we keep working together.
+7419	Whoa, it's a big police presence emptying out of the stations. Bigger than we thought.
+7420	That should keep the cops busy for a while.
+7421	We fucking did it. We did it.
+7422	I... I can't.
+7423	I'm not going out there.
+7424	Yes, all patrols are getting rerouted as well. We are clear.
+7425	Aw fuck, they got onto the server, hurry!
+7426	We got cops dropping spikes on us, take 'em out! Take 'em out!
+7427	Easy, babe.
+7428	Relax, they barely got you!
+7429	~t~In Spanish: Good, good. Keep it going, beautiful!
+7430	You're looking for a cable.
+7431	Was that so hard?
+7433	We got a big-ass hole in the front of this bank!
+7434	Hello? Wake up, set the charges. C'mon.
+7435	'Kay, we're in business. Two cell towers down, cops responding.
+7436	On approach.
+7437	You're fuckin' crazy. Okay!
+7438	I'm coming!
+7439	Crowd's secured, no casualties.
+7440	Rookie, lockboxes.
+7441	Wepa!
+7442	Okay, here we go. Cash!
+7443	~sl:0:2.23~You two! Get in the middle of the fucking room.~sl:0.13~Go!
+7444	Copy. On my way down.
+7445	Back desks, guy's sneaking out!
+7446	Damn, we gotta wait.
+7447	Woulda been nice to know about that! Jay, you got to get to the roof, find this hookup.
+7448	Incoming!  I got us a ride! Get ready to get out!
+7449	Center of the room! Go!
+7450	Here he comes.
+7451	Shoot them all!
+7452	We gotta blow this thing.
+7453	I just kinda want to sit and
+7454	Come back!
+7456	Fuck, this bus is cooked!
+7457	Now ease off, don't let it overheat. Keep an eye on that light, stay in the green.
+7458	Get on that fuckin' bus!
+7459	C'mon, we gotta move.
+7460	~sl:0:0.73~I see 'em!~sl:0.76~Fuck, they're all over us!
+7462	Yo. Let's go.
+7463	~sl:1.26:0.81~Ready.
+7464	Gimme a sec!
+7465	Oh, he's on his way, he should be here in a little bit.
+7466	Now tell him what to do.
+7467	Was that the lock?
+7468	Fast, fast, fast!
+7469	What you doing? Go!
+7470	Go to the money, go!
+7471	C'mon, we'll catch up!
+7472	What you shooting with? That won't do shit.
+7473	You deaf, or stupid?
+7474	~t~In Spanish: Why you playing around? Damn it. Blow it!
+7475	Someone gonna get rid of that heli for me?
+7476	Yo, can you pick it up?
+7477	I got you, I got you!
+7478	Almost there!
+7479	Okay, keep going. You see that exit up ahead. We're going left. Need you to take us down into the tunnel.
+7480	Any more damage and this bus is cooked!
+7481	Fast as we can, people.
+7482	Do not touch the wire. Just follow it.
+7483	Just like that.
+7484	Hey, officer! Right here!
+7485	Step on it!
+7486	We stay ahead of the cops, if they show, we gonna get be in some serious shit.
+7487	Great spot, bro.
+7488	~tone~ [panicked laughter] ~tone~This is fuckin' crazy.
+7490	Pull the fuck over right now!
+7491	Anyone else want it?
+7492	The
+7493	C'mon! Why are you stopping?
+7494	~t~In Spanish: He's on the roof!
+7495	He pulled a gun.
+7496	Shit, plan's shot. Call it off!
+7497	You better not move a fuckin' muscle!
+7498	Shit! We got an Undercover!
+7499	Soon as I give the word, you take out the guards.
+7500	You gotta ram that hard?
+7501	Closer! Bunch up!
+7502	We're clear.
+7503	Think that's all of 'em. We're clear. Pull over. Nicole needs some attention.
+7504	Got SWAT on our right!
+7505	Let me look at you.
+7506	Take 'em out! Take 'em out!
+7507	Over there, get your head down.
+7508	I would have deleted it once I was in the system, but...
+7509	That bought us some time, should be just enough.
+7510	Everyone ready?
+7511	~t~In Spanish: Okay, almost done. Here's the play. We make the call, wait for the sirens.
+7512	Job well done. You should celebrate.
+7513	See what you made her do?
+7514	Up ahead! Should be a good view for the show.
+7515	That's good enough for me.
+7516	What are you doing? Anyone could trigger the alarm.
+7517	On our ass!~n~~m~I see 'em!
+7518	Get back in there. Don't let him pull any shit.
+7519	You ok there? C'mon!
+7520	Goddamn. We need them! Don't kill them!
+7522	Okay, start the clock. Give the cops something to do.
+7523	Liberty City! Where you go? They're all over us!
+7524	Crowds secured, everyone's breathing.
+7525	We don't have time for this. Charges on hinges. C'mon.
+7526	Hey. Wake up. The guard.
+7527	Hey, don't let them swarm us!
+7528	We're taking that!

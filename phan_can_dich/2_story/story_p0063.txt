@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan story_p0063 | 350 dong | id 21739-22096
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0063_ban_dich.tsv
+# --- nhom 0x356252df2b59a9fe ---
+21739	Bet! We finna race to exit five!
+21740	Shut the fuck up, roadkill!
+21741	Hey, I let you have this one!
+21742	A'ight, though. Take that L, big dog!
+21743	Finish at exit three!
+21744	Holy shit! Did you see that? She's insane!
+21745	Lu, c'mon... I had this.
+21746	~sl:0:2.02~Later, pussy farts!
+21747	Fuck you! Bye!
+21748	Not bad, Jay.
+21749	Fuck, man, we almost got yo' ass this time!
+21750	I don't know, I had the same question for you.
+21751	~sl:0:4.3~'Ey, don't tell me you scared to drive in this pussy-ass lil' bit of rain!~sl:0.24~C'mon, baby!
+21752	What the fuck? Fucking psycho!
+21753	Aw, damn. That was close though!
+21754	I'm out, yo, you playin'...
+21755	Ready to lose this time?
+21756	Why didn't you stick your ass out the window?
+21757	It ain't even that deep, bruh!
+21758	Last time was a fluke!
+21759	Mmm, no?
+21760	Exit twenty! Let's get it goin'!
+21761	We finna race to exit two! Let's go!
+21762	That's how we race in America! That's MyWay! Fuck yeah!
+21763	We'll see you there!
+21764	You crazy as hell!
+21765	Well, looks like we win.
+21766	Guess they didn't learn the first time.
+21767	'Ey, watch out!
+21768	Hey, go for it.
+21769	~sl:0:2.27~MyWay, bitches!
+21770	You got a foot cramp or something? Let's go!
+21771	Well, shit. Look who it is. We can totally take 'em this time.
+21772	Son of a bitch! That guy's a lunatic!
+21773	We finna goin' down to exit nine, a'ight?
+21774	Ooh, they almost had us though!
+21775	Yeah, yeah! Whatever!
+21776	Well, I guess that's a win.
+21777	~sl:0:4.31~Yeah, fuck goin' on? We turnt up in this bitch, twin!~sl:0.01:2.5~Out here in that stolo, nigga, we on that type of time!~sl:0~On my granny, bruh!
+21778	That's how we do it! You know we wasn't gonna let that slide!
+21779	Before you ask... hell no. I'm not doing that shit back.
+21780	Shut yo' lame ass up! Yo' ass got lucky!
+21781	Okay, this is... not how you win.
+21782	Yeah... a'ight, nigga!
+21783	'Ey! You ain't whippin' that shit right!
+21784	Wassup, what you waitin' on? Yo, c'mon, yo, let's go!
+21785	Yeah I did.
+21786	I'mma do what the fuck I want! Who the fuck is you?
+21787	~sl:0:3.36~Damn, got yo' ass, nigga!~sl:0.01~We ain't even really whip that ho, for real!
+21788	Not me...
+21789	'Ey, look who the fuck it is!
+21790	Don't get distracted!
+21791	~sl:0:4.61~Alright! Alright! Pretty good! Good shit. Good shit.~sl:1.19~Bye!
+21792	Maybe! If we can fit you in! We busy out here!
+21793	~sl:0:2.38~Hey, what's wrong? You scared?~sl:1.37~Woo! Let's go!
+21794	I don't wanna hear any bitching when you lose!
+21795	Okay! Take it to exit eleven! Show us what you got!
+21796	~sl:0:2.93~Sup? Too much American for you?~sl:0.22~Yeah, we're girthy like that!
+21797	Good shit, that was close.
+21798	Hey, maybe see you round.
+21799	Don't crash and die!
+21800	~sl:0:5.11~'Ey, yeah, man, come on... Flex on these hoes!~sl:0~Brrrap-brap-brap-brap! Yo!
+21801	We'll go to exit ten, alright?
+21802	Later, losers!
+21803	You got lucky, but that's alright.
+21804	Made it easy for you this time.
+21805	We see you again though, it's a wrap!
+21807	Bet! Finish line's exit five!
+21808	Sure, and you could practice getting off my back.
+21809	It's the pedal on the right!
+21810	Ah, who cares? C'mon, babe, let's go.
+21811	Better hope I don't clip your ass!
+21812	Fuck, it's the cops! Get outta here!
+21813	Sorry, can't hear you over the sound of you losing!
+21814	Yeah, yeah! Rematches don't even count!
+21815	Aww, what? C'mon, bro...
+21816	Alright... Crushed it, Jay!
+21817	Fuckin' get outta here!
+21818	He was my ride or die, you motherfuckers!
+21819	Don't fall, bitch!
+21820	What the fuck? Are the cops after you?
+21821	~sl:0:0.91~Yeah.~sl:0.23~Switch it up from backseat driver.
+21822	You really wanna give 'em a head start, huh?
+21823	You better not let these assholes beat us!
+21824	~sl:0:2.26~Ay, you got nothing to prove.~sl:0.45~But you should definitely say yes and win.
+21825	Guess we win...
+21826	Huh, déjà vu!
+21827	Hey, maybe a rematch sometime?
+21828	Hey thanks, nice driving.
+21829	We goin' to exit seven!
+21830	Hell yeah, Lu. They're fuckin' nowhere.
+21831	Well, guess you can't argue with that.
+21832	Dude, your girl is fucking annoying.
+21833	Hey... if you'd been driving, we'd have smoked 'em.
+21834	First to exit eleven!
+21835	Oh, shit... I think this guy is insane!
+21836	~sl:0:5.31~Amazing grace! How sweet the race!
+21837	Okay, guys...
+21838	We're not on a track, bro.
+21839	~sl:0:1.78~We done handin' out L's!
+21840	Losers!
+21841	Fuck yeah, first to exit twenty-one!
+21842	~sl:0:4.61~C'mon, let's race! Not scared of a little rain, are ya?
+21843	Feeling good?
+21844	~sl:0:4.13~'Ey, don't tell me you scared to drive in this pussy-ass lil' bit of rain!~sl:0.23~C'mon, nigga!
+21845	Argh, fuck! We almost had 'em, babe.
+21846	Woo! Bitches!
+21847	Hell nah, you got police on you?
+21848	'Ey, get up off me, bruh!
+21849	Not even close!
+21850	Yeah, fuck you too! Again!
+21851	Jesus, you tryin' to kill us?
+21852	Oh God, oh God! Quito! What the fuck?
+21853	Guess we'll see you there.
+21854	And... that's how it's done.
+21855	Can't hear you!
+21856	A'ight, we goin' to exit ten!
+21857	Get the fuck off her!
+21858	C'mon, step on it, Lu!
+21859	'Ey, the race over with. Go on ahead, slide, bruh.
+21860	~sl:0:2.35~Gotta be someone out here who ain't a pussy...~sl:1.64~C'mon, let's get out of here...
+21861	Exit thirteen gonna be the finish line! Let's get it!
+21862	Hey! We're too drunk for this!
+21863	Ah shit, we were right there!
+21865	You must be his bad luck charm.
+21866	'Ey, what the fuck you doin'?
+21867	~sl:0:2.08~Come on! Pussy!~sl:0.43~Do it, do it, do it! Let's go! Race us!
+21868	This feels kinda familiar, don't ya think?
+21869	Bet! Exit fourteen's the finish line!
+21870	So.... now we gotta race the cops.
+21871	Get 'em, Lu!
+21872	We can take that as a win.
+21873	Cops wanna get in on this too.
+21874	I guess they forfeit.
+21875	Hey, couldn't get lucky twice!
+21876	Hey, you're the pro.
+21877	~sl:0:3.21~Ohh! What the fuck?~sl:0.43:1.88~Tina!
+21878	What d'you expect?
+21879	Damn! We really cut it close!
+21880	~sl:0:2.92~Oh fuck! Fuck, fuck, fuck, fuck, fuck!~sl:0.24~My momma's gonna kill me!
+21881	Damn. I think they won.
+21882	Not gonna happen.
+21883	Well, don't crash or anything.
+21884	Bro! Stop fucking around!
+21885	Okay. Impressive multitasking.
+21886	Not bad at all.
+21887	~sl:0:3.93~Yeah, whatever! You're lucky we're drunk!
+21888	~sl:0:0.94~Aww..~sl:0.53~You do all that to impress me? 'Cause it kinda did.
+21889	Oh, shit! That lady's one of those "sicko-phants!"
+21890	By the way... fuck MyWays!
+21891	Yeah! Photo finish!
+21892	Ouch. Gotta watch the road.
+21893	We, uh- we lost that one.
+21894	Eh. Gotta let your man have something!
+21895	~sl:0:2.68~Nah, nah, nah, this one don't even count!~sl:0.22~I gotta take my shit to the shop, I was just testin' it out!
+21896	~sl:0.74~Shit, I ain't even mad at ya! You got us good!
+21897	Fuck 'em. Let 'em take their little victory lap.
+21898	Bitch! Ohh, bitch!
+21899	Yeah... isn't this your car?
+21900	Hell yeah, whoever gets to exit fifteen first!
+21901	~sl:0:2.01~If you really 'bout that action,~sl:0.11:3.27~go on down to... that gallery on Catalan Boulevard,~sl:0.14~across from the gun statue. They be racin' and shit.
+21902	Hey, at least you're good at this. You gotta have something.
+21903	Too late, buddy! I fuck like I race. To win!
+21904	A'ight, we goin' to exit eight, fuck nigga!
+21905	Tappin' out already?
+21906	Don't get your ass whooped for a third time.
+21907	Yo! He won in spite of you, sis.
+21908	That was cool, man.
+21909	That's all you got?
+21910	Niggas out here cheatin' bruh, nah!
+21911	Oh, fuck they jumped out!
+21912	Ahh! What the fuck are you doing?
+21913	Text and race!
+21914	Now we all know last time was a fluke.
+21915	That's how MyWay does it, baby!
+21916	Aww, that was close!
+21917	Yeah, that nigga trippin'.
+21918	Ah, shit. I thought we had 'em!
+21920	Hey, you're pretty good!
+21921	That's right, baby! VC champs!
+21922	Stop! This is my momma's truck!
+21923	We need to run that back, cuz, c'mon!
+21924	Hey, give you a coffee... you'd kick their ass.
+21925	We let you have that one.
+21926	First one to exit nine! Let's go!
+21927	Exit twenty! Try to keep up!
+21928	Okay! Exit six! That's the finish!
+21929	Yeah, I don't feel like a ten-car pileup today.
+21930	Eh, no fun if it's not a challenge.
+21931	Nice try. Maybe next time.
+21932	Yeah, and I hope you were taking notes.
+21933	Exit six the finish line, a'ight?
+21934	Yeah, a'ight! Keep bullshittin'!
+21935	How about I'm the getaway driver next time?
+21936	Well, I guess we're racing the cops now.
+21937	~sl:0:1.1~Hey, don't sweat it.~sl:0.7~You know, you're really hot when you lose.
+21938	Next time? Try winning! Feels great.
+21939	Damn, they're pullin' ahead.
+21940	Maybe next time!
+21941	You think we lost?
+21942	Finish line's exit one!
+21943	You don't think I'm really trying, do you?
+21944	It's always a good time, seeing you drive.
+21945	Now that was how it's supposed to play out...
+21946	~sl:0:1.75~Whoa! Are you literally insane?~sl:0.12~Calm the fuck down! We're just racing!
+21947	Don't let me catch yo' hoe-ass out in these streets!
+21948	Hey, look at the bright side, now we're even.
+21949	I'm tellin' you, bruh, them niggas out there be gettin' it in!
+21950	Yeah! We out here!
+21951	Exit ten! First one there! Let's go!
+21952	~sl:0:1.08~Yeah, whatever!~sl:0.28~Go fuck your cousin, bro!
+21953	How about exit fourteen? That's the finish!
+21954	Let's go! Let's go! Yo!
+21955	Shit... c'mon, Lu!
+21956	That's why I love ya.
+21957	Land of the free, home of the speed! Woohoo!
+21958	Good race, man.
+21959	That's still a win.
+21960	Damn. Shoulda just said no.
+21961	Don't be a pussy! Show us what you got!
+21962	Dude, you smoked those bitches...
+21963	Hope you learned your lesson by now.
+21964	Yes! We're goin' to exit five!
+21965	~sl:0:2.21~Okay, so what should we do now?~sl:0.41~Drive the speed limit and do our fucking taxes?
+21966	If you shut up next time, maybe your man there can focus.
+21967	We'll go to exit three!
+21968	Don't text and drive!
+21969	Crashing slows you down, you know.
+21970	Whatever! Thanks for the win, loser!
+21971	Yes! Fuckin' right!
+21972	Fuck it. Let's go.
+21973	Yup, that's all them.
+21974	Walk it off, babe.
+21975	We're not gonna let them get away with that, are we?
+21976	Wanna race us?
+21977	Oh my God, they just jumped out!
+21978	Ow?
+21979	~sl:0:1.54~Yeah, next time...~sl:0.45~without your fat ass in the car.
+21980	Okay! Okay! We're takin' this to exit thirteen!
+21981	Exit seventeen! See you there!
+21982	Hey, you won one!
+21983	Talk shit all you want, you still gonna lose!
+21984	Fuck this shit, bruh, let's go.
+21985	Hey, at least I don't have you in my car!
+21986	Nah, bruh, chill!
+21987	~sl:0:3.26~Ay, ay! Respect! Respect!
+21988	Man, they got us good.
+21989	Fuck! They're probably dead, let's get out of here!
+21990	Exit twenty-one! Let's see yo' slow ass keep up!
+21991	Looks like they're back for more.
+21992	Real shit, man. Go ahead.
+21993	Bro! You even know how to drive?
+21994	See, nah... this nigga on one, bruh.
+21995	We can still come back.
+21996	Maybe stick your ass out of the window next time.
+21997	Oh my God! There's a fucking body in the trunk!
+21998	Yeah, yeah. Okay, you fuckin' cooked!
+21999	Hope you had fun losin'.
+22000	Well, fuck you too! Woo!
+22001	Holy fucking shit, he's dead!
+22002	Woo! I thought they had us.
+22003	You scared to race in the rain?
+22004	Bro, who the fuck is that chasing you?
+22005	Both times, gotta give it to ya.
+22006	Alright. Let's go.
+22008	~sl:0:1.01~Damn...~sl:0.48~First rule of racing? Don't die.
+22009	You know these guys? If you're up for it, so am I.
+22010	Don't sweat it, babe.
+22011	Hell yeah, exit fifteen, let's go, let's go!
+22012	Don't fall, I ain't filming yet!
+22013	Fuck yeah! Get in their heads.
+22014	Hey, you too! Good shit, good shit.
+# --- nhom 0x370cb2389e8ced50 ---
+22015	It's not my concern.
+22016	~t~In Russian: Stop crying.
+22017	~sl:0:2.59~Please. You think you're on my level?~sl:0.77:3.25~Believe me, I don't stress and I don't break.
+22018	~tone~[exerting]~tone~
+22019	~sl:0.88:1.63~Let's do it.~sl:0.38:2.32~Strong. Strong. Strong.~sl:2.11:1.27~Okay.
+22020	Hey, I'll probably be around here a lot more if you ever wanna train?
+22021	What is this tension? I don't even remember your name.
+22022	Six... five... four... three... two... one...
+22023	~tone~[grunting] ~tone~C'mon... c'mon...
+22024	No more excuses.
+22025	Hey! Better watch yourself in here. Nobody will help you.
+22026	You think I look miserable because you're soft. Maybe you need to go back to baking your bread and cookies.
+22027	You got a problem with me or something?
+22028	~sl:0:1.23~Okay.
+22029	~sl:7.0:1.0~Okay...
+22030	~sl:0:0.97~Okay.
+22031	Shit, shit.
+22032	~t~In Russian: Again.
+22033	~sl:0.21:1.39~Okay.
+22034	That all you got left?
+22035	~t~In Russian: Bitch!
+22036	So we're on the same page, I plan on being around here whether you like it or not. 'Kay.
+22037	C'mon, do it. Do it, c'mon.
+22038	~t~In Russian: Push, push, keep pushing.
+22039	Yes, yes.
+22040	~sl:0:1.8~A frog should know its puddle.~sl:0.76~I don't want to put you in shame.
+22041	C'mon, isn't this supposed to be your happy place? You always look so damn miserable. Can't just be the roids.
+22042	~t~In Russian: And push.
+22043	~sl:12.5~Okay...
+22044	Look, I'm not trying to be your competition.
+22045	~t~In Russian: One more.
+22046	~sl:0.34:4.58~You can never. How? You can't pretend.~sl:0.08:2.62~In here you must show who you really are.
+22047	Argh, c'mon!
+22048	You better calm down and go find somewhere to sit.
+22049	~t~In Russian: Little dolly bitch.
+22050	~t~In Russian: Don't give up, Raina.
+22051	~t~In Russian: What're you waiting for?
+22052	Walk away. Now.
+22053	A frog should know its puddle. I don't want to put you in shame.
+22054	~sl:0:2.95~You know, maybe we should get a little competition going.~sl:0.34~We can box, lift, whatever. Get this tension out the air.
+22055	Argh shit, shit.
+22056	~t~In Russian: C'mon, stop crying.
+22057	Calm down and show respect. Go sit somewhere, okay?
+22058	~sl:0:5~But I can also bring hell to your life, you know that? I can make you quit.~sl:0.24:4.22~Yes, you show up. It's good you here. It's enough for you.
+22059	~sl:0:2.37~You look like you know what you're doing.~sl:0.42~Can you show me a few things?
+22060	~t~In Russian: Push!
+# --- nhom 0x0a1a02abdaa4b870 ---
+22061	Yeah a'ight...
+22063	'Ey, the fuck?
+22064	Good footwork!
+22065	Hol' up... the fuck is all that?
+22066	Bitchass...
+22067	Oh shit, that's right!
+22068	'Ey, how you doin?
+22069	Aw hell... ain't no way...
+22070	'Ey, you gonna have to move.
+22071	I don't got time for that.
+22072	Aw, damn...
+22073	On that bullshit...
+22074	Shit... we gonna have to clean that up...
+22075	Aw, man... fuck no...
+22076	Let's get it goin'!
+22077	C'mon, bruh...
+22078	Good shit, good shit.
+22079	Uh, a'ight... I'mma let you rock.
+22080	'Ey, 'ey!
+22081	Keep doin' yo' thing then, I guess.
+22082	Ope.
+22083	'Ey get up off me like that.
+22084	'Ey! Chill out.
+22085	Oh nah... Lame ass...
+22086	Out here gettin' that money.
+22087	Yeah, but anyway...
+22088	But yeah, like I was sayin'...
+22089	Oh... wassup, you good?
+22092	These niggas, man...
+22093	Lemme see what up...
+22094	'Ey let me breathe, bruh.
+22096	A'ight... so what you was sayin'?

@@ -1,0 +1,225 @@
+# GTA6 VIET HOA | phan final_p0711 | 221 dong | id 421404-421624
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 221 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0711_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+421404	I just finished the last meditation location. I feel good. Like everything's still messed up, but I'm good. There's this one final spot, we should do it together.
+421405	Found a lab in Crosstown. All good now.
+421406	A blue base card featuring Ratface, hero of The Legends of Ratface.
+421407	A&L Surf Mart
+421408	Rodgers Ranch Saloon Range
+421409	Unique Nagasaki SFB 1000 used to rescue Dre'Quan and KD from Cash City. Comes with custom mods and an iridescent finish.
+421410	Hold and release ~INPUT_OPEN_WHEEL_MENU|UrgentPulse~ to open your loadout
+421411	Help Free the Orca
+421412	[dog barking]
+421413	KD's SFB 1000
+421414	Spawns an Airboat 09.~n~~n~~b~To unlock:~b~ Complete 5 survival challenges.
+421415	Meet the Stuntman
+421416	Sex doll trade at Port Vice City
+421417	1. Dot, dash, dash, dash, dash~n~2. Dot, dot, dash, dash, dash~n~3. Dot, dot, dot, dash, dash~n~4. Dot, dot, dot, dot, dash~n~5. Dot, dot, dot, dot, dot~n~6. Dash, dot, dot, dot, dot~n~7. Dash, dash, dot, dot, dot~n~8. Dash, dash, dash, dot, dot~n~9. Dash, dash, dash, dash, dot~n~10. Dash, dash, dash, dash, dash~n~~n~Figure 1.3. Numerical Morse Code~n~HEWITTS PRACTICAL MORSE CODE - Page 13
+421418	OK You are locked IN mama. just come by the Cellerica campus when ur ready for ur initiation ceremony. ahhh ur gonna be a Whisper!!!
+421419	That dude south of Watson Bay
+421420	Gotcha. We'll look into it.
+421421	Stop by the Front Desk
+421422	Transaction failed
+421423	A special gold card featuring Ratface, a hero from the ED Comics Universe.
+421424	By Rebecca Nollis~n~~n~Missing diver Ronnie Layzell has been officially declared dead by the Mariana County Sheriff's Office.~n~~n~In a statement, the sheriff's office said the disappearance of the 31-year-old Moreau resident had "enjoyed the full attention of this office for the past 37 days. But due to budget restrictions and allegations about Layzell's colorful past, the office has determined that it can no longer continue the search".~n~~n~A spokesperson added that if any members of the public are willing to search for Layzell, this will be appreciated by the members of his family who are not estranged from the man. "It may also earn the gratitude of Ronnie himself if he is still alive, which officially he is not," said the spokesperson.~n~~n~Layzell was last seen at Moreau River docks in his scuba diving gear with an aqualung in one hand and a bottle of whisky in the other. Layzell's family said this was his preferred preparation for dives. The sheriff's office spokesperson denied rumors that the police had opened a betting pool over whether it was the whisky or the sharks that got Layzell in the end.
+421425	Jason ~BLIP_EMOJI_RELATIONSHIP_FROSTY~ (frosty)
+421426	Unique Wild Boar
+421427	Hard-to-miss Maibatsu Caddy festooned with large balloons. Found in a garage at Mount Hailes Country Club.
+421428	Use the Scooter Bros app to manage, deliver, and repair your owned and stored vehicles.~n~~n~Select a vehicle to ~b~request~b~ a service. They can make roadside repairs, or bring your vehicle to you fully repaired for a fee. If your vehicle is ~b~impounded~b~, they'll retrieve it at additional cost.~n~~n~Increase your vehicle storage by purchasing more garages around Leonida.~n~~n~~b~Tip:~b~ Upgrade to Scooter Bros Premium to gain access to up to three free services each day.
+421429	Take Explosives Pack (~1~/~2~)
+421430	I'm kinda busy right now, man, but I'll try to get up there soon.
+421431	Large bear that has evaded the Wildlife Conservation Department for years, with sometimes fatal results. Dangerous if provoked.
+421432	~b~Tip:~b~ Press ~INPUT_INTERACT_LOCKON~ and press ~INPUT_AMBIENT_INSPECT~ to more closely inspect your surroundings.
+421433	Beach Day
+421434	Prism Gallery
+421435	Release to Dismiss
+421436	Rob the dollar store
+421437	Hathaway Apts
+421438	ooopsies
+421439	Number
+421440	JAMES BOWERY~n~LIBERTY CITY WRATH~n~TCK | 1,468~n~FF | 21~n~SCK | 39.5~n~INT | 30~n~POSITION: LB~n~NUMBER: 72~n~~n~OFFICIAL PARTNERS OF AFF | PRIMO
+421441	Payment requested
+421442	Visit King Gator Adventure Golf
+421443	Lu, come to the spot where D wanted to meet. Waiting until you get here.
+421444	Excuse me? Where the hell do you think you're going?
+421445	LOB DUNKS~n~~n~LOS SANTOS PANIC~n~~n~NIKKANDER ORLOV~n~LOS SANTOS PANIC~n~PPG | 19.5~n~3P% | 40.5~n~BLK | 0.8~n~REB | 10.8~n~POSITION: C~n~NUMBER: 24~n~~n~OFFICIAL PARTNERS OF LOB | PRIMO
+421446	Flip Flop House
+421447	~BLIP_VEHICLE_BROKEN~ Broken Down Vehicle
+421448	Search Light
+421449	Eat (~2$~)
+421450	Damn it got late, I'm coming back.
+421451	Expertly-modified assault rifle with a camo wrap. Taken from a group of gunrunners operating out of a Balsero warehouse.
+421452	Yasmani is after a custom necklace. It might be stashed at Emilio's convenience store.
+421453	Fracking Meetup
+421454	@fuckuthought
+421455	Cal's L35P
+421456	I gotcha man
+421457	José Bermúdez
+421458	Two-Headed Gator
+421459	Head back home
+421460	An expansive golf course at a country club in Leonard County. Play all holes in any order or try the driving range.
+421461	Atlantic Ave - U
+421462	Lucia (Yolanda phone)
+421463	OMW. Tell him I'm close by.
+421464	Ranges Unlocked
+421465	SCRL LOCK
+421466	Only 500k. Thanks
+421467	Snapmatic Golf Course Alligator
+421468	Press ~INPUT_SPRINT~ to swim faster, and press again to speed up further. Hold ~INPUT_AIM~ to strafe in the water or swim backwards.
+421469	Harper Apts
+421470	Moreau River
+421471	FERNANDO SAVAGE~n~"No, no, no. This was completely the wrong move for Fernando. He looks like a swordfish. At some point, you have to just start over again. Someone tell him to give me a call".~n~~n~CRISTINA GÓMEZ~n~"She caught the 34GG wave perfectly. However, the "dainty" look is going to be super popular this season, so I'd consider dropping down to a 28B for the summer".~n~~n~ANGELINA BOZAR~n~"I can remember when we used to call Angelina "The Hamster!" Not anymore! Now it's more like The Mantis! I expected her to look better this way, but it turns out she's just unattractive".
+421472	@KairiJaney
+421473	Got it, making sure you're all good.
+421474	Paint-sprayed Pegassi Vitello discovered outside a similarly-decorated home in Capri.
+421475	@BikerBoyBingus
+421476	Prison
+421477	@SigmaWolf_8
+421478	Stunt challenge complete ~BLIP_AMBIENT_ACTIVITY_BASE_JUMP~
+421479	Quick Photo
+421480	Serious Modder
+421481	Cruise Control
+421482	We'll think about it
+421483	Andrés' jet is about to land.
+421484	It's bass season and for folks in the bay who like the leaf, that means "goooood bass eatin' and big ass chiefin'!" Following extensive research with his buds, here are Flett's weed strains to pair with your catch:~n~~n~BANANA GELATO~n~"Set sail on this skunky creamy, indica motherfunker. Its nutty notes of pineapple and coffee take your dish into tropical bass heaven!"~n~~n~BIG CAT MUSK~n~"This hybrid blue cheese ammonia-flavored aphrodisiac will leave you ravenous for a piece of bass ... And ass! Don't say we didn't warn you."~n~~n~SAN ANDREAS TOAST~n~"Fry up some bass and your brain with this velvety violet sativa strain. No tellin' what kind of fishy flavors you'll cook up on this rocketship."
+421485	Game on bitch
+421486	Cards Found
+421487	Requires compatible handle
+421488	A shady looking mechanic where vehicles go in, but don't come out.
+421489	STEP 3~n~THE LANGUAGE OF WINE~n~~n~Weave these words into conversation when discussing wine to hack your way to wisdom.~n~~n~Acidity~n~Aeration~n~Body~n~Bouquet~n~Corked~n~Crush~n~Dry~n~Earthy~n~Flabby~n~Full bodied~n~Grenache~n~Hot~n~Imperial~n~Legs~n~Maceration~n~Noble rot~n~Organoleptic~n~Plonk~n~Rough~n~Spicy~n~Stemmy~n~Tannin~n~Vinification~n~Weight~n~~n~*Turn to our glossary towards the back pages
+421490	Swamp Cabbage Rd
+421491	@RecordProducer
+421492	Goliath Global Quarry Railroad
+421493	Screen Narration (Off)
+421494	Lucia is currently busy. Head to the Jack of Hearts ~1b~ to meet Dre'Quan and Boobie.
+421495	You gone? Come up to the office asap.
+421496	@nellbell__4
+421497	RC
+421498	Fuel low ~BLIP_STYLE_VEHICLE_STATUS_FUEL_MEDIUM~
+421499	Cedar Banks Rd
+421500	Cream Longhair
+421501	More cops. Not good.
+421502	"Crunch! Careful what you wish for, Wee Wee..."~n~~n~"Wh-what happened t-to the creature?!"~n~~n~HE SEARCHED ALL OVER FOR THE PERFECT HOLE...~n~~n~ONLY TO GET WHACKED OFF IN THE END.~n~(SHINK!)~n~~n~"Ew! What's that smell?"~n~~n~"You said I'd poop myself. Hehehe!"~n~~n~"Wee Wee! It's making my eyes burn!"~n~~n~"It's the chocolate-dipped hot dog massacre!"~n~(HAHAHA HAHAHA)~n~THE END
+421503	Dessert stall serving ice cream and milkshakes to go.
+421504	LOAD
+421505	I'll get to it when I can you fucking weirdo. Gotta get that lure.
+421506	Make 5 modifications to your vehicle using a mod shop.
+421507	Juice Stall
+421508	Failures
+421509	Fish Lost
+421510	I'm at Abe's. You coming?
+421511	The Toss Spot - Capri
+421512	@EuroformAutomotive
+421513	@FisherFace
+421514	~BLIP_STYLE_ACTIVITY_GYM~ Strength Exercises
+421515	@TheoAce76
+421516	Vysser
+421517	@andrew_hova
+421518	Tue
+421519	Press ~INPUT_SELECT_NEXT_WHEEL~ to go back to your weapons and equipment
+421520	TV 355 - Bayside
+421521	MEDIA STOP
+421522	Shut the fuck up, Eddie.
+421523	Brock's Antiques
+421524	Vice-Dale Fire Dept.
+421525	This is our spot in Hamlet.
+421526	@Thunder_Bucks
+421527	Zones Completed
+421528	Old Shipwreck
+421529	Roadside Mexican restaurant, good for a cheap bite to eat.
+421530	Boobie's '85 Emperor
+421531	Hey, the longer we leave Mattia hanging, the less I'm sure you wanna do this. Talk to me...
+421532	Leonida Fry Guys
+421533	@Beer.Food.Sport
+421534	[♪ ominous music ends ♪]
+421535	Your petition for leave to visit Liberty State is denied. Probation first. Get settled into a routine. Then we'll see how you get on.
+421536	Calder Marquis
+421537	People & Opportunities
+421538	Plantfaced Vegan Burgers
+421539	Marshland Animal Park South
+421540	@papa_kaka
+421541	Nuestra Señora de la Ética Laxa
+421542	They specialize in luxury sports cars and SUVs, but offer basic services for any vehicle.
+421543	Sorry not trying to sound like a bitch
+421544	Rodgers Ranch - Cops & Robbers Range - Intermediate Challenge
+421545	Art Shop Acid Front
+421546	MALENA~n~TOP TWERKER~n~~n~JOH
+421547	Press ~INPUT_AIM|PromptId=CTX_AIM,Gutter~ or ~INPUT_ATTACK|PromptId=CTX_AIM,Gutter~ and aim around until you locate a signal
+421548	Yasmani now buys stolen goods at his shop ~1b~
+421549	If I have time.
+421550	@firedup84
+421551	Pigeon Plum Rd
+421552	Brian will pay for any ~b~narcotics~b~, ~b~jewelry~b~ and ~b~marked bills~b~ dropped off at his lockup.
+421553	Keep up your training!
+421554	[trash rustles]
+421555	Hey man, still got work for u on the boat. Come thru
+421556	Hold ~INPUT_SHOW_SWITCH_CHARACTER~ and press ~INPUT_SCRIPT_RUP~ as a quick way to reach out to your partner. You can also call them directly from the Contacts app ~BLIP_APP_CONTACTS~~n~~n~When together, set a destination to a location to hang out at and spend some time together.~n~~n~~b~Tip:~b~ After a busy day out together, it can be worth heading home together ~BLIP_STYLE_SAFEHOUSE_INTIMACY~
+421557	(Location/Site) Kalaga Tower~n~(Personnel) A. Majuelo   P. Jermaine~n~~n~Date | Time | Notes~n~~n~June 13 | 0700-1300 | Storm. Less than 1mi visibility. Wind W 50mph. Oh no it's a storm what can we do to entertain ourselves... AM~n~~n~1300-1900 | Still storm. Radio busy but so are we lol. Moreau weird though. Lots of voices over there??~n~~n~Switchback watchers maybe? Or Cortez? Why would you go over there in this weather? Literally could not pay me to go to that party. - PJ~n~~n~1901 | Yoink. Back to bed. - AM~n~~n~2300 | NOTE TO SELF. WE NEED TO BURN THIS LOGBOOK LOL. - PJ
+421558	Teresa
+421559	What's up with those '70 Riata shells?
+421560	A rare, colored variant of the more common mottled duck, sometimes sighted on bodies of fresh water around Leonida. A gentle kill will preserve the quality of the carcass.
+421561	Press ~INPUT_ATTACK|PromptId=CTX_CHARGE~ to pull the cue back
+421562	Go shopping now.
+421563	Gellhorn Roadworks North
+421564	~b~Tip:~b~ With help from your partner, you can carry up to four stash bags at a time.
+421565	LOB DUNKS~n~~n~LAMONT BERRY
+421566	LaDonna's Soul Food
+421567	Teniente Manana
+421568	(~1$~) Very Low
+421569	Sit & Watch
+421570	@auntsara
+421571	Hamlet Pawn Shop
+421572	Girl just smoke one of the other ones.
+421573	~b~Kolt & Associates~b~ are using several levels of this abandoned motel as a large drug dealing operation, selling opiates to customers on the first floor.
+421574	A Better You
+421575	@PixieSugar
+421576	Save For A Rainy Day
+421577	Brightness
+421578	Requires Pry Bar
+421579	Two Pricks In The Bush~n~Tiffany Pussoir~n~The Liberty Tree Bestselling Author
+421580	Shoulder
+421581	NINE1NINE has locked up due to a disturbance. Come back when things cool down.
+421582	Change Control Scheme?
+421583	Meet Brian and Lori to discuss an introduction to his contact. Someone who might be able to help with your problems.
+421584	Overarm
+421585	@Pistol1Sistr
+421586	All good. Bring it down whenever.
+421587	@BigJoes_CarWash
+421588	Kenton has more information on the medallions. Stop by his shop when possible.
+421589	Bar at the Doigt d'Or, serving champagne, cocktails, and other drinks.
+421590	Press ~INPUT_SCRIPT_LT~ or ~INPUT_SCRIPT_RT~ to swing the kettlebell up and press again at the top of the rep to lower.
+421591	Class Act Comet
+421592	Aqua Route
+421593	You okay baby? I had a dream you were in the middle of the desert, no water, you died.
+421594	You know about the pussy palace?
+421595	@RufusMaximus_XPM
+421596	Jason, Raul, and Lucia meet up in the planning room to discuss the plan to infiltrate the bodybuilder gang.
+421597	You can't cast out if the boat is traveling too fast.
+421598	Sniper Zoom In
+421599	Belpoint Strait
+421600	Genesis
+421601	Exit Shaving
+421602	RON Gas - Little Cuba
+421603	Coffee stall serving drinks and baked goods.
+421604	Taking a jog, ~1~.
+421605	The brightness of the darkest parts.
+421606	Annis Hellion
+421607	You home? Marv said we got company??
+421608	Broken heart
+421609	@suspiciousfrog
+421610	Red-Bellied Woodpecker
+421611	Blessed Market
+421612	Pegassi Toros with a donk conversion and a custom finish, kept at a house in La Perle by San4San.
+421613	Injured
+421614	Plunge Masters Deep Sea Chalet
+421615	By Talia Arya~n~~n~They say the road to hell is paved with good intentions. Never has that been truer than when Dodos Rising, the eco-warrior activists, broke into the Bluegrass Chimp Sanctuary and freed a chimpanzee called Clive.~n~~n~Little did the green guerillas realize that they had unleashed more wildlife than they bargained for. Unfortunately, the Sanctuary has divulged that Clive was receiving treatment for an array of sexually transmitted diseases. This, coupled with Clive's affectionate nature, makes him a seriously unsuitable romantic partner.~n~~n~A spokesperson for the Sanctuary had this advice: "Just remember, no matter how tempting he may seem at face value, do not have sex with Clive, unless you enjoy pissing fire and having your genitals look like they're sprouting mushrooms."
+421616	Btw, have u seen the video of those fucking locos who pulls ATMs out of walls? Ay Dios Mio all that $$$ just flying lol. They use a winch trunk, just like the one parked in the back of my store. Just saying.
+421617	N02 - VCIA to Washington Beach
+421618	Take Off
+421619	Put on accessories or steal a new outfit to make it harder for cops to recognize you ~BLIP_STYLE_HEAT_APPEARANCE~~BLIP_STYLE_HEAT_OUTFIT~
+421620	Use your flashlight to look around.
+421621	Safe code from Yasmani: 0161
+421622	3-Point - Beginner
+421623	@DrainBerry55
+421624	Randy wants a Mamba GT that's parked at a mansion at Leaf Links. Find the keys and get it to his showroom.

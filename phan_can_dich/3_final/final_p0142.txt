@@ -1,0 +1,318 @@
+# GTA6 VIET HOA | phan final_p0142 | 313 dong | id 251180-251492
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 313 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0142_ban_dich.tsv
+# --- nhom 0x4976b56a712d196a ---
+251180	You wanna leave here in cuffs? That it?
+251181	C'mon, that means you. Let's go.
+251182	We have a confirmed casualty on scene.
+251183	Running westbound now!
+251184	Don't move, no not move!
+251185	Eyes on her rifle!
+251186	846, I'm gonna keep moving.
+251187	I heard way worse than that already today.
+251188	Yeah? What's with you?
+251189	Hey, get going.
+251190	Eyes on her hands!
+251191	846, I'm here.
+251192	You getting into something around here, or what?
+251193	Let me see your hands, you're under arrest.
+251194	846, nearly done here, heading out soon.
+251195	Hey! Stop running!
+251196	You're trespassing here. Can't be doing that.
+251197	Vehicle's empty.
+251198	You need to listen to me. Put it away now.
+251199	846, pursuing runner east!
+251200	Moving to PIT again!
+251201	Come out! Show us your hands and come out!
+251202	You been causing problems here? Because you match the description for an assault suspect.
+251203	846, no visual on any of the subjects. None of them.
+251204	Police matter, clear the area.
+251205	I can't reach 'em!
+251206	Come on, does anyone have a visual?
+251207	Hey, yo, shit! Hey, hey!
+251208	846, subjects are all running, I'm in pursuit.
+251209	846, incoming units head to the north side.
+251210	846, I got 'em.
+251211	Hey, don't be stupid, stop there now!
+251212	846 on scene!
+251213	We're clear over here!
+251214	Shots fired! Shots fired! I'm getting shot at!
+251215	Can't help you right now.
+251216	I need to make some space here, move back!
+251217	Dispatch, got a subject description here: white male, 5'10, medium build.
+251218	846, subject is running east!
+251219	Yeah so, I got too much going on to deal with... this.
+251220	Dispatch, suspect is in the water.
+251221	Direction is now east!
+251222	846, I don't have eyes on subject, I'll keep looking.
+251223	Move up now!
+251224	You don't have a lot of choices! Just come out!
+251225	Hey, take it easy! Tell me what's going on!
+251226	Now hands! Show me your hands!
+251227	Okay, turn around, put your hands behind your back.
+251228	846, send backup now!
+251229	Make sure you check over there!
+251230	We gotta wrap this up, let's go.
+251231	Move this thing right now!
+251232	Hey, stay with me! You're gonna be okay!
+251233	We're about to get fucking killed, where's NOOSE?
+251234	Damn... How are they so fast...
+251235	Dispatch, got a person wearing a mask here.
+251236	I got him, got a visual!
+251237	Yeah, that's her! Moving in! Send backup now!
+251238	I said not to come back here. And now I'm saying you're under arrest. Let's go.
+251239	Holy shit, officer down here! Officer down!
+251240	You're under arrest, let me see your hands.
+251241	Get that backup now!
+251242	Dispatch, gonna talk to someone here, see if they know anything.
+251243	Suspect isn't slowing down!
+251244	Don't move! Do not fucking move!
+251245	They spun out!
+251246	Dispatch are you there? Where's our goddam backup!
+251247	Keep him pinned right there!
+251248	The fuck you doing take cover!
+251249	Get out now! Right now!
+251250	Shit, guns! Guns! They're armed!
+251251	All clear in the vehicle.
+251252	Dispatch, got it under control, no backup needed.
+251253	846, I can't see anything down here.
+251254	Come on, back to it.
+251255	If that gun goes up you will get shot!
+251256	Don't do it again.
+251257	Let's just keep them all where they are, backup will be here soon.
+251258	846, subject is a Hispanic female, medium build.
+251259	846, speeding up to try another PIT.
+251260	Move your vehicle now!
+251261	I'm gonna need you to blow into this.
+251262	Hey, you don't wanna follow a cop. They're not all as nice as me.
+251263	Hey... let's just talk about this back at the station, okay?
+251264	Set the box! Lock it down!
+251265	Okay, both of you, you're under arrest.
+251266	846, on location, got visual on subject.
+251267	Put your hands where I can see them now!
+251268	I need this area clear, make some room!
+# --- nhom 0x4dccefdad85a178e ---
+251269	Suck on ass, you piece of shit!
+251270	Oh it's a party, huh?
+251271	Better not fuckin' push it, asshole!
+251272	Whatever, I'm not wastin' my time on a shithead like you!
+251273	Oh yeah, definitely...
+251274	Just give me a sec...
+251275	I'm not dumb, I know you're in here!
+251276	Yeah I'm just gonna head out...
+251277	You hear me, shithead? You can't be here, you gotta go!
+251278	You talkin' shit to me 'cause you wanna hook up, is that it? You couldn't handle all this. I'd break you.
+251279	Got your stupid ass!
+251280	Okay, okay, we got a safe you know! In the back! I don't know the combo though, they don't trust me with that kinda shit...
+251281	Fuck it, last time I stood up to a robber I didn't even get a raise or nothin'. Do your thing.
+251282	Think it's, uh, time for me to go...
+251283	Keep pushin' this shit I'll shoot your ass!
+251284	Nope, you can't come in here. My shift, my rules, bitch!
+251285	I'll call the cops on your ass!
+251286	Duh...
+251287	Ugh... people are feral out here, I swear...
+251288	Oh no, you gonna shoot me? Go ahead, try it...
+251289	You're just jealous, bitch...
+251290	Don't hurt me, come on! I've never done anything that bad!
+251291	Your dumb ass again? What the hell do you want?
+251292	Thanks a bunch...
+251293	Damn right. Now fuck off!
+251294	Um rude, can you give me a little space please?
+251295	What, you like what you see? Look me up on Peekhole, got a discount on butthole pics right now.
+251296	I fuckin' hate it when shit gets psycho like this, I'm done! Fuck this job!
+251297	Hey! Uh-uh, no, you're not allowed over there!
+251298	Wait, shit, what're you doin'? What're you doin'?
+251299	Cut that shit out or I swear to fuck I'm callin' the cops!
+251300	You sad fuckin' freak!
+251301	You up?
+251302	Hate to be that bitch, but we gotta get back in...
+251303	Jesus, what is wrong with you?
+251304	Okay, Jesus, I'm opening it!
+251305	Wait... 'scuse me?
+251306	Uh. Hi...
+251307	Choke on an asshole!
+251308	Move your ass, please!
+251309	Oh shit... leave me alone!
+251310	You better pick that shit up!
+251311	You fuckin' asshole, get off of me!
+251312	You need somethin', or?
+251313	That little bitch right there!
+251314	~sl:0:2.02~A store around here got robbed.~sl:0:1.64~And not by anyone I know!~sl:0:3.13~Usually, it's a cousin, or my dealer,~sl:0:1.85~or a guy I'm hookin' up with...~sl:0:2.31~but, this was just some random person.~sl:0.16~I prefer when it's someone local robbin' us, you know?
+251315	Oh my God this is so embarrassing for you, you don't got enough cash!
+251316	That's it... I'll fuckin' use this!
+251317	Um, the fuck you think you're doin? Off-limits, bitch!
+251318	Yeah, that's right! And tell your friends I ain't a bitch to fuck with!
+251319	Whatever, this is stupid, just like you!
+251320	Cops are comin', motherfucker! Hope they use their shockers on you. I got shocked once, shit my pants. Hope that happens to you...
+251321	You weird as shit, but... I kinda fuck with it...
+251322	Uh... where the hell'd that come from?
+251323	Hey, do you know you're fuckin' with here?
+251324	Wait, why should we care? It's not our money! I'm not tryin' to get shot for someone else's money!
+251325	Jesus, fuck, I should kill you!
+251326	I'm serious! Get your ass outta there!
+251327	You better listen to him! I seen him knock motherfuckers out!
+251328	I'mma get right on that for ya!
+251329	I get that a lot actually, thanks...
+251330	You better listen to her She's dumpster fightin' league champion! It's like cage fightin', but in a dumpster.
+251331	This shit helps my skin look nice, I ain't ever quittin'!
+251332	I ain't afraid to start shootin'! I've done it before!
+251333	You can check the back, there's shit there, okay?
+251334	This the last time I'll tell ya... put that goddamn weapon away!
+251335	You think I care? That shit you bought? I spit on it an hour ago. I spit on half the shit in this store, just for fun! Enjoy my saliva, freak...
+251336	Calm your shit, alright?
+251337	Hold on, wait!
+251338	Why the hell'd you do that?
+251339	Okay well I'll see ya around...
+251340	I said don't touch me, freak!
+251341	Uh, sorry, you need somethin'?
+251342	You waiting to get slapped in the mouth? Fuck off!
+251343	Yeah, yeah, whatever you want!
+251344	Screw you, freak!
+251345	You wanna go to jail? Twelve of my cousins are in jail... trust me, it sucks balls.
+251346	No, uh-uh. Fuck that, and fuck you...
+251347	You gonna clean that shit up?
+251348	I know you're just bein' mean to me 'cause you got a big fat crush...
+251349	Somethin' wrong! I might be paralyzed! Do I look paralyzed? 'Cause I feel paralyzed!
+251350	Better not see you 'round here again!
+251351	There you go, got what you wanted, cops are on the way!
+251352	Well momma's gettin' outta jail later, so that's good. I give her three weeks before she's back in.
+251353	Hey, shithead, I'm talkin' to you!
+251354	Hey, get your ass down from there!
+251355	Okay, you comin' back because you want me to whoop your ass? I'm ready!
+251356	Why the fuck are you still hangin' around, you tryin' to hang out now? Nah, the energy is weird!
+251357	Stupid-ass weirdo...
+251358	Oh, didn't get enough of me the first time?
+251359	Oh, look who's back...
+251360	I'm sick of this!
+251361	Hey! You leave her alone!
+251362	Know what? I ain't lettin' you treat me like this! We are done here, got that?
+251363	You already got it all, okay? Now just leave everyone alone!
+251364	Fuck this, do what you want, I don't got enough shits to give...
+251365	Welp, best part of my day just ended...
+251366	Really? How 'bout you fuck off?
+251367	Just leave me the fuck alone!
+251368	Ugh, really? Gross...
+251369	That's right, bitch, you can't handle this!
+251370	What, you think I'm dumb? I saw you rob that other spot! I ain't your sloppy seconds. Get out!
+251371	C'mon, can't you just leave me alone?
+251372	Nope, turn your ass around! I listen to the police scanner in case any of my friends get arrested, and I heard them talkin' about you!
+251373	You fuckin' done? 'Cause now you gotta leave!
+251374	Go ahead, keep tryin'!
+251375	Keep bein' a bitch, I don't care, I'm ignorin' your ass now!
+251376	I'm not givin' shit up to a nasty little bitch like you!
+251377	You don't scare me... I'll call the cops!
+251378	What? Like, who even are you?
+251379	You ain't getting shit except a baton up your ass... I will call the goddam cops!
+251380	Can I get a little help here? I'm about to tear this bitch a new asshole.
+251381	Hey, all y'all...
+251382	Bitch, I make minimum wage, I ain't fuckin' with this bullshit...
+251383	Money's in the register, just take it!
+251384	You slow or somethin'? You see what I got here, right?
+251385	Goddamn shit... fine! Fuckin' fine!
+251386	God fuckin' damn it, fine!
+251387	You're supposed to leave now! Ain't you ever done a robbery before?
+251388	Oh fuck, wow... goddamn...
+251389	You don't wanna do this! I'm likable and shit!
+251390	Wait, what? Are you talkin' to me?
+251391	Hey, you psycho fuck, quit messin' with shit!
+251392	Uh-uh, not in here! Take that shit outside!
+251393	Oh, you on that Kitty Litter? You're like, the fifth customer today! Who's sellin'? I need to find a new guy.
+251394	Hey! The more you ignore me, the louder I get!
+251395	What you doin' back here, you tryin' to get shot?
+251396	Okay, sorry you have a shitty personality.
+251397	Hey, hey, c'mon!
+251398	Fine, ya little bossy bitch, you do it!
+251399	Ow! Fuck was that about?
+251400	You just hangin' out? I get it, I'm good company!
+251401	Yeah! My cousin works at a gas station down the way, rob him, he's a little bitch!
+251402	You took everything we got, okay? Now just leave me alone!
+251403	Uh, do you know me or somethin'? Maybe you were in prison with my sister, everyone says we look alike...
+251404	If you don't turn around and get the fuck outta here I'll blow your fuckin' brains out, I don't even care.
+251405	Hi there...
+251406	You think this is a joke? It ain't, you gotta go!
+251407	Are we doin' this or what, huh?
+251408	We just gonna give in? We could whoop this piece of shit if we wanted to!
+251409	Hey, who you think I'm talking to here?
+251410	Shit... what?
+251411	Rough this one up real good...
+251412	You know we got a bunch of cameras in here, right? Maybe the news'll pay me for this footage. Oh shit, I'm gonna be rich...
+251413	We're cash only, but there's an ATM right over there. We had to switch because we got caught stealin' people's credit card numbers... shit I'm supposed to stop telling people that.
+251414	Hey, you can't go in there...
+251415	Hey, buy somethin' or leave! I'm tryin' to take some workplace nudes for Peekhole. People pay big for those.
+251416	911? Some stupid shithead's tryin' to rob my store! Get your asses down here!
+251417	What the fuck, those ain't free to take!
+251418	Fine! Fine! You know what, I'm done wastin' my time!
+251419	'Kay. Well. Bye...
+251420	Psh, I dunno!
+251421	I'll get security over here, they'll whoop your fuckin' ass and I'll video the whole thing.
+251422	Quit bein' so immature!
+251423	Hey, just leave everyone alone and I'll give you what you want, 'kay?
+251424	Can you just stop? Please!
+251425	911? I got a trespasser here and they ain't even fun!
+251426	Alright, comin' right up!
+251427	You enjoy now, okay?
+251428	Whoa, shit, I ain't into this at all...
+251429	What can I help ya with?
+251430	Eh, got another mole... guess it's kinda cute.
+251431	Whoa, Jesus, shit!
+251432	Yeah, that's right, I knew you were scared!
+251433	I'm good, I don't give a shit, least I got a good story out of it...
+251434	Can I fuckin' help you?
+251435	Nope, fuck that. Fuck that...
+251436	Damn, most people I know are stupid, but you stupid stupid. It's bulletproof glass!
+251437	Register's empty! Fuckin' dumbass...
+251438	If you put this fucker in the electric chair can I come watch?
+251439	Whoa shit, not my drama! I'm outta here...
+251440	Ugh, I hate this thing!
+251441	A little busy, sorry...
+251442	What do you want, you creepy fuck?
+251443	Oh shit, wait, not you again...
+251444	They better give me a goddam raise after this shit...
+251445	Just turn around... and walk away!
+251446	What the hell, why are you back? You better not ask for my number! Robbing people ain't charming, asshole!
+251447	Ya little shit...
+251448	What the fuck are you doin'? You can't be here...
+251449	Guess I gotta get back to it...
+251450	What the hell, psycho? Jesus, fuck!
+251451	You're gonna die alone, you sad motherfucker!
+251452	What, you gonna try again? Won't work this time either!
+251453	You better fuckin' listen up!
+251454	I can't fuckin' do this no more...
+251455	What the fuck happened, are they good?
+251456	Alright, see ya next time...
+251457	That all for ya?
+251458	Here you go, bitch! Happy?
+251459	I'm not fuckin' around! Get off!
+251460	Jesus, shit, that fucked me up!
+251461	Ugh! I'm so over this!
+251462	Would you stop fuckin' with me?
+251463	You doin' good? You look like you're doin' good.
+251464	Screw you, you goddamn psycho!
+251465	Sorry, no...
+251466	Get off my tits, bitch!
+251467	You keep pushin' it, I'll have to whoop your ass!
+251468	Cut that bullshit out!
+251469	Fuck this, I can't afford to get another strike on my record...
+251470	Sad fuckin' loser...
+251471	Jesus, fuck, you goddamn psycho!
+251472	Hang on a sec... can't you see I'm talkin' to my friend? Who the fuck are you, I don't know you, what do you want?
+251473	Who the hell are you? You can't be over there!
+251474	I don't even need this job. You know how much I get from sellin' butthole pics on Peekhole?
+251475	Oh God, what are you doin' back here?
+251476	Let me hit that!
+251477	Oh yeah, I'm fine... I got crushed under an ATV at the mudpark once, I barely even feel shit ever since that...
+251478	You're gonna get what you deserve, bitch!
+251479	You're not takin' shit, understand?
+251480	Mm, yeah
+251481	What's up your ass, huh?
+251482	Psh, you think I'm givin' you shit? Hell no!
+251483	Um, take your time I guess...
+251484	My phone! I got Peekhole pics I ain't posted yet! You're fuckin' up my money!
+251485	You think I'm jokin' or somethin'? Uh-uh! Leave, bitch!
+251486	Nuh-uh, last guy who came in here with a gun out shot his dick off and I had to clean it up. Put that away.
+251487	Calm the fuck down, I'm hurryin'!
+251488	What do you think you're doin'?
+251489	It's empty, I gave you everythin' I've got!
+251490	Just stop! We get it, you want attention!
+251491	You wanna take the money, then take the fuckin' money, I don't give a shit...
+251492	Hold on, what're you doin'? I said what're you doin'?

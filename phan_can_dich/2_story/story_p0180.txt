@@ -1,0 +1,354 @@
+# GTA6 VIET HOA | phan story_p0180 | 350 dong | id 61043-61392
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0180_ban_dich.tsv
+# --- nhom 0x654e891ac94f1663 ---
+61043	Alright, girl, cough it up.
+61044	Is that a new tat? Looks good.
+61045	I'm not playing, bitch! I want money!
+61046	Hey! Get the fuck off..
+61047	Just go, okay?
+61048	Tell me how to open the fuckin' safe!
+61049	Is there any way I can get you to stop?
+61050	How about a five-finger discount on some jewelry?
+61051	Mm... Do we have to?
+61052	Hey, you notice anyone kinda sketchy moving in around here? Bad smells, smoke... something like that?
+61053	Babe, put some pants on.
+61054	'Ey! Can I get a lap dance?
+61055	That outfit is snatched, girl.
+61056	Yeah, actually.
+61057	The hell d'you go? C'mon!
+61058	Man, why am I even talking to you guys?
+61059	Bitch,shut the fuck up.
+61060	Was that my tire?
+61061	Yo, lady!
+61062	Go over there! Move!
+61063	I don't know... Kinda feel like laying low now.
+61064	You know I texted you right...
+61065	Okay, that was fucking cool!
+61066	Girl, just go somewhere shitty!
+61067	Oh yeah. Let's do it.
+61068	You. Gimme something!
+61069	Ah, damn it.
+61070	Oh, so you do get jealous!
+61071	Why? I already won.
+61072	Ooh, Jay. You look crazy with all that blood. What happened?
+61073	I'm fuckin' hit!
+61074	Buy one asshole, get one free.
+61075	And she's with you why?
+61076	It's only fun when you fight back.
+61077	Wow... you really gonna just walk away?
+61078	Now you. Let's go.
+61079	Hey, babe, morning...
+61080	You're gonna hurt yourself, dumbass.
+61081	Okay, real quick...
+61082	Ugh they suck so much.
+61083	I'll take both you bitches, okay?
+61084	Don't say anything.
+61085	Oh, I'm just peachy, dumbass.
+61086	Wanna head out? Check out the city a little bit?
+61087	You look like one of those dudes that posts crying videos.
+61088	Yeah, well, I don't think that Boobie guy fits in a normal bath.
+61089	See was that so hard?
+61090	We'll be ready for 'em.
+61091	This is some dumb shit.
+61092	Yeah, sorry. Didn't see my phone.
+61093	Wait, hold on.
+61094	Get your step count up girl! You need to.
+61095	Sure, I'll figure it out.
+61096	You're a pretty one.
+61097	Did I fucking stutter?
+61098	What part of blow me was confusing?
+61099	None of you have the balls.
+61100	See now you're pushing it.
+61101	Yo. Breathe.
+61102	~sl:0:4.04~Hey, so, we've been getting a load of complaints about a weird smell coming from around here.~sl:0~I work for the city, you know where it's coming from?
+61103	Let's fuck it up.
+61104	Hey wait, look at that.
+61105	This shop's got some cool stuff for the ride. You down?
+61106	'Kay, please let me listen to the rest of this...
+61107	Well, this shouldn't take long...
+61108	What's this little club meeting?
+61109	Need a fucking weapon!
+61110	And now we're stuck.
+61111	Ooh road trip?
+61112	Back to the club.
+61113	Guess you're next then, motherfucker!
+61114	Try not to look too bored, my guy.
+61115	Jay, I think we blew it.
+61116	You're quick!
+61117	You still got it, dude.
+61118	Ay, she ready.
+61119	I'm over here...
+61120	How 'bout we do that thing?
+61121	Out, fuck.
+61122	Aw so cute, I'm taking all your shit.
+61123	Umm. Okay...
+61124	Aw, you mad?
+61125	Aw, don't go. It's the last chance for you to get your asses beat!
+61126	Don't leave without the cash!
+61127	Let's switch.
+61128	Nobody's getting through you two, huh?
+61129	Alright alright!
+61130	Aren't you gonna help?
+61131	Are you stupid? Get out!
+61132	Someone could see that body.
+61133	Dick... head. Dickhead!
+61134	Let's get it, Jay!
+61135	Oh yeah? You should go fight him.
+61136	I gotta get by.
+61137	C'mon, c'mon, back up.
+61138	You comfy?
+61139	Relax. We're good.
+61140	Wait, are you still upset?
+61141	Here, you drive.
+61142	I mean damn, girl.
+61143	Hey, Jase, wait up.
+61144	Hey, sup!
+61145	Whoa, just chill okay?
+61146	I smell cow poop....
+61147	Hoo. Lost 'em...
+61148	Just get the fuck over there!
+61149	Sorry, got invested!
+61150	You're up. Gimme the code.
+61151	Shit... I fucked up.
+61152	Pretty sure this is public property, dumbass.
+61153	You were filming right?
+61154	And who the fuck is this?
+61155	Pop the register or another one dies.
+61156	Your friends don't got your back, dude...
+61157	Mind your business, babe.
+61158	'Ey, you from here? Yo, you heard anything about people makin' that Kitty Litter?
+61159	Don't they charge for that?
+61160	Hi, guys, sup?
+61161	Alright, get this thing moving.
+61162	~sl:0:1.35~Jay, I swear to God,~sl:0.02~if you crash and kill me before I get my hands on Halifax...
+61163	Depends how you define “okay”.
+61164	Really? Nothing else to add?
+61165	We goin' in or what?
+61166	Fuck this. Beat him up, Jay!
+61167	Just take it easy!
+61168	And what you got for me?
+61169	Aw, they left it open for us.
+61170	That's right you got it. Now shut the fuck up.
+61171	Lady, come on...
+61172	Oh shit, sorry!
+61173	Okay, shut up!
+61174	You know, like when something sucks. That's you guys.
+61175	Ah, it is what it is.
+61176	Let's go, Jay, I'm tryin' to get fuckin' messy!
+61177	Take the chopper down!
+61178	Whatever it takes, you do it.
+61179	Hey, we could climb over that.
+61180	Shit, you're more annoying than her.
+61181	Grab the goods! C'mon!
+61182	We're done talkin' now!
+61183	Oh c'mon. Somebody's gotta tell you.
+61184	Fuck, that's a cop.
+61185	Guys. Relax. I'm going.
+61186	'Kay, pop the safe. I got your back.
+61187	Ay mami, you're a mess.
+61188	Wait, what'd it do?
+61189	Who knows?
+61190	He's with you?
+61191	Yeah, don't make a big deal out of it.
+61192	'Bout time...
+61193	Aw, come on! Don't pussy out now!
+61194	Got this?
+61195	Probably thought you were actually insane...
+61196	Enough already!
+61197	So. Your friend's fucking gross.
+61198	You fucking seeing this?
+61199	You must be proud of all that fuzz, huh?
+61200	Olay, this is not cute.
+61201	Yup, it's getting wild in here!
+61202	DJ is killing it.
+61203	C'mon, Jay!
+61204	Night, bro.
+61205	You comin'? I just got here.
+61206	Open the register and everybody goes home.
+61207	Peachy.
+61208	We're fuckin these fools up!
+61209	You got this shit down, girl.
+61210	Okay, think we're good...
+61211	Mm, yes please...
+61212	Come on, can't you take a joke?
+61213	Not all of it.
+61214	Watch out! On the roof!
+61215	Just kidding, guys!
+61216	Oh. Glad you're a fan.
+61217	Hey. Kitty Litter makes pink smoke, right?
+61218	We should probably go. Just saying.
+61219	Sure. Let's do it.
+61220	Move, hottie.
+61221	Ahh yes!
+61222	My bad, I was miles away.
+61223	Wow you need, what, three brain cells to do this job?
+61224	Wait, you left the house like that? Deliberately?
+61225	So rainy...
+61226	Eh, hell of a spot. You seein' the boats out here?
+61227	Handle that thing, Jay!
+61228	Shoot the chopper!
+61229	You better pray they don't turn the lights on!
+61230	I rock.
+61231	They just needed a time out.
+61232	Psh!
+61233	Yeah, I'm fine...
+61234	Good morning...
+61235	This armor's done.
+61236	Good vibes you guys.
+61237	I don't get it.
+61238	Man, Ambrosia people, y'all are a whole 'nother thing.
+61239	See, you're gonna regret saying that...
+61240	Going for the tapes!
+61241	Nah, I hear it's nice there. Real close families.
+61242	Oh here we go...
+61243	Watch that heart rate, gramps.
+61244	Shit, they found us!
+61245	Pop up bitch, see what happens!
+61246	Well, fuck you.
+61247	Hey! Fuck off.
+61248	Let's move it!
+61249	You're not peeing right next to me, are you?
+61250	You just love wasting my time, huh?
+61251	Yeah, uh-huh. Cool.
+61252	We need to respray this ride, now.
+61253	You done ye- oh, oh, guess not...
+61254	Just can't get enough, huh?
+61255	Yo, it's dark! Come on.
+61256	You don't have to worry about me.
+61257	I mean, somebody needs to come get you. This is fucked up.
+61258	Yeah people have guns, pussy.
+61259	Worth it.
+61260	Cool if we run by the Pay 'n' Spray?
+61261	You guys just ruined my day.
+61262	I'm in bed, you coming?
+61263	The game's rigged.
+61264	Always something goin' on in here.
+61265	Keep pushing.
+61266	Does this look like something you wanna get involved in?
+61267	Fuck you, bro.
+61268	Girl, you don't gotta do this.
+61269	Don't you fuckin' touch him!
+61270	What the fuck's up with you pussies?
+61271	They don't pay you enough, in my opinion
+61272	Move, Jay, c'mon!
+61273	Hey. Shut it.
+61274	Ay, always next time.
+61275	Are you trying to piss me off?
+61276	When we find a ride, yeah.
+61277	Yeah, you heard me.
+61278	Did you just wash up or something?
+61279	I got the doors, go grab the good shit.
+61280	You came here to party, ain't that right, girl?
+61281	Oh I'm so ready for this shit.
+61282	Fuck with us and you're dead!
+61283	What the hell did you do to Jason?
+61284	Shit, guess I hit a nerve!
+61285	Stay here, keep an eye out.
+61286	Okay, dude! Enough already.
+61287	No worries, I'll wait.
+61288	That's right that's my man.
+61289	Eat shit, go die. It's a haiku, I think.
+61290	Don't stop shooting!
+61291	This place is cool...
+61292	Alright, you do you. I'll see you later.
+61293	That did not go to plan.
+61294	Wait here?  Okay...
+61295	Chill, Jay, what?
+61296	'Sup, Jay?
+61297	You too? Get a life!
+61298	That feel good?
+61299	No, no, wrong way, Jay!
+61300	When it rains here, it rains.
+61301	Think I could get by?
+61302	This way, Jay.
+61303	Sorry, but do you mind turning the radio off?
+61304	Oh no! You better call the cops!
+61305	Yup... Ching-a-ling...
+61306	Go, Jay!
+61307	Okay, they got backup!
+61308	Oop. Let's get to a station.
+61309	I want everything from all of you! Now!
+61310	Yeah, no big deal.
+61311	I don't think I said you guys can go.
+61312	Mm, mm-mm. You gotta see somebody.
+61313	Walk away or keeping talking, pick one!
+61314	I think they're coming in soon!
+61315	Oh, I'm waitin'!
+61316	Anyway. I'm gonna go.
+61317	Babe, that was easy.
+61318	Oh, this gonna be easy.
+61319	You can pull over here.
+61320	Finally, now let's get to the club.
+61321	Will you chill the fuck out?
+61322	Kinda messed up.
+61323	Wow. Proud of your work, huh?
+61324	Dump the register! Now!
+61325	We need to respray this ride fucking yesterday.
+61326	Dude, chill. She knows I'm just kidding.
+61327	Yo. They gotta fire your ass...
+61328	You're right, it isn't your lane.
+61329	Get rid of 'em!
+61330	It's cool. I'm chill.
+61331	Careful! Those cars are real easy to steal!
+61332	How you still gonna talk shit?
+61333	Hey chill! You're flying.
+61334	I am so fucking tired. They don't know what a rest day is.
+61335	Assholes! Hey!
+61336	On me, Jay!
+61337	Okay, but did you die?
+61338	Relax and get back to your date, okay?
+61339	Didn't save you.
+61340	Anybody feelin' brave?
+61341	Hey, if anyone asks, we've been talking for a while okay?
+61342	Hey, skanky.
+61343	Time to take out a little cash...
+61344	You better make it rain, Jay!
+61345	Oh my God, it's like they're obsessed with us.
+61346	Jay, pick it up!
+61347	Oop! We out!
+61348	Yup, here we fuckin' go.
+61349	Money, valuables, now.
+61350	Okay, okay, I give up.
+61351	When did you wash up?
+61352	Okay, okay, okay, fuck you!
+61353	I'm good. Girl, I'm good.
+61354	Alright enough.
+61355	What, you jealous?
+61356	Whoa, my God!
+61357	Since you're such a girl's girl, gimme your money.
+61358	Hey, girl, you good?
+61359	Because you might be the dumbest of them all.
+61360	Don't care, shut up.
+61361	Beat it, asshole.
+61362	Why does this keep happening?
+61363	Enjoying a beer?
+61364	I'm rolling, babe.
+61365	Aim for the gator head!
+61366	Did you memorize this?
+61367	Where the-? What even is this place?
+61368	Uhh... okay.
+61369	There he is...
+61370	Yo, what's up? The gun's gonna freak people out.
+61371	If I throw a stick, will you leave?
+61372	Lemme get some cigarettes.
+61373	It's pretty out.
+61374	Kinda should've seen that coming.
+61375	Glad we can just kick it...
+61376	Listen I can't talk.
+61377	Yo, douchebag!
+61378	What, no more?
+61379	Finally...
+61380	Yeah you dumb bitch!
+61381	My bad. You're good.
+61382	Just let us do what we came to do!
+61383	Are you fucking for real?
+61384	You know what? No notes.
+61385	The um... Yeah the tank's a little much.
+61386	Never mind. Too slow.
+61387	Whoa, whoa, whoa. Let's stop right there before you start spitting in my fucking face.
+61388	Okay, next time. Hit me up.
+61389	He's waiting on you, pussy!
+61390	What the hell do you care?
+61391	You take care of that ride?
+61392	And you're gonna help him?

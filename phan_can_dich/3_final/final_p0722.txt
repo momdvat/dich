@@ -1,0 +1,229 @@
+# GTA6 VIET HOA | phan final_p0722 | 225 dong | id 423550-423774
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 225 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0722_ban_dich.tsv
+# --- nhom global (giao dien / menu / ten do vat) ---
+423550	Rob the ~o~items (~1~/~2~)~s~
+423551	You helped us more than I can say Brian. I know I owe you a lot.
+423552	@growin&showin
+423553	Retinal Scanner
+423554	Lapwing Nimbus
+423555	209 Warren Thacker Manor
+423556	@ShamsSan
+423557	These vehicles belong to ~b~One-Eyed Willie's Auto Shop ~BLIP_STYLE_STORE_MOD_CAR_VINYL~~b~ and can't be stolen.
+423558	Maze Central Vault.
+423559	Ground
+423560	YO! When's the next race?! Let's get to it!
+423561	I think we got enough to throw this '64 Mamba GT together. I'll let you know when me and Sparky are done.
+423562	Score a basketball shot at 3 different hoops in a day.
+423563	Cash Won
+423564	[trunk opens]
+423565	Tyrone has decided the Kitty Litter operation needs to be shut down - it's killing people across VC and taking away his business. He asks Jason and Lucia to find and destroy a series of labs across Vice City where Kitty Litter is being produced.
+423566	Sliding on Hoods
+423567	[ambulance siren]
+423568	I had such high hopes for you, dodo. What a disappointment you turned out to be. The Earth will remember your failure.
+423569	~BLIP_STYLE_SAFEHOUSE~ 7th Floor
+423570	Ammu-Nations ~BLIP_STYLE_STORE_GUN~ will offer weapon mods to improve its stats and performance.~n~~n~Attachments include custom grips ~BLIP_WEAPON_MOD_GRIP_ON~ magazines ~BLIP_WEAPON_MOD_MAG_ON~ optics ~BLIP_WEAPON_MOD_SIGHT_ON~ and more. Suppressors and tactical flashlights can be equipped and removed in your loadout. Other attachments can only be managed at an Ammu-Nation.~n~~n~Hold and release ~INPUT_OPEN_WHEEL_MENU~ to check your weapon stats and attached mods anytime in your loadout.~n~~n~~b~Tip:~b~ Hold and release ~INPUT_OPEN_WHEEL_MENU~ with a weapon equipped to quickly compare stats with a found weapon on the ground.
+423571	Taylor
+423572	Randy has a list of high-end cars he wants to export. But first, he needs Jason and Lucia to steal them.
+423573	Catfish Spot
+423574	Sandbars
+423575	The intensity of the colors.
+423576	A bottle of whisky, a bullet, and a handgun...
+423577	Richard Barebone State Park
+423578	Matchweed Rd
+423579	Hey, I'm a friend of Cal's. He said you could help with my car?
+423580	All bottles explode when damaged.~n~~n~~b~To unlock:~b~ Throw 100 molotovs.
+423581	Vice City Parking Department Tequesta
+423582	Message received. Thanks man
+423583	Kraken
+423584	Zoom In / Out
+423585	Central
+423586	New Shores Apts
+423587	Hey Duval. So I took a handful of mushrooms a few nights back and went for a run around Grayson. Saw some crazy stuff that might not have been real, but I also saw this deer that had huge ass antlers and I think that might've been real. Anyway if you're ever northeast of Grayson, between the freeway and the ocean keep an eye out for it. A deer like that has to have some crazy hormones I can use.
+423588	@blowin_it
+423589	You can't use your safehouse with a disturbance nearby. Come back when it's safe.
+423590	Spent on Drinks
+423591	Rico Huxley Hotels Rooftop Bar
+423592	@IslandDreamsCharter
+423593	Hyde Island
+423594	Swim from Tequesta Retreat to Starfish Island in under 15 minutes.
+423595	Guard Station
+423596	Fishing spot for candy fish, where unusually large specimens can be found.
+423597	Find more information about the tourists that went missing in Port Gellhorn.
+423598	Cop Car Theft
+423599	Tyrone mentioned ~b~San4San~b~ move a lot of money through this recording studio.
+423600	@SerenaKellylovesguns
+423601	'82 Imponte Ruiner, customized with an exposed supercharger and oversize rear wheels. Found in a Key Lento yard.
+423602	A white base card featuring They, a villain from Right Wing: America's Hero.
+423603	Helloooo??
+423604	Gardener
+423605	Chain ~b~both jumps~b~ on Saltrock Bridge
+423606	The zoom of the camera.
+423607	What you doing? VAN.
+423608	Hulls Flatdeck
+423609	SR-45
+423610	Eddie Acosta, the crypto enthusiast you met at a bar, said to come to a party. It's at Heathcliff Heights.
+423611	[banging]
+423612	Do you wish to continue and sell all of your collectible cards?
+423613	Fairy Lane
+423614	A time trial on Thrillbilly Mud Club's drag strip. Cross the finish line as fast as possible.
+423615	What happens when a way of life refuses to die...? When an era refuses to pass into myth without a fight...? When a man never runs out of bad guys, or bullets...?~n~~n~Embarking on a journey of deep spiritual torment as he wrestles with his past, as well deep physical torment as people keep shooting him, Rust McCreary will ride across the final days of the West in a bloody quest for inner peace.~n~~n~As the bodies pile up, and the bittersweet reflections multiply, and the hard-hearted cynicism wrestles with the lyrical sentimentality, and the only voices you can trust are the squeak of your leather pants and the click of your six-shooter, and the tumbleweeds tumble in the foreground, and America looms in the background, will Rust McCreary finally cut a deal with fate? Or will his last prayer, like all the others, go unanswered?~n~~n~U.S.A. ..... 50¢~n~U.K. ..... 20p~n~Canada ..... 75¢~n~Australia ..... 70¢~n~New Zealand ..... 70¢
+423616	Bad news. The Ganado was totaled in the fire. Joey took it for scrap. It's still hot down here so keep laying low. You guys alright?
+423617	Police impound, if I had to guess. Try looking there.
+423618	Push/Pull
+423619	Burg Facility 5
+423620	Let me know whatever you need, I can make it work. I need y'all out here. JDL HIT SQUAD
+423621	An illustrated card featuring Garth Buxton, a baseball player for the Liberty City Swingers.
+423622	hey! here's your cut after the split.
+423623	What are you even saying man
+423624	Eastern Diamondback Rattlesnake
+423625	HELL YEAAAAAAAH!
+423626	A criminal with a violent profile attacks cops and civilians indiscriminately, ignoring non-lethal options.~n~~n~Killing cops and attacking fleeing civilians can contribute to a ~b~violent~b~ criminal profile, but acting in self-defense will not.~n~~n~Extreme violence may turn your profile from violent to ~b~psycho~b~. To move it back toward ~b~hardened~b~, avoid unnecessary violence and do only what's required to get the job done.~n~~n~~b~Tip:~b~ If your criminal profile is violent, headshots will increase your focus ~BLIP_STYLE_PSI_SPECIAL_ABILITY~
+423627	Press or hold ~INPUT_SPRINT~ to swim faster. Hold ~INPUT_AIM~ to strafe in the water or swim backwards.
+423628	Break into the chimp sanctuary with Noah and find any evidence that could shut it down.
+423629	Here's one for you
+423630	Heavy revolver with a customized grip, discovered at the scene of an ill-fated hunting trip in Pelican Valley.
+423631	Gellhorn Raceway - Superbikes
+423632	Pusley Ln
+423633	@loSpagnolo
+423634	Lucia asked you to collect some clothes from her friend Andy. She's at the Manatee's Rest bar.
+423635	Visit a clothing store ~BLIP_STYLE_STORE_CLOTHES~ to buy new clothes and accessories.
+423636	Rodger Ranch Shooting Range~n~Just off US-32, Port Gellhorn, Leonida
+423637	Your probation is here. Serve it here.
+423638	@chuffboffin
+423639	hot dog. twenty hot dog.
+423640	Just like the Vice club scene, there are hot spots and there are not spots when fishing. In order to impress your fellow fishers, it helps to know where to sling your hook. No guarantees.~n~~n~Lake Leonida~n~Beautiful Lake Leonida is one of the cleanest lakes in the county, according to our sponsor. Bring a variety of freshwater bait, and maybe something special to catch the sweetest of them all.~n~~n~Key Lento~n~Powerful barracuda like cool spots to hide — try the waters east of Key Lento.~n~~n~Belpoint~n~Have you ever been south of Belpoint when the yellowfin run? These trophy fish swim deep.~n~~n~Goose Key~n~Beautiful mahi mahi swim near to the reefs of southwest of Goose Key. Look beyond the shallows on the ocean side.~n~~n~Draper Island~n~One of the best spots for tarpon fishing is underneath Draper Island bridge.~n~~n~SPONSORED BY ALLIED CRYSTAL
+423641	Air Bag Suspension
+423642	One-off Grotti Cheetah with a stylish retro design, found in the parking garage beneath Giorgio's penthouse. Ultimate Edition reward.
+423643	[doors clank open]
+423644	Simple trackside bar at Ambrosia Raceway Park, serving beer, soda, and other drinks.
+423645	Mattresses spray-painted by street artist Ahol Sniffs Glue. Adopted and taken home by Vice City residents once discovered.
+423646	Vaults Robbed
+423647	~b~Tip:~b~ Certain actions will affect your ~b~criminal profile ~BLIP_EMOJI_TEMPERAMENT_NEGATIVE_STATIC~~b~ and inhibit your ability to relate to others.
+423648	Recover your ride or register a new one to use in Vice City.
+423649	Charge your electric vehicles back to full power.
+423650	You can hold ~INPUT_SHOW_SWITCH_CHARACTER~ and press ~INPUT_SCRIPT_RB~ to switch characters.
+423651	I think you made the right business decision.
+423652	Symbols
+423653	The definition of "clone". Which you've got categorically wrong.
+423654	A bird of prey with reddish plumage and a long tail, the red-shouldered hawk is common across Leonida, favoring wetlands and forests.
+423655	Rivo Bridge
+423656	Famous raceway near Gellhorn, open to amateur competitors with superbikes.
+423657	Pelican
+423658	Your stash was lost and can't be recovered. Sell your stash to avoid losing it.
+423659	~BLIP_CASH_BAG|COLOR_PERSONAL~Stow Stash Bags
+423660	Explosive Combat
+423661	This shit tough right here ~BLIP_EMOJI_FIRE~
+423662	North Kelly County Railroad
+423663	Getaway vehicle is good. Looks like all the rest of the armored cars at that bank.
+423664	18th Floor
+423665	Pfister Astron
+423666	View Episodes
+423667	Vehicle Heat
+423668	Open the safe
+423669	Sperm Whale
+423670	Tuff BMX
+423671	@Gloria82Cats
+423672	~b~Tip:~b~ Bring your partner on a bank job to help handle the staff, or find unguarded doors to reach the vault undetected.
+423673	THATS WAT IM TALKIN BOUT!! RUN THAT BACK!! ~BLIP_EMOJI_FIST~~BLIP_EMOJI_FIST~
+423674	I call Mutanddis show them Mkcitrick berry chemicals work good
+423675	OFF THE HOOK~n~AMERICA'S NO.1 FISHING MAGAZINE
+423676	Come back at night
+423677	Search the ~COLOR_MISSION_SIDE~trailers~s~ for the crystal
+423678	MTL Packer
+423679	Scooter Bro
+423680	Breakfast Run
+423681	Decor Plaza
+423682	[panel slides open]
+423683	Ulysses Whitlock
+423684	WHS - Ocean Beach
+423685	@BiffsGunSupply
+423686	LTD Food Mart - Hamlet
+423687	Start New Game?
+423688	Shrimp and Save
+423689	Open security deposit boxes by damaging them with a weapon or explosives.
+423690	Nah, let's chill for now, I'll see you later.
+423691	Yeah sorry Lucia needs something
+423692	Tag
+423693	LCC
+423694	1 here
+423695	Gas Station / Convenience Store
+423696	Cheat Unlocked
+423697	That sounds kinda fun
+423698	500k. Got it
+423699	LEFT LANE = BETTER GUN IT BRO
+423700	Dodo Rising members
+423701	@lita.babineauxxx9
+423702	Get that ~BLIP_EMOJI_MONEY~ I guess. Might mute you tho.
+423703	CCTV
+423704	Raise Wanted Level
+423705	@SafeSexBecks
+423706	Gym Member
+423707	POUNDERS~n~~n~LAKI MAIVIA~n~LOS SANTOS POUNDERS~n~TCK | 40~n~TFL | 16~n~FF | 4~n~SCK | 8~n~POSITION: DE~n~NUMBER: 74~n~~n~OFFICIAL PARTNERS OF AFF | PRIMO
+423708	@justin_rocd
+423709	Meet at the Vice City Sign
+423710	@freaky_Pete1
+423711	Private Dances
+423712	Rusty Travers
+423713	Return Nuestra Señora del Ocio Items
+423714	Sabre Turbo
+423715	Andrew's Thrax
+423716	~BLIP_HUNTING_QUALITY_1~ Stow ~1~
+423717	Gauntlet Hellfire money
+423718	Locked safe
+423719	@LibertyCityWrath
+423720	You think he would try and fuck with us?
+423721	Full-auto pistol covered in conspiracy theories. A gift from a man living in a dumpster.
+423722	Sports Classics
+423723	QUESTION
+423724	Failed to load Snapmatic photo from console storage.
+423725	Valentine Dr - A
+423726	Deliveries Value
+423727	Velvet Palm Executive Motel
+423728	All parking spots in this garage have an assigned vehicle.
+423729	Order Turn Around
+423730	[tablet beeps]
+423731	Get off your ATV
+423732	These vehicles belong to ~b~Coastal Auto Care ~BLIP_STYLE_STORE_CAR_VINTAGE~~b~ and can't be stolen.
+423733	Some businesses and contacts will register an unowned vehicle as your personal vehicle ~BLIP_STYLE_PERSONAL_VEHICLE~ for a fee.~n~~n~Once unlocked, Pay 'n' Sprays ~BLIP_STYLE_STORE_PAYNSPRAY~ will register vehicles for a fee. However, if it has a ~b~standard tracker ~BLIP_STYLE_VEHICLE_STAT_TRK_INT~~b~ or ~b~advanced tracker ~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~~b~ they may not be able to register it as yours until additional services are available.~n~~n~Jason and Lucia each have their own personal vehicle, but can register other vehicles if they have enough garage space ~BLIP_STYLE_GARAGE~~n~~n~~b~Tip:~b~ Buy garages ~BLIP_STYLE_GARAGE~ to unlock more storage for registered vehicles. If you run out of space you'll need to sell a vehicle to make room.
+423734	Mud Club: Air Time Challenge
+423735	A junkyard on the edge of Hamlet used by M7 as a base of operations. Drugs and cash are kept on site.
+423736	Take Outfit
+423737	I'm not seeing you in here. I need you in here.
+423738	@fabianthestrait
+423739	One of the region's most common domesticated birds, the leghorn hen is a permanent fixture on farms around Leonida.
+423740	Scan the QR code with your phone and this page will automatically update once you're logged in.
+423741	Vehicles Stolen with Slim Jim
+423742	Hold ~INPUT_AIM~ and press ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~ to attract fish. Press ~INPUT_ATTACK~ when you feel a bite.
+423743	The cops are searching for you ~BLIP_STYLE_WANTED_STAR_HEAT~ and they have your description ~BLIP_STYLE_HEAT_OUTFIT~~BLIP_STYLE_HEAT_APPEARANCE~~BLIP_STYLE_HEAT_VEHICLE~
+423744	@Redneck_Scrotum
+423745	No active vehicles
+423746	Buy ~1~ more guns to unlock
+423747	~BLIP_APP_AI_ASSISTANT~ Generated by WAiNK~n~~n~Based on visual analysis alone, this property seems as insignificant and uninteresting as any other off-grid, anti-capitalist, solar-powered, completely autonomous and entirely self-sustaining home. A 97.6% match rate with mentions and photographs shared on various #NoFlusher forums and social channels indicates that this is the home of a notorious #NoFlusher extremist. Thanks to innovative new artificial olfaction technology, WAiNK is able to identify volatile organic compounds (VOCs) in the air. Long story short? Your personal AI assistant is able to smell the toxic bubbles of ammonia! Upgrade to WAiNK Olfaction Premium and we'll tell you the appropriate emotional response to breathing ammonia.
+423748	Nagasaki
+423749	Shit, now I'm thinking about  it too.
+423750	Journey in progress
+423751	Calder Dibnah
+423752	Geographies of Trash - Fridges
+423753	B'Ryan Barnett
+423754	Chapter 4
+423755	MONDAY
+423756	AMERICA'S NEXT TOP HOOKER~n~~n~WINNER '08~n~~n~BODY COUNT: 2,954~n~STD'S CONTRACTED: 567~n~ARRESTS: 41~n~CONVICTIONS: 23~n~~n~SEASON 16 | DECK HEDZ
+423757	The package was damaged. Return later for another package.
+423758	Loot the ~o~cash register~s~
+423759	Northern Mockingbird
+423760	A set of collectible cards picturing dancers from NINE1NINE in Downtown.
+423761	Get on Bike
+423762	Heat
+423763	Couple's argument drowns out sinkhole
+423764	Accept Dance
+423765	Currently Unavailable
+423766	@petey_barry_rich
+423767	TOP INVESTMENTS FOR FORWARD THINKING BILLIONAIRES~n~by Penelope Frame,~n~Endowed Arts Correspondent
+423768	Lures come in various sizes for both freshwater and saltwater fish.~n~~n~Be sure to choose the right lure for the fish species you want to catch. You can buy fishing lures at certain Ammu-Nations ~BLIP_STYLE_STORE_GUN~~n~~n~~b~Tip:~b~ Catching a fish will also add its information and its recommended lure to the ~b~Progress~b~ menu.
+423769	House Finch
+423770	hey sweetie just checking in on that bottle ~BLIP_EMOJI_FACE_KISS~ XOXO
+423771	[♪ Flower In A Hurricane – Justice ft. Tame Impala, SZA, King Gizzard & the Lizard Wizard ♪]
+423772	North Vice Ave - A
+423773	You've unlocked new rims for selected vehicles at Vice Auto Customs ~BLIP_STYLE_STORE_MOD_CAR_STREET~
+423774	Blinds

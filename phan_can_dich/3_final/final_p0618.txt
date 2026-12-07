@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0618 | 350 dong | id 400650-400999
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0618_ban_dich.tsv
+# --- nhom 0xea22340126edc6a3 ---
+400650	Where's my backup y'all?
+400651	You gotta stop.
+400652	Pft I got grown shit to do.
+400653	Know what? I'mma give you a chance...
+400654	Got that scent?
+400655	Hmm... the fuck?
+400656	Hmm, let's see now...
+400657	'Kay, move it... watch your step now, boy...
+400658	Ey! The fuck are y'all? Got work to do!
+400659	Nah. And fuck you for asking.
+400660	Y'all see her?
+400661	Pft, my bad, couldn't make ya out.
+400662	So, what you thinkin'? Stick around?
+400663	Mmm, see, you stay here, you ain't gonna like it...
+400664	I see you thinkin'. Ain't nothin' to think about...
+400665	Boy, what you doin with that female?
+400666	Y'all are gonna wanna see this...
+400667	Look alive, y'all!
+400668	Say it again. Clearer.
+400669	Ladymeat out here on safari...
+400670	Eat scat!
+400671	Pft. Pretty smart... alright...
+400672	You want that muzzle?
+400673	Easy, lil' tiger. Don't play, now...
+400674	Girl, you wanna see my houseboat?
+400675	Aw, come on, now!
+400676	Eyes on another one.
+400677	Too much woman for you.
+400678	Ooh, you feel as fucked as you look?
+400679	Back the way you came, boyo...
+400680	Get gone! Go!
+400681	Got ourselves a hunter!
+400682	Track 'em! Faster!
+400683	Lost your tour group?
+400684	Look at 'em...
+400685	Some kinda weather for a boat tour...
+400686	Playing stupid?
+400687	Y'all smell her? I smell her...
+400688	C'mon, quit wasting time now.
+400689	Y'all lost yer fanboat? Heh...
+400690	Turn tail! Go on!
+400691	Fuckin' look at 'em!
+400692	She's lifted our shit!
+400693	Nah, I'm the only one gets to do that.
+400694	'Ey, 'ey, fuckin' back up!
+400695	I need eyes, y'all!
+400696	Boy, your lady's got her eye on me...
+400697	Hey! You lost, or just lookin' to be...
+400698	Might wanna put a leash on her...
+400699	S'alright. You smell like you get the idea....
+400700	Oop,  you don't wanna touch me...
+400701	Damn shame! I'd of killed you!
+400702	Heh, I say we keep 'em!
+400703	Well, shit! Hey, there!
+400704	Okay, see, now you pissed me off!
+400705	How the fuck y'all get in here?
+400706	Ugh. Got better shit to do.
+400707	See, you gon' pick that up...
+400708	Miss ya!
+400709	They won't make it a hundred yards...
+400710	Heyo, got a visitor!
+400711	Where he run off to?
+400712	Yeah, girl, I like that.
+400713	Girlie, I'd get to retracing them steps...
+400714	Got someone out here...
+# --- nhom 0x5f7bee17a9a3cdea ---
+400715	Search for ~o~Kyle~s~
+400716	Hazmat Suit
+400717	Follow the ~o~Mutandis agent~s~
+400718	Kyle's Friend
+400719	Enter the ~o~barn~s~
+400720	Talk to the ~o~Mutandis agent~s~
+400721	Equip a ~o~hazmat suit~s~
+400722	You Gotta Go
+400723	Why Not You
+400724	Restore Outfit
+400725	Return to the ~o~Mutandis agent~s~
+400726	Like You Better
+400727	No Time
+400728	Have Boils
+400729	Kyle's Neighbor
+400730	Kyle Okay?
+400731	I'm Fine
+400732	Find a way into the ~o~barn~s~
+400733	Equip Hazmat Suit
+400734	No Hug
+400735	Barn
+# --- nhom 0x4822d08f144fac92 ---
+400736	Throw the ball
+400737	Deal with the confrontation
+400738	Profitability
+400739	Choose which ~o~product~s~ to take
+400740	My Bad, Half Price? ($)
+400741	~1~ Money
+400742	Take A Look
+400743	Cops were called to the deal location.
+400744	Fight the ~e~vagrant~s~
+400745	Ask Someone Else
+400746	Hand over the product to the ~o~buyer~s~
+400747	Product
+400748	Hold ~INPUT_AIM~ to aim, then press ~INPUT_ATTACK~ to choose the power and press again to throw the ball.
+400749	Get back to Dre's ~o~car~s~
+400750	Offer Money
+400751	Press ~INPUT_AIM~ to aim, then press ~INPUT_ATTACK~ to choose the power and press again to throw the ball.
+400752	Hold ~INPUT_AIM~ to aim, then hold ~INPUT_ATTACK~ to choose the power and release to throw the ball.
+400753	Finger In My Booty Hole
+400754	(Optional) Grab the bag of money from the car
+400755	Take out the ~e~dealers~s~
+400756	Get in Dre'Quan's ~o~car~s~
+400757	Take It or Leave It ($$$$)
+400758	Press ~INPUT_AIM~ to aim, then hold ~INPUT_ATTACK~ to choose the power and release to throw the ball.
+400759	Take the ~o~money~s~
+400760	Lose the gang members
+400761	The dealer abandoned the area due to a disturbance.
+400762	Find a car
+400763	Big Ol' Titties
+400764	The gang abandoned the deal.
+400765	Regroup with ~o~Dre'Quan~s~
+400766	Speak with the ~o~vagrant~s~
+400767	Tester
+400768	Hand Over Product
+400769	Park at the ~o~deal location~s~
+400770	Visit Boobie
+400771	Dre'Quan's car was destroyed.
+400772	Park at the ~o~pick-up location~s~
+400773	Select Product
+400774	Drive to the ~o~deal location~s~
+400775	You abandoned the deal.
+400776	Take Dre'Quan to ~o~Southside~s~
+400777	Drive to the ~o~pick-up location~s~
+400778	~o~Get out~s~ of the car
+400779	Take Dre'Quan to ~o~Stockyard~s~
+400780	Pure
+400781	Wait for Dre'Quan
+# --- nhom 0xcff5231eb05b8d65 ---
+400782	What? Did you just fuckin' slap me?
+400783	Hey, brother, you got a pooch back home? We should have a pup-date.
+400784	Turn away or you're gonna a whole lot more than a stare....
+400785	Oohh, let me tell you you're in the wrong town for that kinda talk...
+400786	Fucking relentless...
+400787	Wait, you trying to sell me something?
+400788	Act right!
+400789	We're done with the likes of you
+400790	Pfft, okay, dickwad.
+400791	C'mon, you wanna go let's go!
+400792	Try me, punk.
+400793	Yes, miss! 2A's for everyone, even women!
+400794	Howdy do!
+400795	Whoa okay... you kids have fun...
+400796	C'mon kid, man up! Man the fuck up, let's go!
+400797	Rufus here is a trained killer. You better walk that comment back.
+400798	Goddamn coward!
+400799	Rufus has great taste, we have that in common...
+400800	Hey, punk! It's over. Over!
+400801	Peel off, kid. We don't like bein followed.
+400802	Ugh fine... but this don't mean you scare me.
+400803	You run along, kid.
+400804	Nope, too old for this nonsense.
+400805	What, kid?
+400806	Goddamn you!
+400807	Okay kid, I'm gonna let you run on home now.
+400808	Alright, enough, kid. Enough games, whatever funny business you got goin', take it elsewhere!
+400809	Hey, kid.
+400810	Get a load of this punk!
+400811	Pointless. Run home to your box of tissues, son.
+400812	Out! Or it's gonna be more than a ding, I promise you that!
+400813	Move it along.
+400814	C'mon, let's head into port...
+400815	Goddammit, I'm a free man! I'm outta here!
+400816	Fucker... got me all disgruntled...
+400817	You some kind of tourist? We hate tourists.
+400818	Your silence is fucking golden.
+400819	Leave before I call my buddies on the force! They'll fuck you up, off-book!
+400820	Get down, kid!
+400821	Heck yeah, buddy.
+400822	Alright, I'm callin' time on this.
+400823	Whole world has gone to shit...
+400824	Get out! Coward! Out!
+400825	Your business ain't our business.
+400826	You gonna do something back there? Go ahead, kid, try it and we'll beat you silly.
+400827	Hey! That's the type of shit that stirs shit up!
+400828	Limp-wrist bitch!
+400829	You think I won't, kid?
+400830	Whoa, get off me!
+400831	Put me in, coach, I'm ready to play!
+400832	Aww, is someone scared?
+400833	Finally. Respecting your elders.
+400834	Keep walking, shit-bird!
+400835	You wanna tangle! Let's tangle!
+400836	Bored now! Step your ass up!
+400837	Goody, you ain't so dumb after all.
+400838	You got some kind of rod up your butt?
+400839	Outta the car, jerk!
+400840	Cops are a phone call away, asshole.
+400841	Hope you ain't leasing!
+400842	Really, pal?
+400843	Sorry, me and Rufus are having personal time.
+400844	You're out of chances!
+400845	Don't show your face in Watson Bay!
+400846	Hey, son.
+400847	Turn your ass around before I put my boot up it.
+400848	Y'all better get lost! Now, assholes!
+400849	Whoa, whoa, whoa, that's my car!
+400850	C'mon! I don't got all day!
+400851	Look elsewhere!
+400852	Cut the shit, lady!
+400853	How about you cool off, take a smoke break...
+400854	Hey, sonny, get a grip.
+400855	You could of crushed me!
+400856	C'mon, I'm tougher than you any day
+400857	Are you brain-addled, kid?
+400858	Hi 911, yeah send a prowler down here, stat.
+400859	Aw hell, screw this shit!
+400860	Ingrate... Life is too damn short.
+400861	By god, you're gonna pay for that!
+400862	Hey! How the hell you get in here?
+400863	Screw this, tell the feds I say hi.
+400864	Whoa okay!
+400865	Fucking skedaddle!
+400866	Okay, let's rock n' roll.
+400867	Hot damn! You okay?
+400868	You're gonna be in a world of hurt.
+400869	Remember this, sonny!
+400870	Back up, or swear to god I'll gut you good.
+400871	Ugh! I hate mind games! Say something!
+400872	Later, sugar pie.
+400873	Move, dickwad!
+400874	Screw this! And screw you, punk!
+400875	2A, baby!
+400876	Back up, damn it!
+400877	You fucking cheat!
+400878	Nope, not taking the bait...
+400879	That's, yes, that's what I've been saying. Finally.
+400880	C'mon, it'll be quick.
+400881	C'mon, let's haul ass!
+400882	Yeah! Now you keep away from me!
+400883	Dickwad!
+400884	Let's just get on with the civil war. Why wait?
+400885	Move your butt! Now!
+400886	You better take a different route!
+400887	We're done here, deal with it...
+400888	get the fuck outta here!
+400889	Pissant...
+400890	This is pointless...
+400891	Never fucking mind...
+400892	Whoa, let's call it a draw.
+400893	I don't take orders. In my own fucking abode no less.
+400894	Uh-huh, whatever.
+400895	Cool your jets, pal.
+400896	Fuck! Was that on purpose?
+400897	Hey numbskull, I'm talking to you!
+400898	You really wanna mess with me, jackass?
+400899	Ugh, you got some nerve...
+400900	Hey, cutie pie, looks like my pooch likes you...
+400901	Don't mess with Watson Bay motherfuckers!
+400902	Hey, pissant, don't you dare!
+400903	You come here often?
+400904	He's got you fooled, dirty free-loader he is.
+400905	Guys, let's not.
+400906	Fucking WORM
+400907	What has gotten into you?
+400908	Well... I gotta take a leak...
+400909	Bug off.
+400910	What the hell would I talk to you for?
+400911	Leave, moron! Go on!
+400912	Total cluster fuck...
+400913	I will put you on your goddam knees! D'you hear me?
+400914	How about I sic the feds on your butt!
+400915	Whoa, whoa, whoa, easy, easy, stop!
+400916	This is horse shit... real crap, I mean, c'mon, she can't treat us like this.
+400917	I'm spoiling for a fight.
+400918	Whoa, no, Rufus will rip your hand clean off.
+400919	If you never spoke again it'd be too soon.
+400920	2A, bitch!
+400921	Yeah, you gotta send a squad car.
+400922	Whoa, no fair!
+400923	You wouldn't kill an old-timer... It's not my fault! It's when I was born!
+400924	C'mon, don't be an asshole
+400925	Off me, motherfucker!
+400926	C'mon, we're going.
+400927	I'll rack your ass up!
+400928	Like you could get the jump on me.
+400929	Good. Fuckwit.
+400930	Go, punk! leave!
+400931	Uh, fucking what?
+400932	Low sperm count, buddy? I got this.
+400933	Argh! Like I care what you think!
+400934	Females... ooh boy.
+400935	You're done! Over!
+400936	What? You wearing a wire?
+400937	Huh? The hell? I was bein nice!
+400938	Take a good fuckin' look and say that again!
+400939	Suck me!
+400940	Lady, chill!
+400941	Wow, fine. Fine. Good riddance, moron. Ugh!
+400942	Shit, let's haul ass!
+400943	Screw you, pal!
+400944	Mind your own fucking business
+400945	I oughtta END YOU
+400946	Want a taste of... whatever this thing is?
+400947	Yeah, kiss my butt goodbye.
+400948	Hey! I've wasted punks half my age goddammit!
+400949	Jesus, you're stubborn... I kinda gotta respect that...
+400950	Where do you get off?
+400951	Hiya, brother.
+400952	I will mow you down!
+400953	Ooh, doggy that stings...
+400954	Three strikes you're out, rookie!
+400955	Have at it!
+400956	It's over, kid. You're done.
+400957	Again? You hoodwinking me?
+400958	Tits up in a ditch.
+400959	Not so smart now, are ya?
+400960	I ain't helping, don't even ask.
+400961	These colors don't run, motherfucker!
+400962	Ohh boy, you chose the wrong fucking house, moron.
+400963	Total anarchy.
+400964	Nuh-uh... I say no! No excuses!
+400965	Get your thieving over with. Leave us be.
+400966	Preach.
+400967	This kid oughta been drowned right after birth...
+400968	Waste of skin you are.
+400969	Hey! That sound better be the wind, 'cause I will beat you senseless!
+400970	No. Pick it up, now!
+400971	I can't kill a female of breeding age, not with the birth rate dropping.
+400972	You get jumped?
+400973	You think an old man can't whoop your butt?
+400974	We've had our fill of you!
+400975	Buzz off and die, motherfucker.
+400976	Never you mind, I'm out...
+400977	Try me! Fucking try me!
+400978	You'll rue the fucking day.
+400979	Kid has a death wish!
+400980	Yup, truth.
+400981	Enough is enough, you gotta go through me.
+400982	Huh... what?
+400983	You're right about to find out, I ain't kiddin'...
+400984	Ya can't argue with stupid.
+400985	Hey, I have a bone to pick with you!
+400986	Mm? What's your angle?
+400987	Uh-oh, locked and loaded!
+400988	Just get outta my sight.
+400989	Take a swing, punk! Come at me!
+400990	Hell did you say to me, you little punk!?
+400991	Get lost, motherfucker.
+400992	Sleep with one eye open, shit-bird!
+400993	I don't take orders from nobody!
+400994	And stay out, punk!
+400995	Hmph. I gotta go fight those nude freaks at Dodos Rising. Savin' you for next time.
+400996	What? You got something against me, kid?
+400997	We're through with you.
+400998	Fucking ingrate!
+400999	Enough, you and me, we're gonna go! Let's go!

@@ -1,0 +1,286 @@
+# GTA6 VIET HOA | phan final_p0435 | 282 dong | id 346568-346849
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 282 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0435_ban_dich.tsv
+# --- nhom 0x5cc2b01908233324 ---
+346568	The sensitivity of the vertical ~b~camera~b~ speed when using ~INPUTGROUP_LOOK~ to look around.
+346569	Environment
+346570	Turn / Lean
+346571	Auto Drive
+346572	Tap Assist
+346573	The intensity of blood and gore for ~b~damage~b~ and ~b~injuries~b~.
+346574	Language
+346575	Ultimate Edition
+346576	Follow Delay (Driver)
+346577	Horn / Nitrous
+346578	Adaptive Speed Limiter
+346579	Vertical Aim Sensitivity
+346580	Choose when the minimap displays.~n~~n~On: Minimap will display except during ~b~cinematic moments~b~ or ~b~cutscenes~b~.~n~~n~Dynamic: Minimap will display only when required for gameplay.~n~~n~Off: Minimap will never display.~n~~n~Turning this off will make parts of the game more difficult to play.
+346581	Mission Update
+346582	HDR
+346583	Displays a notification when a new weapon is discovered.
+346584	Displays an arc when you aim a ~b~throwable item~b~.~n~~n~~b~On (Toggle Off):~b~ Arc displays by default. It can be toggled off with ~INPUT_ACCURATE_AIM~ while aiming.
+346585	Stunts
+346586	Punch / Kick
+346587	The sensitivity of the horizontal ~b~camera~b~ speed when using ~INPUTGROUP_LOOK~ to look around.
+346588	The speed of the screen narrator.
+346589	On (Toggle Off)
+346590	Background
+346591	Detach Parachute
+346592	Choose when to display closed captions.~n~~n~~b~Off:~b~ Closed captions will never display.
+346593	Cover
+346594	Displays your equipped weapon on the HUD.
+346595	Camera Distance
+346596	Autosave
+346597	Yaw Right
+346598	The size of the minimap on the HUD.
+346599	The sensitivity of the horizontal ~b~camera~b~ speed when using ~INPUTGROUP_LOOK~ while aiming.
+346600	Displays effects for situations such as ~b~police~b~ and ~b~combat~b~.
+346601	Dot
+346602	UI
+346603	Choose the ~b~reeling~b~ controls when fishing.~n~~n~~b~Hold:~b~ Hold or repeatedly tap ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~ to reel in a fish.
+346604	Grapple
+346605	Requires GTA+ Membership
+346606	Displays a marker in proximity to certain things that can be interacted with.
+346607	Camera & Movement
+346608	Automatically saves your progress after key moments.
+346609	Brake Left
+346610	Player Color
+346611	Duck
+346612	Pedal / Move Forward
+346613	Far view is available when cycling through camera distances.
+346614	Vertical Mouse Aim Sensitivity
+346615	Look Acceleration
+346616	Choose when to display nearby in-world markers. They can also be recalled by holding ~INPUT_REVEAL_HUD~~n~~n~~b~On:~b~ Nearby in-world markers will always appear.
+346617	Choose whether HDR is on or off.
+346618	Zoom Scope In
+346619	Setup
+346620	Medium view is available when cycling through camera distances.
+346621	Screen Narration Speed
+346622	Choose how to access your loadout.~n~~n~~b~Hold:~b~ Hold ~INPUT_OPEN_WHEEL_MENU~ to open your loadout.~n~~n~~b~Hold & Release:~b~ Hold and release ~INPUT_OPEN_WHEEL_MENU~ to open your loadout and press ~INPUT_OPEN_WHEEL_MENU~ again to close it.
+346623	The way ~INPUTGROUP_LOOK~ responds while aiming.~n~~n~~b~Linear:~b~ Aim responsiveness matches raw input with how much ~INPUTGROUP_LOOK~ is pushed.
+346624	Displays screen edge effects for incoming damage.
+346625	Off (Toggle On)
+346626	Choose when to display nearby in-world markers. They can also be recalled by holding ~INPUT_REVEAL_HUD~~n~~n~~b~Off:~b~ Nearby in-world markers will never appear.
+346627	The follow speed delay before the camera returns behind your character while driving a land or water vehicle.
+346628	Choose your preference for aiming lock-on.~n~~n~~b~Free Aim:~b~ Aiming will never lock on to a target.
+346629	Auto Equip Helmet
+346630	Minimap Size
+346631	Transparent
+346632	While locked on, allows ~INPUT_LOOK_LR~ to switch to other targets nearby.
+346633	Displays information during activities, such as ~b~timers~b~, ~b~medals~b~, and ~b~progress~b~.
+346634	Choose what type of background subtitles will display.~n~~n~Off: Subtitles will not have a background.~n~~n~Transparent: Subtitles will have a transparent background.~n~~n~Solid: Subtitles will have an opaque background.
+346635	Protan
+346636	The speed at which the camera returns to behind your character.~n~~n~A lower follow speed will delay when the camera starts to return.
+346637	Choose your preference for aiming lock-on.~n~~n~~b~Partial:~b~ Aiming will move towards a nearby target but will not lock on.
+346638	View Button
+346639	Reduces ringing effects after explosions.
+346640	On: Display automatically when you're wanted.~n~~n~Off: Do not show automatically when you're wanted.
+346641	Stands you up automatically when activating sprint instead of staying in a crouch.
+346642	Ticker Feed
+346643	Metric
+346644	Choose the ~b~reeling~b~ controls when fishing.~n~~n~Rotate: Rotate ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~~n~~n~Hold: Hold or repeatedly tap ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~~n~~n~Pull: Pull ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~
+346645	Roll Deadzone Range
+346646	Mouse & Keyboard
+346647	Handbrake
+346648	Choose how to complete actions requiring repeated presses.~n~~n~A single press can register as 2, 3, or 4 presses, or can be swapped to a hold.
+346649	Choose to automatically or manually holster drawn weapons after a short time while in a vehicle and not in combat.
+346650	Lock-On / Strafe
+346651	Underwater Swimming
+346652	How the weapon reticle is displayed on screen.~n~~n~~b~None:~b~ No reticle.
+346653	Enable exclusive GTA+ boosts that may be available. This applies to active GTA+ members only.
+346654	Vehicle Tight Follow
+346655	Full Body Hit React Mode
+346656	Reticle Size
+346657	Choose when to display nearby in-world markers. They can also be recalled by holding ~INPUT_REVEAL_HUD~~n~~n~~b~Objectives:~b~ Nearby in-world markers will only appear for mission objectives and manually set destinations.
+346658	Headlights
+346659	Lock-On Display
+346660	Threat Indicators (Non-Law)
+346661	Bottom Right Prompts
+346662	Choose when to display subtitles.~n~~n~~b~On:~b~ Subtitles will always display.
+346663	D-pad Actions
+346664	Awareness Indicator
+346665	Compass
+346666	Choose the direction of the camera when using ~INPUTGROUP_LOOK~ to look around.~n~~n~~b~Default:~b~ Push up to look up, and down to look down. Push left to look left, and right to look right.
+346667	Walk
+346668	Vertical Look Sensitivity
+346669	Displays the altimeter when flying an ~b~aircraft~b~.
+346670	Displays a small scoreboard during activities.
+346671	Currently unavailable.~n~Check your internet connection or leave and try again.
+346672	Deadzone (Right Stick)
+346673	2x
+346674	The vertical speed of the camera when returning behind your character while underwater.
+346675	Resume Preview
+346676	Link your Rockstar Games account or create an account to receive exclusive benefits.
+346677	Reminder Tips
+346678	Mini Scoreboard
+346679	Hit Effects Intensity
+346680	High Contrast Shaders
+346681	Minimap Blip Size
+346682	Choose whether you hold or press ~INPUT_AIM~ to aim.
+346683	On: Display automatically while in a vehicle.~n~~n~Off: Do not show automatically while in a vehicle.
+346684	Pedal / Sprint
+346685	Sprint
+346686	Choose how to move faster with ~INPUT_SPRINT~ when using ~b~classic controls~b~.~n~~n~~b~Hold:~b~ Hold ~INPUT_SPRINT~ to run and tap repeatedly to sprint.
+346687	Minimal
+346688	Visual Effects
+346689	Mute On Focus Lost
+346690	The volume of all game audio.
+346691	The unit of measurement used for distance.
+346692	Choose when the minimap displays on the HUD.~n~~n~~b~Off:~b~ Minimap will never display.
+346693	HUD Notifications
+346694	Slow
+346695	This will change the range of colors and contrasts.
+346696	Crouch
+346697	Displays information during activities, such as ~b~placement~b~, ~b~scores~b~, and ~b~medals~b~.
+346698	The strength of vibration from your controller.
+346699	Horizontal
+346700	How the reticle is displayed on screen.~n~~n~Complex: A reticle based on your ~b~equipped weapon~b~.~n~~n~Simple: A ~b~dot~b~ with a ring that narrows when aiming.~n~~n~Dot: A single dot.~n~~n~Off: No reticle.
+346701	The intensity of screen edge hit effects, such as ~b~blood spatters~b~, ~b~bullet whizz by~b~, and ~b~armor hits~b~.
+346702	Shows dismemberment for certain types of ~b~damage~b~ and ~b~injuries~b~.
+346703	Activity Timers & Stats
+346704	Accessible Combat
+346705	Brake / Reverse
+346706	Aircraft Movement
+346707	The horizontal speed of the camera when returning behind your character as a passenger in a land or water vehicle.
+346708	Yaw Left
+346709	GPS Route
+346710	Choose when to display subtitles.~n~~n~~b~Mission Only:~b~ Subtitles will only display during moments critical to ~b~gameplay~b~ and ~b~story~b~.
+346711	In-World Prompts
+346712	Weapon Sway
+346713	You've linked your Rockstar Games account.
+346714	Custom
+346715	Dialogue
+346716	The max movement speed when using ~INPUTGROUP_MOVE~~n~~n~~b~Fast Walk:~b~ Your max speed will be a fast walk when ~INPUTGROUP_MOVE~ is fully pushed. Ease off the stick to move at slower speeds.
+346717	HDR Calibration
+346718	Threat Colors
+346719	The vertical speed of the camera when returning behind your character as a passenger in a land or water vehicle.
+346720	The overall volume of the game.
+346721	Voice 1
+346722	Aggressive
+346723	Vertical Look Sensitivity (Mouse)
+346724	Opacity
+346725	Choose your preference for aiming lock-on.~n~~n~~b~Lock-On:~b~ Aiming will always attempt to lock on to the nearest target.
+346726	Reticle Messages
+346727	Sways your weapon while aiming for a more realistic feel.
+346728	Parked Vehicle Density
+346729	Choose whether you hold or press ~INPUT_VEH_HORN~ when using the vehicle nitrous.
+346730	The max movement speed when using ~INPUTGROUP_MOVE~~n~~n~~b~Run:~b~ Your max speed will be a run when ~INPUTGROUP_MOVE~ is fully pushed. Ease off the stick to move at slower speeds.
+346731	Camera Shake
+346732	Radio Menu
+346733	How quickly your ~b~camera~b~ reaches the highest speed when using ~INPUTGROUP_LOOK~ while looking around.
+346734	Displays a notification when a new collectible is discovered.
+346735	HUD
+346736	The frequency of the slow motion, cinematic view during certain kills.
+346737	The movement speed when using ~INPUTGROUP_MOVE~ during combat.~n~~n~Your default movement speed will override this setting if it's faster.~n~~n~~b~Fast Walk:~b~ Your max speed will be a fast walk when ~INPUTGROUP_MOVE~ is fully pushed. Ease off the stick to move at slower speeds.
+346738	Input Assists
+346739	Throttle Up
+346740	Displays an awareness meter above nearby threats.
+346741	GPS Turn Indicators
+346742	Objective / Minimap
+346743	Applies a high contrast shader to interactable items.
+346744	Choose the state of the radio when entering a vehicle.~n~~n~On: Turns the radio on when entering a vehicle.~n~~n~Default: The radio will adopt its last state for each vehicle.~n~~n~Off: Turns the radio off when entering a vehicle.
+346745	Assists with tracking targets that are within close proximity.
+346746	Subtitles & Captions
+346747	Land / Water Vehicles
+346748	Displays meters for your ~b~health~b~, ~b~stamina~b~, and ~b~focus~b~.~n~~n~Can be recalled by pressing ~INPUT_REVEAL_HUD~
+346749	Fast Walk
+346750	How the weapon reticle is displayed on screen.~n~~n~~b~Dot:~b~ A dot only.
+346751	Motion Blur Strength
+346752	Rockstar Games Account
+346753	Choose the movement direction when using ~INPUTGROUP_MOVE~ on foot and in a vehicle.~n~~n~~b~Vertical:~b~ Push up to move backwards, and down to move forwards.
+346754	Non-Speech
+346755	Master Volume
+346756	The volume of the music.
+346757	Legal
+346758	Control Scheme
+346759	Reticle Shape
+346760	The volume of the dialogue.
+346761	Show Compass with Destinations
+346762	Stand & Sprint
+346763	Applies a high contrast shader to your character.
+346764	Remembers your camera preferences in different situations, such as for ~b~on foot~b~, ~b~vehicles~b~, ~b~bikes~b~, ~b~boats~b~, or ~b~aircraft~b~.
+346765	Threats
+346766	Assign the input for using ~b~focus~b~ and ~b~combat focus~b~.~n~~n~~b~Warning:~b~ Using ~INPUT_39~ may make other actions on the same input unavailable.
+346767	Phone Notifications
+346768	Celsius
+346769	Focus Trail Colorblind Mode
+346770	Swim Faster
+346771	Get help with any technical issues using our online tools, support articles, and agent assistance.
+346772	Inverted Controls
+346773	The volume of audio descriptions.
+346774	Voice 2
+346775	Pitch / Roll
+346776	The horizontal speed of the camera when returning behind your character while on foot.
+346777	Awareness Effects Intensity
+346778	Blood & Gore Intensity
+346779	Choose the direction of the camera when using ~INPUTGROUP_FRONTEND_MAP_ROTATE_ALL~ to rotate the 3D map.~n~~n~~b~Horizontal:~b~ Push left to rotate right, and right to rotate left.
+346780	The visibility of the reticle when aiming.
+346781	Displays icons on the HUD to let you know what the cops can use to identify you for a crime.
+346782	Displays stars to show your current wanted level.
+346783	Indicate Right
+346784	Story Only: Displays with task destinations.~n~~n~Player Only: Displays if the player sets a destination.~n~~n~Any: Displays with any destination.~n~~n~Never: Compass never displays with destinations.
+346785	Brightness Reduction
+346786	Melee
+346787	Volume
+346788	Money
+346789	Cover Selection
+346790	Damage Region Highlights
+346791	The size of the blips in the minimap and Pause menu map.
+346792	Displays an arc when you aim a ~b~throwable item~b~.~n~~n~~b~Off (Toggle On):~b~ Arc doesn't display by default. It can be toggled on with ~INPUT_ACCURATE_AIM~ while aiming.
+346793	Aim & Look Sensitivity
+346794	Copyright
+346795	Simple
+346796	Choose whether the radio is on or off when you enter a vehicle.~n~~n~~b~On:~b~ Turns the radio on when entering a vehicle.
+346797	Scan the QR code with your phone, or visit ~COLOR_THEME_ACCENT_PRIMARY~support.rockstargames.com/~s~
+346798	Displays a marker on any interior or exterior door that can be opened.~n~~n~~b~On:~b~ Door markers will always appear on approach.
+346799	Controller Features
+346800	Choose when to display upcoming directions on the HUD when in a vehicle.~n~~n~~b~Highways:~b~ Turn indicators will only display on highways.
+346801	Displays notifications as required during gameplay. If off, you can still view notifications from the Pause menu.
+346802	HD Setting
+346803	Quick Throw
+346804	Displays your current objective on the HUD. Can be recalled by pressing ~INPUT_REVEAL_HUD~~n~~n~~b~Warning:~b~ Turning this off will make parts of the game much more difficult to play.
+346805	Screen Narration Voice
+346806	Prompt Pinning
+346807	Aircraft
+346808	Displays a marker on any interior or exterior door that can be opened.~n~~n~~b~Dynamic:~b~ Door markers will always appear, but at a reduced distance.
+346809	Quick Swap Weapon
+346810	Fast
+346811	Reduces damage taken by your vehicle.~n~~n~~b~Warning:~b~ This will significantly change the balance and experience of gameplay.
+346812	Displays indicators for ~b~civilians~b~ or ~b~gang members~b~ that fill with color if they suspect you're nearby.
+346813	Aim Assist Strength
+346814	Adjust the brightness of your game.
+346815	Display
+346816	Bicycle
+346817	Always: Minimap always displays after pressing ~INPUT_REVEAL_HUD~~n~~n~Vehicle Only: Only displays after pressing ~INPUT_REVEAL_HUD~ in vehicles.~n~~n~Never: Minimap never displays after pressing ~INPUT_REVEAL_HUD~
+346818	3D Map Rotation
+346819	Area Names
+346820	Displays updates on the HUD for any changes to Jason and Lucia's relationship.
+346821	Requires a mouse
+346822	Choose when to display in-world markers for nearby locations and objectives.
+346823	Always On
+346824	Aim Response Curve
+346825	Show Compass in Vehicles
+346826	Idle Camera
+346827	Objectives
+346828	Central Messages
+346829	Show Minimap while Wanted
+346830	Restricted
+346831	Dismemberment
+346832	Vehicles
+346833	Displays the mission name when you start a new task and a confirmation check when it's completed.
+346834	Vehicle Radio
+346835	Exit Vehicle
+346836	Latency
+346837	Choose whether flashbangs display a bright or a dark flash.
+346838	View the credits for Grand Theft Auto VI.
+346839	Fill Opacity
+346840	Area Discovery
+346841	Turn Off HDR?
+346842	Radio Controls
+346843	Vertical
+346844	Turn On HDR?
+346845	Mute Licensed Music
+346846	Distance
+346847	Vibration & Haptics Strength
+346848	Prompts
+346849	Displays indicators for ~b~nearby enemies~b~ when they are in combat with you.

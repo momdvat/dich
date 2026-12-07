@@ -1,0 +1,214 @@
+# GTA6 VIET HOA | phan story_p0388 | 206 dong | id 125433-125638
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 206 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0388_ban_dich.tsv
+# --- nhom 0x43d38207982a62a0 ---
+125433	Well, that was fucked up.
+125434	So, on a scale of one to ten, how crooked are you?
+125435	Jesus Christ... What the hell was that about?
+125436	~t~In Spanish: Leave it. Let 'em find it.
+125437	Only time you guys can kill a cop is if he's tied to a chair, huh?
+125438	Tough day, huh?
+125439	Hey! No, no, no... wrong place, wrong time, buddy!
+125440	Hey, hey... Jesus Christ!
+125441	I can see that, now untie me.
+125442	~t~In Spanish: Oof. You gotta burn those now.
+125443	Shit. You fucked up, bro. Now you seen something you shouldn't.
+125444	~t~In Spanish: Oh shit. Where's my car, bro?
+125445	~t~In Spanish: 'Ey! She's right here!
+125446	Shit! Fuckin' kill her!
+125447	Hey! Is anyone out there?
+125448	Oh, shit, thank fuck! Now kill these assholes!
+125449	Fuck, watch out!
+125450	Agh, are you kidding me?
+125451	Whoever it is, they ain't goin' anywhere now...
+125452	Hello? Anybody here?
+125453	Hey! You can't just leave me here...
+125454	~sl:0.44:2.29~Nothing I say is gonna change anything.~sl:0.16~You guys already made up your mind.
+125455	Go get a bagel or something. Fuck off.
+125456	Josiah?
+125457	~sl:0:2.08~C'mon, just like in the academy...
+125458	~t~In Spanish: Who the hell is this?
+125459	You wanna avoid these guys. Stay the hell outta there...
+125460	~sl:0:1.04~Hey, what the...~sl:0.48~Are you fucking kiddin' me?
+125461	Goddammit! Shoot him!
+125462	Who the fuck is this chick?
+125463	Just passing by. What did you do to piss them off?
+125464	~sl:0:2.09~Real badass, guys.~sl:0.6~So how do you do when they're not tied to a chair?
+125465	Okay well... Maybe lay low for a bit.
+125466	~sl:0:1.98~I gotta get outta here.
+125467	Dude? Untie me before more of those assholes show up.
+125468	~sl:0:1.55~Shit, yes!~sl:0.6~Kill 'em! Kill these assholes!
+125469	Stay the hell away from there. They'll be on you like flies on shit...
+125470	~sl:0:2.04~Hey... this is serious.~sl:0.43~Put your fuckin' phone away!
+125471	~sl:0:0.63~Hey!~sl:1.29:1.49~Hey, help!~sl:2.68:1.53~Fucking help me!
+125472	Ah... fuck it. Let's go. There ain't no one here.
+125473	Dude! The hell are you waiting for?
+125474	~sl:0.52:2.04~Got it... shit.~sl:0.57~I'm outta here. Thanks for the help, asshole.
+125475	~sl:5.47:1.92~I already told you what I want.~sl:0.53~Talk. You don't talk, then we're done here.
+125476	What was his name again?
+125477	~sl:0:2.39~You know how long it'll take Méndez to hear about this?~sl:0.2:4.43~If I don't report in, the next knock on your door's gonna be a fucking SWAT team,~sl:0.15~so fuck you!
+125478	No! You motherfucker!
+125479	~sl:1.65~Oh, fuck!
+125480	Alright, guys. I think he's all set...
+125481	~sl:1.29~Where the hell did you come from?
+125482	Fuck it! Take care of him!
+125483	Fuck! Get rid of these guys!
+125484	~sl:0:1.73~~tone~ [groaning] ~tone~
+125485	Found him!
+125486	~sl:0:0.76~Hey!~sl:1.64:1.25~Over here!~sl:0.28:1.84~Hey, over here!~sl:1.27~Help! Help me!
+125487	Ay! I got him! Over here!
+125488	Relax. It's not like you died.
+125489	~sl:5.29~Should I throw him in the trunk?
+125490	Kill 'em, hurry up!
+125491	~sl:0:5.57~You still don't wanna talk? Huh? 'Cause you're a cop?
+125492	Agh... Where the hell did you come from?
+125493	~sl:0:1.3~Oh shit! Murray!~sl:0.46~You motherfucker!
+125494	Jacob! That was it...
+125495	I think he's had enough.
+125496	~sl:0:2.21~Copy... Thirsty Wolf?~sl:0.55~Some of the guys just finished patrol. They're headed there now.
+125497	~sl:0.48:2.91~You think your little badge is going to save you here, huh?~sl:0.02:1.63~You think we give a fuck?
+125498	~sl:0:1.84~~tone~ [screaming] ~tone~
+125499	Got him! He's over here!
+125500	Listen, bro. Stick to givin' out speeding tickets, okay?
+125501	¡Cojones! Go see where the fuck that came from...
+125502	What the fuck? I thought you said we were alone?
+125503	~t~In Spanish: Careful. Something's up.
+125504	~t~In Spanish: Who the fuck is this guy?
+125505	~t~In Spanish: Eh, whose is this?
+125506	~sl:1.15~You came out of nowhere.
+125507	Hey. You didn't see shit, alright, mami?
+125508	I think you made your point, asshole.
+125509	Fuck it! Kill her!
+125510	~sl:0.79:2.83~In Spanish: Take this... bitch!
+125511	~sl:0:2.72~Good. I been itchin' to play some pool.~sl:0.3~Oh, wait a sec. Let me just take care of this real quick...
+125512	Mmm... Jacob?
+125513	~sl:0:1.47~Ay... whoa!~sl:0.04~What the fuck? Are you crazy?
+125514	~t~~sl:0:2.65~In Spanish: All good... I think.~sl:0.05~Her dad found my Snapmatic though~tone~ [tuts] ~tone~, man...
+125515	What the hell do you know?
+125516	I'd love to, but I'm kinda busy not giving a shit.
+125517	You're all good.
+125518	~sl:0:1.81~Hey, knock it off!~sl:0.53~I'm already letting you off for murder here, but I don't have to.
+125519	So... what ya doin'?
+125520	Oh... thank God.
+125521	In Spanish: Who the fuck?
+125522	~sl:0:2.69~You hear gunshots around here, and sure enough,~sl:0.5~you find two shady fuckin' guys...
+125523	Yeah, no shit!
+125524	~t~In Spanish: You're lucky you're pretty...
+125525	Huh. You guys wouldn't know anything about those shots, would you?
+125526	You don't gotta worry about me.
+125527	~sl:0:1.14~The hell are you doing?~sl:0.57~We gotta get outta here before anyone else shows up! Untie me!
+125528	Choose better friends next time, idiot.
+125529	These assholes got a clubhouse. Up in Ambrosia, on Birch Street.
+125530	¡Cojones! Son of a bitch!
+125531	You wanna avoid 'em, stay the hell away from there.
+125532	~sl:0:2.69~Worthless, you're worthless, you know that?~sl:0.83~Fine... I'll... I 'll do it myself!
+125533	~sl:0:1.37~That ain't one of us...~sl:1.06~Someone might be here...
+125534	Hey, lady!
+125535	Relax. You're good now, they're dead.
+125536	Shit. I bet you're happy to see me, huh?
+# --- nhom 0x34f28426a857ef6a ---
+125537	you don't know dick!
+125538	Girl, you know I'm a walking dick-lopedia!
+125539	Welcome to Whose Dick's Whose?
+125540	You may think you know the men in your life,
+125541	but if you can't spot their ding-dongs in a lineup,
+# --- nhom 0xa6eed75c7d8fa021 ---
+125542	You Shower?
+125543	Can't Be That Funny
+125544	When's the Job?
+125545	Lighten Up
+125546	What's Funny?
+125547	You Done?
+# --- nhom 0x9790bd427e5f0f2b ---
+125548	♪ Drink up, Patriot ♪
+125549	Aw, damnit.
+125550	I do!~n~~m~Really?
+125551	Patriot Beer. Drink in every moment.
+125552	Life's full of moments, good and bad.
+125553	♪ Patriot Beer, yeah ♪
+125554	Hell yeah, all that sports betting paid off!
+125555	Moments you'll remember.
+125556	Twins? Shit.
+125557	And for every one, there's Patriot Beer.
+125558	You can't punch customers. We gotta let you go.
+125559	Moments you'll want to forget.
+125560	But at the end of the day, every moment is a Patriot moment.
+# --- nhom 0x37b8ccc6bd096066 ---
+125561	Well, we got bad news, y'all. Bug spray's sold out. Gone have to borrow some, cover yourself in mud or somethin'.
+125562	Hey, mud eaters, listen up. Anyone out there that was gracious enough to join the search for ol' Willy Biscuit... uh. We found him.
+125563	Love y'all! Lay them folds on me! I'll see y'all down at the food trucks!
+125564	Hey, y'all, I just wanna commend anyone who's still out here fuckin' shit up in this weather!
+125565	It's good stuff though. You find yourself needin' a bite Taco Fuel's got you and the toilet covered!
+125566	♪ I love the hill climb. I have a fast time ♪
+125567	I wanna see all that business in the front and a helluva party in the back! Woo! Let's get it!
+125568	Wassup, bitches and hoes! Big respect to y'all! Have fun out there, 'cause I'm havin' fun watchin' y'all!
+125569	~sl:0:3.29~Our first aid station'll get you patched up and no one,~sl:0:3.01~I mean no one, is gonna call you a big ol' pussy~sl:0~and make a bunch of your mama jokes. You have my word.
+125570	Woo, shit! I'm playin' that one at my wedding and y'all are invited, you know why?
+125571	The TMC is your muddy oyster, baby! Woo!
+125572	~sl:0:2.32~This is the TMC's number one station.~sl:0:3.98~You know, I just had someone ask me if clothing is optional for the mud run,~sl:0~and shit, to be honest with ya... I don't know.
+125573	Woo, man, fun music, good times. You know what else'd be a good time out there, is a good old fashioned, wet tee shirt contest.
+125574	This one's for my fatties out there...
+125575	Hey what's goin' on, mud eaters? If y'all are bored out there, we could use some people at the signups.
+125576	~sl:0:4.42~The TMC train has arrived and we are blastin' the hits, baby!~sl:0:1.52~You tell your friends to hop on,~sl:0~'cause it runs on beer and is headed straight to paradise! Woo!
+125577	Another beautiful fuckin' day out here at the TMC, and this is your sunscreen reminder!
+125578	~sl:0:2.64~Woo, fuck yeah! Hell of a night out there!~sl:0:4.17~Hey, y'all, it gets pretty dark in some spots, so remember, you get lost...~sl:0:2.86~just follow the music, baby. I'll get you home!
+125579	Alright, out here givin' you the hits to bounce those tits and the songs to shake those dongs, go get it, y'all! Here ya go!
+125580	~sl:0:3~You get it in your mouth, you spit it right back out.~sl:0.25~Don't need the boys in hazmat suits down here again.
+125581	Hey! I'm back and I'm talkin' to you, you beautiful sonbitch. If this is your first time here and you're feelin' a little lost, take a look around.
+125582	Only thing that's left is to get you on a racetrack, if you ain't on one!
+125583	Woo, shit... let's get these commercials out the way so we can get back to the music, baby! We'll be right back!
+125584	'Cause that shit's happenin' right here at the TMC, baby! Haven't told my lady yet, but she's gone love it!
+125585	We got enough to get you drunk as a skunk. Patriot, Pibwasser, Logger, shit we even got whiskey shots!
+125586	Woo, shit! That's a throwback! I lost my innocence to that song! TMI? Don't be a bitch, it's the TMC, baby!
+125587	Alright, mud eaters, we're gonna cut on over to the news real quick to keep up with current events!
+125588	~sl:0:2.51~Mmm, goddamn! That sun's beatin' down,~sl:0:3.03~and I know that water out there is the perfect temperature!~sl:0~I better see everyone muckin' about in that mud and ready to race!
+125589	Guess I ain't doin' my job! Let's see how dirty y'all can get after this next song!
+125590	Here at The TMC we use good ol' fashioned American mud. The real dirty dirt. Don't let anyone tell you otherwise, baby! Woo!
+125591	~sl:0:3.07~Hey, hey, hey! We all know parkin's a bitch out here,~sl:0~but if you take up anymore of the road than you should, we will move you.
+125592	~sl:0:1.41~Good evenin', mud eaters!~sl:0:1.94~Startin' to see those tents pop up,~sl:0:2.21~hope no one's callin' it quits just yet!~sl:0.05~The night is young!
+125593	Here's a little somethin' for all my racers out there, go fast, haul ass and... break wind, baby, let's get it!
+125594	Chugga-chugga-chugga-chugga-chugga-chugga-chugga-chugga, woo, woo!
+125595	And hey, you ain't got any sunscreen, rub some mud on ya. That's nature's sunscreen!
+125596	Alright, my sweet little mud eaters, unfortunately I gotta interrupt the vibes, but we gone be right back after these commercials.
+125597	Woo! Okay, lemme ask y'all somethin'! Feelin' hungover? Tweak your back durin' a race? Got the mud water shits?
+125598	But the world record holder was Naked Norma so.... Make of that what you will.
+125599	God damn it's nice out! Shit, if this is a product of global warmin' I'd say we need to start drivin' more!
+125600	♪ TMC TMC ♪
+125601	Okay! Sorry to do it, y'all, but I'mma make ya sit through some ads before we can get back to the vibes! We'll be back!
+125602	If you want that good, clean, spa mud to help with your agin' and fine lines and all that bullshit you go out to Vice City.
+125603	I'm settin' the vibes, baby! C'mon!
+125604	Okay! That song is a vibe and you know why? It's 'cause... I been drinkin'! And if you ain't why the hell not?
+125605	And I'm back! Sorry y'all had to blow up one of them portable restrooms. That Taco Fuel went right through me.
+125606	What's the consensus out there, I wanna know how y'all feel about. I say screw it, strip down and run it! Vote with your asses!
+125607	Woo! Good fuckin' mornin'! TMC, baby! TMC! I love it! Ain't nowhere else on earth like it and you can take that to the bank... Y'all enjoy this one!
+125608	You need some wheels to get down and dirty head on over and... and see what they got.
+125609	You drive somethin' in here and it's part of the food chain, baby!
+125610	Hey, y'all, I'm back just poppin' on here to let y'all know again.
+125611	Let it shoot some vitamin D all over that beautiful face and walk away with a big ol' smile! Woo!
+125612	Woo! Shit, y'all! I'm hyped! It has now officially been a minute since our last death here at the mud club, so that's something.
+125613	Alright, you know who it is, you know what it is! I'm remindin' y'all out there to never change! Fuckin' love y'all! Woo!
+125614	The one thing ya can't do is set up a personal residence. Ya can't live here. 'Cept you Big Joe. You can live pretty much wherever you want.
+125615	♪ But only when he's drunk ♪
+125616	But remember, it can't be a tragedy and badass at the same time.
+125617	Man! These tunes got me feelin' a certain way! And I don't mean hyped I mean... mm! This has got me feelin'... frisky.
+125618	Y'all keep this place alive! This one's for you!
+125619	That's what the porta shitters are for. Number one we can all live with, but number two, that's where we draw the line.
+125620	Fellas with titties report to the announcer's desk immediately.
+125621	Alright, alright, alright, y'all, I just got word best mullet contest is comin' up, so if you're in, you better get your shit all done up and ready!
+125622	Maybe those scientists need to come out to the club and get muddy if they wanna cool off! Let's get it, y'all! Woo!
+125623	Put it in an air-freshener for your truck! Scented candles! There ain't been a better trio since sex, drugs and rock and roll!
+125624	Good mornin'! let's start this shit early, baby! Head over to Taco fuel, get you a breakfast burrito then get you a breakfast beer and get ready race! Woo!
+125625	Y'all, if y'all haven't, man, y'all need to check out the campsite area. It's real nice, cool peeps. Make some friends.
+125626	Alright, y'all, you know what time it is! Time to let these commercials rip...
+125627	Woo! I know y'all are havin' a blast out there! Hit those tracks and soak up at that sun!
+125628	~sl:0:1.41~Goddamn, I'm hyped!~sl:0:3.76~Speakin' of gettin' hyped, I know y'all like havin' a good time out there,~sl:0~but please, y'all. Stop takin' the inflatable beer bottles into the water.
+125629	We got Buck's Burgers, Skully's Pizza... and uh... well shit, that's all I can think of right now, but hit 'em up! You might find somethin' you like!
+125630	Woo-wee! That song gets me goin'! You know what else gets me goin'? Rooster's Rentals!
+125631	You can go to Los Santos, you can go to Liberty City, but you ain't gonna find anything better than right here in Leonida!
+125632	There's a lot of nice vehicles out there today! Remember, the mud club ain't responsible for any damage done to 'em.
+125633	Okay, my sweet mud eaters I'm poppin' off here for a bit, oh! And remember, throw your goddamn trash away.
+125634	Good mornin'-good mornin'-good mornin' out there to all my early mornin' mud eaters! This one's for you!
+125635	We got a lot of semi-tame meth heads at the TMC out here lookin' for an easy score. Don't let 'em get one by ya!
+125636	Woo-wee! It's that time of day, y'all! Afternoon mud! Ain't nothin' like it! Thick, warm and creamy baby, it's God's baby gravy! You gotta love it!
+125637	And that's somethin' we can all agree on, ya see somethin' that look like safety inspecting, you point it out to a member of staff.
+125638	And we're back! Mm-mmm! You smell that? Gasoline, mud and beer. Bottle it, baby!

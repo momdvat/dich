@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan story_p0098 | 350 dong | id 33286-33646
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0098_ban_dich.tsv
+# --- nhom 0xb0601a62909b1072 ---
+33286	Bro, if he survived, I'm definitely buying some DacityCoin ASAP.
+33287	~sl:0:3.08~Oh... alright, alright, sorry...
+33288	Now what do we tell people?
+33289	To the stars!
+33290	By doing unbelievable, eye-popping stunts!
+33291	So, what do you do when your boss explodes?
+33292	Yeah. Obviously. What kind of loser hopes a stunt goes well?
+33293	Huh. I don't see a body.
+33294	Do you think he died?
+33295	Yeah, we have a spot open on the marketing team if you want it. Let us know.
+33296	Would you like a spot on the founder's list, Lucia?
+33297	Yes! Baby! Backflip time, here we go!
+33298	Dude, I'm good. Real cars and houses, they sound way better.
+33299	I'm getting bored here. Fix the thing!
+33300	You're hoping he crashes, aren't you?
+33301	What's the plan now that Papa Audacity has exploded?
+33302	Bro, do you see any meat chunks floating in there?
+33303	This a party?~n~~m~For crying out loud!
+33304	Yeah... yeah, yeah...
+33305	I'm kinda trying to figure that out.
+33306	I think you gotta fix the canister thing.
+33307	You think he's dead?
+33308	Fuck it, I'll bite. How do we do it?
+33309	So, you know who's under that helmet?
+33310	You enjoy the jump?
+33311	No way, check it out!
+33312	Do you still have a job if Papa Audacity exploded?
+33313	There we go! Now, come over so we can blast off to the digital future!
+33314	Really? How's that work?
+33315	You can if they already showed it on TV! His fans are invested in his wiener now. He can't just disappear on us.
+33316	You ready to get scammed after that?
+33317	Well, that's a crazy way to go.
+33318	~sl:0:2.39~Yeah, come on!
+33319	You two couldn't help him with this?
+33320	Did you see if he died?
+33321	Would you like a spot on the founder's list, Jason?
+33322	Libel and slander. Can you please be quiet while we're shooting? Thank you.
+33323	Please stop! That's not good for the promotion!
+33324	After that, he's not gonna be in one piece, bro. He either made it, or there are meat chunks.
+33325	then we will open the gates to our digital utopia,
+33326	~sl:0:2.6~The digital utopia is still under construction, but...~sl:0.5~we'll send you regular updates about its progress.
+33327	No way. Check it out!
+33328	Alright, alright, woah... yeah!
+# --- nhom 0xc6073790e0758ba3 ---
+33329	My Bad...
+33330	Take Your Meds
+33331	You're a Hooker?
+33332	Full Of Shit
+33333	I'll Leave You Alone
+33334	Take a Breath
+33335	Big Talk...!
+33336	I Look Good...
+33337	Sorry...
+33338	Relax
+33339	Aww C'Mon...
+33340	Yeah I Look Good
+33341	You Serious?
+33342	You're a Peach...
+33343	Just Being Friendly
+33344	Just Walking By
+33345	Stop Being Paranoid
+33346	What Did I Do?
+33347	You Always Like This?
+# --- nhom 0xb42c653991aa18b0 ---
+33348	Sorry, don't know.
+33349	So, you're back.
+33350	Out of the vehicle! That's an order!
+33351	Dispatch, confirmed! Moving in!
+33352	Back up! Get back!
+33353	You can't be here.
+33354	Find some cover!
+33356	Police! Stop where you are!
+33357	Hey, you there!
+33358	Okay, I'm gonna let this go this time... Don't cause any trouble...
+33359	Clear the area! Now!
+33360	Dispatch, on scene!
+33361	Dispatch, request to disengage...
+33362	'Scuse me, this area is off limits.
+33363	That's it, you're coming with me!
+33364	Shit, here!
+33365	Hit 'em again!
+33366	Suspect's cornered!
+33367	Ahh... Shit...
+33368	That's it, you need to leave!
+33369	Suspect on the move!
+33370	I got eyes on!
+33371	Move this vehicle! Can't be here!
+33372	I won't tell you again. Clear the area.
+33373	Need cover!
+33374	Hey, you! Police!
+33375	Hey! hey! Whoa, whoa-whoa-whoa!
+33376	Suspect's running!
+33377	Negative, Dispatch.
+33378	You will be shocked!
+33379	Enough.
+33380	Done here, Dispatch. Wrapping it up.
+33381	Shots fired, shots fired! I'm hit!
+33382	That way! That way!
+33383	Whoa, whoa.
+33384	That's it! Hands up, right now!
+33385	Don't do this! Stop!
+33386	Dispatch, requesting immediate backup!
+33387	Suspect's entered a vehicle!
+33388	Confirmed, Dispatch.
+33389	Lost eyes on 'em!
+33391	Dispatch, on route.
+33393	Don't make this worse!
+33394	You, move along!
+33395	I saw something!
+33396	Hey! Out of the way!
+33397	I'm talking to you.
+33398	Alright, alright, everyone. Gonna need everyone to clear the area!
+33399	You are surrounded!
+33400	No, come on, shit!
+33401	No visual. Repeat, no visual.
+33402	Dispatch, can't find them! No eyes on shooter!
+33403	Hey there... let's have a quick chat.
+33404	Okay. Let's not take this any further. Consider this a warning.
+33407	Final warning! Do not move!
+33408	Move it! Final warning!
+33410	Who has eyes?
+33411	Let's go! Let's go, move along!
+33412	Covering!
+33413	Final warning! Stop your vehicle now!
+33414	Hey! Can't be there!
+33415	Agh, hey!
+33416	Keep looking!
+33417	Mm. Fine.
+33418	Put the body on the ground!
+33419	Hey. You understand me?
+33420	Move aside.
+33421	Use the shocker!
+33423	Hey, what is this?
+33424	Good. Now, no sudden movements...
+33425	Need you to clear outta here!
+33426	On scene, Dispatch.
+33427	Eyes on suspects!
+33428	This is your final warning, leave now!
+33429	Hey, hey! Restricted area!
+33430	What was that...
+33431	Back up, back up!
+33432	Find 'em already!
+33433	Last chance! Stop running!
+33434	Police, stay right there for me.
+33435	Just keep your hands where I can see 'em.
+33437	Dispatch, might have our suspect...
+33438	Cut your engine!
+33439	Suspect's hurt!
+33440	Officer down! Officer down!
+33441	Suspect swapped vehicles!
+33442	Might have something here!
+33443	I heard something!
+33444	Can't help you.
+33445	Hey! Turn around, right now!
+33446	Uh... ahh...
+33447	Put that weapon away.
+33448	Down! Get down!
+33449	Final warning! Drop the weapon!
+# --- nhom 0x2dbc55e75e0869b0 ---
+33450	I put you on goddamn display!
+33451	Rule nine-point-nine: I'll kill every last one of you!
+33452	No! No! No, no, no! You do not interrupt me!
+33453	Lewd! Unladylike!
+33454	This is what happens when you break the rules!
+33455	Reprobate!
+33456	Crap...
+33457	Help! There's been a violation!
+33458	Oh, no! No, no! No, no, no!
+33459	Rule nine-point-twelve: homeowners may defend themselves!
+33460	This place will go to hell... without me...
+33461	I'm the authority, I'll settle this!
+33462	I'll do what your mother should've!
+33463	Ah... No! You can't shoot... the HOA...
+33464	No... urgh... the HOA needs me...
+33465	You better kill me... or I'm gonna write you up so bad...
+33466	Not in my neighborhood, missy.
+33467	Oh, oh! Oh, violation!
+33468	This ends now!
+33469	There used to be gentlemen in this town!
+33470	I'll freakin' kill ya!
+33471	Excuse me, excuse me!
+33472	Ah... you broke the rules...
+33473	Another violation!
+33474	Take your shot, tough guy!
+33475	Gonna... write this... up...
+33476	You're all dead!
+33477	This is... a violation...
+33478	Rule-breaking, lawless little reprobate.
+33479	You can't fight the HOA!
+33480	Scum!
+33481	That all you got, missy?
+33482	Sh-sugar!
+33483	Excuse m- No, no, excuse me! It is my time to talk!
+33484	Oh dear...
+33485	Not in my day, missy!
+33486	Not in my neighborhood!
+33487	Violation! Violation!
+33488	You... ugh...
+33489	You'll learn a lesson today!
+33490	Oh my Lord!
+33491	Tell me you're sorry!
+33492	Ohh no you don't!
+33493	Enough! Enough!
+33494	Ya hussy!
+33495	This is my town!
+33496	When will you people learn?
+# --- nhom 0x8734e3499225ec9d ---
+33497	Pathetic.
+33498	Okay, anyway...
+33499	You will not have hands to do this again!
+33500	If I see one more person not putting the weights back, there will be problems.
+33501	Are you stupid? I'm here.
+33502	One more weak woman for me to break!
+33503	You're better than I thought.
+33504	Mm, not hard enough.
+33505	Shit! I'm out!
+33506	The fuck? ...
+33507	Do it if you're going to!
+33508	I need ammo!
+33509	Shoot them! I need cover!
+33510	They have eyes on us!
+33511	You act like a child.
+33512	It's Little Lu-Lu.
+33513	Show me what you got!
+33514	You don't have the balls!
+33515	Need some help here!
+33516	Come on! Do it!
+33517	Now, what were we saying?
+33518	Does it matter?
+33519	You calm down?
+33520	I'm stuck here!
+33521	Mm, fuck!
+33522	You will need a lot more than that if you want physique I have.
+33523	Then stop talking, limpdick!
+33524	How are you doing?
+33525	I hope you feel like a big strong man now.
+33526	Is there something we can do for you?
+33527	~sl:0:2.09~I look around and feel shame.~sl:0~Until your legs are more defined than mine, you are walking on twigs.
+33528	Okay, moving on...
+33529	Little Lu-Lu. I thought you gave up.
+33530	This is how a real woman works out.
+33531	Is that so?
+33532	Mm, fuck! I need some help here!
+33533	I'm tapped out.
+33534	Please don't make me a witness to your stupidity.
+33536	I'm going to break you!
+33537	Little girl. Don't make me break you.
+33538	I will stomp on your balls when I'm done with you!
+33539	I will break that camera, little girl.
+33540	I'm not playing with you.
+33541	Very good!
+33542	Mm... I will not be... weak...
+33543	Come! This way!
+33544	Yes... yes!
+33545	Now what do you want?
+33546	Keep training like that and you will look like me. Maybe not.
+33547	Cops are coming!
+33548	Here. Be ready.
+33549	You need to learn to control yourself.
+33550	Oh, you have a backbone. Good. I will break it.
+33551	Stupid girl. Stay away. Do not bring the cops to me.
+33552	You see I'm busy, right?
+33553	Mm. I know when someone isn't worth the time.
+33554	Move, please.
+33555	You are a strange little girl.
+33556	Now, where were we?
+33557	Feel my grip!
+33558	Ah. You put some meat on your bones. Let's see how long before it turns to fat.
+33559	~sl:0:3.11~You have cardio so easy here using the treadmills.~sl:0~Where I from we run from wolves.
+33560	One second.
+33561	You're dead little man!
+33562	Say goodbye, bitch!
+33563	Stupid American drivers!
+33564	They never had the chance!
+33566	Hmm. Little Lu-Lu...
+33567	They have protection!
+33568	Go home and go to sleep. You should be recovering.
+33569	Go talk to someone else.
+33570	Hello, ball hugger.
+33571	You might need to lower the weight, little girl.
+33572	~sl:0:4.56~I am reading the studies about the lead content in American protein powders.~sl:0:3.28~This is probably why it tastes better than others.~sl:0~Very interesting.
+33573	~sl:0:4.44~If you want to grow, you need to introduce more Bulgarian style in your workouts.~sl:0~I am proof.
+33574	Let's go. Follow me!
+33575	Very good. Now quadruple the weight.
+33576	Waste of breath.
+33577	What? What is that? Don't waste my time with that.
+33578	You know, I'm here at this time so I can be alone.
+33579	I'm fine!
+33580	You're finished!
+33581	This should be fun.
+33582	You know I hate small talk, right?
+33583	Here! Don't miss!
+33584	The people in this city...
+33585	They have me down!
+33586	After them!
+33587	You bring too much unwanted attention.
+33588	I've taken shits scarier than you!
+33589	Wait What did you just say?
+33590	You see? Light weights can be useful too.
+33591	Goodbye!
+33592	That better have been a warm up...
+33593	Go. Go to sleep or something.
+33594	Little Lu-Lu.
+33595	~sl:0:2.7~I've set a new PR for kegels.~sl:0~The next man I let inside me is not getting away.
+33596	~sl:0:4.51~I am making my special tuna and goat meatballs. Best source of protein.~sl:0~Anyone wants, let me know.
+33597	Little girl, you better fucking step up.
+33598	Weak piece of shit!
+33599	Do not worry about it!
+33600	Incoming!
+33601	Don't get comfortable.
+33602	~sl:0:2.62~Your men here think they are so strong.~sl:0:5.44~Until they meet a woman who can deadlift them using only her pelvic floor muscles.~sl:0.16~After that they are “not looking for anything serious.” Pft.
+33603	You like that little girl? Maybe one day you'll be like me. Most likely not.
+33604	You are pressing wrong buttons on me.
+33605	Do you have anything to patch me up?
+33606	Take this. Only kill shots!
+33607	Watch out! There's more!
+33608	Go get them!
+33609	Ah, yes.
+33610	Fucking Americans...
+33611	Mm. Thank you.
+33612	Fool! You want me to break you?
+33613	Let's move. You do nothing you will be nothing.
+33614	Better behave, little girl...
+33615	Okay! Very good.
+33616	Ah! Mm!
+33617	More are coming!
+33618	You are weak!
+33619	Argh! I will fucking break you in half!
+33620	Tell me Little Lu, hug any balls lately?
+33621	Finally! Someone to break!
+33622	See that, Little Lu-Lu? That's how a real woman works.
+33623	Get cover!
+33624	It better be important. Otherwise, go somewhere else please.
+33625	You will learn today!
+33627	You want to get hurt?
+33628	Good job. Maybe you are a man after all.
+33629	Okay. Go now.
+33630	I guess you like being Little Lu.
+33631	I feel your bones.
+33632	~sl:0:3.92~Something you should know and something I tell my male clients,~sl:0.07:3.63~you do not want your thighs too big.~sl:0.24:3.2~It will make your dick and balls look too small.~sl:0.17~Listen to what I say.
+33633	Here, you should take.
+33634	Ohh, I like this...
+33635	Up. Up. Go!
+33636	Who are you trying to intimidate, little girl?
+33637	They really got me...
+33638	We have lost them.
+33639	Mm, okay...
+33640	Be careful, uh?
+33641	What do you want, little girl? Can't you see I'm working?
+33642	I'm running low!
+33643	I'm not fucking dying today.
+33644	It's not looking good for you.
+33645	What a waste of calories.
+33646	I want to hear your bones break.

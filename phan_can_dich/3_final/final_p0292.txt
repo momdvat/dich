@@ -1,0 +1,312 @@
+# GTA6 VIET HOA | phan final_p0292 | 307 dong | id 300521-300827
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 307 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0292_ban_dich.tsv
+# --- nhom 0x72c73aff7a813cb5 ---
+300521	Hey babe, what you drinking?
+300522	Come closer so I can blow smoke in your face!
+300523	Umm, decided to wear that in public, huh?
+300524	Hey! I was checking out some fucked up shit!
+300525	Stop that shit or I'm calling the cops!
+300526	I'm gonna rip your eyes out!
+300527	Don't do this, please, it's stupid!
+300528	There, now the cops will beat your ass and then try to get my number.
+300529	What you gettin' into, dude?
+300530	I'm about to call security so I don't have to beat your ass myself.
+300531	Mm. I hate customers so much.
+300532	Yeah, you need money to do anything. You should work on that.
+300533	I gotta get outta here, bye...
+300534	That looks crazy. In a good way.
+300535	Dude, we get paid ass, just listen to them!
+300536	My tips? Seriously?
+300537	Hey, everybody, you guys good?
+300538	Nah, I'm done with you.
+300539	I'm game.
+300540	Hey! Someone needs to step in here.
+300541	Don't give up. Maybe after a hundred it'll break. How many bullets did you bring?
+300542	Are we not done?
+300543	Nice. Maybe we'll die.
+300544	What you drinkin'?
+300545	Alright, relax, there's stuff in the back you can take!
+300546	Always a weird vibe in here...
+300547	You good now.
+300548	Just chill out, there's a safe in the back, if you're still feeling greedy.
+300549	You back here because you wanna die?
+300550	Shit, okay, sure.
+300551	So. How's your shitty life going?
+300552	Fine. Gimme a second.
+300553	Ignoring me doesn't make you less of an asshole.
+300554	Great, see ya, hope you die!
+300555	Go on! Leave! I'm not playing with you!
+300556	Okay, sure. Let's get reckless.
+300557	Good morning, Mr. Walker.
+300558	What y'all want?
+300559	What's your drink? Come on.
+300560	Fine, fine, I'll get it, damn.
+300561	Lets do it.
+300562	I'll leave your ass here, no problem.
+300563	Hey, can't be here. Leave.
+300564	Yeah, bro, fuck off and do this shit somewhere else!
+300565	Please... I hate this shit... Stop...
+300566	I'll take all these.
+300567	What happened? Looks like it was my type of party...
+300568	Okay, come on.
+300569	Okay, so what's up? You just like chillin' here? That's weird.
+300570	So where you tryin' to go?
+300571	I hate my life...
+300572	I'm finna call the cops if you can't listen!
+# --- nhom 0xef3ad57fd80855a3 ---
+300573	Bitch, please. I ain't never been scared of no bitch, no ho, no bitch-made hoe... I'm gone!
+300574	Don't fuckin' talk to me.
+300575	What? What? What!
+300576	We at the fuckin' finish line with you, bro! No more.
+300577	Ooh, it's a quiet bitch now! Speak, ho!
+300578	You can't hide in there, bitch! Step out!
+300579	Can't you see we busy?
+300580	Shit! That's a nice ass car, man! Where you steal that from?
+300581	Ah, fuck, fuck, fuck!
+300582	Or I can move yo' dumb ass, quickly, bitch!
+300583	Why you bein' weird, ho? Let yo' feelings out!
+300584	Ah, shit. My Corndog's a horndog. He wanna say hi...
+300585	Bitch, nope, you better back the fuck up!
+300586	You on the last motherfuckin' nerve I got. Get off it.
+300587	Okay, knock, knock. Who there. A stupid bitch. That's you. Wassup?
+300588	Watch out, bitch.
+300589	Ugh, man, yeah...
+300590	Move your fuckin' ginormous body out my way!
+300591	Man, I'll fight a dude. I ain't no bitch. I use my teeth. The fuck is the issue?
+300592	So wassup? How you doin'?
+300593	I see you, boo! I know you be eatin' carrots 'n shit. Mmhmm, out here lookin' like stew. Yum.
+300594	Yo, just leave us alone! Do we look like some snitches? We ain't gon' say shit!
+300595	Hey, bitch! i know I ain't talkin' to myself 'cause i would'a talked back 'cause I ain't no pussy ho!
+300596	High knees, ho! Get on!
+300597	Wait, where my damn glasses at? I know you ain't out here tryin' to get yo' ass kicked for real?
+300598	Bumpin' into real bitches is bad luck, just sayin'...
+300599	Yeah, I like to fuck bitches up too, but chill out on her...
+300600	Hey! Mm... let's party, bitch. You got a sombrero?
+300601	Yo
+300602	You think a gun gon' scare me? Use it, ho! I don't give a fuck!
+300603	Ow! Bitch, the cops 'bout to come and pop yo' ugly ass!
+300604	You can't see us walkin' here?
+300605	Hol' on... the hell you want?
+300606	You want a problem with me? You really that fuckin' stupid?
+300607	Holy fuck! You fuckin' bitch! You fuckin' dead!
+300608	You know what... fuck it. I know I'm going to heaven! They only let in real bitches in, so gon' and do what you gonna fuckin' do.
+300609	Whoa, bitch... who the fuck are you?
+300610	Wait a minute, bitch! What the fuck...
+300611	Okay... you must got a iron, huh? I'on see one wrinkle in yo' fit, man, yeah!
+300612	I'on even wanna know why you walkin' over here... I just know it's a bad motherfuckin' idea.
+300613	Uh-uh... the hell was that? Bitch, did I see a ghost?
+300614	Come out here so we can talk proper...
+300615	Pipe down, hoe...
+300616	Ooh, you fuckin' bitch! The fuck is your problem?
+300617	Whoa, what? I ain't do shit... I don't think...
+300618	I'm gettin' in here!
+300619	Ooh I'm here all day, baby! Come back to visit soon...
+300620	You think I'm playin'? Fuck off me!
+300621	Man, check this fuckin' rat mouth bitch...
+300622	Watch it, the fuck...
+300623	Bitch-ass bitch.
+300624	Yeah, it's in yo' best motherfuckin' interest to chill!
+300625	Oo, silencio. Big quiet. Mmhmm, what you got?
+300626	'Ey! Fuck you, ho!
+300627	Bitch, drive, ho!
+300628	Ow! Oh, oh you hit the Grim Reaper, bitch! You done fucked up now!
+300629	Y'all better get out ya fuckin' phones. It's 'bout to be a motion picture in this bitch...
+300630	Man, I'm done witchu. For real!
+300631	Man, they a zombie. I'on fuck with no zombies. We done...
+300632	Man, comin' round here with this shit...
+300633	Oh man, we was just becoming friends! You rude!
+300634	Bitch, I know I'm high, 'cause what in the fuck you doin' in my face again?
+300635	Raggely ass hoe...
+300636	Yeah, yeah, I'm wit' you now. A bitch present. Wassup?
+300637	See, this why I just be dropkickin' motherfuckers. That's all y'all deserve!
+300638	Ow, ow... I like cheese 'n peppers with my spice. For future reference...
+300639	Bitch, you got the wrong motherfucking one, I'm tellin' you...
+300640	Damn, you be standin' on business, huh? Yup! I can tell. I fuck wit' you!
+300641	Hachi machi... hey...
+300642	Yo, man, you really be beatin' on bitches when they down?
+300643	This what you get for not listenin', ho!
+300644	You in fightin' vicinity... you tryin' to fight me, ho?
+300645	And it's gon' be a problem every time I see yo' dumb ass!
+300646	For real, why you wanna pop me? I'm a cool bitch! Come on man...
+300647	What, bitch!
+300648	Girl, that's a pretty ass car! Gimme the keys. I just wanna see if they cute, too...
+300649	Dick missin', brain missin', motherfucker robbed bad...
+300650	I'on sell pussy no more, bitch! Get away from me!
+300651	Man, please, my next murder not scheduled till next month, hoe...
+300652	Hell no! Nope! Pop me!
+300653	I'mma pop you in the fuckin' throat, I promise! Gurgle, gurgle, bitch!
+300654	Mmhmm, we some dangerous hoes!
+300655	Whoa, slow down! Why you went to a hundred like that?
+300656	Catch you later hottie bawdy, ow, ow!
+300657	The fuck you think?
+300658	Uh, I know you didn't just say what I think I thought I heard you say...
+300659	Girl, okay... you ain't shit and now I got a headache...
+300660	Whatever, bitch... all this shit need'ta do is go and we goin'...
+300661	Argh! The fuck you on?
+300662	Damn, you alive?
+300663	Mm, back to business...
+300664	Bitch, come on!
+300665	Bitch, a fuckin' miracle...
+300666	Man, I'm tryin' to rob some bitches. I'm out.
+300667	Bitch, never the fuck mind. You look like turd pie.
+300668	Bitch, stop tryin' to feel up on me! I ain't a ho no mo'!
+300669	Man, I knew you wasn't 'bout shit. Scary ass. Come wit' it!
+300670	Bitch, yes, idiot.
+300671	Mmhmm, you gon' have fun in jail. But I'm not scheduled to go back 'til next week so... peace.
+300672	Yeah, I'm in ya fuckin' face now. It's a fuckin' problem, now, yup. What's up, bitch?
+300673	You want me to do it? Stay for yes, run for no...
+300674	Oh, that's cute... real fuckin' cute, ho! Get ugly!
+300675	We just need to go, damn. Fuck this stupid shit.
+300676	Get the fuck out my face, bitch...
+300677	Man, if you tryin' to start some shit, start that bitch so I can finish it! Press play, ho!
+300678	Fuck man... you look like you tried at least!
+300679	Goddamn, you a zombie? I'm innocent!
+300680	Fuck wit' me!
+300681	Umm, bitch? You got a condition?
+300682	Yeah, naw... it's some kinda freaky ass meet up back there. The bad kind...
+300683	Uh-uh, that's my fucking ride, you dumb bitch!
+300684	Motherfuck that shit...
+300685	'Ey, c'mon, yo! Not like that!
+300686	Well, hello, Miss Thang!
+300687	Man, get out the fuckin' road!
+300688	You better leave me the fuck alone before I make you check the fuck out, like permanently.
+300689	No, nope... uh-uh! Wrong ho!
+300690	Oo. Yeah, I be robbin' hoes, too. Carry on...
+300691	Yeah, ho! You... you better back the fuck up!
+300692	Ya pussy lips showing. Fight me!
+300693	Bitch, get closer, the fuck?
+300694	Ooh, you gon' put yo' body on me? You must wanna get fucked up, real bad...
+300695	Ooh, you bad! You real bad! What else, ho?
+300696	No, motherfucker.
+300697	I don't give a fuck, ho, wassup?
+300698	You think we done, 'cause I dunno!
+300699	Alright, shit... stay cool, stay hot, bust it open like a thot, aye!
+300700	Man, and fuck you in the fuckin' belly button, ho!
+300701	Motherfuckin' right, ho!
+300702	Yo, the fuck you got goin' on? Look like the same shit I got goin' on. Hey, twin...
+300703	Appreciate you man, yeah thank you, thank you.
+300704	Bitch my fuckin' nose, ho! I'mma kill yo' ass soon!
+300705	Mann, shut yo' ass up before I have Corndog make a corndog out yo' ass...
+300706	Oh, it's up. I'm 'bout to pop you, bitch!
+300707	Move ya fuckin' cabbage patch ass!
+300708	The hell you just said?
+300709	Y'all, we not 'bout to do this. Nope.
+300710	Ah! Bring that ass back here, bitch!
+300711	Oh, hell no, uh-uh, bitch! You better gimme twenty dollars right the fuck now, or I'm scoopin' ya eyeballs out, ho, yup!
+300712	Okay, okay, damn! Let's just be done...
+300713	Well damn, bitch! You 'bout to be on the cover of Sophisticated, huh? Yup! Slay!
+300714	I'mma stomp you the fuck out, keep following me...
+300715	Now, I already told ya deaf ass once to leave me the fuck alone... don't get me fuckin' started.
+300716	Waddup!
+300717	Man, yo' shit nice! Let me drive it. I'mma be careful...
+300718	Back up off us, damn!
+300719	Yup, he a real-ass motherfucker, I know!
+300720	You a alien, huh? I ain't teachin' you our ways and I ain't got no money so what else you want?
+300721	You want some'n with us, weird bitch?
+300722	Huh, bitch?
+300723	Hello and I ain't with the weird shit.
+300724	Man, why you trippin'? I ran ya mama over? I can't see good!
+300725	Fuck this shit y'all, we out.
+300726	Nah, fuck you, bitch-butt!
+300727	Look at you! You think you bad? I done beat big bitches, lil' bitches, ugly bitches, smart bitches, every kind of ho! Step up!
+300728	'Ey, man, move this shit out my way!
+300729	Get ya ass off the fuckin' car!
+300730	Man, just go, damn!
+300731	We gon' light yo' ass up, bitch! Keep it up!
+300732	You got a fuckin' problemo? Let's get into it...
+300733	Ah! Oh, you a crazy ho for that!
+300734	Girl, you out here tryin' to keep ya nails on. Just let me do it.
+300735	Don't make me shut both y'all asses up...
+300736	I'm dead-the fuck-ass! Get down!
+300737	Whoa, whoa, whoa, whoa... what was that?
+300738	Pshh, stupid.
+300739	Fuck goin' on 'round here...
+300740	Yeah, beat that ho!
+300741	Out yo pussy ride right fuckin' now... you better smile, too...
+300742	'Ey... mmhmm. Buck!
+300743	You must think we playin'. Recess over, ho.
+300744	Bitch, I be yellin' from my diaphragm, ho, you can hear me!
+300745	'Ey! Come help me beat this crow-faced bitch!
+300746	Fuckin' fuck off, already!
+300747	Y'all both some can't fight pussy bitches. Chill!
+300748	Man, we good! For real, please! I'mma be good. I won't go back to jail 'til Christmas I swear, please!
+300749	Man, I ain't 'bout to waste my time with no pussy bitch...
+300750	Bitch, get yo' bumpy, lumpy ass outta here! What the hell?
+300751	Bitch, who you think you lookin' at with them beady fuckin' eyes? You tryin' to scare me?
+300752	Out my fuckin' way.
+300753	Damn, man... shit, okay... the fuck you want for real?
+300754	You scared, ugly? Get out!
+300755	'Nother day, 'nother dollar, you know...
+300756	Man, y'all shoulda called me! I woulda had y'all back!
+300757	'Ey! Uh-uh! Get off me!
+300758	Ha, good one. Put some hands behind it...
+300759	Oops. Yo' shit fucked up. You gon' do somethin' 'bout it?
+300760	I'll drop you. I'on give a fuck.
+300761	Yeah, I think I like you better this way... the fuck quiet.
+300762	Man, fuck a pussy ass bitch like you.
+300763	I'm on you now, ho!
+300764	Uh, yes, yes, I am that motherfucking bitch, yup, it's me, nice to meet yo' dumbass, the fuck bye!
+300765	Chill, wait... what you want, bitch?
+300766	Man, shut up! You a ho!
+300767	Get yo' dumb ass outta here, weakling...
+300768	Man, please! All them fuckin' boogers in ya nose, you can't even breathe right, ho! Bet you can't breathe like me! Talk some more, congested-ass bitch!
+300769	I'm goin' to the trap house, bitch. You really tryin' to come, ain't you?
+300770	Nope! Nuh-uh!
+300771	Oh! I know you fuckin' didn't!
+300772	Oh, oh you want another round? Bitch, you stupider than I thought! Damn!
+300773	Man, fuck you, man! The stupid train need to come pick yo' ass up!
+300774	Man, I'on give a fuck 'bout these weirdo bitches out here no fuckin' way!
+300775	Ooh, I'm 'bout to reconsider 'cause yo' ass too stupid to live!
+300776	You want it wit me. I can tell! I'm smart!
+300777	Uh-huh, yeah I'm that bitch! I told you!
+300778	Man, whatever... next time just remember you a ho. That's valuable information, yup.
+300779	Nah, nope, let's get the fuck up outta here...
+300780	Yo, you heard that? Or I'm still high?
+300781	What you see here? What'chu lookin at, huh?
+300782	Nah, uh-uh, let me get in yo' ass right!
+300783	Hoe-ass ho!
+300784	HUH? SPEAK UP!
+300785	Pussy ho!
+300786	Bitch! How you gon' slap me? You ain't my pimp!
+300787	Bitch! Ya mama a bitch, too! Bitches makin' bitches... I'm puttin' a stop to you hoes!
+300788	Ugly ass bitch! You balder than a fuckin' eagle, bitch! Wait 'til I get up, ho!
+300789	Oh, you tryin' to start shit with a motherfuckin' shit starter?
+300790	That's what I'm here for.
+300791	Get down, bitch!
+300792	WHAT?
+300793	Bitch, if yo' name not Corndog, you can get the fuck on...
+300794	What's my name, bitch? Yo' fuckin' mama, bitch! Suck my titties!
+300795	Oh, okay, you think you crazy. You think you crazy. Bitch, you don't know what the fuck crazy is, I promise!
+300796	Man, please!
+300797	Wassup, now?
+300798	Bitch, I'mma fart in ya mouth. Don't touch my dog.
+300799	Next time, you a dead ho! And I'ma make a wig out yo' hair and steal yo' fuckin' identity, bitch!
+300800	Bitch, I'll take a picture of your dead fuckin' body after I windmill you, ho! How 'bout 'dat?
+300801	Man, what'chu over there tryin' to prove? You doin' it wrong!
+300802	Man, whatever! Weak-ass punch. I'on even feel shit! Mngh...
+300803	Hit me, ho! Do it!
+300804	Agh! Oh, bitch, you demonic as hell...
+300805	We ain't wit that weak shit, man. We done for real...
+300806	Eat pig shit!
+300807	What? Say it again yo.
+300808	Pussy bitch, must ain't got hands! Fuck you!
+300809	Don't make me call the fuckin' cops. I don't give a damn. I go to jail all the time.
+300810	We just gon' dip, alright...
+300811	And what if I just go? What you gon' do...
+300812	Bitch... you from the spirit realm or something. Ion fuck with y'all, nope. Not doin' it again!
+300813	Bitch, do somethin'!
+300814	Okay... Okay!
+300815	You must'a learned how to fight in yo' imagination. Tag me in, bro.
+300816	Oh, you can't hear now? You done went to sleep, fraidy-ass bitch?
+300817	'Ey! Wassup with this shit?
+300818	'Ey, police? Look, I ain't no snitch, but I'm just sayin'... it's some interesting shit poppin' off over here...
+300819	Alright, you a fuckin' weird one. You with the feds or what?
+300820	Nah, you got a problem with me now...
+300821	Uh, giddy up, ho. I know you see I'm on my fuckin' model shit right now...
+300822	I'm gon' beat that ass!
+300823	Bro, I'm 'bout to go off on yo' ass, in yo' ass, between yo' ass... no motherfuckin' cap!
+300824	I'm too motherfucking that bitch for this shit! The fuck bye.
+300825	Mm, hold on to that for later...
+300826	Whoa, bitch, who the fuck are you?
+300827	Ugh, back up off me, ho!

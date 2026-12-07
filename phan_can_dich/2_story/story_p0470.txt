@@ -1,0 +1,356 @@
+# GTA6 VIET HOA | phan story_p0470 | 350 dong | id 150221-150570
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0470_ban_dich.tsv
+# --- nhom 0x15866f9fa2cd4946 ---
+150221	Mm, the heck was I doin'?
+150222	Shit get down!
+150223	Mm... Mm-hmm.
+150224	C'mon now...
+150225	Argh... idiot.
+150226	God, oh God, please! I ain't ready to go yet!
+150227	Man, I'm done here. I don't need this.
+150228	Hey, the hell was that?
+150229	Grr.
+150230	Jerkoff...
+150231	Mean!
+150232	Later, buddy.
+150233	Oh, you can't be serious! Leave me alone, will ya?
+150234	I can't... my... my crops need me...
+150235	That's right! Keep walkin'!
+150236	So... what's up, you okay there?
+150237	Yes! A-absolutely!
+150238	See ya, buddy!
+150239	Oh, dang it.
+150240	Man, damn troublemakers...
+150241	You're-you're a piece of shit!
+150242	Freakin' God... Ugh...
+150243	Mmm... hurt... me...
+# --- nhom 0x768a783b2eb88a2b ---
+150244	Hey there... Let's have a quick chat.
+150245	Police... freeze!
+150246	Okay, let's not take this any further. Consider this a warning.
+150247	Let's go, let's go, move along!
+150248	Hey, hey, hey, whoa, whoa, whoa, whoa, whoa, whoa!
+150249	Right that's it, you're coming with me!
+# --- nhom 0x23f5bfa148845ba1 ---
+150250	This is it, just stay with us.
+150251	'Bout halfway to the X!
+150252	~sl:0:2.58~Bridge is all good, but they can still get in through the tunnel.~sl:0.43~Let's stack 'em up, people.
+150253	It's not loose yet, keep drillin'.
+150254	We gotta take the initiative here. Redirect him.
+150255	Who we calling?
+150256	I can't see shit, okay? Just tell me where to aim.
+150257	Just slowin' us down here, L.
+150258	Why's he still up, man?
+150259	L, we gotta turn around!
+150260	Here come the helos!
+150261	You got a gun in that chopper or what?
+150262	No fuckin' way. They brought a tank!
+150263	Course we're not killin' 'em. Forgot who I was rollin' with.
+150264	You got a plan or you just walkin'?
+150265	Not sure. And Kevin still made us leave the Valk.
+150266	Guess we'll find out when we go outside.
+150267	Have fun with that, boys.
+150268	Where are these shots even coming from?
+150269	~sl:0~~tone~ [laughs] ~tone~That fuckin' bitch! We got her!
+150270	Stop thinking. Don't hesitate.
+150271	~sl:0:1.4~I will talk to my people,~sl:0.2:3.39~get another hearing where our friend can intervene,~sl:0.4~show mercy to a poor little Italian fisherman, and then,
+150272	Okay, let's head to the drop.
+150273	L, you're on point. Find the powder.
+150274	What is it? What's the problem?
+150275	Least they're doin' their job.
+150276	Vinny... they're scrambling. We're fuckin' compromised!
+150277	C'mon, girly pop...
+150278	Got some on every side, Lu!
+150279	America, baby... go fuck yourself!
+150280	Go. Take 'em down.
+150281	~sl:0.92:3.09~Hoo. Okay. Fuckin' got this, bro.
+150282	Where's Gigi? I wanna talk to him right now.~n~~m~You left us, you piece of shit!
+150283	I want eyes on that roof!
+150284	Shh. S'okay, Roc, you got it all.
+150285	Out. We're on foot from here.
+150286	We gotta move, the target's getting shredded!
+150287	Do it! We can't stay here!
+150288	Whew! Blew 'em to shit!
+150289	Right here. We can unlock this one.
+150290	More boats on the left!
+150291	The truck! Fuckin' do something!
+150292	There it goes...
+150293	Stay on 'em! They won't get far with all that weight!
+150294	Oh shi- contact, contact!
+150295	There's one on the net!
+150296	~sl:0~Tell him to give me five minutes, please? Thank you.
+150297	The only way find out is if you go outside,
+150298	Move, move, move.
+150299	We got bombs on those boats... blow 'em out!
+150300	Look left! Get those helicopters!
+150301	Stay here. We gotta start our Infil.
+150302	Go, go, go, I got your back!
+150303	Should be runnin' through this, abuela. Pick it up.
+150304	And if it's not?
+150305	~sl:0.74~I'm doing my best!
+150306	Guys, watch the boats!
+150307	We got guys ropin' out of the choppers!
+150308	They're blind.
+150309	Oh, change the tampon, DEI. Step aside, I'll get it done.
+150310	Okay. Controls are dead.
+150311	Fuckin' amateur... We're compromised.
+150312	Not here. We need the personnel entrance. Intel said they lock down the service doors at night.
+150313	Stop walkin'. We gotta turn around.
+150314	Liz, look out!
+150315	You see where she went?
+150316	Fuck those boats up!
+150317	Cover the truck! Get it to Exfil!
+150318	One on me.
+150319	Okay! They sent out the boats! Get ready!
+150320	Go with Vinny.
+150321	Got ropers comin' down.
+150322	So, that's it? We're done?
+150323	Tangoes! Straight ahead!
+150324	It's gettin' hot in here, girl.
+150325	You shootin' out of your snatch over there?
+150326	Why shouldn't I shoot you in the fuckin' face, huh?
+150327	Well, I guess it's time to go home.
+150328	This is bad, this is really fuckin' bad!
+150329	Vinny has yours. Go over there.
+150330	we give her what she wants.
+150331	Looks like they're doin' a sweep.
+150332	You leave and we're all fuckin' dead!
+150333	What the hell is she doing in there?
+150334	Relax, I'll handle it!
+150335	Get some boys!
+150336	Didn't account on the drag. Shit's heavier than I thought!
+150337	Land the chopper now!
+150338	Make a move, mama.
+150339	Hold up. Gimme that brick back. Let me see... Woo!
+150340	Yup. Saw this comin'.
+150341	Whoa, shit.
+150342	Girl, you need to be hittin' those!
+150343	~sl:0:2.35~Yeah, but he's right. We don't have enough hands.~sl:0.1~Ground assault's gotta be the priority.
+150344	They're putting holes in the product!
+150345	They're waiting for that chopper!
+150346	You see these guys talkin'?
+150347	We might die in a hail of bullets, but...
+150348	You magnificent, fucking maniacs, you have saved my life.
+150349	Got bad guys on the roof! Northside!
+150350	Move, idiot! I'll do it.
+150351	No one's comin' over that.
+150352	Yep. On top of the fuckin' world.
+150353	How many just roped down?
+150354	Hey. We don't have time for any 'feelings.'
+150355	No, this way!
+150356	Vinny, we doing this or we doing this?
+150357	Behind us! There's more!
+150358	Ah, he's fine. Takin' a nap.
+150359	All that booger sugar should be right down there. You got this?
+150360	I'll go get the Balkans!
+150361	Our Balkan friends are happy.
+150362	Probably thinkin' about his family...
+150363	Least you gals can shoot.
+150364	RPG's down.
+150365	Where's that fuckin air support?
+150366	How'd we botch that shit?
+150367	Careful, you fuckin ape.
+150368	What do you think? We cockslappin' these guys?
+150369	We 'em comin' up the rightside!
+150370	More on the bridge!
+150371	Go, go, we gotta go!
+150372	C'mon. Time to get in the water.
+150373	Go do it. Start strong.
+150374	We hittin' 'em or not?
+150375	Get 'em lookin' where we want 'em lookin'.
+150376	well, why don't we head out and see if this cop thing is for real?
+150377	Yeah! Show 'em what's up, L!
+150378	These narcs can't even keep up with a cargobob?
+150379	Giorgio, we have the product. Pulling it in now.
+150380	Rightside! There's more boats comin in!
+150381	Break that shit before you leave, copy?
+150382	Alright, where we at?
+150383	I think they're under us!
+150384	Okay, we're done!
+150385	Sack up, motherfucker, we're winning!
+150386	Get this shit out of here!
+150387	Look out! Right side's gonna make contact!
+150388	and if I hear a bunch of gunfire then, yeah.
+150389	Freeze! Stop the fuckin truck!
+150390	What's up? Which way?
+150391	Some strat. There's an operator upstairs.
+150392	"Bad boy."
+150393	I think we can handle it.
+150394	~tone~ [panting] ~tone~Alright, you cocksuckers...
+150395	You good in there?
+150396	Fine, fine. Just bring that material over here. Now.
+150397	No, don't quit! We never quit!
+150398	Multiple guys ropin' in.
+150399	I can't fuckin' see where she's at.
+150400	Got a gun in that chopper! He's not ours!
+150401	Fucking great. Look.
+150402	She got it!
+150403	Incoming fire. They're shooting out of that chopper!
+150404	Shit. Got it!
+150405	Get ready, we gotta dive.
+150406	This is the thing with female operators. They hesitate.
+150407	L. Hit that one.
+150408	Sink these fuckers!
+150409	NOOSE!
+150410	I was beginning to like it down here.
+150411	Hoo-yah. Don't tell the Marauder.
+150412	They're on that bridge!
+150413	Fuckin'... wear a sports bra next time! Stabilize.
+150414	What's goin' on? You dizzy?
+150415	No way... She go in already?
+150416	More boats on the backside!
+150417	The net is tangled.
+150418	Hoo-yah! Direct hit!
+150419	Couple more ropin' in!
+150420	Sorry, G, it's fuckin tight out here!
+150421	Yeah, cool, they're not in the way...
+150422	~sl:0:1.23~Meanwhile...~sl:0.24:3.79~You got the cops off your ass. The city is your playground.~sl:0~And I have another present for you. My penthouse.
+150423	Okay, back-up's here!
+150424	Go! Go! Move up!
+150425	There! More NOOSE on the bridge!
+150426	Bravo, the roof! Do your fuckin' job!
+150427	We gotta go! That shit outside's only gonna get worse!
+150428	Brace, brace, brace!
+150429	On me! Engaging!
+150430	Hey, hey, someone's here!
+150431	C'mon, I'm ready.
+150432	You clearin' that side?
+150433	~sl:0:2.6~I know that, DEI. We fuckin' got it.~sl:0.03~Half the base just left to deal with Bravo anyway.
+150434	Three of us could motherfuck this whole group.
+150435	Ladies, stack up in front of me... Need a pair of nads at the rear.
+150436	~sl:1.9:3.23~~tone~ [sniffs] ~tone~Yeah, you fuckin' know it, J-money.
+150437	S'goin down!
+150438	Hoo-yah. Eat that.
+150439	Better still be in the base.
+150440	Negative. We're ORCAs, and we're not fuckin' finished!
+150441	Fuckers are everywhere, man!
+150442	Just remember why we're doing this for you, bro.
+150443	Just holdin me back, DEI!
+150444	Take 'em down and find the product!
+150445	You can tell the boss why some is missing.
+150446	The roof! They got the angle on us!
+150447	My whole team fuckin' died out there, man!
+150448	I'm happy, and everything is perfect again.
+150449	Gotta turn it off, L. Just pull the trigger.
+150450	Behind! They're on the cargo containers!
+150451	Couple more under the heli!
+150452	Hey! Stand and fight!
+150453	Copy. Almost there. Marauder, prepare to approach the base.
+150454	What's the issue? You got the easy job.
+150455	Go on. Fuck with their heads a little bit.
+150456	Alpha, they're in the windows!
+150457	You. Leave.
+150458	~sl:0:4.15~You show me you can do what you say then, yeah, but if not,~sl:0.01~it's no re-election for you. Ciao.
+150459	Okay, Kevin, we're loading up.
+150460	~sl:3~He's got it, that's my fuckin' dog right there, man.
+150461	You're good! I got you guys.
+150462	Hey. Stop whatever girly shit you got goin' on and focus.
+150463	They're spinnin' out!
+150464	Small element here.
+150465	I didn't even see them, I... shit! Brace for impact!
+150466	More NOOSE comin over East Bridge! What the hell, guys! I thought you raised it!
+150467	More birds comin' straight at us.
+150468	Get off the right side, Lu!
+150469	I'll watch the rear.
+150470	Just watch the bridges.
+150471	Oh, we're gellin now.
+150472	I'm tryin', it's a lot of weight!
+150473	Just jump. Can't think about it.
+150474	Probably caught that. Move in. Take 'em out.
+150475	'Til we win, or 'til we fuckin' die, baby!
+150476	Then fuck it, whale up! We're goin OTB!
+150477	C'mon. Time to get your titties wet.
+150478	Handle that tank. now!
+150479	Sack up everybody, it's not over yet!
+150480	Oh, fuck! Marauder, you got eyes on that RPG??
+150481	What's the hold up in there?
+150482	You're gonna die down here, you fuckin' dumbass!
+150483	Don't swim off. Stay on me.
+150484	Still got a few following us!
+150485	Vehicle. Stay down.
+150486	Yeah, have fun...
+150487	Goddamnit, L. We had the Infil ironed out!
+150488	Kev, take it easy!
+150489	Bravo, we need you in position now!
+150490	Total massacre. I love it.
+150491	Heads up. They're sweepin'.
+150492	Do something, we're getting withered here!
+150493	Find that fuckin' product, abuela! You gotta do it now.
+150494	We got more on our six!
+150495	Fucked his shit up...
+150496	You still with us down there?
+150497	Get rid of that back-up!
+150498	Take 'em out, they're gonna lift it!
+150499	Make some noise. We want 'em confused.
+150500	Get rid of the boats!
+150501	No one was supposed to die for the Mindset, bro,
+150502	Right there. Watch 'em.
+150503	Urgh! Shut him up before I do!
+150504	Boom! Fuck, yeah!
+150505	See, this kinda shit never happens with the guys.
+150506	~sl:0~You live here. You drive the cars, you party. Live like
+150507	Boom! Get fucked!
+150508	Yeah, we're wired tight.
+150509	Okay, reload, reposition, and...
+150510	Fuck you, come to me!
+150511	How many on that roof?
+150512	Ignore the uniform and fuckin' send it.
+150513	Better find it before we get back there!
+150514	You two gotta go! Now!
+150515	C'mon, I can't take 'em all!
+150516	Get your ass over here, we're breaching.
+150517	Go! I gotta get these guys!
+150518	More will come!
+150519	~sl:0:1.62~You got the limpets for these boats?~sl:0.19~Plan is to stop them from coming after us, right?
+150520	Come on, you motherfuckers!
+150521	How the hell... This is fuckin crazy!
+150522	On the right! Shoot down these birds!
+150523	I'll get this guy. You got that one?
+150524	Shit... contact!
+150525	We got more ropin' out of that helo!
+150526	You got it? Just shoot out the panel.
+150527	~t~In Albanian: Damn.
+150528	I owe you the world. I can't give it to you, of course,
+150529	Just out here makin' noise!
+150530	Oh, my God. I thought that was it.
+150531	What the... what's the move?
+150532	Yeah. Fuck the scoop.
+150533	~sl:0:2.83~Same deal as before, deliver the drive, wipe all copies,~sl:0~and I can get the committee to release your fleet.
+150534	Product should be right down there. Go!
+150535	Shit! Banking... we got a tank straight ahead!
+150536	Follow up. Go.
+150537	Let's go! In the fucking net! Get another one!
+150538	~sl:0:2.7~I just felt so bad about things, you know?~sl:0~I never like to upset you, so I wanted to make it right, but,
+150539	Hey, Rocco, keep an eye on this fuckin' guy.
+150540	There's that chemistry again.
+150541	Focus, man, you wanna gonna kill her too?
+150542	Bro, you're fuckin' hit!
+150543	That's what estrogen does to your aim.
+150544	I know he's hurtin'...
+150545	This look like a fuckin' drill to you?
+150546	Jock up, we're compromised!
+150547	Vinny's down!
+150548	Movers on me.
+150549	Negative, it's too hot down there! You gotta clear it out first!
+150550	Upstairs. Take out the operator.
+150551	It's a drop, but you got it.
+150552	Boats are right here.
+150553	Fuck it, she's probably KIA!
+150554	You gas out back there? Breathe through it.
+150555	What happened? You need ammo?
+150556	Look, we only have a few more weeks,
+150557	Alpha should blow the bridge.
+150558	Hey... you and me. We can take these two.
+150559	Alpha, watch those birds!
+150560	Group of 'em on me... Few yards away.
+150561	They cleared out the holding room!
+150562	Bring it in, Bravo, c'mon!
+150563	L. Get over here.
+150564	Compromised. They're scrambling!
+150565	Hoo-yah, blow his dick off!
+150566	If we could even talk about it... You better let me on for this one.
+150567	Got more chasing us!
+150568	Down front! More heelos comin' in!
+150569	~sl:0:0.65~Let's do it.
+150570	~sl:0:2.83~there is no tomorrow. And when tomorrow comes,~sl:0.12:1.87~off into the sunset you go,~sl:0.03~with your beautiful little boy, and your memories.

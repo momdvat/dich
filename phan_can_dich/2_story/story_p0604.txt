@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan story_p0604 | 350 dong | id 191242-191591
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0604_ban_dich.tsv
+# --- nhom 0xfecaab049a6e926f ---
+191242	Round-Tailed Muskrat (Pristine)
+191243	Spectacled Caiman (Pristine)
+191244	Sanderling (Ruined)
+191245	Red-Crowned Parrot (Ruined)
+191246	Pekin Duck (Good)
+191247	Whitetail Doe (Ruined)
+191248	House Sparrow (Pristine)
+191249	Mottled Duck (Pristine)
+191250	Killdeer (Ruined)
+191251	American Barn Owl (Pristine)
+191252	Capuchin (Ruined)
+191253	Tricolored Heron (Pristine)
+191254	Leonida Black Bobcat (Pristine)
+191255	Big Brown Bat (Pristine)
+191256	Purple Gallinule (Ruined)
+191257	Magnificent Frigatebird (Ruined)
+191258	Scrub Jay (Pristine)
+191259	Indian Peacock (Ruined)
+191260	Beaded Collar Bengal Tiger (Good)
+191261	Jumbo the Alligator (Ruined)
+191262	Unique Panther (Good)
+191263	Great Egret (Pristine)
+191264	Common Loon (Pristine)
+191265	Leghorn Hen (Ruined)
+191266	Leghorn Hen (Good)
+191267	Beaded Collar Bengal Tiger (Ruined)
+191268	Whooping Crane (Good)
+191269	Great Blue Heron (Pristine)
+191270	Rock Pigeon (Ruined)
+191271	Gulf Coast Sheep (Ruined)
+191272	Tricolored Heron (Ruined)
+191273	Eastern Diamondback Rattlesnake (Good)
+191274	Common Loon (Ruined)
+191275	Mutated Duck (Good)
+191276	Mutated Gull (Ruined)
+191277	Rock Pigeon (Good)
+191278	Box Turtle (Good)
+191279	Northern Mockingbird (Pristine)
+191280	Nutria (Good)
+191281	Golden Eagle (Ruined)
+191282	Leonida Black Bobcat (Ruined)
+191283	Common Loon (Good)
+191284	Brown Rat (Pristine)
+191285	Mutated Duck (Pristine)
+191286	Big Brown Bat (Ruined)
+191287	Mutated Pelican (Ruined)
+191288	Eastern Cottontail Rabbit (Good)
+191289	Blue Land Crab (Good)
+191290	Softshell Turtle (Pristine)
+191291	Domestic Cat (Pristine)
+191292	Northern Raccoon (Pristine)
+191293	Rhesus Macaque (Pristine)
+191294	Nile Monitor (Ruined)
+191295	Spot-Breasted Oriole (Good)
+191296	Jumbo the Alligator (Pristine)
+191297	American Black Bear (Pristine)
+191298	Leonida Black Panther (Pristine)
+191299	Mutated Duck (Ruined)
+191300	Cubalaya Rooster (Ruined)
+191301	Leonida Cottonmouth (Pristine)
+191302	Turkey Vulture (Pristine)
+191303	New World Oriole (Good)
+191304	Great Blue Heron (Good)
+191305	Gray Fox (Pristine)
+191306	Nine-Banded Armadillo (Ruined)
+191307	Cubalaya Rooster (Pristine)
+191308	Northern Coyote (Ruined)
+191309	Snapping Turtle (Ruined)
+191310	Unique Boar (Ruined)
+191311	Blue Land Crab (Ruined)
+191312	Eastern Great Horned Owl (Ruined)
+191313	Bald Eagle (Good)
+191314	Southern Toad (Good)
+191315	American Yorkshire Pig (Good)
+191316	Holstein Heifer (Ruined)
+191317	Mosaic Mottled Duck (Ruined)
+191318	Great Blue Heron (Ruined)
+191319	Magnificent Frigatebird (Pristine)
+191320	Karkinos (Pristine)
+191321	Black Vulture (Ruined)
+191322	Australian Shepherd (Ruined)
+191323	Crested Caracara (Ruined)
+191324	Double-Crested Cormorant (Good)
+191325	American Red Fox (Ruined)
+191326	Scrub Jay (Ruined)
+191327	Northern Coyote (Pristine)
+191328	Northern Black Coyote (Good)
+191329	Southern Toad (Pristine)
+191330	American Barn Owl (Good)
+191331	Leonida Wild Hen (Good)
+191332	Gloriana Opossum (Ruined)
+191333	Northern Silver Coyote (Good)
+191334	American Black Bear (Ruined)
+191335	Unique Fox (Good)
+191336	Northern Silver Coyote (Ruined)
+191337	Spotted Sandpiper (Good)
+191338	Mist Gray Paint
+191339	Unique Bear (Ruined)
+191340	Box Turtle (Ruined)
+191341	Whitetail Buck (Ruined)
+191342	Scarlett Macaw (Pristine)
+191343	Domestic Cat (Good)
+191344	Beaded Collar Black Panther (Good)
+191345	Eastern Diamondback Rattlesnake (Ruined)
+191346	Rhesus Macaque (Good)
+191347	Killdeer (Pristine)
+191348	Gray Fox (Good)
+191349	American Herring Gull (Pristine)
+191350	Canada Goose (Ruined)
+191351	American Bullfrog (Pristine)
+191352	Orchard Oriole (Ruined)
+191353	Northern Albino Raccoon (Good)
+191354	Purple Gallinule (Good)
+191355	Leonida Stone Crab (Pristine)
+191356	Albino Spectacled Caiman (Good)
+191357	Maltese (Ruined)
+191358	Chimpanzee (Ruined)
+191359	Red-Crowned Parrot (Good)
+191360	Rare Cuban Champagne
+191361	Scrub Jay (Good)
+191362	Northern Black Coyote (Pristine)
+191363	Snapping Turtle (Good)
+191364	Trumpeter Swan (Good)
+191365	Juvenile Green Iguana (Good)
+191366	Regal Blue Paint
+191367	Golf Course Alligator (Ruined)
+191368	Gopher Tortoise (Good)
+191369	Peregrine Falcon (Pristine)
+191370	Golf Course Alligator (Pristine)
+191371	Northern Cardinal (Good)
+191372	Great Egret (Ruined)
+191373	Blue Axanthic Iguana (Ruined)
+191374	Blue and Yellow Macaw (Pristine)
+191375	Whooping Crane (Ruined)
+191376	Caspian Tern (Good)
+191377	Holstein Bull (Pristine)
+# --- nhom 0x4084054fcae2b3f8 ---
+191378	Yo, where we flying to now?
+191379	Yeah. Okay, sure.
+191380	Lu, I got them ahead of me, you out of there yet?
+191381	but then, I was like, we gotta think about the optics,
+191382	Yo, Jay, they not around here, I don't see 'em!
+191383	For real though, how we supposed to see shit this high?
+191384	Don't we gotta be up higher?
+191385	Lu, you coming?
+191386	Get back up, Lu, c'mon.
+191387	~sl:0:3.28~Listen! To be honest, I can see why y'all mad, for real.~sl:0.05:3.67~D really be trippin' sometimes. I keep tellin' him, “watch ya mouth”,~sl:0.03:1.56~but you can't tell that nigga nothin'!~sl:0~Maybe he'll finally listen to y'all!
+191388	Um... could you be more together?
+191389	C'mon, D, fight back nigga! Get the fuck up out of there!
+191390	Those two. D and Bae-Luxe. There's something happening there for sure.
+191391	Bruh, what we doing?
+191392	Y'know what I'm sayin'? Faith is something you don't see!
+191393	A nigga like PLY wouldn't even post yo' bail, or put money on your books.
+191394	What're you waiting for? In here.
+191395	If this boy ain't nothin' but grateful, I'mma be so mad.
+191396	Oh shit! Get us up higher.
+191397	You're good, get back on it.
+191398	Jay, they're not stopping for shit.
+191399	You guys landed yet?
+191400	In the front seat!
+191401	Yeah, they're looking great up there.
+191402	He like my big, big, big brother, you know what I'm sayin'?
+191403	I don't know if I can keep up on my own. I need you up there!
+191404	They didn't tell me nothin'. You know, I figured
+191405	I'm coming up to the construction site.
+191406	You don't like 'em?
+191407	D's right here.
+191408	We too high to even see shit down there!
+191409	Y'all wanna be great, or what? Shit.
+191410	I'm onto 'em, I see 'em.
+191411	Chopper down, what's going on?
+191412	I know this go higher, we outta gas or sum'?
+191413	You're doing it! Just twerk! That's all you gotta do is twerk.
+191414	I mean, hittin' y'all beautiful melanated skin,
+191415	'Ey, look, y'all ready? Come on. We ain't got much time.
+191416	Yo, back the fuck up!
+191417	You don't need someone professional?
+191418	Yo, who that over there? Come out niggas!
+191419	'Ey, Lucia, direct 'em, getting 'em working.
+191420	Yeah, but man, I knew he'd start trippin'. He couldn't get with the vision.
+191421	I'm back on 'em again.
+191422	~sl:0:1.94~told him to come over here, meet the girls~sl:0~and of course he goin' see the chopper.
+191423	I see 'em coming out now.
+191424	They've gone off around the stadium.
+191425	Over there, in the Schyster.
+191426	Think y'all niggas can't get touched? I promise you, y'all really don't wanna take it there.
+191427	Lu, by the gas pumps!
+191428	Okay, whatever. Let's just get going.
+191429	what if I woulda shot her?
+191430	Bae, don't go startin' some shit now, a'ight?
+191431	We goin' down?
+191432	This thing's too big, we not gonna fit there!
+191433	they workin' with DWNPLY and they call me, asking about the Dimez,
+191434	Wanna go see if he's around?
+191435	I'm sayin' you just can't rush greatness.
+191436	Bet you didn't think we was gon' be on yo ass! Where you gon' run to?
+191437	Yo, they gon' have more people coming over here!
+191438	Ay, hold up a minute.
+191439	Lu, take the shot! It's right there!
+191440	We too low, they shooting.
+191441	Yeah, we ready to roll, let's pull up.
+191442	I can't see shit up here! Where they heading to?
+191443	so I hollered at you,
+191444	Shit, they got back up in the Schyster!
+191445	'Ey, look, I'mma be right back. Just make it look good!
+191446	Let's take these guys out before we get him out.
+191447	Driver's coming!
+191448	We too low down here!
+191449	Your right!
+191450	We gotta go back up! They not around here!
+191451	I didn't know it was real!
+191452	Yo this ain't my fault, y'all. It's the dick sucking bitch-ass nigga right in here with me.
+191453	~sl:0:1.71~Cool, cool, cool. Now look, see...~sl:0:4.34~I'd do it myself, but I'm more of a creative director type.~sl:0~You know, I like to play to my strengths.
+191454	Loony, let's go.
+191455	I'm still with 'em!
+191456	That chopper belong to the pilot you were just talking to?
+191457	Oh, wait, he's in the middle of talking to someone.
+191458	'Ey, you think we don't know where all y'all people stay?
+191459	Are you for real? You said we was blowing up, Dre.
+191460	Ooh, let's just take the case, fuck the record deal.
+191461	I'm too far behind. I need to catch up.
+191462	Coming from the gas pumps!
+191463	Let's not hang back too long, keep pushing.
+191464	I need to see you to lean out with it!
+191465	They're all over, watch out!
+191466	You funky bitch! Say bye to your man, ho!
+191467	Driver's got gun!
+191468	I'll handle the talking.
+191469	Now the guns is a problem?
+191470	'Ey, don't worry about that, bro, you'll be alright! That's just a scratch!
+191471	~sl:0:2~Listen, the girls just wanna go up to the heli,~sl:0.12:2.32~get a couple of shots for the social media, dog, and...~sl:0.29~c'mon, you know what it's like...
+191472	What's the problem? We already slow as it is, in this thing.
+191473	Jay, you still following 'em?
+191474	We damn near in space, take us down, pilot!
+191475	Jay, why it feel like we flying away?
+191476	thinking all this was just business,
+191477	I ain't said nothin', I ain't post nothin'.
+191478	Beautiful. Gotta keep these for sure.
+191479	PLY always on some fuck nigga shit, I'm tryin' to tell y'all.
+191480	I think we should go higher, what you think, Jay?
+191481	Ladies, you ok?~n~~m~Yeah, we good over here.
+191482	But we gonna take off, I'mma take it from here.
+191483	Good luck driving now!
+191484	Need to hurry and get D out of here!
+191485	I was supposed to have a meeting with a club promoter downtown,
+191486	We about to be stuck up here?
+191487	Uh-uh, Dre?
+191488	play the part, we gonna get the shots we need.
+191489	This D's fault! I'mma kill that nigga!
+191490	Rox, what the fuck you aiming for? You ain't hitting shit, you gotta aim it if you gonna bang it! C'mon!
+191491	I got 'em, they're looking for an exit.
+191492	Wait, hold back!
+191493	We need to move up. Get closer.
+191494	Anybody who want it, come and get it!
+191495	Both of you just sit tight, alright? We're gonna get him back!
+191496	Lost the ride, see 'em anywhere?
+191497	Nuh-uh, wait a damn minute! Slow down! We going too high!
+191498	I swear to God, man, please. Listen, D,
+191499	Where are you guys?
+191500	Yeah, I heard it. Where the fuck they go?
+191501	You gonna hurry up or what?
+191502	Cool. Look, it ain't nothing major, alright? And it's just a chopper.
+191503	~sl:0:2.39~Yo, J. You still know how to fly, right?~sl:0~That's what they taught you down in butt-fuck beach or whatever?
+191504	What's the plan? They took off.
+191505	Yo, ain't no mo' talkin'. Fuck all that rap shit, we finna put a nigga six feet.
+191506	Lean out? Now he really trippin'.
+191507	He gon' be mad regardless. You know how he be sometimes.
+191508	A'ight. 'Ey look, the promoter here, I'mma 'bout to bring him up.
+191509	How? You the one doing the most!
+191510	You know PLY ain't never shot nobody, for real! That nigga not like that, don't let him fool y'all.
+191511	We gotta move forward.
+191512	I'm still in here!
+191513	Keep going, I'm not on the bike.
+191514	Bruh, DWNPLY people is weird as fuck!
+191515	They're not stopping.
+191516	Alright, that's all of 'em. I'll come get him.
+191517	Stay on 'em.
+191518	We heard you!
+191519	~tone~ [sighs] ~tone~Keep the tail number off your camera.
+191520	These are pretty solid.
+191521	The guy's bike is here. Gonna try and catch up.
+191522	I'm a businessman. That's what I know, business!
+191523	Me neither!
+191524	This ain't low enough? Go higher!
+191525	Motion, baby. Motion. You feel me?~n~~m~Okay, let's do it!
+191526	'cause we just saved your life, remember?
+191527	Let's just take the case, fuck the record deal!
+191528	You got the steps coming up.
+191529	Aim it like... you mad at someone and they-and they... and they owe you money!
+191530	Lu, hold up!
+191531	Do we gotta be this low? I ain't tryna get shot!
+191532	I'm back, my bad. Ready?
+191533	We not too low here, Jay?
+191534	I got 'em in front of me!
+191535	~sl:0:1.55~I'm just saying if it was me,~sl:0~I'd be gauging niggas eyes out, biting their ears off,
+191536	Go up, they shooting!
+191537	know what I'm saying? Just business!
+191538	They getting away? This shit all the way fucked up.
+191539	~sl:0:0.77~Oh, ay, yo,~sl:0.19~watch out. Don't fuck with me!
+191540	You know, you could just AI this shit, it'd be a lot easier.
+191541	Go ahead and land it down here, Jay.
+191542	They just went through the underpass.
+191543	We on now. Take her down.
+191544	Babe! Are you kay?
+191545	Shit, they got more guys here.
+191546	D, you good in there?
+191547	Chase 'em down. I might get cut off here.
+191548	On the left, up top.
+191549	~sl:0.31:1.19~Bitch said you off beat!
+191550	Yo, ain't this your homeboy right there?
+191551	C'mon, Lu. Just, take a pic.
+191552	I'm the one that's packing, so ain't goin' be no even split.
+191553	Yeah... nah.
+191554	Believe me, I would if I could afford to. No disrespect.
+191555	Girl, for real though, what you finna say?
+191556	Yeah, I'll find somewhere to land. Come meet us.
+191557	~sl:0:1.83~Yo, what's happening?~sl:0.5:2.62~Yep, yep, we all shooting right now.~sl:0.69~A'ight, 'ey where you at? I'm finna come get you.
+191558	'Ey, female cameraman, you coming?
+191559	I don't think y'all really wanna do this!
+191560	A'ight, now you in good hands.
+191561	I lost 'em. Gotta catch up.
+191562	Hey, you need me to do anything, you let me know.
+191563	Heads up, they got more of 'em in the car.
+191564	But, I can get y'all in a room together,
+191565	What's going on? Why we stopped?
+191566	Wait 'till you see this whole set up I got right here.
+191567	Watch out for these guys on the bikes.
+191568	Wow, I'd go with this, for sure.
+191569	Wasn't gonna stop you.
+191570	We landing here or what?
+191571	The nigga y'all dying about just a hating-ass, hoe-ass bitch-ass nigga! Y'all know that?
+191572	What'd I say? I tried to let y'all know. Now look at you.
+191573	Fuck, they just cut through a building.
+191574	Get up higher, they tryna take us out.
+191575	Don't run, we gotta keep going.
+191576	Go back on top these sassy niggas, Jay. We gotta hold it down for D.
+191577	~sl:0:1.58~Alright, look, I appreciate you, dog...~sl:0.08:2.35~Next time you at the club I'mma have come Bambi holla at ya.~sl:0~A'ight, tables on the house!
+191578	That right there, see, y'all just gotta trust me!
+191579	Roxy, show 'em how we gettin' to the bag. Hold up the briefcase...
+191580	Y'all the reason we gon' lay this nigga the fuck out, remember that!
+191581	D, you alright in there?
+191582	Hold up, Dre is calling.
+191583	Pilot, why we ain't moving?
+191584	Gotta clear the steps.
+191585	I might lose 'em in here. Back me up.
+191586	Get ready, we doin' this.
+191587	Why we gotta be so high up?
+191588	Hold on, man, we're going up.
+191589	Whatchu talking 'bout?
+191590	They're heading through the underpass.
+191591	~sl:0:1.42~ripping them locs out their head.~sl:0~I'd be so on they ass, they'd be begging to kick me out the car.

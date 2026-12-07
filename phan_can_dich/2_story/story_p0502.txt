@@ -1,0 +1,309 @@
+# GTA6 VIET HOA | phan story_p0502 | 303 dong | id 160337-160639
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 303 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0502_ban_dich.tsv
+# --- nhom 0x61e2e324a5460d05 ---
+160337	Why the hell do I need to cut you in?
+160338	That's a wrap, man.
+160339	Fuck it, I'll do it myself! Ow! Shit! Ow!
+160340	Look, can I just buy stuff, or what?
+160341	C'mon... what do you say? It's a win-win!
+160342	Okay well, guess you don't need the code after all...
+160343	I'm serious! Put it away or this ain't happening!
+160344	Ohh! Oh no! Can you still hear me, officer? They-they just hit me again...
+160345	Hold on, hold on, we need to make this look convincing, y'know? Like on TV! So you gotta hit me.
+160346	No surprises, okay? I got my eye on you.
+160347	Woo, wow my heart is like, It's hurting, y'know?
+160348	Yo, when you said you were robbing this place, I thought you meant just robbing the money. We don't have time for this!
+160349	Hm, okay. Do it.
+160350	Hm, fine. Do it.
+160351	Ah stop, stop! You only need to punch me once!
+160352	What's this? Like a pre-workout? Okay I get it, I fucks with that...
+160353	Alright! Punch me! We gotta make this look good!
+160354	Wait, wait, no! Listen, listen! I got a deal for ya!
+160355	The money is literally right back there! Go ahead, take it!
+160356	Errr... err... Hey officer, officer this chick, she robbed me. Look, she beat me up!
+160357	C'mon... what do you say? It's win-win!
+160358	C'mere, c'mon!
+160359	C'mon, think about it! C'mon!
+160360	Rat me out, I kill you.
+160361	Ugh, Jesus... okay phew... okay... Back on track... Stick to the plan...
+160362	No! No once is fine... you got it... definitely, urgh... definitely got it...
+160363	Why are you still here? The cops are coming!
+160364	Wait, wait, wait, you gotta punch me first.
+160365	Authenticity, bro.
+160366	Did you not hear the code?
+160367	We make this look like a serious robbery, okay? I get you to the serious cash in the back, and pocket a lil' something for myself. Good plan, right?
+160368	Dude, shut up and give me the money!
+160369	'Kay listen, the code to the door is 1-2-1-2.
+160370	Know what? I just wanna buy something...
+160371	Worth a shot...
+160372	Nah, that wasn't quite right, lemme go again...
+160373	That's all of it.
+160374	Shut the fuck up and gimme the money!
+160375	Fuck this, help, help my store's being robbed!
+160376	I thought you were cool!
+160377	Urgh, fuck... urgh... I think I'm gonna puke...
+160378	Urgh stop! Help! Someone help!
+160379	Oh shit, yep, there he is...
+160380	A'ight, get into it!
+160381	Got it...
+160382	Oh you found that, okay good yep, that's all yours too.
+160383	Fine. Here's my share. Thanks for nothin'...
+160384	And scene.
+160385	Oh shit, how did you know the code?
+160386	Better not try anything stupid.
+160387	Call 911! Someone call! My store's been robbed!
+160388	Yeah make it look real!
+160389	You do this every time you get robbed?
+160390	Whoa! Okay! Okay, yeah... I guess I made my point...
+160391	Are you counting each bill? C'mon!
+160392	Alright, I need to call the cops. Gotta make it look real. Wrap it up and get out!
+160393	C'mon, get in there! It's all yours!
+160394	Screw it! If you want something done right...
+160395	You do always do this when you get robbed?
+160396	Would you chill?
+160397	It'll look like there was a bunch of you trashing this place!
+160398	Whoa! Is this for real? Fuck yeah! This is so cool!
+160399	Oh... you were just scoping the joint, right? Right...
+160400	C'mon, you gotta focus here.
+160401	Shit, I know you! You're that girl who's robbing everyone! With your boyfriend! This is so cool!
+160402	Bro, you already punched me, damn!
+160403	I dunno, I'm beat up pretty bad... oww oww...
+160404	Punch me already!
+160405	Hey... you two look familiar...
+160406	Oh shit! Okay, okay! Here, take the money!
+160407	Wait, don't leave! I wanna do a deal!
+160408	Alright fuck this, I'm taking my cut, I'm out...
+160409	~sl:0:1.2~Shit, I know you!~sl:0.22:2.82~You're that guy who's robbing everyone!~tone~ [laughs] ~tone~~sl:0.03~With your girlfriend! This is so cool!
+160410	Oh shit, yep, there she is...
+160411	Hurry! I don't want any customers walking in...
+160412	Gotta commit, man.
+160413	Shit that hurt! Perfect!
+160414	Ohh, hey officer, yeah so I was robbed and-and punched in the face!
+160415	What did you do? No, y'know what, I don't wanna know. Just... are we doing this, or what?
+160416	Aagh! Shit! Holy shit that hurt...
+160417	Sure, grab what you can, might as well...
+160418	Hey, you with me?
+160419	Yep... ten outta ten... fuck... oww...
+160420	No... we gotta make it look real!
+160421	C'mon then, take a swing!
+160422	We'll make it look like you robbed me, I'll take some cash and I'll help you get into the safe in the back.
+160423	C'mon! I'll give you the code if you punch me in the face and split the winnings! It's foolproof!
+160424	Yes again! For real this time!
+160425	Hey, w-where are you going? What about the plan?
+160426	Whoa hey, that's evidence! Don't film this shit!
+160427	Is that–? Oh, ohh shit, oh fuck that's... that's... this is supposed to be a robbery, not a murder scene!
+160428	Hey, hello? Erm, yeah. Someone just robbed my store.
+160429	Alright, the code to the safe is 69L - 4R - 3L.
+160430	Rat me out and you're dead.
+160431	Relax. Let me do my thing...
+160432	Nah, I try to space it out. Honestly, I was gonna quit next week. Now I get to go out with a bang, baby! Woohoo!
+160433	We make this look like a serious robbery, okay? I get you into the safe in the back and then I pocket a lil' something for myself. Good plan, right?
+160434	That work?
+160435	Alright, there's a lockbox back there.
+160436	Woo! I'm ready! Do it!
+160437	Whoa! Jesus, the punch was enough, the punch was enough!
+160438	C'mon! You in or out?
+160439	Whoa, whoa! What happened to you?
+160440	Alright, the code to the safe is 6-9-4-3.
+160441	See? Oww... oww...
+160442	Hey, chill out or I ain't doing this, okay?
+# --- nhom 0x63e8353c54a39691 ---
+160443	The way you keep throwing money around? You're gonna end up down and out like me real soon!
+160444	Don't need any help fucking up your life, huh? I get it.
+160445	Seriously, just steal something. It's quicker.
+160446	Shoulda seen that comin'.
+160447	Come on. Not even a buck?
+160448	Almost had me, though!
+160449	Well, maybe I will!
+160450	Very funny.
+160451	I got some really bad takes...
+160452	Figures...
+160453	Do people ever actually say 'yes?'
+160454	Hey. You gave it to me fair and square.
+160455	Then... you're gonna spend it on pure fuckin' crystal.
+160456	Okay then... Thanks for the money!
+160457	Suit yourself... asshole...
+160458	Yes! Make me famous! I got a face for the internet, baby!
+160459	Okay, seriously, seriously. I'm done playing now. I'm done.
+160460	Hey, I got some advice: beat it.
+160461	~sl:2.19~You'll regret it, I swear.~tone~ [laughs] ~tone~
+160462	So... you're gonna call all your loved ones... and ask 'em for a bunch of money.
+160463	A-are you crazy? What the hell is wrong with you?
+160464	~sl:0.8:2.83~Holy shit!~tone~ [elated laugh] ~tone~
+160465	~sl:0:2.79~For one thousand dollars, I'll tell you...~sl:0.11:4.19~the future.~tone~ [hopeful laugh] ~tone~
+160466	Fine, let's hear it.
+160467	~sl:0:2.66~Yes!~tone~ [stoked snickering] ~tone~
+160468	~sl:4.25:1.77~~tone~ [excited giggling] ~tone~
+160469	C'mon, a hundred dollars for a secret? It's really fuckin' secret...
+160470	Whatever. Your loss.
+160471	Okay. For five dollars I'll give you some good advice.
+160472	Look, for real, I don't have cash.
+160473	'Kay, so... now you're broke and addicted to meth, right? You need to mellow out.
+160474	No, fuck you! It's mine!
+160475	Wow, not even curious?
+160476	Psh. To where? Ha, your advice is even shittier than mine...
+160477	Okay, look, look, look, really, now. If you really want some great advice, I'll give it to you.
+160478	Come on... You know you wanna know.
+160479	Whatever the hell this is, I'm not fallin' for it.
+160480	You want my advice? Fuck off.
+160481	Huh. That's some pretty shitty advice.
+160482	Got any liquor left for me?
+160483	Uh. Hey. Can I get some of that?
+160484	Okay. Good. That's what I thought.
+160485	Gotta respect the hustle, though.
+160486	Well, that makes sense...
+160487	Ouch, that sucks.
+160488	Okay... Tell me.
+160489	Ooh, what'd you do?
+160490	Alright, what you got?
+160491	Go scam somebody else, huh?
+160492	That ever actually work?
+160493	Come on, I know some good stuff, too. Just five more dollars.
+160494	Ten dollars... but the advice? Priceless.
+160495	Yep. Plenty of other suckers.
+160496	Don't stop now... You'll always wonder...
+160497	Don't think. Just give me five dollars.
+160498	Alright. I made it this far.
+160499	Screw you, bitch.
+160500	What are you doing? You gonna hit me or something?
+160501	Good luck out there though!
+160502	You're just mad at yourself!
+160503	It's mine now. Get over it! Go away!
+160504	Alright, here it is, don't take advice from no one, especially fucked up meth heads!
+160505	Yeah. That's some pretty bad advice.
+160506	I promise. It'll just cost you ten dollars.
+160507	Can't believe I'm doing this. Here you go.
+160508	Hey, I thought I saw a fucking moron down the street... why don't you try him?
+160509	~sl:0:1.77~~tone~ [laughs] ~tone~
+160510	~sl:0:4.04~~tone~ [triumphant laugh] ~tone~Ooh, baby!~sl:0~I can't believe it!
+160511	~sl:0:2.34~I'm gonna buy drugs with this money.~sl:0.64:1.67~~tone~ [laughs] ~tone~
+160512	Hey, you wanna get started? Try the fella up in Grayson! He got me started!
+160513	What the fuck do I know, right?
+160514	You have to go all the way at this point... Last chance...
+160515	You happy with what you got? Didn't think so!
+160516	Alright, I'll hear you out.
+160517	Stop, okay? C'mon now. You fell for it! That's it! Be a good sport!
+160518	Okay, um, let's see... a secret...
+160519	Whoa! Chill! I was just asking!
+160520	Okay. Last fuckin' time.
+160521	Hey, so you did have more!
+160522	You want some bad advice for a dollar?
+160523	You got two minutes?
+160524	I'm not kidding. I'll give you some really shit takes.
+160525	Holy shit! Okay. You ready?
+160526	Fuck off! You're not getting it back.
+160527	Just be happy with what you got.
+160528	Sorry, don't have a dollar.
+160529	C'mon, after that? You want some good advice.
+160530	I'm being for real this time. It's really good stuff.
+160531	Lady, I don't have a dollar.
+160532	Look, I really don't have it.
+160533	Wow, really? Not even for two minutes?
+160534	You'll like this, I swear.
+160535	Hey, be happy you got that much.
+160536	~sl:0:3.64~Then... you're gonna take all your money, especially your savings....~sl:0.15~and spend it all on meth.~tone~ [laughs] ~tone~
+160537	You hear what I said? Bad advice. One dollar. Let's go.
+160538	Hey, there are rougher ways to make money!
+160539	Oh yeah. All the time. You missed out.
+160540	I get it. Too good to talk to a raggedy bitch like me, huh?
+160541	Almost had ya, though, right?
+160542	Uh... What are you gonna do with that?
+160543	I see you, though. Get that money.
+160544	Right. That's good.
+160545	Not a peep till you pay me, though.
+160546	Okay. Can I just have the dollar then?
+160547	Okay. So. What you're gonna do first... is quit your job.
+160548	Hey. What's your story?
+160549	For one hundred dollars... I'll tell you a secret.
+160550	~sl:0:2.3~~tone~ [wheezing laughing] ~tone~Uh huh, told ya.~sl:0.14~Okay. For five dollars I'll give you some good advice.
+160551	Fuck it, can't resist. Here.
+160552	Whatever. Bet you don't even need it.
+160553	Come on, maybe I'm a meth head who's also a fortune teller... Hmm?
+160554	Ooh, shit... okay, okay, okay. Fuck it, since you're so crazy, here we go...
+# --- nhom 0xe75490141931213a ---
+160555	Shut yo' ho ass up!
+160556	Come on, Lu, please?
+160557	I got an aunt over the coast. She's a fuckin' nutjob, but I can crash there for a while. Thanks for picking me up, Lu.
+160558	Look who served her debt to society.
+160559	Ween in no rush, lil' mama.
+160560	I'm tell you we up now, boy. Ay, Raph, open this bitch!
+160561	Raph? You good?
+160562	Shit, do I just start walking?
+160563	Shut the fuck up. Do that deal.
+160564	What? You ain't even got shit to say no more?
+160565	Who the fuck am I?
+160566	Ay, ay we finna skate.
+160567	Hey, it's cool if your car situation is fucked up, Lu. I still smell like prison soap, I ain't judgin'.
+160568	Alright, yeah. Of course.
+160569	Let me move this shit, and I'll give you the cash. All of it. Big money.
+160570	Bitch, act like you civilized! Damn! What the hell?
+160571	Shit, Shayna, I don't know...
+160572	Say no fuckin' more. Shit can only get better, right?
+160573	Shit, he probably ain't even lock this.
+160574	Shit, okay, let's split this up.
+160575	Shayna! Oh shit! You getting out?
+160576	Yo, yo! She pullin' off in the whip!
+160577	Yeah and fuck Dwayne. Now I'm out I'm gettin' that shit lasered.
+160578	You talkin' that shit, shawty. I wanna see if yo' ho ass'll drill something.
+160579	A'ight, a'ight, okay, yo, I appreciate you takin' care of Raph for us, so I got a lil' deal for you. We take that shit, and you pussy ass hoes get to live.
+160580	I'mma just call a RydeMe. It was good to see you though...
+160581	'Ey, we missed you too, bitch. It's alright. Tina got out, day after you. Same thing. No one saw that coming. Marcy's good. Mina's good.
+160582	He don't even work with girls no more, not since I went in. He said he can't, he was too cut up.
+160583	Ay! What's good?
+160584	You let me know if I need to catch another case.
+160585	Just take it then! You a fucked up bitch! You know that?
+160586	Shayna, just let it go.
+160587	Hoes be green as hell. Like, how you look at Raph and not know he on some lyin' ass, schemin' ass, skimmin' ass shit?
+160588	Good fucking question...
+160589	Fuck... Fuck... Look at all this.
+160590	Bullshit weather too. Everybody got it out for me...
+160591	I don't know what you talkin' about! Who told you that?
+160592	Well, job one is get the fuck outta here. You got a place to stay?
+160593	Okay, look... I know this is comin' out of nowhere, but just take me and... I'll explain. 'Kay?
+160594	A'ight, we'll catch y'all in traffic.
+160595	~sl:0:1.75~Yeah, that's daddy.~sl:0:2.61~Me and him are gettin' our shit off. It's the real thing.~sl:0.05:1.97~I was inside 'cause I took care of a problem for him,~sl:0~and now he's gonna take care of me.
+160596	No. Fuck the money and fuck you, Raph.
+160597	Can we get this over with?
+160598	Yeah, well, I think he's paid up now.
+160599	Fuck, those must be the guy, for the deal!
+160600	I think you should go.
+160601	Bernice with Pat now, so that's a drama. Adrienne still the little old woman who lives in the SHU.
+160602	Okay, Shayna, how you wanna do this?
+160603	You like that, motherfucker?~n~~m~Ah, shit, ah, what the fuck?
+160604	Man, fuck you, Raph.
+160605	Shit... You could've just said “fuck no”... Goddammit...
+160606	Huh, that's done.
+160607	How the fuck you think you could sell our shit on the side, and we ain't finna find out?
+160608	So... How you doing? You're out!
+160609	Woo, woo, woo. Let's take a look. Good, good. Nah I feel you.
+160610	It was... Raph, right?
+160611	You fuckin right I'm goin'! The fuck wrong with y'all?
+160612	I could call Aunt Gina, but she can't see for shit...
+160613	Raph!
+160614	A'ight... bet.
+160615	And you can thank Lucia for saving your sorry ass life... Thank her!
+160616	Whoa, you can't be fuckin' serious, Lu! You serious? Do I know a single motherfucker who ain't trying to fuck me over?
+160617	Shit, Lu, you look worse than me...
+160618	Ay, Raph, rise and shine, motherfucker!
+160619	Holy shit! Do not move!
+160620	You picking her up?
+160621	It's cool. Just wanna wrap this up.
+160622	C'mon, Raph, where the fuck are you?
+160623	Take care, Lu. Thanks for picking me up.
+160624	If there's a fuckin' deal goin down here I should be fuckin' doin it. That's my money. After what I did. Fuck him.
+160625	Shit, Lu, you still fuckin' crazy! You tryin' to put me back inside?
+160626	Hey! Shayna! That you?
+160627	Yeah, but ah... You got the cash for all this?
+160628	C'mon, Lucia, you been where I am right now, you know how it is...
+160629	Shayna! Shayna, Shayna, Shayna, wait-wait-wait!
+160630	Lucia! It's Shayna! Oh my God!
+160631	Take care of yourself out here.
+160632	Ugh, let's talk in the car before I get rein-fucking-carcerated.
+160633	Oh shit! Is that-?
+160634	Oh it's like that? Where you goin'?
+160635	Here, take the fuckin' bag! Fuck you!
+160636	Lu? C'mon... You really gonna leave me hangin' here?
+160637	See ya guys.
+160638	Ok fuck it. Lu, I'mma do this deal. I need the money. You got my back?
+160639	Whoa, whoa, whoa, the car!

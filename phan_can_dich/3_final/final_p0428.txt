@@ -1,0 +1,357 @@
+# GTA6 VIET HOA | phan final_p0428 | 350 dong | id 344214-344563
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0428_ban_dich.tsv
+# --- nhom 0xd4de2990b976ce2b ---
+344214	Don't even bother.
+344215	Wrong place to overdose. The head of our neighborhood watch was a sniper.
+344216	They better be in a foxhole.
+344217	If she's ignoring your commands, you can make a “citizen's arrest.”
+344218	You just made the neighborhood watch list.
+344219	Follow me. We'll do a sweep.
+344220	Fuck me? Fuck you.
+344221	You're insubordinate, boy!
+344222	I want this locked the fuck down!
+344223	He's probably off with that backpack of his.
+344224	We can dig a grave real fast here...
+344225	Girl like you's not worth a damn out here... Not a one.
+344226	Is this starting to make sense to you?
+344227	You don't got the right permits to park that here.
+344228	You got the dog all worked up.
+344229	Pff. Child.
+344230	That goes a long way!
+344231	You gonna jump or do you need me to call the fire department?
+344232	You got the wrong woman.
+344233	You ever ride on a chopper, boy? You can borrow my helmet.
+344234	What's the hullabaloo?
+344235	Hey! The hell are you doing here?
+344236	I said we're through!
+344237	My Lord.
+344238	News flash: I'm talking to you.
+344239	You don't go, it'll come to this real quick...
+344240	He'll be thinking about me for weeks.
+344241	Guess it was nothing.
+344242	If this fucker doesn't come back in an hour, I swear to God.
+344243	Go get back what they stole!
+344244	Last stop!
+344245	I won't lose a wink of sleep over you.
+344246	Neighborhood watch... I got eyes on you.
+344247	You're walking away from the opportunity of a lifetime.
+344248	I've had it up to here.
+344249	Like I was saying before: right there, on our streets...
+344250	They're a little funny.
+344251	You trying to prove something?
+344252	You're not gonna get your way here. You shot your load in the wrong hole.
+344253	There's my battalion!
+344254	These young girls don't wanna work.
+344255	Y'all go on about your way.
+344256	Yeah, that was a mistake...
+344257	You know what to do with 'em...
+344258	Hey! Incoming! Armed!
+344259	I'd stay clear of me...
+344260	You won't make outta here!
+344261	Force 'em to comply.
+344262	You might not be able to hear, but you'll see what I mean.
+344263	Crawl back home, you fucking pissant!
+344264	You got your whole life in your hands... you know that?
+344265	Track him down before he gets away with our shit!
+344266	Just stop. Okay?
+344267	Man like you? Parasite. We got something for that here...
+344268	We don't tolerate that here!
+344269	Yeah, I got 'em!
+344270	Strung out.
+344271	For fuck's sake. Finally.
+344272	I can't even fathom a guess.
+344273	She's not fooling me.
+344274	Hey. Pay attention. See this freeloader...
+344275	You won't!
+344276	You stupid? Not interested.
+344277	Are you fuckers kidding me?
+344278	Heh. All I needed was a reason!
+344279	They want us all dead!
+344280	Not in my country!
+344281	Hey, don't you let them drive away!
+344282	You hearing that, right?
+344283	~sl:1.16~You're on our list.
+344284	Ah never mind.
+344285	Sure enough!
+344286	'Scuse... You wanna go ahead and clear the area?
+344287	Fucking criminal...
+344288	We're a little preoccupied.
+344289	Shut up, smartass! We're done.
+344290	Shh. Mama's on it.
+344291	Just get it over with... Make your move...
+344292	All quiet on the homefront.
+344293	Ma'am, I think you got turned around.
+344294	Get the hell outta the vehicle!
+344295	He's here for something...
+344296	This is a nice neighborhood... I intend to keep it that way...
+344297	Would you let us ladies talk?
+344298	We were just talking about your ass.
+344299	Girl, this little act you're putting on isn't gonna work out here.
+344300	~sl:0:4.86~Come on over here. We were just talking about what's wrong with people these days.~sl:0~You seem like a good example.
+344301	You better walk.
+344302	Mm. You're getting grace.
+344303	You mean to tell me he got away?
+344304	And to whom do I owe the fucking pleasure?
+# --- nhom 0x27dd738f5d3893d2 ---
+344305	The hunting truck was destroyed.
+344306	Bret died.
+344307	Drop the deer in the ~o~processing area~s~
+344308	Take out a deer using your hunting rifle
+344309	You didn't kill any deer with your hunting rifle.
+344310	You ruined the deer.
+344311	The weapon you use to kill an animal will affect the quality of the carcass. Make sure you use a suitable weapon.
+344312	Unload the deer from Bret's ~o~truck~s~
+344313	Pick up the ~o~deer carcass~s~
+344314	Drive back to the ~o~cabin~s~
+344315	You abandoned the mission.
+344316	Follow the animal tracks
+344317	You used all your hunting rifle ammo.
+344318	Bret Vogel
+344319	Wait for ~o~Bret~s~
+344320	You can't sell ruined carcasses ~BLIP_HUNTING_QUALITY_1~ to Bret. Hunt with an appropriate weapon to improve the kill quality.
+344321	Stow the deer carcass in Bret's ~o~truck~s~
+# --- nhom 0x02bfb6ef6990e151 ---
+344322	Tell Her I Sent You...
+# --- nhom 0x5145b70de59a4154 ---
+344323	Nah nah, let's go.
+344324	Go! Move it!
+344325	Mm-hm, I can keep goin'!
+344326	Ooh, boy, step up. Step your ass up!
+344327	I don't like your kind.
+344328	Uhh what now?
+344329	Do your business quick. Just leave us be.
+344330	I look funny to you?
+344331	You know how to park, right?
+344332	Uh, police? Yeah, got another trespasser...
+344333	Alright, off him.
+344334	Uh what now? You messin' with me?
+344335	I'll ring them cops... uh-huh, I'll ring 'em
+344336	Hey, come on now.
+344337	No! No! No! Nuh-uh! That there's private!
+344338	You do what he says...
+344339	Whoa, huh? Ah forget it...
+344340	Oh! Get on outta there!
+344341	Yeesh, son-bitch messed you up...
+344342	You don't got the stones!
+344343	Don't fuck with people round here, ya hear?
+344344	Hey, my phone!
+344345	Uh, nope.
+344346	You got stones?
+344347	Don't worry. I got y'all, uh-huh, I got y'all good.
+344348	I'll run your ass on outta here
+344349	Uh, police? Uh I gotta loony bird here, yeah causing a ruckus.
+344350	Argh! Goddamn it.
+344351	Nuh-huh... Chill.
+344352	Uhh... say that again!
+344353	Sick catch!
+344354	Ahh! C'mon, c'mon, baby!
+344355	Knock it off, ya hear?
+344356	Nuh-uh, jackass. No! Turn right round.
+344357	You gotta get out 'fore I tear you up! Uh-huh. Take you out to the curb in pieces.
+344358	Easy, boss... thank ya anyway.
+344359	Phew, boy.
+344360	Ughh... city folk.
+344361	Shit-heel.
+344362	Uh, what don't you get?
+344363	Ughh... fine.
+344364	Now, say “bye-bye teeth.”
+344365	Swing for the fences!
+344366	Ugly mother!
+344367	Huh, well, uhh.... your mother then.
+344368	Hope you ain't got no priors.
+344369	I got a life to live, man.
+344370	Hey uh... This here is private property.
+344371	Goddamn urbanite.
+344372	You gotta back on up.
+344373	C'mon now! Down!
+344374	Ain't no way... nuh-uh...
+344375	I'm done... Fuck us all anyway...
+344376	Like a fly 'round shit.
+344377	Hey! No mind games! Say something!
+344378	Cut the shit! Get out!
+344379	Out shit-bird! Out bitch!
+344380	Fine! We done here! So long jackass!
+344381	Hey, hey, get back to where you come from.
+344382	Coward. Good riddance.
+344383	Ain't got no clue.
+344384	Hey! Show him respect.
+344385	Uhh okay, surprise!
+344386	No, nuh-uh - I ain't no chump. Screw it, boy.
+344387	Ow-ee, back for seconds, ain't you?
+344388	Y'know you're fixin' to get yourself beat.
+344389	Heya, boy.
+344390	Wrong guy to jerk around.
+344391	Get your butt outta here.
+344392	Don't come round here no more!
+344393	Ah hell, man... what'd y'all mess with?
+344394	Y'all gotta go! I'll take all y'all out! Mm-hm!
+344395	You'd had better start acting right.
+344396	Lunatic motherfucker!
+344397	Yellowbelly! Lousy no-good... you'd better run.
+344398	Whoa! Hold it there!
+344399	Good then! Good!
+344400	Dying hurts. It hurts bad.
+344401	So, I'm on the bench? Go ahead!
+344402	Reckon it's about time to call on security.
+344403	Come on there, big boy! C'mere! Let's go!
+344404	Off the road!
+344405	Takin' your sweet time...
+344406	Let's roll, y'all.
+344407	You ain't gonna take that, is ya?
+344408	Hey! That's my cousin's ride!
+344409	You want this? Huh?
+344410	Nah, man, nah. Get gone!
+344411	Hey! Nuh-uh!
+344412	Go fuck a horse!
+344413	What's it to be? C'mon!
+344414	Yeah, yeah, boss.
+344415	Uhh, nuh-uh! Out!
+344416	Uh, hi there.
+344417	Argh! Rookie mistake!
+344418	Uh yeah, need the police here.
+344419	C'mon, buddy... leave us be, why don't ya?
+344420	Jesus Christ, I'm sick of you! Piss off!
+344421	Alright. Thanks then.
+344422	Clinic says I probably got “the CTE”... fuck it.
+344423	No, you're dead! Dead!
+344424	You, uh, wanna get shot?
+344425	Ah shit, man, you one bad dream.
+344426	C'mon, buddy, take 'er easy....
+344427	C'mon, pal... go on and go.
+344428	Hey uh, c'mere... we're gonna talk.
+344429	Boy, how about you take notes.
+344430	Easy... c'mon now.
+344431	Big talk... big talk from a little baby!
+344432	Uh, say that again.
+344433	Play ball!
+344434	Uhh, what's that yonder?
+344435	Beat it, asshole!
+344436	I'm gonna enjoy this....
+344437	Oh nah... oh nah, man, I woke up ready.
+344438	Nuh-uh, this here is off-limits.
+344439	You mess with one of us, you mess with me.
+344440	Uhh, you gonna scratch your butt all day, or?
+344441	Yeah, boy.
+344442	Shit turd!
+344443	C'mon, ya turd! Tee up!
+344444	Yeah keep flappin' that lip... flap, flap, flap.
+344445	C'mon... show some smarts.
+344446	Out! Out bitch! Or your car is dust!
+344447	Hey, I see you back there.
+344448	Nuh-uh boss, nuh-uh, buzz off, ya hear?
+344449	Alright, what? I don't like your tune.
+344450	Aww, fuck you!
+344451	Enjoy prison food.
+344452	You ain't got no sense.
+344453	Ain't nothing.
+344454	No, nuh-uh, get lost, pal.
+344455	Uhh, what? You mouthin' off?
+344456	Uhh, hold up.
+344457	Uh, c'mon, we oughta get a move on.
+344458	Wanna get yourself into something?
+344459	You're lucky I'm goddamn mellow.
+344460	Don't you... don't ya start that.
+344461	What's it to be?
+344462	What the hell made you do that, huh?
+344463	Felt good. Yeah. Felt real good.
+344464	Hey whoa, asshole is all mine.
+344465	Alright... Stop the vehicle.
+344466	Uh, you got business here?
+344467	Seriously, pal... cut the crap.
+344468	Lady's lost it.
+344469	Nah, you deal with me.
+344470	That's them there.
+344471	Worse than fuckin prison...
+344472	Alright... where you from, boy?
+344473	Yeah, eat it! Eat it!
+344474	I'll break your hand right off!
+344475	Hey come try and deal with this asshole before I take a scalp
+344476	Woo! Now batting cleanup!
+344477	Nah, all you're doin' stalling is pissing me the hell off.
+344478	Sneaking on the wrong fella, be warned.
+344479	Yeah, boy, how's this?
+344480	Yup. Walk yourself away.
+344481	Uh, you heard me?
+344482	Listen to the smart lady.
+344483	What's the big idea? Beat it.
+344484	Who's there? Big mistake comin in here!
+344485	Oh, you just fucked yourself!
+344486	Don't you take off on me now.
+344487	Don't touch the lady!
+344488	Fuck this job! I can live off squirrel meat anyhow.
+344489	Now... don't try nothing fancy.
+344490	What the-? I miss something?
+344491	Watch, watch your ass.
+344492	Ughh... carpet-bagger...
+344493	Three big 'ol steps back, go on.
+344494	Nuh-uh, we're goin'.
+344495	You dense? See this here?
+344496	Alright, conversating time!
+344497	Well, pal... Going, going, gone.
+344498	You know, I hate me a troublemaker.
+344499	This here is a private thing.
+344500	You, uh, gotta clear out.
+344501	I know you're hearing me!
+344502	Plenty of other shit jobs...
+344503	Oh nah... oh nah, man. I'm out.
+344504	Screw it! Just screw it.
+344505	C'mere, c'mere, jackass! I woke up ready!
+344506	Out! You got sand?
+344507	Ugh hell, come on now!
+344508	Man oh man, you and me is done.
+344509	Uhh, police? Yeah, uh, you'd better get on over.
+344510	You asking me to call the cops?
+344511	Uh, sorry... busy.
+344512	Man, you ain't no fun... lousy sad sack...
+344513	Uhh, what? No fair! No fair!
+344514	Chill, boss... ya hear?
+344515	It's a smoke. Get off my dick.
+344516	Uhh, you thick or jerking me around? Huh?
+344517	I'm gonna sniff you out!
+344518	Chicken-heart!
+344519	Yeah... screw it... like I care...
+344520	Whoa, hold up...
+344521	Now, jackass.
+344522	Uh, you alright pal?
+344523	Whoa whoa C'MON NOW
+344524	Alright then... heave ho!
+344525	Oh, fucking hell! Who let you in here?
+344526	Last chance, pal. Scram.
+344527	Ughh... get outta my sight.
+344528	Batter up! Batter up, bitch!
+344529	Fine then! I'm done with you!
+344530	Get yourself outta there!
+344531	Hey, you got worms in them ears?
+344532	Uh alright... you got a gun, I got these bear paws. Rawr.
+344533	Don't you come back round these parts!
+344534	Goddamn hassle.
+344535	Alright... you gonna get it.
+344536	Yeah, uh, no, no, no.
+344537	Boy's all messed up.
+344538	Look at you carrying on, what gives, pal?
+344539	Ugh, man, screw it, screw it royally.
+344540	C'mon! Let's solve this!
+344541	What? Want a closer look?
+344542	Ah hell... what now?
+344543	Y'all's problem now. Jackass.
+344544	Now uh, where you from, ma'am?
+344545	Uhh what was that?
+344546	Argh! What the-? My nose!
+344547	Fe fi fo fum! Come out, come out wherever you are!
+344548	Man, my dogs are barking... to hell with this... gotta take a load off.
+344549	C'mon, polecat!
+344550	Move It.
+344551	Enough! Y'all need to act right!
+344552	Help ya, pal?
+344553	Uh so, how's ya doing?
+344554	Big ol' mistake.
+344555	Uhh, you ain't permitted in there.
+344556	Ughh, people...
+344557	What? C'mon. Really?
+344558	Get out, before I call the cops on your sorry self.
+344559	Move it, would ya?
+344560	Y'all let's roll out.
+344561	Man, you're silly.
+344562	Uh...what? You messin' with me? Get out!
+344563	Cops say they coming.

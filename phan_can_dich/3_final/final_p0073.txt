@@ -1,0 +1,359 @@
+# GTA6 VIET HOA | phan final_p0073 | 350 dong | id 228027-228376
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0073_ban_dich.tsv
+# --- nhom 0x7611fb94b155eee4 ---
+228027	The Beast wants you, bro!
+228028	In Spanish: M7 for life!
+228029	You made your fucking bed. I can't help you.
+228030	In Spanish: Yeah. It's super relaxing.
+228031	Ah. You taking the coward's way out?
+228032	You fucking pussy! Stand up for yourself next time!
+228033	You wanna make it a problem?
+228034	Turn this bitch into a tattoo!
+228035	You won't fight like a man? I'm done with your ass.
+228036	In Spanish: What's up, homies?
+228037	I'm done, just do it already!
+228038	In Spanish: Let's hit the mango cart later!
+228039	In Spanish: We got company!
+228040	Nah, you gotta work your way up to me.
+228041	This shit for the Siete only...
+228042	Eh, I appreciate that.
+228043	Fucking pull that shit! ¡Dale!
+228044	In Spanish: Anybody see that girl?
+228045	You gonna die right?
+228046	In Spanish: I don't see them anymore. They left.
+228047	You lame or something? Why you move so slow?
+228048	C'mon! I'll let you use this shit!
+228049	Woo! I want blood!
+228050	They want us all dead, but they can't kill us.
+228051	What's this shit?
+228052	Fuck with me and get killed!
+228053	Talk to me, sexy.
+228054	In Spanish: Idiot.
+228055	In Spanish: You fucked up!
+228056	Eat their fucking hearts!
+228057	Playing dumb ain't gonna work here.
+228058	In Spanish: Fuck him, fight with me!
+228059	Hit me harder if you're gonna hit me!
+228060	I'll let you shoot the first two shells...
+228061	I wanted blood!
+228062	Aw fuck, aw fuck, aw fuck!
+228063	Psh, bitch ass.
+228064	In Spanish: Yeah! Chew through the bone!
+228065	Stay right there... I'mma get my bow and arrow!
+228066	You think that one will come back?
+228067	This is Seven parking only. I don't see your permit...
+228068	Y'all here for the party?
+228069	Watch out for the Beast!
+228070	Yo... What is this?
+228071	I told you not to tempt the Beast!
+228072	Fuck this, you don't have the heart of a killer!
+228073	'Ey, you're on 7th street now...
+228074	In Spanish: I asked for the money and he just kept handing me mangoes.
+228075	You wanna meet my baby?
+228076	None of that sus shit.
+228077	Seriously? I could take you all at once!
+228078	You've been marked...
+228079	In Spanish: Ah, fuck! M7 until death!
+228080	You caught me in a good mood!
+228081	In Spanish: I already won, dude, just finish your shit!
+228082	I already marked them.
+228083	In Spanish: Goddamn it, always the same!
+228084	It's not over for that fucker.
+228085	You know that carepija?
+228086	Let's die!
+228087	Nobody followed you, right?
+228088	I could give a shit.
+228089	Why you asking.
+228090	In Spanish: Enough already.
+228091	They're fucking stealing!
+228092	Run away, pendejo. You been marked.
+# --- nhom 0x2f828198d06bd411 ---
+228093	Not Worth It
+228094	Fuck No
+228095	I'd Rather Burn
+228096	Hit Him
+228097	Had to Butt In?
+228098	Way Too Curious
+228099	Back Away Slowly
+228100	Go Dig Elsewhere
+228101	You're Gonna Get Hit
+228102	Money's Not Everything
+228103	Run Along
+228104	Threatened?
+228105	Expensive Car
+228106	Cheap Watch
+228107	Excuse Me?
+228108	Acquisitions
+228109	Talking To Me?
+228110	Self-Worth
+228111	Expensive Watch
+228112	Shitty Car
+# --- nhom 0xfba7940145eb198b ---
+228113	Escape Key Lento
+228114	Grab Jason's ~o~stash~s~
+228115	Escape the area
+228116	Go to ~o~Andy~s~
+228117	You abandoned Jason's house.
+228118	Get in Andy's ~o~car~s~
+228119	Peek
+228120	Lose the ~e~cops~s~
+228121	Andy died.
+228122	Return ~o~home~s~
+228123	Stash
+228124	Escape the house
+228125	Andy's car was destroyed.
+# --- nhom 0xed60fe6740348fd1 ---
+228126	No! No, no, no, please!
+228127	Are you talking shit about me? Is this cuz I'm from Argentina and you're jealous?
+228128	Ooh, girl, are we going for a ride, or what?
+228129	No, no, no, you're the celebrity! Leave me alone.
+228130	Stop! You're ruining my vacation!
+228131	Wow, wow, wow... I missed you too.
+228132	Huh? Shit.
+228133	Must be on drugs.
+228134	Let's fucking go. Now.
+228135	Eh-what's this?
+228136	Dude, honestly, I'm so into your whole vibe.
+228137	In Spanish: Dude?
+228138	Nah, we're done with you.
+228139	Fuck off. And mind your business!
+228140	No. No! I don't have time to educate you. I'm out of here!
+228141	Ugh... Give me a break.
+228142	Go away! In Spanish: You're like a sick dog.
+228143	Why are you so obsessed with me?
+228144	I know you hear me, babe.
+228145	Fuck, why?
+228146	Okay, sweetie...
+228147	Don't leave! We need a doctor!
+228148	Hey, we need the police! We're in danger down here!
+228149	In Spanish: Useless!
+228150	Keep working on the comedy special, bro.
+228151	Well? What now, asshole?
+228152	In Spanish: Of course, dude.
+228153	I need space. Now.
+228154	Uh, why do you hate me all of a sudden?
+228155	I can't waste vacation time on you, bitch.
+228156	Well, I gotta check that new iguanas hunting spot.
+228157	Hey, please... help me here.
+228158	In Spanish: Suck my communist ass, fucking yankee.
+228159	In Spanish: Die, cocksucker!
+228160	In Spanish: What´s up, dude?
+228161	You fucking ruined my fucking trip. Bitch.
+228162	What? Have something to say?
+228163	This is fucking stupid, this is fucking stupid!
+228164	What, what? Why? I'm only here for the Daiquiris!
+228165	In Spanish: Open your eyes, asshole!
+228166	Hey, hey, hey.
+228167	No. No English.
+228168	In Spanish: Ah yeah.
+228169	Nice to meet you too.
+228170	I don't like you breathing here!
+228171	You and your two followers can kiss my ass.
+228172	C'mon, seriously, put that away.
+228173	You're playing with fire.
+228174	You think I wont call the police?
+228175	I don't wanna die in America!
+228176	In Spanish: What are you doing?
+228177	Okay. Okay. This is not cool. I don't have to take this!
+228178	We're going, that's it.
+228179	Okay, girl, call me!
+228180	Uh huh... whatever...
+228181	In Spanish: You're gonna kill somebody, asshole!
+228182	In Spanish: Dude, leave!
+228183	I'm over this. Good luck with the cops.
+228184	I'd literally kill for a ride in that car.
+228185	What? Do you have something to say, pelotudo?
+228186	No, you can't do that!
+228187	Fuck this, I can't.
+228188	Ouch! Stop!
+228189	Argh, no!
+228190	What? I have been soo nice to you!
+228191	Fuck it, I'm leaving.
+228192	Ciao, ciao.
+228193	Ugh, if someone has to get deported why can't it be this loser?
+228194	In Spanish: No, not the car. Motherfucker!
+228195	Yeah, we're leaving... this is weird.
+228196	We got shit to do, so... bye.
+228197	Well, talk to yourself. Freak!
+228198	Nah, nuh uh, not today, bitch.
+228199	Would you go away for a dollar?
+228200	In Spanish: Thanks.
+228201	Ahh, leave me alone!
+228202	In Spanish: Stop... I'm just a tourist.
+228203	I'm not afraid, bitch!
+228204	Fuck off! We don't even know you!
+228205	In Spanish: Why are you here?
+228206	Okay, dude, whatever.
+228207	Ooh, girl, you look like an influencer. Not even an annoying one.
+228208	Do you even have an IQ?
+228209	Whatever it is, we can't.
+228210	Whoa, don't record me, bitch.
+228211	What? You sell drugs?
+228212	Why you keep coming for me?
+228213	In Spanish: Hey! Down!
+228214	Hey if you're gonna strip, just strip!
+228215	Bro. Who did you kill for that outfit?
+228216	C'mon bitch, show me.
+228217	Ah, lucky you! I can't carry guns in my country.
+228218	Let me go back to my country! I fucking hate America!
+228219	VCPD, I'm in danger! This bitch's trying to kill me.
+228220	Is there literally something wrong with you?
+228221	This wouldn't happen in Paris.
+228222	Get a life, dickface!
+228223	In Spanish: Argh! Fuck you!
+228224	In Spanish: Knock it off!
+228225	In Spanish: Are you crazy or what?
+228226	Fine, ignore me...
+228227	My phone! Psycho!
+228228	Relax, bitch, we're done here.
+228229	Let us enjoy our fucking vacation!
+228230	Ugh screw you. You ruined my vibe.
+228231	In Spanish: This guy's a psycho.
+228232	Sorry I can't... I have to poop.
+228233	I'm not in a talking mood, so...
+228234	Move! I'm shitting my pants!
+228235	In Spanish: Go! Fuck you!
+228236	In Spanish: What are you doing, idiot?
+228237	Are you writing a book about us?
+228238	In Spanish: idiot!
+228239	Nah, I'm too hot for jail.
+228240	Oh yeah? Well I came prepared, you fucking psycho!
+228241	Shit, move!
+228242	These fucking Americans.
+228243	Hey! I'm going to report that as a hate crime against Argentina!
+228244	Just go before I call the cops.
+228245	Hey, right now, asshole!
+228246	No, no, I'm leaving.
+228247	In Spanish: You think I'm stupid?
+228248	Hey, stop. Stop it.
+228249	Please-please-please... enough.
+228250	In Spanish: Leave her alone!
+228251	I'm not losing my visa for you, bitch.
+228252	Carlos is waiting for us. Remember?
+228253	Why do you hate me, bitch?
+228254	I wont cry when you die!
+228255	In Spanish: Hi Bro.
+228256	In Spanish: Do you have shit for brains?
+228257	In Spanish: Okay, but go now.
+228258	Don't hit me, let's talk.
+228259	In Spanish: What's up...
+228260	In Spanish: Leave him alone!
+228261	Fuck you! I'm not getting a ticket, I'm a tourist!
+228262	In Spanish: Move, asshole!
+228263	Whoa, calm down. I didn't mean it.
+228264	In Spanish: Hey, you good?
+228265	My bad... that's how we fall in love in my country... I forgot gringos are more aggressive.
+228266	In Spanish: These fucking gringos.
+228267	I'm not here to fight, baby!
+228268	I'll have you arrested, bitch!
+228269	I know you hear me, girl.
+228270	What the fuck? Why? I was flirting!
+228271	Whatever style is that, I want it on me.
+228272	I'm on vacation here. You hate tourists?
+228273	I'm supposed to be on vacation, asshole.
+228274	Why are you obsessed with us, pelotudo?
+228275	In Spanish: What are you saying?
+228276	Sorry... Do you even know me?
+228277	Shit, do you need an ambulance?
+228278	You're in big big trouble, asshole.
+228279	In Spanish: This guy's crazy!
+228280	Another stupid hater...
+228281	In Spanish: What, freak? You want my money? Just stop!
+228282	I don't care, I'm a ten back in Argentina.
+228283	Fucking scum.
+228284	Fuck you, we're done here.
+228285	In Spanish: Yeah, hi.
+228286	I'm just a fucking tourist.
+228287	In Spanish: Back up.
+228288	In Spanish: What an asshole.
+228289	In Spanish: Streets are yours, bro!
+228290	Ouch-Fuck you, psycho!
+228291	Hey, I'm a tourist. I didn't do anything.
+228292	Girl, you're too pretty for this city!
+228293	Can I enjoy the rest of my fucking day now?
+228294	I'm too busy having fun...
+228295	In Spanish: Fucking bitch, I don't even know you!
+228296	In Spanish: Ehm-excuse me.
+228297	It's good to be back in VC. I missed this shitshow.
+228298	No, not you again!
+228299	In Spanish: Sup dog?
+228300	Pick someone else!
+228301	In Spanish: This girl's a psycho.
+228302	In Spanish: Knock it off.
+228303	Wow, so rude.
+228304	In Spanish: I know nothing, I'm a tourist.
+228305	In Spanish: Hi.
+228306	You're a waste of oxygen.
+228307	I can't fight back, I'm a tourist.
+228308	In Spanish: Screw this, we're leaving!
+228309	In Spanish: My day is fucked.
+228310	Ay-no... I'm not from here.
+228311	Listen, I don't even live here, okay? Go bother someone else.
+228312	In Spanish: Sorry, no more pictures.
+228313	In Spanish: Yeah sure.
+228314	Che, I'm craving mate. Let's have some.
+228315	Ugh, fucking Americans.
+228316	Fuck off, freak!
+228317	Dude, are we going for a ride, or what?
+228318	In Spanish: I'm leaving.
+228319	In Spanish: Do something now, idiot!
+228320	Talk shit about Argentina now, bitch.
+228321	I'm Argentinian, this bitch is nothing.
+228322	In Spanish: Hands off!
+228323	You shit your pants, bitch?
+228324	No! Stop that!
+228325	Hey, daddy!
+228326	In Spanish: Well, dude, take care.
+228327	In Spanish: She's gonna make a mess.
+228328	You think I won't bite you? I will! I'll bite you!
+228329	Stop staring at my ass.
+228330	Ugh, I hate Americans.
+228331	Ché, that was crazy.
+228332	That was rude, by the way.
+228333	No, I don't speak your language.
+228334	You won't break my spirit, fuckface. Fuck off!
+228335	Ay, no! Fuck off!
+228336	No, I can't.
+228337	You again? In Spanish: Are you fucking kidding me?
+228338	It's okay... you can leave me like this.
+228339	What did you just say to me?
+228340	In Spanish: What? What is it?
+228341	In Spanish: Please, you'll give me brain damage.
+228342	I didn't even mean it, bitch.
+228343	Hey, why're you being so aggressive?
+228344	In Spanish: Eww, blood!
+228345	In Spanish: Hey-hey, what are you doing?
+228346	Hey, hey, I know this is America, but can we just not please?
+228347	Hey? Who are you... get out!
+228348	In Spanish: Hold on. Who are you?
+228349	You're making the rest of America looks bad.
+228350	I don't like this, I'm calling the cops.
+228351	In Spanish: Well, thanks.
+228352	Cop's enjoying that shit a little too much.
+228353	You ruined my fucking trip!
+228354	Yes, yes, God. Yes.
+228355	Whoa, no.
+228356	Hey, be smart.
+228357	Yes, and?
+228358	Hey, why?
+228359	In Spanish: What are you looking at? Fuck off...
+228360	God! Leave us alone!
+228361	This is so cool.
+228362	Well, I don't have time for a bitch like you. Bitch.
+228363	Learn some Spanish so I can insult you better.
+228364	Look at that freak over there. Stalker!
+228365	Here's your chance to go viral, baby!
+228366	Ay, are you trying to be scary with that gun?
+# --- nhom 0x06c5702fa450aae8 ---
+228367	Stand Up
+# --- nhom 0x6926bf9287c74aeb ---
+228368	I think we all know what his pronouns are... wait.
+228369	Hey, why are you listening to us? You work for the government? Of course, you do... they probably wanna throw us in jail for saying the truth out loud, huh?
+228370	You're a real fuckin' piece of work, jackass!
+228371	Hey, come on now...
+228372	~sl:0:2.38~Well la-de-da!~sl:0.07:5.36~If it ain't some carpet-baggin' millionaire sent by your handlers to Leonida,~sl:0:3.74~'cause it's the only place you ain't turned into a socialist shithole!~sl:0~Well, this is our shithole and you can't have it!
+228373	Oh and miss? I'm sorry. I know it must be disorienting to be put in check by a hyperdominant male. It was for your own good.
+228374	Uh, you wanna repeat that?
+228375	Do you even have a dick anymore? I doubt it!
+228376	I'm filmin' this. And to the liberal media, if you're listenin', I do not give permission for you to chop this shit up and distort it for your propaganda machine!

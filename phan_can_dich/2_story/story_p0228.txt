@@ -1,0 +1,304 @@
+# GTA6 VIET HOA | phan story_p0228 | 295 dong | id 75123-75420
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 295 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0228_ban_dich.tsv
+# --- nhom 0x4a0505aacb18ea6c ---
+75123	No class...
+75124	Oh... ooh!
+75125	Urgh, how embarrassing...
+75126	I think we're done here. Don't you?
+75127	Have we met?
+75128	Listen to me, listen, fuck off!
+75129	This is why I need a house boy.
+75130	Hm, I'm busy.
+75131	Oh really, it's nothing.
+75132	You pushed me! Me?
+75133	Oh, no thank you.
+75134	Uh... hmm...
+75135	Hm. Rude...
+75136	Oh, goddammit!
+75137	Oh, oh, ohh!
+75138	Oh I wouldn't know...
+75139	What exactly is your problem?
+75140	So, as we were saying...
+75141	Your mother must be so proud...
+75142	'Scuse me one second...
+75143	Oh my!
+75144	Argh! Shit, shit, shit, shit...
+# --- nhom 0x753fce85ad9c74cc ---
+75145	~sl:0:3.3~you'd be climbing down that drain right fucking now,~sl:0:2.16~and looking for every bowel movement you've ever~sl:0:3.44~passed in this godforsaken city!~tone~ [crying] ~tone~
+75146	Dude, what the fuck are you doing?
+75147	No flush... No more flush... Take it back...
+75148	So what? This is just your life now?
+75149	Gotcha! No...
+75150	Ugh... dammit.
+75151	Unless you've never flushed a toilet in your life, you should be down here too! Oh yeah!
+75152	Is it... eww... Dude, what did you eat?
+75153	Where is it... Where is it, where is it, where is it?
+75154	I won't give a shit! I won't give a shit! I won't give a shit! I won't give a shit! I won't give a shit!
+75155	No... again?
+75156	I'm as good as cloned! I bet he's already done it... I bet there's a clone of me in my house already...
+75157	What? What is it? Whoever keeps bothering me, I'm kinda busy here! So maybe you could stop interrupting me!
+75158	He-hello?
+75159	Hey, I... I think we met before?
+75160	~sl:0:2.87~I know meeting a man who's capable of independent thought~sl:0:2.17~is a pretty rare thing in this city,~sl:0.38~but do you think you could give me five minutes of peace?
+75161	Give it back... Give it back...
+75162	Maybe it's back at the.... No... Oh God...
+75163	Wait, is that?
+75164	Is it... this one? No....
+75165	Damn you, Node! Damn you!
+75166	Or is the sight of someone using some actual critical thinking about the sanitation industrial complex
+75167	Huh. We meet again...
+75168	Hello? Are you from the Water Authority? Damn it, I told you before, speak to my lawyer!
+75169	It's gone! Gone forever...
+75170	Wait... is that?
+75171	There's no other outflow... I've checked every lateral... The submain, the main...
+75172	just so threatening to your fucking delusion that you just need to persecute them?
+75173	I gotta... I gotta sit down...
+75174	~sl:0:2.37~I flushed that toilet by accident!~sl:0.57~If I have to check every single stool under Vice City to find mine, I will!
+75175	One moment of weakness... I was confused...
+75176	Dude. Go home.
+75177	Unless there was another overflow back there... It can't just disappear...
+75178	Hm. Look who it is...
+75179	Dude, how are you still alive down there?
+75180	~sl:0:5.48~I'm not down here for fun! It's this, or be cloned! That simple!~sl:0.28:2.6~There's fifteen ounces of my DNA down here,~sl:0~and Goddammit, I am gonna find it!
+75181	Gotta get it back... Gotta get it back! I won't let you take it, you son of a bitch!
+75182	Dude, really? You're still down there?
+75183	Huh, is that a boat?
+75184	Now, if you'll excuse me!
+75185	Is there... no way...
+75186	You hear me, Node? Andrew Node! Yeah, I know you're listening! Oh yeah, I know.
+75187	It's got to be here! It's got to be!
+75188	Ugh... My feet...
+75189	No... no, no, no, no, no... It's over...
+75190	It has to be... It has to be! The schematics... It should be right here!
+75191	How long... How long have I been down here? I think it's been... I don't know... Do you know where I am?
+75192	Give me back my DNA, goddammit!
+75193	Gotta stop meeting like this, man...
+75194	One... goddamn... flush!
+75195	There's a clone up there right now! Living my life! All because I flushed... Oh God... Oh God...
+75196	~sl:0:2.15~The sewers are legally a public throughfare!~sl:0.09:2.41~Members of the public are fully entitled to be down here!~sl:0.14:1.39~I have every right to remain here~sl:0:3.02~until I have recovered my DNA!~tone~ [coughing] ~tone~
+75197	Ohh shit! They found me! They're coming for me! The Node-ists! The water authority! No! You'll never take my DNA!
+75198	Hey, you gotta go home, man.
+75199	Got it! Wait... no, no, no, that's not mine. Dammit!
+75200	Hey, is that... Is that you again?
+75201	No... No... I can't... I can't... Home... It's all over... I can't find it...
+75202	I found my poop! My DNA! Yes! I got it back! I got it back! Yes!
+75203	All because I flushed... Oh God... Oh God...
+75204	Andrew Node will not clone me!
+75205	Not my DNA, you fucker. Not my DNA!
+75206	Where is it?
+75207	Ugh... I might as well be dead! It's worse than death! Cloned! Cloned and replaced!
+75208	Is it... this one? No...
+75209	Argh!!! What was that?? The Node-ists! They've come for me!! You'll never take me alive! Ahh!
+75210	Dude, how are you not dead already?
+75211	~sl:0.22:4.89~If you had a single ounce of respect for your own gene sequence,~sl:0.03:4.11~if you had any desire to avoid being cloned and replaced,
+75212	So... this is just your life now?
+75213	Dude, are you still down there?
+75214	By my calculations I should be... On East 7th Avenue... Is that right? I just need... I just need to find it... My DNA... Flushed!
+75215	My DNA... And now he's cloned me... There's a clone up there, being me...
+75216	No way... again?
+75217	~sl:0:2.99~Oh, I'm only on a desperate quest to recover my DNA~sl:0:3.23~from the hands of a sociopathic billionaire conspiracist,~sl:0:1.95~who's been trying to clone me for years!
+75218	Ohh, it's over... Where even am I?
+75219	Wait... wait... is that? No! It can't be! Oh my God! There it is! There it is! I found it! I found it! That's it!
+75220	Ugh... It's down here somewhere... Process of elimination... Covered most of the city now... Probably just around the corner...
+75221	What am I doing down here? What am I doing down here?
+75222	 Just that! That's all! It was one flush, goddammit! One moment of weakness!
+75223	Come on... Focus! Focus, dammit!
+75224	You lose, Node! Can't clone me! Can't clone me! Can't clone me! Can't clone me!
+75225	Dude, the fuck are you doing down there?
+75226	Ohh shit! That must be the water authority! They're trying to flush me out! You'll never flush me! You'll never flush me!
+75227	Where are you? Where are you?
+75228	Hello? We... we spoke before, didn't we? I don't remember... It was someone...
+75229	We gotta stop meeting like this...
+75230	Argh! No! Don't–don't kill me! I have a right to be down here! I just want to get it back!
+# --- nhom 0xf1c970a33a527afd ---
+75231	~t~In Spanish: Oh my God, they are slapping each other!
+75232	~t~In Spanish: The war began in the crib.~n~~m~In Spanish: That doll's mine!
+75233	~t~In Spanish: Mom? I thought you were dead!
+75234	~t~In Spanish: Coming soon...
+75235	~t~In Spanish: I'm not your mom, I'm your mom's twin.
+75236	~t~In Spanish: What's this show about?
+75237	~t~In Spanish: They are twins!
+75238	~t~In Spanish: Everything!
+75239	~t~In Spanish: Twin Bitches.
+75240	~t~In Spanish: From the creators of “Tears of a Pregnant Nun.”
+75241	~t~In Spanish: I gave birth to two daughters... but I raised two bitches!
+75242	~t~In Spanish: Opposite Souls.
+75243	~t~In Spanish: Only on Megamundo!
+75244	~t~In Spanish: The same face...
+75245	~t~In Spanish: Shut up, dummy!
+75246	~t~In Spanish: Two sisters...
+75247	~t~In Spanish: Elephant leg!
+# --- nhom 0x57e57af8435bdb34 ---
+75248	Oh, hi...
+75249	Sorry, we don't have any cash!
+75250	Ah, that's cool, you can just BuckMe.
+75251	Hmm... okay!
+75252	Pizza delivery.
+75253	Whoa! I didn't say su-
+75254	BuckMe. Make the payment process a quickie.
+# --- nhom 0x0b51138f8b2e88d7 ---
+75255	In Spanish: Why... why?
+75256	In Spanish: Agh, motherfucker...
+75257	In Spanish: This is gonna hurt, girl!
+75258	There's a real American...
+75259	In Spanish: Just kill her!
+75260	In Spanish: Ah stop it!
+75261	What now, eh?
+75262	In Spanish: Hey stop, shit!
+75263	In Spanish: Shit, what was that?
+75264	In Spanish: Fuck all this...
+75265	In Spanish: Fucking disappeared!
+75266	In Spanish: Fuck 'em up!
+75267	You kill me you die...
+75268	In Spanish: So, you were saying?
+75269	In Spanish: Fucking bullet's in there!
+75270	In Spanish: You gonna lose your money, bro!
+75271	In Spanish: Get behind here now!
+75272	In Spanish: Surround them and wait.
+75273	In Spanish: Ah fuck! Call it.
+75274	In Spanish: Fucker!
+75275	In Spanish: I need help over here!
+75276	In Spanish: Come on, fucker!
+75277	In Spanish: Yo, cut them off!
+75278	In Spanish: Hey! Seal it up!
+75279	Kill me, and you're dead...
+75280	We find you! We find your mother! Your friends!
+75281	In Spanish: Now you die!
+75282	In Spanish: Okay! Now we're starting!
+75283	In Spanish: Fucking stupid country...
+75284	If I live... You live...
+75285	In Spanish: Oh... fuck!
+75286	In Spanish: You asked for this...
+75287	In Spanish: Fucking pussy!
+75288	In Spanish: Found the asshole!
+75289	You gonna stay there forever? Huh?
+75290	In Spanish: Can't hide forever...
+75291	In Spanish: You check the back yet?
+75292	In Spanish: You asked for this, lady!
+75293	In Spanish: Don't come closer...
+75294	Ay, you! Get down!
+75295	In Spanish: Shut that fucker's mouth.
+75296	In Spanish: No more talking.
+75297	In Spanish: Fucking idiot!
+75298	In Spanish: This girl is insane...
+75299	In Spanish: You're fucking dead, woman!
+75300	Come out... we'll be quick!
+75301	In Spanish: Fucking fools...
+75302	In Spanish: Try and tell me those birds don't love it. It's in their nature to pull each other apart.
+75303	In Spanish: Get this idiot!
+75304	In Spanish: Agh, motherfucker.
+75305	Let's die then!
+75306	In Spanish: Watch me kill this fucker.
+75307	In Spanish: Close in!
+75308	In Spanish: Ah fuck! I'm cornered.
+75309	In Spanish: What the fuck...
+75310	In Spanish: Go there... go there!
+75311	Okay! We doing this?
+75312	Nowhere to go!
+75313	~sl:0:3.78~In Spanish: Dudes, you can't leave without checking Jack of Hearts.~sl:0.04:3.15~It's dope, those bitches earn their money,~sl:0~they don't even need to speak Spanish...
+75314	In Spanish: Get me the doctor! Hurry!
+75315	In Spanish: Shut up...
+75317	In Spanish: Cover Thiago!
+75318	In Spanish: Oh shit, what's happening?
+75319	Heh.
+75320	In Spanish: Yo! Get back!
+75321	In Spanish: Huh... where am I?
+75322	This country's stupid...
+75323	In Spanish: Run them down!
+75324	In Spanish: Ah fuck! Find them!
+75325	You gonna beg?
+75326	In Spanish: What's going on?
+75327	In Spanish: Pathetic!
+75328	Go fuck your mother!
+75329	In Spanish: They got Luis!
+75331	In Spanish: Fucking piece of shit...
+75332	In Spanish: I can't reach 'em! Shit!
+75333	In Spanish: Crackhead...
+75334	In Spanish: Kill that fucker!
+75335	In Spanish: These assholes, man...
+75336	In Spanish: Oh fuck...
+75337	In Spanish: Open your eyes!
+75339	In Spanish: Find her!
+75340	In Spanish: Who's there?
+75341	In Spanish: You fucking serious?
+75342	In Spanish: More! More!
+75343	In Spanish: Get the fuck off me!
+75344	In Spanish: They have it!
+75345	In Spanish: Ah shit!
+75346	In Spanish: Fuck yes! Make me some money!
+75347	In Spanish: Dumbass bitch.
+75348	In Spanish: Bro, you know everybody...
+75349	In Spanish: You'll regret that!
+75350	In Spanish: Oh shit.
+75351	Too late...
+75352	You're fucked now, asshole.
+# --- nhom 0x2beb9f3dbafa9ea0 ---
+75353	Oh yeah, that's right.
+75354	~sl:1.24:0.89~Come on...
+75355	What are you doing, man? C'mon.
+75356	Why? You don't want me to hang out?
+75357	We were security guards. Only paid better. In places that don't speak English.
+75358	Cal. Let's just leave it, 'kay?
+75359	Aww, c'mon dude! I lost my virginity in that truck!
+75360	We heading out or what?
+75361	Well, probably not a good idea.
+75362	I still got a garage out that way, too, behind the aircon place on Palmetto.
+75363	I been divorced enough times to have storage in just about every facility in Mariana County.
+75364	Alright, let's find something else, I guess.
+75365	Here you go. This should go right in between Pester and Peekhole.
+75366	~sl:0:3.29~No. God, no. I'm not taking any chances here.~sl:0.38:1.59~Get that thing cleaned up.~sl:0.26:2.94~Pay and spray, Peyton's Scrapyard in Hamlet.~sl:0.45~They're reliable, discreet.
+75367	Little dick, lotta nugs, you got me?~n~~m~Yeah, someone just like you.
+75368	Fine? Wait, you'll do it? You are beautiful, dude. I could kiss you.~tone~ [laughs]~tone~
+75369	That sounds sweet. Why'd you quit?
+75370	so the car is a red Imponte Phoenix.  High school weed dealer energy.
+75371	Please don't. Brian wants this weed, I'll get him the weed. That's why he pays me.
+75372	~sl:0:1.54~Whoa, whoa, wait a minute, man.~sl:0:2.33~We haven't talked about this nearly enough.~sl:0.3~Can you finally tell me, you were in Merryweather, weren't you?
+75373	Not what I meant.
+75374	Yep. Smell that.
+75375	~sl:0:3.74~Whoa. You are all about that money, bro.~sl:0.24~Guess it figures, with you being like a literal fucking mercenary and all.
+75376	Thought I smelt something.
+75377	Yeah, me too. It sucks that we're not famous.
+75378	Were you like, Spec Ops for a billionaire? Don Percival is a shady fuckin' dude.
+75379	Goddamn it, man! I had that truck forever!
+75380	Yeah, probably not a good idea to use our vehicles for this.
+75381	Let's go, dude.
+75382	Okay, fine. Guess my truck isn't good enough.
+75383	~sl:0:2.45~It wasn't sweet. I quit because I didn't give a shit.~sl:0.43~I wanted my life to, you know, mean something.
+75384	Your mom. Seriously, man, it's a problem.
+75385	Whoa, whoa, whoa, shit. We're almost there.
+75386	and there's another group for the people who didn't get into that.
+75387	Cal, really? How much weed is in there?
+75388	I'll tell Brian when we've got it.
+75389	Oh, thanks, man.
+75390	~sl:0:0.64~I wasn't.~sl:0.8:1.3~Okay, fine.~sl:0.48~There was a group for everyone comin' out the army that didn't get into Merryweather,
+75391	Yeah, I should probably buy some new clothes with this.
+75392	What's biting?
+75393	Like, twenty pounds or something. The cops found it already, we would'a heard.
+75394	I'm thinking you could just, I dunno, jump the fence and drive that thing out of there?
+75395	~sl:0:3.38~No! God, no. I'm not taking any chances here.~sl:0.42:1.37~Get that thing cleaned up.~sl:0.44:2.91~Pay and Spray, Peyton's Scrapyard in Hamlet.~sl:0.54~They're reliable, discreet...
+75396	~sl:0:5.17~Bro, this is a circle of trust, okay? NDAs, they don't count here.~sl:0.22~Be honest, you were contracting for Merryweather and the IAA.
+75397	~sl:0:3.04~You gotta drive, bro. My heart is still going like... ~tone~ [rapid babbling] ~tone~~sl:2.11~Man, I gotta get in better shape.
+75398	Whoa, what'd I do?
+75399	I'mma do my thing. You find something... less dangerous to do.~n~~m~Alright, okay,
+75400	~sl:0:2.04~I been divorced enough times to have storage~sl:0~in just about every facility in Mariana County.
+75401	Okay, man. Yeah, fine.
+75402	Hey, Cal!
+75403	I wasn't in Merryweather.
+75404	Would you stop fuckin' around? Let's do this.
+75405	You drive, bro. I don't wanna, cause like.. whatever.
+75406	Bro, I'm not driving. I'm beat. I been fishing all day.
+75407	Don't do that! You went stealth mode on me, bro. I'm still jumpy.
+75408	Now you'll be able to see when and where the cops are being dispatched.
+75409	Yeah, right, I knew there was something. Let's take my truck.
+75410	~sl:0:3.36~Dude, shit. I'm seein' like, a rag-tag bunch of misfits~sl:0.02~taking the missions on no one else will do.
+75411	You are welcome.
+75412	Hey man, who the fuck taught you how to drive? Like, seriously.
+75413	~sl:0:2.04~Hey, so I picked up that car for Cal.~sl:0.45:2.49~Long story short, I think the cops're looking for it.~sl:0.48~You still want me to bring it to ya?
+75414	Brian said something about picking up a payment?
+75415	Whoa, whoa, whoa. Shit, we're almost there.
+75416	~sl:0:2.1~Hey, so I picked up that car for Cal.~sl:0.46:2.46~Long story short, I think the cops're looking for it.~sl:0.52~You still want me to bring it to you?
+75417	Hamlet, Lucia's incarcerated over there.
+75418	Hey, lemme put this thing on your phone, it'll help with the cops.
+75419	Gotta be another way in.
+75420	~sl:1.2~How's it goin', Jason?

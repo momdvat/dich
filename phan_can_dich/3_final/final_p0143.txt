@@ -1,0 +1,355 @@
+# GTA6 VIET HOA | phan final_p0143 | 350 dong | id 251493-251842
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0143_ban_dich.tsv
+# --- nhom 0x4dccefdad85a178e ---
+251493	~sl:0:1.06~You don't wanna kill me!~sl:0.05:3.51~I got a bunch of cousins gettin' outta jail soon. They'll hunt you down.~sl:0.05:1.31~They've done it before!~sl:0.05:1.51~That's why they're in jail!~sl:0.2~Be smart, okay?
+251494	Ooh, look at you, you're rich, huh?
+251495	Weird-ass fuckin' shithead!
+251496	Jesus fuck, are you good?
+251497	Oh. You just came in to look at my pretty face, huh?
+251498	Yeah, just take it all, we don't give a shit...
+251499	Police? Someone's tryin' to rob my store, I need some help!
+251500	Stupid asshole!
+251501	Oh shit, one sec...
+251502	You all good? Don't be doin' anything freaky over there. That's what bathrooms are for.
+# --- nhom 0x3844401a051ee37d ---
+251503	Jesus, suspect physically aggressive!
+251504	Suspect shot! I got 'em!
+251505	Dispatch, I got some erratic behavior here, could be our perp...
+251506	Hey, who's gonna cover me?
+251507	Really bad move!
+251508	I got the cuffs ready.
+251509	What are you doing over there? Vacate the area, immediately!
+251510	Wait, wait, wait! Dispatch, I really think that's our perp.
+251511	Have a nice ride.
+251512	You think they are a crack baby, or have a crack baby?
+251513	So, I heard it took you three tries to pass your psych eval and I just want to say, don't beat yourself up; I think the VCPD could use more cray-cray.
+251514	I'm pinned! I'm stuck here!
+251515	We just want to chat! We're trying to help you here!
+251516	Okay now do yourself a favor and move along.
+251517	Dispatch, unit pinned down!
+251518	Agitator...
+251519	That mask really makes you look like a criminal to me.
+251520	I respect your right to carry that, as long as I don't feel threatened...
+251521	Drop that body! Do it!
+251522	Suspect got hit!
+251523	Just comply, okay? Come out. Slowly.
+251524	Wait... What is it?
+251525	I'm doing good, to the disappointment of the criminals.
+251526	Oh god, I should've never been a fucking cop!
+251527	I see them! I see them!
+251528	Who sees him?
+251529	I'm on call.
+251530	Hey, who wants to do after-work drinks? Something about defending this nation from foreign criminals and their deep state handlers makes me crave a margarita.
+251531	My goddamn arm!
+251532	Okay, submit or get fucking shot! What's it gonna be?
+251533	Police! Gun down!
+251534	Did you see the free VCPD-branded tampons they put in our locker room? So offensive! I'm no welfare queen, and neither is my cervix.
+251535	Keep pushing...
+251536	Think someone sent them...
+251537	Go on, give me a reason to cuff you!
+251538	Looking for our perp!
+251539	Cease and desist. You will not make me lose my cool.
+251540	You need to comply right now! Last chance!
+251541	Hey, back up.
+251542	Eyes on suspect! Request immediate backup!
+251543	Oh no no no, you could be a danger to decent people. I need to keep you in line.
+251544	Always some BS in this part of town.
+251545	Officer down! Shit! Officer down! They're dead!
+251546	Everyone get a grip!
+251547	Shut your mouth, okay?
+251548	Dispatch, I'm taking fire! Where the fuck are they!
+251549	The country's been infiltrated...
+251550	Alright. Let's talk it over in the cruiser. Nice and easy.
+251551	Is it stun gun time yet?
+251552	Don't get cute with us, okay?
+251553	This is what people like you get.
+251554	I'm this close to cuffing you.
+251555	Move your vehicle! Now!
+251556	Pull over! You're impeding people's vehicular freedoms!
+251557	I don't think... I don't think so. Fuck.
+251558	Agh! Excuse you?
+251559	Don't let them out!
+251560	Do you have eyes?
+251561	Put that body on the ground!
+251562	Stay down! Stay down!
+251563	Believe me, outside of work I'm MyWay pilled too. We yield for no one!
+251564	414, shots fired!
+251565	Vehicle confirmed, moving in. Do we have backup in the area?
+251566	Move along or get booked. Your choice.
+251567	Dispatch, subject is running.
+251568	Shit, dispatch, lost visual. Sweeping the area now.
+251569	Stop. Right now!
+251570	Hey! Can't do that to an officer!
+251571	Kinda suspicious...
+251572	Pisses me off...
+251573	Silence sounds pretty guilty to me.
+251574	Look, I support MyWays, but this is too far. Come on. I gotta arrest you.
+251575	Knife down! Down!
+251576	Okay. We're gonna go have a chat. Why don't you take it easy.
+251577	Find cover! You hear me?
+251578	Can you raise one leg for me, keeping both arms to your side. I'll tell you when to stop.
+251579	Oww, this really hurts!
+251580	Cancel that, dispatch, not our guy.
+251581	Shit, how'd they get that stun gun?
+251582	Okay, good! Don't move!
+251583	Lost sight of him!
+251584	Pull! Over! Now!
+251585	I got a ticket with your name on it!
+251586	Copy, I copy!
+251587	Clear the area, let's go! That means you!
+251588	You got it, dispatch.
+251589	Lost them, dispatch. Gonna search now.
+251590	Careful with her... she's twitchy.
+251591	I'm going for their tires!
+251592	God... What were you talking at me about?
+251593	This bullshit is so boring, I need to take my influencing career full time.
+251594	You're done. You're done, okay?
+251595	Stay sharp!
+251596	You're the boss. Got it.
+251597	Oh, you're one of them. Good to know.
+251598	They didn't just disappear! C'mon!
+251599	You better keep those hands up!
+251600	Hold on- Something's up...
+251601	Obstruction! Move!
+251602	Paws where I can see them!
+251603	Police! Don't bother pretending to be innocent!
+251604	Yeah! Comply!
+251605	Hey, hey, hey, hey, no!
+251606	Good fucking luck, shit's gross.
+251607	Swallow a bullet!
+251608	Ack!
+251609	Drop it! I am authorized to shoot!
+251610	VCPD! Stop right there!
+251611	Officer hit! We need medical here!
+251612	The criminal apocalypse is right around the corner, you and me can only hold off the murderers, groomers, government agents, and addicts for so long, but every junky we tackle is a hit against the deep state.
+251613	Police! No sudden moves, okay?
+251614	You really can't be here.
+251615	Alright, let's see how drunk you are.
+251616	It's never just peaceful.
+251617	Yeah okay, see you at happy hour.
+251618	Okay, okay! Stop!
+251619	Oh, hey. Who you hiding from?
+251620	Approach with caution, she's armed.
+251621	Push up! C'mon!
+251622	Stop following me! You're freaking me out!
+251623	I got him! I shot him!
+251624	Y'all need to clear this area! On the double!
+251625	Oh, thanks!
+251626	Help! I don't know what to do!
+251627	I got my eyes on you, honey.
+251628	Shit I don't see her!
+251629	Suspect's looking injured! We got them!
+251630	Drop the goddamn gun!
+251631	Find cover! Now!
+251632	You watch 'em sweep this under the rug... Then ask yourself whose agenda is that....
+251633	Wait what is that?
+251634	Seriously, are you trying to get yourself arrested?
+251635	When you're rude to me, guess what? That's anti-cop.
+251636	Don't move. I'm not the bad guy.
+251637	Be advised Dispatch, might have something here.
+251638	Definitely them! Going in!
+251639	Show some respect.
+251640	Wow, embarrassing.
+251641	Shut up and get out of my face.
+251642	You really gonna give me the “right to remain silent” act right now?
+251643	Suspect confirmed! Engaging! Repeat, engaging!
+251644	We're pinned! We can't move!
+251645	Okay, let's set the box, keep 'em contained!
+251646	You ass!
+251647	Fucking now!
+251648	You need to act right!
+251649	This fucking day...
+251650	Shit, I don't think they're gonna stop!
+251651	414, EMS departing.
+251652	Turn around! Turn around, now!
+251653	Don't push it. I can get you on a list so easily.
+251654	414, need a vehicle description.
+251655	Need backup now!
+251656	Oh God... They got me... They got me...
+251657	Cancel that, dispatch, false alarm.
+251658	No one normal lives here anymore. All criminals and agitators.
+251659	Okay okay, I surrender!
+251660	#ObserveAndReport, am I right?
+251661	Hey, cut that out, now!
+251662	Move up! Now's our chance!
+251663	You got anything in here I should know about? Or do you just wanna surprise me?
+251664	Unless you were just murdered, we have bigger issues to attend to.
+251665	No! Come on!
+251666	Huh? Did you just say something that's gonna piss me off?
+251667	Ya'll need to keep this area clear.
+251668	Suspect ditched their ride!
+251669	We're going to do a walking sobriety test. Just walk in a straight line, one foot in front of the other for a couple steps, then turn around and do the same.
+251670	Driver, turn your car around!
+251671	.Back up, you're in my personal space
+251672	Okay that's good. We're done here.
+251673	Dispatch, 414, I'm out. I'm done. I'm not cut out for this one.
+251674	I really don't wanna die...
+251675	Oh! Dispatch, I see the furry!
+251676	Ack! You'll fry for this, asshole!
+251677	Keep him pinned!
+251678	Should I do a Snapmatic post? Sergeant says next time I post on the job I could be fired, but the lighting is so perfect here...
+251679	Go ahead. We'll handle any real danger.
+251680	Hey, dispatch, an agitator just stole my cruiser!
+251681	Nice, you can put your leg down.
+251682	Duck and cover!
+251683	Whoa hey, drop it! Drop your weapon!
+251684	Last chance, asshole! Drop the gun!
+251685	Dispatch, do your fucking job! I need backup!
+251686	Ahh, what?
+251687	We've got it under control now.
+251688	You think the rules don't apply to you?
+251689	Got a car load for you, dispatch.
+251690	Do not touch police property!
+251691	They shot my leg!
+251692	10-4! Good to go!
+251693	Dispatch, might have eyes on vehicle of interest. Stand by.
+251694	Hey, I need you to drop the weapon.
+251695	Stand down or get shocked!
+251696	What are you still doing here? Move along!
+251697	If you need help, dial 911.
+251698	Jesus, you again! Don't move!
+251699	You guys see anything happening here?
+251700	Comply! Fucking comply!
+251701	Go for it. You can see how I handle problems like you.
+251702	Dispatch, we need air support ASAP.
+251703	Thank you! This will all be over soon.
+251704	Good try!
+251705	Staying strong out here?
+251706	Dispatch 414... officer down!
+251707	Get this vehicle out of here!
+251708	Everyone move on back, let's go.
+251709	Hurry! Get down!
+251710	Watch it, they could be packing!
+251711	Oh fuck me! Dispatch, I got eyes on a corpse.
+251712	Kinda freakin' out here...
+251713	Blow on this for me.
+251714	Hey! No! I need that!
+251715	I'm over you. Too much effort
+251716	I should arrest you as a juvenile for that.
+251717	414, could have a visual on our perp...
+251718	Okay... this is going better than expected....
+251719	Oh no, you can't undo that. Now I need to handle you.
+251720	Stop fleeing! I will shoot!
+251721	I can't! I seriously can't!
+251722	Out! Out! Out of the vehicle!
+251723	Okay, I have real threats to deal with. Take this as a warning and go.
+251724	Stop! Come back here this instant!
+251725	Hands behind your back, you know the drill.
+251726	Keep it going, almost there.
+251727	Hey, you are not as subtle as you think. You're coming with me.
+251728	Yeah so unfortunately, I'm gonna write you a ticket. Well, unfortunate for you.
+251729	Hey, do not film police. It's harder to do our job when there's video of us doing it.
+251730	Ugh. Keep crying, junkie.
+251731	Alright, now I'm watching you. I know what you're up to.
+251732	Quick! Cover the exits!
+251733	What is wrong with you?! Show some respect!
+251734	Okay, all good. On your way.
+251735	Alright, that's enough shenanigans from you. I'm taking you in.
+251736	They're still here, right?
+251737	Surrender already... before I shoot!
+251738	No! Nope! Get out!
+251739	Run the red, white, and blue! I mean- Watch it!
+251740	Hey, guess I found you!
+251741	414, scratch that, not a match.
+251742	Oh oh! Get off me! Stop!
+251743	Hey, I just want to talk. Hands where I can see them.
+251744	Closing in, watch my six.
+251745	414, on my way
+251746	Shit, more wounded than previously thought!
+251747	Whoa back up! Take the detour!
+251748	What's your problem? You trying to get your head cracked?
+251749	I'm busy right now. Deal with it.
+251750	Hey, what's going on with your friend?
+251751	Suspect switched vehicles, be advised!
+251752	Freeze! Stay where you are!
+251753	Chill out, or do you want some new metal bracelets?
+251754	Now! Stop now!
+251755	414 requesting SWAT, stat!
+251756	Out! Don't push me.
+251757	You think you could say that while I hit you with the stun gun?
+251758	Fuck, oh fuck, such a fucking coward... stupid bitch!
+251759	Which one of you let em get away?
+251760	Don't kill me, don't kill me, don't kill me!
+251761	Back! Back! Clear the area!
+251762	Got eyes on a knife!
+251763	You hear me? Get down. Now!
+251764	Looking for our girlie now...
+251765	Get your head in the game
+251766	414, I also have a visual.
+251767	Get out of here! I will not tell you again!
+251768	Nuh-uh, blocked. I should be able to arrest people for posting that.
+251769	Bringing someone in, dispatch.
+251770	I see your furry ass!
+251771	How? Dispatch, they're gone.
+251772	Shit, help! Don't fucking hang me out to dry!
+251773	Come out here and surrender! You need to do what we say!
+251774	Help! I'm pinned!
+251775	Shit... fucking hurts getting shot...
+251776	VCPD! We're here to help! Come out slowly!
+251777	Come on. I wanna be done already.
+251778	Just die, you fucking animal!
+251779	Oh, fuck me! Suspect is fleeing!
+251780	Okay move it along, let's go!
+251781	Stop! Stop already!
+251782	Ugh! I'm too cute for this fucking job!
+251783	Do you want to get shocked?
+251784	You're done! Done!
+251785	My car! You can't assault a police vehicle like that!
+251786	Been there! Make sure they pound a ton of Raptorade!
+251787	Remember, we have eyes everywhere!
+251788	You need to come out, furball!
+251789	We got company!
+251790	Drop the gun! Now!
+251791	Do we know them?
+251792	What's going on? This is pissing me off!
+251793	Probably wanted your number. Everyone loves a uniform. Except for criminals and idiots.
+251794	We're closing in.
+251795	Uh-huh... uh-huh...
+251796	This one is like an actual threat, huh?
+251797	Wow, good job. Have fun walking home.
+251798	Turn around. Turn the fuck around! Now!
+251799	Down! Get down from there!
+251800	414, I'm pinned! Please advise!
+251801	I have a bad fucking feeling about this
+251802	Okay, thanks. You should move along. We need to protect people out here.
+251803	I see you agitators!
+251804	Shouldn't the surveillance state be able to handle this? What's the face tracking software even doing?
+251805	Head on a swivel!
+251806	Nada, dispatch.
+251807	Move again and I will take it as a direct threat against an officer of the law!
+251808	Fire leaving scene, be advised dispatch
+251809	Get 'em under control!
+251810	Please! Let me live! I protect people!
+251811	Think we could talk real quick? I need to know what's been going on here.
+251812	You can't kill us! You can't!
+251813	Whoa, excuse you.
+251814	Uh... no!
+251815	414, I think I'm looking at a furry right now.
+251816	You're good. Off you go.
+251817	Comply! Right now!
+251818	I'm trapped! They've got me pinned! Help!
+251819	This one's just a regular criminal, right? Probably no deep state connection?
+251820	Suspect confirmed. Coming in with bracelets.
+251821	Not fair!
+251822	We should circle the block, I wanna record a video for Snapmatic looking serious with the hashtag “#peoplehunter”.
+251823	That's close enough to assault on a police officer for me. You're coming for a ride.
+251824	Hey, police! I think I know what you just did!
+251825	Come out into the open and this will all be over quickly!
+251826	She's got nowhere to run!
+251827	Turn around! Now!
+251828	Looks like he's hiding...
+251829	So uh, you think the sergeant is deep state, right guys? We all see that? He's always on the phone, probably reporting to his handlers.
+251830	You back to piss me off more?
+251831	Hey, hey, hey, stop right there!
+251832	Those are our perps. Moving in!
+251833	Hey, ma'am. You see anything weird just go down?
+251834	Sorry, I gotta take this...
+251835	No sudden moves!
+251836	Direct hit! I got her!
+251837	Help! Please help me!
+251838	Get off me now!
+251839	Remove yourself from the area. Don't drag your feet.
+251840	Move now, or face the consequences!
+251841	Hands up! Up!
+251842	Okay, back to work!

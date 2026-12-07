@@ -1,0 +1,358 @@
+# GTA6 VIET HOA | phan final_p0054 | 350 dong | id 221601-221951
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 350 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: final_p0054_ban_dich.tsv
+# --- nhom 0x7d2dbe3c4aa535f7 ---
+221601	In Filipino: Shit! I lost them!
+221602	Stop! Don't move!
+221603	You all need to go right now.
+221604	In Filipino: Here you go!
+221605	I will fuck you up! Yeah?
+# --- nhom 0xe6e60f9634608920 ---
+221606	Go to the ~o~fracking site~s~
+221607	Wait for the workers to leave
+221608	Lift
+221609	Return to ~o~Tyler~s~
+221610	Set off the ~o~alarm~s~
+221611	The truck was wrecked.
+221612	Stay with the ~o~Christmas tree~s~
+221613	Find an alarm in the ~o~area~s~
+221614	Turn
+221615	Retract Drill
+221616	Go to ~o~Steve~s~
+221617	Deal with the ~o~guard~s~
+221618	Escape the ~o~fracking site~s~
+221619	Steve died.
+221620	Go to ~o~Tyler~s~
+221621	Get in the ~o~truck~s~
+221622	Dodos Rising will not work with you again if you abandon the job.
+221623	Tyler died.
+221624	Your cover was blown.
+221625	Find and turn the ~o~valve~s~
+221626	Climb the tower and retract the ~o~drill~s~
+221627	Wait for Tyler and Steve
+221628	Enter the ~o~fracking site~s~
+221629	Valve
+221630	Alarm
+221631	Talk to the ~o~guard~s~
+221632	You abandoned Tyler.
+221633	~b~Focus ~INPUT_SPECIAL_ABILITY~~b~ to find the alarms.
+221634	Follow ~o~Tyler~s~
+# --- nhom 0x05f38c4308ce4585 ---
+221635	Fuck is them?
+221636	Take a walk, pussy!
+221637	Ay, take your geeking ass on somewhere
+221638	Oh nah, you fucking with the wrong one!
+221639	What's good, sweetheart.
+221640	Yo, who this?
+221641	Fam, what you doin'?
+221642	Hey, what you doing! Stop!
+221643	Get the fuck out my face, bro.
+221644	Ayo, somebody better grab this motherfucker before I mop the floor with 'em.
+221645	Yeah, dummy.
+221646	Shut yo' bitch ass up before you get this smoke too.
+221647	Bruh, I was 'bout to go off, what up, gang?
+221648	You a wild one.
+221649	You trolling, fool?
+221650	Shut ya space boot head ass up!
+221651	Whoa... the fuck was that?
+221652	I'm good, homie.
+221653	Fuck outta my face.
+221654	Better leave them the fuck alone!
+221655	You not hearing me yo.
+221656	Bruh, you don't see me talking?
+221657	Yo chill!
+221658	C'mon I ain't got time for this!
+221659	Same shit, foe.
+221660	What up, sweet cheeks...
+221661	You fucking done for this!
+221662	Fuck outta my face!
+221663	You quiet now huh?
+221664	She need a little act right.
+221665	Hell is your problem kid?
+221666	You finna throw hands or you woofin'?
+221667	You see them?
+221668	Fuck off, jit...
+221669	Better step the fuck off.
+221670	Shit let's turn up then!
+221671	You good? What you doing over here?
+221672	Later, foe.
+221673	You okay, you a comedian. Take your funny ass on before shit get real.
+221674	Bruh, you don't want none of this, on God.
+221675	Damn, what the fuck you doing?
+221676	Fuck out my face.
+221677	I hope you fall and crack your damn head open.
+221678	What you finna do with that?
+221679	What you say? I got time today!
+221680	Chill, jit, you on one right now.
+221681	Grown men talking slim, keep the fuck quiet.
+221682	What you gonna do with me?
+221683	Get, jit.
+221684	Damn, woe, you a'ight?
+221685	You following me?
+221686	Oh you think it's a game.
+221687	Yeah okay, you only saying that 'cause the police around the corner.
+221688	Real mature, bruh.
+221689	Man, move around.
+221690	Nah... you a bum.
+221691	Peace, woe.
+221692	Fuck is your problem? Get to movin'.
+221693	You gonna be a problem?
+221694	You weak as hell for that!
+221695	You a bitch.
+221696	Oh now you don't wanna talk?
+221697	A'ight, bruh, I'mma let you walk away before I do something bad to you...
+221698	I don't know, bruh.
+221699	Fuck you almost hit me!
+221700	Lucky I don't fuck you up.
+221701	You ain't see us just talking?
+221702	A'ight, I'm tryin' to tell you something good for your health...
+221703	Oh what's poppin'?
+221704	You wanna make this a problem? Let me know somethin'...
+221705	They gone.
+221706	Nigga's lame, bruh, for real.
+221707	Ya boy just rolling on through, not givin' a fuck...
+221708	Damn yo, fuck is your problem?
+221709	I ain't stunting 'bout you, gang.
+221710	What you doing that to her for? Leave her alone!
+221711	He don't hear us for real.
+221712	Fuck you! Suck my dick!
+221713	Nah I'm straight.
+221714	Shit... you wanna throw hands? That what this is?
+221715	What the fuck you doing here?
+221716	You fucked up now, bitch! Get out!
+221717	You mind giving me some fucking space? Damn.
+221718	Better get 'em straight before I do.
+221719	Can you move please?
+221720	Hell yeah, what you thought it was?
+221721	Better go play with something safe, I'm telling you.
+221722	I don't give no fucks 'bout no apology, just take your mumbling ass on down the road...
+221723	I don't know where y'all tryin' to go but y'all in the wrong spot.
+221724	Move before I run you over!
+221725	Go ahead and walk away slim, I ain't tryin' to fuck you up...
+221726	That piece don't scare me, you know who the fuck I am?
+221727	Tell 'em something.
+221728	You wanna disrespect me? Do that shit in my face.
+221729	Don't get lost out here...
+221730	Leave me alone, bruh.
+221731	Go play with something safe, don't play with me.
+221732	Whatever, slim.
+221733	You listening real hard over there.
+221734	Man, watch out, I ain't stunting 'bout you.
+221735	We got a problem here?
+221736	Leave him alone! Come on now
+221737	You scared ain't you?
+221738	You pump faking or what?
+221739	I'm not 'bout to waste my time with you but you need to get the fuck outta here.
+221740	Yeah okay, bruh.
+221741	Yo, you fucking with us?
+221742	Fuck you doing over here?
+221743	The fuck that for?
+221744	Fucking dickhead.
+221745	Yerp!
+221746	Yeah, man...
+221747	Oh nah, bruh trippin'.
+221748	If I see you again it's on!
+221749	What the fuck? My ride!
+221750	Let's dip yo.
+221751	Oh you ain't learn the first time huh?
+221752	Bruh, I'm done with you.
+221753	What's up, big fella.
+221754	Go ahead and swing that motherfucker, watch what happen.
+221755	Shit square up if you gonna...
+221756	Yeah, okay, I ain't doing this with you.
+221757	All that woofing for nothing huh?
+221758	I'mma let you make it, gang... Maybe see you around though...
+221759	Hol' up let me show you something.
+221760	Watch out! Stop!
+221761	Who the fuck is foo?
+221762	Step over here and let's have a little talk.
+221763	Yo, keep it movin'.
+221764	Y'all just got off the short bus or something?
+221765	You might wanna get from round here, homie.
+221766	Fuck all that, let's get busy.
+221767	You need to step off, shawty.
+221768	Shit we could do this anyway.
+221769	Fuck out my face bruh, for real.
+221770	Get the fuck off my dick.
+221771	I really end shit, don't fuck with me!
+221772	Shawty must've lost her damn mind.
+221773	You lucky I ain't hurt ya bitch ass!
+221774	Damn, fool, watch out.
+221775	Don't get fucked up tryin' to be funny and shit.
+221776	You scared now huh?
+221777	You tryin' to throw hands or what...
+# --- nhom 0x3071416d5458349d ---
+221779	Supplies
+221780	Buy ~o~supplies~s~
+221781	Take the supplies back to the ~o~motel~s~
+221782	Retrieve the ~o~supplies~s~
+221783	Put the supplies in the ~o~kitchen~s~
+221784	Return to the ~o~store~s~
+221785	Your grocery bag was lost. Head back to the store to pick up a replacement bag.
+221786	Get the supplies from your ~o~vehicle~s~
+# --- nhom 0x68d1a777c41f64a3 ---
+221787	Stay calm. Show me your hands. Comply with my instruction!
+221788	Shit, perp attacked the K9! Open fire!
+221789	Dispatch, PIT didn't work. Suspect still on the move.
+221790	We need to find these two, come on!
+221791	Quiet! I hear something!
+221792	If we have to flush you out there is a high chance of lethal force! Come out now!
+221793	Stop or we will use force to stop you!
+221794	What did I tell you? You're not going to enjoy this.
+221795	Definitely him! Moving in!
+221796	Do you see them?
+221797	Everyone get back! It is not safe!
+221798	Furry! Show yourself immediately! Your existence is extremely illegal!
+221799	Show me your paws!
+221800	Just reminding everyone we have Salvadoran Spanish 101 in the precinct briefing room Wednesday morning.
+221801	Stop running now!
+221802	Hey, sir, you need to tell me what happened here.
+221803	Guys, need some backup!
+221804	This is better than that M7 crime scene yesterday. I kept accidentally stepping on cut off fingers.
+221805	Uh-huh. Just watch yourself.
+221806	Suspect is taking a motorcycle!
+221807	I'll let you off with a verbal warning this time.
+221808	Watch for furtive movement!
+221809	Shock them!
+221810	We gonna have a better interaction this time?
+221811	Dispatch, I am observing a suspicious vehicle following us...
+221812	Ma'am, you know anything about all this? You have to tell me.
+221813	Hands out, stay where you are. You need to comply.
+221814	No! Fuck you! No!
+221815	Do not tell me we just lost them!
+221816	Did that seem like suspicious behavior to you?
+221817	Ma'am, you cannot be at this location. Leave now.
+221818	Over there! Over there!
+221819	Remember, approaching an M7 controlled area without backup is legally considered suicide and may have an effect on your life insurance payouts.
+221820	Jesus. Dispatch, I'm observing a major car accident here. It's... Damn... It's bad...
+221821	Hands. Do not resist!
+221822	Hey! You need to get out of there!
+221823	332, I am observing the scene is cold. Going to wrap up here.
+221824	332, no longer observing either of them. Moving to search.
+221825	Oh Jesus... What the fuck did you do, you sick fuck?
+221826	You need to step aside.
+221827	That's a match! Initiating arrest!
+221828	332, several wounded on the scene.
+221829	What the fuck? Big fucking mistake!
+221830	Closer! Move in!
+221831	Hey, hey! Back up and move in the other direction!
+221832	Hey you! Can't be there! Leave now!
+221833	Dispatch, situation on the scene is resolved. We have more important business to take care of.
+221834	I swear to God I will shoot you if you don't stop!
+221835	Do not resist. I am going to put you in the car for a conversation.
+221836	Shit, I lost visual!
+221837	332, I need backup!
+221838	Might need to end my involvement here soon. I, uh, have to go pick up some Valentin's for my uncle. If I don't, he starts waving his gun at the neighbors.
+221839	Shit... hey!
+221840	332 en route. It's possibly one of my cousins, will report back.
+221841	We got shots fired! Shots fired!
+221842	Alright, I told you already! Now it's failure to comply! Show me your hands.
+221843	Dispatch, where the fuck is backup?
+221844	Okay. I recommend you go fuck yourself.
+221845	Sir, I am instructing you to leave the area. Move it.
+221846	Searching for suspect now!
+221847	Another! Do it again!
+221848	They're armed!
+221849	Hey, let's stay civil here...
+221850	Stop acting belligerent right now.
+221851	Come out now! The K9 unit is ready!
+221852	Shit! Suspect is fleeing on foot!
+221853	Shit! 332, suspect on attack at my location!
+221854	They're not... Shit, they're not gonna stop!
+221855	Attempting to PIT our suspect. Get clear!
+221856	Stop the vehicle right now!
+221857	332, pawn shop is reporting a robbery... multiple robberies. Apparently two today already...
+221858	Gun! Suspect has a gun!
+221859	Alright, that's enough! Show me your hands now!
+221860	Hands up! Right now! This is done!
+221861	Police! Do not run!
+221862	Where is she?
+221863	Listen to us before you get yourself in trouble.
+221864	Nah, nah, take that shit outside.
+221865	Hey you, gotta move! That means now!
+221866	Should just take them in right now...
+221867	Hey! You need to go! Leave!
+221868	Dispatch! Taking fire from an unknown location!
+221869	332 en route. Just another day in Hamlet.
+221870	Hey, stop being belligerent and leave now!
+221871	332, arrival.
+221872	Hey! No running! What's wrong with you?
+221873	Dispatch, I have a disorderly individual here. Might be one of our guys...
+221874	They're moving that way!
+221875	Dispatch, I don't have eyes on any of them! Searching now!
+221876	In there! I saw them!
+221877	Dispatch, I'm observing some criminal mischief here. They're graffitiing a pretty veiny one... Kind of artistic... Gonna let them finish then take them in...
+221878	Oh shit! Here!
+221879	Now! Drop it!
+221880	332, we lost them again. I am losing patience here.
+221881	You're done now!
+221882	Do it! Put it down!
+221883	Yeah, I'm not dealing with that...
+221884	Keep her pinned!
+221885	Dispatch! The vehicle is immobilized! It's fucked!
+221886	332, tracking what I believe to be a stolen vehicle towards Peyton's... Suspect is intoxicated or just a very bad driver...
+221887	Turn around!
+221888	He's pinned down!
+221889	Pull the vehicle over!
+221890	Hey, stop that now!
+221891	Hey, you know anything about what happened here? Answer honestly.
+221892	Hey! You cannot be here! Leave now!
+221893	Make him comply!
+221894	This is a police order to exit now with your hands up and empty!
+221895	332, initiating search for the female suspect!
+221896	Fuck! They're through the doors!
+221897	I'm trying to do my job, so you need to listen.
+221898	You need to move! Comply with my instructions!
+221899	332, released K9 unit.
+221900	I don't think that's funny.
+221901	Gun! Watch the gun!
+221902	Yeah? All good?
+221903	Put that gun away. That's improper exhibition of a firearm.
+221904	That is a police order, you need to comply!
+221905	Confirmed, those are the suspects. Moving to arrest.
+221906	Your faculties are clearly impaired, you need to come with me.
+221907	You need to come with me. Just comply with my instructions.
+221908	Stop now! Right now!
+221909	Police! Do not move! You are now a suspect!
+221910	Drop it immediately!
+221911	Dispatch, furry vehicle confirmed! Possibly extremely dangerous! Send backup! We need to act right now!
+221912	Move your vehicle! Move!
+221913	Last chance! Stop now!
+221914	Dispatch, 332 on the scene.
+221915	Dispatch, send backup!
+221916	Shit... Dispatch, I am observing a corpse here.
+221917	Slow the vehicle! Slow down! Stop!
+221918	I-I can't... Shit!
+221919	Come out right now or we are coming after you!
+221920	Weapon down! Right now! Now!
+221921	I told you to stop! Comply!
+221922	Someone saw which way they went! Right?
+221923	Dispatch, a clerk is reporting someone shoplifting at Righto. He's only taking Ez Nutz... Clerk says he called himself “the squirrel.” Gonna do a search for that alias.
+221924	Lotta places to hide around here. Realtors buy places and keep 'em vacant. They must love vagrants and fleeing suspects.
+221925	Moving! Go! Go! Go!
+221926	Dispatch, I think I've ID'd one of the cars missing from the impound. Driver looks inebriated and unconscious. Damn it, it's Sergeant Jackson. I'll wake him up...
+221927	Hey! Stop! Stop running!
+221928	Fuck... Dispatch, Officer KIA here!
+221929	Hey, get it together or you need to go.
+221930	Watch for flash!
+221931	Stop running or I'll use lethal force!
+221932	I surrender! Don't fucking shoot!
+221933	Police! Put your hands up and show yourself!
+221934	Anyone got eyes on them? Anyone?
+221935	Dispatch! Furry confirmed! Need some backup on my location immediately!
+221936	I have given you clear instruction! Clear the area! Comply!
+221937	One sec... I'm engaged with my duties here. What?
+221938	Dispatch, K9 unit on scene.
+221939	They may have split up...
+221940	Police! Gun down now!
+221941	Flanking now!
+221942	Yes? What do you need?
+221943	Dispatch, I have lost visual. Initiating search now.
+221944	The fuck? That's attempted murder!
+221945	332, observing a collision here. Damage is minimal.
+221946	Get outta here, now!
+221947	Dispatch, we need air support here immediately!
+221948	This is over! Nowhere to go! Give it up!
+221949	Move! Comply! Now!
+221950	Come out slowly and you will be treated fairly!
+221951	Focus! They have to be close!

@@ -1,0 +1,334 @@
+# GTA6 VIET HOA | phan story_p0369 | 326 dong | id 119372-119698
+# Dich theo skill 'dich-gta6-viet-hoa'. Tra ve DUNG 326 dong dang: id<TAB>ban dich tieng Viet.
+# Giu nguyen moi ma ~...~, %s, %d, \n. Khong giai thich, khong bo dong. Luu thanh: story_p0369_ban_dich.tsv
+# --- nhom 0x12526bb0c9df0588 ---
+119372	You still following me?
+119373	So? What's it gonna be?
+119374	Yeah, I'm done with this.
+119375	Ay, let's go. Now.
+119376	I'm going... I'm going.
+119377	Hey, this the police? Yeah, you better come down here...
+119378	Stop! Get off!
+119379	Hey, what? Say that again, I dare you.
+119380	Hey! Don't do this...
+119381	Hey! Move!
+119382	What the? Fuck!
+119383	Hey! What do you think you're doing here?
+119384	Whoa, 'ey... We good... we good.
+119385	Enough of this. I'm outta here.
+119386	People are crazy, man...
+119387	Hey, watch out, bruh.
+119388	Pissing me off...
+119389	Fuck you. I don't give a shit.
+119390	Nah, you're dealing with me now!
+119391	C'mon y'all, we should bounce...
+119392	Cut that out!
+119393	Enough, okay?
+119394	Seriously, get off me!
+119395	Do I need to use this?
+119396	Damn, always something...
+119397	Yeah, you're not even worth it.
+119398	Eh, this is bullshit. I'm out.
+119399	You aren't even worth it!
+119400	Fuck. What you gonna do then?
+# --- nhom 0x683db0444cd4cdb7 ---
+119402	I am horny...
+# --- nhom 0x003ab1b4158c824d ---
+119403	♪ It's time to move to the beat of the swamp, ♪
+119404	♪ Yeah, Marshland Animal Park, ♪
+119405	♪ We got gators, rawr! ♪
+119406	♪ And snakes, hiss! ♪
+119407	♪ To hug your friends! ♪~n~~m~♪ Safely! ♪
+119408	♪ And don't forget... ♪~n~~m~♪ Nope! ♪
+119409	♪ Come to the party at the Marshland Zoo, ♪
+119410	♪ If you wanna be hip and totally cool, ♪
+119411	♪ And other... Miscellaneous. ♪
+119412	♪ At Marshland! Bringin' the wild to life! ♪
+119413	♪ It's safe and fun and totally wild, ♪
+119414	♪ I said clap your hands! ♪~n~~m~♪ Clap 'em! ♪
+119415	♪ Now come on, kids... ♪~n~~m~♪ Let's go! ♪
+119416	♪ Look at this gator with his big ole smile! ♪
+# --- nhom 0x54e0aefa7c5f060d ---
+119417	Throw them bands!
+119418	We need booty and bottles over here!
+119419	You still with us?
+119420	Seems like a popular place.
+119421	~sl:0:1.04~Uh-huh...~sl:0.92:1.18~Here, take some.
+119422	So, breakfast sandwiches?
+119423	I don't know.~n~~m~Yeah, I feel you.
+119424	C'mon Jay.
+119425	~sl:0:1.61~No one's gonna find us.~sl:0.23:1.88~They'll be looking anywhere but Vice Dale.~sl:0.39~We got to get our heads down, get some money coming in,
+119426	Yo, D!~n~~m~Yo!
+119427	~sl:0:1.44~Whatever, dude. Give it here.
+119428	~sl:0:1.72~Loony! What's up, girl?~sl:0.03:0.96~Ah...~sl:0.18~Damn, been so damn long, man.
+119429	Uh, yo. Yo, you got that new joint? Yo D!
+119430	Oh shit, she dance?
+119431	Holler at me.~n~~m~Later, bro.
+119432	~sl:0:1.21~'Ey!~sl:0.61:2.32~'Ey! 'Ey! Oh shit!
+119433	We're still alive, we're in Vice City. Things are gonna be okay.
+119434	Yeah, sure looks like it.
+119435	You wanna come to the studio?
+119436	Anyone home?
+119437	I know you ain't getting that kinda money,
+119438	Don't you wanna see this place?
+119439	Gotta be.
+119440	See! Your girl know what to do with it.
+119441	A'ight fool, I'm waitin' on y'all.
+119442	Y'know, ain't nothin' to it.
+119443	Yeah, but- look, if we tell a guy like that about a thing like this,
+119444	~sl:0:2.29~Okay. Sounds good to me.~sl:2.57~~tone~ [sighs] ~tone~Bro, I need a bed so bad right now.~tone~ [scoffs] ~tone~
+119445	~sl:0:1.66~Yo, D! Man.
+119446	Hey, Lu, how you doin'?
+119447	Gettin' that money right, boy, get my money right, you know how I do.
+119448	Hurry up, we should meet this guy.
+119449	Oh, you too, Loony. Shit, we got the whole squad back together!
+119450	It's a little early for a strip club for me, to be honest,
+119451	A'ight, look, we finna slide up to the crib.
+119452	You good, bruh? I can't spend it, so that's all you.
+119453	Shit. Yeah, she bad as fuck.
+119454	~tone~ [laughs] ~tone~Yeah, right!
+119455	Man, it's called public relations, y'all better stay in the studio and leave the brand to me.
+119456	Y'know, just a lil' family name I grew up with.
+119457	and have a whole bunch of rich-bitch problems.
+119458	Okay, we're cool.
+119459	Think we're close?
+119460	~sl:0:2.06~Yo, Jay, what's happenin', baby?
+119461	~sl:0:0.7~This is it.
+119462	Those are the lights.
+119463	~tone~ [whispers] ~tone~It's Cal.
+119464	Park in the lot, on the side here,
+119465	Aw man, I appreciate you, dog. And yo,
+119466	~sl:0:1.48~Uh, you look like staff.
+119467	~sl:0:2.63~Look, the key thing is to sell the drive fast, and get out.~sl:0.34~We're not looking to hang around forever.
+119468	'Ey, listen, you see 'em round, they my people, a'ight?
+119469	~sl:0.71:2.64~Get it! Ah, get it!~sl:1.32~Ah, ah, ah!
+119470	Think we're supposed to use another entrance.
+119471	Ooh, Cal?
+119472	Who the fuck this boy band-lookin' motherfucker, man?
+119473	stop lying!~n~~m~Soon we gon' be living good,
+119474	Dre. Boobie needs somethin'.
+119475	Oh, and, uh, dude whose crib you staying at, Boobie?
+119476	~sl:0:2.98~Hey... a'ight, yeah, that's all you, Lu.
+119477	'Ey, let's head out.~n~~m~A'ight, mami.
+119478	'Ey man, there's plenty of time to turn up. First, we deal with the living situation, a'ight?
+119479	Okay. I guess we're in Vice City.
+119480	Maybe just the sheets.~n~~m~Okay, good idea.
+119481	Apartment 201, second floor, I guess.
+119482	You made my night.
+119483	Yeah, owner of this place got a bunch of properties all over.
+119484	~sl:0.86:2.27~~tone~ [laughs] ~tone~Look, soon as I get you something to really dance to,
+119485	No, we gotta do it ourselves.
+119486	You wanna try the guy out front?
+119487	So, we gonna crash at his place?
+119488	Boobie? Nah, it's Mr. Ike, white boy.
+119489	Don't worry about your little hip-hop honeys, okay?
+119490	This ain't even the club at it's most poppin'. This a regular night. It get buck-wild, feel me?
+119491	I'll try him again.
+119492	A guy he did time with.
+119493	 She bad as fuck. Who that is?
+119494	Fuck it! We startin' from now.
+119495	then I'm gonna call my mom.
+119496	A'ight, man, whatever you say, boss.~n~~m~Yeah, yeah.
+119497	Ohh? I know you want some...
+119498	There it is. After you.
+119499	'Ey, lil' mama, what's your name?
+119500	I plugged it in, bro.
+119501	D, yo, I been trying to get hold of you. Where you been?
+119502	Yeah, I feel that.
+119503	~sl:0.2~How you doin', man?
+119504	he's just gonna take it, man.
+119505	~sl:0:3.55~I think so. From the sound of it, he'll be working the whole time, anyway.~sl:0.25~It's only 'til we find our feet.
+119506	It's a safe line.
+119507	I dunno, Jason might be.
+119508	I'm gonna be over by Dre.
+119509	Yeah, Brian told me about him, too.
+119510	Yo, come talk to my boss, real quick. Then y'all head out.
+119511	Duval. Where you been at, baby?
+119512	But, 'ey, you ever need anything at the crib,
+119513	~sl:0:2.99~that case, why don't you have a seat like everybody else?
+119514	Can you turn the lights on?
+119515	Oh, okay...
+119516	Alright. Enjoy. Thank you for comin'.
+119517	I'm tryna see how you get down, boo. Go turn this bitch up, show me somethin'.
+119518	You make that look good.
+119519	~sl:0:1.73~Aww, you know me. I'm still good, you feel me?~sl:0~'Ey, look, let's slide real quick, I'mma show you around...
+119520	Not through here.
+119521	~sl:0:1.97~So... how we feeling?~sl:0.5~Y'all tired out? Overstimulated?
+119522	What, you don't wanna party now?
+119523	Here. This door right here.
+119524	holler at a nigga, baby, I got you.
+119525	Actually, we're on the way right now.
+119526	Okay, well in
+119527	C'mon, I wanna check out this apartment.
+119528	Cal encrypted it... and stuff.
+119529	He just fuckin' wit' you, dog.~n~~m~'Ey, I'm fuckin' with you.
+119530	Ohh? I know you want some.
+119531	Let's celebrate!
+119532	~sl:0:1.42~Here, y'all want some play money?~sl:0.79~Y'all finna show out tonight?
+119533	It's cool to go in?
+119534	Because I got my girls taking care of them.
+119535	Yeah, from what I remember, it's kinda a Vice City institution.
+119536	Look at you over here, already addicted. Don't get in trouble, now.
+119537	I'm so tired, I wouldn't care if there was bed bugs.
+119538	don't worry about that shit with Boobie, y'know what I mean?
+119539	Ay, I been working, dog. When you coming through?
+119540	Yeah, you can dance for me later, it's too late tonight.
+119541	You goin' see.
+119542	~sl:0:0.75~Yo...~sl:0.68~S'up, man?
+119543	Well, if you're gonna call Cal...
+119544	Well, you fuckin' think I was born yesterday?
+119545	Shoot, man, look like Vanessa might not come back no time soon,
+119546	It's Lucia.
+119547	~sl:0.98~Sam straight out of a mob movie, man.
+119548	~sl:0:1.61~I know they just found us, but...~sl:0.27~no one's gonna expect us to come back here.
+119549	A'ight, white boy.
+119550	You're being weird.
+119551	I'm the final boss, baby, you ain't ready for this. Go show my girls some love, they waitin'.
+119552	Lotta people who could recognize us, call it in.
+119553	We're friends with D.
+119554	He's just, from the streets, y'know what I mean?
+119555	I don't know if we're down for a club, man. It's been a long day.
+119556	~sl:0:0.7~Yeah...~sl:0.69:0.7~Thanks.
+119557	It has been a long day.
+119558	~sl:0.11~A'ight, I got you.
+119559	They stayin' over at Boobie's crib, too. Tell everybody.
+119560	'Ey, yo, Jay, you said you had some crazy shit going on, man. Everything cool?
+119561	~sl:0:1.53~Aw, nah, look, it's all good.~sl:0:1.87~I just love seein' y'all work your magic.
+119562	Yeah. Back that up, I got you, dog. I got you.
+119563	Not tonight.
+119564	You really think we're solid in VC? They won't follow us here?
+119565	on some work within the hour?
+119566	~sl:0.35~Alright, if you say so, papi.
+119567	Booty and bottles!
+119568	Oh, okay, hey, friends. I'm MonaLi$a. The one and only. Don't get no better.
+119569	~sl:0:0.99~There it is.~sl:1~After you.
+119570	 I got you.
+119571	~sl:0:0.97~He upstairs, know what I'm sayin',~sl:0~I'll introduce y'all.
+119572	Oh, who don't like me?
+119573	~sl:0:0.7~Yo!
+119574	~sl:0:1.38~Hell yeah!~sl:2.58:1.47~'Ey!~sl:1.97~Bow, bow, bow, bow, ay, ay, ay, ah, ah, ah, ah!
+119575	Like, shit, sometimes we be gettin' into it,
+119576	That's his girl with him.
+119577	 Think we gotta go in through the front.
+119578	I'mma take several seats, you feel me?
+119579	Oh shit. Really?
+119580	maybe don't say we're in touch.
+119581	'Ey, 'ey, 'ey, Sam, look, you got a good one here, man. Trust me.
+119582	Yeah, good is entirely relative, Dre.
+119583	Yo. You know a motherfucker who get their hands
+119584	What do you wanna do with the bag?
+119585	Okay, we'll see you soon, bro.
+119586	Calling who? European gangsters? The cops? Not these guys.
+119587	~sl:0:1.38~Never fall in love.~sl:0.92~It ain't worth it!
+119588	I'll let D know we're here.
+119589	'cause he has his way of doing things and, shit,
+119590	~sl:0:0.89~Holler at me, man.
+119591	Homeboy from way back. He just moved to the city.
+119592	If anyone comes by asking for us,
+119593	~sl:0.38~That's why nobody likes you.
+119594	~sl:0:1.77~Y'all gonna love it here. Look around.~sl:0.11:1.01~Oh yeah.~sl:0.23~I got you a place to stay, too.
+119595	I got mine.
+119596	This necessary?
+119597	Gimme a fucking break! I saw how you two were. Money don't buy that!
+119598	Ah! Well, you call me Boobie. That's what they call me 'round here.
+119599	~sl:0:3.39~Not just any club, bruh, my club!~sl:0:1.18~You got to see this.~sl:0:3.37~'Ey, I know Lucia ain't gonna miss out on seeing my spot 'cause~sl:0~it's “been a long day.”
+119600	'S'all good. Hey, come straight to the office. Jack of Hearts in Crosstown.
+119601	then sell whatever's in that bag and bug the fuck out.
+119602	But these the friends I was talking about stayin' at the crib, man.
+119603	~sl:0:1.57~Hey!
+119604	Damn, this is like a set of keys for a whole apartment.
+119605	Guess they got another entrance round back.
+119606	Yo, all the action over this way.
+119607	I hope y'all be gettin' it poppin' like D.
+119608	Okay, yeah, you're right. It does look fun.
+119609	Yeah... we'll fill you in later.
+119610	I'm just fuckin' with you, man! I'm just fuckin'. ~n~~m~Yeah, 'ey it's good, man, don't trip.
+119611	~sl:0:0.7~Yo, D!
+119612	Sammy, baby, I swear nothing happe-
+119613	Ah, shit, it depends what kind of work you lookin' for.
+119614	Bruh, it's a little packed. Stick close.
+119615	~tone~ [reluctant groan] ~tone~
+119616	You tryin' to see some ass or nah?
+119617	~sl:0.13:1.92~Man, get the fuck outta here.
+119618	But fuck it, man! Look, time for y'all to do y'all own thing.
+119619	A'ight, for sure. I'll be waiting.
+119620	Nah, I'm good. Thanks.
+119621	Thanks man, this is cool.
+119622	~sl:0:0.7~Yo, Tip!
+119623	C'mon, this one's just as beat up.
+119624	~sl:0:0.7~For sure.
+119625	Hey, thanks for helping us out, Boobie.
+119626	Oh, what happened to “no more strip clubs”, hm?
+119627	Okay, I'm too tired to clean.
+119628	The spot just over the border in Bayside.
+119629	~sl:0:1.32~Ay!~sl:0.11~Ay, ay, ah, ah!
+119630	Yeah, alright. Later.
+119631	What the fuck else am I supposed to do with it?
+119632	go enjoy the breakfast buffet.
+119633	Alright, I'm all out.
+119634	No. Uh-uh, no,
+119635	~sl:0:2.04~'Ey, 'ey...~sl:0.53:2.68~'Ey, get it girl! Ah!
+119636	Do what you gotta do, bro. I'm texting Mia.
+119637	A'ight, cool. Let's make our way up. 'Ey.
+119638	Uh, wh- hol-
+119639	Address is on the key, baby.~n~~m~Thank you!
+119640	What you wanna talk to me for, anyway?
+119641	Bruh, keep up.
+119642	I guess this is a work from home situation, huh?
+119643	~sl:0:4.82~Okay lemme get my girl, come on girl. Ay! Shake that ass, okay!~sl:1.16~Get it, girl.
+119644	but you're having a great day, so...
+119645	D.
+119646	Does the key have the door number on it?
+119647	~sl:0:1.02~Okay!
+119648	Yeah, D really came through for us. This place is gonna be a fuckin' palace.
+119649	Yeah, I mean, but... Vice City strip clubs don't count.
+119650	Bruh, you coming?
+119651	What about you and me cruise around a little, cause some trouble?
+119652	It's so good to see you, D.
+119653	Ay! Real good!
+119654	Babe, let's not keep this guy waiting.
+119655	Wax the engineer. He a good guy.
+119656	Hey, Dre! Tell them Dimez leave those dancers alone, bro, ain't we got shit to do?
+119657	I'll let security know. My spot!
+119658	This ain't the time or place to be frugal, bruh.
+119659	'Ey, come meet ya new landlord!
+119660	Bruh, don't worry 'bout it, just move through the crowd.
+119661	Yeah, I dunno. Put it right there.
+119662	~sl:0:3.47~Yeah, okay. Listen...~sl:0.11:3.77~I just don't want someone's ass in my face when those psychos from the motel~sl:0.01~catch up with us in VC.
+119663	Holler at me, man!~n~~m~Yeah, yeah. For sure.
+119664	See how some niggas just be posted up, not spending no money? I do not like that shit. Nah, hell nah.
+119665	~sl:0:1.13~What I look like, man?
+119666	Not like that.
+119667	Jason, you coming? Dre wants us to meet his boss.
+119668	Eh... Eh, eh, eh, eh, eh, where my drinks at, man?
+119669	'Ey yo, hit me up whenever you wanna come to the club, a'ight?
+# --- nhom 0xbecf4e385f15008a ---
+119670	You deal with this kinda thing a lot?
+119671	It's not too late to join us!
+119672	~sl:0:2.94~I mean, you could have been moaning in the North Pacific Orca Dialect.~sl:0~But, you're just kind of being racist to orcas right now.
+119673	Okay. That kinda just sounded like what I did?
+119674	It's okay, my dad's a lawyer!
+119675	~sl:0:2.67~Oh yeah. This, and homeless people sneaking in.~sl:0.2:2.15~One homeless guy befriended the manatees.~sl:0.39~Broke their hearts when we kicked him out.
+119676	Oh my Mother, what is wrong with you?
+119677	I can't! My arms are stuck now. Besides, people will know I'm acting.
+119678	That wasn't even close, have you ever even listened to a whale's pain?
+119679	Okay. How long do you think that will take?
+119680	It wasn't even close, Cullen!
+119681	I'm sure it'll be fine...
+119682	What's a Dodo Rising?
+119683	Oh yeah. Dodos. I've heard of you guys. Who's in your gang?
+119684	Looks like a narc!
+119685	No, I fake my finger-paint videos all the time.
+119686	~sl:0:1.78~Then pee on yourself!~sl:0.23~Our siblings soak in their own urine every day and you should, too!
+119687	Uh, not really. Have you?
+119688	There might be some mulch stuck to my taint, but that's a sacrifice I'm willing to make for the Dodos!
+119689	That was the best you guys could do? Just being slightly annoying?
+119690	~sl:0:5.02~Every day! I have a playlist that's just the sounds of animals in pain,~sl:0:2.8~so that I never forget why we do this!~sl:0.16:3.12~I sleep to it. Orcas in pain sounds like...
+119691	You enjoy punishment or something, bro?
+119692	~sl:0.29:4.01~Cullen, this isn't about us, it's about our siblings in there!~sl:0.26~Show the world what their pain is like! Moan like an orca would!
+119693	I am thinking about them! I just need to pee!
+119694	~tone~ [similar whale impression] ~tone~
+119695	I wanna get down!
+119696	I'm an empath, in touch with our sister, the orca, who is trapped inside this oceanarium,
+119697	Well, we do have some money.
+119698	Oh, wait. Head's up.
